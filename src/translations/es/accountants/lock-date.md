@@ -1,6 +1,7 @@
 ---
 title: "Fecha de bloqueo"
 description: "Impida que se añadan, cambien o eliminen transacciones de un período ya terminado."
+sourceHash: "39a4e0c0ca23"
 ---
 Como Manager calcula sus informes a partir de sus documentos, cambiar un documento antiguo cambia los informes antiguos. Eso es útil mientras un período está abierto y peligroso una vez que se ha informado. La fecha de bloqueo protege los períodos terminados.
 

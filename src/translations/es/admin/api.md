@@ -2,6 +2,7 @@
 title: "La API y los tokens de acceso"
 navTitle: "La API"
 description: "Permita que otros programas lean y escriban sus datos de Manager. Qué puede hacer la API, cómo obtener un token de acceso y dónde está la referencia."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager tiene una interfaz de programación, una API, que permite a otros programas trabajar con sus datos: una tienda en línea que crea facturas, un script que importa transacciones, una herramienta de informes que lee saldos.
 

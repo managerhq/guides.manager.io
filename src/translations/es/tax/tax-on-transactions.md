@@ -1,6 +1,7 @@
 ---
 title: "Impuestos en las transacciones"
 description: "Cómo poner un código de impuesto en una línea, importes con impuesto incluido y sin impuesto, y en qué se diferencia la casilla de un documento a otro."
+sourceHash: "faf4d62d41a2"
 ---
 Cuando tiene al menos un [código de impuesto](/tax/tax-codes/), aparece una columna `Tax Code` en las líneas de sus transacciones. Elija un código en una línea y Manager calcula el impuesto de esa línea.
 

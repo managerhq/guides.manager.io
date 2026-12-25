@@ -1,6 +1,7 @@
 ---
 title: "Copias de seguridad y restauración"
 description: "Haga una copia de una empresa que pueda restaurar después de un error, una avería de la computadora o un robo. Con qué frecuencia, dónde guardarla y cómo recuperarla."
+sourceHash: "2274e2bbb696"
 ---
 Una copia de seguridad es una copia de una empresa en un solo archivo. Con ella puede recuperar su contabilidad después de un fallo del disco, del robo de una computadora portátil o de un error que no se puede deshacer. Sin ella puede perderlo todo.
 

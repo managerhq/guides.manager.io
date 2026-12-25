@@ -1,6 +1,7 @@
 ---
 title: "Facturas de compra"
 description: "Introduzca las facturas que le envían los proveedores, para que el gasto cuente en la fecha correcta y usted sepa lo que debe."
+sourceHash: "27d4f869ecb0"
 ---
 Una factura de compra es la factura de un proveedor que usted pagará más adelante. Usted no la crea: lo hace el proveedor. La introduce en Manager para que sus libros muestren el gasto y la deuda.
 

@@ -1,8 +1,9 @@
 ---
 title: "Correo electrónico"
 description: "Envíe facturas, estados de cuenta y recibos de nómina directamente desde Manager. Cómo configurar el servidor de correo y redactar plantillas."
+sourceHash: "ade6c2793dca"
 ---
-Una vez configurado el correo electrónico, aparece un botón `Email` en los documentos y informes. Al hacer clic en él se abre un mensaje con el documento adjunto en PDF, listo para enviar.
+Una vez configurado el correo electrónico, aparece un botón `Email` en los documentos e informes. Al hacer clic en él se abre un mensaje con el documento adjunto en PDF, listo para enviar.
 
 ## Configuración
 

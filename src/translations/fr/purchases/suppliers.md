@@ -1,6 +1,7 @@
 ---
 title: "Fournisseurs"
 description: "Ajoutez les entreprises auprès desquelles vous achetez à crédit et suivez ce que vous devez à chacune."
+sourceHash: "a8b1b4b19487"
 ---
 Dans Manager, un fournisseur est quelqu'un qui vous envoie des factures que vous payez plus tard. Vous n'avez pas besoin d'une fiche fournisseur pour ce que vous payez sur-le-champ : enregistrez un [paiement](/banking/receipts-and-payments/) et saisissez le nom.
 

@@ -1,6 +1,7 @@
 ---
 title: "Ťarchopisy"
 description: "Zaevidujte zníženie sumy, ktorú dlhujete dodávateľovi, pri vrátení tovaru, chybne vyúčtovanej cene a dodatočných zľavách."
+sourceHash: "c7f8e7cf32bd"
 ---
 Ťarchopis je na strane nákupov obdobou dobropisu. Znižuje sumu, ktorú dlhujete dodávateľovi, a zároveň znižuje náklad alebo zásoby, ktoré ste zaevidovali.
 
@@ -12,7 +13,7 @@ Použite ho, keď:
 - dodávateľ vám vyúčtoval priveľa a opravuje to, alebo
 - dodávateľ vám po vystavení faktúry poskytne dodatočnú zľavu.
 
-Zapnite `Debit Notes` cez `Customize`.
+Zapnite `Debit Notes` cez `Customize`. Manager takto na obrazovke nazýva ťarchopisy.
 
 ## Vytvorte ťarchopis
 

@@ -1,6 +1,7 @@
 ---
 title: "Edición de servidor"
 description: "Ejecute Manager en su propia computadora para que todo su equipo pueda usarlo desde el navegador. Instalación, opciones y mantenimiento."
+sourceHash: "6dc7d03bb100"
 ---
 La edición de servidor es Manager como un sitio web privado en una computadora que usted controla. Todos los miembros de su equipo lo abren en un navegador web y trabajan en las mismas empresas al mismo tiempo.
 

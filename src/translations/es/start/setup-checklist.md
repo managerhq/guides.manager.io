@@ -2,6 +2,7 @@
 title: "Configuración definitiva"
 navTitle: "Lista de configuración"
 description: "Una lista de comprobación para configurar una empresa real en Manager, en el orden que menos trabajo obliga a rehacer."
+sourceHash: "f716d3b98d47"
 ---
 Recorra esta lista una vez. La mayoría de los pasos lleva un minuto. Cada uno enlaza con la guía que lo explica.
 

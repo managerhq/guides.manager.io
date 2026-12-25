@@ -1,6 +1,7 @@
 ---
 title: "Recibos de nómina"
 description: "Configure los elementos de nómina, cree un recibo de nómina, pague al empleado e ingrese lo que dedujo. Con un ejemplo práctico."
+sourceHash: "594e5123bd7a"
 ---
 Un recibo de nómina indica lo que un empleado ganó en un período de pago, lo que se le descontó y lo que recibe. En sus libros, registra el costo salarial y lo que usted debe al empleado, a la autoridad fiscal y a otros.
 

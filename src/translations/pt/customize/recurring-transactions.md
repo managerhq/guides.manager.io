@@ -2,11 +2,11 @@
 title: "Transações recorrentes"
 description: "Configure faturas de venda e de compra, recibos de vencimento e movimentos do diário que se repetem e crie-os em cada período com poucos cliques."
 ---
-Algumas transações são iguais todos os meses: o aluguel, uma fatura de honorários fixos, um salário, a prestação de um empréstimo. Uma transação recorrente é um modelo com um calendário. Quando chega a data de uma delas, o Manager avisa e cria o documento por si.
+Algumas transações são iguais todos os meses: o aluguer, uma fatura de honorários fixos, um salário, a prestação de um empréstimo. Uma transação recorrente é um modelo com um calendário. Quando chega a data de uma delas, o Manager avisa e cria o documento por si.
 
 ## O que pode ser recorrente
 
-Orçamentos de venda, encomendas de venda, faturas de venda, ordens de compra, faturas de compra, recibos, pagamentos, transferências inter contas, recibos de vencimento e movimentos do diário. Cada tipo fica disponível quando o respetivo separador está ativado.
+Orçamentos de vendas, encomendas de vendas, faturas de venda, ordens de compra, faturas de compra, recibos, pagamentos, transferências entre contas, recibos de vencimento e movimentos do diário. Cada tipo fica disponível quando o respetivo separador está ativado.
 
 ## Criar uma
 
@@ -61,9 +61,9 @@ Se o valor muda de cada vez, como numa conta de eletricidade, uma transação re
 
 | Recorrente | Para |
 |---|---|
-| Fatura de venda | Aluguéis cobrados a inquilinos, honorários fixos, assinaturas, contratos de manutenção |
-| Fatura de compra | Aluguéis, locações, prestações de seguros, assinaturas de software |
+| Fatura de venda | Alugueres cobrados a inquilinos, honorários fixos, assinaturas, contratos de manutenção |
+| Fatura de compra | Alugueres, locações, prestações de seguros, assinaturas de software |
 | Pagamento | Prestações de empréstimos, ordens de pagamento permanentes |
 | Recibo de vencimento | Pessoal com salário fixo |
 | Movimento do diário | Reconhecer mês a mês uma despesa paga antecipadamente, um acréscimo mensal |
-| Transferência inter contas | Uma transferência regular para uma conta poupança ou de reserva para impostos |
+| Transferência entre contas | Uma transferência regular para uma conta poupança ou de reserva para impostos |

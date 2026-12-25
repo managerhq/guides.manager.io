@@ -1,6 +1,7 @@
 ---
 title: "Costeo del inventario"
 description: "Cómo determina Manager cuánto le costaron los bienes que vendió. El costo promedio, los costos unitarios y la Corrección del Costo del Inventario que usted debe ejecutar."
+sourceHash: "88594c6d35e8"
 ---
 Cuando vende un artículo, Manager necesita saber cuánto le costó para poder mostrar la ganancia. Si compró el mismo artículo a distintos precios a lo largo del tiempo, ¿qué precio se aplica?
 

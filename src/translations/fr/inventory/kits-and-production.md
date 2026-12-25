@@ -1,6 +1,7 @@
 ---
 title: "Assemblages et ordres de production"
 description: "Vendez plusieurs items en un seul lot et transformez des matières en produits finis."
+sourceHash: "874ed90b192b"
 ---
 Deux fonctions gèrent les items composés d'autres items. Elles diffèrent sur un point : un **assemblage** n'est jamais lui-même en stock, alors qu'un **ordre de production** fabrique un nouvel item qui, lui, l'est.
 
@@ -86,7 +87,7 @@ Chaque pot de confiture coûte 2.20.
 
 ### Ajouter la main-d'œuvre et les frais généraux
 
-`Add non-inventory cost into production` sort un montant d'un autre compte pour l'intégrer au coût des produits finis. Dans l'exemple, 60 sont portés au crédit du compte que vous choisissez, en général votre compte de charges de salaires, et entrent dans le compte `Inventory on hand`. Ce coût salarial arrive alors au compte de résultat en tant que coût des ventes quand la confiture est vendue, et non en tant que salaires au moment où ils ont été payés.
+`Add non-inventory cost into production` sort un montant d'un autre compte pour l'intégrer au coût des produits finis. Dans l'exemple, 60 sont portés au crédit du compte que vous choisissez, en général votre compte de dépenses de salaires, et entrent dans le compte `Inventory on hand`. Ce coût salarial arrive alors au compte de résultat en tant que coût des ventes quand la confiture est vendue, et non en tant que salaires au moment où ils ont été payés.
 
 ### Lancer ensuite la correction du coût des stocks
 
@@ -105,7 +106,7 @@ Un concessionnaire automobile gère chaque voiture à vendre comme un item d'inv
 ### À savoir
 
 - La production s'enregistre en une seule étape. Il n'y a pas de stade distinct de « production en cours » : saisissez l'ordre de production quand les marchandises sont terminées.
-- Si les matières réellement utilisées diffèrent de la recette, saisissez ce qui a réellement été utilisé.
+- Si les matières réellement utilisées diffèrent du reçu, saisissez ce qui a réellement été utilisé.
 - Pour reconditionner, par exemple pour répartir un sac de 25 kg en sachets de 1 kg, utilisez un ordre de production : la matière est 1 sac et le produit fini est 25 sachets.
 
 ## Lequel utiliser ?

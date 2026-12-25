@@ -18,8 +18,8 @@ Il nome in alto a sinistra nella schermata è quello dell'azienda in cui si sta 
 ## Cose che vale la pena provare
 
 - Attivare una scheda su cui si hanno dubbi e vedere che cosa aggiunge, prima di attivarla nell'azienda reale. Vedere [Scegliere le schede](/start/tabs/).
-- Inserire una sola operazione e guardare `Summary` per vedere quali conti si sono mossi. Poi aprire la cifra per vedere la scrittura da cui deriva.
-- Osservare quando compaiono i conti predefiniti. Creare un'immobilizzazione, registrare del tempo fatturabile o aggiungere un codice tassazione, e tenere d'occhio il [piano dei conti](/accountants/chart-of-accounts/).
+- Inserire una sola transazione e guardare `Summary` per vedere quali conti si sono mossi. Poi aprire la cifra per vedere la scrittura da cui deriva.
+- Osservare quando compaiono i conti predefiniti. Creare un'immobilizzazione, registrare del tempo fatturabile o aggiungere un codice di tassazione, e tenere d'occhio il [piano dei conti](/accountants/chart-of-accounts/).
 - Selezionare `Show balances on cash basis` in `Summary` e confrontare. Vedere [La scheda Sommario](/reports/summary/).
 - Costruire un piano dei conti con i gruppi prima di adottarlo.
 - Progettare un [campo personalizzato](/customize/custom-fields/) o un [tema](/customize/themes-and-footers/) e guardare i documenti che produce.
@@ -28,9 +28,9 @@ Il nome in alto a sinistra nella schermata è quello dell'azienda in cui si sta 
 
 ## Consigli
 
-- Guardare `Summary` dopo ogni passaggio. È il modo più rapido per capire che cosa fa ogni tipo di operazione.
-- Tenere basso il numero delle operazioni. Una fattura e un incasso mostrano chiaramente un effetto. Cinquanta lo nascondono.
-- Eliminare un'operazione e osservare le cifre tornare come prima.
+- Guardare `Summary` dopo ogni passaggio. È il modo più rapido per capire che cosa fa ogni tipo di transazione.
+- Tenere basso il numero delle transazioni. Una fattura e un incasso mostrano chiaramente un effetto. Cinquanta lo nascondono.
+- Eliminare una transazione e osservare le cifre tornare come prima.
 
 ## Al termine
 

@@ -2,6 +2,7 @@
 title: "Cvičte v skúšobnej firme"
 navTitle: "Cvičte v skúšobnej firme"
 description: "Vytvorte si druhú firmu na experimentovanie, aby vás chyby nič nestáli. Čo vyskúšať a ako cvičiť na kópii svojho skutočného účtovníctva."
+sourceHash: "08933ee0bd37"
 ---
 Najbezpečnejší spôsob, ako sa naučiť Manager alebo vyskúšať funkciu, ktorú ste ešte nepoužili, je firma, na ktorej nezáleží. V každej verzii môžete mať toľko firiem, koľko chcete, a každá je samostatný súbor. Nič, čo urobíte v jednej, neovplyvní inú.
 

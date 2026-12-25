@@ -1,6 +1,7 @@
 ---
 title: "Zamestnanci"
 description: "Pridajte ľudí, ktorým vyplácate mzdu, a pochopte zostatok, ktorý Manager vedie pre každého z nich."
+sourceHash: "8b2e4ff1237c"
 ---
 Karta `Employees` obsahuje ľudí, ktorým vyplácate mzdu. Pre každého z nich Manager vedie priebežný zostatok: koľko im firma dlhuje alebo koľko oni dlhujú firme.
 
@@ -35,7 +36,7 @@ Ak ste v deň, keď ste začali používať Manager, dlhovali zamestnancovi mzdu
 
 ## Zostatok zamestnanca
 
-Zostatok každého zamestnanca sa vedie na účte s názvom `Employee clearing account`, ktorý sa vo vašej súvahe zobrazuje medzi pasívami.
+Zostatok každého zamestnanca sa vedie na účte s názvom `Employee clearing account`, ktorý sa vo vašej súvahe zobrazuje medzi záväzkami.
 
 | Čo sa stane | Vplyv na zostatok |
 |---|---|

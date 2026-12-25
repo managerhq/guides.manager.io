@@ -1,6 +1,7 @@
 ---
 title: "Fiches de salaire"
 description: "Configurez les items de fiche de salaire, créez une fiche de salaire, payez l'employé et reversez ce que vous avez retenu. Avec un exemple détaillé."
+sourceHash: "594e5123bd7a"
 ---
 Une fiche de salaire indique ce qu'un employé a gagné au cours d'une période de paie, ce qui en a été retenu et ce qu'il reçoit. Dans votre comptabilité, elle enregistre le coût salarial et ce que vous devez à l'employé, à l'administration fiscale et à d'autres organismes.
 
@@ -16,13 +17,13 @@ Les items de fiche de salaire sont les éléments de base : les types de gains,
 
 | Type | Ce que c'est | Exemples | Vous choisissez |
 |---|---|---|---|
-| Gains | Ce que gagne l'employé | Salaire mensuel, salaire horaire, heures supplémentaires, prime, commission | Un compte de charges, par exemple « Salaires » |
+| Gains | Ce que gagne l'employé | Salaire mensuel, salaire horaire, heures supplémentaires, prime, commission | Un compte de dépenses, par exemple « Salaires » |
 | Déductions | Retenues sur la paie de l'employé | Impôt sur le revenu retenu à la source, cotisation de retraite salariale, remboursement de prêt | En général un compte de passif, par exemple « Retenues d'impôt à payer » |
-| Contributions | Payées par vous en plus de la paie de l'employé | Cotisation de retraite patronale, cotisations sociales patronales | Un compte de charges et un compte de passif |
+| Contributions | Payées par vous en plus de la paie de l'employé | Cotisation de retraite patronale, cotisations sociales patronales | Un compte de dépenses et un compte de passif |
 
 Créez d'abord les comptes dans votre [liste des comptes](/accountants/chart-of-accounts/). Comptes typiques :
 
-- Charges : « Salaires et traitements », « Cotisations de retraite patronales »
+- Dépenses : « Salaires et traitements », « Cotisations de retraite patronales »
 - Passifs : « Retenues d'impôt à payer », « Cotisations de retraite à payer »
 
 Un item sans compte envoie ses montants vers le compte `Suspense`.
@@ -31,7 +32,7 @@ Quelques repères utiles pour choisir les items et les comptes :
 
 - **Les items sont ce que voit l'employé. Les comptes sont ce que vous voyez.** Plusieurs items peuvent partager un même compte. « Salaire de base », « Indemnité de congés payés » et « Heures supplémentaires » peuvent tous aller dans « Salaires et traitements », ou chacun dans son propre compte si vous voulez les distinguer dans le compte de résultat. Vérifiez si votre administration fiscale demande que certains types de rémunération soient déclarés séparément.
 - **Choisissez le compte d'une déduction en vous demandant qui reçoit l'argent.** L'impôt va à l'administration fiscale et les cotisations syndicales au syndicat : ce sont donc des comptes de passif. Une déduction que l'entreprise conserve elle-même, comme le remboursement d'un prêt au personnel, va dans le compte d'actif où le prêt est inscrit. Voir [Avances et prêts au personnel](/payroll/employees/#advances-and-loans-to-staff).
-- **Une contribution est à la fois un coût et une dette.** Vous la payez en plus de la paie de l'employé : c'est donc une charge. Vous ne l'avez pas encore reversée : c'est donc aussi un passif. C'est pourquoi un item de contribution a deux comptes. Les cotisations de retraite de l'employeur et de l'employé peuvent partager un même compte de passif, puisque les deux vont à la même caisse.
+- **Une contribution est à la fois un coût et une dette.** Vous la payez en plus de la paie de l'employé : c'est donc une dépense. Vous ne l'avez pas encore reversée : c'est donc aussi un passif. C'est pourquoi un item de contribution a deux comptes. Les cotisations de retraite de l'employeur et de l'employé peuvent partager un même compte de passif, puisque les deux vont à la même caisse.
 - **Anciens items.** Cochez `Inactive` sur un item que vous n'utilisez plus. Il reste sur les fiches de salaire passées.
 
 ## 2. Créer une fiche de salaire
@@ -89,7 +90,7 @@ Il y a trois façons de commencer le paiement. Toutes aboutissent à la même é
 | Tout le monde en une fois, le jour de la paie | Dans l'onglet `Employees`, ouvrez `Amount to pay` et cliquez sur `New Payment`. Le paiement comporte une ligne pour chaque employé à qui vous devez de l'argent, avec le montant dû. Dans `Payee`, saisissez par exemple « Paie » |
 | À la main | `Payments` → `New Payment`. `Paid from` : votre compte bancaire. Ligne : `Account` `Employee clearing account`, puis l'employé. Montant : ce que vous payez |
 
-Si vous devez à un employé plus d'une fiche de salaire, ou aussi des demandes de remboursement, payez la totalité de son solde sur une seule ligne. Cliquez sur le solde dans l'onglet `Employees` pour voir de quoi il se compose.
+Si vous devez à un employé plus d'une fiche de salaire, ou aussi des notes de frais, payez la totalité de son solde sur une seule ligne. Cliquez sur le solde dans l'onglet `Employees` pour voir de quoi il se compose.
 
 Enregistrer un paiement n'envoie pas d'argent. Effectuez aussi les virements bancaires, émettez les chèques ou préparez les enveloppes de paie.
 
@@ -100,8 +101,8 @@ Enregistrer un paiement n'envoie pas d'argent. Effectuez aussi les virements ban
 
 Le solde de Maria est revenu à zéro.
 
-::: warning N'enregistrez pas les salaires versés comme une charge
-La charge a déjà été enregistrée par la fiche de salaire. Si le paiement va lui aussi dans « Salaires », votre coût salarial est compté deux fois et le compte `Employee clearing account` ne cesse de grossir. Les paiements au personnel vont dans le compte `Employee clearing account`.
+::: warning N'enregistrez pas les salaires versés comme une dépense
+La dépense a déjà été enregistrée par la fiche de salaire. Si le paiement va lui aussi dans « Salaires », votre coût salarial est compté deux fois et le compte `Employee clearing account` ne cesse de grossir. Les paiements au personnel vont dans le compte `Employee clearing account`.
 :::
 
 ## 5. Reverser les déductions

@@ -2,6 +2,7 @@
 title: "Účtovníctvo za desať minút"
 navTitle: "Účtovníctvo za desať minút"
 description: "Celá myšlienka účtovníctva na jednej stránke pre ľudí, ktorí ho nikdy neštudovali. S malou pekárňou, ktorú si môžete sami viesť."
+sourceHash: "d15c51860822"
 ---
 Na používanie Managera nemusíte byť účtovník. Potrebujete však mať približnú predstavu o tom, čo čísla na obrazovke znamenajú, pretože Manager vám ich ukazuje od prvého dňa. Táto stránka vám takú predstavu dá.
 

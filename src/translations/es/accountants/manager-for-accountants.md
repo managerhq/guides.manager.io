@@ -1,6 +1,7 @@
 ---
 title: "Manager para contadores"
 description: "Qué tiene Manager de diferente si usted ya conoce la partida doble. El libro mayor, las cuentas de control, el cierre del ejercicio y lo que le va a sorprender."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Si ha usado otros programas de contabilidad, la mayor parte de Manager le resultará familiar. Algunas decisiones de diseño son lo bastante distintas como para que convenga conocerlas antes de empezar. Esta página las enumera y enlaza con el detalle.
 

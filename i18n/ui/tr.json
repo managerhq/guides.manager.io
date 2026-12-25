@@ -1,0 +1,112 @@
+{
+  "skip": "İçeriğe geç",
+  "search": "Kılavuzlarda ara",
+  "noResults": "Hiçbir kılavuzda “{query}” geçmiyor. Daha kısa bir sözcük deneyin veya forumda sorun.",
+  "forum": "Forum",
+  "download": "İndir",
+  "language": "Dil",
+  "operatedBy": "{name}, {legalName} tarafından işletilmektedir",
+  "forAi": "Yapay zekâ ajanları için",
+  "privacy": "Gizlilik Politikası",
+  "guides": "Kılavuzlar",
+  "allGuides": "Tüm kılavuzlar",
+  "previous": "Önceki",
+  "next": "Sonraki",
+  "onThisPage": "Bu sayfada",
+  "feedback": "Anlaşılmayan veya yanlış bir şey mi var? Forumda sorun.",
+  "interactive": "Etkileşimli",
+  "interactiveTitle": "Etkileşimli örnek içerir",
+  "translated": "Bu sayfa İngilizceden otomatik olarak çevrilmiştir.",
+  "suggest": "Düzeltme önerin",
+  "labelHint": "Düğme, sekme ve alan adları, Manager'da bu dilde göründükleri gibi gösterilir. İngilizcesini görmek için imleci üzerine getirin.",
+  "inEnglish": "İngilizcesi",
+  "home": {
+    "description": "Manager.io muhasebe yazılımını ilk faturadan yıl sonu raporlarına kadar öğrenin. İşletme sahipleri ve muhasebeciler için, etkileşimli örnekler içeren, sade bir dille yazılmış kılavuzlar.",
+    "title": "Manager'ı adım adım, açık ve net öğrenin",
+    "intro": "Defterlerinizi Manager.io'da tutmak için gereken her şey: kurulumdan ve ilk faturanızı göndermekten envantere, yabancı para birimlerine ve yıl sonuna kadar. Birçok kılavuzda, değiştirip hesapların nasıl tepki verdiğini izleyebileceğiniz örnekler vardır.",
+    "card1Label": "Manager'da yeniyim",
+    "card1Title": "Buradan başlayın",
+    "card1Text": "Kurun, bir şirket oluşturun ve yaklaşık yarım saatte bir satış ile bir gider kaydedin.",
+    "card2Label": "Bir işletme yönetiyorum",
+    "card2Title": "Muhasebenin temelleri",
+    "card2Text": "Muhasebe bilgisi gerekmez. Rakamların ne anlama geldiğini onlarla oynayarak öğrenin.",
+    "card3Label": "Muhasebeciyim",
+    "card3Title": "Muhasebeciler için Manager",
+    "card3Text": "Borç ve alacak kayıtlarını biliyorsunuz. Manager'da defteri kebirin, kontrol hesaplarının ve yıl sonunun nasıl işlediğini görün."
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "text": "Üzgünüz, aradığınız sayfayı bulamadık."
+  },
+  "boxes": {
+    "note": "Not",
+    "tip": "İpucu",
+    "warning": "Dikkat",
+    "example": "Örnek",
+    "accountant": "Muhasebeciler için",
+    "owner": "Sade bir dille",
+    "manager": "Manager'da"
+  },
+  "sections": {
+    "start": {
+      "title": "Buradan başlayın",
+      "description": "Manager'ı kurun, bir şirket oluşturun ve ekranı tanıyın."
+    },
+    "concepts": {
+      "title": "Muhasebenin temelleri",
+      "description": "İşletme sahipleri için: rakamlar ne anlama gelir ve çift taraflı kayıt nasıl işler, üzerinde oynayabileceğiniz örneklerle."
+    },
+    "accountants": {
+      "title": "Muhasebeciler için",
+      "description": "Manager'ın defteri kebiri, kontrol hesapları, başlangıç bakiyeleri ve yıl sonu, bildiğiniz sistemlerden nasıl ayrılır."
+    },
+    "banking": {
+      "title": "Banka ve nakit",
+      "description": "Banka hesapları, tahsilatlar, ödemeler, ekstre içeri aktarma, banka kuralları ve banka mutabakatı."
+    },
+    "sales": {
+      "title": "Satışlar",
+      "description": "Müşteriler, teklifler, siparişler, faturalar, alacak dekontları ve tahsilat."
+    },
+    "purchases": {
+      "title": "Alışlar",
+      "description": "Satıcılar, satın alma siparişleri, satın alma faturaları, borç dekontları ve gider talepleri."
+    },
+    "inventory": {
+      "title": "Envanter",
+      "description": "Ürünler, Manager'ın izlediği miktarlar, maliyetlendirme, konumlar, setler ve üretim."
+    },
+    "payroll": {
+      "title": "Personel ve bordro",
+      "description": "Personeller, maaş bordroları ve maaş bordrosu öğeleri."
+    },
+    "assets": {
+      "title": "Varlıklar ve ortaklar",
+      "description": "Duran varlıklar, amortisman, maddi olmayan duran varlıklar, yatırımlar, sermaye hesapları ve özel hesaplar."
+    },
+    "tax": {
+      "title": "Vergi",
+      "description": "Vergi kodları, faturalarda vergi, vergi raporları ve stopaj vergisi."
+    },
+    "currencies": {
+      "title": "Çoklu para birimi",
+      "description": "Yabancı para birimleri, döviz kurları ve kur farkı kazanç ve zararları."
+    },
+    "reports": {
+      "title": "Raporlar",
+      "description": "Özet, finansal tablolar ve tüm yerleşik raporlar."
+    },
+    "customize": {
+      "title": "Kişiselleştir",
+      "description": "Özel alanlar, temalar, altbilgiler, e-posta, tekrarlanan işlemler ve toplu işlem araçları."
+    },
+    "admin": {
+      "title": "Veriler, kullanıcılar ve sürümler",
+      "description": "Yedekleme, veri taşıma, kullanıcılar, izinler, sunucu sürümü ve API."
+    },
+    "reference": {
+      "title": "Başvuru",
+      "description": "Sözlük, her işlemin oluşturduğu kayıtlar, tüm sekmeler ve tüm ayarlar."
+    }
+  }
+}

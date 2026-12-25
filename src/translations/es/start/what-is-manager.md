@@ -1,6 +1,7 @@
 ---
 title: "¿Qué es Manager?"
 description: "Qué hace Manager, las tres ediciones en las que se ofrece y cuál elegir."
+sourceHash: "f8ae63982c3d"
 ---
 Manager es un programa de contabilidad para pequeñas empresas. Sirve para enviar facturas, registrar lo que gasta, saber quién le debe y a quién debe usted, gestionar el inventario y la nómina, y obtener los informes que le piden su contador y la autoridad fiscal.
 

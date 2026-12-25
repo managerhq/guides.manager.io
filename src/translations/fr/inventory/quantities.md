@@ -2,6 +2,7 @@
 title: "Les quantités suivies par Manager"
 navTitle: "Types de quantités"
 description: "« Qté disponible », « Qté en inventaire », « Qté à livrer », « Qté à recevoir », « Quantité réservée » et les autres. Ce que chacune signifie, ce qui la fait varier, et un simulateur pour essayer."
+sourceHash: "7a78d14c9cc2"
 ---
 La plupart des systèmes de gestion de stock tiennent un seul chiffre par item : combien il y en a. Manager en tient plusieurs, parce que la question « combien en avons-nous ? » admet plus d'une réponse honnête.
 
@@ -11,7 +12,7 @@ Supposons que vous ayez facturé hier 10 chaises à un client et que ces chaises
 
 **À qui cela appartient-il ?** La propriété change avec les **factures**. Une facture d'achat fait de vous le propriétaire des marchandises. Une facture de vente en fait la propriété du client. C'est la propriété qui compte pour votre comptabilité : la valeur du stock à votre bilan est la valeur de ce qui vous appartient.
 
-**Où cela se trouve-t-il ?** L'emplacement change avec les **réceptions de marchandises et les bons de livraison**. Une réception de marchandises place les marchandises sur vos rayons. Un bon de livraison les en retire. Ces documents ne portent aucun montant et ne touchent jamais à vos comptes.
+**Où cela se trouve-t-il ?** La localisation change avec les **réceptions de marchandises et les bons de livraison**. Une réception de marchandises place les marchandises sur vos rayons. Un bon de livraison les en retire. Ces documents ne portent aucun montant et ne touchent jamais à vos comptes.
 
 L'écart entre ces deux questions donne deux chiffres de plus : les marchandises qui vous appartiennent mais ne sont pas arrivées, et les marchandises présentes sur vos rayons qui ne sont plus à vous.
 
@@ -65,7 +66,7 @@ Quand cela est clair, utilisez le bouton « + Ajouter » en haut de l'exemple 
 | Note de crédit (retour du client) | +q | – | – | −q | – | – |
 | Note de crédit avec `Also acts as delivery note` | +q | +q | – | – | – | – |
 | Reçu avec l'item sur une ligne (vente au comptant) | −q | −q | – | – | – | – |
-| Paiement ou demande de remboursement avec l'item (achat au comptant) | +q | +q | – | – | – | – |
+| Paiement ou note de frais avec l'item (achat au comptant) | +q | +q | – | – | – | – |
 | Radiation de stock | −q | −q | – | – | – | – |
 | Transfert d'inventaire | – | −q dans une localisation, +q dans une autre | – | – | – | – |
 | Ordre de production | Produit fini +, matières − | Idem | – | – | – | – |

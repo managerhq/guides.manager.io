@@ -2,6 +2,7 @@
 title: "Nákupné ponuky, objednávky a príjemky"
 navTitle: "Objednávky a príjemky"
 description: "Pýtajte si od dodávateľov ceny, zadávajte objednávky a evidujte príchod tovaru oddelene od faktúry."
+sourceHash: "a1ae255f2e3c"
 ---
 Tieto tri doklady sprevádzajú nákupnú faktúru. Ani jeden z nich neovplyvňuje vaše účty.
 

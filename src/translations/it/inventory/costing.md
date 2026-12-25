@@ -1,5 +1,5 @@
 ---
-title: "Calcolo del costo dell'inventario"
+title: "Valorizzazione dell'inventario"
 description: "Come Manager determina quanto è costata la merce venduta. Costo medio, costi unitari e la correzione del costo dell'inventario che occorre eseguire."
 ---
 Quando si vende un articolo, Manager deve sapere quanto è costato, per poter mostrare l'utile. Se lo stesso articolo è stato acquistato nel tempo a prezzi diversi, quale prezzo si applica?
@@ -68,8 +68,8 @@ La funzione rispetta la [data di chiusura](/accountants/lock-date/): i costi uni
 
 | Data | Documento | Q.tà | Valore | Quantità posseduta | Costo totale | Media |
 |---|---|--:|--:|--:|--:|--:|
-| 1 mar | Fattura di acquisto, 10 a 5.00 | +10 | +50.00 | 10 | 50.00 | 5.00 |
-| 8 mar | Fattura di acquisto, 10 a 7.00 | +10 | +70.00 | 20 | 120.00 | 6.00 |
+| 1 mar | Fattura d'acquisto, 10 a 5.00 | +10 | +50.00 | 10 | 50.00 | 5.00 |
+| 8 mar | Fattura d'acquisto, 10 a 7.00 | +10 | +70.00 | 20 | 120.00 | 6.00 |
 | 15 mar | Fattura di vendita, 8 a 12.00 | −8 | −48.00 | 12 | 72.00 | 6.00 |
 
 La funzione `Inventory Cost Correction` crea per l'articolo un solo costo unitario: 15 marzo, 6.00. La vendita del 15 marzo genera quindi queste registrazioni:
@@ -87,27 +87,27 @@ Finché non la si esegue, l'articolo non ha un costo unitario e le ultime due ri
 
 | Documento | Effetto sul costo |
 |---|---|
-| Fattura di acquisto, pagamento o nota spese con l'articolo | Aggiunge al conto `Inventory on hand` l'importo della riga, convertito nella valuta di riferimento al tasso di cambio del documento |
-| `Freight-in` in una fattura di acquisto | Aggiunge spese di spedizione, dazi e costi analoghi agli articoli di inventario di quella fattura, ripartiti in proporzione al valore di ciascuna riga |
-| Una riga di acquisto con l'articolo e il campo `Qty` vuoto | Aggiunge l'importo al valore dell'articolo senza cambiarne la quantità. Vedere [Trasporto fatturato da terzi](#freight-billed-by-someone-else) |
+| Fattura d'acquisto, pagamento o nota spese con l'articolo | Aggiunge al conto `Inventory on hand` l'importo della riga, convertito nella valuta di riferimento al tasso di cambio del documento |
+| `Freight-in` in una fattura d'acquisto | Aggiunge spese di spedizione, dazi e costi analoghi agli articoli di inventario di quella fattura, ripartiti in proporzione al valore di ciascuna riga |
+| Una riga d'acquisto con l'articolo e il campo `Qty` vuoto | Aggiunge l'importo al valore dell'articolo senza cambiarne la quantità. Vedere [Trasporto fatturato da terzi](#freight-billed-by-someone-else) |
 | Nota di addebito | Toglie l'importo reso |
-| Ordine di produzione | Il costo dell'articolo finito è dato dai materiali impiegati più gli eventuali altri costi aggiunti. Vedere [Kit e produzione](/inventory/kits-and-production/) |
+| Ordine di produzione | Il costo dell'articolo finito è dato dai materiali impiegati più gli eventuali altri costi aggiunti. Vedere [Kit e ordini di produzione](/inventory/kits-and-production/) |
 | Saldo iniziale | Quantità posseduta × il costo medio inserito |
 
 L'imposta che si può recuperare non fa parte del costo.
 
 ### Esempio di spese di spedizione
 
-Una fattura di acquisto ha due righe: articolo A per 600 e articolo B per 400. La spedizione costa 100. Selezionare la casella `Freight-in` e aggiungere una riga di 100.
+Una fattura d'acquisto ha due righe: articolo A per 600 e articolo B per 400. La spedizione costa 100. Selezionare la casella `Freight-in` e aggiungere una riga di 100.
 
 - Il costo dell'articolo A diventa 600 + 60 = 660.
 - Il costo dell'articolo B diventa 400 + 40 = 440.
 
 ### Trasporto fatturato da terzi
 
-La casella `Freight-in` funziona solo quando la spedizione è nella stessa fattura di acquisto della merce. Spesso non è così: uno spedizioniere, un doganalista o l'ufficio doganale emettono una fattura a parte, oppure li si paga subito.
+La casella `Freight-in` funziona solo quando la spedizione è nella stessa fattura d'acquisto della merce. Spesso non è così: uno spedizioniere, un doganalista o l'ufficio doganale emettono una fattura a parte, oppure li si paga subito.
 
-Questi costi vanno aggiunti agli articoli a mano. Nella fattura di acquisto o nel pagamento relativi al trasporto:
+Questi costi vanno aggiunti agli articoli a mano. Nella fattura d'acquisto o nel pagamento relativi al trasporto:
 
 1. Aggiungere una riga e scegliere l'articolo di inventario a cui il costo si riferisce.
 2. Cancellare il contenuto del campo `Qty`, in modo che resti vuoto.
@@ -125,7 +125,7 @@ I due documenti possono avere date diverse. Il costo aggiuntivo conta dalla data
 
 ## Quando viene rilevato il costo
 
-Il costo delle vendite viene registrato alla **data della fattura** (o alla data della ricevuta, per una vendita in contanti), non alla data di consegna. Il ricavo e il relativo costo ricadono nello stesso periodo.
+Il costo delle vendite viene registrato alla **data della fattura** (o alla data dell'incasso, per una vendita in contanti), non alla data di consegna. Il ricavo e il relativo costo ricadono nello stesso periodo.
 
 ## Anche un saldo iniziale richiede un costo unitario
 

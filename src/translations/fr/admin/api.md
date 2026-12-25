@@ -2,6 +2,7 @@
 title: "L'API et les jetons d'accès"
 navTitle: "L'API"
 description: "Permettez à d'autres logiciels de lire et d'écrire vos données Manager. Ce que l'API sait faire, comment obtenir un jeton d'accès et où trouver la référence."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager dispose d'une interface de programmation, une API, qui permet à d'autres logiciels de travailler avec vos données : une boutique en ligne qui crée des factures, un script qui importe des transactions, un outil de reporting qui lit des soldes.
 
@@ -58,7 +59,7 @@ Si vous envoyez des requêtes plus vite que le serveur ne les accepte, il répon
 - **Développez sur une copie.** Importez une sauvegarde comme seconde entreprise et faites pointer votre programme vers celle-ci pendant le développement.
 - **Regardez d'abord un enregistrement réel.** Créez-en un à l'écran, lisez-le par l'API et servez-vous du résultat comme modèle de ce que vous envoyez.
 - **Noms et codes.** Renseignez le champ `Code` des clients, des items et des comptes si vous avez besoin d'un identifiant stable qui vous soit propre pour les retrouver.
-- **N'enregistrez pas d'écritures dans le grand livre.** Créez des documents : une facture de vente, un reçu. Manager en déduit les écritures comptables, exactement comme pour les documents saisis à la main. Voir [Ce que comptabilise chaque transaction](/reference/postings/).
+- **N'enregistrez pas d'écritures dans le grand livre.** Créez des documents : une facture de vente, un reçu. Manager en déduit les écritures comptables, exactement comme pour les documents saisis à la main. Voir [Les écritures de chaque transaction](/reference/postings/).
 - **Importer en lot sans code.** S'il s'agit d'un import ponctuel, la fonction `Batch Create` à partir d'un tableur peut suffire : voir [Listes et outils de traitement en lot](/customize/lists-and-bulk-tools/).
 
 ## Les extensions utilisent la même API

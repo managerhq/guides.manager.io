@@ -2,6 +2,7 @@
 title: "Fakturovateľný čas a fakturovateľné výdavky"
 navTitle: "Fakturovateľný čas a výdavky"
 description: "Odpracované hodiny a náklady zaplatené za zákazníka zaznamenávajte priebežne a neskôr ich vyfakturujte jedným krokom."
+sourceHash: "ae06c467bf8b"
 ---
 Ak účtujete podľa odpracovaných hodín alebo za klienta platíte náklady, ktoré mu potom prefakturujete, potrebujete miesto, kde sa tieto sumy zbierajú, kým ich nevyfakturujete. Manager má na oboje vlastnú funkciu.
 
@@ -32,7 +33,7 @@ Ak chcete evidovať, kto prácu vykonal alebo o aký druh práce išlo, pridajte
 
 1. Otvorte kartu `Customers`. Stĺpec `Uninvoiced` ukazuje pri každom zákazníkovi hodnotu času, ktorý ešte nebol vyfakturovaný.
 2. Kliknite na sumu. Manager zobrazí zoznam záznamov.
-3. Začiarknite tie, ktoré chcete vyfakturovať, a kliknite na `New Sales Invoice`.
+3. Zaškrtnite tie, ktoré chcete vyfakturovať, a kliknite na `New Sales Invoice`.
 
 Manager vytvorí faktúru s jedným riadkom za každý záznam a tieto záznamy prepne do stavu `Invoiced`. Pri každom zázname teraz vidíte faktúru, na ktorú sa dostal.
 
@@ -62,14 +63,14 @@ Fakturovateľný čas sa vykazuje ako výnos vtedy, keď je práca vykonaná, ni
 
 Keď zaznamenáte záznam v hodnote 300:
 
-| Účet | Má dať | Dal |
+| Účet | Debet | Kredit |
 |---|--:|--:|
 | Fakturovateľný čas (aktíva) | 300.00 | |
 | Fakturovateľný čas - pohyb (výnosy) | | 300.00 |
 
-Keď sa vyfakturuje, tento zápis sa k dátumu faktúry stornuje a riadok faktúry sa zaúčtuje na stranu Dal účtu `Billable time - invoiced`:
+Keď sa vyfakturuje, tento zápis sa k dátumu faktúry stornuje a riadok faktúry sa zaúčtuje na stranu Kredit účtu `Billable time - invoiced`:
 
-| Účet | Má dať | Dal |
+| Účet | Debet | Kredit |
 |---|--:|--:|
 | Pohľadávky | 300.00 | |
 | Fakturovateľný čas - fakturované (výnosy) | | 300.00 |
@@ -91,7 +92,7 @@ Fakturovateľný výdavok je náklad, ktorý zaplatíte za zákazníka a neskôr
 
 ### Nastavenie
 
-Prejdite na `Settings` → `Billable Expenses` a začiarknite `Enabled`. Manager pridá účet `Billable expenses`.
+Prejdite na `Settings` → `Billable Expenses` a zaškrtnite `Enabled`. Manager pridá účet `Billable expenses`.
 
 ### Zaznamenanie výdavku
 
@@ -99,7 +100,7 @@ Keď zaznamenávate platbu, nákupnú faktúru alebo nárok na výdavok za tento
 
 V tejto chvíli to nie je váš náklad. Zostáva v súvahe ako suma, ktorú máte dostať späť.
 
-To isté môžete urobiť v riadku účtovného zápisu. Aj [dobropis od dodávateľa](/purchases/debit-notes/) k nákladu, ktorý ste označili ako fakturovateľný, patrí na účet `Billable expenses` a k tomu istému zákazníkovi. Zobrazí sa ako záporná suma na prefakturovanie.
+To isté môžete urobiť v riadku účtovného zápisu. Aj [ťarchopis](/purchases/debit-notes/) k nákladu, ktorý ste označili ako fakturovateľný, patrí na účet `Billable expenses` a k tomu istému zákazníkovi. Zobrazí sa ako záporná suma na prefakturovanie.
 
 ::: note Daň z nákladu
 - **Daň, ktorú si môžete nárokovať späť** (DPH alebo GST z vašich nákupov): v riadku nákupu použite daňový kód ako zvyčajne. Daň ide na váš daňový účet a fakturovateľným sa stáva len náklad bez dane.
@@ -108,13 +109,13 @@ To isté môžete urobiť v riadku účtovného zápisu. Aj [dobropis od dodáva
 
 ### Fakturácia
 
-Výdavok sa objaví v tom istom stĺpci `Uninvoiced` na karte `Customers`, spolu s fakturovateľným časom. Kliknite na sumu, začiarknite výdavky a kliknite na `New Sales Invoice`.
+Výdavok sa objaví v tom istom stĺpci `Uninvoiced` na karte `Customers`, spolu s fakturovateľným časom. Kliknite na sumu, zaškrtnite výdavky a kliknite na `New Sales Invoice`.
 
 ::: accountant
-Pri fakturácii sa riadok faktúry zaúčtuje na stranu Dal účtu `Billable expenses - invoiced` (výnosy) a pôvodný náklad sa preúčtuje z aktívneho účtu `Billable expenses` na účet `Billable expenses - cost` (náklady). Výkaz ziskov a strát potom ukazuje prefakturovanú sumu a jej náklad v samostatných riadkoch.
+Pri fakturácii sa riadok faktúry zaúčtuje na stranu Kredit účtu `Billable expenses - invoiced` (výnosy) a pôvodný náklad sa preúčtuje z účtu aktív `Billable expenses` na účet `Billable expenses - cost` (náklady). Výkaz ziskov a strát potom ukazuje prefakturovanú sumu a jej náklad v samostatných riadkoch.
 :::
 
-Ak je v zozname záporná suma z dobropisu od dodávateľa, začiarknite ju spolu s nákladom, ku ktorému patrí. Inak zákazníkovi vyfakturujete plný náklad a dobropis od dodávateľa zostane vám.
+Ak je v zozname záporná suma z ťarchopisu, zaškrtnite ju spolu s nákladom, ku ktorému patrí. Inak zákazníkovi vyfakturujete plný náklad a ťarchopis zostane vám.
 
 ### Prirážka a zníženie ceny
 

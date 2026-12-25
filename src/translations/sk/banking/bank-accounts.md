@@ -1,6 +1,7 @@
 ---
 title: "Bankové a hotovostné účty"
 description: "Pridajte svoje bankové účty, pokladne a kreditné karty a zistite, čo znamenajú zostatky, ktoré Manager pri každom z nich zobrazuje."
+sourceHash: "cf1b30d7cb99"
 ---
 Bankový alebo hotovostný účet je v Manageri každé miesto, kde firma drží peniaze: bežný účet, sporiaci účet, pokladňa, príručná pokladňa, platobná služba ako PayPal alebo kreditná karta. Manager s nimi všetkými pracuje rovnako.
 
@@ -18,9 +19,9 @@ Ak ste to ešte neurobili, zapnite kartu `Bank and Cash Accounts` cez `Customize
 | `Currency` | Zobrazuje sa, len ak máte cudzie meny. Pri domácej mene nechajte prázdne |
 | `Division` | Zobrazuje sa, len ak používate divízie |
 | `Control account` | Zobrazuje sa, len ak ste pre bankové účty vytvorili vlastné kontrolné účty. Pomocou neho vykážete kreditnú kartu ako záväzok: pozrite [Kontrolné účty](/accountants/control-accounts/) |
-| `International Bank Account Number (IBAN)` | Začiarknite, ak chcete zaznamenať IBAN |
-| `Can have pending transactions` | Začiarknite pri účtoch, kde možno platbu zaznamenať skôr, než ju banka spracuje. Vysvetlenie nájdete nižšie |
-| `Credit limit` | Začiarknite, ak chcete zaznamenať povolené prečerpanie alebo limit karty |
+| `International Bank Account Number (IBAN)` | Zaškrtnite, ak chcete zaznamenať IBAN |
+| `Can have pending transactions` | Zaškrtnite pri účtoch, kde možno platbu zaznamenať skôr, než ju banka spracuje. Vysvetlenie nájdete nižšie |
+| `Credit limit` | Zaškrtnite, ak chcete zaznamenať povolené prečerpanie alebo limit karty |
 | `Inactive` | Skryje zrušený účet zo zoznamov |
 
 Nový účet má nulový zostatok. Peniaze, ktoré na ňom už sú, zadáte cez `Settings` → `Starting Balances` → `Bank and Cash Accounts`. Pozrite [Počiatočné zostatky](/accountants/starting-balances/).
@@ -52,7 +53,7 @@ Pozrite [Príjmy a platby](/banking/receipts-and-payments/).
 | `Pending deposits` | Peniaze, ktoré ste zaznamenali ako prijaté, ale banka ich ešte nespracovala |
 | `Pending withdrawals` | Platby, ktoré ste zaznamenali, ale banka ich ešte nespracovala |
 | `Actual balance` | `Cleared balance` + `Pending deposits` − `Pending withdrawals`. Toľko bude na účte, keď všetko prebehne. Toto je zostatok vo vašom účtovníctve |
-| `Last Bank Reconciliation` | Dátum posledného bankového zmierenia daného účtu |
+| `Last Bank Reconciliation` | Dátum posledného odsúhlasenia daného účtu |
 
 Cez `Edit columns` si vyberiete, ktoré stĺpce sa zobrazia.
 
@@ -60,16 +61,16 @@ Cez `Edit columns` si vyberiete, ktoré stĺpce sa zobrazia.
 
 Niektoré transakcie trvajú dlhšie. Šek vypíšete 28. a dodávateľ ho v banke predloží 4. V piatok prijmete platby kartou a peniaze vám na účet prídu v pondelok.
 
-Ak je pri účte začiarknuté `Can have pending transactions`, každý príjem, platba a prevod na tomto účte má pole `Cleared`:
+Ak je pri účte zaškrtnuté `Can have pending transactions`, každý príjem, platba a prevod na tomto účte má pole `Cleared`:
 
 | Možnosť | Význam |
 |---|---|
 | `On the same date` | Banka transakciu spracovala v deň transakcie |
 | `On a later date` | Zadajte dátum, keď sa objavila na bankovom výpise. Kým stále čakáte, nechajte dátum prázdny: transakcia má vtedy stav `Pending` |
 
-Vo vašom účtovníctve sa transakcia počíta od svojho vlastného dátumu. Pri porovnávaní s bankovým výpisom sa počíta od dátumu zúčtovania. Práve vďaka tomuto rozdielu funguje [bankové zmierenie](/banking/reconciliation/).
+Vo vašom účtovníctve sa transakcia počíta od svojho vlastného dátumu. Pri porovnávaní s bankovým výpisom sa počíta od dátumu zúčtovania. Práve vďaka tomuto rozdielu funguje [odsúhlasenie bankového účtu](/banking/reconciliation/).
 
-Pri pokladni nechajte `Can have pending transactions` nezačiarknuté. Hotovosť nikdy nečaká. Nezačiarknuté ho môžete nechať aj pri bankovom účte, ktorý plníte výlučne importom výpisov: importované transakcie sú vždy zúčtované k svojmu vlastnému dátumu.
+Pri pokladni nechajte `Can have pending transactions` nezaškrtnuté. Hotovosť nikdy nečaká. Nezaškrtnuté ho môžete nechať aj pri bankovom účte, ktorý plníte výlučne importom výpisov: importované transakcie sú vždy zúčtované k svojmu vlastnému dátumu.
 
 ### Keď sa čakajúca transakcia zúčtuje
 
@@ -85,7 +86,7 @@ Hotovosť pravidelne prepočítavajte a porovnávajte so zostatkom v Manageri. A
 
 Kreditná karta, ktorá patrí firme, je bankový účet so záporným zostatkom. Nákupy sú platby z karty, takže zostatok klesá. Vrátené peniaze a úhrada vyúčtovania karty ho opäť zvyšujú.
 
-1. Pridajte kartu ako bankový účet. Začiarknite `Credit limit`, ak chcete zaznamenať limit karty.
+1. Pridajte kartu ako bankový účet. Zaškrtnite `Credit limit`, ak chcete zaznamenať limit karty.
 2. Každý nákup zaznamenajte ako platbu z karty.
 3. Úhradu vyúčtovania karty zaznamenajte ako prevod medzi účtami z bankového účtu na kartu.
 

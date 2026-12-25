@@ -1,6 +1,7 @@
 ---
 title: "Zorientujte sa v programe"
 description: "Časti obrazovky a tlačidlá, ktoré fungujú na každej karte rovnako."
+sourceHash: "026399421cb0"
 ---
 Manager vyzerá na každej obrazovke rovnako. Keď viete, ako funguje jedna karta, poznáte všetky.
 

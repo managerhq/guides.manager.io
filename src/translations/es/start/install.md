@@ -2,6 +2,7 @@
 title: "Instalar Manager y crear una empresa"
 navTitle: "Instalar y crear una empresa"
 description: "Descargue la edición de escritorio, instálela, cree su primera empresa e introduzca sus datos."
+sourceHash: "33e4dbfb909d"
 ---
 Esta guía usa la edición de escritorio, que es gratuita. Si usa la edición en la nube o la de servidor, pase directamente a [Crear una empresa](#create-a-business): a partir de ahí todo es igual.
 

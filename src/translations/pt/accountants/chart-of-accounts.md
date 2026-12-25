@@ -8,7 +8,7 @@ Abra-o em `Settings` → `Chart of Accounts`.
 
 ## Dois lados
 
-A tela tem dois painéis.
+O ecrã tem dois painéis.
 
 | Painel | Contém | Botões |
 |---|---|---|
@@ -30,8 +30,8 @@ O plano de contas decide o que os seus relatórios lhe podem dizer; por isso, de
 - **Crie contas que durem.** Uma conta com transações não pode ser eliminada. “Eventos” é uma boa conta. “Jantar de beneficência de 2026” não é: continuará nas suas demonstrações anos mais tarde. Utilize um [projeto](/accountants/divisions-and-projects/) para trabalhos pontuais e nunca crie uma conta por cliente.
 - **Anote o que vai para onde.** Uma linha por conta, indicando que transações lhe pertencem, ajuda quem fizer a contabilidade depois de si.
 
-::: tip Experimente numa empresa de teste
-Crie uma segunda empresa, construa nela o plano de contas e introduza um punhado de transações típicas. Veja o separador `Summary` e os relatórios. Deitar fora uma empresa de teste é mais fácil do que reorganizar uma contabilidade real.
+::: tip Experimente num negócio de teste
+Crie um segundo negócio, construa nele o plano de contas e introduza um punhado de transações típicas. Veja o separador `Summary` e os relatórios. Deitar fora um negócio de teste é mais fácil do que reorganizar uma contabilidade real.
 :::
 
 ## Adicionar uma conta de receitas ou de despesas
@@ -41,12 +41,12 @@ Crie uma segunda empresa, construa nela o plano de contas e introduza um punhado
 
 | Campo | O que faz |
 |---|---|
-| `Name` | Como a conta se chama na tela e nos relatórios |
+| `Name` | Como a conta se chama no ecrã e nos relatórios |
 | `Code` | Opcional. Se utilizar códigos, a conta aparece nas listas como “Código - Nome” |
 | `Group` | Em que grupo fica. Uma conta sem grupo é apresentada em `Uncategorized` |
 | `Cash Flow Statement` | Se os movimentos contam como atividades operacionais, de investimento ou de financiamento |
 | `Autofill` → `Line description` | Texto colocado numa linha quando esta conta é escolhida |
-| `Autofill` → `Tax Code` | Código do imposto colocado numa linha quando esta conta é escolhida. Aparece a partir do momento em que existe um código do imposto |
+| `Autofill` → `Tax Code` | Código de imposto colocado numa linha quando esta conta é escolhida. Aparece a partir do momento em que existe um código de imposto |
 | `Inactive` | Oculta a conta das listas sem tocar no seu histórico |
 
 ::: tip Comece com poucas contas
@@ -92,12 +92,12 @@ Antes de criar uma conta do balanço, verifique se o Manager não tem já uma fu
 Cada uma delas mantém um saldo por conta bancária, cliente, ativo ou pessoa, o que uma conta simples não consegue.
 
 ::: warning Não crie a sua própria conta “Contas a receber”
-Se criar uma conta simples com esse nome, o Manager não consegue ligar as facturas de venda aos clientes, calcular a antiguidade do que é devido nem aplicar um adiantamento ou um pagamento em excesso a uma factura. O mesmo vale para uma conta “Contas a pagar” feita por si. Adicione um cliente ou um fornecedor e a conta verdadeira aparece.
+Se criar uma conta simples com esse nome, o Manager não consegue ligar as faturas de venda aos clientes, calcular a antiguidade do que é devido nem aplicar um adiantamento ou um pagamento em excesso a uma fatura. O mesmo vale para uma conta “Contas a pagar” feita por si. Adicione um cliente ou um fornecedor e a conta verdadeira aparece.
 :::
 
 ## Contas que o Manager adiciona por si
 
-Quando começa a utilizar uma funcionalidade, as contas de que ela precisa aparecem no plano de contas. Pode renomeá-las, atribuir-lhes um código e movê-las para outro grupo. Não pode eliminá-las enquanto a funcionalidade estiver em uso. Uma conta predefinida renomeada continua a mostrar nesta tela o nome original, riscado, ao lado do novo, para que seja sempre possível saber de que conta se trata. Exemplos:
+Quando começa a utilizar uma funcionalidade, as contas de que ela precisa aparecem no plano de contas. Pode renomeá-las, atribuir-lhes um código e movê-las para outro grupo. Não pode eliminá-las enquanto a funcionalidade estiver em uso. Uma conta incorporada renomeada continua a mostrar neste ecrã o nome original, riscado, ao lado do novo, para que seja sempre possível saber de que conta se trata. Exemplos:
 
 | Conta | Aparece quando |
 |---|---|
@@ -106,16 +106,16 @@ Quando começa a utilizar uma funcionalidade, as contas de que ela precisa apare
 | `Accounts receivable` | Adiciona um cliente |
 | `Accounts payable` | Adiciona um fornecedor |
 | `Inventory on hand`, `Inventory - sales`, `Inventory - cost` | Adiciona um item de inventário |
-| `Tax payable` | Adiciona um código do imposto com uma taxa |
+| `Tax payable` | Adiciona um código de imposto com uma taxa |
 | `Employee clearing account` | Adiciona um trabalhador |
 | `Fixed assets, at cost`, `Fixed assets, accumulated depreciation`, `Fixed assets - depreciation` | Adiciona um ativo fixo |
 | `Capital Accounts` | Adiciona uma conta de capital |
 | `Foreign exchange gains (losses)` | Adiciona uma moeda estrangeira |
 
-A lista completa está em [Contas predefinidas](/reference/built-in-accounts/).
+A lista completa está em [Contas incorporadas](/reference/built-in-accounts/).
 
-::: tip Organize as contas predefinidas com antecedência
-Uma conta predefinida só aparece quando a respetiva funcionalidade tem um registo. Para a posicionar, renomear e codificar antes de começar, adicione já um registo: uma conta bancária, um cliente, um ativo fixo. A conta aparece e pode organizá-la.
+::: tip Organize as contas incorporadas com antecedência
+Uma conta incorporada só aparece quando a respetiva funcionalidade tem um registo. Para a posicionar, renomear e codificar antes de começar, adicione já um registo: uma conta bancária, um cliente, um ativo fixo. A conta aparece e pode organizá-la.
 :::
 
 ## Pôr tudo em ordem
@@ -125,7 +125,7 @@ Utilize as setas de cada linha para mover contas e grupos. A ordem aqui é a ord
 ## Alterar o plano de contas mais tarde
 
 - **Renomear ou mover** uma conta é seguro em qualquer momento. Os relatórios de períodos anteriores utilizam o novo nome e o novo lugar, porque o razão é calculado de novo de cada vez.
-- **Fundir** duas contas: não há botão de fusão. Utilize a função `Batch Recode` nos separadores que contêm transações, ou uma pesquisa com recodificação, para passar as transações de uma conta para a outra e, em seguida, elimine a que ficou vazia. Consulte [Listas e ferramentas em massa](/customize/lists-and-bulk-tools/).
+- **Fundir** duas contas: não há botão de fusão. Utilize a função `Batch Recode` nos separadores que contêm transações, ou uma pesquisa com recodificação, para passar as transações de uma conta para a outra e, em seguida, elimine a que ficou vazia. Consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/).
 - **Eliminar** uma conta só funciona quando nada a utiliza. Caso contrário, marque-a como `Inactive`.
 
 ## Planos de contas prontos a usar

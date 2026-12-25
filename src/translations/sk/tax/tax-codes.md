@@ -1,6 +1,7 @@
 ---
 title: "Daňové kódy"
 description: "Nastavte daň z obratu, DPH alebo GST. Sadzby, zložené dane, prenesenie daňovej povinnosti a účet, na ktorom sa daň zhromažďuje."
+sourceHash: "c373a0837853"
 ---
 Ak účtujete daň z obratu, DPH alebo GST, alebo si môžete nárokovať vrátenie dane z toho, čo nakupujete, oznámite to Manageru pomocou daňových kódov. Daňový kód je pomenovaná sadzba, ktorú priradíte riadku transakcie. Manager potom daň vypočíta a priebežne sleduje, koľko dlhujete daňovému úradu.
 
@@ -41,10 +42,10 @@ Vytvorte jeden pre každý daňový režim, ktorý máte v daňovom priznaní vy
 |---|---|---|
 | Základná sadzba | Sadzba vašej krajiny | Väčšina predajov a nákupov |
 | Znížená sadzba | Nižšia sadzba | Tovary a služby zdaňované zníženou sadzbou |
-| Nulová sadzba | `Zero (0%)` | Zdaniteľné sadzbou 0%, napríklad vývoz. Aj tak sa vykazuje |
+| Nulová sadzba | `Zero (0%)` | Zdaniteľné sadzbou 0 %, napríklad vývoz. Aj tak sa vykazuje |
 | Oslobodené | `Zero (0%)` | Oslobodené plnenia, ak priznanie žiada ich súčet |
 
-Kód s nulovou sadzbou nevypočíta žiadnu daň, ale transakcia sa objaví v daňových výkazoch. Riadok bez akéhokoľvek daňového kódu sa do daňových výkazov nedostane. V tom je rozdiel medzi „zdaniteľné sadzbou 0%“ a „s daňou nemá nič spoločné“.
+Kód s nulovou sadzbou nevypočíta žiadnu daň, ale transakcia sa objaví v daňových výkazoch. Riadok bez akéhokoľvek daňového kódu sa do daňových výkazov nedostane. V tom je rozdiel medzi „zdaniteľné sadzbou 0 %“ a „s daňou nemá nič spoločné“.
 
 ## Viaceré sadzby v jednom kóde
 
@@ -55,7 +56,7 @@ Každá zložka sa počíta zo sumy riadka samostatne. Ak sa jedna daň počíta
 Ak sa zložky platia rôznym úradom alebo v rôznych termínoch, dajte každej zložke vlastný účet záväzkov. `Summary` potom ukáže, koľko dlhujete každému úradu, a každému zaplatíte platbou na jeho vlastný účet.
 
 ::: example Štátna, okresná a dopravná daň
-Predaj zdaňuje štát sadzbou 4%, okres sadzbou 1.5% a dopravný obvod sadzbou 0.75%. Jeden kód, „Daň z obratu 6.25%“, má tri zložky, ktoré sa účtujú na účty „Splatná štátna daň z obratu“, „Splatná okresná daň z obratu“ a „Splatná dopravná daň“.
+Predaj zdaňuje štát sadzbou 4 %, okres sadzbou 1.5 % a dopravný obvod sadzbou 0.75 %. Jeden kód, „Daň z obratu 6.25%“, má tri zložky, ktoré sa účtujú na účty „Splatná štátna daň z obratu“, „Splatná okresná daň z obratu“ a „Splatná dopravná daň“.
 
 Predaje dodané mimo okresu okresnej dani nepodliehajú. Pre ne vytvorte druhý kód, „Daň z obratu 4.75%“, len so štátnou a dopravnou zložkou, ktoré sa účtujú na tie isté dva účty.
 :::
@@ -70,9 +71,9 @@ Pri voľbe `Pass-through (100%)` je celá suma riadka daňou. Použite ju, keď 
 
 Pri prenesení daňovej povinnosti niečo kúpite bez toho, aby vám bola účtovaná daň, a daň musíte odviesť sami, akoby ste boli predávajúcim aj kupujúcim zároveň. Bežné je to pri službách nakúpených zo zahraničia.
 
-Na kóde s voľbou `Custom %` začiarknite `Reverse charged`. Manager potom daň vypočíta a zaúčtuje ju dvakrát, raz ako daň, ktorú dlhujete, a raz ako daň, ktorú si môžete nárokovať. Na účte `Tax payable` sa obe sumy navzájom vyrušia, suma, ktorú platíte dodávateľovi, sa nemení a oba údaje sa objavia vo vašich daňových výkazoch.
+Na kóde s voľbou `Custom %` zaškrtnite `Reverse charged`. Manager potom daň vypočíta a zaúčtuje ju dvakrát, raz ako daň, ktorú dlhujete, a raz ako daň, ktorú si môžete nárokovať. Na účte `Tax payable` sa obe sumy navzájom vyrušia, suma, ktorú platíte dodávateľovi, sa nemení a oba údaje sa objavia vo vašich daňových výkazoch.
 
-::: example Softvér kúpený zo zahraničia za 1,000, s prenesením daňovej povinnosti 5%
+::: example Softvér kúpený zo zahraničia za 1,000, s prenesením daňovej povinnosti 5 %
 | Účet | Debet | Kredit |
 |---|--:|--:|
 | Náklady na počítače | 1,000.00 | |
@@ -96,7 +97,7 @@ Nastavte to ako kód s voľbou `Multiple rates` s dvoma zložkami:
 | Daň, ktorú vidí zákazník | Napríklad „GST“ | 10 | Váš daňový účet |
 | Časť, ktorú si ponecháte | Nechajte prázdne | -3 | Ten istý daňový účet |
 
-Zákazníkovi sa účtuje 10%. Na daňovom účte zostane len 7%. Zvyšné 3% sa pripočítajú k výnosovému účtu na riadku.
+Zákazníkovi sa účtuje 10 %. Na daňovom účte zostane len 7 %. Zvyšné 3 % sa pripočítajú k výnosovému účtu na riadku.
 
 ::: example Predaj za 100 s týmto kódom
 | Účet | Debet | Kredit |
@@ -125,7 +126,7 @@ Málokedy chcete vyberať daňový kód ručne na každom riadku.
 
 Keď štát zmení sadzbu, **vytvorte nový daňový kód** pre novú sadzbu a starý označte ako `Inactive`. Sadzbu na existujúcom kóde neupravujte: prepočítala by sa tým daň na každej minulej transakcii, ktorá ho použila.
 
-Neaktívny kód sa už pri výbere daňového kódu na riadku neponúka. Minulé transakcie si ho ponechajú a ak sa kód začne znova používať, môžete začiarknutie `Inactive` zrušiť. Kód, ktorý bol použitý, sa nedá vymazať. Premenovanie starého kódu, napríklad na „GST 10% (do 2025)“, uľahčí čítanie starých výkazov.
+Neaktívny kód sa už pri výbere daňového kódu na riadku neponúka. Minulé transakcie si ho ponechajú a ak sa kód začne znova používať, môžete zaškrtnutie `Inactive` zrušiť. Kód, ktorý bol použitý, sa nedá vymazať. Premenovanie starého kódu, napríklad na „GST 10% (do 2025)“, uľahčí čítanie starých výkazov.
 
 ## Ďalej
 

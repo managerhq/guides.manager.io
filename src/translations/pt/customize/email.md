@@ -20,13 +20,13 @@ Use o servidor de envio do seu próprio provedor de e-mail. As mensagens saem do
 | `Port` | 465, 587 ou 25, conforme indicado pelo seu provedor |
 | `Username` | Normalmente, o seu endereço de e-mail completo |
 | `Password` | A palavra-passe do seu e-mail ou uma palavra-passe de aplicação |
-| `Email address` | Apenas se o seu nome de usuário não for um endereço de e-mail |
+| `Email address` | Apenas se o seu nome de utilizador não for um endereço de e-mail |
 
 As páginas de ajuda do seu provedor de e-mail indicam estes dados em “Configurações de SMTP”.
 
 Opções:
 
-- `Send a copy of every email to this address`: fica com um registro na sua própria caixa de correio.
+- `Send a copy of every email to this address`: fica com um registo na sua própria caixa de correio.
 - `Receive email replies at a different address than you send from`.
 - `Do not verify TLS certificate`: apenas para um servidor de e-mail próprio com certificado autoassinado. Deixe desmarcado para o Gmail, o Outlook e outros provedores.
 
@@ -56,12 +56,12 @@ O documento é anexado em PDF. Ao lado da mensagem é mostrada uma pré-visualiz
 
 A mensagem é enviada como texto formatado. As quebras de linha são mantidas e o Markdown simples funciona: `**bold**` é enviado em negrito.
 
-### Enviar arquivos de suporte juntamente
+### Enviar ficheiros de suporte juntamente
 
-Os arquivos anexados ao registro podem seguir no mesmo e-mail. Anexe-os primeiro, na página de visualização do documento: consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/). A página do e-mail mostra então cada arquivo com uma caixa de seleção, ao lado do PDF. Marque os que quer incluir.
+Os ficheiros anexados ao registo podem seguir no mesmo e-mail. Anexe-os primeiro, no ecrã de visualização do documento: consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/). O ecrã do e-mail mostra então cada ficheiro com uma caixa de seleção, ao lado do PDF. Marque os que quer incluir.
 
 ::: example
-Envia por e-mail um orçamento de venda para uma instalação de iluminação. O desenho e as condições do contrato estão anexados ao orçamento, por isso marca ambos, e o cliente recebe três arquivos: o orçamento, o desenho e as condições.
+Envia por e-mail um orçamento de vendas para uma instalação de iluminação. O desenho e as condições do contrato estão anexados ao orçamento, por isso marca ambos, e o cliente recebe três ficheiros: o orçamento, o desenho e as condições.
 :::
 
 ## Modelos
@@ -89,11 +89,11 @@ Não há marcadores para o nome do cliente nem para o valor. Mantenha o texto ge
 
 Tudo o que não tem modelo, como um relatório financeiro, começa com o seu título como assunto e uma mensagem vazia.
 
-## O registro de e-mails enviados
+## O registo de e-mails enviados
 
-Todas as mensagens enviadas ficam registradas. Abra `Emails` no canto superior direito da empresa para ver o que foi enviado, a quem e quando. Se vários usuários enviam e-mails, uma lista suspensa filtra a lista por usuário. `View` mostra a mensagem tal como foi enviada. Os e-mails enviados não podem ser editados.
+Todas as mensagens enviadas ficam registadas. Abra `Emails` no canto superior direito da empresa para ver o que foi enviado, a quem e quando. Se vários utilizadores enviam e-mails, uma lista suspensa filtra a lista por utilizador. `View` mostra a mensagem tal como foi enviada. Os e-mails enviados não podem ser editados.
 
-O registro mostra que o Manager entregou a mensagem ao servidor de e-mail. Não indica se o destinatário a abriu.
+O registo mostra que o Manager entregou a mensagem ao servidor de e-mail. Não indica se o destinatário a abriu.
 
 ## Enviar muitos de uma vez
 
@@ -103,7 +103,7 @@ Não existe um botão para “enviar tudo por e-mail” no caso das faturas. Par
 
 | Sintoma | O que verificar |
 |---|---|
-| O teste falha com um erro de início de sessão | Nome de usuário, palavra-passe, palavra-passe de aplicação |
+| O teste falha com um erro de início de sessão | Nome de utilizador, palavra-passe, palavra-passe de aplicação |
 | O teste falha com um erro de conexão | Nome do servidor e porta. A sua rede ou o seu provedor de internet pode bloquear a porta: experimente a 587 |
 | Enviado, mas os clientes não recebem | A pasta de spam deles. Enviar a partir de um endereço do seu próprio domínio, através do seu próprio provedor, garante a melhor entrega |
-| Não há botão `Email` | As configurações de e-mail ainda não foram salvas |
+| Não há botão `Email` | As configurações de e-mail ainda não foram guardadas |

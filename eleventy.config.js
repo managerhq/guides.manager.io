@@ -44,6 +44,12 @@ function label(english, lang) {
     // A list of labels such as "View, Create, Update" is translated part by part.
     const parts = english.split(", ");
     if (parts.length > 1 && parts.every((part) => part in labelKeys)) return parts.map((part) => label(part, lang) ?? part).join(", ");
+    // "Days" where Manager only has "days": the same word, capitalised the way the guide wrote it.
+    const lower = english[0].toLowerCase() + english.slice(1);
+    if (lower !== english && lower in labelKeys) {
+      const local = label(lower, lang);
+      return local ? local[0].toUpperCase() + local.slice(1) : null;
+    }
     return widgetStrings(lang)[english] || null;
   }
   if (!managerStrings.has(lang)) {

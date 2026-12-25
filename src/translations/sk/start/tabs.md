@@ -1,6 +1,7 @@
 ---
 title: "Vyberte si karty"
 description: "Nová firma má štyri karty. Ostatné si zapínajte podľa potreby. Ktoré zvoliť pre bežné druhy podnikania."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager toho vie veľa a väčšina firiem potrebuje len časť. Nová firma preto zobrazuje štyri karty, ktoré sú tam vždy:
 
@@ -54,7 +55,7 @@ Menej kariet znamená aj jednoduchší program všade inde. Účty, výkazy, nas
 | Karta | Na čo slúži | Potrebuje |
 |---|---|---|
 | `Summary` | Súvaha a výkaz ziskov a strát na jednej obrazovke | Vždy zapnutá |
-| `Bank and Cash Accounts` | Vaše bankové účty, pokladnice, kreditné karty | |
+| `Bank and Cash Accounts` | Vaše bankové účty, pokladne, kreditné karty | |
 | `Receipts` | Prijaté peniaze | `Bank and Cash Accounts` |
 | `Payments` | Zaplatené peniaze | `Bank and Cash Accounts` |
 | `Inter Account Transfers` | Peniaze presunuté medzi vašimi vlastnými účtami | `Bank and Cash Accounts` |

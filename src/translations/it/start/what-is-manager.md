@@ -2,7 +2,7 @@
 title: "Che cos'è Manager?"
 description: "Che cosa fa Manager, le tre edizioni in cui è disponibile e quale scegliere."
 ---
-Manager è un software di contabilità per piccole imprese. Serve a emettere fatture, registrare le spese, tenere traccia di chi deve denaro all'azienda e di chi lo deve ricevere, gestire il magazzino e le paghe, e produrre i prospetti richiesti dal commercialista e dal fisco.
+Manager è un software di contabilità per piccole aziende. Serve a emettere fatture, registrare le spese, tenere traccia di chi deve denaro all'azienda e di chi lo deve ricevere, gestire il magazzino e le paghe, e produrre i prospetti richiesti dal commercialista e dal fisco.
 
 Sotto la superficie è un sistema contabile completo in partita doppia. In superficie si lavora con i normali documenti aziendali: incassi, pagamenti, fatture, buste paga. Manager trasforma ogni documento nelle scritture contabili corrispondenti.
 
@@ -11,10 +11,10 @@ Sotto la superficie è un sistema contabile completo in partita doppia. In super
 - **Banca e cassa**: registrare entrate e uscite di denaro, importare estratti conto, riconciliare.
 - **Vendite**: preventivi, ordini, fatture, note di credito, documenti di trasporto, estratti conto dei clienti.
 - **Acquisti**: ordini d'acquisto, fatture dei fornitori, note di addebito, note spese.
-- **Magazzino**: quantità disponibili, in ordine e impegnate, valorizzazione, più ubicazioni, kit, produzione.
-- **Paghe**: dipendenti e buste paga.
-- **Beni e proprietari**: immobilizzazioni e ammortamento, investimenti, conti capitale dei proprietari.
-- **Imposte**: codici tassazione per imposta sulle vendite, IVA o GST, rendiconti fiscali, ritenuta d'acconto.
+- **Inventario**: quantità disponibili, in ordine e impegnate, valorizzazione, più posizioni, kit, produzione.
+- **Dipendenti e buste paga**: dipendenti e buste paga.
+- **Beni e titolari**: immobilizzazioni e ammortamento, investimenti, conti capitale dei titolari.
+- **Imposte**: codici di tassazione per imposta sulle vendite, IVA o GST, rendiconti fiscali, ritenuta d'acconto.
 - **Multivaluta**: conti bancari, clienti e fornitori in valuta estera.
 - **Rendiconti**: conto economico, stato patrimoniale, flussi di cassa, scadenziario clienti e molti altri.
 
@@ -45,7 +45,7 @@ La scelta non è vincolante. Un'azienda può essere spostata da un'edizione a qu
 
 ## Che cosa Manager non è
 
-- Non è collegato alla banca. Le operazioni si registrano a mano oppure si importano i file degli estratti conto scaricati dalla banca.
+- Non è collegato alla banca. Le transazioni si registrano a mano oppure si importano i file degli estratti conto scaricati dalla banca.
 - Non presenta le dichiarazioni fiscali. Fornisce i dati necessari.
 - Non decide i criteri contabili. Mette a disposizione gli strumenti e, dove le regole cambiano da un Paese all'altro, lascia la scelta all'utente e al suo commercialista.
 
@@ -53,4 +53,4 @@ La scelta non è vincolante. Un'azienda può essere spostata da un'edizione a qu
 
 - [Installare Manager e creare un'azienda](/start/install/)
 - Chi non ha mai tenuto una contabilità può leggere prima [La contabilità in dieci minuti](/concepts/the-big-picture/).
-- Chi è già del mestiere può passare a [Manager per i commercialisti](/accountants/manager-for-accountants/).
+- Chi è già del mestiere può passare a [Manager per commercialisti e contabili](/accountants/manager-for-accountants/).

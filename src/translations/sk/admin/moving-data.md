@@ -2,6 +2,7 @@
 title: "Presun firmy a miesto, kde sú uložené vaše údaje"
 navTitle: "Presun firmy"
 description: "Kde Manager ukladá vaše údaje, ako presunúť firmu na iný počítač alebo do inej verzie programu a ako ju zdieľať s účtovníkom."
+sourceHash: "5a6219c20207"
 ---
 ## Kde sú vaše údaje
 

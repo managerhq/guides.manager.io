@@ -1,6 +1,7 @@
 ---
 title: "Taxe sur les transactions"
 description: "Placer un code de taxation sur une ligne, montants taxes comprises et hors taxes, et en quoi la case à cocher diffère d'un document à l'autre."
+sourceHash: "faf4d62d41a2"
 ---
 Dès que vous avez au moins un [code de taxation](/tax/tax-codes/), une colonne `Tax Code` apparaît sur les lignes de vos transactions. Choisissez un code sur une ligne et Manager calcule la taxe de cette ligne.
 
@@ -10,11 +11,11 @@ Un prix peut être indiqué **avant** taxe (« 100 plus la taxe ») ou taxe **
 
 <div data-widget="tax"></div>
 
-Le calcul, pour un montant de 110 à 10% :
+Le calcul, pour un montant de 110 à 10 % :
 
 | Vous tapez | Signification | Taxe | Net | Total |
 |---|---|--:|--:|--:|
-| 110, hors taxes | 110 avant taxe | 110 × 10% = 11.00 | 110.00 | 121.00 |
+| 110, hors taxes | 110 avant taxe | 110 × 10 % = 11.00 | 110.00 | 121.00 |
 | 110, taxes comprises | 110 taxe comprise | 110 ÷ 110 × 10 = 10.00 | 100.00 | 110.00 |
 
 La taxe est calculée et arrondie sur chaque ligne.
@@ -27,11 +28,11 @@ C'est un piège courant.
 |---|---|---|
 | Devis, commandes clients et factures de vente ; notes de crédit | **Hors taxes** | `Amounts are tax inclusive` |
 | Offres d'achat, bons de commande et factures d'achat ; notes de débit | **Hors taxes** | `Amounts are tax inclusive` |
-| Demandes de remboursement | **Hors taxes** | `Amounts are tax inclusive` |
-| Recettes et paiements | **Taxes comprises** | `Amounts are tax exclusive` |
+| Notes de frais | **Hors taxes** | `Amounts are tax inclusive` |
+| Reçus et paiements | **Taxes comprises** | `Amounts are tax exclusive` |
 | Entrées du journal | **Taxes comprises**, toujours | – |
 
-La logique : une facture est généralement établie à partir de prix avant taxe. Une recette ou un paiement part du montant qui a réellement transité par la banque, lequel comprend la taxe.
+La logique : une facture est généralement établie à partir de prix avant taxe. Un reçu ou un paiement part du montant qui a réellement transité par la banque, lequel comprend la taxe.
 
 Si vous travaillez toujours de la même façon, réglez la case à cocher dans `Form Defaults` pour cet onglet.
 
@@ -43,7 +44,7 @@ Un prix de vente ou un prix d'achat enregistré sur un item d'inventaire ou hors
 
 Le montant net va au compte indiqué sur la ligne. La taxe va au compte du code de taxation, normalement `Tax payable`.
 
-Une vente de 100 plus 10% de taxe :
+Une vente de 100 plus 10 % de taxe :
 
 | Compte | Débit | Crédit |
 |---|--:|--:|
@@ -51,7 +52,7 @@ Une vente de 100 plus 10% de taxe :
 | Ventes | | 100.00 |
 | Taxe à payer | | 10.00 |
 
-Un achat de 100 plus 10% de taxe :
+Un achat de 100 plus 10 % de taxe :
 
 | Compte | Débit | Crédit |
 |---|--:|--:|
@@ -63,7 +64,7 @@ Après les deux, `Tax payable` est à zéro : vous avez perçu 10 et payé 10.
 
 ## Lignes sur lesquelles il ne faut pas utiliser de code de taxation
 
-- **Le règlement d'une facture.** Une ligne de recette ou de paiement affectée à `Accounts receivable` ou à `Accounts payable` n'a pas de code de taxation. La taxe a été traitée sur la facture.
+- **Le règlement d'une facture.** Une ligne de reçu ou de paiement affectée à `Accounts receivable` ou à `Accounts payable` n'a pas de code de taxation. La taxe a été traitée sur la facture.
 - **L'argent qui n'est ni une vente ni un achat :** transferts, emprunts, argent du propriétaire, salaires.
 - **Le paiement à l'administration fiscale.** C'est un paiement affecté à `Tax payable`, sans code de taxation.
 - **Les achats dont vous ne pouvez pas récupérer la taxe.** Saisissez le montant total sans code de taxation, pour que la taxe fasse partie du coût.
@@ -72,7 +73,7 @@ Après les deux, `Tax payable` est à zéro : vous avez perçu 10 et payé 10.
 
 Quand une partie d'un achat sert à l'usage privé du propriétaire, la taxe sur cette partie ne peut généralement pas être récupérée. Répartissez l'achat sur deux lignes : la part professionnelle avec le code de taxation, et la part privée, taxe comprise, sans code de taxation et imputée au propriétaire.
 
-::: example Carburant pour 110, taxe de 10% comprise, dont la moitié à usage privé
+::: example Carburant pour 110, taxe de 10 % comprise, dont la moitié à usage privé
 Saisi sur un paiement, où les montants comprennent la taxe :
 
 | Ligne | Compte | Montant | Code de taxation |
@@ -90,7 +91,7 @@ Saisi sur un paiement, où les montants comprennent la taxe :
 Seuls 5 des 10 de taxe sont récupérés, et les rapports de taxes montrent un achat de 50.
 :::
 
-La même répartition fonctionne sur une facture d'achat ou une demande de remboursement. Demandez à votre comptable quelle part est admise.
+La même répartition fonctionne sur une facture d'achat ou une note de frais. Demandez à votre comptable quelle part est admise.
 
 ## Taxe sur les entrées du journal
 

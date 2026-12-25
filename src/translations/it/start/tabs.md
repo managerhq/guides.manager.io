@@ -43,7 +43,7 @@ Meno schede significa anche un programma più semplice in ogni altra parte. I co
 | `Customers`, `Sales Invoices` | Tutti pagano subito. Basta registrare un incasso e digitare il nome dell'acquirente |
 | `Suppliers`, `Purchase Invoices` | Si paga tutto al momento dell'acquisto, anche quando il venditore consegna una fattura. Basta registrare un pagamento |
 | `Sales Quotes`, `Sales Orders`, `Purchase Quotes`, `Purchase Orders` | Questi documenti non servono. Nessuno di essi modifica i conti |
-| `Inter Account Transfers` | Si ha un solo conto bancario o di cassa |
+| `Inter Account Transfers` | Si ha un solo conto bancario o in contanti |
 | `Inventory Transfers` | Tutta la merce è in un unico luogo |
 | `Production Orders` | Tutto ciò che si vende viene acquistato già pronto |
 | `Employees`, `Payslips` | Le paghe sono elaborate da qualcun altro e si registrano solo i totali |
@@ -61,8 +61,8 @@ Meno schede significa anche un programma più semplice in ogni altra parte. I co
 | `Bank Reconciliations` | Confronto tra le proprie registrazioni e gli estratti conto bancari | `Bank and Cash Accounts` |
 | `Expense Claims` | Costi aziendali che qualcuno ha pagato di tasca propria | |
 | `Customers` | Persone e aziende a cui si vende a credito | |
-| `Sales Quotes` | Offerte inviate ai clienti | `Customers` |
-| `Sales Orders` | Ordini effettuati dai clienti | `Customers` |
+| `Sales Quotes` | Preventivi inviati ai clienti | `Customers` |
+| `Sales Orders` | Ordini di vendita ricevuti dai clienti | `Customers` |
 | `Sales Invoices` | Fatture inviate ai clienti | `Customers` |
 | `Credit Notes` | Riduzioni di quanto deve un cliente | `Sales Invoices` |
 | `Late Payment Fees` | Addebiti sulle fatture scadute | `Sales Invoices` |
@@ -76,7 +76,7 @@ Meno schede significa anche un programma più semplice in ogni altra parte. I co
 | `Debit Notes` | Riduzioni di quanto si deve a un fornitore | `Purchase Invoices` |
 | `Goods Receipts` | Merci arrivate dai fornitori | `Suppliers` |
 | `Inventory Items` | Merci acquistate, prodotte e vendute | |
-| `Inventory Transfers` | Merce spostata tra ubicazioni | `Inventory Items` |
+| `Inventory Transfers` | Merce spostata tra posizioni | `Inventory Items` |
 | `Inventory Write-offs` | Merce persa, danneggiata o consumata | `Inventory Items` |
 | `Production Orders` | Trasformazione dei materiali in prodotti finiti | `Inventory Items` |
 | `Projects` | Ricavi e costi delle singole commesse | |
@@ -87,7 +87,7 @@ Meno schede significa anche un programma più semplice in ogni altra parte. I co
 | `Depreciation Entries` | Il logorio annuale delle immobilizzazioni materiali | `Fixed Assets` |
 | `Intangible Assets` | Software, licenze, brevetti | |
 | `Amortization Entries` | Il consumo annuale delle immobilizzazioni immateriali | `Intangible Assets` |
-| `Capital Accounts` | La quota di ogni proprietario nell'azienda | |
+| `Capital Accounts` | La quota di ogni titolare nell'azienda | |
 | `Special Accounts` | Prestiti, depositi e altri conti di cui ne servono molti | |
 | `Journal Entries` | Registrazioni manuali in dare e in avere | Sempre attiva |
 | `Folders` | Raggruppamento di registrazioni collegate | |

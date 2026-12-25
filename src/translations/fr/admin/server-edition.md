@@ -1,6 +1,7 @@
 ---
 title: "Édition serveur"
 description: "Faites tourner Manager sur votre propre ordinateur pour que toute votre équipe puisse l'utiliser depuis un navigateur. Installation, options et entretien."
+sourceHash: "6dc7d03bb100"
 ---
 L'édition serveur, c'est Manager sous la forme d'un site web privé, sur un ordinateur que vous contrôlez. Chaque membre de votre équipe l'ouvre dans un navigateur web et travaille dans les mêmes entreprises, en même temps.
 

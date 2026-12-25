@@ -2,6 +2,7 @@
 title: "Ostré nastavenie"
 navTitle: "Kontrolný zoznam nastavenia"
 description: "Kontrolný zoznam na nastavenie skutočnej firmy v Manageri, v poradí, pri ktorom budete najmenej prerábať."
+sourceHash: "f716d3b98d47"
 ---
 Prejdite tento zoznam raz. Väčšina krokov trvá minútu. Pri každom je odkaz na návod, ktorý ho vysvetľuje.
 
@@ -24,7 +25,7 @@ Prejdite tento zoznam raz. Väčšina krokov trvá minútu. Pri každom je odkaz
 | Pridajte bankové a hotovostné účty | `Bank and Cash Accounts` | [Bankové a hotovostné účty](/banking/bank-accounts/) |
 | Pridajte vlastníkov | `Capital Accounts` | [Kapitálové účty](/assets/capital-accounts/) |
 | Pridajte zákazníkov a dodávateľov | `Customers`, `Suppliers` | [Zákazníci](/sales/customers/), [Dodávatelia](/purchases/suppliers/) |
-| Pridajte skladové položky, ak máte zásoby | `Inventory Items` | [Základy skladu](/inventory/basics/) |
+| Pridajte skladové položky, ak máte zásoby | `Inventory Items` | [Základy skladových položiek](/inventory/basics/) |
 | Pridajte zamestnancov a položky na výplatných páskach, ak máte zamestnancov | `Employees`, `Settings` → `Payslip Items` | [Zamestnanci](/payroll/employees/) |
 | Pridajte dlhodobý majetok | `Fixed Assets` | [Dlhodobý majetok](/assets/fixed-assets/) |
 
@@ -57,8 +58,8 @@ Zvoľte si dátum začiatku, zvyčajne prvý deň účtovného roka alebo mesiac
 
 | Krok | Návod |
 |---|---|
-| Vytvorte zálohu a rozhodnite sa, ako často ju budete robiť | [Zálohovanie a obnovenie](/admin/backup/) |
-| V serverovej alebo cloudovej verzii pridajte používateľov a nastavte, čo ktorý smie robiť | [Používatelia a oprávnenia](/admin/users-and-permissions/) |
+| Vytvorte zálohu a rozhodnite sa, ako často ju budete robiť | [Zálohovanie a obnova](/admin/backup/) |
+| V serverovej alebo cloudovej verzii pridajte používateľov a nastavte, čo ktorý smie robiť | [Používatelia a povolenia](/admin/users-and-permissions/) |
 
 ## Skontrolujte to
 

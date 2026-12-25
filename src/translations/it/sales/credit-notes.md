@@ -42,7 +42,7 @@ Una nota di credito di 200 più il 10% di imposta:
 | Conto | Dare | Avere |
 |---|--:|--:|
 | Vendite | 200.00 | |
-| Imposte dovute | 20.00 | |
+| Imposte Dovute | 20.00 | |
 | Crediti vs. Clienti (il cliente) | | 220.00 |
 
 - Se la fattura non è pagata, l'importo ancora dovuto scende di 220.

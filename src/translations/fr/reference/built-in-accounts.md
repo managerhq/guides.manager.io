@@ -1,6 +1,7 @@
 ---
 title: "Comptes intégrés"
 description: "Référence : tous les comptes que Manager crée de lui-même, leur emplacement, ce qui les fait apparaître et à quoi ils servent."
+sourceHash: "1efad2ad0ded"
 ---
 Manager ajoute des comptes à votre [liste des comptes](/accountants/chart-of-accounts/) à mesure que vous commencez à utiliser des fonctionnalités. Vous pouvez les renommer, leur donner un code et les déplacer dans un autre groupe. Vous ne pouvez pas les supprimer tant que la fonctionnalité qui en a besoin est utilisée. Ils disparaissent dès qu'elle ne l'est plus.
 
@@ -62,9 +63,9 @@ Manager ajoute des comptes à votre [liste des comptes](/accountants/chart-of-ac
 | Radiations de stock | Vous enregistrez une radiation de stock | Le coût du stock radié |
 | `Billable expenses - cost` | Vous activez les dépenses facturables | Le coût des dépenses refacturées |
 | `Fixed assets - depreciation` | Vous ajoutez une immobilisation corporelle | L'amortissement de la période |
-| `Fixed assets - loss on disposal` | Vous cédez une immobilisation corporelle | La valeur comptable des immobilisations cédées, moins le produit de la cession |
+| `Fixed assets - loss on disposal` | Vous sortez une immobilisation corporelle | La valeur comptable des immobilisations sorties, moins le produit de la vente |
 | `Intangible assets - amortization` | Vous ajoutez un actif incorporel | L'amortissement de la période |
-| `Intangible assets - loss on disposal` | Vous cédez un actif incorporel | La valeur comptable des actifs incorporels cédés, moins le produit de la cession |
+| `Intangible assets - loss on disposal` | Vous sortez un actif incorporel | La valeur comptable des actifs incorporels sortis, moins le produit de la vente |
 | `Foreign exchange gains (losses)` | Vous ajoutez une devise étrangère | Les gains et pertes de change, réalisés et latents |
 | `Rounding expense` | Vous utilisez `Rounding` sur une facture de vente | Les écarts d'arrondi |
 

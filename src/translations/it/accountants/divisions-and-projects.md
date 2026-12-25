@@ -29,7 +29,7 @@ Quando esiste una divisione, compare un campo `Division` in due tipi di posizion
 
 **Sui record**, per ciò che appartiene per intero a una sola divisione. La divisione si imposta una volta sul record e tutte le sue transazioni la seguono:
 
-- conti bancari e di cassa
+- conti bancari e in contanti
 - clienti e fornitori
 - dipendenti
 - immobilizzazioni materiali e immateriali
@@ -42,7 +42,7 @@ Un record senza divisione appartiene all'azienda nel suo complesso. Il suo saldo
 Per ripartire un costo tra più divisioni, inserirlo su più righe, una per divisione, ciascuna con la propria parte dell'importo.
 
 ::: tip Aggiungere le divisioni a un'azienda esistente
-Non occorre ricominciare da capo. Creare le divisioni, poi modificare ogni conto bancario, cliente, fornitore, cespite e altro record e sceglierne la divisione. Le transazioni precedenti seguono.
+Non occorre ricominciare da capo. Creare le divisioni, poi modificare ogni conto bancario, cliente, fornitore, immobilizzazione e altro record e sceglierne la divisione. Le transazioni precedenti seguono.
 :::
 
 ### Quando le divisioni hanno rapporti tra loro
@@ -65,7 +65,7 @@ Attivare la scheda `Projects` con `Customize`. Fare clic su `New Project` e comp
 
 ### Contrassegnare le transazioni
 
-Un campo `Project` compare sulle righe di incassi, pagamenti, fatture di vendita e di acquisto, note di credito e di addebito, scritture contabili, note spese, buste paga, svalutazioni dell'inventario e ordini di acquisto. Viene proposto quando la riga è un ricavo o un costo. Le righe che spostano soltanto denaro tra conti dello stato patrimoniale, come il pagamento di una fattura, non vengono contrassegnate. Il ricavo o il costo è già stato contrassegnato sulla fattura, e contrassegnare anche il pagamento lo conteggerebbe due volte.
+Un campo `Project` compare sulle righe di incassi, pagamenti, fatture di vendita e d'acquisto, note di credito e di addebito, scritture contabili, note spese, buste paga, svalutazioni dell'inventario e ordini d'acquisto. Viene proposto quando la riga è un ricavo o un costo. Le righe che spostano soltanto denaro tra conti dello stato patrimoniale, come il pagamento di una fattura, non vengono contrassegnate. Il ricavo o il costo è già stato contrassegnato sulla fattura, e contrassegnare anche il pagamento lo conteggerebbe due volte.
 
 Non aggiungere conti al piano dei conti per un progetto. I progetti finiscono, mentre i conti restano nei prospetti per sempre.
 
@@ -76,7 +76,7 @@ Non aggiungere conti al piano dei conti per un progetto. I progetti finiscono, m
 | `Income` | Ricavi contrassegnati con il progetto |
 | `Expenses` | Costi contrassegnati con il progetto |
 | `Profit` | Ricavi meno costi. Fare clic per ottenere un prospetto dell'utile del progetto |
-| `Purchase Orders` | Ordini di acquisto del progetto non ancora fatturati: costi per i quali ci si è già impegnati |
+| `Purchase Orders` | Ordini d'acquisto del progetto non ancora fatturati: costi per i quali ci si è già impegnati |
 | `Revised profit` | Utile meno tali impegni |
 
 Quando un progetto è concluso, spuntare `Inactive` sul progetto. Scompare dagli elenchi e conserva il proprio storico.

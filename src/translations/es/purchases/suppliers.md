@@ -1,6 +1,7 @@
 ---
 title: "Proveedores"
 description: "Añada las empresas a las que compra a crédito y lleve el control de lo que debe a cada una."
+sourceHash: "a8b1b4b19487"
 ---
 En Manager, un proveedor es alguien que le envía facturas que usted paga más adelante. No necesita un registro de proveedor para lo que paga en el momento: registre un [pago](/banking/receipts-and-payments/) y escriba el nombre.
 

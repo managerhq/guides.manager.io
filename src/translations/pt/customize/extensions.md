@@ -12,10 +12,10 @@ Entre outras coisas, encontrará:
 
 | Tipo | Exemplos |
 |---|---|
-| Ferramentas de configuração | Um construtor de planos de contas; uma ferramenta que copia a configuração de uma empresa para outra |
+| Ferramentas de configuração | Um construtor de planos de contas; uma ferramenta que copia a configuração de um negócio para outro |
 | Aparência | Temas para documentos |
 | Pacotes de países | Códigos de imposto, declarações fiscais e auxiliares de processamento de salários para determinados países, entre eles a Austrália, o Reino Unido, a Irlanda, a Nova Zelândia, os Países Baixos, a África do Sul, os Emirados Árabes Unidos, a Arábia Saudita, o Bahrein, Omã e o Gana |
-| Comunidade | Extensões escritas por outros usuários |
+| Comunidade | Extensões escritas por outros utilizadores |
 
 Clique numa extensão para abri-la. Ela abre num painel ao lado do seu trabalho.
 
@@ -25,7 +25,7 @@ Se existir um pacote para o seu país, execute-o antes de criar códigos de impo
 
 ## O que uma extensão pode fazer
 
-Uma extensão é uma pequena página web que trabalha com os dados da sua empresa através da interface de programação do Manager. Ela atua **em seu nome**: só pode ver e alterar aquilo que o seu próprio usuário tem permissão para ver e alterar. Não pode atribuir a si mesma mais acesso.
+Uma extensão é uma pequena página web que trabalha com os dados da sua empresa através da interface de programação do Manager. Ela atua **em seu nome**: só pode ver e alterar aquilo que o seu próprio utilizador tem permissão para ver e alterar. Não pode atribuir a si mesma mais acesso.
 
 Isso também significa que uma extensão pode alterar os seus dados. Antes de executar uma que faça alterações, faça uma [cópia de segurança](/admin/backup/).
 
@@ -47,4 +47,4 @@ Quem sabe escrever uma página web sabe escrever uma extensão. Ela comunica com
 
 ## Extensões de script mais antigas
 
-As empresas que usavam o tipo anterior de extensão encontram-nas em `Settings` → `Obsolete Features`. São mantidas para que os arquivos antigos continuem a funcionar e não devem ser usadas para nada de novo.
+As empresas que usavam o tipo anterior de extensão encontram-nas em `Settings` → `Obsolete Features`. São mantidas para que os ficheiros antigos continuem a funcionar e não devem ser usadas para nada de novo.

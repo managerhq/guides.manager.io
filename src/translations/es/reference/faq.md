@@ -2,6 +2,7 @@
 title: "Preguntas y problemas frecuentes"
 navTitle: "Preguntas frecuentes"
 description: "Respuestas breves a las preguntas más habituales, cada una con un enlace a la guía completa."
+sourceHash: "2faf14128f93"
 ---
 ## Primeros pasos
 

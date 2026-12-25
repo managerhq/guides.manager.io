@@ -1,6 +1,7 @@
 ---
 title: "Listas y herramientas masivas"
 description: "Elija columnas, defina valores predeterminados para los registros nuevos, exporte a una hoja de cálculo y cree, cambie o elimine muchos registros a la vez."
+sourceHash: "38eaa623057d"
 ---
 Cuatro pequeños botones en la parte inferior derecha de cada lista hacen mucho trabajo: `Edit columns`, `Form Defaults`, `Batch Operations` y `Copy to clipboard`.
 

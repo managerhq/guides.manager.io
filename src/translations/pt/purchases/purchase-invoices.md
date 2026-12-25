@@ -1,21 +1,21 @@
 ---
-title: "Facturas de compra"
-description: "Introduza as facturas que os fornecedores lhe enviam, para que a despesa conte na data certa e saiba quanto deve."
+title: "Faturas de compra"
+description: "Introduza as faturas que os fornecedores lhe enviam, para que a despesa conte na data certa e saiba quanto deve."
 ---
-Uma factura de compra é uma conta de um fornecedor que vai pagar mais tarde. Não é criada por si: quem a cria é o fornecedor. É introduzida no Manager para que a sua contabilidade mostre a despesa e a dívida.
+Uma fatura de compra é uma conta de um fornecedor que vai pagar mais tarde. Não é criada por si: quem a cria é o fornecedor. É introduzida no Manager para que a sua contabilidade mostre a despesa e a dívida.
 
 Ative `Suppliers` e `Purchase Invoices` em `Customize`.
 
-## Introduzir uma factura de compra
+## Introduzir uma fatura de compra
 
 Abra `Purchase Invoices` e clique em `New Purchase Invoice`.
 
 | Campo | O que introduzir |
 |---|---|
-| `Issue date` | A data impressa na factura do fornecedor |
+| `Issue date` | A data impressa na fatura do fornecedor |
 | `Due date` | `Immediate`, `Net` com um número de dias, ou `By` com uma data |
-| `Reference` | O número da factura do fornecedor |
-| `Supplier` | De quem é a factura |
+| `Reference` | O número da fatura do fornecedor |
+| `Supplier` | De quem é a fatura |
 | `Purchase Quote`, `Purchase Order` | Ligações opcionais |
 | `Description` | Opcional |
 
@@ -36,26 +36,26 @@ Opções abaixo das linhas:
 | Opção | O que faz |
 |---|---|
 | `Amounts are tax inclusive` | Os preços que introduziu incluem imposto |
-| `Freight-in` | Acrescenta o transporte e custos semelhantes ao custo dos itens de inventário da factura. Consulte [Custeio do inventário](/inventory/costing/). Se o transporte for facturado por alguém que não é o fornecedor das mercadorias, consulte [Frete facturado por outra entidade](/inventory/costing/#freight-billed-by-someone-else) |
+| `Freight-in` | Acrescenta o transporte e custos semelhantes ao custo dos itens de inventário da fatura. Consulte [Custeio do inventário](/inventory/costing/). Se o transporte for faturado por alguém que não é o fornecedor das mercadorias, consulte [Frete faturado por outra entidade](/inventory/costing/#freight-billed-by-someone-else) |
 | `Withholding tax` | Se tem de reter imposto ao pagar a este fornecedor |
-| `Also acts as goods receipt` | Para itens de inventário: as mercadorias chegaram com esta factura. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/) |
-| `Closed invoice` | Oculta a factura das listas onde se escolhe uma factura |
+| `Also acts as goods receipt` | Para itens de inventário: as mercadorias chegaram com esta fatura. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/) |
+| `Closed invoice` | Oculta a fatura das listas onde se escolhe uma fatura |
 
 Clique em `Create`.
 
 ::: warning Os números do fornecedor ou os seus, não ambos
-`Reference` pode conter o número da factura do fornecedor, ou pode marcar `Automatic reference` e deixar o Manager numerar as facturas. A numeração automática parte do número mais alto já usado e soma um, por isso basta um único número de factura de fornecedor, como 884213, para que o número automático seguinte seja 884214. Escolha um método e mantenha-o.
+`Reference` pode conter o número da fatura do fornecedor, ou pode marcar `Automatic reference` e deixar o Manager numerar as faturas. A numeração automática parte do número mais alto já usado e soma um, por isso basta um único número de fatura de fornecedor, como 884213, para que o número automático seguinte seja 884214. Escolha um método e mantenha-o.
 :::
 
-Para uma factura parecida com outra que já introduziu, abra a factura anterior e clique em `Clone`. Se emitiu uma ordem de compra, abra-a e use `Copy to` → `New Purchase Invoice`. Consulte [Requisições de compra, ordens de compra e recibos de mercadorias](/purchases/purchase-orders/).
+Para uma fatura parecida com outra que já introduziu, abra a fatura anterior e clique em `Clone`. Se emitiu uma ordem de compra, abra-a e use `Copy to` → `New Purchase Invoice`. Consulte [Requisições de compra, ordens de compra e recibos de mercadorias](/purchases/purchase-orders/).
 
 ::: tip Anexe o original
-Depois de guardar, anexe uma digitalização ou uma fotografia da factura do fornecedor a partir da página de visualização. Vai conseguir sempre encontrá-la, e o seu contabilista pode vê-la sem ter de a pedir.
+Depois de guardar, anexe uma digitalização ou uma fotografia da fatura do fornecedor a partir do ecrã de visualização. Vai conseguir sempre encontrá-la, e o seu contabilista pode vê-la sem ter de a pedir.
 :::
 
 ## O que faz às suas contas
 
-Uma factura de 500 de reparações mais 10% de imposto:
+Uma fatura de 500 de reparações mais 10% de imposto:
 
 | Conta | Débito | Crédito |
 |---|--:|--:|
@@ -69,9 +69,9 @@ Se uma linha tem um item de inventário, o valor vai para `Inventory on hand` em
 
 ## O que escolher como conta
 
-| A factura refere-se a | Conta |
+| A fatura refere-se a | Conta |
 |---|---|
-| Um custo corrente: renda, eletricidade, telefone, reparações | A conta de despesa |
+| Um custo corrente: aluguer, eletricidade, telefone, reparações | A conta de despesa |
 | Mercadorias para revenda que controla como inventário | Escolha o item de inventário na linha |
 | Equipamento, veículos, mobiliário | `Fixed assets, at cost` e, em seguida, o ativo. Crie primeiro o ativo no separador `Fixed Assets` |
 | Algo que vai cobrar a um cliente | `Billable expenses` e, em seguida, o cliente. Consulte [Tempo e despesas faturáveis](/sales/billable-time/) |
@@ -79,27 +79,27 @@ Se uma linha tem um item de inventário, o valor vai para `Inventory on hand` em
 
 ## Status
 
-Os mesmos das facturas de venda, vistos do seu lado:
+Os mesmos das faturas de venda, vistos do seu lado:
 
 | Status | Significado |
 |---|---|
 | `Coming due` | Por pagar, ainda não vencida |
 | `Overdue` | Por pagar, com a data de vencimento ultrapassada |
 | `Paid in full` | Nada mais a pagar |
-| `Overpaid` | Pagou mais do que o total da factura |
+| `Overpaid` | Pagou mais do que o total da fatura |
 
 O pagamento é tratado em [Pagar a fornecedores](/purchases/paying-suppliers/).
 
-### Uma factura que mostra pagamento em excesso
+### Uma fatura que mostra pagamento em excesso
 
-`Overpaid` numa factura significa que lhe foi imputado mais do que o seu total. Clique no `Balance due` da factura para ver todas as transações que lhe foram aplicadas. A causa costuma ser uma destas:
+`Overpaid` numa fatura significa que lhe foi imputado mais do que o seu total. Clique no `Balance due` da fatura para ver todas as transações que lhe foram aplicadas. A causa costuma ser uma destas:
 
 | Causa | Correção |
 |---|---|
 | O pagamento foi introduzido com o valor errado | Edite o pagamento |
-| O pagamento foi aplicado à factura errada | Edite o pagamento e escolha a factura certa |
-| Pagou realmente a mais | Edite o pagamento e divida-o em duas linhas: uma pelo total da factura, com a factura escolhida, e outra pelo excedente, com `Invoice` deixado em `Automatic`. O excedente vai para as outras facturas por pagar do fornecedor, começando pela data de vencimento mais antiga, ou fica à espera como crédito para a próxima |
-| Chegou uma nota de débito depois de a factura estar paga | Obtenha a devolução do dinheiro e registe o recibo associado à factura, ou edite a nota de débito e limpe o campo `Purchase Invoice`, para que o crédito fique guardado para a próxima factura |
+| O pagamento foi aplicado à fatura errada | Edite o pagamento e escolha a fatura certa |
+| Pagou realmente a mais | Edite o pagamento e divida-o em duas linhas: uma pelo total da fatura, com a fatura escolhida, e outra pelo excedente, com `Invoice` deixado em `Automatic`. O excedente vai para as outras faturas por pagar do fornecedor, começando pela data de vencimento mais antiga, ou fica à espera como crédito para a próxima |
+| Chegou uma nota de débito depois de a fatura estar paga | Obtenha a devolução do dinheiro e registe o recibo associado à fatura, ou edite a nota de débito e limpe o campo `Purchase Invoice`, para que o crédito fique guardado para a próxima fatura |
 
 Diga ao fornecedor o que prefere: a devolução do dinheiro, ou o crédito mantido na sua conta.
 
@@ -114,19 +114,19 @@ Duas linhas de 11.55 e 24.59 com um desconto de 3%.
 - Sobre o total: 36.14 × 0.97 = 35.0558, arredondado para **35.06**
 :::
 
-A sua factura tem de coincidir com a do fornecedor, caso contrário o extrato dele e o seu saldo em `Accounts payable` nunca vão bater certo. Não use um desconto em percentagem neste caso. Em vez disso:
+A sua fatura tem de coincidir com a do fornecedor, caso contrário o extrato dele e o seu saldo em `Accounts payable` nunca vão bater certo. Não use um desconto em percentagem neste caso. Em vez disso:
 
 - introduza os preços já com desconto em `Unit price` e acrescente o cêntimo em falta a um deles, ou
 - mude a coluna `Discount` para `Exact amount` e introduza descontos cuja soma dê o valor do fornecedor.
 
 Não importa qual das linhas fica com o cêntimo.
 
-Se a diferença vem do imposto, marque `Amounts are tax inclusive` e introduza os preços com imposto incluído que constam da factura do fornecedor.
+Se a diferença vem do imposto, marque `Amounts are tax inclusive` e introduza os preços com imposto incluído que constam da fatura do fornecedor.
 
-## Facturas que se repetem
+## Faturas que se repetem
 
-Rendas, assinaturas e locações podem ser configuradas como facturas de compra recorrentes em `Settings` → `Recurring Transactions`. Consulte [Transações recorrentes](/customize/recurring-transactions/).
+Alugueres, assinaturas e locações podem ser configuradas como faturas de compra recorrentes em `Settings` → `Recurring Transactions`. Consulte [Transações recorrentes](/customize/recurring-transactions/).
 
-## Introduzir muitas facturas rapidamente
+## Introduzir muitas faturas rapidamente
 
-`Batch Create`, no separador `Purchase Invoices`, permite colar linhas de uma folha de cálculo. Consulte [Listas e ferramentas em massa](/customize/lists-and-bulk-tools/).
+`Batch Create`, no separador `Purchase Invoices`, permite colar linhas de uma folha de cálculo. Consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/).

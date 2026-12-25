@@ -1,6 +1,7 @@
 ---
 title: "Reglas bancarias"
 description: "Enseñe a Manager a categorizar por usted las transacciones bancarias importadas, a partir de palabras de sus descripciones."
+sourceHash: "aab639849be3"
 ---
 Una regla bancaria dice: «cuando una transacción importada tenga este aspecto, categorízala de esta manera». Tras unos meses creando reglas, la mayor parte de cada importación se categoriza sola.
 

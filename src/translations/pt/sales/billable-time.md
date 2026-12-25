@@ -26,7 +26,7 @@ Abra `Billable Time` e clique em `New Billable Time`.
 
 O tempo faturável é uma lista do trabalho a cobrar. Não é um relógio de ponto: não tem hora de início nem de fim e não alimenta os recibos de vencimento.
 
-Para indicar quem fez o trabalho ou de que tipo de trabalho se tratou, adicione [campos personalizados](/customize/custom-fields/) ao tempo faturável, por exemplo o nome de um colaborador ou uma lista de tipos de serviço. Podem aparecer como colunas no separador, onde é possível pesquisar e ordenar por eles.
+Para indicar quem fez o trabalho ou de que tipo de trabalho se tratou, adicione [campos personalizados](/customize/custom-fields/) ao tempo faturável, por exemplo o nome de um trabalhador ou uma lista de tipos de serviço. Podem aparecer como colunas no separador, onde é possível pesquisar e ordenar por eles.
 
 ### Faturar
 
@@ -45,7 +45,7 @@ A fatura é uma fatura normal. Use `Edit` para acrescentar outras linhas, altera
 | Antes de faturar, e nunca será faturado | Edite o lançamento e defina `Status` como `Written-off` |
 | Antes de faturar, e só uma parte será faturada | Edite o lançamento e reduza o tempo ou a taxa |
 | Ao faturar | Edite a nova fatura e baixe o preço ou indique um valor em `Discount` na linha |
-| Depois de faturar | Uma [nota de crédito](/sales/credit-notes/) com uma linha para `Billable time - invoiced`, com a fatura escolhida. Se o cliente simplesmente não puder pagar, dê antes a dívida como perdida: veja [Movimentos do diário](/accountants/journal-entries/) |
+| Depois de faturar | Uma [nota de crédito](/sales/credit-notes/) com uma linha para `Billable time - invoiced`, com a fatura escolhida. Se o cliente simplesmente não puder pagar, dê antes a dívida como perdida: consulte [Movimentos do diário](/accountants/journal-entries/) |
 
 ### Estados
 
@@ -72,7 +72,7 @@ Quando é faturado, esse lançamento é estornado na data da fatura e a linha da
 | Conta | Débito | Crédito |
 |---|--:|--:|
 | Contas a receber | 300.00 | |
-| Tempo faturável - facturado (receita) | | 300.00 |
+| Tempo faturável - faturado (receita) | | 300.00 |
 | Tempo faturável - movimento (receita) | 300.00 | |
 | Tempo faturável (ativo) | | 300.00 |
 
@@ -102,8 +102,8 @@ Neste momento o custo não é uma despesa sua. Fica no balanço como um valor a 
 Pode fazer o mesmo numa linha de um movimento do diário. Uma [nota de débito](/purchases/debit-notes/) do fornecedor relativa a um custo que tinha tornado faturável vai também para `Billable expenses` e para o mesmo cliente. Aparece como um valor negativo a repercutir.
 
 ::: note Imposto sobre o custo
-- **Imposto que pode recuperar** (IVA ou GST sobre as suas compras): use o código do imposto na linha da compra, como de costume. O imposto vai para a sua conta de imposto e só o custo líquido se torna faturável.
-- **Imposto que não pode recuperar**: não use código do imposto e indique o preço total. O imposto faz parte do custo que repercute.
+- **Imposto que pode recuperar** (IVA ou GST sobre as suas compras): use o código de imposto na linha da compra, como de costume. O imposto vai para a sua conta de imposto e só o custo líquido se torna faturável.
+- **Imposto que não pode recuperar**: não use código de imposto e indique o preço total. O imposto faz parte do custo que repercute.
 :::
 
 ### Faturar
@@ -111,7 +111,7 @@ Pode fazer o mesmo numa linha de um movimento do diário. Uma [nota de débito](
 A despesa aparece na mesma coluna `Uninvoiced` do separador `Customers`, junto com o tempo faturável. Clique no valor, marque as despesas e clique em `New Sales Invoice`.
 
 ::: accountant
-Na faturação, a linha da fatura credita `Billable expenses - invoiced` (receita) e o custo original sai do ativo `Billable expenses` para `Billable expenses - cost` (despesa). O relatório de despesas e proveitos mostra então o valor cobrado ao cliente e o respetivo custo em linhas separadas.
+Na faturação, a linha da fatura credita `Billable expenses - invoiced` (receita) e o custo original sai do ativo `Billable expenses` para `Billable expenses - cost` (despesa). A demonstração de resultados mostra então o valor cobrado ao cliente e o respetivo custo em linhas separadas.
 :::
 
 Se a lista incluir um valor negativo vindo de uma nota de débito, marque-o juntamente com o custo a que diz respeito. Caso contrário, cobra ao cliente o custo total e fica com o crédito do fornecedor.

@@ -22,12 +22,12 @@ Vá a `Settings` → `Inventory Kits` e clique em `New Inventory Kit`.
 | `Item code`, `Item name` | Como o kit aparece nos documentos |
 | `Unit Name` | Opcional |
 | `Bill of materials` | Os itens de inventário que compõem um kit e a quantidade de cada um |
-| Campos de `Autofill` | Descrição, preço de venda e código do imposto predefinidos |
+| Campos de `Autofill` | Descrição, preço de venda e código de imposto predefinidos |
 | `Custom income account` | Se as vendas do kit deverem ir para uma conta diferente de `Inventory - sales` |
 
 ### Vender um kit
 
-Escolha o kit em `Item` numa factura de venda, numa encomenda ou num orçamento. O cliente vê uma linha com um preço.
+Escolha o kit em `Item` numa fatura de venda, numa encomenda ou num orçamento. O cliente vê uma linha com um preço.
 
 Nos bastidores, a quantidade de cada componente diminui na sua quantidade por kit multiplicada pelo número de kits vendidos, e o custo de cada componente vai para o custo de vendas.
 
@@ -86,7 +86,7 @@ Cada frasco de compota custa 2.20.
 
 ### Acrescentar mão de obra e gastos gerais
 
-`Add non-inventory cost into production` retira um valor de outra conta e coloca-o no custo dos produtos acabados. No exemplo, 60 são creditados na conta que escolher, normalmente a sua conta de despesa com salários, e passam a fazer parte de `Inventory on hand`. Esse custo salarial chega depois ao relatório de despesas e proveitos como custo de vendas quando a compota é vendida, e não como salários quando foi pago.
+`Add non-inventory cost into production` retira um valor de outra conta e coloca-o no custo dos produtos acabados. No exemplo, 60 são creditados na conta que escolher, normalmente a sua conta de despesa com salários, e passam a fazer parte de `Inventory on hand`. Esse custo salarial chega depois à demonstração de resultados como custo de vendas quando a compota é vendida, e não como salários quando foi pago.
 
 ### Execute a Correção de Custo de Inventário a seguir
 

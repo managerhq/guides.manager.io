@@ -2,6 +2,7 @@
 title: "Predajné ponuky a predajné objednávky"
 navTitle: "Ponuky a objednávky"
 description: "Pošlite ponuku, zmeňte ju na objednávku a potom na faktúru. Na čo jednotlivé doklady slúžia a čo znamenajú ich stavy."
+sourceHash: "a3e31f9e1ec4"
 ---
 Ponuky a objednávky prichádzajú pred faktúrou. Ani jedna z nich nemá vplyv na vaše účty: zaznamenávajú zámery, nie predaj.
 
@@ -34,14 +35,14 @@ Formulár je podobný faktúre, s týmito rozdielmi:
 | Pole | Význam |
 |---|---|
 | `Valid for` … `Days` | Ako dlho ponuka platí. Potom sa ponuka zobrazuje ako vypršaná |
-| `Cancelled` | Začiarknite pri ponuke, ktorú zákazník odmietol alebo ktorú ste stiahli |
+| `Cancelled` | Zaškrtnite pri ponuke, ktorú zákazník odmietol alebo ktorú ste stiahli |
 | `Hide total amount` | Pre ponuky, ktoré uvádzajú jednotkové ceny bez celkového súčtu |
 
 Využitie nad rámec obyčajnej cenovej ponuky:
 
 - **Ponuka pre niekoho, kto ešte nie je zákazníkom.** Pole `Customer` nechajte prázdne a meno a adresu napíšte do poľa `Billing address`. Vytlačia sa na obvyklom mieste. Ak z ponuky vznikne obchod, zákazníka vytvorte vtedy. Kým to neurobíte, meno sa pri kopírovaní ponuky do objednávky alebo faktúry neprenáša.
-- **Výber z možností.** Každú možnosť uveďte vo vlastnom riadku a začiarknite `Hide total amount`, aby ponuka nesčítala alternatívy, z ktorých si zákazník vyberie len jednu.
-- **Proforma faktúra, návrh alebo cenník.** Začiarknite `Custom title` a napíšte názov, ktorý má doklad niesť.
+- **Výber z možností.** Každú možnosť uveďte vo vlastnom riadku a zaškrtnite `Hide total amount`, aby ponuka nesčítala alternatívy, z ktorých si zákazník vyberie len jednu.
+- **Proforma faktúra, návrh alebo cenník.** Zaškrtnite `Custom title` a napíšte názov, ktorý má doklad niesť.
 - **Aktualizované ceny pre opakovanú objednávku.** Otvorte skoršiu faktúru a zvoľte `Copy to` → `New Sales Quote`.
 
 ### Stav ponuky
@@ -53,11 +54,11 @@ Stav určuje Manager. Vy ho nenastavujete.
 | `Active` | Ponuka je otvorená a v lehote platnosti |
 | `Accepted` | Bola z nej vytvorená predajná objednávka alebo predajná faktúra |
 | `Expired` | Lehota platnosti uplynula bez objednávky alebo faktúry |
-| `Cancelled` | Začiarkli ste `Cancelled` |
+| `Cancelled` | Zaškrtli ste `Cancelled` |
 
 Ponuka prejde do stavu `Accepted` len vďaka prepojeniu na objednávku alebo faktúru. Prepojenie vytvorí `Copy to`. Ak objednávku alebo faktúru píšete sami, vyberte ponuku v jej poli `Sales Quote`.
 
-Ponuky v stave `Active` a `Expired` sú tie, ktoré čakajú na rozhodnutie. Udržiavajte zoznam pravdivý: keď zákazník povie nie, začiarknite `Cancelled` a ponuku nemažte, aby vám zostal záznam o tom, čo ste ponúkli.
+Ponuky v stave `Active` a `Expired` sú tie, ktoré čakajú na rozhodnutie. Udržiavajte zoznam pravdivý: keď zákazník povie nie, zaškrtnite `Cancelled` a ponuku nemažte, aby vám zostal záznam o tom, čo ste ponúkli.
 
 ## Predajné objednávky
 
@@ -76,7 +77,7 @@ Predajná objednávka zaznamenáva, že sa zákazník zaviazal. Najužitočnejš
 
 Objednávka je vybavená, keď má stavy `Invoiced` a `Delivered`. Stavy objednávky nehovoria nič o platbe: tá sa sleduje na faktúre.
 
-Pri objednávke, ktorá sa neuskutoční, začiarknite `Cancelled`.
+Pri objednávke, ktorá sa neuskutoční, zaškrtnite `Cancelled`.
 
 ### Objednávky a zásoby
 
@@ -95,5 +96,5 @@ Skopírujte objednávku do dodacieho listu na to, čo expedujete teraz. Neskôr 
 ## Tipy
 
 - Dajte ponukám, objednávkam a faktúram vlastné číselné rady. Na každej karte zapnite `Automatic reference` v časti `Form Defaults`.
-- Ponuka, ktorú chcete prepracovať: použite `Clone`, zmeňte kópiu a na pôvodnej začiarknite `Cancelled`.
+- Ponuka, ktorú chcete prepracovať: použite `Clone`, zmeňte kópiu a na pôvodnej zaškrtnite `Cancelled`.
 - Ponuky a objednávky sa môžu opakovať. Pozrite [Opakujúce sa transakcie](/customize/recurring-transactions/).

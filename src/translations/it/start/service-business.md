@@ -30,15 +30,15 @@ Aggiungere le seguenti solo se servono.
 | `Billable Time` | Si fattura a ore. Vedere [Tempo fatturabile e spese fatturabili](/sales/billable-time/) |
 | `Settings` → `Billable Expenses` | Si pagano materiali o altri costi per conto di un cliente e poi glieli si riaddebita |
 | `Expense Claims` | Si pagano spesso costi aziendali con denaro personale. Vedere [Note spese](/purchases/expense-claims/) |
-| `Inter Account Transfers` | Si ha più di un conto bancario o di cassa e si sposta denaro dall'uno all'altro |
-| `Fixed Assets` | Si possiedono attrezzature, utensili o un veicolo da ammortizzare. Vedere [Immobilizzazioni](/assets/fixed-assets/) |
+| `Inter Account Transfers` | Si ha più di un conto bancario o in contanti e si sposta denaro dall'uno all'altro |
+| `Fixed Assets` | Si possiedono attrezzature, utensili o un veicolo da ammortizzare. Vedere [Immobilizzazioni e ammortamento](/assets/fixed-assets/) |
 | `Suppliers`, `Purchase Invoices` | Si acquista a credito e le fatture dei fornitori si pagano in un secondo momento |
 
 In caso di dubbio su una scheda, lasciarla disattivata. La si potrà aggiungere il giorno in cui servirà.
 
 ## 3. Aggiungere il conto bancario
 
-Aggiungere ogni conto usato dall'azienda: vedere [Conti bancari e di cassa](/banking/bank-accounts/). Una carta di credito aziendale e una piccola cassa si aggiungono allo stesso modo.
+Aggiungere ogni conto usato dall'azienda: vedere [Conti bancari e in contanti](/banking/bank-accounts/). Una carta di credito aziendale e una piccola cassa si aggiungono allo stesso modo.
 
 ## 4. Creare i conti
 
@@ -55,13 +55,13 @@ Guardare le categorie di costo della dichiarazione dei redditi che si presenta c
 
 I conti di cui le schede hanno bisogno vengono aggiunti da Manager al primo utilizzo della scheda: `Accounts receivable` con la prima fattura, `Billable time` con la prima registrazione di tempo. Si possono rinominare, ma non eliminare finché sono in uso. Per un titolare unico, `Retained earnings` indica semplicemente l'utile lasciato nell'azienda. Lo si può rinominare, per esempio in «Patrimonio del titolare». Vedere [Piano dei conti](/accountants/chart-of-accounts/).
 
-## 5. Aggiungere sé stessi come proprietario
+## 5. Aggiungere sé stessi come titolare
 
 Aprire `Capital Accounts` e aggiungere un conto capitale a proprio nome. Il denaro versato è un incasso su quel conto. Il denaro prelevato per sé è un pagamento su quel conto. Nessuno dei due è un ricavo o un costo. Vedere [Conti capitale](/assets/capital-accounts/).
 
 ## 6. Le imposte, se si applicano
 
-Se sui propri servizi si deve applicare un'imposta sulle vendite, l'IVA o la GST, creare i codici tassazione in `Settings` → `Tax Codes` prima della prima fattura: vedere [Codici tassazione](/tax/tax-codes/). Controllare prima `Extensions` nella barra superiore, nel caso esista una configurazione per il proprio Paese. Se i servizi non sono soggetti a imposta, saltare questo passaggio: i campi delle imposte non compariranno.
+Se sui propri servizi si deve applicare un'imposta sulle vendite, l'IVA o la GST, creare i codici di tassazione in `Settings` → `Tax Codes` prima della prima fattura: vedere [Codici di tassazione](/tax/tax-codes/). Controllare prima `Extensions` nella barra superiore, nel caso esista una configurazione per il proprio Paese. Se i servizi non sono soggetti a imposta, saltare questo passaggio: i campi delle imposte non compariranno.
 
 ## 7. Dare alle fatture l'aspetto giusto
 
@@ -76,7 +76,7 @@ Se sui propri servizi si deve applicare un'imposta sulle vendite, l'IVA o la GST
 | Un cliente chiede un prezzo | Un preventivo di vendita. Quando lo accetta, usare `Copy to` per creare la fattura |
 | Si lavora a ore | Tempo fatturabile, man mano. Lo si fattura quando si emette la fattura al cliente |
 | Si conclude un lavoro | Una fattura di vendita |
-| Il cliente paga | Un incasso collegato alla fattura. Vedere [Incassare](/sales/getting-paid/) |
+| Il cliente paga | Un incasso collegato alla fattura. Vedere [Incassare i pagamenti](/sales/getting-paid/) |
 | Si acquista qualcosa per l'azienda dal conto aziendale | Un pagamento, sul conto di costo |
 | Si acquista qualcosa per l'azienda con denaro proprio | Una nota spese con sé stessi nel campo `Paid by` |
 | Si acquistano materiali per il lavoro di un cliente | Un pagamento sul conto `Billable expenses`, con il cliente selezionato |

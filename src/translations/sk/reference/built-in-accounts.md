@@ -1,6 +1,7 @@
 ---
 title: "Vstavané účty"
 description: "Referenčný prehľad: všetky účty, ktoré Manager vytvára sám, kde sa nachádzajú, kedy sa zobrazia a na čo slúžia."
+sourceHash: "1efad2ad0ded"
 ---
 Manager pridáva účty do vášho [rozvrhu účtov](/accountants/chart-of-accounts/) postupne, ako začínate používať jednotlivé funkcie. Môžete ich premenovať, prideliť im kód a presunúť ich do inej skupiny. Kým sa používa funkcia, ktorá ich potrebuje, nedajú sa odstrániť. Keď sa používať prestane, zmiznú samy.
 
@@ -59,7 +60,7 @@ Manager pridáva účty do vášho [rozvrhu účtov](/accountants/chart-of-accou
 | Účet | Zobrazí sa, keď | Obsahuje |
 |---|---|---|
 | `Inventory - cost` | pridáte skladovú položku | Obstarávaciu cenu predaných skladových položiek |
-| Vyradenie zásob | zaznamenáte vyradenie zásob | Obstarávaciu cenu vyradených zásob |
+| Odpisy skladových položiek | zaznamenáte odpis skladových položiek | Obstarávaciu cenu odpísaných zásob |
 | `Billable expenses - cost` | zapnete fakturovateľné výdavky | Náklady na preúčtované výdavky |
 | `Fixed assets - depreciation` | pridáte dlhodobý majetok | Odpisy za obdobie |
 | `Fixed assets - loss on disposal` | vyradíte dlhodobý majetok | Účtovnú hodnotu vyradeného majetku mínus tržbu z predaja |

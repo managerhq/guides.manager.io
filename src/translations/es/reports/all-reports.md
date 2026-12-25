@@ -1,6 +1,7 @@
 ---
 title: "Todos los informes"
 description: "Todos los informes integrados, agrupados como en la pestaña Reportes, con lo que muestra cada uno y cuándo usarlo."
+sourceHash: "c36742b912e4"
 ---
 La pestaña `Reports` agrupa los informes bajo encabezados. Un informe aparece solo cuando está en uso la función a la que pertenece: los informes de inventario aparecen cuando usted tiene la pestaña `Inventory Items`, y los informes de impuestos cuando tiene un código de impuesto.
 
@@ -10,7 +11,7 @@ Para saber cómo crear, duplicar y compartir un informe, consulte [Estados finan
 
 | Informe | Muestra |
 |---|---|
-| `Profit and Loss Statement` | Los ingresos, los gastos y la utilidad neta de un período |
+| `Profit and Loss Statement` | Los ingresos, los gastos y la ganancia neta de un período |
 | `Profit and Loss Statement by Group` | El detalle de un grupo del estado de resultados |
 | `Balance Sheet` | Los activos, los pasivos y el patrimonio en una fecha |
 | `Balance Sheet by Group` | El detalle de un grupo del estado de situación financiera |
@@ -121,7 +122,7 @@ Consulte [Conceptos básicos de inventario](/inventory/basics/).
 | Tiempo facturable | `Billable Time Summary` | El tiempo por cliente y por estado |
 | Divisiones | `Division Exception Report` | Las transacciones sin división |
 | Inversiones | `Realized investment gains (losses)` | Las ganancias obtenidas en ventas de inversiones |
-| Monedas | `Realized Currency Gains and Losses` | Las ganancias cambiarias obtenidas en saldos liquidados |
+| Monedas | `Realized Currency Gains and Losses` | Las ganancias por diferencias de cambio obtenidas en saldos liquidados |
 | Informes personalizados | `Custom Reports` | Los informes que usted mismo diseña |
 
 ## ¿Qué informe responde a mi pregunta?

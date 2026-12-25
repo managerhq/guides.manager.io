@@ -2,6 +2,7 @@
 title: "Cotizaciones de compra, órdenes de compra y recibos de bienes"
 navTitle: "Órdenes y recibos de bienes"
 description: "Pida precios a los proveedores, haga pedidos y registre la llegada de los bienes por separado de la factura."
+sourceHash: "a1ae255f2e3c"
 ---
 Estos tres documentos acompañan a la factura de compra. Ninguno de ellos afecta a sus cuentas.
 

@@ -1,6 +1,7 @@
 ---
 title: "Débitos y créditos"
 description: "Qué significan las dos palabras, una regla que cubre todos los casos y un cuestionario para fijarla."
+sourceHash: "a68ec4320b0d"
 ---
 Débito y crédito son los dos lados de todo asiento. Resultan confusos porque el lenguaje cotidiano usa esas palabras de otra manera («hemos acreditado su cuenta» suena a buena noticia). En contabilidad no tienen ningún sentido de bueno o malo. Son solo **izquierda** y **derecha**.
 

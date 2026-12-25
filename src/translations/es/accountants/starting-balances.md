@@ -1,6 +1,7 @@
 ---
 title: "Saldos iniciales"
 description: "Cómo incorporar a Manager una empresa que ya existe. Elegir una fecha de inicio e introducir lo que tenía y lo que debía ese día."
+sourceHash: "54928ee58f72"
 ---
 Una empresa recién creada no tiene nada que incorporar: sáltese esta guía. Una empresa que ya existe tiene saldos bancarios, facturas pendientes de pago, existencias, equipos y deudas el día en que empieza a usar Manager. Esos son sus saldos iniciales.
 

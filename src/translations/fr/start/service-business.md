@@ -2,6 +2,7 @@
 title: "Configurer une entreprise de services d'une seule personne"
 navTitle: "Une entreprise de services d'une seule personne"
 description: "Une configuration pour les indépendants, les consultants, les artisans et les autres travailleurs indépendants qui vendent leur temps. Quels onglets activer, quels comptes créer et ce qu'il faut laisser de côté."
+sourceHash: "dbb04d141310"
 ---
 Cette configuration vous convient si vous travaillez à votre compte et vendez des services : comptable, avocat, consultant, plombier, menuisier, réparateur, graphiste, développeur. Vous n'avez ni stock ni employés, vous payez en général vos achats au moment où vous les faites, et vous n'avez pas d'associés.
 
@@ -57,7 +58,7 @@ Les comptes dont les onglets ont besoin sont ajoutés par Manager à la premièr
 
 ## 5. Vous ajouter comme propriétaire
 
-Ouvrez `Capital Accounts` et ajoutez un compte de capital à votre nom. L'argent que vous apportez est une recette imputée à ce compte. L'argent que vous retirez pour vous-même est un paiement imputé à ce compte. Ni l'un ni l'autre n'est un revenu ou une dépense. Voir [Comptes de capital](/assets/capital-accounts/).
+Ouvrez `Capital Accounts` et ajoutez un compte de capital à votre nom. L'argent que vous apportez est un reçu imputé à ce compte. L'argent que vous retirez pour vous-même est un paiement imputé à ce compte. Ni l'un ni l'autre n'est un revenu ou une dépense. Voir [Comptes de capital](/assets/capital-accounts/).
 
 ## 6. Les taxes, si vous en facturez
 
@@ -66,7 +67,7 @@ Si vous devez facturer une taxe de vente, la TVA ou la TPS sur vos services, cr�
 ## 7. Soigner la présentation des factures
 
 - Définissez la numérotation automatique des factures et vos conditions de paiement habituelles avec `Form Defaults` dans l'onglet `Sales Invoices`.
-- Mettez vos coordonnées bancaires et vos instructions de paiement dans un bas de page : voir [Thèmes et bas de page](/customize/themes-and-footers/).
+- Mettez vos coordonnées bancaires et vos instructions de paiement dans un pied de page : voir [Thèmes et pieds de page](/customize/themes-and-footers/).
 - Configurez le [courriel](/customize/email/) pour pouvoir envoyer les factures depuis Manager.
 
 ## Au quotidien
@@ -76,7 +77,7 @@ Si vous devez facturer une taxe de vente, la TVA ou la TPS sur vos services, cr�
 | Un client demande un prix | Un devis. Quand il l'accepte, utilisez `Copy to` pour créer la facture |
 | Vous travaillez à l'heure | Du temps facturable, au fur et à mesure. Facturez-le quand vous facturez le client |
 | Vous terminez une mission | Une facture de vente |
-| Le client paie | Une recette imputée à la facture. Voir [Se faire payer](/sales/getting-paid/) |
+| Le client paie | Un reçu imputé à la facture. Voir [Se faire payer](/sales/getting-paid/) |
 | Vous achetez quelque chose pour l'entreprise avec le compte de l'entreprise | Un paiement, imputé au compte de dépenses |
 | Vous achetez quelque chose pour l'entreprise avec votre propre argent | Une note de frais avec vous-même dans le champ `Paid by` |
 | Vous achetez des matériaux pour la mission d'un client | Un paiement imputé au compte `Billable expenses`, avec le client sélectionné |
@@ -84,6 +85,6 @@ Si vous devez facturer une taxe de vente, la TVA ou la TPS sur vos services, cr�
 
 ## Rester simple
 
-- Si tous vos clients paient sur-le-champ et que personne n'a besoin de facture, vous pouvez vous passer de `Customers` et de `Sales Invoices` et enregistrer chaque vente comme une recette.
+- Si tous vos clients paient sur-le-champ et que personne n'a besoin de facture, vous pouvez vous passer de `Customers` et de `Sales Invoices` et enregistrer chaque vente comme un reçu.
 - Si vous démarrez en cours d'année, ou si vous venez d'un autre logiciel, saisissez votre situation d'ouverture : voir [Configurer votre vraie entreprise](/start/setup-checklist/).
 - Vous ne savez pas comment quelque chose va se comporter ? Essayez-le d'abord dans une [entreprise de test](/start/practice-business/).

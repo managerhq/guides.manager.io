@@ -1,6 +1,7 @@
 ---
 title: "Nastavenie mien"
 description: "Nastavte domácu menu, pridajte cudzie meny a zadajte výmenné kurzy."
+sourceHash: "679d68fe80f9"
 ---
 Nastavenia mien nájdete v `Settings` → `Currencies`. Majú tri časti: `Base Currency`, `Foreign Currencies` a `Exchange Rates`.
 

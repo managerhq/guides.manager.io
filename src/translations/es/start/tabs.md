@@ -1,6 +1,7 @@
 ---
 title: "Elija sus pestañas"
 description: "Una empresa nueva tiene cuatro pestañas. Active las demás a medida que las necesite. Cuáles elegir para los tipos de empresa más comunes."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager puede hacer mucho, y la mayoría de las empresas solo necesita una parte. Por eso una empresa nueva muestra cuatro pestañas que están siempre presentes:
 

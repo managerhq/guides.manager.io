@@ -57,9 +57,9 @@ Se trabalha com mais de uma moeda, leia mais tarde [Várias moedas](/currencies/
 
 ## Os seus dados são guardados enquanto trabalha
 
-Não existe um botão Guardar para o negócio no seu todo. Sempre que clica em `Create` ou em `Update` num formulário, a alteração é gravada no disco.
+Não existe um botão Guardar para o negócio no seu todo. Sempre que clica em `Create` ou em `Update` num formulário, a alteração é guardada no disco.
 
-Cada negócio é um único ficheiro, com o nome do negócio e a extensão `.manager`. Na edição para desktop, estes ficheiros estão numa pasta chamada `Manager.io`, dentro da sua pasta Documentos. Para os manter em segurança, faça cópias de segurança: consulte [Cópia de segurança e restauro](/admin/backup/).
+Cada negócio é um único ficheiro, com o nome do negócio e a extensão `.manager`. Na edição para desktop, estes ficheiros estão numa pasta chamada `Manager.io`, dentro da sua pasta Documentos. Para os manter em segurança, faça cópias de segurança: consulte [Fazer e restaurar cópias de segurança](/admin/backup/).
 
 ## A seguir
 

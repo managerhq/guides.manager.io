@@ -1,6 +1,7 @@
 ---
 title: "Importar extractos bancarios"
 description: "Descargue de su banco un archivo de extracto, impórtelo y convierta las líneas en recibos y pagos categorizados."
+sourceHash: "620e975c6a2b"
 ---
 En lugar de teclear cada recibo y cada pago, puede descargar un archivo de su banco y dejar que Manager los cree. Después, usted le indica a Manager a qué correspondía cada uno.
 

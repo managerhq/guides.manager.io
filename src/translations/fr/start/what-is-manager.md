@@ -1,17 +1,18 @@
 ---
 title: "Qu'est-ce que Manager ?"
 description: "Ce que fait Manager, les trois éditions dans lesquelles il existe et laquelle choisir."
+sourceHash: "f8ae63982c3d"
 ---
 Manager est un logiciel de comptabilité pour les petites entreprises. Vous l'utilisez pour envoyer des factures, enregistrer vos dépenses, suivre qui vous doit de l'argent et à qui vous en devez, gérer les stocks et la paie, et produire les rapports que votre comptable et l'administration fiscale vous demandent.
 
-Sous le capot, c'est un système complet de comptabilité en partie double. En surface, vous travaillez avec des documents commerciaux ordinaires : recettes, paiements, factures, fiches de salaire. Manager transforme chaque document en écritures comptables à votre place.
+Sous le capot, c'est un système complet de comptabilité en partie double. En surface, vous travaillez avec des documents commerciaux ordinaires : reçus, paiements, factures, fiches de salaire. Manager transforme chaque document en écritures comptables à votre place.
 
 ## Ce que vous pouvez faire avec
 
 - **Banque et caisse** : enregistrer les entrées et les sorties d'argent, importer des relevés bancaires, faire les rapprochements.
 - **Ventes** : devis, commandes, factures, notes de crédit, bons de livraison, relevés de compte client.
 - **Achats** : bons de commande, factures de fournisseurs, notes de débit, notes de frais.
-- **Stocks** : quantités en stock, en commande et réservées, calcul des coûts, plusieurs emplacements, assemblages, production.
+- **Stocks** : quantités en stock, en commande et réservées, calcul des coûts, plusieurs localisations, assemblages, production.
 - **Paie** : employés et fiches de salaire.
 - **Actifs et propriétaires** : immobilisations corporelles et amortissement, investissements, comptes de capital des propriétaires.
 - **Taxes** : codes de taxation pour la taxe de vente, la TVA ou la TPS, rapports de taxes, retenues à la source.

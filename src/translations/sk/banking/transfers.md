@@ -1,6 +1,7 @@
 ---
 title: "Prevody medzi účtami"
 description: "Presúvajte peniaze medzi vlastnými bankovými a hotovostnými účtami tak, aby to nevyzeralo ako výnos ani náklad."
+sourceHash: "5e8de1d3eefe"
 ---
 Presunom peňazí z jedného vášho účtu na druhý firma nezbohatne ani neschudobnie. Nesmie sa to prejaviť ako výnos na jednom účte a náklad na druhom. Manager má na to osobitný doklad: prevod medzi účtami.
 

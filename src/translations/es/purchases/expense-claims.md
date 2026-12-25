@@ -1,6 +1,7 @@
 ---
 title: "Reclamaciones de gastos"
 description: "Registre los costos de la empresa que alguien pagó con su propio dinero y devuélvaselos."
+sourceHash: "c3de8b983313"
 ---
 Un empleado compra papel para la impresora con su propia tarjeta. El propietario paga un almuerzo de negocios en efectivo, de su cartera. La empresa no pagó, así que no hay ningún pago que registrar, pero sí hay un gasto, y la empresa ahora le debe a esa persona.
 

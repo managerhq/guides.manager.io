@@ -2,6 +2,7 @@
 title: "Actifs incorporels et amortissement"
 description: "Logiciels, licences, brevets et fonds commercial. Le même principe que pour les immobilisations corporelles, appliqué à ce que l'on ne peut pas toucher."
 navTitle: "Actifs incorporels"
+sourceHash: "d767ff305c8a"
 ---
 Un actif incorporel est un élément de valeur qui n'a pas de forme physique et qui dure plus d'un an : un logiciel acheté, une licence, un brevet, une marque, un droit d'entrée de franchise, le fonds commercial acquis lors du rachat d'une entreprise.
 
@@ -25,7 +26,7 @@ Comme pour une immobilisation corporelle, son coût est réparti sur sa durée d
 2. Créez l'actif : `New Intangible Asset`, en renseignant `Item name` et `Amortization rate`.
 3. Enregistrez l'achat avec un paiement ou une facture d'achat. Sur la ligne, choisissez `Intangible assets, at cost`, puis l'actif.
 4. À la fin de chaque période, enregistrez l'amortissement avec `New Amortization Entry`, ou laissez `Reports` → `Amortization Calculation Worksheet` le calculer et cliquez sur `New Amortization Entry` dans le rapport.
-5. Lorsque l'actif est vendu ou n'a plus aucune valeur, modifiez-le, cochez `Disposed intangible asset` et saisissez la date. Si vous l'avez vendu, enregistrez d'abord la recette sur `Intangible assets, at cost` → l'actif, exactement comme pour une immobilisation corporelle.
+5. Lorsque l'actif est vendu ou n'a plus aucune valeur, modifiez-le, cochez `Disposed intangible asset` et saisissez la date. Si vous l'avez vendu, enregistrez d'abord le reçu sur `Intangible assets, at cost` → l'actif, exactement comme pour une immobilisation corporelle.
 
 Pour le détail de chaque étape, lisez [Immobilisations corporelles et amortissement](/assets/fixed-assets/) en remplaçant les noms à l'aide du tableau ci-dessus.
 

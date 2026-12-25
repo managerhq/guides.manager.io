@@ -2,6 +2,7 @@
 title: "Množstvá, ktoré Manager sleduje"
 navTitle: "Druhy množstiev"
 description: "Množstvo na sklade, Množstvo vo vlastníctve, Množstvo na doručenie, Množstvo na prijatie, Rezervované množstvo a ďalšie. Čo každé z nich znamená, čo ho mení, a simulátor, na ktorom si to vyskúšate."
+sourceHash: "7a78d14c9cc2"
 ---
 Väčšina skladových systémov vedie pre každú položku jedno číslo: koľko kusov je na sklade. Manager ich vedie niekoľko, pretože otázka „koľko toho máme?“ má viac ako jednu poctivú odpoveď.
 
@@ -56,14 +57,14 @@ Keď vám to bude jasné, tlačidlom „+ Pridať“ v hornej časti príkladu p
 | Nákupná faktúra | +q | – | +q | – | – | −q, ak je prepojená s objednávkou |
 | Nákupná faktúra so zaškrtnutým `Also acts as goods receipt` | +q | +q | – | – | – | −q, ak je prepojená |
 | Príjemka | – | +q | −q | – | – | −q, ak je prepojená a ešte nevyfakturovaná |
-| Vydaný dobropis (vrátenie dodávateľovi) | −q | – | −q | – | – | – |
-| Vydaný dobropis so zaškrtnutým `Also acts as goods receipt` | −q | −q | – | – | – | – |
+| Ťarchopis (vrátenie dodávateľovi) | −q | – | −q | – | – | – |
+| Ťarchopis so zaškrtnutým `Also acts as goods receipt` | −q | −q | – | – | – | – |
 | Predajná objednávka | – | – | – | – | +q | – |
 | Predajná faktúra | −q | – | – | +q | −q, ak je prepojená s objednávkou | – |
 | Predajná faktúra so zaškrtnutým `Also acts as delivery note` | −q | −q | – | – | −q, ak je prepojená | – |
 | Dodací list | – | −q | – | −q | −q, ak je prepojený a ešte nevyfakturovaný | – |
-| Prijatý dobropis (vrátenie od zákazníka) | +q | – | – | −q | – | – |
-| Prijatý dobropis so zaškrtnutým `Also acts as delivery note` | +q | +q | – | – | – | – |
+| Dobropis (vrátenie od zákazníka) | +q | – | – | −q | – | – |
+| Dobropis so zaškrtnutým `Also acts as delivery note` | +q | +q | – | – | – | – |
 | Príjem s položkou v riadku (predaj v hotovosti) | −q | −q | – | – | – | – |
 | Platba alebo nárok na výdavok s položkou (nákup v hotovosti) | +q | +q | – | – | – | – |
 | Odpis skladových položiek | −q | −q | – | – | – | – |

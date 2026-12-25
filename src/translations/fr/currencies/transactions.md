@@ -1,6 +1,7 @@
 ---
 title: "Transactions en devises étrangères"
 description: "Factures, reçus, paiements et transferts faisant intervenir une devise étrangère, y compris le paiement d'une facture en devise étrangère à partir d'un compte bancaire en devise de base."
+sourceHash: "0b6732fe6993"
 ---
 Saisir une transaction en devise étrangère revient à saisir n'importe quelle autre transaction, avec un ou deux champs en plus. Les champs qui apparaissent dépendent des devises des éléments concernés.
 
@@ -82,7 +83,7 @@ Sur un [transfert entre comptes](/banking/transfers/) entre des comptes dans des
 
 Le taux de votre banque est généralement moins bon que le taux du marché, et elle peut facturer des frais. Enregistrez ce qui s'est réellement passé : le montant qui est vraiment arrivé sur votre compte ou qui en est vraiment sorti. La marge de la banque aboutit dans `Foreign exchange gains (losses)` sans aucun travail supplémentaire. Des frais indiqués séparément sur le relevé sont un paiement distinct, ou une seconde ligne sur le même paiement, affecté à un compte de frais bancaires.
 
-## Entrées du journal et demandes de remboursement
+## Entrées du journal et notes de frais
 
 Ces deux documents ont leur propre champ `Currency`. Choisissez une devise étrangère et tous les montants du document sont dans cette devise, convertis au `Exchange rate` du document.
 

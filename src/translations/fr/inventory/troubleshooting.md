@@ -2,6 +2,7 @@
 title: "Problèmes d'inventaire et comment les résoudre"
 navTitle: "Problèmes d'inventaire"
 description: "Quantités négatives, coût des ventes nul, solde dans « Liquidation d'inventaire négatif » et quantités qui ne diminuent jamais."
+sourceHash: "2d39c5898243"
 ---
 La plupart des problèmes d'inventaire ont l'une de ces trois causes : des documents saisis dans le mauvais ordre, la case à cocher « fait également office de », ou des coûts unitaires qui ne sont plus à jour. Cette page énumère les symptômes et la solution pour chacun.
 

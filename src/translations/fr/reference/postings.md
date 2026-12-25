@@ -1,6 +1,7 @@
 ---
 title: "Les écritures de chaque transaction"
 description: "Référence : les débits et crédits que Manager déduit de chaque type de document, y compris les effets de la taxe, de l'inventaire et des devises étrangères."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager conserve des documents et en déduit le grand livre. Cette page indique ce que chaque document comptabilise. Servez-vous-en pour prévoir l'effet d'un document, pour expliquer un chiffre, ou quand vous écrivez un logiciel qui crée des documents par l'[API](/admin/api/).
 
@@ -167,8 +168,8 @@ L'inverse d'une facture d'achat : Dt `Accounts payable` ; Ct le compte de la l
 | Dt | Le compte de dépenses de chaque item de gain | Gains |
 | Ct | Le compte de chaque item de déduction | Déductions |
 | Ct | `Employee clearing account` (employé) | Salaire net = gains − déductions |
-| Dt | Le compte de dépenses de chaque item de participation | Participations |
-| Ct | Le compte de passif de chaque item de participation | Participations |
+| Dt | Le compte de dépenses de chaque item de contribution | Contributions |
+| Ct | Le compte de passif de chaque item de contribution | Contributions |
 
 ## Actifs
 
@@ -186,9 +187,9 @@ L'inverse d'une facture d'achat : Dt `Accounts payable` ; Ct le compte de la l
 | Dt | `Intangible assets - amortization` |
 | Ct | `Intangible assets, accumulated amortization` (actif) |
 
-### Cession d'une immobilisation corporelle ou d'un actif incorporel
+### Sortie d'une immobilisation corporelle ou d'un actif incorporel
 
-Ce n'est pas un document : elle résulte du fait de cocher la case de cession sur l'actif. À la date de cession :
+Ce n'est pas un document : elle résulte du fait de cocher la case de sortie sur l'actif. À la date de sortie :
 
 | | Compte | Montant |
 |---|---|---|
@@ -196,7 +197,7 @@ Ce n'est pas un document : elle résulte du fait de cocher la case de cession s
 | Dt | `Fixed assets - loss on disposal`, ou le compte choisi | La valeur comptable |
 | Ct | `Fixed assets, at cost` (actif) | Le coût |
 
-Le produit de la vente, enregistré sur le coût d'acquisition de l'actif à la date de cession ou avant, réduit le montant qui va en perte sur cession. Voir [Immobilisations corporelles](/assets/fixed-assets/).
+Le produit de la vente, enregistré sur le coût d'acquisition de l'actif à la date de sortie ou avant, réduit le montant qui va en perte sur sortie. Voir [Immobilisations corporelles](/assets/fixed-assets/).
 
 ## Inventaire
 

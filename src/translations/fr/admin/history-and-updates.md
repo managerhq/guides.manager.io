@@ -2,6 +2,7 @@
 title: "Historique, mises à jour et maintenance"
 navTitle: "Historique et mises à jour"
 description: "Voyez qui a modifié quoi et quand, gardez Manager à jour et comprenez les numéros de version."
+sourceHash: "0a3f02673854"
 ---
 ## Historique
 
@@ -27,7 +28,7 @@ L'envoi d'un courriel n'est pas une modification de votre comptabilité : il ne
 - **Quelque chose a changé et vous ne savez pas pourquoi.** Retrouvez l'enregistrement dans l'écran `History` et voyez qui l'a modifié et ce qu'il contenait avant.
 - **Quelque chose a été supprimé.** L'écran `History` montre ce qu'il contenait, ce qui vous permet de le ressaisir.
 - **Une modification doit être annulée.** Le bouton `Undo`, en bas d'une page de l'historique, rétablit les valeurs précédentes des modifications qui y sont affichées. Si une même action a modifié plusieurs enregistrements, ils sont rétablis ensemble. Une annulation ne peut pas elle-même être annulée : lisez donc d'abord ce que la page énumère.
-- **Contrôle.** Un propriétaire ou un expert-comptable peut passer en revue ce qui a été saisi depuis sa dernière visite.
+- **Contrôle.** Un propriétaire ou un comptable peut passer en revue ce qui a été saisi depuis sa dernière visite.
 
 ::: warning Avant d'annuler
 - Le bouton `Undo` ne se limite pas à la dernière modification. Vous pouvez annuler n'importe quelle entrée de la liste, dans n'importe quel ordre.
@@ -72,7 +73,7 @@ Voir [Édition serveur](/admin/server-edition/).
 Elle exécute toujours la dernière version. Il n'y a rien à faire.
 
 ::: warning Vous ne pouvez pas revenir en arrière
-Une fois qu'une version plus récente a ouvert une entreprise, une version plus ancienne ne l'ouvrira plus. C'est important lorsque deux ordinateurs sont en jeu : si votre expert-comptable met à jour Manager et vous renvoie votre entreprise, vous devez mettre à jour vous aussi avant de pouvoir l'importer. L'édition cloud utilise toujours la dernière version : mettez donc à jour votre édition de bureau avant d'importer une sauvegarde provenant du cloud.
+Une fois qu'une version plus récente a ouvert une entreprise, une version plus ancienne ne l'ouvrira plus. C'est important lorsque deux ordinateurs sont en jeu : si votre comptable met à jour Manager et vous renvoie votre entreprise, vous devez mettre à jour vous aussi avant de pouvoir l'importer. L'édition cloud utilise toujours la dernière version : mettez donc à jour votre édition de bureau avant d'importer une sauvegarde provenant du cloud.
 
 Si vous devez un jour revenir à une version plus ancienne, le seul moyen est de restaurer une sauvegarde faite avant la mise à jour.
 :::
@@ -84,14 +85,14 @@ Si vous devez un jour revenir à une version plus ancienne, le seul moyen est de
 
 ### Ce qu'un changement de langue traduit, et ce qu'il ne traduit pas
 
-Manager traduit ses propres mots : noms des onglets, libellés des champs, boutons, titres des rapports et noms des comptes intégrés. Il ne traduit rien de ce que vous avez saisi : les comptes et les groupes que vous avez créés, les noms des items, les descriptions, les noms des champs personnalisés, les bas de page.
+Manager traduit ses propres mots : noms des onglets, libellés des champs, boutons, titres des rapports et noms des comptes intégrés. Il ne traduit rien de ce que vous avez saisi : les comptes et les groupes que vous avez créés, les noms des items, les descriptions, les noms des champs personnalisés, les pieds de page.
 
 Les libellés intégrés des documents imprimés suivent la langue dans laquelle vous travaillez à ce moment-là. Pour produire une facture en français pour un client, passez au français, ouvrez la facture et imprimez-la ou envoyez-la par courriel, puis revenez à votre langue.
 
 Si vous travaillez en deux langues :
 
 - Nommez vos propres comptes dans les deux, par exemple « Donaciones | Donations ». Les comptes intégrés sont traduits pour vous.
-- Rédigez les descriptions, les conditions de paiement et les bas de page dans la langue de la personne qui lira le document.
+- Rédigez les descriptions, les conditions de paiement et les pieds de page dans la langue de la personne qui lira le document.
 - Passez d'une langue à l'autre et regardez vos documents dans chacune avant d'en envoyer un.
 
 Avec l'arabe, le divehi, l'hébreu, le kurde, le pachto, le persan ou l'ourdou, tout l'écran, ainsi que vos documents, se lit de droite à gauche.

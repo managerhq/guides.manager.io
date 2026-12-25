@@ -1,6 +1,7 @@
 ---
 title: "Opakujúce sa transakcie"
 description: "Nastavte faktúry, došlé faktúry, výplatné pásky a účtovné zápisy, ktoré sa opakujú, a vytvárajte ich v každom období niekoľkými kliknutiami."
+sourceHash: "1a0ba54e5fab"
 ---
 Niektoré transakcie sú každý mesiac rovnaké: nájomné, faktúra za paušálne služby, mzda, splátka úveru. Opakujúca sa transakcia je šablóna s harmonogramom. Keď nastane jej termín, Manager vás upozorní a doklad za vás vytvorí.
 
@@ -31,7 +32,7 @@ Opakujúce sa transakcie sa **nevytvárajú potichu**. Manager čaká na vaše p
 
 1. Keď nastane nasledujúci dátum šablóny, pri príslušnej karte sa objaví počet a karta zobrazí oznámenie, že opakujúce sa transakcie čakajú na vytvorenie.
 2. Kliknutím na oznámenie zobrazíte zoznam čakajúcich transakcií.
-3. Začiarknite tie, ktoré chcete vytvoriť, a kliknite na `Batch Create`.
+3. Zaškrtnite tie, ktoré chcete vytvoriť, a kliknite na `Batch Create`.
 
 Každý doklad:
 

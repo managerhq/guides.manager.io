@@ -2,6 +2,7 @@
 title: "Pagos devueltos y revertidos"
 description: "Qué hacer cuando el cheque de un cliente es devuelto sin pagar o el banco retira un depósito que usted ya había registrado."
 navTitle: "Pagos devueltos"
+sourceHash: "15e4fd83a520"
 ---
 Usted registró un recibo de un cliente. Después, el cheque es devuelto sin pagar o el banco revierte el depósito. El cliente le sigue debiendo, y sus libros deben reflejarlo.
 

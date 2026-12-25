@@ -1,6 +1,7 @@
 ---
 title: "Activos fijos y depreciación"
 description: "Registre equipos, vehículos y edificios, reparta su costo entre los años en que los usa y resuelva su venta o su desecho."
+sourceHash: "60f9b8881bfa"
 ---
 Un activo fijo es algo que la empresa compra para usarlo durante varios años: un vehículo, una máquina, una computadora, mobiliario, un edificio. Su costo no es un gasto del año en que lo compra. Se reparte a lo largo de su vida útil. La parte que se carga a cada año se llama **depreciación**.
 

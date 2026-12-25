@@ -1,6 +1,7 @@
 ---
 title: "Investície"
 description: "Evidujte akcie a iné cenné papiere, ktoré firma drží, a vykazujte ich v trhovej hodnote."
+sourceHash: "7a347889c95d"
 ---
 Karta `Investments` je určená na cenné papiere, ktoré firma vlastní: akcie, podielové listy fondov, dlhopisy. Manager sleduje množstvo každého z nich a v súvahe ich vykazuje v trhovej hodnote.
 

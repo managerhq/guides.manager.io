@@ -1,6 +1,7 @@
 ---
 title: "Reçus et paiements"
 description: "Enregistrez l'argent qui entre et qui sort. Tous les champs des formulaires, avec les cas courants expliqués pas à pas."
+sourceHash: "1afc8d0c0824"
 ---
 Un **reçu** enregistre de l'argent qui arrive sur un compte bancaire ou de trésorerie. Un **paiement** enregistre de l'argent qui en sort. À eux deux, ils couvrent l'essentiel de ce qu'une petite entreprise enregistre.
 
@@ -57,7 +58,7 @@ Si vous laissez `Account` vide, le montant est affecté à `Suspense` jusqu'à c
 
 ## La taxe sur les reçus et les paiements
 
-Les montants des reçus et des paiements sont considérés comme taxes **incluses**, sauf indication contraire de votre part. Si vous avez reçu 110 et que le code de taxation est de 10 %, saisissez 110 et Manager calcule que 100 sont des revenus et 10 de la taxe.
+Les montants des reçus et des paiements sont considérés comme taxes **incluses**, sauf indication contraire de votre part. Si vous avez reçu 110 et que le code de taxation est de 10 %, saisissez 110 et Manager calcule que 100 sont des revenus et 10 de la taxe.
 
 Cochez `Amounts are tax exclusive` si les montants que vous saisissez sont hors taxes.
 
@@ -80,7 +81,7 @@ C'est l'inverse des factures, où les montants sont hors taxes sauf si vous coch
 Un client achète des marchandises pour 55.00, taxe de 10 % incluse, et paie en espèces.
 
 - `Received in` : Caisse du magasin. `Paid by` : `Other`.
-- Ligne : `Account` Ventes, `Tax Code` 10 %, montant 55.00.
+- Ligne : `Account` Ventes, `Tax Code` 10 %, montant 55.00.
 
 Manager enregistre 50.00 de ventes et 5.00 de taxe due.
 

@@ -1,6 +1,7 @@
 ---
 title: "Oriéntese en el programa"
 description: "Las partes de la pantalla y los botones que funcionan igual en todas las pestañas."
+sourceHash: "026399421cb0"
 ---
 Manager tiene el mismo aspecto en todas las pantallas. Cuando sabe cómo funciona una pestaña, sabe cómo funcionan todas.
 

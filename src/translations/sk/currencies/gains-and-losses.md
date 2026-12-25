@@ -1,6 +1,7 @@
 ---
 title: "Kurzové zisky a straty"
 description: "Odkiaľ sa berie suma na účte Zisk (strata) z pohybov menových kurzov, aký je rozdiel medzi realizovaným a nerealizovaným ziskom a ako sumu skontrolovať."
+sourceHash: "4ab156596423"
 ---
 Ak máte zostatky v cudzej mene, váš výkaz ziskov a strát obsahuje riadok s názvom `Foreign exchange gains (losses)`. Nikdy naň neúčtujete. Táto stránka vysvetľuje, ako k nemu Manager dospeje.
 

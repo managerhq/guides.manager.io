@@ -2,7 +2,7 @@
 title: "Incassi e pagamenti"
 description: "Come registrare il denaro in entrata e in uscita. Tutti i campi dei moduli, con i casi più comuni svolti passo per passo."
 ---
-Un **incasso** registra il denaro che entra in un conto bancario o in contanti. Un **pagamento** registra il denaro che ne esce. Insieme coprono la maggior parte di ciò che una piccola impresa registra.
+Un **incasso** registra il denaro che entra in un conto bancario o in contanti. Un **pagamento** registra il denaro che ne esce. Insieme coprono la maggior parte di ciò che una piccola azienda registra.
 
 I due moduli sono speculari, quindi questa guida descrive l'incasso e segnala dove il pagamento è diverso.
 
@@ -27,7 +27,7 @@ Poi le righe. Ogni riga indica a che cosa si riferiva una parte del denaro.
 | `Account` | A che cosa si riferiva il denaro |
 | `Description` | Dettaglio facoltativo |
 | `Qty`, `Unit price` | Compaiono se si attivano queste colonne. Altrimenti c'è un'unica colonna `Amount` |
-| `Tax Code` | Compare quando esistono aliquote fiscali |
+| `Tax Code` | Compare quando esistono codici di tassazione |
 | `Project`, `Division` | Compaiono se vengono usati e se il conto li ammette |
 
 Fare clic su `Add line` per suddividere un incasso tra più conti. Al termine, fare clic su `Create`.
@@ -51,17 +51,17 @@ Il conto risponde alla domanda «a che cosa si riferiva questo denaro?».
 | Un prestito ricevuto o rimborsato | Il conto del prestito |
 | Interessi bancari ricevuti, commissioni bancarie pagate | Un conto di ricavo, un conto di costo |
 
-In caso di dubbio sul fatto stesso che qualcosa sia un ricavo o un costo, leggere [Ciò che non è né ricavo né costo](/concepts/not-income-not-expense/).
+In caso di dubbio sul fatto stesso che qualcosa sia un ricavo o un costo, leggere [Né ricavo né costo](/concepts/not-income-not-expense/).
 
 Se `Account` viene lasciato vuoto, l'importo va in `Suspense` finché non si torna a sceglierne uno.
 
 ## Le imposte su incassi e pagamenti
 
-Gli importi di incassi e pagamenti sono considerati **comprensivi** di imposta, salvo diversa indicazione. Se sono stati ricevuti 110 e l'aliquota fiscale è del 10%, inserire 110: Manager calcola che 100 sono ricavo e 10 sono imposta.
+Gli importi di incassi e pagamenti sono considerati **comprensivi** di imposta, salvo diversa indicazione. Se sono stati ricevuti 110 e il codice di tassazione è del 10%, inserire 110: Manager calcola che 100 sono ricavo e 10 sono imposta.
 
 Spuntare `Amounts are tax exclusive` se gli importi digitati sono al netto dell'imposta.
 
-È l'opposto delle fatture, in cui gli importi sono al netto dell'imposta a meno che non si spunti `Amounts are tax inclusive`. Vedere [Le imposte nelle transazioni](/tax/tax-on-transactions/).
+È l'opposto delle fatture, in cui gli importi sono al netto dell'imposta a meno che non si spunti `Amounts are tax inclusive`. Vedere [Imposte sulle transazioni](/tax/tax-on-transactions/).
 
 ## Opzioni sotto le righe
 
@@ -84,7 +84,7 @@ Un cliente acquista merce per 55.00, imposta del 10% compresa, e paga in contant
 
 Manager registra 50.00 di vendite e 5.00 di imposta dovuta.
 
-Una vendita in contanti non deve per forza essere pagata con banconote e monete. È qualsiasi vendita in cui il cliente paga sul momento, per cui non serve una fattura. Un negozio con molte piccole vendite può inserire un solo incasso per l'intero incasso della giornata, invece di uno per ogni vendita.
+Una vendita in contanti non deve per forza essere pagata con banconote e monete. È qualsiasi vendita in cui il cliente paga sul momento, per cui non serve una fattura. Un negozio con molte piccole vendite può inserire un solo incasso per l'intero ricavato della giornata, invece di uno per ogni vendita.
 
 ::: note Che cosa resta fuori da una vendita in contanti
 Un incasso che va direttamente a un conto di ricavo o a un articolo non passa mai da `Accounts receivable`. Quindi non consuma un credito che il cliente vanta verso l'azienda e non compare nell'estratto conto del cliente, nemmeno se si sceglie il cliente in `Paid by`. Se serve l'una o l'altra cosa, emettere una fattura di vendita e registrare l'incasso a fronte di essa. Lo stesso vale per un acquisto da un fornitore fatto con un semplice pagamento.
@@ -107,7 +107,7 @@ L'estratto conto mostra un unico prelievo di 1,340 e così fa Manager, mentre i 
 - `Paid by`: `Supplier`, poi scegliere il fornitore.
 - Riga: lo stesso conto di costo a cui era andato l'acquisto originale. Il rimborso riduce quel costo.
 
-Se l'acquisto originale era una fattura di acquisto con una nota di addebito, usare invece `Accounts payable` e il fornitore. Vedere [Note di addebito](/purchases/debit-notes/).
+Se l'acquisto originale era una fattura d'acquisto con una nota di addebito, usare invece `Accounts payable` e il fornitore. Vedere [Note di addebito](/purchases/debit-notes/).
 
 ### Un pagamento che torna insoluto
 
@@ -121,12 +121,12 @@ I trasferimenti tra conti non sono in questi elenchi. Hanno una scheda propria. 
 
 ## Spostare molte righe su un altro conto
 
-`Find & recode`, in fondo alle schede `Receipts` e `Payments`, cambia il conto o l'aliquota fiscale di molte righe in una volta.
+`Find & recode`, in fondo alle schede `Receipts` e `Payments`, cambia il conto o il codice di tassazione di molte righe in una volta.
 
 1. Fare clic su `Find & recode`. Manager elenca le righe degli incassi (o dei pagamenti), una per riga, così una riga di una transazione suddivisa può essere modificata senza toccare le altre.
-2. Digitare nella casella di ricerca per restringere l'elenco. La ricerca riguarda la data, il conto bancario, la descrizione, il conto e l'aliquota fiscale.
+2. Digitare nella casella di ricerca per restringere l'elenco. La ricerca riguarda la data, il conto bancario, la descrizione, il conto e il codice di tassazione.
 3. Spuntare le righe da modificare.
-4. In fondo, scegliere il nuovo valore di `Account`, la nuova aliquota fiscale o entrambi. Ciò che viene lasciato vuoto resta com'è.
+4. In fondo, scegliere il nuovo valore di `Account`, il nuovo codice di tassazione o entrambi. Ciò che viene lasciato vuoto resta com'è.
 5. Fare clic su `Bulk Update`.
 
 Le righe con un articolo non sono elencate, perché è l'articolo a determinarne il conto.

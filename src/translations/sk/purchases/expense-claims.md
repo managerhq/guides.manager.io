@@ -1,6 +1,7 @@
 ---
 title: "Nároky na výdavky"
 description: "Zaevidujte firemné náklady, ktoré niekto zaplatil z vlastných peňazí, a vráťte mu ich."
+sourceHash: "c3de8b983313"
 ---
 Zamestnanec kúpi papier do tlačiarne vlastnou kartou. Majiteľ zaplatí pracovný obed v hotovosti z vlastnej peňaženky. Firma neplatila, takže nie je čo zaevidovať ako platbu, ale náklad vznikol a firma teraz tejto osobe dlhuje.
 
@@ -66,7 +67,7 @@ Konateľ alebo živnostník nastavený ako platiteľ nákladov možno peniaze sp
 
 | Kto platil | Použite |
 |---|---|
-| Firma, zo svojho bankového účtu, kartou alebo z pokladnice | Platbu |
+| Firma, zo svojho bankového účtu, kartou alebo z pokladne | Platbu |
 | Osoba, z vlastných peňazí | Nárok na výdavok |
 | Dodávateľ dodal na faktúru so splatnosťou | Nákupnú faktúru |
 

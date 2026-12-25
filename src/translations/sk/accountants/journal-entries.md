@@ -1,6 +1,7 @@
 ---
 title: "Účtovné zápisy"
 description: "Kedy použiť účtovný zápis a kedy nie, ako vyplniť formulár a bežné opravné zápisy so vzorovými príkladmi."
+sourceHash: "f523927e0799"
 ---
 Účtovný zápis je jediné miesto v Manageri, kde debetné a kreditné sumy zadávate sami. Slúži na úpravy, ktoré nepokrýva žiadny iný doklad.
 
@@ -129,7 +130,7 @@ Odpis je určený pre peniaze, ktoré nemôžete vymôcť. Vrátený tovar, zľa
 | Nedobytné pohľadávky | 10% | 385.00 | |
 | Pohľadávky → zákazník → faktúra | | | 385.00 |
 
-**Ak zákazník napokon zaplatí**, odpis nemažte. V deň, keď sa o tom dozviete, urobte opačný zápis: na ťarchu účtu `Accounts receivable` pre daného zákazníka a faktúru, v prospech účtu „Nedobytné pohľadávky“, s rovnakým daňovým kódom, ak ste ho použili. Faktúra je opäť nezaplatená a príjem oproti nej zaznamenáte zvyčajným spôsobom.
+**Ak zákazník napokon zaplatí**, odpis nemažte. V deň, keď sa o tom dozviete, urobte opačný zápis: debet `Accounts receivable` pre daného zákazníka a faktúru, kredit účet „Nedobytné pohľadávky“, s rovnakým daňovým kódom, ak ste ho použili. Faktúra je opäť nezaplatená a príjem oproti nej zaznamenáte zvyčajným spôsobom.
 
 ### Započítanie toho, čo vám dlhuje zákazník, s tým, čo dlhujete vy jemu
 

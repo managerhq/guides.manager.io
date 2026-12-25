@@ -1,6 +1,7 @@
 ---
 title: "Thèmes et pieds de page"
 description: "Modifiez l'apparence des factures et des autres documents, et ajoutez en bas un texte tel que vos coordonnées bancaires et vos conditions."
+sourceHash: "6bffc3093548"
 ---
 Trois choses déterminent l'apparence d'un document imprimé :
 

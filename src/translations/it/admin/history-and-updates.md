@@ -33,7 +33,7 @@ A che cosa serve:
 - `Undo` non è limitato all'ultima modifica. Si può annullare qualsiasi voce dell'elenco, in qualsiasi ordine.
 - Funziona solo se il record è ancora come quella modifica lo ha lasciato. Se nel frattempo il record è stato modificato di nuovo, non succede nulla: annullare prima la modifica successiva, oppure correggere il record a mano.
 - Una voce annullata scompare da `History`.
-- I record rimandano l'uno all'altro. Annullare la creazione di un bene immobilizzato, per esempio, ha effetto sulla fattura di acquisto con cui è stato comprato. Quando altri record dipendono da quello che si sta ripristinando, fare prima un [backup](/admin/backup/).
+- I record rimandano l'uno all'altro. Annullare la creazione di un bene immobilizzato, per esempio, ha effetto sulla fattura d'acquisto con cui è stato comprato. Quando altri record dipendono da quello che si sta ripristinando, fare prima un [backup](/admin/backup/).
 :::
 
 La cronologia fa parte del file dell'azienda, quindi viaggia insieme ai backup.

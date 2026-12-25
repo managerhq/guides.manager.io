@@ -1,12 +1,12 @@
 ---
 title: "Transazioni ricorrenti"
-description: "Impostare fatture, fatture di acquisto, buste paga e scritture contabili che si ripetono, e crearle a ogni periodo con pochi clic."
+description: "Impostare fatture, fatture d'acquisto, buste paga e scritture contabili che si ripetono, e crearle a ogni periodo con pochi clic."
 ---
 Alcune transazioni sono uguali ogni mese: l'affitto, la fattura per un compenso fisso, uno stipendio, la rata di un prestito. Una transazione ricorrente è un modello con una pianificazione. Quando una transazione arriva a scadenza, Manager lo ricorda e crea il documento.
 
 ## Che cosa può essere ricorrente
 
-Preventivi di vendita, ordini di vendita, fatture di vendita, ordini di acquisto, fatture di acquisto, incassi, pagamenti, trasferimenti tra conti, buste paga e scritture contabili. Ciascun tipo è disponibile una volta attivata la relativa scheda.
+Preventivi di vendita, ordini di vendita, fatture di vendita, ordini d'acquisto, fatture d'acquisto, incassi, pagamenti, trasferimenti tra conti, buste paga e scritture contabili. Ciascun tipo è disponibile una volta attivata la relativa scheda.
 
 ## Crearne una
 
@@ -62,7 +62,7 @@ Se l'importo cambia ogni volta, come per la bolletta dell'elettricità, una tran
 | Ricorrente | Per |
 |---|---|
 | Fattura di vendita | Affitti addebitati agli inquilini, compensi fissi, abbonamenti, contratti di manutenzione |
-| Fattura di acquisto | Affitti, leasing, rate dell'assicurazione, abbonamenti software |
+| Fattura d'acquisto | Affitti, leasing, rate dell'assicurazione, abbonamenti software |
 | Pagamento | Rate di prestiti, ordini permanenti di pagamento |
 | Busta paga | Personale con stipendio fisso |
 | Scrittura contabile | Imputare mese per mese un risconto attivo, un rateo mensile |

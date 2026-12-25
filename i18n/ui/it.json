@@ -23,7 +23,7 @@
   "home": {
     "description": "Imparare a usare il software di contabilità Manager.io, dalla prima fattura ai rendiconti di fine esercizio. Guide in linguaggio semplice, con esempi interattivi, per titolari d'azienda e commercialisti.",
     "title": "Imparare Manager, un passo chiaro alla volta",
-    "intro": "Tutto ciò che serve per tenere la contabilità in Manager.io: dall'installazione e dall'invio della prima fattura fino all'inventario, alle valute estere e alla chiusura d'esercizio. Molte guide hanno esempi da modificare per vedere come reagiscono i conti.",
+    "intro": "Tutto ciò che serve per tenere la contabilità in Manager.io: dall'installazione e dall'invio della prima fattura fino all'inventario, alle valute estere e alla fine dell'esercizio. Molte guide hanno esempi da modificare per vedere come reagiscono i conti.",
     "card1Label": "Per chi è nuovo di Manager",
     "card1Title": "Per iniziare",
     "card1Text": "Installare Manager, creare un'azienda e registrare una vendita e una spesa in circa mezz'ora.",
@@ -31,8 +31,8 @@
     "card2Title": "Basi di contabilità",
     "card2Text": "Non servono conoscenze di contabilità. Per capire che cosa significano i numeri basta giocarci.",
     "card3Label": "Sono un commercialista",
-    "card3Title": "Manager per i commercialisti",
-    "card3Text": "Per chi conosce già dare e avere: come funzionano in Manager il libro mastro, i conti di controllo e la chiusura d'esercizio."
+    "card3Title": "Manager per commercialisti e contabili",
+    "card3Text": "Per chi conosce già dare e avere: come funzionano in Manager il libro mastro, i conti di controllo e la fine dell'esercizio."
   },
   "notFound": {
     "title": "Pagina non trovata",
@@ -58,7 +58,7 @@
     },
     "accountants": {
       "title": "Per i commercialisti",
-      "description": "In che cosa il libro mastro, i conti di controllo, i saldi iniziali e la chiusura d'esercizio di Manager differiscono dai sistemi già noti."
+      "description": "In che cosa il libro mastro, i conti di controllo, i saldi iniziali e la fine dell'esercizio di Manager differiscono dai sistemi già noti."
     },
     "banking": {
       "title": "Banca e cassa",
@@ -66,11 +66,11 @@
     },
     "sales": {
       "title": "Vendite",
-      "description": "Clienti, preventivi, ordini, fatture, note di credito e incasso dei pagamenti."
+      "description": "Clienti, preventivi, ordini di vendita, fatture, note di credito e incasso dei pagamenti."
     },
     "purchases": {
       "title": "Acquisti",
-      "description": "Fornitori, ordini d'acquisto, fatture d'acquisto, note di addebito e rimborsi spese."
+      "description": "Fornitori, ordini d'acquisto, fatture d'acquisto, note di addebito e note spese."
     },
     "inventory": {
       "title": "Inventario",
@@ -78,15 +78,15 @@
     },
     "payroll": {
       "title": "Dipendenti e buste paga",
-      "description": "Dipendenti, buste paga e voci della busta paga."
+      "description": "Dipendenti, buste paga ed elementi della busta paga."
     },
     "assets": {
       "title": "Beni e titolari",
       "description": "Immobilizzazioni, ammortamento, immobilizzazioni immateriali, investimenti, conti capitale e conti speciali."
     },
     "tax": {
-      "title": "Tasse",
-      "description": "Codici tassazione, imposte nelle fatture, rendiconti fiscali e ritenuta d'acconto."
+      "title": "Imposte",
+      "description": "Codici di tassazione, imposte nelle fatture, rendiconti fiscali e ritenuta d'acconto."
     },
     "currencies": {
       "title": "Multivaluta",
@@ -94,11 +94,11 @@
     },
     "reports": {
       "title": "Rendiconti",
-      "description": "Il Sommario, i bilanci e tutti i rendiconti predefiniti."
+      "description": "La scheda Sommario, i prospetti di bilancio e tutti i rendiconti predefiniti."
     },
     "customize": {
       "title": "Personalizza",
-      "description": "Campi personalizzati, temi, piè di pagina, email, transazioni ricorrenti e strumenti in blocco."
+      "description": "Campi personalizzati, temi, piè di pagina, email, transazioni ricorrenti e strumenti per operazioni in blocco."
     },
     "admin": {
       "title": "Dati, utenti ed edizioni",

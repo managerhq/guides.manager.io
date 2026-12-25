@@ -1,6 +1,7 @@
 ---
 title: "Choisir vos onglets"
 description: "Une nouvelle entreprise a quatre onglets. Activez les autres à mesure que vous en avez besoin. Lesquels choisir pour les types d'entreprise courants."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager sait faire beaucoup de choses, et la plupart des entreprises n'en utilisent qu'une partie. Une nouvelle entreprise affiche donc quatre onglets qui sont toujours présents :
 
@@ -40,7 +41,7 @@ Moins d'onglets, c'est aussi un programme plus simple partout ailleurs. Les comp
 
 | Onglet | Vous pouvez vous en passer si |
 |---|---|
-| `Customers`, `Sales Invoices` | Tout le monde vous paie sur-le-champ. Enregistrez une recette et saisissez le nom de l'acheteur |
+| `Customers`, `Sales Invoices` | Tout le monde vous paie sur-le-champ. Enregistrez un reçu et saisissez le nom de l'acheteur |
 | `Suppliers`, `Purchase Invoices` | Vous payez tout au moment de l'achat, même si le vendeur vous remet une facture. Enregistrez un paiement |
 | `Sales Quotes`, `Sales Orders`, `Purchase Quotes`, `Purchase Orders` | Vous n'avez pas besoin de ces documents. Aucun d'eux ne modifie vos comptes |
 | `Inter Account Transfers` | Vous avez un seul compte bancaire ou de trésorerie |
@@ -76,7 +77,7 @@ Moins d'onglets, c'est aussi un programme plus simple partout ailleurs. Les comp
 | `Debit Notes` | Les réductions de ce que vous devez à un fournisseur | `Purchase Invoices` |
 | `Goods Receipts` | Les marchandises arrivées de chez les fournisseurs | `Suppliers` |
 | `Inventory Items` | Les marchandises que vous achetez, fabriquez et vendez | |
-| `Inventory Transfers` | Le stock déplacé d'un emplacement à un autre | `Inventory Items` |
+| `Inventory Transfers` | Le stock déplacé d'une localisation à une autre | `Inventory Items` |
 | `Inventory Write-offs` | Le stock perdu, endommagé ou consommé | `Inventory Items` |
 | `Production Orders` | La transformation de matières en produits finis | `Inventory Items` |
 | `Projects` | Les revenus et les coûts de chaque chantier ou mission | |

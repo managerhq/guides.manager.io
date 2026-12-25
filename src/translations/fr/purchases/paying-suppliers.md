@@ -1,6 +1,7 @@
 ---
 title: "Payer les fournisseurs"
 description: "Enregistrez le paiement des factures des fournisseurs, les paiements partiels, les paiements d'avance et les compensations."
+sourceHash: "f6985db32757"
 ---
 Lorsque vous payez la facture d'un fournisseur, vous enregistrez un paiement sur le compte `Accounts payable`. La dépense a été comptée au moment où vous avez saisi la facture d'achat : le paiement ne doit donc pas aller une seconde fois sur un compte de dépenses.
 
@@ -86,7 +87,7 @@ Dans la plupart des pays, un escompte pour paiement anticipé abaisse le prix, d
 
 ## Un fournisseur vous accorde un crédit
 
-Si le fournisseur réduit ce que vous lui devez, saisissez une [note de débit](/purchases/debit-notes/). S'il vous renvoie de l'argent, enregistrez une recette provenant du fournisseur sur `Accounts payable`.
+Si le fournisseur réduit ce que vous lui devez, saisissez une [note de débit](/purchases/debit-notes/). S'il vous renvoie de l'argent, enregistrez un reçu provenant du fournisseur sur `Accounts payable`.
 
 ## Compenser avec le solde d'un client
 

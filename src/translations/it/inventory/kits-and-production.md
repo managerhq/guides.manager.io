@@ -22,7 +22,7 @@ Andare in `Settings` → `Inventory Kits` e fare clic su `New Inventory Kit`.
 | `Item code`, `Item name` | Come il kit compare sui documenti |
 | `Unit Name` | Facoltativo |
 | `Bill of materials` | Gli articoli di inventario contenuti in un kit e la quantità di ciascuno |
-| Campi di `Autofill` | Descrizione, prezzo di vendita e aliquota fiscale predefiniti |
+| Campi di `Autofill` | Descrizione, prezzo di vendita e codice di tassazione predefiniti |
 | `Custom income account` | Se le vendite dei kit devono essere registrate in un conto diverso da `Inventory - sales` |
 
 ### Vendere un kit
@@ -90,7 +90,7 @@ La casella `Add non-inventory cost into production` sposta un importo da un altr
 
 ### Eseguire poi la correzione del costo dell'inventario
 
-Il costo di un articolo finito dipende dai costi unitari dei suoi materiali, e il costo unitario dell'articolo finito stesso viene impostato dalla funzione `Inventory Cost Correction`. Eseguirla dopo aver inserito gli ordini di produzione. Gestisce anche le catene, in cui il prodotto di un ordine di produzione è il materiale di un altro. Vedere [Calcolo del costo dell'inventario](/inventory/costing/).
+Il costo di un articolo finito dipende dai costi unitari dei suoi materiali, e il costo unitario dell'articolo finito stesso viene impostato dalla funzione `Inventory Cost Correction`. Eseguirla dopo aver inserito gli ordini di produzione. Gestisce anche le catene, in cui il prodotto di un ordine di produzione è il materiale di un altro. Vedere [Valorizzazione dell'inventario](/inventory/costing/).
 
 ### Riparazioni e migliorie a un articolo in magazzino
 

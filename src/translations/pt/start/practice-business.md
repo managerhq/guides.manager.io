@@ -20,7 +20,7 @@ O nome no canto superior esquerdo do ecrã é o do negócio em que está a traba
 - Ative um separador sobre o qual tem dúvidas e veja o que acrescenta, antes de o ativar no seu negócio real. Consulte [Escolher os separadores](/start/tabs/).
 - Introduza uma transação e veja em `Summary` que contas se alteraram. Depois abra o valor para ver o lançamento que lhe deu origem.
 - Veja quando aparecem as contas incorporadas. Crie um ativo fixo, registe tempo faturável ou adicione um código de imposto, e observe o [plano de contas](/accountants/chart-of-accounts/).
-- Assinale `Show balances on cash basis` em `Summary` e compare. Consulte [O separador Resumo](/reports/summary/).
+- Marque `Show balances on cash basis` em `Summary` e compare. Consulte [O separador Resumo](/reports/summary/).
 - Construa um plano de contas com grupos antes de se comprometer com ele.
 - Desenhe um [campo personalizado](/customize/custom-fields/) ou um [tema](/customize/themes-and-footers/) e veja os documentos que produz.
 - Ensaie uma [operação em lote](/customize/lists-and-bulk-tools/) ou a importação de um extrato bancário antes de a executar com dados reais.

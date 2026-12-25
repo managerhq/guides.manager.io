@@ -1,6 +1,7 @@
 ---
 title: "Dobropisy a vrátenie peňazí"
 description: "Znížte sumu, ktorú zákazník dlhuje, pri vrátení tovaru, chybách alebo zľavách a vráťte mu peniaze."
+sourceHash: "d6652e82c708"
 ---
 Dobropis je opakom faktúry. Znižuje sumu, ktorú vám zákazník dlhuje, a o rovnakú sumu znižuje vaše výnosy. Použite ho, keď:
 
@@ -9,7 +10,7 @@ Dobropis je opakom faktúry. Znižuje sumu, ktorú vám zákazník dlhuje, a o r
 - sa po fakturácii dohodnete na zľave, alebo
 - faktúra nemala byť vystavená a zákazník ju už má.
 
-Kartu `Credit Notes` zapnite cez `Customize`.
+Kartu `Credit Notes` zapnite cez `Customize`. Manager takto na obrazovke nazýva dobropisy vystavené zákazníkom.
 
 ## Vytvorenie dobropisu
 
@@ -33,13 +34,13 @@ Množstvá a sumy zadávajte ako kladné čísla. Dobropis už sám znamená „
 Ak dávate zľavu na skladovú položku a tovar zostáva zákazníkovi, nechajte v tomto riadku pole `Qty` prázdne a sumu zľavy zadajte do poľa `Unit price`. Bez množstva dobropis zníži výnosy a zásoby nechá bez zmeny.
 :::
 
-Ak používate dodacie listy a nezačiarknete `Also acts as delivery note`, vrátenie tovaru zaznamenajte [dodacím listom](/sales/delivery-notes/) so záporným údajom v poli `Qty`.
+Ak používate dodacie listy a nezaškrtnete `Also acts as delivery note`, vrátenie tovaru zaznamenajte [dodacím listom](/sales/delivery-notes/) so záporným údajom v poli `Qty`.
 
 ## Čo dobropis urobí
 
 Dobropis na 200 plus 10 % daň:
 
-| Účet | Má dať | Dal |
+| Účet | Debet | Kredit |
 |---|--:|--:|
 | Predaj | 200.00 | |
 | Splatná daň | 20.00 | |
@@ -71,7 +72,7 @@ Predaj zaznamenaný príjmom bez faktúry nikdy neprešiel cez účet `Accounts 
 
 1. Otvorte pôvodný príjem a kliknite na `Clone`, alebo začnite cez `New Receipt`.
 2. Ponechajte jeden riadok za každú vec, za ktorú vraciate peniaze, s rovnakým údajom v poli `Item` alebo `Account` a s rovnakým údajom v poli `Tax Code` ako pri predaji.
-3. Pri tovare, ktorý sa vracia, zadajte do poľa `Qty` záporné číslo. Ak stĺpec `Qty` nevidíte, začiarknite `Column` → `Qty`. Pri zľave bez vrátenia tovaru nechajte pole `Qty` prázdne a sumu zadajte ako záporné číslo.
+3. Pri tovare, ktorý sa vracia, zadajte do poľa `Qty` záporné číslo. Ak stĺpec `Qty` nevidíte, zaškrtnite `Column` → `Qty`. Pri zľave bez vrátenia tovaru nechajte pole `Qty` prázdne a sumu zadajte ako záporné číslo.
 4. `Create`. Príjem má záporný súčet: peniaze odchádzajú z bankového účtu a výnosy aj daň klesajú.
 
 ::: warning Predaj položiek nevracajte platbou

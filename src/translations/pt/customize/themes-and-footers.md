@@ -6,7 +6,7 @@ Três coisas controlam o aspeto de um documento impresso:
 
 | O quê | Controla | Esforço |
 |---|---|---|
-| Detalhes da empresa | O seu nome, endereço e logotipo no topo | Um minuto |
+| Detalhes da empresa | O seu nome, endereço e logótipo no topo | Um minuto |
 | Rodapés | Texto no fim: dados para pagamento, condições, notas | Alguns minutos |
 | Temas | Todo o layout | Mais. Exige HTML, ou ajuda |
 
@@ -14,7 +14,7 @@ A maioria das empresas só precisa dos dois primeiros.
 
 ## Detalhes da empresa
 
-`Settings` → `Business Details`. Introduza o seu nome e endereço e adicione o seu logotipo em `Image`. Aparecem em todos os documentos.
+`Settings` → `Business Details`. Introduza o seu nome e endereço e adicione o seu logótipo em `Image`. Aparecem em todos os documentos.
 
 ## Rodapés
 
@@ -28,7 +28,7 @@ Um rodapé é um bloco de texto impresso no fim de um documento. Rodapés típic
 ### Criar um rodapé
 
 1. Vá a `Settings` → `Footers`.
-2. Escolha o tipo de documento: faturas de venda, orçamentos de venda, ordens de compra, recibos de vencimento e assim por diante. Cada tipo tem a sua própria lista.
+2. Escolha o tipo de documento: faturas de venda, orçamentos de vendas, ordens de compra, recibos de vencimento e assim por diante. Cada tipo tem a sua própria lista.
 3. Clique em `New Footer`.
 4. Introduza um `Name` para sua própria referência e o `Content`.
 

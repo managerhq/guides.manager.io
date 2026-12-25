@@ -87,6 +87,6 @@ Se quem comprou a pronto pagamento também está criado como cliente e prefere f
 | A fatura tem um erro e ainda não foi enviada | Edite a fatura |
 | A fatura foi enviada e é preciso anular uma parte | Nota de crédito para essa parte |
 | A fatura foi enviada e está totalmente errada | Nota de crédito pelo valor total e, depois, uma nova fatura correta |
-| Reembolsa-se uma venda a pronto pagamento sem fatura | Um recibo negativo. Veja [Reembolsar uma venda a pronto pagamento](#refunding-a-cash-sale) |
+| Reembolsa-se uma venda a pronto pagamento sem fatura | Um recibo negativo. Consulte [Reembolsar uma venda a pronto pagamento](#refunding-a-cash-sale) |
 | O cliente pagou a mais por engano | Nenhuma nota de crédito. O pagamento em excesso já é um crédito. Reembolse-o com um pagamento ou deixe-o para a próxima fatura |
 | Um cliente nunca vai pagar | Nota de crédito, se as regras fiscais permitirem recuperar o imposto; caso contrário, um [movimento do diário](/accountants/journal-entries/) de dívida incobrável |

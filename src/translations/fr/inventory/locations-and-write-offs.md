@@ -1,6 +1,7 @@
 ---
 title: "Localisations, transferts et radiations"
 description: "Suivez le stock en plusieurs endroits, déplacez-le de l'un à l'autre et enregistrez le stock perdu, endommagé ou utilisé."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Localisations d'inventaire
 
@@ -24,7 +25,7 @@ Dès que vous avez plus d'une localisation, les documents qui déplacent physiqu
 | Bon de livraison | `From` |
 | Facture de vente avec `Also acts as delivery note` | `Inventory Location` |
 | Facture d'achat avec `Also acts as goods receipt` | `Inventory Location` |
-| Reçu, paiement ou demande de remboursement comportant un item d'inventaire | `Inventory Location` |
+| Reçu, paiement ou note de frais comportant un item d'inventaire | `Inventory Location` |
 | Radiation de stock, ordre de production | `Inventory Location` |
 
 Si vous laissez le champ vide, la localisation par défaut est utilisée.
@@ -71,7 +72,7 @@ Activez l'onglet `Inventory Write-offs`. Cliquez sur `New Write-off`.
 | `Inventory Location` | L'endroit où se trouvait le stock |
 | `Description` | La raison |
 | Lignes | `Inventory Item`, `Qty` |
-| `Account` | Le compte de charges qui reçoit le coût. Conservez le compte par défaut pour les pertes ordinaires |
+| `Account` | Le compte de dépenses qui reçoit le coût. Conservez le compte par défaut pour les pertes ordinaires |
 | `Tax Code` | Si vos règles fiscales imposent une taxe sur les marchandises prélevées pour un usage propre |
 | `Project`, `Division` | Si vous les utilisez |
 
@@ -90,8 +91,8 @@ Radiation de 3 unités dont le coût unitaire est de 6.00 :
 
 | Situation | Compte |
 |---|---|
-| Échantillons offerts | Un compte de charges de marketing |
-| Marchandises utilisées au bureau | Le compte de charges correspondant |
+| Échantillons offerts | Un compte de dépenses de marketing |
+| Marchandises utilisées au bureau | Le compte de dépenses correspondant |
 | Stock transformé en équipement pour l'entreprise | `Fixed assets, at cost`, puis l'immobilisation |
 | Marchandises prélevées par le propriétaire | `Capital Accounts` → le propriétaire, en tant que retraits |
 

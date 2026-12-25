@@ -1,6 +1,7 @@
 ---
 title: "Todas las configuraciones"
 description: "Referencia: todo lo que hay en la pestaña Configuración, en el orden en que se muestra, con lo que hace y la guía que lo explica."
+sourceHash: "6cd77df801e3"
 ---
 La pestaña `Settings` muestra mosaicos en orden alfabético. Los que están en uso aparecen arriba; los que usted no ha usado aparecen atenuados debajo de una línea. Algunos solo aparecen cuando está activada una pestaña de la que dependen.
 

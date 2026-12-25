@@ -2,6 +2,7 @@
 title: "Configurer votre vraie entreprise"
 navTitle: "Liste de contrôle de configuration"
 description: "Une liste de contrôle pour configurer une vraie entreprise dans Manager, dans l'ordre qui oblige le moins à revenir en arrière."
+sourceHash: "f716d3b98d47"
 ---
 Parcourez cette liste une fois. La plupart des étapes prennent une minute. Chacune renvoie au guide qui l'explique.
 
@@ -32,7 +33,7 @@ Parcourez cette liste une fois. La plupart des étapes prennent une minute. Chac
 
 Sautez cette partie si l'entreprise est toute nouvelle.
 
-Choisissez une date de début, en général le premier jour d'un exercice ou d'un mois. Saisissez ensuite ce que l'entreprise possédait et devait la veille de cette date.
+Choisissez une date de démarrage, en général le premier jour d'un exercice ou d'un mois. Saisissez ensuite ce que l'entreprise possédait et devait la veille de cette date.
 
 | Étape | Où |
 |---|---|
@@ -49,8 +50,8 @@ Les instructions complètes se trouvent dans [Soldes d'ouverture](/accountants/s
 
 | Étape | Où | Guide |
 |---|---|---|
-| Activer la numérotation automatique des factures et les conditions de paiement par défaut | `Form Defaults` dans l'onglet `Sales Invoices` | [Listes et outils de traitement par lots](/customize/lists-and-bulk-tools/) |
-| Ajouter des instructions de paiement aux factures | `Settings` → `Footers` | [Thèmes et bas de page](/customize/themes-and-footers/) |
+| Activer la numérotation automatique des factures et les conditions de paiement par défaut | `Form Defaults` dans l'onglet `Sales Invoices` | [Listes et outils de traitement en lot](/customize/lists-and-bulk-tools/) |
+| Ajouter des instructions de paiement aux factures | `Settings` → `Footers` | [Thèmes et pieds de page](/customize/themes-and-footers/) |
 | Configurer le courriel | `Settings` → `Email Settings` | [Courriel](/customize/email/) |
 
 ## Protéger votre travail
@@ -58,12 +59,12 @@ Les instructions complètes se trouvent dans [Soldes d'ouverture](/accountants/s
 | Étape | Guide |
 |---|---|
 | Faire une sauvegarde et décider à quelle fréquence vous en ferez | [Sauvegarder et restaurer](/admin/backup/) |
-| Dans l'édition serveur ou cloud, ajouter les utilisateurs et définir ce que chacun peut faire | [Utilisateurs et autorisations](/admin/users-and-permissions/) |
+| Dans l'édition serveur ou cloud, ajouter les utilisateurs et définir ce que chacun peut faire | [Utilisateurs et permissions](/admin/users-and-permissions/) |
 
 ## Vérifier
 
 Ouvrez l'onglet `Summary`.
 
-- Le compte `Cash & cash equivalents` est-il égal au total de vos soldes bancaires réels à la date de début, augmenté ou diminué de ce que vous avez saisi depuis ?
+- Le compte `Cash & cash equivalents` est-il égal au total de vos soldes bancaires réels à la date de démarrage, augmenté ou diminué de ce que vous avez saisi depuis ?
 - Les comptes `Accounts receivable` et `Accounts payable` correspondent-ils à ce que les clients vous doivent et à ce que vous devez aux fournisseurs ?
 - Y a-t-il une ligne `Suspense` ? Si oui, cliquez dessus et corrigez ce qu'elle contient. Voir [Le compte d'attente](/accountants/suspense/).

@@ -4,7 +4,7 @@ description: "O que é um item de inventário, como criá-lo e o que acontece qu
 ---
 Um item de inventário é algo físico que compra ou fabrica, guarda e vende. O Manager acompanha duas coisas a seu respeito: **quantas unidades** tem e **quanto lhe custaram**.
 
-Use itens de inventário quando precisar de conhecer as quantidades ou o lucro de cada produto. Se vende apenas serviços, ou se compra mercadorias e as consome de imediato, não precisa deles. Para serviços e taxas que factura repetidamente, use itens sem inventário: consulte [Facturas de venda](/sales/sales-invoices/).
+Use itens de inventário quando precisar de conhecer as quantidades ou o lucro de cada produto. Se vende apenas serviços, ou se compra mercadorias e as consome de imediato, não precisa deles. Para serviços e taxas que fatura repetidamente, use itens sem inventário: consulte [Faturas de venda](/sales/sales-invoices/).
 
 ## A ideia num parágrafo
 
@@ -28,7 +28,7 @@ Ative `Inventory Items` em `Customize`. Abra o separador e clique em `New Invent
 | `Autofill` → `Line description` | Texto colocado na linha quando o item é escolhido |
 | `Autofill` → `Purchases` → `Unit price` | O seu preço de compra habitual |
 | `Autofill` → `Sales` → `Unit price` | O seu preço de venda habitual |
-| `Autofill` → `Tax Code` | O código do imposto colocado na linha |
+| `Autofill` → `Tax Code` | O código de imposto colocado na linha |
 | `Hide item name on printed documents` | Imprime apenas o código |
 | `Inactive` | Oculta um item que já não vende |
 
@@ -47,7 +47,7 @@ Quando adiciona o seu primeiro item, aparecem quatro contas no seu plano de cont
 
 ## Comprar mercadorias
 
-Escolha o item na linha de uma factura de compra (ou de um pagamento, se pagar no momento). Introduza a quantidade e o preço que pagou.
+Escolha o item na linha de uma fatura de compra (ou de um pagamento, se pagar no momento). Introduza a quantidade e o preço que pagou.
 
 Uma compra de 10 unidades a 5.00:
 
@@ -60,7 +60,7 @@ Ainda não há despesa.
 
 ## Vender mercadorias
 
-Escolha o item na linha de uma factura de venda (ou de um recibo, numa venda a dinheiro). Introduza a quantidade e o preço de venda.
+Escolha o item na linha de uma fatura de venda (ou de um recibo, numa venda a dinheiro). Introduza a quantidade e o preço de venda.
 
 Uma venda de 4 unidades a 12.00, que custaram 5.00 cada:
 
@@ -74,23 +74,23 @@ Uma venda de 4 unidades a 12.00, que custaram 5.00 cada:
 Lucro bruto: 28.00. Nunca tem de escrever o segundo par de linhas. O Manager acrescenta-as, usando o custo unitário do item na data da venda.
 
 ::: warning Duas coisas que tem de fazer para que isto funcione
-**1. Diga ao Manager quando as mercadorias chegam e saem fisicamente.** Uma factura altera quem é o dono das mercadorias. Não as coloca nem as retira da sua prateleira, a menos que marque `Also acts as goods receipt` (facturas de compra) ou `Also acts as delivery note` (facturas de venda), ou que introduza recibos de mercadorias e notas de entrega em separado. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
+**1. Diga ao Manager quando as mercadorias chegam e saem fisicamente.** Uma fatura altera quem é o dono das mercadorias. Não as coloca nem as retira da sua prateleira, a menos que marque `Also acts as goods receipt` (faturas de compra) ou `Also acts as delivery note` (faturas de venda), ou que introduza recibos de mercadorias e notas de entrega em separado. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
 
 **2. Mantenha os custos unitários atualizados.** O custo de uma venda provém do custo unitário do item, e os custos unitários são atualizados quando executa `Inventory Cost Correction`. Se um item não tiver custo unitário, as suas vendas são registadas com custo zero. Consulte [Custeio do inventário](/inventory/costing/).
 :::
 
 ## Devoluções e trocas
 
-As mercadorias devolvidas por um cliente a quem emitiu uma factura são registadas com uma [nota de crédito](/sales/credit-notes/). As mercadorias que devolve a um fornecedor que lhe emitiu uma factura são registadas com uma [nota de débito](/purchases/debit-notes/).
+As mercadorias devolvidas por um cliente a quem emitiu uma fatura são registadas com uma [nota de crédito](/sales/credit-notes/). As mercadorias que devolve a um fornecedor que lhe emitiu uma fatura são registadas com uma [nota de débito](/purchases/debit-notes/).
 
-Quando não existe factura, porque as mercadorias foram pagas no momento, pode registar uma troca num único documento. Dê a cada item a sua própria linha e introduza uma quantidade **negativa** para o item que é devolvido.
+Quando não existe fatura, porque as mercadorias foram pagas no momento, pode registar uma troca num único documento. Dê a cada item a sua própria linha e introduza uma quantidade **negativa** para o item que é devolvido.
 
 | Quem | Documento | Quantidade positiva | Quantidade negativa |
 |---|---|---|---|
 | Um cliente troca um item | Recibo | O item que o cliente leva | O item que o cliente devolve |
 | Troca um item com um fornecedor | Pagamento | O item que recebe | O item que devolve |
 
-No item devolvido, use o mesmo preço e o mesmo código do imposto da venda ou da compra original. O total é a diferença de preço. Um total negativo significa que o dinheiro segue no sentido contrário: num recibo, está a reembolsar o cliente.
+No item devolvido, use o mesmo preço e o mesmo código de imposto da venda ou da compra original. O total é a diferença de preço. Um total negativo significa que o dinheiro segue no sentido contrário: num recibo, está a reembolsar o cliente.
 
 ::: example
 Um cliente que pagou 195 em dinheiro por um candeeiro devolve-o e leva, em vez dele, um kit de candeeiro com o preço de 87. Introduza um recibo com duas linhas: kit de candeeiro, quantidade 1, preço 87, e candeeiro, quantidade −1, preço 195. O total é −108, o valor que devolve ao cliente. Os candeeiros aumentam uma unidade e os kits de candeeiro diminuem uma unidade.
@@ -118,7 +118,7 @@ Clique em qualquer valor para ver as transações que lhe deram origem.
 Para uma pequena loja ou um comerciante que não precisa de notas de entrega nem de recibos de mercadorias:
 
 1. Ative `Inventory Items`, `Suppliers`, `Purchase Invoices` e, se vender a crédito, `Customers` e `Sales Invoices`.
-2. Em `Form Defaults` das facturas de compra, marque `Also acts as goods receipt`. Em `Form Defaults` das facturas de venda, marque `Also acts as delivery note`.
+2. Em `Form Defaults` das faturas de compra, marque `Also acts as goods receipt`. Em `Form Defaults` das faturas de venda, marque `Also acts as delivery note`.
 3. Crie os seus itens com os preços de venda.
 4. Introduza as compras e as vendas à medida que acontecem.
 5. Uma vez por mês, ou antes de analisar o lucro, execute `Inventory Cost Correction`.

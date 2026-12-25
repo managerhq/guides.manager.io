@@ -1,6 +1,7 @@
 ---
 title: "Frais de retard et escomptes pour paiement anticipé"
 description: "Facturez des frais aux clients qui paient en retard et récompensez ceux qui paient tôt."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Frais de retard de paiement
 
@@ -48,9 +49,9 @@ Vous pouvez aussi saisir des frais à la main : `New Late Payment Fee`, puis `D
 | Compte | Débit | Crédit |
 |---|--:|--:|
 | Comptes à recevoir (le client, sur cette facture) | 15.00 | |
-| Frais de paiement tardif (produits) | | 15.00 |
+| Frais de paiement tardif (revenus) | | 15.00 |
 
-Le solde dû de la facture augmente du montant des frais. Le compte de produits `Late payment fees` est ajouté à votre plan comptable par Manager. Vous pouvez le renommer ou le déplacer dans un autre groupe sous `Settings` → `Chart of Accounts`.
+Le solde dû de la facture augmente du montant des frais. Le compte de revenus `Late payment fees` est ajouté à votre liste des comptes par Manager. Vous pouvez le renommer ou le déplacer dans un autre groupe sous `Settings` → `Chart of Accounts`.
 
 ## Escomptes pour paiement anticipé
 
@@ -70,7 +71,7 @@ Ce n'est pas la même chose que la colonne `Discount` des lignes. Une remise sur
 
 Le client paie le montant réduit dans le délai. Enregistrez le reçu pour ce que vous avez réellement encaissé.
 
-Il reste alors un petit solde sur la facture : l'escompte. Manager constate que la facture a été payée dans le délai d'escompte et la fait figurer comme escompte en attente dans l'onglet `Credit Notes`. Ouvrez la liste des escomptes en attente, cochez la facture et cliquez sur `New Credit Note`. La note de crédit solde le montant restant et réduit vos produits du montant de l'escompte.
+Il reste alors un petit solde sur la facture : l'escompte. Manager constate que la facture a été payée dans le délai d'escompte et la fait figurer comme escompte en attente dans l'onglet `Credit Notes`. Ouvrez la liste des escomptes en attente, cochez la facture et cliquez sur `New Credit Note`. La note de crédit solde le montant restant et réduit vos revenus du montant de l'escompte.
 
 Pour y avoir droit, le client doit avoir tout payé, sauf l'escompte, avant la date limite. Un paiement partiel d'un montant inférieur n'y donne pas droit.
 
@@ -88,10 +89,10 @@ Le client paie 313.50 le 8e jour. Vous enregistrez un reçu de 313.50 imputé à
 La facture a maintenant le statut `Paid in full`.
 :::
 
-La note de crédit est datée du jour où vous la créez. Elle utilise les mêmes comptes et les mêmes codes de taxation que les lignes de la facture et répartit l'escompte entre elles au prorata, si bien que les produits et la taxe diminuent tous les deux.
+La note de crédit est datée du jour où vous la créez. Elle utilise les mêmes comptes et les mêmes codes de taxation que les lignes de la facture et répartit l'escompte entre elles au prorata, si bien que les revenus et la taxe diminuent tous les deux.
 
 ::: warning Taxe sur l'escompte
-Dans la plupart des pays, un escompte pour paiement anticipé réduit le prix taxable, et c'est ce que fait la note de crédit. Dans certains, la taxe reste due sur le prix total. Si c'est votre cas, modifiez la note de crédit et retirez le code de taxation de ses lignes, afin que la totalité de l'escompte vienne en déduction des produits. Demandez à votre comptable quelle règle s'applique.
+Dans la plupart des pays, un escompte pour paiement anticipé réduit le prix taxable, et c'est ce que fait la note de crédit. Dans certains, la taxe reste due sur le prix total. Si c'est votre cas, modifiez la note de crédit et retirez le code de taxation de ses lignes, afin que la totalité de l'escompte vienne en déduction des revenus. Demandez à votre comptable quelle règle s'applique.
 :::
 
 ### Lorsque le client paie en retard

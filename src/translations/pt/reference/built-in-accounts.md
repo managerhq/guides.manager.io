@@ -28,7 +28,7 @@ O Manager acrescenta contas ao seu [plano de contas](/accountants/chart-of-accou
 | Conta | Aparece quando | Contém |
 |---|---|---|
 | `Accounts payable` | Adiciona um fornecedor | O que deve aos fornecedores |
-| `Tax payable` | Adiciona um código do imposto com uma taxa, na conta predefinida | O imposto cobrado menos o imposto pago: o que deve à autoridade tributária |
+| `Tax payable` | Adiciona um código de imposto com uma taxa, na conta predefinida | O imposto cobrado menos o imposto pago: o que deve à autoridade tributária |
 | `Employee clearing account` | Adiciona um trabalhador | O que deve aos trabalhadores, ou o que eles lhe devem |
 | `Expense claims` | Adiciona um pagador de reembolsos de despesa | O que deve às pessoas que pagaram custos da empresa |
 | `Withholding tax payable` | Ativa esta opção em `Settings` → `Withholding tax` | O imposto que reteve aos fornecedores e deve à autoridade tributária |
@@ -62,9 +62,9 @@ O Manager acrescenta contas ao seu [plano de contas](/accountants/chart-of-accou
 | Eliminações de inventário | Regista uma eliminação de inventário | O custo das mercadorias eliminadas |
 | `Billable expenses - cost` | Ativa as despesas faturáveis | O custo das despesas refaturadas |
 | `Fixed assets - depreciation` | Adiciona um ativo fixo | A depreciação do período |
-| `Fixed assets - loss on disposal` | Aliena um ativo fixo | O valor contabilístico dos ativos alienados, menos o produto da venda |
+| `Fixed assets - loss on disposal` | Aliena um ativo fixo | O valor registado dos ativos alienados, menos o produto da venda |
 | `Intangible assets - amortization` | Adiciona um ativo intangível | A amortização do período |
-| `Intangible assets - loss on disposal` | Aliena um ativo intangível | O valor contabilístico dos ativos intangíveis alienados, menos o produto da venda |
+| `Intangible assets - loss on disposal` | Aliena um ativo intangível | O valor registado dos ativos intangíveis alienados, menos o produto da venda |
 | `Foreign exchange gains (losses)` | Adiciona uma moeda estrangeira | Os ganhos e as perdas cambiais, realizados e não realizados |
 | `Rounding expense` | Utiliza `Rounding` numa fatura de venda | As diferenças de arredondamento |
 

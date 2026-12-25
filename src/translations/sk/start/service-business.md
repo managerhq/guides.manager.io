@@ -2,6 +2,7 @@
 title: "Nastavenie jednočlennej firmy poskytujúcej služby"
 navTitle: "Jednočlenná firma poskytujúca služby"
 description: "Nastavenie pre ľudí na voľnej nohe, konzultantov, remeselníkov a ďalšie samostatne zárobkovo činné osoby, ktoré predávajú svoj čas. Ktoré karty zapnúť, ktoré účty vytvoriť a čo vynechať."
+sourceHash: "dbb04d141310"
 ---
 Toto nastavenie je pre vás vhodné, ak pracujete sami na seba a predávate služby: účtovník, právnik, konzultant, inštalatér, tesár, opravár, dizajnér, vývojár. Nemáte zásoby ani zamestnancov, za veci zvyčajne platíte hneď pri nákupe a nemáte spoločníkov.
 
@@ -76,7 +77,7 @@ Ak musíte na svoje služby účtovať daň z obratu, DPH alebo GST, vytvorte da
 | Klient sa pýta na cenu | Predajnú ponuku. Keď ju prijme, vytvorte z nej faktúru tlačidlom `Copy to` |
 | Pracujete od hodiny | Fakturovateľný čas, priebežne. Vyfakturujete ho, keď klientovi vystavujete faktúru |
 | Dokončíte zákazku | Predajnú faktúru |
-| Klient zaplatí | Príjem priradený k faktúre. Pozrite si [Prijímanie úhrad](/sales/getting-paid/) |
+| Klient zaplatí | Príjem priradený k faktúre. Pozrite si [Prijímanie platieb](/sales/getting-paid/) |
 | Kúpite niečo pre firmu z firemného účtu | Platbu na nákladový účet |
 | Kúpite niečo pre firmu za vlastné peniaze | Nárok na výdavok, kde v poli `Paid by` uvediete seba |
 | Kúpite materiál na zákazku jedného klienta | Platbu na účet `Billable expenses` s vybraným klientom |

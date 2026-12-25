@@ -1,6 +1,7 @@
 ---
 title: "Recibos y pagos"
 description: "Registre el dinero que entra y el que sale. Todos los campos de los formularios, con los casos más habituales explicados paso a paso."
+sourceHash: "1afc8d0c0824"
 ---
 Un **recibo** registra dinero que llega a una cuenta bancaria o de efectivo. Un **pago** registra dinero que sale de una. Entre los dos cubren la mayor parte de lo que registra una pequeña empresa.
 

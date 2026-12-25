@@ -1,6 +1,7 @@
 ---
 title: "Témy a päty"
 description: "Zmeňte vzhľad faktúr a iných dokladov a pridajte do ich dolnej časti text, napríklad bankové údaje a podmienky."
+sourceHash: "6bffc3093548"
 ---
 Vzhľad vytlačeného dokladu určujú tri veci:
 
@@ -56,7 +57,7 @@ Ak chcete vložiť obrázok, napríklad podpis alebo platobný QR kód, musí by
 
 ## Názvy
 
-Každý druh dokladu má zaškrtávacie políčko `Custom title`. Začiarknite ho, ak chcete nahradiť predvolený nadpis: „Daňový doklad“ namiesto „Faktúra“, „Pro forma“ pri ponuke.
+Každý druh dokladu má zaškrtávacie políčko `Custom title`. Zaškrtnite ho, ak chcete nahradiť predvolený nadpis: „Daňový doklad“ namiesto „Faktúra“, „Pro forma“ pri ponuke.
 
 ## Témy
 
@@ -78,7 +79,7 @@ Témy zo starších verzií, napísané v šablónovom jazyku Liquid (spoznáte 
 
 ### Použitie témy
 
-- Na jednom doklade: začiarknite `Custom theme` a vyberte ju.
+- Na jednom doklade: zaškrtnite `Custom theme` a vyberte ju.
 - Na každom novom doklade daného druhu: nastavte ju cez `Form Defaults` na príslušnej karte.
 
 Téma nemá vlastný náhľad. Nechajte si doklad, ktorý tému používa, otvorený na druhej karte prehliadača a po každej zmene ho obnovte.

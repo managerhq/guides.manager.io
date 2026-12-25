@@ -1,8 +1,9 @@
 ---
-title: "Bankové zmierenie"
+title: "Odsúhlasenie bankového účtu"
 description: "Preukážte, že vaše záznamy súhlasia s bankovým výpisom, a nájdite rozdiel, keď nesúhlasia."
+sourceHash: "27eb22e19144"
 ---
-Zosúladenie znamená kontrolu, či zostatok v Manageri súhlasí so zostatkom na vašom bankovom výpise k tomu istému dátumu. Odhalí chýbajúce transakcie, duplicity, nesprávne sumy a transakcie na nesprávnom účte. Robte ho pri každom účte vždy, keď príde výpis.
+Odsúhlasenie znamená kontrolu, či zostatok v Manageri súhlasí so zostatkom na vašom bankovom výpise k tomu istému dátumu. Odhalí chýbajúce transakcie, duplicity, nesprávne sumy a transakcie na nesprávnom účte. Robte ho pri každom účte vždy, keď príde výpis.
 
 ## Princíp
 
@@ -17,9 +18,9 @@ Precvičte si to na príklade nižšie. Na začiatku je v účtovníctve jedna c
 
 <div data-widget="reconciliation"></div>
 
-## Zosúladenie účtu
+## Odsúhlasenie účtu
 
-Zapnite kartu `Bank Reconciliations` cez `Customize`.
+Zapnite kartu `Bank Reconciliations` cez `Customize`. Manager takto na obrazovke nazýva odsúhlasenie bankového účtu.
 
 1. Otvorte kartu `Bank Reconciliations` a kliknite na `New Bank Reconciliation`.
 2. Zadajte:
@@ -35,9 +36,9 @@ Manager porovná zostatok na výpise so súčtom všetkých transakcií na účt
 | `Reconciled` | Obe čísla súhlasia. Máte hotovo |
 | `Not reconciled` | Líšia sa. Stĺpec `Discrepancy` ukazuje, o koľko |
 
-Jednotlivé riadky sa neodškrtávajú. Ak súčty k dátumu výpisu súhlasia, účet je zosúladený.
+Jednotlivé riadky sa neodškrtávajú. Ak súčty k dátumu výpisu súhlasia, účet je odsúhlasený.
 
-Kliknutím na `View` pri bankovom zmierení zobrazíte výpočet, ktorý si môžete vytlačiť do svojej evidencie:
+Kliknutím na `View` pri odsúhlasení zobrazíte výpočet, ktorý si môžete vytlačiť do svojej evidencie:
 
 | Riadok | Význam |
 |---|---|
@@ -45,15 +46,15 @@ Kliknutím na `View` pri bankovom zmierení zobrazíte výpočet, ktorý si mô�
 | `Pending deposit`, `Pending withdrawal` | Jeden riadok za každú transakciu, ktorá k tomu dátumu bola vo vašom účtovníctve, ale banka ju ešte nespracovala |
 | `Adjusted closing balance as per bank statement` | Zostatok na výpise po zohľadnení týchto čakajúcich položiek |
 | `Closing balance as per balance sheet` | Zostatok účtu vo vašom účtovníctve k tomu dátumu |
-| `Discrepancy` | Rozdiel medzi poslednými dvoma. Pri zosúladenom účte nula |
+| `Discrepancy` | Rozdiel medzi poslednými dvoma. Pri odsúhlasenom účte nula |
 
 ## Hľadanie rozdielu
 
 Kliknite na sumu v stĺpci `Discrepancy`. Manager vás kontrolou prevedie:
 
-1. Zobrazí záverečný zostatok, ktorý ste zadali, a ak existuje predchádzajúce bankové zmierenie, aj zostatok z neho. Uistite sa, že ste ich napísali správne.
+1. Zobrazí záverečný zostatok, ktorý ste zadali, a ak existuje predchádzajúce odsúhlasenie, aj zostatok z neho. Uistite sa, že ste ich napísali správne.
 2. Vypíše transakcie, ktoré stále čakajú. Skontrolujte, či niektorá z nich v skutočnosti nedorazila do banky už do dátumu výpisu. Ak áno, kliknite na `Edit` a zadajte dátum zúčtovania.
-3. Vypíše transakcie zúčtované od predchádzajúceho bankového zmierenia, s tlačidlami `New Receipt` a `New Payment` pre riadky, ktoré chýbajú. Čistý pohyb týchto transakcií sa musí rovnať rozdielu medzi oboma záverečnými zostatkami.
+3. Vypíše transakcie zúčtované od predchádzajúceho odsúhlasenia, s tlačidlami `New Receipt` a `New Payment` pre riadky, ktoré chýbajú. Čistý pohyb týchto transakcií sa musí rovnať rozdielu medzi oboma záverečnými zostatkami.
 
 Porovnajte zoznam s výpisom.
 
@@ -71,24 +72,24 @@ Užitočné pomôcky:
 - **Rozdiel sa rovná sume jednej transakcie:** táto transakcia chýba alebo je zadaná dvakrát.
 - **Rozdiel je dvojnásobkom sumy jednej transakcie:** príjem bol zadaný ako platba alebo naopak.
 - **Rozdiel je deliteľný 9:** boli zamenené dve číslice, napríklad namiesto 540 ste napísali 450.
-- **Zoznam je dlhý:** Manager ponúkne možnosť zadať záverečný zostatok k dátumu uprostred obdobia. Odčítajte zostatok z toho dňa z výpisu a zadajte ho. Polovica, ktorá súhlasí, je tým zosúladená a vy kontrolujete už len druhú polovicu. Opakujte to a čoskoro budete prezerať niekoľko dní namiesto celého mesiaca.
-- **Rozdiel existuje už od skoršieho výpisu:** najprv zosúlaďte skorší dátum. Postupujte dopredu od posledného dátumu, ktorý bol zosúladený.
+- **Zoznam je dlhý:** Manager ponúkne možnosť zadať záverečný zostatok k dátumu uprostred obdobia. Odčítajte zostatok z toho dňa z výpisu a zadajte ho. Polovica, ktorá súhlasí, je tým odsúhlasená a vy kontrolujete už len druhú polovicu. Opakujte to a čoskoro budete prezerať niekoľko dní namiesto celého mesiaca.
+- **Rozdiel existuje už od skoršieho výpisu:** najprv odsúhlaste skorší dátum. Postupujte dopredu od posledného dátumu, ktorý bol odsúhlasený.
 
-Keď príčinu odstránite, stav sa sám zmení na `Reconciled`. Bankové zmierenie nemusíte upravovať.
+Keď príčinu odstránite, stav sa sám zmení na `Reconciled`. Odsúhlasenie nemusíte upravovať.
 
 ## Šeky a vklady na ceste
 
 Šek vypísaný 28. júna, ktorý banka spracuje 3. júla, je správne na oboch miestach:
 
 - Vo vašom účtovníctve peniaze odišli 28. júna. Výkaz ziskov a strát za jún a súvaha k 30. júnu ich zahŕňajú.
-- Na výpise k 30. júnu sa neobjaví. Jeho dátum zúčtovania je 3. júla, takže bankové zmierenie k 30. júnu ho vynechá.
+- Na výpise k 30. júnu sa neobjaví. Jeho dátum zúčtovania je 3. júla, takže odsúhlasenie k 30. júnu ho vynechá.
 
-Preto musí mať účet začiarknuté `Can have pending transactions`: každá transakcia tak dostane dátum zúčtovania oddelený od svojho vlastného dátumu.
+Preto musí mať účet zaškrtnuté `Can have pending transactions`: každá transakcia tak dostane dátum zúčtovania oddelený od svojho vlastného dátumu.
 
 ## Ako často
 
 Aspoň raz mesačne, pri každom bankovom účte a každej kreditnej karte. Ak výpisy importujete každý týždeň, porovnanie hodnoty `Cleared balance` so zostatkom v banke zaberie zakaždým pár sekúnd.
 
-## Po zosúladení
+## Po odsúhlasení
 
-Karta `Bank and Cash Accounts` zobrazuje dátum v stĺpci `Last Bank Reconciliation`. Keď je celé obdobie zosúladené a skontrolované, zvážte nastavenie [dátumu uzamknutia](/accountants/lock-date/).
+Karta `Bank and Cash Accounts` zobrazuje dátum v stĺpci `Last Bank Reconciliation`. Keď je celé obdobie odsúhlasené a skontrolované, zvážte nastavenie [dátumu uzamknutia](/accountants/lock-date/).

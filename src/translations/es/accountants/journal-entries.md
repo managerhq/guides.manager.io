@@ -1,6 +1,7 @@
 ---
 title: "Asientos de diario"
 description: "Cuándo usar un asiento de diario, cuándo no, cómo rellenar el formulario y ajustes habituales con ejemplos resueltos."
+sourceHash: "f523927e0799"
 ---
 Un asiento de diario es el único lugar de Manager donde usted escribe los débitos y los créditos. Sirve para los ajustes que ningún otro documento cubre.
 

@@ -1,6 +1,7 @@
 ---
 title: "Investissements"
 description: "Enregistrez les actions et autres titres que l'entreprise détient, et présentez-les à leur valeur de marché."
+sourceHash: "7a347889c95d"
 ---
 L'onglet `Investments` est destiné aux titres que l'entreprise possède : actions, parts de fonds, obligations. Manager suit la quantité de chacun et les présente au bilan à leur valeur de marché.
 
@@ -23,14 +24,14 @@ Enregistrez un paiement.
 
 ## Vendre
 
-Enregistrez une recette de la même façon : le compte `Investments`, l'investissement, dans `Qty` la quantité vendue, puis le prix. Saisissez la quantité sous forme de nombre positif. Un paiement ajoute des unités à votre portefeuille et une recette en retire.
+Enregistrez un reçu de la même façon : le compte `Investments`, l'investissement, dans `Qty` la quantité vendue, puis le prix. Saisissez la quantité sous forme de nombre positif. Un paiement ajoute des unités à votre portefeuille et un reçu en retire.
 
 ## Courtage et autres frais
 
-Des frais sur une vente réduisent l'argent que vous recevez. Ajoutez-les à la recette dans une seconde ligne, sur un compte de dépenses tel que « Frais de courtage », avec un montant **négatif**.
+Des frais sur une vente réduisent l'argent que vous recevez. Ajoutez-les au reçu dans une seconde ligne, sur un compte de dépenses tel que « Frais de courtage », avec un montant **négatif**.
 
 ::: example
-Vous vendez 10 actions à 75.00 et le courtier retient 15.00. La recette comporte une ligne de 10 actions à 75.00 sur `Investments`, et une ligne de −15.00 sur « Frais de courtage ». Le total, 735.00, est ce qui arrive sur votre compte bancaire.
+Vous vendez 10 actions à 75.00 et le courtier retient 15.00. Le reçu comporte une ligne de 10 actions à 75.00 sur `Investments`, et une ligne de −15.00 sur « Frais de courtage ». Le total, 735.00, est ce qui arrive sur votre compte bancaire.
 :::
 
 Des frais sur un achat constituent une seconde ligne, positive, sur le paiement. Faut-il les porter sur un compte de dépenses ou les ajouter au coût de l'investissement, en les imputant à `Investments` → l'investissement ? Cela dépend de vos règles fiscales et comptables. Demandez à votre comptable.
@@ -64,4 +65,4 @@ Tant qu'il n'existe pas, pour un investissement, de prix du marché daté du jou
 
 ## Dividendes et intérêts
 
-Enregistrez une recette sur un compte de revenus tel que « Revenus de dividendes ». Elle ne modifie ni la quantité ni la valeur de l'investissement.
+Enregistrez un reçu sur un compte de revenus tel que « Revenus de dividendes ». Il ne modifie ni la quantité ni la valeur de l'investissement.

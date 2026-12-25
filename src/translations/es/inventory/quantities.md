@@ -2,6 +2,7 @@
 title: "Las cantidades que Manager controla"
 description: "Cantidad disponible, Cantidad adquirida, Cantidad a entregar, Cantidad a recibir, Cantidad reservada y las demás. Qué significa cada una, qué la modifica y un simulador para probarlo."
 navTitle: "Tipos de cantidad"
+sourceHash: "7a78d14c9cc2"
 ---
 La mayoría de los sistemas de inventario guardan un solo número por artículo: cuántas unidades hay. Manager guarda varios, porque la pregunta «¿cuántas tenemos?» tiene más de una respuesta correcta.
 

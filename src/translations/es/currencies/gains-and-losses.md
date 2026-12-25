@@ -1,6 +1,7 @@
 ---
 title: "Ganancias y pérdidas por diferencias de cambio"
 description: "De dónde sale la cifra de Ganancias (pérdidas) por diferencias en cambio, la diferencia entre realizadas y no realizadas, y cómo comprobarla."
+sourceHash: "4ab156596423"
 ---
 Si usted mantiene saldos en moneda extranjera, su estado de resultados tiene una línea llamada `Foreign exchange gains (losses)`. Usted nunca contabiliza nada en ella. Esta página explica cómo llega Manager a esa cifra.
 

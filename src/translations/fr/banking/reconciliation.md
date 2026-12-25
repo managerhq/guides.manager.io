@@ -1,6 +1,7 @@
 ---
 title: "Rapprochement bancaire"
 description: "Prouvez que vos écritures concordent avec le relevé bancaire, et trouvez l'écart lorsque ce n'est pas le cas."
+sourceHash: "27eb22e19144"
 ---
 Faire un rapprochement, c'est vérifier que le solde dans Manager concorde avec le solde de votre relevé bancaire à la même date. Cela permet de repérer les transactions manquantes, les doublons, les montants erronés et les transactions placées dans le mauvais compte. Faites-le pour chaque compte, chaque fois qu'un relevé arrive.
 

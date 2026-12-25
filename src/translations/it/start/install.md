@@ -50,10 +50,10 @@ Un'azienda ha due nomi. Quello digitato al momento della creazione è il nome de
 
 Sempre in `Settings`:
 
-- `Currencies` → `Base Currency`: inserire il codice (per esempio USD), il nome e il simbolo. La valuta di riferimento è quella in cui sono espressi i rendiconti. Va impostata prima di inserire le operazioni.
+- `Currencies` → `Base Currency`: inserire il codice (per esempio USD), il nome e il simbolo. La valuta di riferimento è quella in cui sono espressi i rendiconti. Va impostata prima di inserire le transazioni.
 - `Date & Number Format`: scegliere come vengono mostrati date, orari e numeri, e con quale giorno inizia la settimana nel calendario da cui si scelgono le date. Questi formati appartengono a questa azienda. Un'altra azienda può usarne di diversi.
 
-Chi opera in più valute potrà leggere più avanti [Multivaluta](/currencies/how-it-works/). Per ora non serve.
+Chi opera in più valute potrà leggere più avanti [Come funziona la gestione multivaluta](/currencies/how-it-works/). Per ora non serve.
 
 ## I dati vengono salvati mentre si lavora
 
@@ -65,5 +65,5 @@ Ogni azienda è un unico file, che ha il nome dell'azienda e l'estensione `.mana
 
 - [Orientarsi nel programma](/start/tour/)
 - [Scegliere le schede](/start/tabs/)
-- [Le prime operazioni](/start/first-transactions/)
+- [Le prime transazioni](/start/first-transactions/)
 - [Fare pratica in un'azienda di prova](/start/practice-business/)

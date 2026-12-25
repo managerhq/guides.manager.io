@@ -57,7 +57,7 @@ Nos orçamentos, encomendas e faturas de venda, notas de crédito, notas de entr
 | Imprimi-lo nos documentos | `Show custom field on printed documents`, ou inclua-o num [rodapé ou tema](/customize/themes-and-footers/) |
 | Dar-lhe um valor predefinido | `Form Defaults` no separador |
 | Obter um relatório de vendas por ele | `Reports` → `Sales Invoice Totals by Custom Field` |
-| Preenchê-lo em muitos registros de uma só vez | `Batch Update`: consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/) |
+| Preenchê-lo em muitos registos de uma só vez | `Batch Update`: consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/) |
 
 ## Os campos personalizados dos clientes passam para os documentos deles
 
@@ -71,9 +71,9 @@ Um campo personalizado numérico colocado nas linhas mostra um total no fim da c
 
 | O que pretende | Use |
 |---|---|
-| Registrar informação adicional e, eventualmente, filtrar por ela | Um campo personalizado |
+| Registar informação adicional e, eventualmente, filtrar por ela | Um campo personalizado |
 | Ver o lucro de um trabalho | Um [projeto](/accountants/divisions-and-projects/) |
-| Ver um relatório de despesas e proveitos e um balanço de uma filial | Uma [divisão](/accountants/divisions-and-projects/) |
+| Ver uma demonstração de resultados e um balanço de uma filial | Uma [divisão](/accountants/divisions-and-projects/) |
 | Ver um total nas demonstrações financeiras | Uma conta |
 
 ## Empresas mais antigas

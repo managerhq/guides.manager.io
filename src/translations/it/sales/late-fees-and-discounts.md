@@ -82,16 +82,16 @@ Il cliente paga 313.50 l'ottavo giorno. Si registra un incasso di 313.50 a front
 | Conto | Dare | Avere |
 |---|--:|--:|
 | Vendite | 15.00 | |
-| Imposte dovute | 1.50 | |
+| Imposte Dovute | 1.50 | |
 | Crediti vs. Clienti (il cliente, su quella fattura) | | 16.50 |
 
 La fattura ha ora lo stato `Paid in full`.
 :::
 
-La nota di credito porta la data del giorno in cui viene creata. Usa gli stessi conti e le stesse aliquote fiscali delle righe della fattura e ripartisce lo sconto fra di esse in proporzione, così diminuiscono sia i ricavi sia l'imposta.
+La nota di credito porta la data del giorno in cui viene creata. Usa gli stessi conti e gli stessi codici di tassazione delle righe della fattura e ripartisce lo sconto fra di esse in proporzione, così diminuiscono sia i ricavi sia l'imposta.
 
 ::: warning L'imposta sullo sconto
-Nella maggior parte dei paesi uno sconto per pagamento anticipato riduce l'imponibile, ed è ciò che fa la nota di credito. In alcuni l'imposta resta dovuta sul prezzo pieno. In questo caso modificare la nota di credito e togliere l'aliquota fiscale dalle sue righe, così l'intero sconto va a ridurre i ricavi. Chiedere al proprio commercialista quale regola si applica.
+Nella maggior parte dei paesi uno sconto per pagamento anticipato riduce l'imponibile, ed è ciò che fa la nota di credito. In alcuni l'imposta resta dovuta sul prezzo pieno. In questo caso modificare la nota di credito e togliere il codice di tassazione dalle sue righe, così l'intero sconto va a ridurre i ricavi. Chiedere al proprio commercialista quale regola si applica.
 :::
 
 ### Quando il cliente paga in ritardo

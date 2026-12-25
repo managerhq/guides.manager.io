@@ -74,7 +74,7 @@
     },
     "inventory": {
       "title": "Inventaire",
-      "description": "Items, quantités suivies par Manager, calcul des coûts, emplacements, assemblages et production."
+      "description": "Items, quantités suivies par Manager, calcul des coûts, localisations, assemblages et production."
     },
     "payroll": {
       "title": "Employés et paie",
@@ -98,7 +98,7 @@
     },
     "customize": {
       "title": "Personnaliser",
-      "description": "Champs personnalisés, thèmes, bas de page, courriel, transactions récurrentes et outils de traitement en lot."
+      "description": "Champs personnalisés, thèmes, pieds de page, courriel, transactions récurrentes et outils de traitement en lot."
     },
     "admin": {
       "title": "Données, utilisateurs et éditions",

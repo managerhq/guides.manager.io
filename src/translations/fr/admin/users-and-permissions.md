@@ -1,6 +1,7 @@
 ---
 title: "Utilisateurs et permissions"
 description: "Avec les éditions serveur et cloud, donnez à chaque personne son propre identifiant et décidez de ce qu'elle peut voir et faire."
+sourceHash: "51271923cc98"
 ---
 L'édition de bureau n'a qu'un seul utilisateur, qui peut tout faire, et aucune connexion n'est demandée. L'onglet `Users` s'y borne à vous indiquer que l'accès multi-utilisateur nécessite l'édition serveur ou cloud.
 
@@ -82,7 +83,7 @@ Un utilisateur dont l'accès est `Custom access` ne peut pas ouvrir `User Permis
 | Un chargé de recouvrement qui relance les impayés | `Customers` et `Sales Invoices` : Afficher. `Receipts` : Afficher, Créer. `Credit Notes` et `Late Payment Fees` : Afficher, Créer, Actualiser. Le rapport de la balance âgée des créances clients. Pas de `Summary` |
 | Une personne qui s'occupe des dossiers du personnel | `Employees` uniquement |
 | Un aide-comptable | La plupart des onglets avec Afficher, Créer, Actualiser, Supprimer. Les rapports. Pas de `Settings` → `Lock Date` |
-| Votre expert-comptable | `Full access` |
+| Votre comptable | `Full access` |
 | Un propriétaire qui veut seulement consulter | `Summary` et les rapports : Afficher |
 
 Le niveau `View, Create` sans `Update` convient aux enregistrements qui ne doivent plus être modifiés une fois saisis, comme les reçus : la personne peut en ajouter un, mais doit demander à quelqu'un d'autre de le corriger. Les onglets sensibles, comme `Capital Accounts` et `Payslips`, peuvent être réservés aux propriétaires.

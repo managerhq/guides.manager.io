@@ -1,6 +1,7 @@
 ---
 title: "Employés"
 description: "Ajoutez les personnes que vous payez et comprenez le solde que Manager tient pour chacune."
+sourceHash: "8b2e4ff1237c"
 ---
 L'onglet `Employees` regroupe les personnes qui figurent sur votre paie. Pour chacune, Manager tient un solde courant : ce que l'entreprise lui doit, ou ce qu'elle doit à l'entreprise.
 

@@ -77,7 +77,7 @@ No separador `Bank and Cash Accounts`, clique no valor que aparece em `Pending d
 
 ## Contas de caixa
 
-Crie uma conta de caixa para cada lugar onde guarda dinheiro em espécie: “Caixa da loja”, “Fundo fixo de caixa”. Registe as vendas a dinheiro como recibos na caixa, e o depósito da receita no banco como uma transferência inter contas da caixa para a conta bancária.
+Crie uma conta de caixa para cada lugar onde guarda dinheiro em espécie: “Caixa da loja”, “Fundo fixo de caixa”. Registe as vendas a dinheiro como recibos na caixa, e o depósito da receita no banco como uma transferência entre contas da caixa para a conta bancária.
 
 Conte o dinheiro regularmente e compare-o com o saldo no Manager. Se forem diferentes, registe um pagamento (falta de caixa) ou um recibo (sobra de caixa) numa conta como “Faltas e sobras de caixa”.
 
@@ -87,7 +87,7 @@ Um cartão de crédito que pertence à empresa é uma conta bancária com saldo 
 
 1. Adicione o cartão como uma conta bancária. Marque `Credit limit` para registar o limite do cartão.
 2. Registe cada compra como um pagamento a partir do cartão.
-3. Registe o pagamento da fatura do cartão como uma transferência inter contas da sua conta bancária para o cartão.
+3. Registe o pagamento da fatura do cartão como uma transferência entre contas da sua conta bancária para o cartão.
 
 Se já devia dinheiro no cartão quando começou a utilizar o Manager, introduza o saldo inicial como um valor negativo.
 

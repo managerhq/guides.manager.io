@@ -1,6 +1,7 @@
 ---
 title: "Débits et crédits"
 description: "Ce que signifient ces deux mots, une règle qui couvre tous les cas et un quiz pour bien la retenir."
+sourceHash: "a68ec4320b0d"
 ---
 Le débit et le crédit sont les deux côtés de toute écriture. Ils déroutent parce que le langage courant emploie ces mots autrement (« nous avons crédité votre compte » sonne comme une bonne nouvelle). En comptabilité, ils n'ont aucune connotation positive ou négative. Ils veulent seulement dire **gauche** et **droite**.
 

@@ -2,6 +2,7 @@
 title: "Informes de impuestos y pago del impuesto"
 description: "Obtenga las cifras para su declaración de impuestos, revíselas y registre el pago a la autoridad fiscal."
 navTitle: "Informes de impuestos"
+sourceHash: "b35b156167b0"
 ---
 Al final de cada período fiscal usted necesita dos cosas: las cifras que debe poner en la declaración y un registro del pago o de la devolución.
 

@@ -82,11 +82,11 @@ Uma empresa pretende terrenos e edifícios, veículos e mobiliário em linhas se
 ::: example Um cartão de crédito
 1. `Settings` → `Control Accounts`, tipo contas bancárias, `New Control Account`, nome “Cartões de crédito”, grupo `Liabilities`.
 2. `Bank and Cash Accounts` → `New Bank or Cash Account`, nome “Visa da empresa”, `Control account` “Cartões de crédito”.
-3. Registe as compras com o cartão como pagamentos a partir de “Visa da empresa”. Registe a liquidação do cartão como uma transferência inter contas da sua conta bancária para “Visa da empresa”.
+3. Registe as compras com o cartão como pagamentos a partir de “Visa da empresa”. Registe a liquidação do cartão como uma transferência entre contas da sua conta bancária para “Visa da empresa”.
 
 O saldo do cartão aparece agora nos passivos.
 :::
 
 ## Quando já não precisar de uma
 
-Abra a conta de controlo com o botão `Edit` e marque a opção `Inactive`. Fica oculta das listas de seleção e mantém o seu histórico. Só as contas de controlo criadas por si podem ser tornadas inativas, não as predefinidas.
+Abra a conta de controlo com o botão `Edit` e marque a opção `Inactive`. Fica oculta das listas de seleção e mantém o seu histórico. Só as contas de controlo criadas por si podem ser tornadas inativas, não as incorporadas.

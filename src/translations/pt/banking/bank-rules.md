@@ -35,7 +35,7 @@ Para dividir uma transação, adicione mais de uma linha. Cada linha recebe um v
 
 ## Exemplos
 
-**Renda paga a um senhorio**
+**Aluguer pago a um senhorio**
 
 - A descrição contém: `ACME PROPERTY`
 - Linha: conta `Rent`
@@ -58,7 +58,7 @@ Para dividir uma transação, adicione mais de uma linha. Cada linha recebe um v
 - Pago com: cliente Blue Harbour Café
 - Linha: conta `Accounts receivable` → Blue Harbour Café
 
-O Manager aplica então o dinheiro à fatura por pagar mais antiga desse cliente. Consulte [Receber pagamentos](/sales/getting-paid/).
+O Manager aplica então o dinheiro à fatura por pagar mais antiga desse cliente. Consulte [Receber dos clientes](/sales/getting-paid/).
 
 ## Quando mais de uma regra corresponde
 

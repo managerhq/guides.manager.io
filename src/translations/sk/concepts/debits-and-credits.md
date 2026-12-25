@@ -1,6 +1,7 @@
 ---
 title: "Debet a kredit"
 description: "Čo tie dve slová znamenajú, jedno pravidlo, ktoré pokrýva každý prípad, a kvíz, aby vám to utkvelo v pamäti."
+sourceHash: "a68ec4320b0d"
 ---
 Debet a kredit sú dve strany každého zápisu. Ľudí mätú, pretože bežná reč používa tieto slová inak („pripísali sme vám kredit“ znie ako dobrá správa). V účtovníctve nemajú dobrý ani zlý význam. Sú to len **ľavá** a **pravá** strana.
 

@@ -2,6 +2,7 @@
 title: "Temps facturable et dépenses facturables"
 navTitle: "Temps et dépenses facturables"
 description: "Enregistrez au fur et à mesure les heures travaillées et les frais payés pour le compte d'un client, puis facturez-les plus tard en une seule étape."
+sourceHash: "ae06c467bf8b"
 ---
 Si vous facturez à l'heure, ou si vous payez des frais pour un client et les lui refacturez, il vous faut un endroit où accumuler ces montants jusqu'à la facturation. Manager en propose un pour chaque cas.
 
@@ -58,30 +59,30 @@ Cette facture est une facture ordinaire. Utilisez `Edit` pour ajouter d'autres l
 ### Effet sur vos comptes
 
 ::: accountant
-Le temps facturable est comptabilisé en produits lorsque le travail est effectué, et non lorsqu'il est facturé.
+Le temps facturable est comptabilisé en revenus lorsque le travail est effectué, et non lorsqu'il est facturé.
 
 Lorsqu'une saisie de 300 est enregistrée :
 
 | Compte | Débit | Crédit |
 |---|--:|--:|
 | Temps facturable (actif) | 300.00 | |
-| Temps facturable - mouvement (produits) | | 300.00 |
+| Temps facturable - mouvement (revenus) | | 300.00 |
 
-Lorsqu'elle est facturée, cette écriture est contrepassée à la date de la facture et la ligne de facture crédite `Billable time - invoiced` :
+Lorsqu'elle est facturée, cette écriture est contrepassée à la date de la facture et la ligne de facture crédite `Billable time - invoiced` :
 
 | Compte | Débit | Crédit |
 |---|--:|--:|
 | Comptes à recevoir | 300.00 | |
-| Temps facturable - facturé (produits) | | 300.00 |
-| Temps facturable - mouvement (produits) | 300.00 | |
+| Temps facturable - facturé (revenus) | | 300.00 |
+| Temps facturable - mouvement (revenus) | 300.00 | |
 | Temps facturable (actif) | | 300.00 |
 
-Le produit net sur les deux étapes est de 300, comptabilisé au moment où le travail a été effectué. `Billable time` au bilan représente vos travaux en cours non facturés. Une radiation contrepasse la première écriture à la date de la radiation.
+Le revenu net sur les deux étapes est de 300, comptabilisé au moment où le travail a été effectué. `Billable time` au bilan représente vos travaux en cours non facturés. Une radiation contrepasse la première écriture à la date de la radiation.
 
-Si vous modifiez le prix sur la facture, seule la ligne `Billable time - invoiced` change. La contrepassation porte toujours sur les 300 enregistrés. Facturez le temps à 250 et les produits s'établissent à 250 : les 300 comptabilisés auparavant, moins 300 contrepassés, plus 250 facturés.
+Si vous modifiez le prix sur la facture, seule la ligne `Billable time - invoiced` change. La contrepassation porte toujours sur les 300 enregistrés. Facturez le temps à 250 et les revenus s'établissent à 250 : les 300 comptabilisés auparavant, moins 300 contrepassés, plus 250 facturés.
 :::
 
-En clair : le temps non facturé apparaît comme un actif dans votre onglet `Summary` et compte déjà dans les produits.
+En clair : le temps non facturé apparaît comme un actif dans votre onglet `Summary` et compte déjà dans les revenus.
 
 `Reports` → `Billable Time Summary` donne les totaux par client.
 
@@ -95,9 +96,9 @@ Allez dans `Settings` → `Billable Expenses` et cochez `Enabled`. Manager ajout
 
 ### En enregistrer une
 
-Lorsque vous enregistrez le paiement, la facture d'achat ou la demande de remboursement correspondant au coût, choisissez `Billable expenses` comme compte sur la ligne, puis choisissez une valeur dans `Customer`.
+Lorsque vous enregistrez le paiement, la facture d'achat ou la note de frais correspondant au coût, choisissez `Billable expenses` comme compte sur la ligne, puis choisissez une valeur dans `Customer`.
 
-À ce stade, le coût n'est pas une charge pour vous. Il figure au bilan comme un montant à récupérer.
+À ce stade, le coût n'est pas une dépense pour vous. Il figure au bilan comme un montant à récupérer.
 
 Vous pouvez faire de même sur une ligne d'entrée du journal. Une [note de débit](/purchases/debit-notes/) du fournisseur concernant un coût que vous aviez rendu facturable s'impute elle aussi à `Billable expenses` et au même client. Elle apparaît comme un montant négatif à répercuter.
 
@@ -111,7 +112,7 @@ Vous pouvez faire de même sur une ligne d'entrée du journal. Une [note de déb
 Elle apparaît dans la même colonne `Uninvoiced` de l'onglet `Customers`, à côté du temps facturable. Cliquez sur le montant, cochez les dépenses et cliquez sur `New Sales Invoice`.
 
 ::: accountant
-À la facturation, la ligne de facture crédite `Billable expenses - invoiced` (produits) et le coût d'origine est transféré de l'actif `Billable expenses` vers `Billable expenses - cost` (charges). Le compte de résultat présente alors la refacturation et son coût sur des lignes distinctes.
+À la facturation, la ligne de facture crédite `Billable expenses - invoiced` (revenus) et le coût d'origine est transféré de l'actif `Billable expenses` vers `Billable expenses - cost` (dépenses). Le compte de résultat présente alors la refacturation et son coût sur des lignes distinctes.
 :::
 
 Si la liste comprend un montant négatif provenant d'une note de débit, cochez-le en même temps que le coût auquel il se rapporte. Sinon, vous facturez au client le coût total et vous gardez l'avoir du fournisseur.
@@ -128,7 +129,7 @@ Vous avez payé 350 de matériaux pour un client et vous les lui facturez 400. `
 
 | Quand | Ce qu'il faut faire |
 |---|---|
-| Avant la facturation | Modifiez le paiement ou la facture d'achat et remplacez, sur la ligne, le compte `Billable expenses` par un compte de charges ordinaire. Le coût devient votre propre charge |
+| Avant la facturation | Modifiez le paiement ou la facture d'achat et remplacez, sur la ligne, le compte `Billable expenses` par un compte de dépenses ordinaire. Le coût devient votre propre dépense |
 | Pendant la facturation | Baissez le prix ou saisissez une valeur dans `Discount` sur la ligne de facture. Une remise de 100 % revient à offrir le coût |
 | Après la facturation | Une [note de crédit](/sales/credit-notes/) avec une ligne imputée à `Billable expenses - invoiced`. Elle réduit ce que le client doit et laisse le coût tel quel. Vous ne pouvez pas choisir `Billable expenses` lui-même sur une note de crédit |
 

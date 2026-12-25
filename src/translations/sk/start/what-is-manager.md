@@ -1,6 +1,7 @@
 ---
 title: "Čo je Manager?"
 description: "Čo Manager robí, v akých troch verziách sa dodáva a ktorú si vybrať."
+sourceHash: "f8ae63982c3d"
 ---
 Manager je účtovný program pre malé firmy. Vystavujete v ňom faktúry, zaznamenávate, čo ste minuli, sledujete, kto dlhuje vám a komu dlhujete vy, vediete sklad a mzdy a zostavujete výkazy, ktoré od vás žiada účtovník a daňový úrad.
 
@@ -8,7 +9,7 @@ Vo vnútri je to plnohodnotný systém podvojného účtovníctva. Navonok pracu
 
 ## Čo všetko v ňom môžete robiť
 
-- **Banka a hotovosť**: zaznamenávanie prijatých a vydaných peňazí, import bankových výpisov, bankové zmierenie.
+- **Banka a hotovosť**: zaznamenávanie prijatých a vydaných peňazí, import bankových výpisov, odsúhlasenie bankových účtov.
 - **Predaj**: ponuky, objednávky, faktúry, dobropisy, dodacie listy, výpisy pre zákazníkov.
 - **Nákup**: nákupné objednávky, dodávateľské faktúry, ťarchopisy, nároky na výdavky.
 - **Sklad**: množstvá na sklade, objednané a rezervované, oceňovanie, viac skladov, sety, výroba.

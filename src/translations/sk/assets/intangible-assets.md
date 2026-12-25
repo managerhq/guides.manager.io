@@ -2,6 +2,7 @@
 title: "Nehmotný majetok a amortizácia"
 navTitle: "Nehmotný majetok"
 description: "Softvér, licencie, patenty a goodwill. Rovnaký princíp ako pri dlhodobom majetku, len pre veci, ktorých sa nedá dotknúť."
+sourceHash: "d767ff305c8a"
 ---
 Nehmotný majetok je niečo hodnotné, čo nemá fyzickú podobu a vydrží dlhšie než rok: kúpený softvér, licencia, patent, ochranná známka, franšízový poplatok, goodwill z kúpy podniku.
 

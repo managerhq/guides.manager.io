@@ -1,6 +1,7 @@
 ---
 title: "Comptes de capital"
 description: "Suivez ce que chaque propriétaire a apporté à l'entreprise, ce qu'il en a retiré et ce qu'il a gagné."
+sourceHash: "7187821dab87"
 ---
 Un compte de capital enregistre la part d'un propriétaire dans l'entreprise. Utilisez-le pour les entrepreneurs individuels, les associés et les membres d'entreprises similaires dirigées par leurs propriétaires.
 
@@ -25,7 +26,7 @@ Lorsqu'un propriétaire quitte l'entreprise, son compte de capital ne peut pas �
 
 | Ce qui s'est passé | Enregistrez | Ligne |
 |---|---|---|
-| Le propriétaire apporte de l'argent à l'entreprise | Une recette | `Capital Accounts` → le propriétaire |
+| Le propriétaire apporte de l'argent à l'entreprise | Un reçu | `Capital Accounts` → le propriétaire |
 | Le propriétaire retire de l'argent | Un paiement | `Capital Accounts` → le propriétaire |
 | L'entreprise paie une facture privée du propriétaire | Un paiement | `Capital Accounts` → le propriétaire |
 | Le propriétaire paie de sa poche un frais de l'entreprise | Une [note de frais](/purchases/expense-claims/) avec le propriétaire dans `Paid by` | Le compte de dépenses |
@@ -59,7 +60,7 @@ Le bénéfice n'est pas ajouté automatiquement aux comptes de capital. Il s'acc
 | Compte de capital → Associé A → Part du bénéfice | | 36,000.00 |
 | Compte de capital → Associé B → Part du bénéfice | | 24,000.00 |
 
-Voir [Clôture de l'exercice](/accountants/year-end/).
+Voir [Fin d'exercice](/accountants/year-end/).
 
 ## Rémunération du propriétaire
 

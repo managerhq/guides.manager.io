@@ -68,6 +68,6 @@ Um administrador ou um empresário individual configurado como pagador de reembo
 |---|---|
 | A empresa, a partir da sua conta bancária, do seu cartão ou da sua caixa | Um pagamento |
 | Uma pessoa, com o seu próprio dinheiro | Um reembolso de despesa |
-| Um fornecedor, a crédito | Uma factura de compra |
+| Um fornecedor, a crédito | Uma fatura de compra |
 
 `Reports` → `Expense Claims Summary` mostra os reembolsos, as devoluções e o saldo em dívida a cada pagador de reembolsos de despesa. Não inclui os reembolsos de trabalhadores, que estão no saldo de cada trabalhador no separador `Employees`, nem os de proprietários, que estão nas respetivas contas de capital. Se quiser os reembolsos de todos num único relatório, configure todas as pessoas como pagadores de reembolsos de despesa.

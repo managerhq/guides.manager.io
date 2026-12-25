@@ -1,6 +1,7 @@
 ---
 title: "Notes de frais"
 description: "Enregistrez les frais de l'entreprise que quelqu'un a payés de sa poche, et remboursez cette personne."
+sourceHash: "c3de8b983313"
 ---
 Un employé achète du papier pour l'imprimante avec sa propre carte. Le propriétaire règle un déjeuner d'affaires en espèces, avec l'argent de son portefeuille. L'entreprise n'a rien payé, il n'y a donc aucun paiement à enregistrer, mais il y a bien une dépense, et l'entreprise doit désormais cette somme à la personne.
 

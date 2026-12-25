@@ -14,7 +14,7 @@ Tudo o resto é ativado com `Customize`.
 ## Ativar e desativar separadores
 
 1. Clique em `Customize`, por baixo dos separadores, à esquerda.
-2. Assinale os separadores que pretende.
+2. Marque os separadores que pretende.
 3. Clique em `Update`.
 
 Alguns separadores só aparecem na lista depois de assinalar aquele de que dependem. `Receipts` e `Payments` precisam de `Bank and Cash Accounts`. `Sales Invoices` precisa de `Customers`. `Credit Notes` precisa de `Sales Invoices`.
@@ -34,7 +34,7 @@ Desativar um separador nunca elimina nada. Um separador que contém registos con
 
 Comece com pouco. Pode adicionar um separador em qualquer altura, e os registos anteriores não são afetados.
 
-Menos separadores significa também um programa mais simples em tudo o resto. As contas, os relatórios, as definições e os campos de formulário que pertencem a um separador só aparecem quando o separador está ativado.
+Menos separadores significa também um programa mais simples em tudo o resto. As contas, os relatórios, as configurações e os campos de formulário que pertencem a um separador só aparecem quando o separador está ativado.
 
 ## Separadores de que talvez não precise
 

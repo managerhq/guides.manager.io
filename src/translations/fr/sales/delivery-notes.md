@@ -1,6 +1,7 @@
 ---
 title: "Bons de livraison"
 description: "Enregistrez la sortie des marchandises de vos locaux séparément de leur facturation."
+sourceHash: "59d324a9d52e"
 ---
 Un bon de livraison énumère les marchandises remises à un client. Il comporte des quantités et aucun prix. Il accompagne les marchandises, et le client le signe.
 
@@ -50,10 +51,10 @@ Pour chaque item d'inventaire figurant sur le bon :
 - `Qty on hand` diminue.
 - `Qty to deliver` diminue.
 
-`Qty owned` ne change pas : la propriété a été transférée au client avec la facture. Tout cela est expliqué, avec un exemple que vous pouvez manipuler, dans [Les quantités que Manager suit](/inventory/quantities/).
+`Qty owned` ne change pas : la propriété a été transférée au client avec la facture. Tout cela est expliqué, avec un exemple que vous pouvez manipuler, dans [Les quantités suivies par Manager](/inventory/quantities/).
 
 ## Voir ce qui reste à livrer
 
-- Onglet `Customers`, colonne `Qty to deliver` : cliquez sur un chiffre pour voir les items.
-- Onglet `Inventory Items`, colonne `Qty to deliver` : cliquez sur un chiffre pour voir les clients.
+- Onglet `Customers`, colonne `Qty to deliver` : cliquez sur un chiffre pour voir les items.
+- Onglet `Inventory Items`, colonne `Qty to deliver` : cliquez sur un chiffre pour voir les clients.
 - Onglet `Sales Orders`, colonne `Delivery Status`.

@@ -2,6 +2,7 @@
 title: "Problémy so zásobami a ako ich odstrániť"
 navTitle: "Problémy so zásobami"
 description: "Záporné množstvá, nulové náklady na predaj, zostatok na účte Vyrovnanie záporného skladu a množstvá, ktoré nikdy neklesajú."
+sourceHash: "2d39c5898243"
 ---
 Väčšina problémov so zásobami má jednu z troch príčin: doklady zadané v nesprávnom poradí, zaškrtávacie políčko „Slúži aj ako“ alebo neaktuálne jednotkové obstarávacie ceny. Na tejto stránke nájdete príznaky a pri každom aj riešenie.
 

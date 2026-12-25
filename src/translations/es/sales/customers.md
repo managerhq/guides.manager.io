@@ -1,6 +1,7 @@
 ---
 title: "Clientes"
 description: "Añada las personas y empresas a las que vende a crédito, consulte cuánto debe cada una y envíe estados de cuenta."
+sourceHash: "66e975dfe4be"
 ---
 En Manager, un cliente es alguien a quien usted envía facturas y que paga más adelante. No hace falta una ficha de cliente para quien paga en el momento: registre un [recibo](/banking/receipts-and-payments/) y escriba su nombre.
 

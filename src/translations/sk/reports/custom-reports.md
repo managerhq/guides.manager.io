@@ -2,6 +2,7 @@
 title: "Vlastné výkazy a rozšírené dopyty"
 navTitle: "Vlastné výkazy"
 description: "Zostavte si vlastný výkaz z hlavnej knihy alebo vlastné zobrazenie ktoréhokoľvek zoznamu výberom stĺpcov, filtrov, zoradenia a zoskupenia."
+sourceHash: "1ab2f21e90d6"
 ---
 Keď na vašu otázku neodpovie žiadny vstavaný výkaz, Manager ponúka dva nástroje, ktorými si navrhnete vlastný. Oba používajú tie isté štyri stavebné prvky:
 
@@ -97,4 +98,4 @@ Ak chcete vytvoriť obmenu výkazu, otvorte ho tlačidlom `View`, kliknite na `C
 | Inú zostavu stĺpcov v zozname | `Edit columns`: pozrite si [Zoznamy a hromadné nástroje](/customize/lists-and-bulk-tools/) |
 | Filtrovaný alebo sčítaný zoznam dokladov | Rozšírený dopyt |
 | Súčty pohybov na účtoch podľa nejakého hľadiska | Vlastný výkaz |
-| Štandardné výkazy | [Vstavané výkazy](/reports/all-reports/) |
+| Štandardné výkazy | [Všetky výkazy](/reports/all-reports/) |

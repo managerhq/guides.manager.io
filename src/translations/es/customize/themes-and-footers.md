@@ -1,6 +1,7 @@
 ---
 title: "Temas y pies de página"
 description: "Cambie el aspecto de las facturas y otros documentos, y añada al final textos como los datos bancarios y las condiciones."
+sourceHash: "6bffc3093548"
 ---
 Tres cosas determinan el aspecto de un documento impreso:
 

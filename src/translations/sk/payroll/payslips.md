@@ -1,6 +1,7 @@
 ---
 title: "Výplatné pásky"
 description: "Nastavte položky na výplatných páskach, vytvorte výplatnú pásku, vyplaťte zamestnanca a odveďte to, čo ste zrazili. S podrobným príkladom."
+sourceHash: "594e5123bd7a"
 ---
 Výplatná páska uvádza, koľko zamestnanec zarobil za výplatné obdobie, čo mu bolo zrazené a koľko dostane. Vo vašom účtovníctve zaznamenáva mzdový náklad a to, čo dlhujete zamestnancovi, daňovému úradu a ďalším.
 
@@ -22,8 +23,8 @@ Položky na výplatných páskach sú stavebné kamene: druhy príjmov, odpočto
 
 Účty najprv vytvorte vo svojom [rozvrhu účtov](/accountants/chart-of-accounts/). Typické účty:
 
-- Výdavky: „Mzdy a platy“, „Príspevky zamestnávateľa na dôchodok“
-- Pasíva: „Záväzky z dane zo mzdy“, „Záväzky voči dôchodkovému fondu“
+- Náklady: „Mzdy a platy“, „Príspevky zamestnávateľa na dôchodok“
+- Záväzky: „Záväzky z dane zo mzdy“, „Záväzky voči dôchodkovému fondu“
 
 Položka bez účtu posiela svoje sumy na `Suspense`.
 

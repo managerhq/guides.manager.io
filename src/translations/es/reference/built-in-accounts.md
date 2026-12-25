@@ -1,6 +1,7 @@
 ---
 title: "Cuentas integradas"
 description: "Referencia: todas las cuentas que Manager crea por sí mismo, dónde se ubican, qué las hace aparecer y para qué sirven."
+sourceHash: "1efad2ad0ded"
 ---
 Manager añade cuentas a su [catálogo de cuentas](/accountants/chart-of-accounts/) a medida que usted empieza a usar funciones. Puede cambiarles el nombre, asignarles un código y moverlas a otro grupo. No puede eliminarlas mientras esté en uso la función que las necesita. Desaparecen cuando esa función deja de usarse.
 

@@ -1,6 +1,7 @@
 ---
 title: "Dátum uzamknutia"
 description: "Zabráňte tomu, aby sa transakcie v uzavretom období pridávali, menili alebo mazali."
+sourceHash: "39a4e0c0ca23"
 ---
 Keďže Manager zostavuje výkazy z vašich dokladov, zmena starého dokladu zmení staré výkazy. Kým je obdobie otvorené, je to užitočné, no len čo ste za obdobie odovzdali výkazy, je to nebezpečné. Dátum uzamknutia chráni uzavreté obdobia.
 

@@ -2,6 +2,7 @@
 title: "Paiements rejetés et annulés"
 description: "Que faire lorsque le chèque d'un client est retourné impayé ou que la banque reprend un dépôt que vous aviez déjà enregistré."
 navTitle: "Paiements rejetés"
+sourceHash: "15e4fd83a520"
 ---
 Vous avez enregistré un reçu d'un client. Puis le chèque est retourné impayé, ou la banque annule le dépôt. Le client vous doit toujours l'argent, et vos livres doivent le montrer.
 

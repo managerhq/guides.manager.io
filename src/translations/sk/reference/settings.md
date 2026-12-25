@@ -1,6 +1,7 @@
 ---
 title: "Všetky nastavenia"
 description: "Referenčný prehľad: všetko, čo je na karte Nastavenia, v zobrazenom poradí, s tým, čo to robí, a s návodom, ktorý to vysvetľuje."
+sourceHash: "6cd77df801e3"
 ---
 Karta `Settings` zobrazuje dlaždice v abecednom poradí. Tie, ktoré používate, sú hore; tie, ktoré ste ešte nepoužili, sú stlmené pod čiarou. Niektoré sa zobrazia iba vtedy, keď je zapnutá karta, od ktorej závisia.
 
@@ -20,11 +21,11 @@ Karta `Settings` zobrazuje dlaždice v abecednom poradí. Tie, ktoré používat
 | `Customer Portals` | Online prístup zákazníka k jeho vlastným dokladom | `Customers` | [Zákazníci](/sales/customers/) |
 | `Date & Number Format` | Ako sa zobrazujú dátumy, časy a čísla; prvý deň týždňa | | [Inštalácia a vytvorenie firmy](/start/install/) |
 | `Divisions` | Pobočky alebo oddelenia so samostatnými výkazmi | | [Divízie a projekty](/accountants/divisions-and-projects/) |
-| `Email Settings` | Poštový server a šablóny e-mailov | | [Email](/customize/email/) |
+| `Email Settings` | Poštový server a šablóny e-mailov | | [E-mail](/customize/email/) |
 | `Expense Claim Payers` | Ľudia, ktorí platia náklady z vlastných peňazí a nie sú zamestnancami ani vlastníkmi | `Expense Claims` | [Nároky na výdavky](/purchases/expense-claims/) |
 | `Footers` | Bloky textu do dolnej časti dokladov | | [Témy a päty](/customize/themes-and-footers/) |
 | `Forecasts` | Predpokladané výnosy a náklady s intervalom opakovania a mierou rastu, pre výkaz `Forecast Profit & Loss Statement` | | [Finančné výkazy](/reports/financial-statements/#budgets-and-forecasts) |
-| `Inventory Kits` | Balíky položiek predávané ako jeden riadok | `Inventory Items` | [Sety a výroba](/inventory/kits-and-production/) |
+| `Inventory Kits` | Balíky položiek predávané ako jeden riadok | `Inventory Items` | [Sety a výrobné príkazy](/inventory/kits-and-production/) |
 | `Inventory Locations` | Miesta, kde sa držia zásoby | | [Sklady, prenosy a odpisy](/inventory/locations-and-write-offs/) |
 | `Inventory Unit Costs` | Datované jednotkové obstarávacie ceny, ktorými sa oceňuje predaj; `Inventory Cost Correction` | `Inventory Items` | [Oceňovanie zásob](/inventory/costing/) |
 | `Investment Market Prices` | Datované ceny, ktorými sa oceňujú investície | | [Investície](/assets/investments/) |

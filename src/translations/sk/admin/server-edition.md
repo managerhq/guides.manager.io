@@ -1,6 +1,7 @@
 ---
 title: "Serverová verzia"
 description: "Prevádzkujte Manager na vlastnom počítači, aby ho celý váš tím mohol používať z prehliadača. Inštalácia, možnosti a údržba."
+sourceHash: "6dc7d03bb100"
 ---
 Serverová verzia je Manager ako súkromná webová stránka na počítači, ktorý máte pod kontrolou. Každý člen vášho tímu si ju otvorí vo webovom prehliadači a všetci pracujú v tých istých firmách súčasne.
 
@@ -63,7 +64,7 @@ Zapnite tiež viacfaktorovú autentifikáciu pre každého používateľa.
 
 ## Kde sú údaje
 
-V dátovom priečinku, ktorý server vypíše pri spustení. Predvolene je to `Manager.io` v priečinku Dokumenty účtu, pod ktorým server beží. Čo je vnútri, nájdete v príručke [Presun firmy](/admin/moving-data/).
+V dátovom priečinku, ktorý server vypíše pri spustení. Predvolene je to `Manager.io` v priečinku Dokumenty účtu, pod ktorým server beží. Čo je vnútri, nájdete v návode [Presun firmy](/admin/moving-data/).
 
 ## Zálohovanie
 

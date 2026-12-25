@@ -28,7 +28,7 @@ In un nuovo pagamento:
 
 ## Più fatture in un solo pagamento
 
-Aggiungere una riga per ogni fattura, oppure usare una sola riga con il campo `Invoice` su `Automatic`. L'abbinamento automatico funziona come per i clienti: il denaro va alle fatture non pagate del fornitore in ordine di scadenza. Vedere [Incassare](/sales/getting-paid/) per la regola e per un esempio da provare.
+Aggiungere una riga per ogni fattura, oppure usare una sola riga con il campo `Invoice` su `Automatic`. L'abbinamento automatico funziona come per i clienti: il denaro va alle fatture non pagate del fornitore in ordine di scadenza. Vedere [Incassare i pagamenti](/sales/getting-paid/) per la regola e per un esempio da provare.
 
 Per pagare tutto quanto si deve a un fornitore, indicando ogni fattura: aprire `Reports` → `Supplier Statements (Unpaid Invoices)`, visualizzare l'estratto conto del fornitore e fare clic su `Copy to` → `New Payment`. Il pagamento ha una riga per ogni fattura non pagata. Eliminare le righe che non si pagano, scegliere il conto nel campo `Paid from` e fare clic su `Create`.
 
@@ -53,7 +53,7 @@ Lo stesso trattamento si adatta alla caparra per un albergo, a un pagamento anti
 
 ## Sconti per pagamento anticipato
 
-Un fornitore offre il 5% di sconto a chi paga entro 10 giorni. Se ne approfitta. Lo sconto è una riduzione del prezzo e bisogna comunicarlo a Manager, altrimenti la fattura resta non pagata per il 5%.
+Un fornitore offre il 5% di sconto a chi paga entro 10 giorni. Lo si accetta. Lo sconto è una riduzione del prezzo e bisogna comunicarlo a Manager, altrimenti la fattura resta non pagata per il 5%.
 
 Una fattura di 300.00 più il 10% di imposta ammonta a 330.00. Si paga 313.50. Lo sconto è di 16.50.
 
@@ -71,7 +71,7 @@ Il saldo della fattura scende a 313.50. Pagare quell'importo.
 
 **Senza nota di addebito.** Mettere lo sconto sul pagamento stesso, come seconda riga con importo negativo:
 
-| Riga | Conto | Aliquota fiscale | Importo |
+| Riga | Conto | Aliquota Fiscale | Importo |
 |---|---|---|--:|
 | 1 | `Accounts payable` → il fornitore → la fattura | | 330.00 |
 | 2 | Il conto di costo | 10% | −16.50 |
@@ -81,7 +81,7 @@ Il pagamento ammonta a 313.50, la fattura risulta pagata per intero e le registr
 Se la fattura aveva righe con aliquote d'imposta diverse, usare una riga di sconto per ogni aliquota.
 
 ::: warning Lo sconto riduce l'imposta?
-Nella maggior parte dei paesi uno sconto per pagamento anticipato abbassa il prezzo, quindi abbassa anche l'imposta che si può detrarre, come sopra. In alcuni no. In tal caso non indicare alcuna aliquota fiscale sulla riga dello sconto. Verificare la regola locale.
+Nella maggior parte dei paesi uno sconto per pagamento anticipato abbassa il prezzo, quindi abbassa anche l'imposta che si può detrarre, come sopra. In alcuni no. In tal caso non indicare alcun codice di tassazione sulla riga dello sconto. Verificare la regola locale.
 :::
 
 ## Un fornitore concede un credito

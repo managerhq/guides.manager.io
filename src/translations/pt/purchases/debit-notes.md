@@ -10,13 +10,13 @@ Use uma nota de débito quando:
 
 - devolve mercadorias ao fornecedor,
 - o fornecedor cobrou a mais e corrige o valor, ou
-- o fornecedor concede um abatimento depois de ter facturado.
+- o fornecedor concede um abatimento depois de ter faturado.
 
 Ative `Debit Notes` em `Customize`.
 
 ## Criar uma nota de débito
 
-A partir da factura de compra: `Copy to` → `New Debit Note`. Remova as linhas que não são afetadas e ajuste as restantes.
+A partir da fatura de compra: `Copy to` → `New Debit Note`. Remova as linhas que não são afetadas e ajuste as restantes.
 
 Ou clique em `New Debit Note`.
 
@@ -25,8 +25,8 @@ Ou clique em `New Debit Note`.
 | `Issue date` | A data do crédito do fornecedor |
 | `Reference` | O número do documento do fornecedor |
 | `Supplier` | De quem é o documento |
-| `Purchase Invoice` | A factura a que diz respeito, ou deixe em `Automatic` |
-| Linhas | Os mesmos itens ou contas da factura, com as quantidades e os preços a anular |
+| `Purchase Invoice` | A fatura a que diz respeito, ou deixe em `Automatic` |
+| Linhas | Os mesmos itens ou contas da fatura, com as quantidades e os preços a anular |
 | `Also acts as goods receipt` | Para itens de inventário devolvidos: as mercadorias saem do seu inventário com esta nota de débito |
 
 Introduza números positivos.
@@ -45,12 +45,12 @@ Uma nota de débito de 100 mais 10% de imposto:
 | A conta de despesa, ou Inventário Atual | | 100.00 |
 | Imposto a pagar | | 10.00 |
 
-- Se a factura não está paga, o saldo dela diminui.
-- Se já tinha pago, é o fornecedor que lhe deve. O status dele passa a `Overpaid`. O crédito é usado pela próxima factura dele.
+- Se a fatura não está paga, o saldo dela diminui.
+- Se já tinha pago, é o fornecedor que lhe deve. O status dele passa a `Overpaid`. O crédito é usado pela próxima fatura dele.
 
-Se escolheu uma factura paga em `Purchase Invoice`, o crédito fica nessa factura e é a própria factura que mostra `Overpaid`. Deixe o campo em `Automatic` se quiser que o crédito passe para a próxima factura. Consulte [Facturas de compra](/purchases/purchase-invoices/).
+Se escolheu uma fatura paga em `Purchase Invoice`, o crédito fica nessa fatura e é a própria fatura que mostra `Overpaid`. Deixe o campo em `Automatic` se quiser que o crédito passe para a próxima fatura. Consulte [Faturas de compra](/purchases/purchase-invoices/).
 
-::: note Se a compra não foi feita com uma factura
+::: note Se a compra não foi feita com uma fatura
 A nota de débito reduz `Accounts payable`. Se comprou com um simples pagamento, nada passou por `Accounts payable`, por isso não use uma nota de débito. Quando o dinheiro for devolvido, registe um recibo na mesma conta de despesa ou no mesmo item da compra.
 :::
 

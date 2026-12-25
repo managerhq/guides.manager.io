@@ -2,6 +2,7 @@
 title: "Daňové výkazy a platenie dane"
 description: "Získajte údaje do daňového priznania, skontrolujte ich a zaznamenajte platbu daňovému úradu."
 navTitle: "Daňové výkazy"
+sourceHash: "b35b156167b0"
 ---
 Na konci každého zdaňovacieho obdobia potrebujete dve veci: údaje, ktoré uvediete v priznaní, a záznam o platbe alebo vrátení dane.
 

@@ -2,6 +2,7 @@
 title: "Problemas de inventario y cómo resolverlos"
 description: "Cantidades negativas, costo de ventas en cero, un saldo en Liquidación negativa de inventario y cantidades que nunca bajan."
 navTitle: "Problemas de inventario"
+sourceHash: "2d39c5898243"
 ---
 La mayoría de los problemas de inventario tienen una de estas tres causas: documentos registrados en el orden equivocado, la casilla «también actúa como» o costos unitarios desactualizados. Esta página enumera los síntomas y la solución de cada uno.
 

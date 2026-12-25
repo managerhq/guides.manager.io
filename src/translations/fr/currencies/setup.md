@@ -1,6 +1,7 @@
 ---
 title: "Configurer les devises"
 description: "Définissez la devise de base, ajoutez des devises étrangères et saisissez les taux de change."
+sourceHash: "679d68fe80f9"
 ---
 Les réglages des devises se trouvent dans `Settings` → `Currencies`. Ils comportent trois parties : `Base Currency`, `Foreign Currencies` et `Exchange Rates`.
 

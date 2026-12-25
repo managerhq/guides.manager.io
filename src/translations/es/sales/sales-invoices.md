@@ -1,6 +1,7 @@
 ---
 title: "Facturas de venta"
 description: "Cree una factura, entienda cada opción del formulario e interprete los estados de las facturas."
+sourceHash: "16e51014e493"
 ---
 Una factura de venta le dice a un cliente cuánto le debe a usted y hasta cuándo puede pagar. En sus libros hace dos cosas en su fecha de emisión: registra el ingreso y registra que el cliente le debe.
 

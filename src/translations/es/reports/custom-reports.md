@@ -2,6 +2,7 @@
 title: "Informes personalizados y consultas avanzadas"
 navTitle: "Informes personalizados"
 description: "Cree su propio informe a partir del libro mayor, o su propia vista de cualquier lista, eligiendo columnas, filtros, orden y agrupación."
+sourceHash: "1ab2f21e90d6"
 ---
 Cuando ningún informe integrado responde a su pregunta, Manager tiene dos herramientas que le permiten diseñar el suyo. Ambas comparten los mismos cuatro bloques:
 

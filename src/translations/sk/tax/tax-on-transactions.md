@@ -1,6 +1,7 @@
 ---
 title: "Daň na transakciách"
 description: "Priradenie daňového kódu riadku, sumy vrátane dane a bez dane a v čom sa zaškrtávacie políčko líši medzi dokladmi."
+sourceHash: "faf4d62d41a2"
 ---
 Len čo máte aspoň jeden [daňový kód](/tax/tax-codes/), na riadkoch vašich transakcií sa objaví stĺpec `Tax Code`. Vyberte na riadku kód a Manager vypočíta daň za tento riadok.
 
@@ -10,11 +11,11 @@ Cena môže byť uvedená **bez** dane („100 plus daň“) alebo **vrátane** 
 
 <div data-widget="tax"></div>
 
-Výpočet pre sumu 110 pri sadzbe 10%:
+Výpočet pre sumu 110 pri sadzbe 10 %:
 
 | Zadáte | Význam | Daň | Bez dane | Celkovo |
 |---|---|--:|--:|--:|
-| 110, bez dane | 110 pred zdanením | 110 × 10% = 11.00 | 110.00 | 121.00 |
+| 110, bez dane | 110 pred zdanením | 110 × 10 % = 11.00 | 110.00 | 121.00 |
 | 110, vrátane dane | 110 vrátane dane | 110 ÷ 110 × 10 = 10.00 | 100.00 | 110.00 |
 
 Daň sa počíta a zaokrúhľuje na každom riadku.
@@ -23,10 +24,10 @@ Daň sa počíta a zaokrúhľuje na každom riadku.
 
 Na tomto sa ľudia často pomýlia.
 
-| Doklad | Sumy sa chápu ako | Ak to chcete zmeniť, začiarknite |
+| Doklad | Sumy sa chápu ako | Ak to chcete zmeniť, zaškrtnite |
 |---|---|---|
-| Predajné ponuky, objednávky a faktúry; prijaté dobropisy | **Bez** dane | `Amounts are tax inclusive` |
-| Nákupné ponuky, objednávky a faktúry; vydané dobropisy | **Bez** dane | `Amounts are tax inclusive` |
+| Predajné ponuky, objednávky a faktúry; dobropisy | **Bez** dane | `Amounts are tax inclusive` |
+| Nákupné ponuky, objednávky a faktúry; ťarchopisy | **Bez** dane | `Amounts are tax inclusive` |
 | Nároky na výdavky | **Bez** dane | `Amounts are tax inclusive` |
 | Príjmy a platby | **Vrátane** dane | `Amounts are tax exclusive` |
 | Účtovné zápisy | **Vrátane** dane, vždy | – |
@@ -36,14 +37,14 @@ Dôvod: faktúra sa zvyčajne zostavuje z cien bez dane. Príjem alebo platba vy
 Ak pracujete vždy rovnakým spôsobom, nastavte políčko cez `Form Defaults` pre danú kartu.
 
 ::: warning Ceny položiek sa neprepočítavajú
-Predajná alebo nákupná cena uložená pri skladovej alebo mimoskladovej položke sa doplní tak, ako je. Začiarknutím ani zrušením začiarknutia políčka sa neprepočíta. Rozhodnite sa, či vaše ceny položiek obsahujú daň, a políčko nastavte podľa toho.
+Predajná alebo nákupná cena uložená pri skladovej alebo mimoskladovej položke sa doplní tak, ako je. Zaškrtnutím ani zrušením zaškrtnutia políčka sa neprepočíta. Rozhodnite sa, či vaše ceny položiek obsahujú daň, a políčko nastavte podľa toho.
 :::
 
 ## Čo sa zaúčtuje
 
 Suma bez dane ide na účet uvedený na riadku. Daň ide na účet daňového kódu, obvykle `Tax payable`.
 
-Predaj za 100 plus 10% daň:
+Predaj za 100 plus 10 % daň:
 
 | Účet | Debet | Kredit |
 |---|--:|--:|
@@ -51,7 +52,7 @@ Predaj za 100 plus 10% daň:
 | Predaj | | 100.00 |
 | Splatná daň | | 10.00 |
 
-Nákup za 100 plus 10% daň:
+Nákup za 100 plus 10 % daň:
 
 | Účet | Debet | Kredit |
 |---|--:|--:|
@@ -72,7 +73,7 @@ Po oboch je účet `Tax payable` nulový: 10 ste vybrali a 10 zaplatili.
 
 Keď je časť nákupu určená na súkromné použitie vlastníka, daň z tejto časti si zvyčajne nemožno nárokovať. Rozdeľte nákup na dva riadky: firemný podiel s daňovým kódom a súkromný podiel vrátane dane z neho, bez daňového kódu a zaúčtovaný na vlastníka.
 
-::: example Palivo za 110 vrátane 10% dane, z toho polovica súkromne
+::: example Palivo za 110 vrátane 10 % dane, z toho polovica súkromne
 Zadané na platbe, kde sumy obsahujú daň:
 
 | Riadok | Účet | Suma | Daňový kód |
@@ -102,7 +103,7 @@ Každý riadok má vlastný daňový kód, takže jedna faktúra môže kombinov
 
 ## Stĺpec s daňou na vytlačených dokladoch
 
-Ak chcete na doklade vytlačiť daň za každý riadok, začiarknite na ňom `Show tax amount column`. Súčty za každý daňový kód sa vytlačia v dolnej časti.
+Ak chcete na doklade vytlačiť daň za každý riadok, zaškrtnite na ňom `Show tax amount column`. Súčty za každý daňový kód sa vytlačia v dolnej časti.
 
 ## Daň na hotovostnej báze
 

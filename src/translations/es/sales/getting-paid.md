@@ -1,6 +1,7 @@
 ---
 title: "Cobrar"
 description: "Registre el pago de un cliente contra una factura. Pagos parciales, un pago para varias facturas, anticipos y cómo Manager asigna los pagos por sí solo."
+sourceHash: "1d26f8855b38"
 ---
 Cuando un cliente paga una factura, usted registra un recibo. El recibo va a `Accounts receivable`, no a una cuenta de ventas: la venta ya se contó cuando usted emitió la factura. Registrarlo otra vez como venta lo contaría dos veces.
 

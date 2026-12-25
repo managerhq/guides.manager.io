@@ -1,6 +1,7 @@
 ---
 title: "Transacciones en moneda extranjera"
 description: "Facturas, recibos, pagos y transferencias en los que interviene una moneda extranjera, incluido el pago de una factura en moneda extranjera desde una cuenta bancaria en moneda local."
+sourceHash: "0b6732fe6993"
 ---
 Introducir una transacción en moneda extranjera es igual que introducir cualquier otra, con uno o dos campos adicionales. Qué campos aparecen depende de las monedas de los elementos que intervienen.
 

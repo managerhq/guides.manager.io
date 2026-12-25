@@ -1,6 +1,7 @@
 ---
 title: "La cuenta Sin clasificar"
 description: "Qué es Sin clasificar, qué lleva importes a esa cuenta y cómo dejarla en cero."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` es donde Manager pone un importe cuando no sabe a dónde pertenece. Le permite guardar trabajo sin terminar sin que los libros se descuadren.
 

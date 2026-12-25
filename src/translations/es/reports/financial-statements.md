@@ -1,6 +1,7 @@
 ---
 title: "Estados financieros"
 description: "Cree un estado de resultados, un estado de situación financiera, un estado de flujos de efectivo y un estado de cambios en el patrimonio, con columnas comparativas."
+sourceHash: "3a6493047119"
 ---
 Los estados financieros son los informes que usted entrega a los propietarios, a los bancos y a las autoridades fiscales. Están en la pestaña `Reports`, bajo `Financial Statements`.
 
@@ -51,14 +52,14 @@ Haga clic en `Add comparative column` para añadir una. Usos:
 
 Los ingresos menos los gastos de un período. Cada columna tiene las fechas `From` y `To`, un nombre opcional y una división opcional.
 
-Su diseño, incluidos los subtotales como la utilidad bruta, proviene del lado de resultados de su [catálogo de cuentas](/accountants/chart-of-accounts/).
+Su diseño, incluidos los subtotales como la ganancia bruta, proviene del lado de resultados de su [catálogo de cuentas](/accountants/chart-of-accounts/).
 
 Cómo leerlo:
 
 | Línea | Pregunta que responde |
 |---|---|
-| Ventas menos costo de ventas = utilidad bruta | ¿Vende usted por más de lo que le cuestan los bienes? |
-| Utilidad bruta menos gastos de operación | ¿Ese margen cubre el costo de mantener la empresa en marcha? |
+| Ventas menos costo de ventas = ganancia bruta | ¿Vende usted por más de lo que le cuestan los bienes? |
+| Ganancia bruta menos gastos de operación | ¿Ese margen cubre el costo de mantener la empresa en marcha? |
 | `Net profit (loss)` | Lo que queda |
 
 `Profit and Loss Statement by Group` muestra el detalle de un grupo, lo cual es útil cuando el informe principal tiene ese grupo colapsado.

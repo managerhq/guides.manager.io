@@ -1,6 +1,7 @@
 ---
 title: "Règles bancaires"
 description: "Apprenez à Manager à catégoriser pour vous les transactions bancaires importées, en repérant des mots dans leur description."
+sourceHash: "aab639849be3"
 ---
 Une règle bancaire dit : « quand une transaction importée ressemble à ceci, catégorisez-la comme cela ». Après quelques mois passés à créer des règles, la plus grande partie de chaque import se catégorise toute seule.
 

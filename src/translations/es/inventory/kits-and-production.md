@@ -1,6 +1,7 @@
 ---
 title: "Paquetes y órdenes de producción"
 description: "Venda varios artículos como un solo conjunto y convierta materiales en productos terminados."
+sourceHash: "874ed90b192b"
 ---
 Hay dos funciones para los artículos que se componen de otros artículos. Se diferencian en una cosa: un **paquete** nunca está en existencia como tal, mientras que una **orden de producción** crea un artículo nuevo que sí lo está.
 

@@ -2,6 +2,7 @@
 title: "Cierre del ejercicio y ganancias retenidas"
 description: "Manager no tiene asiento de cierre. Cómo funcionan las ganancias retenidas, qué hacer al final de un ejercicio y una lista de verificación."
 navTitle: "Cierre del ejercicio"
+sourceHash: "44fa56712d7b"
 ---
 En muchos sistemas contables se «cierra el ejercicio»: un proceso traslada la ganancia del año a las ganancias retenidas y pone en cero las cuentas de ingresos y gastos. Manager no tiene un proceso así, porque no lo necesita.
 

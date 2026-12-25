@@ -2,6 +2,7 @@
 title: "S'exercer dans une entreprise de test"
 navTitle: "S'exercer dans une entreprise de test"
 description: "Créez une seconde entreprise pour faire des essais, afin que les erreurs ne coûtent rien. Ce qu'il faut essayer et comment s'exercer sur une copie de votre vraie comptabilité."
+sourceHash: "08933ee0bd37"
 ---
 Le moyen le plus sûr d'apprendre Manager, ou d'essayer une fonction que vous n'avez encore jamais utilisée, est de le faire dans une entreprise sans importance. Vous pouvez tenir autant d'entreprises que vous le souhaitez dans toutes les éditions, et chacune est un fichier distinct. Rien de ce que vous faites dans l'une n'a d'effet sur une autre.
 
@@ -29,7 +30,7 @@ Le nom affiché en haut à gauche de l'écran est celui de l'entreprise dans laq
 ## Conseils
 
 - Regardez l'onglet `Summary` après chaque étape. C'est le moyen le plus rapide d'apprendre ce que fait chaque type de transaction.
-- Limitez le nombre de transactions. Une facture et une recette montrent clairement un effet. Cinquante le cachent.
+- Limitez le nombre de transactions. Une facture et un reçu montrent clairement un effet. Cinquante le cachent.
 - Supprimez une transaction et regardez les chiffres revenir en arrière.
 
 ## Quand vous avez terminé

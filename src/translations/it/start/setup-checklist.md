@@ -20,13 +20,13 @@ Questa lista va percorsa una volta sola. La maggior parte dei passaggi richiede 
 | Passaggio | Dove | Guida |
 |---|---|---|
 | Creare i conti di ricavo e di costo | `Settings` → `Chart of Accounts` | [Piano dei conti](/accountants/chart-of-accounts/) |
-| Creare i codici tassazione, se si applicano o si detraggono imposte | `Settings` → `Tax Codes` | [Codici tassazione](/tax/tax-codes/) |
-| Aggiungere i conti bancari e di cassa | `Bank and Cash Accounts` | [Conti bancari e di cassa](/banking/bank-accounts/) |
-| Aggiungere i proprietari | `Capital Accounts` | [Conti capitale](/assets/capital-accounts/) |
+| Creare i codici di tassazione, se si applicano o si detraggono imposte | `Settings` → `Tax Codes` | [Codici di tassazione](/tax/tax-codes/) |
+| Aggiungere i conti bancari e in contanti | `Bank and Cash Accounts` | [Conti bancari e in contanti](/banking/bank-accounts/) |
+| Aggiungere i titolari | `Capital Accounts` | [Conti capitale](/assets/capital-accounts/) |
 | Aggiungere clienti e fornitori | `Customers`, `Suppliers` | [Clienti](/sales/customers/), [Fornitori](/purchases/suppliers/) |
 | Aggiungere gli articoli di inventario, se si tiene merce in magazzino | `Inventory Items` | [Nozioni di base sull'inventario](/inventory/basics/) |
 | Aggiungere i dipendenti e gli elementi della busta paga, se si ha personale | `Employees`, `Settings` → `Payslip Items` | [Dipendenti](/payroll/employees/) |
-| Aggiungere le immobilizzazioni | `Fixed Assets` | [Immobilizzazioni](/assets/fixed-assets/) |
+| Aggiungere le immobilizzazioni | `Fixed Assets` | [Immobilizzazioni e ammortamento](/assets/fixed-assets/) |
 
 ## Riportare la situazione di apertura
 
@@ -41,7 +41,7 @@ Scegliere una data di inizio, di solito il primo giorno di un esercizio o di un 
 | Fatture dei fornitori non pagate | Inserirle una per una in `Purchase Invoices` con la data originale |
 | Quantità e costo della merce in magazzino | `Settings` → `Starting Balances` → `Inventory Items` |
 | Immobilizzazioni: costo e ammortamento accumulato fino a quel momento | `Settings` → `Starting Balances` → `Fixed Assets` |
-| Prestiti, saldi dei proprietari e altri conti dello stato patrimoniale | `Settings` → `Starting Balances` |
+| Prestiti, saldi dei titolari e altri conti dello stato patrimoniale | `Settings` → `Starting Balances` |
 
 Le istruzioni complete sono in [Saldi iniziali](/accountants/starting-balances/).
 
@@ -58,7 +58,7 @@ Le istruzioni complete sono in [Saldi iniziali](/accountants/starting-balances/)
 | Passaggio | Guida |
 |---|---|
 | Fare un backup e decidere con quale frequenza farlo | [Backup e ripristino](/admin/backup/) |
-| Nell'edizione server o cloud, aggiungere gli utenti e stabilire che cosa può fare ciascuno | [Utenti e autorizzazioni](/admin/users-and-permissions/) |
+| Nell'edizione server o cloud, aggiungere gli utenti e stabilire che cosa può fare ciascuno | [Utenti e permessi](/admin/users-and-permissions/) |
 
 ## Verificare
 

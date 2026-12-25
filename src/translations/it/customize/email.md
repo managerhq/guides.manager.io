@@ -48,7 +48,7 @@ Usare `Test email settings` prima di fare clic su `Update`. Se la prova non ries
 
 1. Aprire il documento o il rendiconto con `View`.
 2. Fare clic su `Email`.
-3. Il campo `To` viene compilato con il contenuto del campo `Email` del cliente, del fornitore o dell'impiegato. Per inviare a più persone, separare gli indirizzi con virgole o punti e virgola.
+3. Il campo `To` viene compilato con il contenuto del campo `Email` del cliente, del fornitore o del dipendente. Per inviare a più persone, separare gli indirizzi con virgole o punti e virgola.
 4. Controllare il campo `Subject` e il messaggio. Entrambi si possono modificare solo per questa email.
 5. Fare clic su `Send`.
 

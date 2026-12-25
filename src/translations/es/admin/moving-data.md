@@ -2,6 +2,7 @@
 title: "Trasladar una empresa, y dónde están sus datos"
 navTitle: "Trasladar una empresa"
 description: "Dónde guarda Manager sus datos, cómo trasladar una empresa a otra computadora o a otra edición y cómo compartirla con su contador."
+sourceHash: "5a6219c20207"
 ---
 ## Dónde están sus datos
 

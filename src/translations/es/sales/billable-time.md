@@ -2,6 +2,7 @@
 title: "Tiempo facturable y gastos facturables"
 navTitle: "Tiempo y gastos facturables"
 description: "Registre sobre la marcha las horas trabajadas y los costos pagados por cuenta de un cliente, y factúrelos más adelante en un solo paso."
+sourceHash: "ae06c467bf8b"
 ---
 Si cobra por hora, o paga costos por un cliente y luego se los factura, necesita un lugar donde reunir esos importes hasta que facture. Manager tiene uno para cada caso.
 

@@ -1,6 +1,7 @@
 ---
 title: "Glossaire"
 description: "Les mots de la comptabilité et les termes propres à Manager, expliqués chacun en une ou deux phrases."
+sourceHash: "d3977723109e"
 ---
 Les termes écrits dans `this style` sont des noms que vous voyez à l'écran dans Manager.
 
@@ -46,7 +47,7 @@ Les termes écrits dans `this style` sont des noms que vous voyez à l'écran da
 
 **Comptabilité de caisse.** Compter les revenus et les dépenses quand l'argent circule. Une option des rapports dans Manager.
 
-**Liste des comptes.** La liste complète des comptes, avec ses groupes. Voir [Liste des comptes](/accountants/chart-of-accounts/).
+**Liste des comptes.** La liste complète des comptes, avec ses groupes (le plan comptable). Voir [Liste des comptes](/accountants/chart-of-accounts/).
 
 **`Cleared balance`.** Le total des transactions d'un compte bancaire que la banque a traitées. Doit être égal au relevé bancaire.
 
@@ -128,7 +129,7 @@ Les termes écrits dans `this style` sont des noms que vous voyez à l'écran da
 
 ## J
 
-**Entrée du journal.** Un document dans lequel vous saisissez directement des débits et des crédits. Voir [Entrées de journal](/accountants/journal-entries/).
+**Entrée du journal.** Un document dans lequel vous saisissez directement des débits et des crédits. Voir [Entrées du journal](/accountants/journal-entries/).
 
 ## L
 

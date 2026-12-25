@@ -1,8 +1,8 @@
 ---
-title: "Le prime operazioni"
+title: "Le prime transazioni"
 description: "Un percorso guidato di mezz'ora. Aggiungere un conto bancario, registrare un pagamento e un incasso, fatturare a un cliente, incassare e leggere il risultato nella scheda Sommario."
 ---
-Questo percorso guidato accompagna un'azienda nuova e vuota attraverso le operazioni che la maggior parte delle aziende compie ogni settimana. Volendo si può usare un'azienda di prova: crearne una chiamata «Esercitazione» dalla schermata `Businesses` e rimuoverla alla fine. Vedere [Fare pratica in un'azienda di prova](/start/practice-business/).
+Questo percorso guidato accompagna un'azienda nuova e vuota attraverso le transazioni che la maggior parte delle aziende compie ogni settimana. Volendo si può usare un'azienda di prova: crearne una chiamata «Esercitazione» dalla schermata `Businesses` e rimuoverla alla fine. Vedere [Fare pratica in un'azienda di prova](/start/practice-business/).
 
 ## 1. Attivare le schede
 
@@ -18,17 +18,17 @@ Il conto parte da zero. Se il conto reale contiene già del denaro, lo si comuni
 
 Guardare ora la scheda `Summary`. Sotto `Assets` è comparsa una nuova riga: `Cash & cash equivalents`. Quel conto è stato aggiunto da Manager.
 
-## 3. Registrare il denaro versato dal proprietario
+## 3. Registrare il denaro versato dal titolare
 
-Da un conto vuoto non si può spendere, perciò si registra per prima cosa il denaro del proprietario.
+Da un conto vuoto non si può spendere, perciò si registra per prima cosa il denaro del titolare.
 
-1. Attivare la scheda `Capital Accounts` con `Customize`, aprirla, fare clic su `New Capital Account`, inserire il nome del proprietario e fare clic su `Create`.
+1. Attivare la scheda `Capital Accounts` con `Customize`, aprirla, fare clic su `New Capital Account`, inserire il nome del titolare e fare clic su `Create`.
 2. Aprire `Receipts` e fare clic su `New Receipt`.
 3. Impostare il campo `Date`. Scegliere il conto bancario in `Received in`.
-4. Nella prima riga scegliere `Capital Accounts` nel campo `Account`, poi scegliere il proprietario.
+4. Nella prima riga scegliere `Capital Accounts` nel campo `Account`, poi scegliere il titolare.
 5. Inserire 5,000 come importo. Fare clic su `Create`.
 
-In `Summary` la voce `Cash & cash equivalents` è 5,000.00, e lo stesso vale per `Capital Accounts` sotto `Equity`. L'utile è ancora zero: il denaro del proprietario non è un ricavo.
+In `Summary` la voce `Cash & cash equivalents` è 5,000.00, e lo stesso vale per `Capital Accounts` sotto `Equity`. L'utile è ancora zero: il denaro del titolare non è un ricavo.
 
 ## 4. Creare un conto di costo e pagare una fattura
 
@@ -81,13 +81,13 @@ La scheda `Summary` dovrebbe mostrare:
 | Conto Capitale | 5,000.00 | Affitti | 800.00 |
 | Utili non distribuiti | 700.00 | Utile Netto (Perdita) | 700.00 |
 
-`Retained earnings` è il nome che Manager dà all'utile trattenuto dall'azienda. È sempre uguale a tutto l'utile realizzato fino a quel momento, e così lo stato patrimoniale quadra: 5,700 di attività, 5,000 dal proprietario più 700 guadagnati.
+`Retained earnings` è il nome che Manager dà all'utile trattenuto dall'azienda. È sempre uguale a tutto l'utile realizzato fino a quel momento, e così lo stato patrimoniale quadra: 5,700 di attività, 5,000 dal titolare più 700 guadagnati.
 
-Fare clic su una qualsiasi delle cifre. Ognuna apre le operazioni da cui deriva.
+Fare clic su una qualsiasi delle cifre. Ognuna apre le transazioni da cui deriva.
 
 ## Che cosa si è imparato
 
-- Il denaro in entrata è un **incasso**. Il denaro in uscita è un **pagamento**. Ognuno richiede un conto bancario o di cassa e un conto che indichi a che cosa si riferiva.
+- Il denaro in entrata è un **incasso**. Il denaro in uscita è un **pagamento**. Ognuno richiede un conto bancario o in contanti e un conto che indichi a che cosa si riferiva.
 - Una **fattura di vendita** registra un ricavo nel giorno in cui si fattura, e un debito del cliente. Un **incasso** registrato su `Accounts receivable` estingue il debito.
 - Alcuni conti sono creati da Manager. I conti di ricavo e di costo sono creati dall'utente.
 - `Summary` mostra sempre la situazione aggiornata. Non c'è nulla da contabilizzare né da chiudere.
@@ -95,6 +95,6 @@ Fare clic su una qualsiasi delle cifre. Ognuna apre le operazioni da cui deriva.
 ## Come proseguire
 
 - [Configurare l'azienda reale](/start/setup-checklist/)
-- [Conti bancari e di cassa](/banking/bank-accounts/)
+- [Conti bancari e in contanti](/banking/bank-accounts/)
 - [Fatture di vendita](/sales/sales-invoices/)
 - [La contabilità in dieci minuti](/concepts/the-big-picture/), per chi ha trovato nuovi i termini usati qui sopra

@@ -1,8 +1,9 @@
 ---
 title: "Extensions"
-description: "Des modules complémentaires qui configurent les taxes de votre pays, construisent un plan comptable, fournissent des thèmes de documents, et plus encore."
+description: "Des modules complémentaires qui configurent les taxes de votre pays, construisent une liste des comptes, fournissent des thèmes de documents, et plus encore."
+sourceHash: "388f8d754fd8"
 ---
-Les extensions ajoutent à Manager ce qui n'y est pas intégré pour tout le monde : configurations et déclarations fiscales propres à un pays, plans comptables prêts à l'emploi, modèles de présentation des documents et outils destinés à des tâches particulières.
+Les extensions ajoutent à Manager ce qui n'y est pas intégré pour tout le monde : configurations et déclarations fiscales propres à un pays, listes de comptes prêtes à l'emploi, modèles de présentation des documents et outils destinés à des tâches particulières.
 
 ## Trouver et ouvrir une extension
 
@@ -12,7 +13,7 @@ Vous y trouverez notamment :
 
 | Type | Exemples |
 |---|---|
-| Outils de configuration | Un générateur de plan comptable ; un outil qui copie la configuration d'une entreprise vers une autre |
+| Outils de configuration | Un générateur de liste des comptes ; un outil qui copie la configuration d'une entreprise vers une autre |
 | Apparence | Thèmes de documents |
 | Modules par pays | Codes de taxation, déclarations fiscales et aides à la paie pour certains pays, parmi lesquels l'Australie, le Royaume-Uni, l'Irlande, la Nouvelle-Zélande, les Pays-Bas, l'Afrique du Sud, les Émirats arabes unis, l'Arabie saoudite, Bahreïn, Oman et le Ghana |
 | Communauté | Extensions écrites par d'autres utilisateurs |

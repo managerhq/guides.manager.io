@@ -1,6 +1,7 @@
 ---
 title: "Immobilisations corporelles et amortissement"
 description: "Enregistrez le matériel, les véhicules et les bâtiments, répartissez leur coût sur les années pendant lesquelles vous les utilisez, et traitez leur vente ou leur mise au rebut."
+sourceHash: "60f9b8881bfa"
 ---
 Une immobilisation corporelle est un bien que l'entreprise achète pour l'utiliser pendant plusieurs années : un véhicule, une machine, un ordinateur, du mobilier, un bâtiment. Son coût n'est pas une dépense de l'année de l'achat. Il est réparti sur sa durée d'utilité. La part imputée à chaque année s'appelle l'**amortissement**.
 
@@ -133,7 +134,7 @@ Lorsqu'une immobilisation est vendue, mise au rebut, perdue ou donnée, sortez-l
 Procédez dans cet ordre :
 
 1. **Enregistrez l'amortissement** jusqu'à la date de sortie, si telle est votre politique.
-2. **Si vous l'avez vendue, enregistrez d'abord la vente.** Saisissez une recette (ou une facture de vente, si l'acheteur paie plus tard) datée du jour de la sortie ou d'avant. Sur la ligne, choisissez le compte `Fixed assets, at cost`, puis l'immobilisation, et saisissez le prix de vente. Cela réduit la valeur pour laquelle l'immobilisation figure dans votre comptabilité.
+2. **Si vous l'avez vendue, enregistrez d'abord la vente.** Saisissez un reçu (ou une facture de vente, si l'acheteur paie plus tard) datée du jour de la sortie ou d'avant. Sur la ligne, choisissez le compte `Fixed assets, at cost`, puis l'immobilisation, et saisissez le prix de vente. Cela réduit la valeur pour laquelle l'immobilisation figure dans votre comptabilité.
 3. **Marquez-la comme sortie.** Modifiez l'immobilisation, cochez `Disposed fixed asset`, saisissez la `Date of disposal` et cliquez sur `Update`.
 
 À la date de sortie, Manager retire tout ce qui reste pour l'immobilisation dans `Fixed assets, at cost` et dans `Fixed assets, accumulated depreciation`, et porte la différence au compte de dépenses `Fixed assets - loss on disposal`. Pour utiliser un autre compte, choisissez-le dans le champ `Account` qui apparaît à côté de la date.
@@ -143,7 +144,7 @@ Comme le prix de vente a déjà été retranché de l'immobilisation, le montant
 ::: example
 La camionnette a coûté 20,000 et son amortissement cumulé est de 12,000 : sa valeur comptable est donc de 8,000. Vous la vendez 9,500.
 
-La recette :
+Le reçu :
 
 | Compte | Débit | Crédit |
 |---|--:|--:|
@@ -162,7 +163,7 @@ Un crédit de 1,500 dans un compte de dépenses : un gain de 1,500 sur la vente
 :::
 
 ::: warning Enregistrez la vente avant de cocher la case
-Une immobilisation sortie ne peut plus être choisie dans de nouvelles transactions, et seuls les montants datés du jour de la sortie ou d'avant sont pris en compte dans la sortie. Si vous avez déjà sorti l'immobilisation, vous pouvez soit décocher la case, saisir la vente et la cocher de nouveau, soit enregistrer la recette directement sur `Fixed assets - loss on disposal`. Le bénéfice est le même dans les deux cas.
+Une immobilisation sortie ne peut plus être choisie dans de nouvelles transactions, et seuls les montants datés du jour de la sortie ou d'avant sont pris en compte dans la sortie. Si vous avez déjà sorti l'immobilisation, vous pouvez soit décocher la case, saisir la vente et la cocher de nouveau, soit enregistrer le reçu directement sur `Fixed assets - loss on disposal`. Le bénéfice est le même dans les deux cas.
 :::
 
 `Reports` → `Fixed Asset Summary` retrace toute l'histoire sur une période. Pour chaque immobilisation, les achats apparaissent sous `Acquisition cost`, une vente enregistrée comme ci-dessus sous `Consideration received`, et les montants retirés lors de la sortie sous `Profit (loss)`. Une vente enregistrée directement sur `Fixed assets - loss on disposal` n'apparaît pas dans ce rapport, car elle n'a pas été imputée à l'immobilisation.

@@ -1,12 +1,13 @@
 ---
 title: "Transactions récurrentes"
 description: "Préparez des factures de vente et d'achat, des fiches de salaire et des entrées du journal qui se répètent, et créez-les à chaque période en quelques clics."
+sourceHash: "1a0ba54e5fab"
 ---
 Certaines transactions sont les mêmes tous les mois : un loyer, une facture d'honoraires forfaitaires, un salaire, un remboursement d'emprunt. Une transaction récurrente est un modèle assorti d'un calendrier. Quand l'une d'elles arrive à échéance, Manager vous le rappelle et crée le document pour vous.
 
 ## Ce qui peut être récurrent
 
-Les devis, les commandes clients, les factures de vente, les bons de commande, les factures d'achat, les recettes, les paiements, les transferts entre comptes, les fiches de salaire et les entrées du journal. Chaque type est disponible dès que son onglet est activé.
+Les devis, les commandes clients, les factures de vente, les bons de commande, les factures d'achat, les reçus, les paiements, les transferts entre comptes, les fiches de salaire et les entrées du journal. Chaque type est disponible dès que son onglet est activé.
 
 ## En créer une
 

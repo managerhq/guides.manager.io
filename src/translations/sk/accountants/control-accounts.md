@@ -1,6 +1,7 @@
 ---
 title: "Kontrolné účty"
 description: "Riadky súvahy, ktoré sčítavajú vašich zákazníkov, dodávateľov, bankové účty a ďalšie analytické evidencie, a ako ich rozdeliť."
+sourceHash: "9ddcd3f29660"
 ---
 Kontrolný účet je jeden riadok súvahy, ktorý zastupuje množstvo jednotlivých zostatkov.
 
@@ -14,12 +15,12 @@ Kontrolný účet je jeden riadok súvahy, ktorý zastupuje množstvo jednotliv�
 |---|---|---|
 | `Bank and Cash Accounts` | `Cash & cash equivalents` | Aktíva |
 | `Customers` | `Accounts receivable` | Aktíva |
-| `Suppliers` | `Accounts payable` | Pasíva |
+| `Suppliers` | `Accounts payable` | Záväzky |
 | `Inventory Items` | `Inventory on hand` | Aktíva |
 | `Fixed Assets` | `Fixed assets, at cost` a `Fixed assets, accumulated depreciation` | Aktíva |
 | `Intangible Assets` | `Intangible assets, at cost` a `Intangible assets, accumulated amortization` | Aktíva |
 | `Investments` | `Investments` | Aktíva |
-| `Employees` | `Employee clearing account` | Pasíva |
+| `Employees` | `Employee clearing account` | Záväzky |
 | `Capital Accounts` | `Capital Accounts` | Vlastný kapitál |
 | `Special Accounts` | `Special Accounts` | Aktíva |
 
@@ -43,9 +44,9 @@ Predvolené nastavenie vám dáva jeden riadok na každú analytickú evidenciu.
 
 | Situácia | Vlastné kontrolné účty, ktoré treba vytvoriť |
 |---|---|
-| Kreditná karta je dlh, nie majetok | Kontrolný účet v pasívach „Kreditné karty“ pre bankové účty |
+| Kreditná karta je dlh, nie majetok | Kontrolný účet v záväzkoch „Kreditné karty“ pre bankové účty |
 | Chcete mať každú banku na samostatnom riadku | Jeden kontrolný účet na každú banku |
-| Pôžičky poskytnuté spriazneným osobám a prijaté od nich, vedené ako špeciálne účty | „Poskytnuté pôžičky“ v aktívach a „Prijaté pôžičky“ v pasívach |
+| Pôžičky poskytnuté spriazneným osobám a prijaté od nich, vedené ako špeciálne účty | „Poskytnuté pôžičky“ v aktívach a „Prijaté pôžičky“ v záväzkoch |
 | Vozidlá a stroje vykázané oddelene | „Vozidlá, obstarávacia cena“, „Stroje, obstarávacia cena“ a zodpovedajúce účty oprávok |
 | Suroviny a hotové výrobky vykázané oddelene | Dva kontrolné účty zásob |
 | Pohľadávky z obchodného styku a ostatné pohľadávky | Dva kontrolné účty zákazníkov |

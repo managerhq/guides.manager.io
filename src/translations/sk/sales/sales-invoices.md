@@ -1,6 +1,7 @@
 ---
 title: "Predajné faktúry"
 description: "Vytvorte faktúru, pochopte každú možnosť vo formulári a naučte sa čítať stavy faktúr."
+sourceHash: "16e51014e493"
 ---
 Predajná faktúra hovorí zákazníkovi, koľko vám dlhuje a dokedy má zaplatiť. Vo vašom účtovníctve urobí k dátumu vystavenia dve veci: zaznamená výnos a zaznamená, že vám zákazník dlhuje.
 
@@ -16,7 +17,7 @@ Otvorte kartu `Sales Invoices` a kliknite na `New Sales Invoice`.
 |---|---|
 | `Issue date` | Dátum faktúry. Výnos sa počíta od tohto dátumu |
 | `Due date` | `Immediate`, `Net` s počtom dní od dátumu vystavenia alebo `By` s pevným dátumom |
-| `Reference` | Číslo faktúry. Začiarknite `Automatic reference` a Manager použije číslo nasledujúce po najvyššom už použitom. Z existujúcich referencií sa čítajú len číslice, preto sa pri automatickom číslovaní vyhnite predponám, ako je INV-: pozrite [Zoznamy a hromadné nástroje](/customize/lists-and-bulk-tools/#reference-numbers) |
+| `Reference` | Číslo faktúry. Zaškrtnite `Automatic reference` a Manager použije číslo nasledujúce po najvyššom už použitom. Z existujúcich referencií sa čítajú len číslice, preto sa pri automatickom číslovaní vyhnite predponám, ako je INV-: pozrite [Zoznamy a hromadné nástroje](/customize/lists-and-bulk-tools/#reference-numbers) |
 | `Customer` | Komu fakturujete. Vyplnia sa jeho platobné podmienky a fakturačná adresa |
 | `Sales Quote`, `Sales Order` | Nepovinné prepojenia na ponuku alebo objednávku, z ktorej táto faktúra vznikla. Zobrazia sa po výbere zákazníka |
 | `Billing address` | Od zákazníka. Pre túto faktúru ju môžete zmeniť |
@@ -44,12 +45,12 @@ Položky nepotrebujete. V jednoduchej firme stačí napísať popis, vybrať ú�
 
 ### Možnosti
 
-Pod riadkami je zoznam začiarkavacích políčok. Každé zapína pre túto faktúru jednu funkciu.
+Pod riadkami je zoznam zaškrtávacích políčok. Každé zapína pre túto faktúru jednu funkciu.
 
 | Možnosť | Čo robí |
 |---|---|
 | `Column` → `Line number`, `Description`, `Discount` | Zobrazí tieto stĺpce |
-| `Amounts are tax inclusive` | Ceny, ktoré ste zadali, už obsahujú daň. Ak nie je začiarknuté, daň sa pripočíta k cene |
+| `Amounts are tax inclusive` | Ceny, ktoré ste zadali, už obsahujú daň. Ak nie je zaškrtnuté, daň sa pripočíta k cene |
 | `Rounding` | Zaokrúhli celkovú sumu faktúry. Rozdiel ide na účet `Rounding expense` |
 | `Withholding tax` | Pre zákazníkov, ktorí musia pri platbe zraziť daň. Pozrite [Zrážková daň](/tax/withholding-tax/) |
 | `Early payment discount` | Ponúkne zľavu pri zaplatení do určitého počtu dní |
@@ -66,7 +67,7 @@ Pod riadkami je zoznam začiarkavacích políčok. Každé zapína pre túto fak
 Kliknite na `Create`. Zobrazí sa hotová faktúra.
 
 ::: tip Nastavte to raz
-Ak na každej faktúre začiarkujete rovnaké možnosti, nastavte ich ako predvolené. V zozname `Sales Invoices` kliknite na `Form Defaults`, vyplňte formulár tak, ako má vyzerať nová faktúra na začiatku, a kliknite na `Update`. Zvyčajne sa takto nastavuje automatické číslovanie, platobné podmienky a päty. Pozrite [Zoznamy a hromadné nástroje](/customize/lists-and-bulk-tools/).
+Ak na každej faktúre zaškrtávete rovnaké možnosti, nastavte ich ako predvolené. V zozname `Sales Invoices` kliknite na `Form Defaults`, vyplňte formulár tak, ako má vyzerať nová faktúra na začiatku, a kliknite na `Update`. Zvyčajne sa takto nastavuje automatické číslovanie, platobné podmienky a päty. Pozrite [Zoznamy a hromadné nástroje](/customize/lists-and-bulk-tools/).
 :::
 
 ## Vytvorenie z existujúceho dokladu
@@ -96,7 +97,7 @@ Na obrazovke zobrazenia faktúry:
 
 Faktúra na 1,000 plus 10 % daň:
 
-| Účet | Má dať | Dal |
+| Účet | Debet | Kredit |
 |---|--:|--:|
 | Pohľadávky (zákazník) | 1,100.00 | |
 | Predaj | | 1,000.00 |

@@ -1,6 +1,7 @@
 ---
 title: "États financiers"
 description: "Créez un compte de résultat, un bilan, un état des flux de trésorerie et un tableau de variation des capitaux propres, avec des colonnes comparatives."
+sourceHash: "3a6493047119"
 ---
 Les états financiers sont les rapports que vous remettez aux propriétaires, aux banques et à l'administration fiscale. Ils se trouvent dans l'onglet `Reports`, sous `Financial Statements`.
 
@@ -116,7 +117,7 @@ Il vous faut parfois un état pour une période qui n'a jamais été saisie dans
 3. Équilibrez l'entrée avec `Retained earnings` : au débit si la période a dégagé un bénéfice.
 4. Créez le rapport `Profit and Loss Statement` pour cette période. Recommencez pour chaque période antérieure et ajoutez-les comme colonnes comparatives.
 
-Le bilan n'est pas modifié, puisque le bénéfice fait de toute façon partie de `Retained earnings`. Voir [Entrées de journal](/accountants/journal-entries/).
+Le bilan n'est pas modifié, puisque le bénéfice fait de toute façon partie de `Retained earnings`. Voir [Entrées du journal](/accountants/journal-entries/).
 
 ## Budgets et prévisions
 

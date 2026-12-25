@@ -1,6 +1,7 @@
 ---
 title: "Coût de l'inventaire"
 description: "Comment Manager détermine ce que vous ont coûté les marchandises vendues. Le coût moyen, les coûts unitaires et la « Correction du coût des stocks » que vous devez lancer."
+sourceHash: "88594c6d35e8"
 ---
 Quand vous vendez un item, Manager doit savoir ce que cet item vous a coûté pour pouvoir afficher le bénéfice. Si vous avez acheté le même item à des prix différents au fil du temps, quel prix s'applique ?
 
@@ -24,7 +25,7 @@ Essayez. Achetez à des prix différents, vendez et observez la moyenne.
 
 ## Où Manager conserve le coût : les coûts unitaires
 
-Manager enregistre le coût par unité de chaque item sous la forme d'une liste datée, dans `Settings` → `Inventory Unit Costs`. Chaque entrée comporte les champs `Date`, `Inventory Item` et `Unit cost`, ce dernier étant exprimé dans votre devise par défaut.
+Manager enregistre le coût par unité de chaque item sous la forme d'une liste datée, dans `Settings` → `Inventory Unit Costs`. Chaque entrée comporte les champs `Date`, `Inventory Item` et `Unit cost`, ce dernier étant exprimé dans votre devise de base.
 
 Quand vous vendez un item, le radiez ou l'utilisez en production, Manager recherche le coût unitaire de l'item **à la date de la transaction ou avant** et retient le plus récent. Une entrée reste en vigueur jusqu'à ce qu'une entrée de date ultérieure la remplace.
 
@@ -87,7 +88,7 @@ Tant que vous ne l'avez pas lancée, l'item n'a pas de coût unitaire et les deu
 
 | Document | Effet sur le coût |
 |---|---|
-| Facture d'achat, paiement ou demande de remboursement comportant l'item | Ajoute au compte `Inventory on hand` le montant de la ligne, converti dans la devise par défaut au taux de change du document |
+| Facture d'achat, paiement ou note de frais comportant l'item | Ajoute au compte `Inventory on hand` le montant de la ligne, converti dans la devise de base au taux de change du document |
 | `Freight-in` sur une facture d'achat | Ajoute les frais de transport, les droits de douane et les coûts similaires aux items d'inventaire de cette facture, répartis en proportion de la valeur de chaque ligne |
 | Une ligne d'achat comportant l'item et un champ `Qty` vide | Ajoute le montant à la valeur de l'item sans modifier la quantité. Voir [Transport facturé par un tiers](#freight-billed-by-someone-else) |
 | Note de débit | Retire le montant retourné |
@@ -129,7 +130,7 @@ Le coût des ventes est enregistré à la **date de la facture** (ou à la date 
 
 ## Un solde d'ouverture a aussi besoin d'un coût unitaire
 
-Un solde d'ouverture fixe la quantité et la valeur de départ. Il ne crée pas de coût unitaire. Après avoir saisi les soldes d'ouverture, lancez `Inventory Cost Correction` dès que vous avez quelques transactions, ou bien ajoutez pour chaque item un coût unitaire daté de votre date de départ et égal à son coût moyen d'ouverture.
+Un solde d'ouverture fixe la quantité et la valeur de départ. Il ne crée pas de coût unitaire. Après avoir saisi les soldes d'ouverture, lancez `Inventory Cost Correction` dès que vous avez quelques transactions, ou bien ajoutez pour chaque item un coût unitaire daté de votre date de démarrage et égal à son coût moyen d'ouverture.
 
 ## Le champ « Méthode d'évaluation »
 

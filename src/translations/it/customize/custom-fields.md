@@ -43,7 +43,7 @@ Per i campi di testo si sceglie inoltre il tipo (riga singola, paragrafo, elenco
 
 ## Dove si possono inserire i campi
 
-Nei dettagli dell'azienda; su conti bancari, clienti, fornitori, impiegati, articoli di inventario, articoli non inventariati, immobilizzazioni materiali e immateriali, conti capitale e conti speciali, codici di tassazione e cartelle; e su quasi ogni tipo di documento.
+Nei dettagli dell'azienda; su conti bancari, clienti, fornitori, dipendenti, articoli di inventario, articoli non inventariati, immobilizzazioni materiali e immateriali, conti capitale e conti speciali, codici di tassazione e cartelle; e su quasi ogni tipo di documento.
 
 Per preventivi di vendita, ordini, fatture, note di credito, documenti di trasporto, note di addebito, ricevute di beni e trasferimenti di inventario, un campo può essere inserito sul documento nel suo insieme oppure su **ogni riga**.
 
@@ -53,7 +53,7 @@ Per preventivi di vendita, ordini, fatture, note di credito, documenti di traspo
 |---|---|
 | Mostrarlo come colonna in un elenco | `Edit columns` nella scheda |
 | Cercare in base al suo valore | La casella `Search` cerca anche al suo interno |
-| Filtrare e totalizzare in base al suo valore | Un'[interrogazione avanzata](/reports/custom-reports/) |
+| Filtrare e totalizzare in base al suo valore | Una [query avanzata](/reports/custom-reports/) |
 | Stamparlo sui documenti | `Show custom field on printed documents`, oppure inserirlo in un [piè di pagina o in un tema](/customize/themes-and-footers/) |
 | Assegnargli un valore predefinito | `Form Defaults` nella scheda |
 | Analizzare le vendite in base al suo valore | `Reports` → `Sales Invoice Totals by Custom Field` |

@@ -1,6 +1,7 @@
 ---
 title: "Základy skladových položiek"
 description: "Čo je skladová položka, ako ju vytvoriť a čo sa stane, keď ju kúpite a predáte."
+sourceHash: "8b1343ea0c40"
 ---
 Skladová položka je niečo hmotné, čo kupujete alebo vyrábate, držíte na sklade a predávate. Manager o nej sleduje dve veci: **koľko kusov** máte a **koľko vás stáli**.
 
@@ -41,8 +42,8 @@ Keď pridáte prvú položku, v rozvrhu účtov sa objavia štyri účty:
 | Účet | Druh | Čo obsahuje |
 |---|---|---|
 | `Inventory on hand` | Aktíva | Obstarávaciu cenu zásob, ktoré vlastníte |
-| `Inventory - sales` | Príjmy | Predaj skladových položiek |
-| `Inventory - cost` | Výdavky | Obstarávaciu cenu položiek, ktoré ste predali |
+| `Inventory - sales` | Výnosy | Predaj skladových položiek |
+| `Inventory - cost` | Náklady | Obstarávaciu cenu položiek, ktoré ste predali |
 | `Negative inventory clearing` | Aktíva | Zvyčajne je prázdny. Pozrite [Problémy so zásobami](/inventory/troubleshooting/) |
 
 ## Nákup zásob
@@ -81,7 +82,7 @@ Hrubý zisk: 28.00. Druhú dvojicu riadkov nikdy nezadávate. Manager ich pridá
 
 ## Vrátenie a výmena tovaru
 
-Tovar, ktorý vám vráti zákazník, ktorému ste ho fakturovali, sa zaznamená [prijatým dobropisom](/sales/credit-notes/). Tovar, ktorý vraciate dodávateľovi, ktorý vám ho fakturoval, sa zaznamená [vydaným dobropisom](/purchases/debit-notes/).
+Tovar, ktorý vám vráti zákazník, ktorému ste ho fakturovali, sa zaznamená [dobropisom](/sales/credit-notes/). Tovar, ktorý vraciate dodávateľovi, ktorý vám ho fakturoval, sa zaznamená [ťarchopisom](/purchases/debit-notes/).
 
 Keď nejde o faktúru, pretože tovar bol zaplatený na mieste, môžete výmenu zaznamenať jedným dokladom. Každej položke dajte vlastný riadok a pri vracanej položke zadajte **záporné** množstvo.
 

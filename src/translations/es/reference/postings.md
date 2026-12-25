@@ -1,6 +1,7 @@
 ---
 title: "Qué contabiliza cada transacción"
 description: "Referencia: los débitos y créditos que Manager deriva de cada tipo de documento, incluidos los efectos de impuestos, inventario y moneda extranjera."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager guarda documentos y deriva de ellos el libro mayor. Esta página indica qué contabiliza cada documento. Úsela para prever el efecto de un documento, para explicar una cifra o al escribir programas que crean documentos mediante la [API](/admin/api/).
 

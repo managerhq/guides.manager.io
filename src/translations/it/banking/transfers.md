@@ -54,7 +54,7 @@ I due si annullano a vicenda. `Inter Account Transfers` è un conto transitorio:
 
 Se si importano gli estratti conto di uno solo dei due conti, registrare invece il trasferimento a mano come trasferimento tra conti e saltare la riga importata, altrimenti l'altro conto non riceverà mai la propria parte.
 
-::: warning Un saldo in Inter Account Transfers
+::: warning Un saldo in Trasferimenti tra conti
 Se `Inter Account Transfers` mostra un saldo nella scheda `Summary`, manca un lato di un trasferimento: un pagamento è stato categorizzato lì e l'incasso corrispondente no, oppure gli importi sono diversi. Fare clic sul saldo per vedere le transazioni e trovare quella senza corrispondenza.
 :::
 

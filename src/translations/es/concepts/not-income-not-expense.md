@@ -2,6 +2,7 @@
 title: "Lo que no es ni ingreso ni gasto"
 navTitle: "Ni ingreso ni gasto"
 description: "Préstamos, dinero del propietario, equipos, inventario, impuestos que usted cobra y transferencias entre cuentas. Dónde va cada cosa y cómo registrarla en Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 La mayoría de los errores en la contabilidad de una pequeña empresa vienen de poner en el estado de resultados algo que corresponde al estado de situación financiera. El dinero que entra parece un ingreso. El dinero que sale parece un gasto. A menudo no es ninguna de las dos cosas.
 

@@ -1,6 +1,7 @@
 ---
 title: "Dodacie listy"
 description: "Zaznamenávajte výdaj tovaru z vašich priestorov oddelene od jeho fakturácie."
+sourceHash: "59d324a9d52e"
 ---
 Dodací list obsahuje zoznam tovaru odovzdaného zákazníkovi. Uvádza množstvá, ale žiadne ceny. Ide spolu s tovarom a zákazník ho podpisuje.
 
@@ -11,14 +12,14 @@ V Manageri dodací list mení len množstvá zásob. Vašich účtov sa nikdy ne
 | Vaša situácia | Používať dodacie listy? |
 |---|---|
 | Predávate služby | Nie |
-| Tovar odchádza vtedy, keď fakturujete, alebo približne v tom čase | Nie. Namiesto toho na faktúrach začiarknite `Also acts as delivery note` |
+| Tovar odchádza vtedy, keď fakturujete, alebo približne v tom čase | Nie. Namiesto toho na faktúrach zaškrtnite `Also acts as delivery note` |
 | Tovar expedujete pred fakturáciou alebo po nej a potrebujete vedieť, čo ešte treba dodať | Áno |
 | Máte viacero skladov a potrebujete evidovať, z ktorého tovar odišiel | Áno |
 
 ::: warning Ak predávate skladové položky, vyberte si jednu z dvoch možností
-Faktúra na skladové položky sama osebe v Manageri tovar z vašej police neodoberie. Zaznamená, že zákazníkovi dlhujete tovar (`Qty to deliver`). Tovar ubudne z údaja `Qty on hand`, keď zadáte dodací list alebo keď je na faktúre začiarknuté `Also acts as delivery note`.
+Faktúra na skladové položky sama osebe v Manageri tovar z vašej police neodoberie. Zaznamená, že zákazníkovi dlhujete tovar (`Qty to deliver`). Tovar ubudne z údaja `Qty on hand`, keď zadáte dodací list alebo keď je na faktúre zaškrtnuté `Also acts as delivery note`.
 
-Ak neurobíte ani jedno, údaj `Qty on hand` nikdy neklesne. Ak dodacie listy nechcete, začiarknite `Also acts as delivery note` v časti `Form Defaults` pre predajné faktúry, aby bola táto možnosť zapnutá na každej novej faktúre.
+Ak neurobíte ani jedno, údaj `Qty on hand` nikdy neklesne. Ak dodacie listy nechcete, zaškrtnite `Also acts as delivery note` v časti `Form Defaults` pre predajné faktúry, aby bola táto možnosť zapnutá na každej novej faktúre.
 :::
 
 ## Vytvorenie dodacieho listu
@@ -41,7 +42,7 @@ Zapnite kartu `Delivery Notes`. Zvyčajne sa postupuje z faktúry alebo z predaj
 - Dodací list odoberá tovar z jedného skladu. Tovar odchádzajúci z dvoch skladov potrebuje dva dodacie listy.
 - Práve vďaka prepojeniu na predajnú objednávku dokáže Manager určiť hodnotu v stĺpci `Delivery Status` pri objednávke. `Copy to` vyplní prepojenia za vás. Ak dodací list píšete od začiatku, vyberte objednávku a faktúru sami.
 - `Custom title` doklad premenuje, napríklad na „Baliaci list“.
-- Tovar vrátený zákazníkom: k [dobropisu](/sales/credit-notes/) zadajte dodací list so záporným údajom v poli `Qty`, pokiaľ na dobropise nie je začiarknuté `Also acts as delivery note`.
+- Tovar vrátený zákazníkom: k [dobropisu](/sales/credit-notes/) zadajte dodací list so záporným údajom v poli `Qty`, pokiaľ na dobropise nie je zaškrtnuté `Also acts as delivery note`.
 
 ## Čo dodací list urobí
 

@@ -1,6 +1,7 @@
 ---
 title: "Divisiones y proyectos"
 description: "Dos maneras de ver la ganancia de una parte de la empresa. Divisiones para las partes permanentes, como las sucursales, y proyectos para los trabajos que tienen un principio y un final."
+sourceHash: "bb71ad9292a0"
 ---
 Un solo juego de libros puede responder igualmente a «¿cómo va la sucursal de Sídney?» o «¿ganamos dinero con la reforma de los Smith?». Manager tiene dos herramientas para ello.
 

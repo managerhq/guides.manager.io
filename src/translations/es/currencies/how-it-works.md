@@ -1,6 +1,7 @@
 ---
 title: "Cómo funciona la multimoneda"
 description: "Las ideas en las que se basan las monedas extranjeras en Manager, con una factura en euros con la que puede experimentar."
+sourceHash: "efb9b375152b"
 ---
 Si usted solo opera en una moneda, sáltese esta sección. Si tiene una cuenta bancaria en otra moneda, o clientes o proveedores que facturan y pagan en otra moneda, siga leyendo.
 

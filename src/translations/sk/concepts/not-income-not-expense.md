@@ -2,6 +2,7 @@
 title: "Čo nie je výnos ani náklad"
 navTitle: "Ani výnos, ani náklad"
 description: "Pôžičky, peniaze vlastníka, zariadenie, zásoby, daň, ktorú vyberáte, a prevody medzi účtami. Kam čo patrí a ako to zaznamenať v Manageri."
+sourceHash: "e14ef41f7fbe"
 ---
 Väčšina chýb v účtovníctve malej firmy vzniká tak, že sa do výkazu ziskov a strát dostane niečo, čo patrí do súvahy. Prijaté peniaze vyzerajú ako výnos. Vydané peniaze vyzerajú ako náklad. Často to nie je ani jedno.
 
@@ -22,7 +23,7 @@ Väčšina chýb v účtovníctve malej firmy vzniká tak, že sa do výkazu zis
 | Čo ste zaplatili | Čo to naozaj je | Platbu zaúčtujte na |
 |---|---|---|
 | Zariadenie, vozidlo, počítač | Aktívum, ktoré vydrží roky | `Fixed assets, at cost` s vybraným majetkom. Nákladom sa stáva postupne. Pozrite si [Dlhodobý majetok a odpisy](/assets/fixed-assets/). |
-| Tovar, ktorý ďalej predáte | Aktívum, kým sa nepredá | Skladovú položku na riadku. Pozrite si [Základy skladu](/inventory/basics/). |
+| Tovar, ktorý ďalej predáte | Aktívum, kým sa nepredá | Skladovú položku na riadku. Pozrite si [Základy skladových položiek](/inventory/basics/). |
 | Faktúra dodávateľa, ktorú ste zadali skôr | Náklad ste už započítali | `Accounts payable` s vybraným dodávateľom a faktúrou |
 | Splátka pôžičky | Menší dlh. Nákladom je len úroková časť | Účet pôžičky za istinu, účet úrokových nákladov za úrok |
 | Peniaze, ktoré si vlastník vyberie pre seba | Menší vlastný kapitál | Kapitálový účet vlastníka |

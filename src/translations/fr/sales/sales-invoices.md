@@ -1,8 +1,9 @@
 ---
 title: "Factures de vente"
 description: "Créez une facture, comprenez chaque option du formulaire et lisez les statuts des factures."
+sourceHash: "16e51014e493"
 ---
-Une facture de vente indique à un client ce qu'il vous doit et pour quelle date. Dans votre comptabilité, elle fait deux choses à sa date d'émission : elle enregistre le produit, et elle enregistre que le client vous doit de l'argent.
+Une facture de vente indique à un client ce qu'il vous doit et pour quelle date. Dans votre comptabilité, elle fait deux choses à sa date d'émission : elle enregistre le revenu, et elle enregistre que le client vous doit de l'argent.
 
 Activez `Customers` et `Sales Invoices` à l'aide de `Customize`.
 
@@ -14,9 +15,9 @@ Ouvrez `Sales Invoices` et cliquez sur `New Sales Invoice`.
 
 | Champ | Ce qu'il faut saisir |
 |---|---|
-| `Issue date` | La date de la facture. Le produit est compté à partir de cette date |
+| `Issue date` | La date de la facture. Le revenu est compté à partir de cette date |
 | `Due date` | `Immediate`, `Net` suivi d'un nombre de jours après la date d'émission, ou `By` suivi d'une date fixe |
-| `Reference` | Le numéro de la facture. Cochez `Automatic reference` et Manager utilise le numéro qui suit le plus élevé déjà utilisé. Seuls les chiffres des références existantes sont lus ; évitez donc les préfixes tels que INV- avec la numérotation automatique : voir [Listes et outils de traitement par lots](/customize/lists-and-bulk-tools/#reference-numbers) |
+| `Reference` | Le numéro de la facture. Cochez `Automatic reference` et Manager utilise le numéro qui suit le plus élevé déjà utilisé. Seuls les chiffres des références existantes sont lus ; évitez donc les préfixes tels que INV- avec la numérotation automatique : voir [Listes et outils de traitement en lot](/customize/lists-and-bulk-tools/#reference-numbers) |
 | `Customer` | Le client que vous facturez. Ses conditions de paiement et son adresse de facturation sont reprises |
 | `Sales Quote`, `Sales Order` | Liens facultatifs vers le devis ou la commande à l'origine de cette facture. Affichés une fois le client choisi |
 | `Billing address` | Reprise de la fiche du client. Vous pouvez la modifier pour cette facture |
@@ -28,7 +29,7 @@ Ouvrez `Sales Invoices` et cliquez sur `New Sales Invoice`.
 | Colonne | Ce qu'il faut saisir |
 |---|---|
 | `Item` | Un item d'inventaire, un item hors-inventaire ou un assemblage d'items. En choisir un remplit la description, le prix, le compte et le code de taxation |
-| `Account` | Le compte de produits de la ligne. Rempli si vous avez choisi un item |
+| `Account` | Le compte de revenus de la ligne. Rempli si vous avez choisi un item |
 | `Description` | Ce que vous facturez |
 | `Qty` | La quantité |
 | `Unit price` | Le prix à l'unité |
@@ -38,7 +39,7 @@ Ouvrez `Sales Invoices` et cliquez sur `New Sales Invoice`.
 
 Total de la ligne = `Qty` × `Unit price` − `Discount`. Cliquez sur `Add line` pour en ajouter d'autres.
 
-Une remise saisie dans la colonne `Discount` n'est pas comptabilisée sur un compte à part. Elle réduit la ligne, de sorte qu'un produit moins élevé est enregistré, exactement comme si vous aviez saisi un prix plus bas. Si vous voulez que les remises accordées apparaissent comme un chiffre dans vos comptes, ajoutez plutôt une ligne distincte : choisissez un compte tel que « Remises accordées », décrivez la remise et saisissez-la sous forme de valeur négative dans `Unit price`.
+Une remise saisie dans la colonne `Discount` n'est pas comptabilisée sur un compte à part. Elle réduit la ligne, de sorte qu'un revenu moins élevé est enregistré, exactement comme si vous aviez saisi un prix plus bas. Si vous voulez que les remises accordées apparaissent comme un chiffre dans vos comptes, ajoutez plutôt une ligne distincte : choisissez un compte tel que « Remises accordées », décrivez la remise et saisissez-la sous forme de valeur négative dans `Unit price`.
 
 Vous n'avez pas besoin d'items. Pour une entreprise simple, saisissez une description, choisissez votre compte de ventes et indiquez un prix. Les items évitent de la saisie lorsque vous vendez régulièrement les mêmes choses : voir [Items hors-inventaire](#non-inventory-items) plus bas.
 
@@ -59,14 +60,14 @@ Sous les lignes se trouve une liste de cases à cocher. Chacune active une fonct
 | `Custom theme` | Utilise une autre mise en page. Voir [Thèmes et pieds de page](/customize/themes-and-footers/) |
 | `Hide` → `Due date`, `Balance due` | Les retire de la facture imprimée |
 | `Show item images`, `Show tax amount column` | Les ajoute à la facture imprimée |
-| `Also acts as delivery note` | Pour les factures comportant des items d'inventaire : les marchandises sortent de votre stock avec cette facture. Voir [Les quantités que Manager suit](/inventory/quantities/) |
+| `Also acts as delivery note` | Pour les factures comportant des items d'inventaire : les marchandises sortent de votre stock avec cette facture. Voir [Les quantités suivies par Manager](/inventory/quantities/) |
 | `Footers` | Du texte en bas du document, par exemple vos coordonnées bancaires |
 | `Closed invoice` | Sur les factures existantes. Masque la facture dans les listes où vous choisissez une facture |
 
 Cliquez sur `Create`. Vous voyez la facture terminée.
 
 ::: tip Réglez-le une fois pour toutes
-Si vous cochez les mêmes options sur chaque facture, définissez-les comme valeurs par défaut. Dans la liste `Sales Invoices`, cliquez sur `Form Defaults`, remplissez le formulaire tel qu'une nouvelle facture doit se présenter au départ, puis cliquez sur `Update`. La numérotation automatique, les conditions de paiement et les pieds de page sont les réglages les plus courants. Voir [Listes et outils de traitement par lots](/customize/lists-and-bulk-tools/).
+Si vous cochez les mêmes options sur chaque facture, définissez-les comme valeurs par défaut. Dans la liste `Sales Invoices`, cliquez sur `Form Defaults`, remplissez le formulaire tel qu'une nouvelle facture doit se présenter au départ, puis cliquez sur `Update`. La numérotation automatique, les conditions de paiement et les pieds de page sont les réglages les plus courants. Voir [Listes et outils de traitement en lot](/customize/lists-and-bulk-tools/).
 :::
 
 ## Partir d'un document existant
@@ -102,7 +103,7 @@ Une facture de 1,000 plus 10 % de taxe :
 | Ventes | | 1,000.00 |
 | Taxe à payer | | 100.00 |
 
-Si les lignes contiennent des items d'inventaire, le coût de ces marchandises passe de `Inventory on hand` à `Inventory - cost` à la même date. Voir [Calcul du coût de l'inventaire](/inventory/costing/).
+Si les lignes contiennent des items d'inventaire, le coût de ces marchandises passe de `Inventory on hand` à `Inventory - cost` à la même date. Voir [Coût de l'inventaire](/inventory/costing/).
 
 ## Statuts
 
@@ -129,7 +130,7 @@ Si la facture est datée d'une période verrouillée, voir [Date de verrouillage
 
 ## Items hors-inventaire
 
-Si vous facturez régulièrement les mêmes services, créez-les une fois sous `Settings` → `Non-inventory Items`. Chacun a un nom, une description par défaut, un prix de vente, un compte de produits et un code de taxation. Choisir l'item sur une ligne remplit tous ces éléments.
+Si vous facturez régulièrement les mêmes services, créez-les une fois sous `Settings` → `Non-inventory Items`. Chacun a un nom, une description par défaut, un prix de vente, un compte de revenus et un code de taxation. Choisir l'item sur une ligne remplit tous ces éléments.
 
 Un item hors-inventaire n'a ni quantité en stock ni coût. Pour les marchandises que vous tenez en stock, utilisez des [items d'inventaire](/inventory/basics/).
 

@@ -2,6 +2,7 @@
 title: "Cómo lleva Manager la contabilidad por usted"
 navTitle: "Cómo lleva Manager la contabilidad"
 description: "Usted registra lo que ocurrió como un recibo, un pago o una factura. Manager lo convierte en partida doble. Así se conectan las dos cosas."
+sourceHash: "1e9c951303ec"
 ---
 Los sistemas contables antiguos, y la mayoría de los libros de texto, parten del diario: usted escribe un asiento y luego lo pasa al libro mayor. Manager funciona al revés. Usted registra **lo que ocurrió**, con el tipo de documento que una empresa ya tiene, y Manager deduce el asiento.
 

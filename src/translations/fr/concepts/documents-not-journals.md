@@ -1,7 +1,8 @@
 ---
 title: "Comment Manager tient les comptes pour vous"
 navTitle: "Comment Manager tient les comptes"
-description: "Vous enregistrez ce qui s'est passé sous forme de recette, de paiement ou de facture. Manager le transforme en partie double. Voici comment les deux sont liés."
+description: "Vous enregistrez ce qui s'est passé sous forme de reçu, de paiement ou de facture. Manager le transforme en partie double. Voici comment les deux sont liés."
+sourceHash: "1e9c951303ec"
 ---
 Les anciens systèmes comptables, et la plupart des manuels, partent du journal : vous passez une écriture, puis vous la reportez au grand livre. Manager fait l'inverse. Vous enregistrez **ce qui s'est passé**, à l'aide du type de document qu'une entreprise possède déjà, et Manager en déduit l'écriture.
 
@@ -9,7 +10,7 @@ Les anciens systèmes comptables, et la plupart des manuels, partent du journal�
 
 | Ce qui s'est passé | Ce que vous saisissez dans Manager | Onglet |
 |---|---|---|
-| De l'argent est arrivé sur un compte bancaire ou de trésorerie | Une recette | `Receipts` |
+| De l'argent est arrivé sur un compte bancaire ou de trésorerie | Un reçu | `Receipts` |
 | De l'argent est sorti d'un compte bancaire ou de trésorerie | Un paiement | `Payments` |
 | Vous avez déplacé de l'argent entre vos propres comptes | Un transfert entre comptes | `Inter Account Transfers` |
 | Vous avez facturé un client qui paiera plus tard | Une facture de vente | `Sales Invoices` |
@@ -40,7 +41,7 @@ Chaque document suit un schéma fixe. Quelques exemples, chacun pour un montant 
 | Comptes à recevoir | 100.00 | |
 | Revenus de conseil | | 100.00 |
 
-**Une recette provenant de ce client, qui règle la facture**
+**Un reçu provenant de ce client, qui règle la facture**
 
 | Compte | Débit | Crédit |
 |---|--:|--:|
@@ -49,7 +50,7 @@ Chaque document suit un schéma fixe. Quelques exemples, chacun pour un montant 
 
 Sur les documents, vous avez seulement choisi « quel compte bancaire », « quel client » et « quel compte de revenus ou de dépenses ». L'autre côté découlait du type de document.
 
-La liste complète se trouve dans [Ce que chaque transaction comptabilise](/reference/postings/).
+La liste complète se trouve dans [Les écritures de chaque transaction](/reference/postings/).
 
 ## Le grand livre est toujours à jour
 
@@ -63,7 +64,7 @@ C'est en raison de cette liberté que Manager a aussi une [date de verrouillage]
 
 ## Voir les écritures derrière n'importe quel chiffre
 
-Dans l'onglet `Summary`, chaque solde est un lien. Cliquez sur le chiffre à côté du compte `Accounts receivable` et Manager montre qui doit cet argent. Cliquez sur le solde d'un client et il liste les factures et les recettes qui le composent. Cliquez sur le chiffre à côté d'un compte de dépenses et vous voyez toutes les transactions de ce compte, avec des colonnes `Debit` et `Credit`.
+Dans l'onglet `Summary`, chaque solde est un lien. Cliquez sur le chiffre à côté du compte `Accounts receivable` et Manager montre qui doit cet argent. Cliquez sur le solde d'un client et il liste les factures et les reçus qui le composent. Cliquez sur le chiffre à côté d'un compte de dépenses et vous voyez toutes les transactions de ce compte, avec des colonnes `Debit` et `Credit`.
 
 Quand un chiffre semble faux, voici comment en trouver la raison : cliquez dessus, et continuez à cliquer jusqu'à atteindre le document.
 

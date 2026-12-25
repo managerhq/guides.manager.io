@@ -21,7 +21,7 @@
   "labelHint": "Los nombres de los botones, las pestañas y los campos se muestran tal como aparecen en Manager en este idioma. Pase el cursor sobre uno para verlo en inglés.",
   "inEnglish": "en inglés",
   "home": {
-    "description": "Aprenda a usar el software de contabilidad Manager.io, desde la primera factura hasta los reportes de cierre de ejercicio. Guías en lenguaje sencillo, con ejemplos interactivos, para empresarios y contadores.",
+    "description": "Aprenda a usar el software de contabilidad Manager.io, desde la primera factura hasta los informes de cierre de ejercicio. Guías en lenguaje sencillo, con ejemplos interactivos, para empresarios y contadores.",
     "title": "Aprenda Manager, paso a paso y con claridad",
     "intro": "Todo lo que necesita para llevar su contabilidad en Manager.io: desde instalarlo y enviar su primera factura hasta el inventario, las monedas extranjeras y el cierre de ejercicio. Muchas guías tienen ejemplos que puede modificar para ver cómo reaccionan las cuentas.",
     "card1Label": "Nuevo en Manager",
@@ -32,7 +32,7 @@
     "card2Text": "No hacen falta conocimientos de contabilidad. Aprenda lo que significan los números jugando con ellos.",
     "card3Label": "Soy contador",
     "card3Title": "Manager para contadores",
-    "card3Text": "Usted ya conoce el debe y el haber. Vea cómo funcionan en Manager el libro mayor, las cuentas de control y el cierre de ejercicio."
+    "card3Text": "Usted ya conoce los débitos y los créditos. Vea cómo funcionan en Manager el libro mayor, las cuentas de control y el cierre de ejercicio."
   },
   "notFound": {
     "title": "Página no encontrada",
@@ -86,15 +86,15 @@
     },
     "tax": {
       "title": "Impuestos",
-      "description": "Códigos de impuestos, impuestos en las facturas, reportes de impuestos e impuesto retenido."
+      "description": "Códigos de impuestos, impuestos en las facturas, informes de impuestos y retención de impuestos."
     },
     "currencies": {
       "title": "Múltiples monedas",
-      "description": "Monedas extranjeras, tipos de cambio y ganancias y pérdidas por diferencia de cambio."
+      "description": "Monedas extranjeras, tipos de cambio y ganancias y pérdidas por diferencias de cambio."
     },
     "reports": {
-      "title": "Reportes",
-      "description": "El Resumen, los estados financieros y todos los reportes incorporados."
+      "title": "Informes",
+      "description": "El Resumen, los estados financieros y todos los informes integrados."
     },
     "customize": {
       "title": "Personalizar",
@@ -106,7 +106,7 @@
     },
     "reference": {
       "title": "Referencia",
-      "description": "Glosario, qué registra cada transacción, todas las pestañas y todas las opciones de configuración."
+      "description": "Glosario, qué contabiliza cada transacción, todas las pestañas y todas las configuraciones."
     }
   }
 }

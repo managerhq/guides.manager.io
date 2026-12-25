@@ -1,6 +1,7 @@
 ---
 title: "Gains et pertes de change"
 description: "D'où vient le chiffre du compte Gains (pertes) de conversion de devises, la différence entre réalisé et latent, et comment le vérifier."
+sourceHash: "4ab156596423"
 ---
 Si vous détenez des soldes en devises étrangères, votre compte de résultat comporte une ligne appelée `Foreign exchange gains (losses)`. Vous n'y passez jamais d'écriture. Cette page explique comment Manager obtient ce chiffre.
 

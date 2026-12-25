@@ -38,7 +38,7 @@ Aprire `Expense Claims` e fare clic su `New Expense Claim`.
 
 Dopo il salvataggio, allegare una foto della ricevuta.
 
-Se il costo sarà riaddebitato a un cliente, scegliere come conto `Billable expenses` e poi il cliente. Vedere [Tempo e spese fatturabili](/sales/billable-time/).
+Se il costo sarà riaddebitato a un cliente, scegliere come conto `Billable expenses` e poi il cliente. Vedere [Tempo fatturabile e spese fatturabili](/sales/billable-time/).
 
 ## Che cosa fa
 
@@ -60,7 +60,7 @@ Registrare un pagamento sullo stesso conto che la nota spese ha movimentato in a
 | Un titolare | Spesso nulla. La nota spese ha aumentato quanto l'azienda deve al titolare, come un conferimento. Se invece la si rimborsa: `Capital Accounts` → il titolare |
 | Un pagatore di note spese | `Expense claims` → il pagatore |
 
-Un amministratore o un imprenditore individuale configurato come pagatore di note spese può non volere indietro il denaro. In tal caso chiudere la nota spese con una [scrittura contabile](/accountants/journal-entries/): dare `Expense claims` → il pagatore, avere il conto finanziamento dell'amministratore o il conto di patrimonio netto del titolare.
+Un amministratore o un imprenditore individuale configurato come pagatore di note spese può non volere indietro il denaro. In tal caso chiudere la nota spese con una [scrittura contabile](/accountants/journal-entries/): in dare `Expense claims` → il pagatore, in avere il conto finanziamento dell'amministratore o il conto di patrimonio netto del titolare.
 
 ## Nota spese o pagamento?
 

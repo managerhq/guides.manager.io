@@ -2,11 +2,11 @@
 title: "Glossário"
 description: "Termos de contabilidade e termos próprios do Manager, explicados numa ou duas frases cada."
 ---
-Os termos `neste estilo` são nomes que vê no ecrã do Manager.
+Os termos escritos assim, `this style`, são nomes que vê no ecrã do Manager.
 
 ## A
 
-**Conta.** Uma categoria com nome pela qual os valores são distribuídos, como “Renda” ou `Accounts receivable`. Consulte [Contabilidade em dez minutos](/concepts/the-big-picture/).
+**Conta.** Uma categoria com nome pela qual os valores são distribuídos, como “Aluguer” ou `Accounts receivable`. Consulte [Contabilidade em dez minutos](/concepts/the-big-picture/).
 
 **Equação contabilística.** Ativos = Passivos + Capital próprio. É sempre verdadeira.
 
@@ -38,7 +38,7 @@ Os termos `neste estilo` são nomes que vê no ecrã do Manager.
 
 **Lista de materiais.** A lista dos componentes de um kit, ou dos materiais utilizados numa ordem de produção.
 
-**Valor contabilístico.** O custo de um ativo menos a sua depreciação acumulada.
+**Valor registado.** O custo de um ativo menos a sua depreciação acumulada.
 
 ## C
 
@@ -96,7 +96,7 @@ Os termos `neste estilo` são nomes que vê no ecrã do Manager.
 
 **Ativo fixo.** Algo comprado para ser utilizado durante vários anos. Consulte [Ativos fixos](/assets/fixed-assets/).
 
-**Regime de taxa fixa.** Um regime fiscal em que cobra a taxa normal, paga à autoridade tributária uma percentagem inferior e não deduz imposto nas compras. Consulte [Códigos de impostos](/tax/tax-codes/).
+**Regime de taxa fixa.** Um regime fiscal em que cobra a taxa normal, paga à autoridade tributária uma percentagem inferior e não deduz imposto nas compras. Consulte [Códigos de imposto](/tax/tax-codes/).
 
 **Pasta.** Um local para anexar ficheiros que não pertencem a uma só transação.
 
@@ -168,7 +168,7 @@ Os termos `neste estilo` são nomes que vê no ecrã do Manager.
 
 **`Qty to receive`.** As unidades faturadas por fornecedores e ainda não chegadas.
 
-**`Qty reserved`.** As unidades prometidas em encomendas de venda ainda não faturadas nem entregues.
+**`Qty reserved`.** As unidades prometidas em encomendas de vendas ainda não faturadas nem entregues.
 
 **`Qty available`.** As existentes, menos as a entregar, menos as reservadas.
 
@@ -184,9 +184,9 @@ Tudo isto é explicado em [As quantidades que o Manager acompanha](/inventory/qu
 
 **Reconciliação.** Verificar se os seus registos de uma conta bancária coincidem com o extrato do banco. Consulte [Reconciliação bancária](/banking/reconciliation/).
 
-**`Retained earnings`.** Todo o lucro que a empresa obteve e conservou. No Manager, inclui sempre o lucro do período corrente. Consulte [Fecho do exercício](/accountants/year-end/).
+**`Retained earnings`.** Todo o lucro que a empresa obteve e conservou. No Manager, inclui sempre o lucro do período corrente. Consulte [Fim de exercício](/accountants/year-end/).
 
-**Autoliquidação.** Uma regra segundo a qual é o comprador que liquida o imposto de uma compra, como imposto devido e imposto dedutível ao mesmo tempo. Consulte [Códigos de impostos](/tax/tax-codes/).
+**Autoliquidação.** Uma regra segundo a qual é o comprador que liquida o imposto de uma compra, como imposto devido e imposto dedutível ao mesmo tempo. Consulte [Códigos de imposto](/tax/tax-codes/).
 
 ## S
 
@@ -202,7 +202,7 @@ Tudo isto é explicado em [As quantidades que o Manager acompanha](/inventory/qu
 
 ## T
 
-**Código do imposto.** Uma taxa de imposto com nome, aplicada a uma linha. Consulte [Códigos de impostos](/tax/tax-codes/).
+**Código de imposto.** Uma taxa de imposto com nome, aplicada a uma linha. Consulte [Códigos de imposto](/tax/tax-codes/).
 
 **`Tax payable`.** O imposto cobrado nas vendas menos o imposto pago nas compras: o que deve à autoridade tributária.
 

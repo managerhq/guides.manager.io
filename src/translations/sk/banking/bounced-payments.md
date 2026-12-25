@@ -2,6 +2,7 @@
 title: "Vrátené a stornované platby"
 description: "Čo robiť, keď sa šek zákazníka vráti nepreplatený alebo keď banka vezme späť vklad, ktorý ste už zaznamenali."
 navTitle: "Vrátené platby"
+sourceHash: "15e4fd83a520"
 ---
 Zaznamenali ste príjem od zákazníka. Potom sa šek vráti nepreplatený alebo banka vklad stornuje. Zákazník vám stále dlhuje a vaše účtovníctvo to musí ukazovať.
 
@@ -19,7 +20,7 @@ Tento postup použite, keď je problém dočasný a banka šek prijme znova.
 
 Upravte príjem, v poli `Cleared` nastavte `On a later date` a dátum nechajte prázdny. Príjem má teraz stav `Pending`. Keď šek napokon prejde, zadajte dátum.
 
-Funguje to len pri bankovom účte, ktorý má začiarknuté `Can have pending transactions`. Pozrite [Bankové a hotovostné účty](/banking/bank-accounts/).
+Funguje to len pri bankovom účte, ktorý má zaškrtnuté `Can have pending transactions`. Pozrite [Bankové a hotovostné účty](/banking/bank-accounts/).
 
 ## Vymažte príjem
 
@@ -31,7 +32,7 @@ Ak bol príjem predajom za hotovosť, bez predajnej faktúry, je tento príjem j
 
 ## Zaznamenajte storno
 
-Ak banka vklad zaznamenala a potom ho vzala späť, na výpise máte dva riadky: peniaze dnu a peniaze von. Vaše účtovníctvo potrebuje oba, inak sa účet nepodarí [zosúladiť](/banking/reconciliation/).
+Ak banka vklad zaznamenala a potom ho vzala späť, na výpise máte dva riadky: peniaze dnu a peniaze von. Vaše účtovníctvo potrebuje oba, inak sa účet nepodarí [odsúhlasiť](/banking/reconciliation/).
 
 Pôvodný príjem ponechajte. Na peniaze, ktoré odišli, zaznamenajte platbu:
 

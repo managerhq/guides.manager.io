@@ -1,6 +1,7 @@
 ---
 title: "Cuentas de control"
 description: "Las líneas del estado de situación financiera que totalizan sus clientes, proveedores, cuentas bancarias y demás auxiliares, y cómo dividirlas."
+sourceHash: "9ddcd3f29660"
 ---
 Una cuenta de control es una sola línea del estado de situación financiera que representa muchos saldos individuales.
 

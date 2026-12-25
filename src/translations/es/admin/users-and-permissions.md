@@ -1,6 +1,7 @@
 ---
 title: "Usuarios y permisos"
 description: "En las ediciones de servidor y en la nube, dé a cada persona su propio inicio de sesión y decida qué puede ver y hacer."
+sourceHash: "51271923cc98"
 ---
 La edición de escritorio tiene un solo usuario, que puede hacerlo todo, y no tiene inicio de sesión. Allí, la pestaña `Users` solo le informa de que el acceso multiusuario requiere la edición de servidor o la edición en la nube.
 
@@ -83,7 +84,7 @@ Un usuario con `Custom access` no puede abrir `User Permissions`. Si un usuario 
 | Alguien que se ocupa de los expedientes del personal | Solo `Employees` |
 | Un tenedor de libros | La mayoría de las pestañas con Ver, Crear, Actualizar, Eliminar. Informes. Sin `Settings` → `Lock Date` |
 | Su contador | `Full access` |
-| Un propietario que solo quiere mirar | `Summary` y informes: Ver |
+| Un propietario que solo quiere mirar | `Summary` e informes: Ver |
 
 `View, Create` sin `Update` es adecuado para los registros que no deben alterarse una vez introducidos, como los recibos: la persona puede añadir uno, pero tiene que pedir a otra que lo corrija. Las pestañas delicadas, como `Capital Accounts` y `Payslips`, pueden reservarse a los propietarios.
 

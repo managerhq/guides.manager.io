@@ -2,6 +2,7 @@
 title: "Rapports de taxes et paiement de la taxe"
 description: "Obtenez les chiffres de votre déclaration fiscale, vérifiez-les et enregistrez le paiement à l'administration fiscale."
 navTitle: "Rapports de taxes"
+sourceHash: "b35b156167b0"
 ---
 À la fin de chaque période fiscale, il vous faut deux choses : les chiffres à porter sur la déclaration, et une trace du paiement ou du remboursement.
 
@@ -50,7 +51,7 @@ Quand vous payez l'administration fiscale :
 | Taxe à payer | 1,850.00 | |
 | Encaisse | | 1,850.00 |
 
-Un remboursement de l'administration fiscale est, de la même manière, une recette affectée à `Tax payable`.
+Un remboursement de l'administration fiscale est, de la même manière, un reçu affecté à `Tax payable`.
 
 Après le paiement, `Tax payable` ne doit plus montrer que la taxe née depuis la fin de la période que vous avez payée.
 

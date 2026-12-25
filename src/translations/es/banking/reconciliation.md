@@ -1,6 +1,7 @@
 ---
 title: "Conciliación bancaria"
 description: "Compruebe que sus registros coinciden con el extracto bancario y encuentre la diferencia cuando no es así."
+sourceHash: "27eb22e19144"
 ---
 Conciliar significa comprobar que el saldo en Manager coincide con el saldo de su extracto bancario en la misma fecha. Así se detectan transacciones que faltan, duplicados, importes erróneos y transacciones en la cuenta equivocada. Hágalo con todas las cuentas, cada vez que llegue un extracto.
 

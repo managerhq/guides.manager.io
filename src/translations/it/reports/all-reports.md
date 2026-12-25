@@ -2,7 +2,7 @@
 title: "Tutti i rendiconti"
 description: "Ogni rendiconto predefinito, raggruppato come nella scheda Rendiconti, con ciò che mostra e quando usarlo."
 ---
-La scheda `Reports` raggruppa i rendiconti sotto intestazioni. Un rendiconto compare solo quando la funzione a cui appartiene è in uso: i rendiconti di inventario compaiono quando è attiva la scheda `Inventory Items`, quelli fiscali quando esiste un'aliquota fiscale.
+La scheda `Reports` raggruppa i rendiconti sotto intestazioni. Un rendiconto compare solo quando la funzione a cui appartiene è in uso: i rendiconti di inventario compaiono quando è attiva la scheda `Inventory Items`, quelli fiscali quando esiste un codice di tassazione.
 
 Per sapere come creare, clonare e condividere un rendiconto, vedere [Prospetti di bilancio](/reports/financial-statements/).
 
@@ -31,7 +31,7 @@ Vedere [Budget e previsioni](/reports/financial-statements/#budgets-and-forecast
 | Rendiconto | Che cosa mostra |
 |---|---|
 | `Receipts & Payments Summary` | Entrate e uscite di denaro per conto, in un periodo |
-| `Bank Account Summary` | Saldo d'apertura, ricevute, pagamenti e saldo finale di ogni conto bancario |
+| `Bank Account Summary` | Saldo d'apertura, incassi, pagamenti e saldo finale di ogni conto bancario |
 
 ## Contabilità Generale
 
@@ -45,7 +45,7 @@ Vedere [Budget e previsioni](/reports/financial-statements/#budgets-and-forecast
 
 | Rendiconto | Che cosa mostra |
 |---|---|
-| `Tax Audit` | Imponibili e imposta per ogni aliquota fiscale, con la possibilità di scendere nel dettaglio |
+| `Tax Audit` | Imponibili e imposta per ogni codice di tassazione, con la possibilità di scendere nel dettaglio |
 | `Tax Summary` | Imposta incassata e pagata per ogni aliquota, e il saldo netto |
 | `Tax Totals` | Totale al netto dell'imposta, imposta e totale al lordo dell'imposta per ogni aliquota |
 | `Tax Reconciliation` | I movimenti dei conti delle imposte |
@@ -116,8 +116,8 @@ Vedere [Nozioni di base sull'inventario](/inventory/basics/).
 
 | Intestazione | Rendiconto | Che cosa mostra |
 |---|---|---|
-| Rimborsi spese | `Expense Claims Summary` | Le richieste pagate dai pagatori di richieste di rimborso, per pagatore. Le richieste pagate da dipendenti e proprietari non sono comprese |
-| Conti capitale | `Capital Accounts Summary` | I movimenti del conto di ogni proprietario |
+| Note spese | `Expense Claims Summary` | Le note spese pagate dai pagatori di note spese, per pagatore. Le note spese pagate da dipendenti e titolari non sono comprese |
+| Conti capitale | `Capital Accounts Summary` | I movimenti del conto di ogni titolare |
 | Tempo fatturabile | `Billable Time Summary` | Il tempo per cliente e per stato |
 | Divisioni | `Division Exception Report` | Le transazioni senza divisione |
 | Investimenti | `Realized investment gains (losses)` | Gli utili realizzati sulle vendite di investimenti |

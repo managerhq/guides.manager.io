@@ -1,7 +1,8 @@
 ---
 title: "Déplacer une entreprise, et où se trouvent vos données"
 navTitle: "Déplacer une entreprise"
-description: "Où Manager enregistre vos données, comment déplacer une entreprise vers un autre ordinateur ou une autre édition, et comment la partager avec votre expert-comptable."
+description: "Où Manager enregistre vos données, comment déplacer une entreprise vers un autre ordinateur ou une autre édition, et comment la partager avec votre comptable."
+sourceHash: "5a6219c20207"
 ---
 ## Où se trouvent vos données
 
@@ -55,15 +56,15 @@ Les deux mêmes étapes déplacent une entreprise entre les éditions de bureau,
 | Cloud ou Serveur → Bureau | Les comptes d'utilisateurs ne font pas partie du fichier d'une entreprise, et l'édition de bureau n'a pas d'identifiants de connexion |
 | Serveur → Cloud, ou d'un serveur → à un autre | Les comptes d'utilisateurs ne suivent pas : recréez-les. Les permissions définies pour chaque nom d'utilisateur sont enregistrées dans l'entreprise : elles s'appliquent donc de nouveau dès que l'entreprise est attribuée à un utilisateur portant le même nom d'utilisateur |
 
-## Travailler avec votre expert-comptable
+## Travailler avec votre comptable
 
 | Organisation | Comment |
 |---|---|
-| Vous utilisez tous les deux l'édition de bureau | Envoyez une sauvegarde. Votre expert-comptable l'importe, travaille et vous renvoie une sauvegarde, que vous importez. **Un seul de vous deux peut saisir des données pendant ce temps**, car les deux copies ne peuvent pas être fusionnées |
-| Vous utilisez l'édition cloud ou serveur | Ajoutez votre expert-comptable comme utilisateur. Vous travaillez tous les deux dans la même entreprise, en même temps si vous le souhaitez |
-| Votre expert-comptable a seulement besoin de consulter | Envoyez une sauvegarde. Il l'importe pour l'examiner et vous envoie la liste des modifications à faire |
+| Vous utilisez tous les deux l'édition de bureau | Envoyez une sauvegarde. Votre comptable l'importe, travaille et vous renvoie une sauvegarde, que vous importez. **Un seul de vous deux peut saisir des données pendant ce temps**, car les deux copies ne peuvent pas être fusionnées |
+| Vous utilisez l'édition cloud ou serveur | Ajoutez votre comptable comme utilisateur. Vous travaillez tous les deux dans la même entreprise, en même temps si vous le souhaitez |
+| Votre comptable a seulement besoin de consulter | Envoyez une sauvegarde. Il l'importe pour l'examiner et vous envoie la liste des modifications à faire |
 
-Pour trouver un expert-comptable qui connaît Manager, consultez l'annuaire sur [www.manager.io](https://www.manager.io/accountants/).
+Pour trouver un comptable qui connaît Manager, consultez l'annuaire sur [www.manager.io](https://www.manager.io/accountants/).
 
 ## Copier une entreprise
 

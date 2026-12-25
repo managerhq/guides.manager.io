@@ -2,7 +2,7 @@
 title: "Saldos iniciais"
 description: "Como trazer uma empresa já existente para o Manager. Escolher uma data de início e introduzir o que tinha e o que devia nesse dia."
 ---
-Uma empresa acabada de criar não tem nada a trazer: ignore este guia. Uma empresa que já existe tem saldos bancários, facturas por pagar, mercadorias, equipamento e dívidas no dia em que começa a utilizar o Manager. Esses são os seus saldos iniciais.
+Uma empresa acabada de criar não tem nada a trazer: ignore este guia. Uma empresa que já existe tem saldos bancários, faturas por pagar, mercadorias, equipamento e dívidas no dia em que começa a utilizar o Manager. Esses são os seus saldos iniciais.
 
 ## Escolher uma data de início
 
@@ -14,13 +14,13 @@ O Manager não tem nenhum campo para a data de início. Os saldos iniciais são 
 
 ## Onde se introduzem os saldos iniciais
 
-Vá a `Settings` → `Starting Balances`. A tela apresenta uma secção para cada tipo de conta que pode ter um saldo inicial. Abra uma secção e clique em `New Starting Balance`.
+Vá a `Settings` → `Starting Balances`. O ecrã apresenta uma secção para cada tipo de conta que pode ter um saldo inicial. Abra uma secção e clique em `New Starting Balance`.
 
 | Secção | O que introduz |
 |---|---|
 | `Bank and Cash Accounts` | A conta e o respetivo valor de `Cleared balance`: o saldo do extrato bancário no início |
-| `Sales Invoices` | Para uma factura que foi parcialmente paga antes do início: a factura e o valor de `Partial payment` |
-| `Purchase Invoices` | O mesmo, para as facturas de fornecedores |
+| `Sales Invoices` | Para uma fatura que foi parcialmente paga antes do início: a fatura e o valor de `Partial payment` |
+| `Purchase Invoices` | O mesmo, para as faturas de fornecedores |
 | `Inventory Items` | As quantidades e o valor de `Average cost` de cada item |
 | `Fixed Assets` | Os valores de `Acquisition cost` e de `Accumulated depreciation` de cada ativo |
 | `Intangible Assets` | O custo de aquisição e a amortização acumulada |
@@ -43,21 +43,21 @@ Introduza no campo `Cleared balance` o saldo indicado no extrato bancário no fi
 
 Se havia cheques emitidos por si ou depósitos feitos por si que ainda não constavam do extrato, introduza cada um como um pagamento ou recibo normal, com a data em que foi emitido, e deixe-o pendente. Consulte [Reconciliação bancária](/banking/reconciliation/).
 
-Para verificar, veja o separador `Bank and Cash Accounts`. O valor de `Cleared balance` deve ser igual ao do extrato e o valor de `Actual balance` deve ser igual ao saldo da sua contabilidade antiga, com os valores de `Pending deposits` e de `Pending withdrawals` a explicar a diferença.
+Para verificar, veja o separador `Bank and Cash Accounts`. O valor de `Cleared balance` deve ser igual ao do extrato e o valor de `Actual balance` deve ser igual ao saldo da sua contabilidade antiga, sendo a diferença explicada pelos valores de `Pending deposits` e de `Pending withdrawals`.
 
 ## Clientes e fornecedores
 
-Não há um “saldo de abertura” único para um cliente. O Manager precisa de saber que facturas estão por pagar, para que os pagamentos possam ser associados a elas e para que os extratos e os relatórios de antiguidade de saldos fiquem corretos.
+Não há um “saldo inicial” único para um cliente. O Manager precisa de saber que faturas estão por pagar, para que os pagamentos possam ser associados a elas e para que os extratos e os relatórios de antiguidade de saldos fiquem corretos.
 
-1. Para cada factura que estava por pagar no início, crie-a no separador `Sales Invoices` com a data de emissão, a data de vencimento e a referência **originais**.
-2. Se uma factura tinha sido parcialmente paga, vá a `Settings` → `Starting Balances` → `Sales Invoices`, clique em `New Starting Balance`, escolha a factura e introduza no campo `Partial payment` o valor já recebido.
+1. Para cada fatura que estava por pagar no início, crie-a no separador `Sales Invoices` com a data de emissão, a data de vencimento e a referência **originais**.
+2. Se uma fatura tinha sido parcialmente paga, vá a `Settings` → `Starting Balances` → `Sales Invoices`, clique em `New Starting Balance`, escolha a fatura e introduza no campo `Partial payment` o valor já recebido.
 
 Faça o mesmo para os fornecedores com `Purchase Invoices`.
 
 Um cliente que lhe tinha pago antecipadamente, ou a quem devia um reembolso, é introduzido como uma nota de crédito.
 
-::: warning Facturas antigas e o lucro deste ano
-Uma factura com data anterior à sua data de início leva a respetiva receita para essa data anterior. Se o separador `Summary` mostrar todo o período, essa receita está incluída no valor do lucro. Para a excluir, defina o período do Resumo como o seu exercício atual: no separador `Summary`, clique em `Edit`, marque a opção `Show balances for specified period` e defina as datas. Consulte [O separador Resumo](/reports/summary/).
+::: warning Faturas antigas e o lucro deste ano
+Uma fatura com data anterior à sua data de início leva a respetiva receita para essa data anterior. Se o separador `Summary` mostrar todo o período, essa receita está incluída no valor do lucro. Para a excluir, defina o período do Resumo como o seu exercício atual: no separador `Summary`, clique em `Edit`, marque a opção `Show balances for specified period` e defina as datas. Consulte [O separador Resumo](/reports/summary/).
 :::
 
 ## Inventário
@@ -71,18 +71,18 @@ Para cada item, em `Settings` → `Starting Balances` → `Inventory Items`:
 
 Em seguida, adicione um custo unitário ao item, para que as suas primeiras vendas já tenham um custo: consulte [Custeio do inventário](/inventory/costing/).
 
-::: warning As facturas antigas também movimentam o inventário
-Uma factura por pagar introduzida com a data original continua a contar os seus itens de inventário. Uma factura de venda antiga retira as suas unidades do inventário, e uma factura de compra antiga acrescenta as suas unidades ao inventário, além do saldo inicial. Assim, a quantidade inicial de um item é a quantidade **antes** dessas facturas:
+::: warning As faturas antigas também movimentam o inventário
+Uma fatura por pagar introduzida com a data original continua a contar os seus itens de inventário. Uma fatura de venda antiga retira as suas unidades do inventário, e uma fatura de compra antiga acrescenta as suas unidades ao inventário, além do saldo inicial. Assim, a quantidade inicial de um item é a quantidade **antes** dessas faturas:
 
-- some ao que contou as unidades das facturas de venda antigas por pagar, e
-- deixe de fora as unidades das facturas de compra antigas por pagar.
+- some ao que contou as unidades das faturas de venda antigas por pagar, e
+- deixe de fora as unidades das faturas de compra antigas por pagar.
 
-Se as mercadorias já tinham sido entregues ou recebidas, marque a opção `Also acts as delivery note` ou `Also acts as goods receipt` na factura antiga. Depois, verifique se o valor de `Qty on hand` no separador `Inventory Items` é igual ao que estava realmente na prateleira na sua data de início.
+Se as mercadorias já tinham sido entregues ou recebidas, marque a opção `Also acts as delivery note` ou `Also acts as goods receipt` na fatura antiga. Depois, verifique se o valor de `Qty on hand` no separador `Inventory Items` é igual ao que estava realmente na prateleira na sua data de início.
 :::
 
 ## Ativos fixos
 
-Crie primeiro cada ativo no separador `Fixed Assets`. Depois, em `Starting Balances` → `Fixed Assets`, introduza o custo original no campo `Acquisition cost` e, no campo `Accumulated depreciation`, a depreciação acumulada até à data de início. A diferença é o seu valor contabilístico.
+Crie primeiro cada ativo no separador `Fixed Assets`. Depois, em `Starting Balances` → `Fixed Assets`, introduza o custo original no campo `Acquisition cost` e, no campo `Accumulated depreciation`, a depreciação acumulada até à data de início. A diferença é o seu valor registado.
 
 ## Tudo o resto no balanço
 
@@ -100,7 +100,7 @@ Quando tiver introduzido tudo, a conta `Retained earnings` é igual aos ativos m
 
 1. Abra `Reports` → `Balance Sheet` e crie um relatório com a data do dia anterior à sua data de início.
 2. Compare-o linha a linha com o balanço de encerramento do seu sistema antigo.
-3. Compare o total da conta `Accounts receivable` com a sua lista antiga de facturas de clientes por pagar, e o da conta `Accounts payable` com as facturas de fornecedores por pagar.
+3. Compare o total da conta `Accounts receivable` com a sua lista antiga de faturas de clientes por pagar, e o da conta `Accounts payable` com as faturas de fornecedores por pagar.
 
 Se a conta `Retained earnings` diferir do sistema antigo, falta alguma coisa, algo foi introduzido do lado errado ou o balanço antigo não estava equilibrado. Encontre a causa e corrija esse saldo inicial. Não lance um ajustamento na conta `Retained earnings` para forçar os valores a coincidir: isso esconde o erro e deixa outra conta errada.
 
@@ -108,4 +108,4 @@ Se a conta `Retained earnings` diferir do sistema antigo, falta alguma coisa, al
 
 Utilize-o como lista de verificação. Cada linha de balanço que nele consta tem de chegar ao Manager através de uma das secções acima. As linhas de resultados de um balancete de fim de exercício já estão dentro dos lucros acumulados e não são introduzidas.
 
-Se começar a meio de um ano e pretender ter no Manager as receitas e as despesas deste ano até à data, introduza as transações desde o início do ano ou lance um único movimento de diário, com a data do dia anterior à sua data de início, com os totais acumulados no ano de cada conta de receitas e de despesas, tendo como contrapartida a conta `Retained earnings`.
+Se começar a meio de um ano e pretender ter no Manager as receitas e as despesas deste ano até à data, introduza as transações desde o início do ano ou lance um único movimento do diário, com a data do dia anterior à sua data de início, com os totais acumulados no ano de cada conta de receitas e de despesas, tendo como contrapartida a conta `Retained earnings`.

@@ -2,7 +2,7 @@
 title: "Glossario"
 description: "I termini della contabilità e quelli propri di Manager, spiegati ciascuno in una o due frasi."
 ---
-I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Manager.
+I termini scritti con questo stile, `this style`, sono nomi che compaiono sullo schermo in Manager.
 
 ## A
 
@@ -26,7 +26,7 @@ I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Man
 
 **Attività.** Qualcosa che l'azienda possiede e che ha un valore in denaro: liquidità, crediti da incassare, scorte, attrezzature.
 
-**Allegato.** Un file, per esempio la scansione di una fattura ricevuta, conservato insieme a una registrazione. Vedere [Elenchi e strumenti di modifica in blocco](/customize/lists-and-bulk-tools/).
+**Allegato.** Un file, per esempio la scansione di una fattura ricevuta, conservato insieme a una registrazione. Vedere [Elenchi e strumenti per operazioni in blocco](/customize/lists-and-bulk-tools/).
 
 **Costo medio.** Il costo delle scorte possedute diviso per la loro quantità. Vedere [Valorizzazione dell'inventario](/inventory/costing/).
 
@@ -42,7 +42,7 @@ I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Man
 
 ## C
 
-**Conto capitale.** La registrazione della quota di un proprietario nell'azienda. Vedere [Conti capitale](/assets/capital-accounts/).
+**Conto capitale.** La registrazione della quota di un titolare nell'azienda. Vedere [Conti capitale](/assets/capital-accounts/).
 
 **Principio di cassa.** Rilevare ricavi e costi quando si muove il denaro. In Manager è un'opzione dei rendiconti.
 
@@ -76,7 +76,7 @@ I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Man
 
 **Partita doppia.** Registrare ogni fatto in almeno due conti, con il totale del dare uguale al totale dell'avere.
 
-**Prelievi.** Denaro o beni che un proprietario preleva dall'azienda per uso personale.
+**Prelievi.** Denaro o beni che un titolare preleva dall'azienda per uso personale.
 
 **Scendere nel dettaglio.** Fare clic su un totale per vedere da che cosa è composto.
 
@@ -84,19 +84,19 @@ I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Man
 
 **`Employee clearing account`.** Il conto che contiene quanto l'azienda deve a ciascun dipendente, o quanto ciascun dipendente deve all'azienda.
 
-**Patrimonio netto.** Ciò che resta ai proprietari: attività meno passività.
+**Patrimonio netto.** Ciò che resta ai titolari: attività meno passività.
 
 **Tasso di cambio.** Il valore di un'unità di valuta estera espresso nella valuta di riferimento.
 
 **Costo.** Una spesa sostenuta per produrre ricavi.
 
-**Richiesta di rimborso spese.** La registrazione di un costo aziendale che una persona ha pagato con denaro proprio.
+**Nota spese.** La registrazione di un costo aziendale che una persona ha pagato con denaro proprio.
 
 ## F
 
-**Immobilizzazione materiale.** Un bene acquistato per essere usato per diversi anni. Vedere [Immobilizzazioni materiali](/assets/fixed-assets/).
+**Immobilizzazione materiale.** Un bene acquistato per essere usato per diversi anni. Vedere [Immobilizzazioni e ammortamento](/assets/fixed-assets/).
 
-**Regime forfettario.** Un regime fiscale in cui si addebita l'aliquota ordinaria, si versa all'autorità fiscale una percentuale inferiore e non si detrae l'imposta sugli acquisti. Vedere [Aliquote fiscali](/tax/tax-codes/).
+**Regime forfettario.** Un regime fiscale in cui si addebita l'aliquota ordinaria, si versa all'autorità fiscale una percentuale inferiore e non si detrae l'imposta sugli acquisti. Vedere [Codici di tassazione](/tax/tax-codes/).
 
 **Cartella.** Un posto in cui allegare i file che non appartengono a una singola transazione.
 
@@ -108,7 +108,7 @@ I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Man
 
 ## G
 
-**Contabilità generale.** Ogni dare e ogni avere, organizzati per conto. In Manager viene ricavata dai documenti inseriti.
+**Libro mastro.** Ogni dare e ogni avere, organizzati per conto. In Manager viene ricavata dai documenti inseriti.
 
 **Ricevuta di beni.** Un documento che registra l'arrivo di merce da un fornitore. Modifica le quantità, non i conti.
 
@@ -120,7 +120,7 @@ I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Man
 
 **Immobilizzazione immateriale.** Un bene di lunga durata privo di forma fisica, per esempio un software o una licenza.
 
-**`Inter Account Transfers`.** Un conto transitorio per i trasferimenti tra i propri conti registrati come un pagamento e una ricevuta separati. È anche il nome della scheda in cui i trasferimenti si registrano direttamente.
+**`Inter Account Transfers`.** Un conto transitorio per i trasferimenti tra i propri conti registrati come un pagamento e un incasso separati. È anche il nome della scheda in cui i trasferimenti si registrano direttamente.
 
 **Articolo di inventario.** Una merce tenuta a magazzino, di cui si tracciano quantità e costo.
 
@@ -156,7 +156,7 @@ I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Man
 
 **Progetto.** Un lavoro con un inizio e una fine, di cui si vogliono vedere ricavi e costi.
 
-**Fattura di acquisto.** Una fattura ricevuta da un fornitore, da pagare in seguito.
+**Fattura d'acquisto.** Una fattura ricevuta da un fornitore, da pagare in seguito.
 
 ## Q
 
@@ -172,7 +172,7 @@ I termini scritti `in questo stile` sono nomi che compaiono sullo schermo in Man
 
 **`Qty available`.** Le unità fisicamente presenti, meno quelle da consegnare, meno quelle riservate.
 
-**`Qty on order`.** Le unità presenti in ordini di acquisto non ancora fatturati né ricevuti.
+**`Qty on order`.** Le unità presenti in ordini d'acquisto non ancora fatturati né ricevuti.
 
 Tutte spiegate in [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
 
@@ -180,13 +180,13 @@ Tutte spiegate in [Le quantità che Manager tiene sotto controllo](/inventory/qu
 
 **Utile realizzato.** Un utile reso definitivo da una transazione conclusa, per esempio il pagamento di una fattura in valuta estera.
 
-**Ricevuta.** La registrazione di denaro che entra in un conto bancario o in contanti.
+**Incasso.** La registrazione di denaro che entra in un conto bancario o in contanti.
 
 **Riconciliazione.** La verifica che le proprie registrazioni di un conto bancario coincidano con l'estratto conto della banca. Vedere [Riconciliazione bancaria](/banking/reconciliation/).
 
-**`Retained earnings`.** Tutto l'utile che l'azienda ha realizzato e trattenuto. In Manager comprende in ogni momento anche l'utile del periodo in corso. Vedere [Chiusura dell'esercizio](/accountants/year-end/).
+**`Retained earnings`.** Tutto l'utile che l'azienda ha realizzato e trattenuto. In Manager comprende in ogni momento anche l'utile del periodo in corso. Vedere [Fine dell'esercizio](/accountants/year-end/).
 
-**Inversione contabile (reverse charge).** Una regola in base alla quale è l'acquirente a contabilizzare l'imposta su un acquisto, contemporaneamente come imposta dovuta e come imposta detraibile. Vedere [Aliquote fiscali](/tax/tax-codes/).
+**Inversione contabile (reverse charge).** Una regola in base alla quale è l'acquirente a contabilizzare l'imposta su un acquisto, contemporaneamente come imposta dovuta e come imposta detraibile. Vedere [Codici di tassazione](/tax/tax-codes/).
 
 ## S
 
@@ -202,7 +202,7 @@ Tutte spiegate in [Le quantità che Manager tiene sotto controllo](/inventory/qu
 
 ## T
 
-**Aliquota fiscale.** Un'aliquota d'imposta con un nome, applicata a una riga. Vedere [Aliquote fiscali](/tax/tax-codes/).
+**Codice di tassazione.** Un'aliquota d'imposta con un nome, applicata a una riga. Vedere [Codici di tassazione](/tax/tax-codes/).
 
 **`Tax payable`.** L'imposta incassata sulle vendite meno l'imposta pagata sugli acquisti: quanto è dovuto all'autorità fiscale.
 

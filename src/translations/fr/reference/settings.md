@@ -1,6 +1,7 @@
 ---
 title: "Tous les paramètres"
 description: "Référence : tout ce qui se trouve dans l'onglet Paramètres, dans l'ordre d'affichage, avec ce que fait chaque élément et le guide qui l'explique."
+sourceHash: "6cd77df801e3"
 ---
 L'onglet `Settings` présente des tuiles par ordre alphabétique. Celles qui sont utilisées sont en haut ; celles que vous n'avez pas utilisées sont grisées, sous un trait. Certaines n'apparaissent que lorsqu'un onglet dont elles dépendent est activé.
 
@@ -31,7 +32,7 @@ L'onglet `Settings` présente des tuiles par ordre alphabétique. Celles qui son
 | `Lock Date` | Protège les périodes terminées contre toute modification | | [Date de verrouillage](/accountants/lock-date/) |
 | `Non-inventory Items` | Des lignes réutilisables pour les services et les frais | | [Factures de vente](/sales/sales-invoices/) |
 | `Obsolete Features` | Des fonctionnalités conservées uniquement pour que les anciennes entreprises continuent de fonctionner | | – |
-| `Payslip Items` | Les gains, les déductions et les participations | `Payslips` | [Fiches de salaire](/payroll/payslips/) |
+| `Payslip Items` | Les gains, les déductions et les contributions | `Payslips` | [Fiches de salaire](/payroll/payslips/) |
 | `Recurring Transactions` | Des modèles pour les documents qui se répètent | | [Transactions récurrentes](/customize/recurring-transactions/) |
 | `Starting Balances` | Les soldes d'ouverture quand vous venez d'un autre système | | [Soldes d'ouverture](/accountants/starting-balances/) |
 | `Tax Codes` | Les taux de taxe appliqués aux lignes | | [Codes de taxation](/tax/tax-codes/) |

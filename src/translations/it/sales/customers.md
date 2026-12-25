@@ -110,7 +110,7 @@ Il portale è di sola lettura. Il cliente non può modificare nulla e non può v
 
 ### Cose da sapere
 
-- Il browser del cliente deve poter raggiungere il vostro Manager. Con l'edizione cloud è sempre così. Con l'edizione server il server deve essere raggiungibile da internet. Con l'edizione desktop il collegamento si apre solo sul proprio computer.
+- Il browser del cliente deve poter raggiungere la propria installazione di Manager. Con l'edizione cloud è sempre così. Con l'edizione server il server deve essere raggiungibile da internet. Con l'edizione desktop il collegamento si apre solo sul proprio computer.
 - Per cambiare ciò che il cliente vede, modificare il portale e spuntare o deselezionare i tipi di documento.
 - Per chiudere il portale, modificarlo e fare clic su `Delete`. L'indirizzo smette subito di funzionare.
 

@@ -1,6 +1,7 @@
 ---
 title: "La ganancia no es efectivo"
 description: "Por qué una empresa rentable puede quedarse sin dinero, qué significan la base devengado y la base efectivo, y cómo Manager le permite ver las dos."
+sourceHash: "eaab2c916b02"
 ---
 Quienes empiezan una empresa suelen mirar el saldo del banco para juzgar cómo va la empresa. No es el número adecuado para eso. Una empresa puede ser rentable y estar escasa de efectivo, o perder dinero y tener un buen saldo en el banco.
 

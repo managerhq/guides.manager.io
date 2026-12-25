@@ -2,6 +2,7 @@
 title: "Devis et commandes clients"
 navTitle: "Devis et commandes"
 description: "Envoyez un devis, transformez-le en commande, puis en facture. À quoi sert chaque document et ce que signifie son statut."
+sourceHash: "a3e31f9e1ec4"
 ---
 Les devis et les commandes précèdent la facture. Ni les uns ni les autres n'ont d'effet sur vos comptes : ils enregistrent des intentions, pas des ventes.
 
@@ -80,7 +81,7 @@ Cochez `Cancelled` sur une commande qui n'aura pas de suite.
 
 ### Commandes et stock
 
-Une commande client portant sur des items d'inventaire les réserve. La valeur `Qty reserved` de l'item augmente et la valeur `Qty available` diminue : vous voyez ainsi que le stock en rayon est déjà promis. Lorsque vous facturez ou livrez la commande, la réservation est levée. Voir [Les quantités que Manager suit](/inventory/quantities/).
+Une commande client portant sur des items d'inventaire les réserve. La valeur `Qty reserved` de l'item augmente et la valeur `Qty available` diminue : vous voyez ainsi que le stock en rayon est déjà promis. Lorsque vous facturez ou livrez la commande, la réservation est levée. Voir [Les quantités suivies par Manager](/inventory/quantities/).
 
 ### Facturer une partie d'une commande
 

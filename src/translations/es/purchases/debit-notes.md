@@ -1,6 +1,7 @@
 ---
 title: "Notas de débito"
 description: "Registre una reducción de lo que debe a un proveedor por devoluciones, cobros en exceso y bonificaciones."
+sourceHash: "c7f8e7cf32bd"
 ---
 Una nota de débito es el equivalente, en el lado de las compras, de una nota de crédito. Reduce lo que usted debe a un proveedor y reduce el gasto o las existencias que registró.
 

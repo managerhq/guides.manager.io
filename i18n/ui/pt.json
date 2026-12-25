@@ -3,7 +3,7 @@
   "search": "Pesquisar nos guias",
   "noResults": "Nenhum guia menciona “{query}”. Tente uma palavra mais curta ou pergunte no fórum.",
   "forum": "Fórum",
-  "download": "Download",
+  "download": "Descarregar",
   "language": "Idioma",
   "operatedBy": "{name} é operado por {legalName}",
   "forAi": "Para agentes de IA",
@@ -21,9 +21,9 @@
   "labelHint": "Os nomes de botões, separadores e campos são mostrados tal como aparecem no Manager neste idioma. Passe o cursor sobre um deles para o ver em inglês.",
   "inEnglish": "em inglês",
   "home": {
-    "description": "Aprenda a usar o software de contabilidade Manager.io, da primeira factura aos relatórios de fim de exercício. Guias em linguagem simples, com exemplos interativos, para proprietários de negócios e contabilistas.",
+    "description": "Aprenda a usar o software de contabilidade Manager.io, da primeira fatura aos relatórios de fim de exercício. Guias em linguagem simples, com exemplos interativos, para proprietários de negócios e contabilistas.",
     "title": "Aprenda o Manager, um passo claro de cada vez",
-    "intro": "Tudo o que precisa para manter a sua contabilidade no Manager.io: da instalação e do envio da primeira factura ao inventário, às moedas estrangeiras e ao encerramento do exercício. Muitos guias têm exemplos que pode alterar para ver as contas reagirem.",
+    "intro": "Tudo o que precisa para manter a sua contabilidade no Manager.io: da instalação e do envio da primeira fatura ao inventário, às moedas estrangeiras e ao encerramento do exercício. Muitos guias têm exemplos que pode alterar para ver as contas reagirem.",
     "card1Label": "Novo no Manager",
     "card1Title": "Comece aqui",
     "card1Text": "Instale o programa, crie um negócio e lance uma venda e uma despesa em cerca de meia hora.",
@@ -36,7 +36,7 @@
   },
   "notFound": {
     "title": "Página não encontrada",
-    "text": "Lamentamos, mas não encontrámos a página que procura."
+    "text": "Lamentamos, mas não foi possível encontrar a página que procura."
   },
   "boxes": {
     "note": "Nota",
@@ -50,7 +50,7 @@
   "sections": {
     "start": {
       "title": "Comece aqui",
-      "description": "Instale o Manager, crie um negócio e aprenda a orientar-se na tela."
+      "description": "Instale o Manager, crie um negócio e aprenda a orientar-se no ecrã."
     },
     "concepts": {
       "title": "Noções de contabilidade",
@@ -66,11 +66,11 @@
     },
     "sales": {
       "title": "Vendas",
-      "description": "Clientes, cotações, encomendas, facturas, notas de crédito e recebimentos."
+      "description": "Clientes, orçamentos, encomendas, faturas, notas de crédito e recebimentos."
     },
     "purchases": {
       "title": "Compras",
-      "description": "Fornecedores, ordens de compra, facturas de compra, notas de débito e reembolsos de despesa."
+      "description": "Fornecedores, ordens de compra, faturas de compra, notas de débito e reembolsos de despesa."
     },
     "inventory": {
       "title": "Inventário",
@@ -86,7 +86,7 @@
     },
     "tax": {
       "title": "Impostos",
-      "description": "Códigos de impostos, impostos nas facturas, relatórios de impostos e retenção na fonte."
+      "description": "Códigos de imposto, impostos nas faturas, relatórios de impostos e retenção na fonte."
     },
     "currencies": {
       "title": "Várias moedas",
@@ -98,11 +98,11 @@
     },
     "customize": {
       "title": "Personalizar",
-      "description": "Campos personalizados, temas, rodapés, e-mail, transações recorrentes e ferramentas em série."
+      "description": "Campos personalizados, temas, rodapés, e-mail, transações recorrentes e ferramentas em lote."
     },
     "admin": {
-      "title": "Dados, usuários e edições",
-      "description": "Cópias de segurança, mover dados, usuários, permissões, a edição de servidor e a API."
+      "title": "Dados, utilizadores e edições",
+      "description": "Cópias de segurança, mover dados, utilizadores, permissões, a edição de servidor e a API."
     },
     "reference": {
       "title": "Referência",

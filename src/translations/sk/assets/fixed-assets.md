@@ -1,6 +1,7 @@
 ---
 title: "Dlhodobý majetok a odpisy"
-description: "Evidujte vybavenie, vozidlá a budovy, rozložte ich cenu na roky, počas ktorých ich používate, a vyriešte ich predaj alebo likvidáciu."
+description: "Evidujte vybavenie, vozidlá a budovy, rozložte ich cenu na roky, počas ktorých ich používate, a vyriešte ich predaj alebo vyradenie."
+sourceHash: "60f9b8881bfa"
 ---
 Dlhodobý majetok je to, čo firma kupuje, aby to používala niekoľko rokov: vozidlo, stroj, počítač, nábytok, budova. Jeho cena nie je nákladom roka, v ktorom ho kúpite. Rozkladá sa na celú dobu jeho použiteľnosti. Časť, ktorá sa každý rok zaúčtuje do nákladov, sa nazýva **odpis**.
 
@@ -16,7 +17,7 @@ Kúpite dodávku za 20,000 a predpokladáte, že ju budete používať päť rok
 | `Fixed assets, accumulated depreciation` | Aktíva (záporné) | Všetky doteraz zaúčtované odpisy |
 | `Fixed assets - depreciation` | Náklady | Odpisy zaúčtované v období |
 
-**Účtovná hodnota** = obstarávacia cena − nahromadené odpisy. V tejto hodnote je majetok vykázaný v súvahe.
+**Účtovná hodnota** = obstarávacia cena − oprávky. V tejto hodnote je majetok vykázaný v súvahe.
 
 ## 1. Vytvorte majetok
 
@@ -29,7 +30,7 @@ Zapnite `Fixed Assets` cez `Customize`. Kliknite na `New Fixed Asset`.
 | `Description` | Nepovinné: výrobné číslo, umiestnenie |
 | `Depreciation rate` | Percento za rok. Používa ho pracovný hárok na výpočet odpisov |
 | `Division` | Ak používate divízie |
-| Kontrolné účty | Ak ste si vytvorili vlastné, pre obstarávaciu cenu a pre nahromadené odpisy |
+| Kontrolné účty | Ak ste si vytvorili vlastné, pre obstarávaciu cenu a pre oprávky |
 | `Custom depreciation expense account` | Ak chcete odpisy tohto majetku účtovať na iný nákladový účet |
 
 Pole pre cenu tu nie je. Obstarávacia cena vyplynie z transakcie, ktorou ste majetok kúpili.
@@ -120,15 +121,15 @@ Ak používate lineárnu metódu alebo akúkoľvek metódu, ktorú predpisujú v
 | Stĺpec | Význam |
 |---|---|
 | `Acquisition cost` | Súčet toho, čo ste zaplatili |
-| `Depreciation` | Nahromadené odpisy |
+| `Depreciation` | Oprávky |
 | `Book value` | Obstarávacia cena mínus odpisy |
 | `Status` | `Active` alebo `Disposed` |
 
 `Reports` → `Fixed Asset Summary` zobrazuje obstarávaciu cenu, odpisy a účtovnú hodnotu za obdobie: register dlhodobého majetku.
 
-## 4. Predajte alebo zlikvidujte majetok
+## 4. Predajte alebo vyraďte majetok
 
-Keď sa majetok predá, zlikviduje, stratí alebo daruje, odstráňte ho zo súvahy. Inak obstarávacia cena a nahromadené odpisy ďalej rastú o majetok, ktorý už nemáte.
+Keď sa majetok predá, zlikviduje, stratí alebo daruje, odstráňte ho zo súvahy. Inak obstarávacia cena a oprávky ďalej rastú o majetok, ktorý už nemáte.
 
 Postupujte v tomto poradí:
 
@@ -141,7 +142,7 @@ K dátumu vyradenia Manager odstráni všetko, čo pri majetku zostalo na účte
 Keďže predajná cena sa už od majetku odpočítala, suma, ktorá sa dostane na účet `Fixed assets - loss on disposal`, je účtovná hodnota mínus predajná cena: vaša strata z predaja. Ak ste predali za viac, než bola účtovná hodnota, je to záporný náklad, teda zisk. Ak ste majetok zlikvidovali a nič ste zaň nedostali, je to celá účtovná hodnota.
 
 ::: example
-Dodávka stála 20,000 a má nahromadené odpisy 12,000, takže jej účtovná hodnota je 8,000. Predáte ju za 9,500.
+Dodávka stála 20,000 a má oprávky 12,000, takže jej účtovná hodnota je 8,000. Predáte ju za 9,500.
 
 Príjem:
 

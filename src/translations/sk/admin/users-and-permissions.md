@@ -1,6 +1,7 @@
 ---
 title: "Používatelia a povolenia"
 description: "V serverovej a cloudovej verzii dajte každému vlastné prihlásenie a rozhodnite, čo môže vidieť a robiť."
+sourceHash: "51271923cc98"
 ---
 Desktopová verzia má jedného používateľa, ktorý môže robiť všetko, a nemá prihlasovanie. Karta `Users` v nej iba oznamuje, že na prístup viacerých používateľov je potrebná serverová alebo cloudová verzia.
 

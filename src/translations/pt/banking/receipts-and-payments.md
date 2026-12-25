@@ -43,7 +43,7 @@ A conta responde à pergunta “a que se destinava este dinheiro?”.
 | Uma venda a dinheiro | A sua conta de receita de vendas, ou escolha o item de inventário |
 | Um cliente que paga uma fatura | `Accounts receivable`, depois o cliente, depois a fatura |
 | O pagamento da fatura de um fornecedor | `Accounts payable`, depois o fornecedor, depois a fatura |
-| O pagamento de uma conta que nunca introduziu como fatura | A conta de despesa: renda, eletricidade, combustível |
+| O pagamento de uma conta que nunca introduziu como fatura | A conta de despesa: aluguer, eletricidade, combustível |
 | O proprietário que põe ou retira dinheiro | `Capital Accounts`, depois o proprietário |
 | O pagamento do salário de um trabalhador | `Employee clearing account`, depois o trabalhador |
 | A compra de equipamento | `Fixed assets, at cost`, depois o ativo |
@@ -61,7 +61,7 @@ Os valores nos recibos e pagamentos são tratados como **incluindo** o imposto, 
 
 Marque `Amounts are tax exclusive` se os valores que está a introduzir não incluem o imposto.
 
-É o contrário do que acontece nas faturas, em que os valores não incluem o imposto, a menos que marque `Amounts are tax inclusive`. Consulte [Impostos nas transações](/tax/tax-on-transactions/).
+É o contrário do que acontece nas faturas, em que os valores não incluem o imposto, a menos que marque `Amounts are tax inclusive`. Consulte [Imposto nas transações](/tax/tax-on-transactions/).
 
 ## Opções abaixo das linhas
 
@@ -92,7 +92,7 @@ Um recibo que vai diretamente para uma conta de receita ou para um item nunca pa
 
 ### Um cliente paga uma fatura
 
-A forma rápida: abra a fatura, clique em `Copy to` → `New Receipt`, escolha a conta bancária, clique em `Create`. Consulte [Receber pagamentos](/sales/getting-paid/).
+A forma rápida: abra a fatura, clique em `Copy to` → `New Receipt`, escolha a conta bancária, clique em `Create`. Consulte [Receber dos clientes](/sales/getting-paid/).
 
 ### Um pagamento que cobre várias coisas
 
@@ -117,7 +117,7 @@ O cheque de um cliente é devolvido por falta de pagamento, ou o banco retira um
 
 As listas `Receipts` e `Payments` mostram a data, a data em que a transação foi compensada, a referência, quem pagou ou a quem se pagou, a conta bancária, a descrição, as contas utilizadas e o valor. Utilize `Search` para encontrar uma transação pelo valor, pelo nome ou pela referência.
 
-As transferências inter contas não estão nestas listas. Têm o seu próprio separador. Os três tipos aparecem juntos quando clica no saldo de uma conta no separador `Bank and Cash Accounts`.
+As transferências entre contas não estão nestas listas. Têm o seu próprio separador. Os três tipos aparecem juntos quando clica no saldo de uma conta no separador `Bank and Cash Accounts`.
 
 ## Mover muitas linhas para outra conta
 
@@ -140,5 +140,5 @@ Uma empresária de catering registou todas as vendas numa única conta “Vendas
 ## Recibos e pagamentos que não precisa de digitar
 
 - **Os extratos bancários importados** criam recibos e pagamentos por si. Consulte [Importar extratos bancários](/banking/import-bank-statements/).
-- **Os recibos e pagamentos recorrentes**, como a renda, podem ser configurados uma única vez. Consulte [Transações recorrentes](/customize/recurring-transactions/).
+- **Os recibos e pagamentos recorrentes**, como o aluguer, podem ser configurados uma única vez. Consulte [Transações recorrentes](/customize/recurring-transactions/).
 - **Copiar para**, a partir de uma fatura, preenche um recibo ou um pagamento para ela.

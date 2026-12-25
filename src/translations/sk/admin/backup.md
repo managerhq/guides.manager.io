@@ -1,6 +1,7 @@
 ---
 title: "Zálohovanie a obnova"
 description: "Vytvorte si kópiu firmy, ktorú môžete obnoviť po chybe, poruche počítača alebo krádeži. Ako často zálohovať, kde zálohy uchovávať a ako z nich údaje získať späť."
+sourceHash: "2274e2bbb696"
 ---
 Záloha je kópia jednej firmy v jedinom súbore. Vďaka nej získate svoje účtovníctvo späť po zlyhaní disku, krádeži notebooku alebo po chybe, ktorú nemožno vrátiť. Bez nej môžete prísť o všetko.
 

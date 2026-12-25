@@ -1,6 +1,7 @@
 ---
 title: "Rozvrh účtov"
 description: "Ako si zostaviť zoznam účtov. Skupiny, medzisúčty, účty, ktoré Manager pridáva sám, a ako usporiadanie určuje podobu vašich výkazov."
+sourceHash: "ec0c81c82ef0"
 ---
 Rozvrh účtov je zoznam účtov, do ktorých sa triedia vaše transakcie. V Manageri je zároveň usporiadaním karty `Summary`, súvahy a výkazu ziskov a strát: poradie, ktoré nastavíte tu, je poradie, v akom sa zobrazujú.
 
@@ -13,7 +14,7 @@ Obrazovka má dva panely.
 | Panel | Obsahuje | Tlačidlá |
 |---|---|---|
 | `Balance Sheet` | Tri pevné nadpisy: `Assets`, `Liabilities`, `Equity` | `New Group`, `New Account` |
-| `Profit and Loss Statement` | Vaše príjmové a nákladové skupiny a účty | `New Group`, `New Account`, `New Total` |
+| `Profit and Loss Statement` | Vaše výnosové a nákladové skupiny a účty | `New Group`, `New Account`, `New Total` |
 
 Každý riadok má tlačidlo `Edit` a šípky na posun nahor alebo nadol.
 
@@ -34,7 +35,7 @@ Rozvrh účtov rozhoduje o tom, čo vám výkazy dokážu povedať, preto mu pre
 Vytvorte druhú firmu, zostavte v nej rozvrh účtov a zadajte niekoľko typických transakcií. Pozrite si kartu `Summary` a výkazy. Zahodiť testovaciu firmu je jednoduchšie než prerábať skutočné účtovníctvo.
 :::
 
-## Pridanie príjmového alebo nákladového účtu
+## Pridanie výnosového alebo nákladového účtu
 
 1. Na strane `Profit and Loss Statement` kliknite na `New Account`.
 2. Vyplňte formulár a kliknite na `Create`.
@@ -61,12 +62,12 @@ Tlačidlo `New Total` pridá medzi skupiny riadok s priebežným súčtom. Takto
 
 | Riadok | Druh |
 |---|---|
-| Tržby | Príjmová skupina |
+| Tržby | Výnosová skupina |
 | Náklady na predaj | Nákladová skupina |
 | **Hrubý zisk** | Súčet |
 | Prevádzkové náklady | Nákladová skupina |
 | **Prevádzkový zisk** | Súčet |
-| Ostatné príjmy | Príjmová skupina |
+| Ostatné výnosy | Výnosová skupina |
 | Finančné náklady | Nákladová skupina |
 | **Čistý zisk (strata)** | Konečný súčet, je tam vždy. Môžete ho premenovať |
 
@@ -112,7 +113,7 @@ Keď začnete používať nejakú funkciu, účty, ktoré potrebuje, sa objavia 
 | `Capital Accounts` | Pridáte kapitálový účet |
 | `Foreign exchange gains (losses)` | Pridáte cudziu menu |
 
-Úplný zoznam je v príručke [Vstavané účty](/reference/built-in-accounts/).
+Úplný zoznam je v návode [Vstavané účty](/reference/built-in-accounts/).
 
 ::: tip Usporiadajte si vstavané účty vopred
 Vstavaný účet sa objaví až vtedy, keď má jeho funkcia nejaký záznam. Ak ho chcete umiestniť, premenovať a prideliť mu kód ešte pred začiatkom práce, pridajte jeden záznam už teraz: bankový účet, zákazníka, dlhodobý majetok. Účet sa objaví a môžete ho zaradiť.

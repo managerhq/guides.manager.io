@@ -1,6 +1,7 @@
 ---
 title: "Transacciones recurrentes"
 description: "Configure facturas de venta y de compra, recibos de nómina y asientos de diario que se repiten, y créelos cada período con unos pocos clics."
+sourceHash: "1a0ba54e5fab"
 ---
 Algunas transacciones son iguales todos los meses: el alquiler, una factura de honorarios fijos, un sueldo, la cuota de un préstamo. Una transacción recurrente es una plantilla con un calendario. Cuando una vence, Manager se lo recuerda y crea el documento por usted.
 

@@ -49,7 +49,7 @@ Se è necessario correggere qualcosa in un periodo bloccato:
 
 Mentre il blocco è disattivato il lucchetto viene mostrato aperto, per ricordare di riattivarlo.
 
-La data di chiusura è una protezione contro gli errori accidentali, non una barriera di sicurezza: chiunque possa aprire l'impostazione `Lock Date` può modificarla. Nelle edizioni server e cloud, concedere questa autorizzazione solo a chi deve averla. Vedere [Utenti e autorizzazioni](/admin/users-and-permissions/).
+La data di chiusura è una protezione contro gli errori accidentali, non una barriera di sicurezza: chiunque possa aprire l'impostazione `Lock Date` può modificarla. Nelle edizioni server e cloud, concedere questo permesso solo a chi deve averla. Vedere [Utenti e permessi](/admin/users-and-permissions/).
 
 ::: warning Riflettere prima di sbloccare
 Se i dati del periodo sono già stati trasmessi a un'autorità fiscale, a una banca o ai soci, una modifica fa sì che la contabilità non corrisponda più a quanto comunicato. Spesso è meglio effettuare la correzione nel periodo corrente e annotarne il motivo.

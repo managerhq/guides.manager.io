@@ -1,6 +1,7 @@
 ---
 title: "Campos personalizados"
 description: "Añada sus propios campos a los formularios: un número de orden de compra en las facturas, una identificación fiscal en los clientes, un número de serie en las líneas."
+sourceHash: "5227818c96b7"
 ---
 Los formularios de Manager contienen los campos que toda empresa necesita. Los campos personalizados le permiten añadir los que solo necesita la suya.
 

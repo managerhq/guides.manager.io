@@ -1,6 +1,7 @@
 ---
 title: "Todas las pestañas"
 description: "Referencia: todas las pestañas en el orden en que aparecen, para qué sirve cada una, qué requiere y la guía que la explica."
+sourceHash: "befda6fa3c38"
 ---
 Las pestañas se activan y desactivan con `Customize`, debajo de la lista de pestañas. Cuatro están siempre activadas. Una pestaña que contiene registros sigue visible aunque esté desmarcada. Consulte [Elija sus pestañas](/start/tabs/).
 

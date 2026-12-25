@@ -2,7 +2,7 @@
 title: "Transferências entre contas"
 description: "Mova dinheiro entre as suas próprias contas bancárias e de caixa sem que pareça uma receita ou uma despesa."
 ---
-Mover dinheiro de uma das suas contas para outra não torna a empresa mais rica nem mais pobre. Não pode aparecer como receita numa conta e como despesa na outra. O Manager tem um documento para isso: a transferência inter contas.
+Mover dinheiro de uma das suas contas para outra não torna a empresa mais rica nem mais pobre. Não pode aparecer como receita numa conta e como despesa na outra. O Manager tem um documento para isso: a transferência entre contas.
 
 Transferências típicas:
 
@@ -52,7 +52,7 @@ Categorize os dois na conta `Inter Account Transfers` e, em cada um, escolha a o
 
 Os dois anulam-se. `Inter Account Transfers` é uma conta de compensação: o dinheiro passa por ela e o saldo deve terminar em zero.
 
-Se só importa extratos de uma das duas contas, registe antes a transferência à mão, como uma transferência inter contas, e ignore a linha importada; caso contrário, a outra conta nunca receberá o seu lado.
+Se só importa extratos de uma das duas contas, registe antes a transferência à mão, como uma transferência entre contas, e ignore a linha importada; caso contrário, a outra conta nunca receberá o seu lado.
 
 ::: warning Um saldo em Transferências Inter Contas
 Se `Inter Account Transfers` apresentar um saldo no separador `Summary`, falta um dos lados de uma transferência: um pagamento foi categorizado nessa conta e o recibo correspondente não, ou os valores são diferentes. Clique no saldo para ver as transações e encontrar a que não tem par.

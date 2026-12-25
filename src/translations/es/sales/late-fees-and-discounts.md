@@ -1,6 +1,7 @@
 ---
 title: "Cargos por pago atrasado y descuentos por pago anticipado"
 description: "Cobre un cargo a los clientes que pagan tarde y recompense a los que pagan antes."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Cargos por pago atrasado
 

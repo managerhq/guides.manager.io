@@ -1,6 +1,7 @@
 ---
 title: "Le compte d'attente"
 description: "Ce qu'est le compte d'attente, ce qui y fait entrer des montants et comment le solder."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` est le compte où Manager place un montant lorsqu'il ne sait pas où ce montant doit aller. Il vous permet d'enregistrer un travail inachevé sans que les livres soient déséquilibrés.
 
@@ -13,14 +14,14 @@ Vous ne pouvez ni créer, ni renommer, ni déplacer, ni supprimer `Suspense`, et
 | Cause | Comment la corriger |
 |---|---|
 | Une ligne d'un reçu, d'un paiement ou d'une facture n'a ni `Account` ni `Item` | Ouvrez le document et choisissez le compte |
-| Des transactions bancaires importées qui ne sont pas encore catégorisées | Catégorisez-les : voir [Importer des relevés bancaires](/banking/import-bank-statements/) |
+| Des transactions bancaires importées qui ne sont pas encore catégorisées | Catégorisez-les : voir [Importer des relevés bancaires](/banking/import-bank-statements/) |
 | Une ligne utilise un compte de contrôle mais le sous-compte manque, par exemple `Accounts receivable` sans client ou `Fixed assets, at cost` sans immobilisation | Choisissez le client, le fournisseur, l'immobilisation, l'employé ou tout autre sous-compte |
-| Une entrée de journal dont les débits et les crédits diffèrent | Corrigez l'entrée |
+| Une entrée du journal dont les débits et les crédits diffèrent | Corrigez l'entrée |
 | Un reçu ou un paiement où `Fixed total` est coché et dont la somme des lignes ne correspond pas au total | Corrigez les lignes ou le total |
 | Un reçu ou un paiement sans compte bancaire choisi | Choisissez le compte |
 | Un item hors-inventaire pour lequel aucun compte n'est défini | Définissez le compte sur l'item sous `Settings` → `Non-inventory Items` |
 | Un item de fiche de salaire pour lequel aucun compte n'est défini | Définissez le compte sous `Settings` → `Payslip Items` |
-| Une demande de remboursement où rien n'est choisi dans `Paid by` | Ouvrez la demande et choisissez qui a payé |
+| Une note de frais où rien n'est choisi dans `Paid by` | Ouvrez la note de frais et choisissez qui a payé |
 
 ## Le solder
 
@@ -30,16 +31,16 @@ Vous ne pouvez ni créer, ni renommer, ni déplacer, ni supprimer `Suspense`, et
 
 Lorsque la dernière est corrigée, la ligne disparaît.
 
-::: warning Ne soldez pas le compte d'attente par une entrée de journal
-Une entrée de journal qui déplace le solde ailleurs fait disparaître la ligne et laisse chaque transaction défectueuse en l'état. Le bilan et le compte de résultat sont alors tous deux faux, et les problèmes bien plus difficiles à retrouver. Corrigez les transactions elles-mêmes.
+::: warning Ne soldez pas le compte d'attente par une entrée du journal
+Une entrée du journal qui déplace le solde ailleurs fait disparaître la ligne et laisse chaque transaction défectueuse en l'état. Le bilan et le compte de résultat sont alors tous deux faux, et les problèmes bien plus difficiles à retrouver. Corrigez les transactions elles-mêmes.
 :::
 
 ::: tip Beaucoup à la fois
-Si des dizaines de transactions sont dans le compte d'attente pour la même raison, par exemple des centaines de lignes bancaires importées, ne les corrigez pas une par une. Utilisez les [règles bancaires](/banking/bank-rules/) pour les lignes importées, ou `Batch Update` pour tout le reste. Voir [Listes et outils de traitement par lots](/customize/lists-and-bulk-tools/).
+Si des dizaines de transactions sont dans le compte d'attente pour la même raison, par exemple des centaines de lignes bancaires importées, ne les corrigez pas une par une. Utilisez les [règles bancaires](/banking/bank-rules/) pour les lignes importées, ou `Batch Update` pour tout le reste. Voir [Listes et outils de traitement en lot](/customize/lists-and-bulk-tools/).
 :::
 
-## Faut-il parfois y imputer un montant volontairement ?
+## Faut-il parfois y imputer un montant volontairement ?
 
-Parfois, brièvement. Si de l'argent arrive et que vous ne savez pas encore à quoi il correspond, mieux vaut l'enregistrer sans compte que deviner : il restera dans `Suspense`, où vous ne pourrez pas l'oublier. Revenez le corriger dès que vous savez.
+Parfois, brièvement. Si de l'argent arrive et que vous ne savez pas encore à quoi il correspond, mieux vaut l'enregistrer sans compte que deviner : il restera dans `Suspense`, où vous ne pourrez pas l'oublier. Revenez le corriger dès que vous savez.
 
 N'en faites le lieu de séjour permanent de rien, et soldez-le avant de produire des rapports pour une déclaration fiscale ou pour votre comptable.

@@ -22,7 +22,7 @@ Andare in `Settings` → `Starting Balances`. La schermata elenca una sezione pe
 | `Sales Invoices` | Per una fattura pagata in parte prima dell'inizio: la fattura e il `Partial payment` |
 | `Purchase Invoices` | Lo stesso, per le fatture dei fornitori |
 | `Inventory Items` | Le quantità e il `Average cost` di ogni articolo |
-| `Fixed Assets` | `Acquisition cost` e `Accumulated depreciation` di ogni cespite |
+| `Fixed Assets` | `Acquisition cost` e `Accumulated depreciation` di ogni immobilizzazione |
 | `Intangible Assets` | Costo di acquisizione e ammortamento cumulato |
 | `Investments` | La quantità e il `Market price` |
 | `Employees` | Se il saldo è in `Debit` o in `Credit`, e l'importo |
@@ -47,7 +47,7 @@ Per verificare, guardare la scheda `Bank and Cash Accounts`. `Cleared balance` d
 
 ## Clienti e fornitori
 
-Per un cliente non esiste un unico «saldo di apertura». Manager deve sapere quali fatture non sono pagate, in modo che i pagamenti possano essere abbinati e che gli estratti conto e gli scadenzari siano corretti.
+Per un cliente non esiste un unico «saldo iniziale». Manager deve sapere quali fatture non sono pagate, in modo che i pagamenti possano essere abbinati e che gli estratti conto e gli scadenzari siano corretti.
 
 1. Per ogni fattura non pagata all'inizio, crearla nella scheda `Sales Invoices` con la data di emissione, la data di scadenza e il riferimento **originali**.
 2. Se una fattura era stata pagata in parte, andare in `Settings` → `Starting Balances` → `Sales Invoices`, fare clic su `New Starting Balance`, scegliere la fattura e inserire in `Partial payment` l'importo già incassato.
@@ -65,24 +65,24 @@ Una fattura con data anteriore alla data di inizio porta il proprio ricavo a que
 Per ogni articolo, in `Settings` → `Starting Balances` → `Inventory Items`:
 
 1. Scegliere l'articolo nel campo `Inventory Item`.
-2. Spuntare `Qty on hand` e inserire la quantità in ogni ubicazione.
+2. Spuntare `Qty on hand` e inserire la quantità in ogni posizione.
 3. Se era stata acquistata merce non ancora arrivata, spuntare `Qty to receive` e inserirla per fornitore. Se era stata venduta merce non ancora consegnata, spuntare `Qty to deliver` e inserirla per cliente.
 4. Inserire in `Average cost` il costo per unità. Manager mostra `Qty owned` e `Total cost`.
 
 Aggiungere poi un costo unitario per l'articolo, in modo che le prime vendite abbiano un costo: vedere [Valorizzazione dell'inventario](/inventory/costing/).
 
 ::: warning Anche le vecchie fatture movimentano il magazzino
-Una fattura non pagata inserita con la data originale conteggia comunque i suoi articoli di inventario. Una vecchia fattura di vendita scarica le sue unità dal magazzino e una vecchia fattura di acquisto vi carica le sue, in aggiunta al saldo iniziale. Quindi la quantità iniziale di un articolo è la quantità **prima** di quelle fatture:
+Una fattura non pagata inserita con la data originale conteggia comunque i suoi articoli di inventario. Una vecchia fattura di vendita scarica le sue unità dal magazzino e una vecchia fattura d'acquisto vi carica le sue, in aggiunta al saldo iniziale. Quindi la quantità iniziale di un articolo è la quantità **prima** di quelle fatture:
 
 - aggiungere a quanto contato le unità delle vecchie fatture di vendita non pagate, e
-- escludere le unità delle vecchie fatture di acquisto non pagate.
+- escludere le unità delle vecchie fatture d'acquisto non pagate.
 
 Se la merce era già stata consegnata o ricevuta, spuntare `Also acts as delivery note` o `Also acts as goods receipt` nella vecchia fattura. Verificare poi che `Qty on hand` nella scheda `Inventory Items` corrisponda a ciò che era realmente sullo scaffale alla data di inizio.
 :::
 
 ## Immobilizzazioni
 
-Creare prima ogni cespite nella scheda `Fixed Assets`. Poi, in `Starting Balances` → `Fixed Assets`, inserire il suo `Acquisition cost` originario e il valore di `Accumulated depreciation` fino alla data di inizio. La differenza è il suo valore contabile.
+Creare prima ogni immobilizzazione nella scheda `Fixed Assets`. Poi, in `Starting Balances` → `Fixed Assets`, inserire il suo `Acquisition cost` originario e il valore di `Accumulated depreciation` fino alla data di inizio. La differenza è il suo valore contabile.
 
 ## Tutto il resto dello stato patrimoniale
 

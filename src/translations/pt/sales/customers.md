@@ -31,7 +31,7 @@ Um valor em `Code` distingue dois clientes com o mesmo nome. Permite também cri
 
 Para qualquer outra informação que queira guardar sobre um cliente, como uma rota de entrega ou uma região de vendas, adicione um [campo personalizado](/customize/custom-fields/).
 
-Um cliente novo não deve nada. Se um cliente já lhe devia dinheiro quando começou a usar o Manager, introduza as faturas dele por pagar: veja [Saldos iniciais](/accountants/starting-balances/).
+Um cliente novo não deve nada. Se um cliente já lhe devia dinheiro quando começou a usar o Manager, introduza as faturas dele por pagar: consulte [Saldos iniciais](/accountants/starting-balances/).
 
 ## Remover um cliente
 
@@ -61,7 +61,7 @@ O total da coluna `Accounts receivable` é a linha `Accounts receivable` do seu 
 - pagou duas vezes ou pagou a mais, ou
 - foi emitida uma nota de crédito depois de o cliente ter pago.
 
-O crédito é consumido automaticamente pela próxima fatura do cliente. Para devolver o dinheiro em vez disso, veja [Notas de crédito e reembolsos](/sales/credit-notes/).
+O crédito é consumido automaticamente pela próxima fatura do cliente. Para devolver o dinheiro em vez disso, consulte [Notas de crédito e reembolsos](/sales/credit-notes/).
 
 ## Extratos
 
@@ -82,7 +82,7 @@ Um extrato mostra o que passou pelo saldo de `Accounts receivable` do cliente. U
 
 ## Quem lhe deve, e com quanto atraso
 
-`Reports` → `Aged Receivables` lista as faturas por pagar segundo o tempo de atraso. Consulte-o todas as semanas. Veja [Todos os relatórios](/reports/all-reports/).
+`Reports` → `Aged Receivables` lista as faturas por pagar segundo o tempo de atraso. Consulte-o todas as semanas. Consulte [Todos os relatórios](/reports/all-reports/).
 
 ## Portal do cliente
 
@@ -94,10 +94,10 @@ Vá a `Settings` → `Customer Portals`, clique em `New Customer Portal`, escolh
 
 ### Dar acesso ao cliente
 
-Não há nome de usuário nem palavra-passe. O portal é um endereço web que contém um identificador aleatório longo, e quem tiver o endereço pode abri-lo.
+Não há nome de utilizador nem palavra-passe. O portal é um endereço web que contém um identificador aleatório longo, e quem tiver o endereço pode abri-lo.
 
 1. Em `Settings` → `Customer Portals`, clique em `View` no portal.
-2. O campo `Customer Portal` mostra um link, `Go to Customer Portal`. Copie o endereço do link.
+2. O campo `Customer Portal` mostra uma ligação, `Go to Customer Portal`. Copie o endereço da ligação.
 3. Envie o endereço ao cliente.
 
 ### O que o cliente vê
@@ -110,14 +110,14 @@ O portal é só de leitura. O cliente não pode alterar nada e não vê recibos,
 
 ### O que convém saber
 
-- O navegador do cliente tem de conseguir chegar ao seu Manager. Na edição na nuvem é sempre o caso. Na edição de servidor, o seu servidor tem de estar acessível a partir da internet. Na edição para desktop, o link só abre no seu próprio computador.
+- O navegador do cliente tem de conseguir chegar ao seu Manager. Na edição na nuvem é sempre o caso. Na edição de servidor, o seu servidor tem de estar acessível a partir da internet. Na edição para desktop, a ligação só abre no seu próprio computador.
 - Para alterar o que o cliente vê, edite o portal e marque ou desmarque tipos de documento.
 - Para fechar o portal, edite-o e clique em `Delete`. O endereço deixa de funcionar de imediato.
 
-::: warning Trate o link como uma chave
+::: warning Trate a ligação como uma chave
 Qualquer pessoa que obtenha o endereço vê os mesmos documentos, com os seus preços. Não é possível adivinhá-lo, mas é possível reencaminhá-lo. Marque apenas os tipos de documento de que o cliente precisa e elimine o portal se o endereço for parar às mãos erradas.
 :::
 
 ## Um fornecedor que também é cliente
 
-Crie-o uma vez em cada separador. Na página `View` de um cliente, `Copy to` → `New Supplier` copia os dados. Os dois saldos são mantidos em separado. Para compensar um com o outro, veja [Pagar a fornecedores](/purchases/paying-suppliers/).
+Crie-o uma vez em cada separador. No ecrã `View` de um cliente, `Copy to` → `New Supplier` copia os dados. Os dois saldos são mantidos em separado. Para compensar um com o outro, consulte [Pagar a fornecedores](/purchases/paying-suppliers/).

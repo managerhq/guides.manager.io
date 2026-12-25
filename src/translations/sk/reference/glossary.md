@@ -1,6 +1,7 @@
 ---
 title: "Slovník pojmov"
 description: "Účtovnícke výrazy a vlastné pojmy Managera, každý vysvetlený jednou alebo dvoma vetami."
+sourceHash: "d3977723109e"
 ---
 Výrazy zapísané takto: `this style`, sú názvy, ktoré vidíte v Manageri na obrazovke.
 
@@ -16,7 +17,7 @@ Výrazy zapísané takto: `this style`, sú názvy, ktoré vidíte v Manageri na
 
 **Akruálna metóda.** Výnosy sa počítajú vtedy, keď sa zarobia, a náklady vtedy, keď vzniknú, bez ohľadu na to, kedy sa pohnú peniaze. Takto vedie účtovníctvo Manager. Pozrite si [Zisk nie sú peniaze](/concepts/profit-vs-cash/).
 
-**Oprávky (nahromadené odpisy).** Všetky odpisy, ktoré boli k majetku doteraz zaúčtované.
+**Oprávky.** Všetky odpisy, ktoré boli k majetku doteraz zaúčtované.
 
 **`Actual balance`.** Zostatok bankového účtu vo vašom účtovníctve: zúčtovaný zostatok plus čakajúce vklady mínus čakajúce výbery.
 
@@ -100,7 +101,7 @@ Výrazy zapísané takto: `this style`, sú názvy, ktoré vidíte v Manageri na
 
 **Priečinok.** Miesto na priloženie súborov, ktoré nepatria k jednej transakcii.
 
-**Pätička.** Text v dolnej časti vytlačeného dokladu.
+**Päta.** Text v dolnej časti vytlačeného dokladu.
 
 **Kurzový zisk alebo strata.** Zmena hodnoty zostatku v cudzej mene vyjadrenej v domácej mene, spôsobená zmenou výmenného kurzu.
 
@@ -110,7 +111,7 @@ Výrazy zapísané takto: `this style`, sú názvy, ktoré vidíte v Manageri na
 
 **Hlavná kniha.** Všetky debety a kredity usporiadané podľa účtov. V Manageri sa odvodzuje z vašich dokladov.
 
-**Príjem skladových položiek (príjemka).** Doklad o príchode tovaru od dodávateľa. Mení množstvá, nie účty.
+**Príjemka.** Doklad o príchode tovaru od dodávateľa. Mení množstvá, nie účty.
 
 **Hrubý zisk.** Predaj mínus náklady na predaný tovar.
 
@@ -182,7 +183,7 @@ Všetko je vysvetlené v návode [Množstvá, ktoré Manager sleduje](/inventory
 
 **Príjem.** Záznam o peniazoch, ktoré prichádzajú na bankový alebo hotovostný účet.
 
-**Zmierenie (odsúhlasenie).** Kontrola, či sa vaše záznamy o bankovom účte zhodujú s výpisom z banky. Pozrite si [Bankové zmierenie](/banking/reconciliation/).
+**Odsúhlasenie.** Kontrola, či sa vaše záznamy o bankovom účte zhodujú s výpisom z banky. Pozrite si [Odsúhlasenie bankového účtu](/banking/reconciliation/).
 
 **`Retained earnings`.** Všetok zisk, ktorý firma dosiahla a ponechala si. V Manageri vždy zahŕňa aj zisk bežného obdobia. Pozrite si [Koniec roka](/accountants/year-end/).
 

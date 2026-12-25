@@ -1,6 +1,7 @@
 ---
 title: "Retenue à la source"
 description: "Quand les clients doivent retenir une partie de ce qu'ils vous doivent et la verser à l'État, ou quand vous devez faire de même avec vos fournisseurs."
+sourceHash: "342a3184fd9f"
 ---
 Dans certains pays, celui qui paie une facture doit en retenir un pourcentage et le verser à l'administration fiscale pour le compte du fournisseur. Le fournisseur encaisse moins et reçoit une attestation qui lui permet de faire valoir cette taxe comme crédit.
 
@@ -19,7 +20,7 @@ Manager gère les deux sens.
 
 Allez dans `Settings` → `Withholding tax` et cochez l'un des deux réglages, ou les deux. Chacun ajoute son compte de bilan et une case à cocher `Withholding tax` sur les factures.
 
-La retenue à la source s'enregistre uniquement sur les factures. Une recette ou un paiement n'a pas cette case à cocher : une vente qui donne lieu à une retenue doit donc être saisie comme facture de vente, même si elle est payée sur-le-champ.
+La retenue à la source s'enregistre uniquement sur les factures. Un reçu ou un paiement n'a pas cette case à cocher : une vente qui donne lieu à une retenue doit donc être saisie comme facture de vente, même si elle est payée sur-le-champ.
 
 ## Quand les clients retiennent sur ce qu'ils vous doivent
 
@@ -32,7 +33,7 @@ Le pourcentage saisi dans `Rate` s'applique au total de la facture, y compris la
 Le total de la facture ne change pas. La partie retenue est retirée de ce que le client vous doit et portée à un solde distinct, lui aussi tenu par client : `Withholding tax receivable`.
 
 ::: example
-Facture de 1,000. Le client doit retenir 10%.
+Facture de 1,000. Le client doit retenir 10 %.
 
 | Compte | Débit | Crédit |
 |---|--:|--:|
@@ -85,7 +86,7 @@ Votre comptable vous dira quel cas s'applique.
 Saisissez la facture d'achat à son coût total, avec ses comptes et ses codes de taxation habituels. Cochez ensuite `Withholding tax` et saisissez le taux ou le montant. La retenue n'est pas une dépense pour vous : la dépense reste au montant total, et seul ce que vous devez au fournisseur diminue.
 
 ::: example
-Facture d'un fournisseur de 2,000. Vous devez retenir 5%.
+Facture d'un fournisseur de 2,000. Vous devez retenir 5 %.
 
 | Compte | Débit | Crédit |
 |---|--:|--:|

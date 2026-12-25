@@ -1,8 +1,9 @@
 ---
 title: "Vaše prvé transakcie"
-description: "Polhodinový sprievodca. Pridáte bankový účet, zaznamenáte platbu a príjem, vystavíte faktúru zákazníkovi, prijmete úhradu a výsledok si prečítate na karte Súhrn."
+description: "Polhodinový návod. Pridáte bankový účet, zaznamenáte platbu a príjem, vystavíte faktúru zákazníkovi, prijmete úhradu a výsledok si prečítate na karte Súhrn."
+sourceHash: "a1d2e2c4a81c"
 ---
-Tento sprievodca prevedie novú, prázdnu firmu tým, čo väčšina firiem robí každý týždeň. Ak chcete, použite skúšobnú firmu: na obrazovke `Businesses` vytvorte firmu s názvom „Cvičenie“ a potom ju odstráňte. Pozrite si [Cvičte v skúšobnej firme](/start/practice-business/).
+Tento návod prevedie novú, prázdnu firmu tým, čo väčšina firiem robí každý týždeň. Ak chcete, použite skúšobnú firmu: na obrazovke `Businesses` vytvorte firmu s názvom „Cvičenie“ a potom ju odstráňte. Pozrite si [Cvičte v skúšobnej firme](/start/practice-business/).
 
 ## 1. Zapnite karty
 
@@ -14,7 +15,7 @@ Kliknite na `Customize` a zaškrtnite `Bank and Cash Accounts`, `Receipts`, `Pay
 2. Do poľa `Name` napíšte, ako účet nazývate, napríklad „Firemný bežný účet“.
 3. Kliknite na `Create`.
 
-Účet začína na nule. Ak už na vašom skutočnom účte peniaze sú, Manageru to oznámite v časti `Settings` → `Starting Balances`. Pozrite si [Počiatočné zostatky](/accountants/starting-balances/). V tomto sprievodcovi nechajte nulu.
+Účet začína na nule. Ak už na vašom skutočnom účte peniaze sú, Manageru to oznámite v časti `Settings` → `Starting Balances`. Pozrite si [Počiatočné zostatky](/accountants/starting-balances/). V tomto návode nechajte nulu.
 
 Teraz sa pozrite na kartu `Summary`. V skupine `Assets` pribudol nový riadok: `Cash & cash equivalents`. Tento účet pridal Manager za vás.
 

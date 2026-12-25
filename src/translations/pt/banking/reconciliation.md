@@ -37,7 +37,7 @@ O Manager compara o saldo do extrato com o total de todas as transações da con
 
 Não é preciso assinalar as linhas uma a uma. Se os totais coincidirem na data do extrato, a conta está reconciliada.
 
-Clique em `View` numa reconciliação para ver o cálculo, que pode imprimir para os seus arquivos:
+Clique em `View` numa reconciliação para ver o cálculo, que pode imprimir para os seus ficheiros:
 
 | Linha | Significado |
 |---|---|
@@ -49,7 +49,7 @@ Clique em `View` numa reconciliação para ver o cálculo, que pode imprimir par
 
 ## Encontrar uma discrepância
 
-Clique no valor da coluna `Discrepancy`. O Manager guia-o na verificação:
+Clique no valor da coluna `Discrepancy`. O Manager conduz a verificação passo a passo:
 
 1. Mostra o saldo final que introduziu e o da reconciliação anterior, se existir. Confirme que os digitou corretamente.
 2. Lista as transações que ainda estão pendentes. Verifique se alguma delas já tinha, de facto, chegado ao banco na data do extrato. Em caso afirmativo, clique em `Edit` e introduza a data de compensação.

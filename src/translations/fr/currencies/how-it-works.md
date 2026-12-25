@@ -1,6 +1,7 @@
 ---
 title: "Comment fonctionne le multidevise"
 description: "Les principes des devises étrangères dans Manager, avec une facture en euros sur laquelle vous pouvez faire des essais."
+sourceHash: "efb9b375152b"
 ---
 Si vous ne travaillez jamais que dans une seule devise, passez cette section. Si vous avez un compte bancaire dans une autre devise, ou des clients ou des fournisseurs qui facturent et paient dans une autre devise, poursuivez votre lecture.
 
@@ -70,7 +71,7 @@ Sur la plupart des documents, vous ne choisissez pas de devise. Elle découle de
 | Offre d'achat, bon de commande, facture d'achat ; note de débit | Du fournisseur |
 | Reçu, paiement | Du compte bancaire ou de trésorerie |
 | Fiche de salaire | De l'employé |
-| Entrée du journal, demande de remboursement | Que vous choisissez sur le formulaire |
+| Entrée du journal, note de frais | Que vous choisissez sur le formulaire |
 
 Ainsi, pour facturer quelqu'un en euros, faites-en un client en euros.
 

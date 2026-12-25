@@ -72,7 +72,7 @@ I moduli hanno i campi disposti dall'alto verso il basso e i pulsanti in fondo.
 Cose da sapere sui moduli:
 
 - **Le caselle di controllo fanno comparire altri campi.** Molte funzioni facoltative sono una casella di controllo. Selezionandola compaiono i campi di quella funzione. Se non si trova un campo descritto in una guida, cercare una casella di controllo con quel nome.
-- **I campi compaiono solo quando possono essere usati.** `Tax Code` compare solo dopo aver creato un codice tassazione. `Currency` compare solo dopo aver aggiunto una valuta estera. `Division` compare solo dopo aver creato una divisione.
+- **I campi compaiono solo quando possono essere usati.** `Tax Code` compare solo dopo aver creato un codice di tassazione. `Currency` compare solo dopo aver aggiunto una valuta estera. `Division` compare solo dopo aver creato una divisione.
 - **Righe.** Documenti come le fatture hanno delle righe. Per aggiungerne un'altra, fare clic su `Add line`.
 - **Non si può eliminare ciò che è in uso.** Se si prova a eliminare un cliente che ha delle fatture, Manager rifiuta ed elenca le fatture.
 
@@ -95,7 +95,7 @@ A qualsiasi registrazione si possono allegare file, per esempio la scansione del
 
 ## I numeri blu sono collegamenti
 
-In Manager si può fare clic su quasi tutti i totali. Nella scheda `Summary`, un clic su un saldo mostra le operazioni che lo compongono. Nella scheda `Customers`, un clic sulla cifra `Accounts receivable` di un cliente ne mostra le fatture e i pagamenti. Questo modo di scendere nel dettaglio è il più rapido per rispondere alla domanda «da dove viene questo numero?».
+In Manager si può fare clic su quasi tutti i totali. Nella scheda `Summary`, un clic su un saldo mostra le transazioni che lo compongono. Nella scheda `Customers`, un clic sulla cifra `Accounts receivable` di un cliente ne mostra le fatture e i pagamenti. Questo modo di scendere nel dettaglio è il più rapido per rispondere alla domanda «da dove viene questo numero?».
 
 ## Impostazioni
 

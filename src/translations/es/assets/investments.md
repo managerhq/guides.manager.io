@@ -1,6 +1,7 @@
 ---
 title: "Inversiones"
 description: "Registre las acciones y otros valores que posee la empresa y muéstrelos a su valor de mercado."
+sourceHash: "7a347889c95d"
 ---
 La pestaña `Investments` es para los valores que posee la empresa: acciones, participaciones en fondos, bonos. Manager lleva el control de la cantidad de cada uno y los muestra en el estado de situación financiera a su valor de mercado.
 

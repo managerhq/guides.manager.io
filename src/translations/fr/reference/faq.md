@@ -2,6 +2,7 @@
 title: "Questions et problèmes fréquents"
 navTitle: "Questions fréquentes"
 description: "Des réponses courtes aux questions les plus souvent posées, chacune avec un lien vers le guide complet."
+sourceHash: "2faf14128f93"
 ---
 ## Premiers pas
 
@@ -63,7 +64,7 @@ description: "Des réponses courtes aux questions les plus souvent posées, chac
 
 **Puis-je mettre le nom du client dans un modèle de courriel ?** Non. Le seul champ de substitution est `{{reference}}`, le numéro du document. Voir [Courriel](/customize/email/).
 
-**Comment radier une créance irrécouvrable ?** Voir [Entrées de journal](/accountants/journal-entries/).
+**Comment radier une créance irrécouvrable ?** Voir [Entrées du journal](/accountants/journal-entries/).
 
 **Comment enregistrer une remise ?** Sur la facture, activez la colonne de remise. Après la facturation, émettez une note de crédit.
 

@@ -1,6 +1,7 @@
 ---
 title: "Listes et outils de traitement en lot"
 description: "Choisissez les colonnes, définissez des valeurs par défaut pour les nouveaux enregistrements, exportez vers un tableur et créez, modifiez ou supprimez de nombreux enregistrements à la fois."
+sourceHash: "38eaa623057d"
 ---
 Quatre petits boutons, en bas à droite de chaque liste, rendent de grands services : `Edit columns`, `Form Defaults`, `Batch Operations` et `Copy to clipboard`.
 
@@ -96,7 +97,7 @@ La liste déroulante `Batch Operations` propose :
 |---|---|
 | `Batch Create` | Crée de nombreux enregistrements à partir de lignes d'un tableur |
 | `Batch Update` | Modifie de nombreux enregistrements existants à partir de lignes d'un tableur |
-| `Batch Recode` | Donne la même valeur à un champ sur de nombreux enregistrements. Pour déplacer des lignes de recettes et de paiements vers un autre compte, voir `Find & recode` dans [Recettes et paiements](/banking/receipts-and-payments/) |
+| `Batch Recode` | Donne la même valeur à un champ sur de nombreux enregistrements. Pour déplacer des lignes de reçus et de paiements vers un autre compte, voir `Find & recode` dans [Reçus et paiements](/banking/receipts-and-payments/) |
 | `Batch Delete` | Supprime les enregistrements que vous cochez |
 | `Batch View` | Affiche de nombreux documents sur une seule page, pour l'impression |
 
@@ -160,7 +161,7 @@ Un client a cessé de payer. Dans `Sales Invoices`, cherchez son nom, choisissez
 Dans l'écran de consultation d'un document :
 
 - `Clone` commence un nouveau document du même type avec le même contenu.
-- `Copy to` commence, à partir de ce document, un document d'un autre type : du devis à la commande, de la commande à la facture, de la facture à la note de crédit, de la facture à la recette, de n'importe quel document à une transaction récurrente.
+- `Copy to` commence, à partir de ce document, un document d'un autre type : du devis à la commande, de la commande à la facture, de la facture à la note de crédit, de la facture au reçu, de n'importe quel document à une transaction récurrente.
 
 Ni l'un ni l'autre n'enregistre quoi que ce soit tant que vous n'avez pas cliqué sur `Create` ; vous pouvez donc d'abord modifier le nouveau document.
 

@@ -1,6 +1,7 @@
 ---
 title: "Notas de entrega"
 description: "Registre la salida de mercancía de sus instalaciones por separado de su facturación."
+sourceHash: "59d324a9d52e"
 ---
 Una nota de entrega enumera la mercancía entregada a un cliente. Tiene cantidades y no tiene precios. Acompaña a la mercancía, y el cliente la firma.
 

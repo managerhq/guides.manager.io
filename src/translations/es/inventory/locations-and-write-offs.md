@@ -1,6 +1,7 @@
 ---
 title: "Ubicaciones, transferencias y bajas"
 description: "Controle existencias en más de un lugar, muévalas de uno a otro y registre las existencias perdidas, dañadas o consumidas."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Ubicaciones de inventario
 

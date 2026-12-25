@@ -1,6 +1,7 @@
 ---
 title: "L'onglet Sommaire"
 description: "Comment lire le premier écran de chaque entreprise, régler la période qu'il couvre et s'en servir pour repérer les problèmes."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` est le premier onglet de chaque entreprise. Il présente côte à côte vos deux principaux états financiers, toujours à jour :
 

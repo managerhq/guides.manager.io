@@ -2,6 +2,7 @@
 title: "Installer Manager et créer une entreprise"
 navTitle: "Installer et créer une entreprise"
 description: "Téléchargez l'édition de bureau, installez-la, créez votre première entreprise et saisissez ses coordonnées."
+sourceHash: "33e4dbfb909d"
 ---
 Ce guide utilise l'édition de bureau, qui est gratuite. Si vous utilisez l'édition cloud ou l'édition serveur, passez directement à [Créer une entreprise](#create-a-business) : à partir de là, tout est identique.
 
@@ -53,7 +54,7 @@ Toujours dans `Settings` :
 - `Currencies` → `Base Currency` : saisissez le code (par exemple USD), le nom et le symbole. La devise de base est la devise dans laquelle vos rapports sont établis. Définissez-la avant de saisir des transactions.
 - `Date & Number Format` : choisissez comment les dates, les heures et les nombres sont affichés, et quel jour commence la semaine dans le calendrier où vous choisissez les dates. Ces formats sont propres à cette entreprise. Une autre entreprise peut en utiliser d'autres.
 
-Si vous travaillez avec plusieurs devises, lisez plus tard [Devises multiples](/currencies/how-it-works/). Vous n'en avez pas encore besoin.
+Si vous travaillez avec plusieurs devises, lisez plus tard [Comment fonctionne le multidevise](/currencies/how-it-works/). Vous n'en avez pas encore besoin.
 
 ## Vos données sont enregistrées au fur et à mesure
 

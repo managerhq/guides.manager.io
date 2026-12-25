@@ -8,7 +8,7 @@ Se guarda mercadorias em mais de um local, como um armazém e uma loja, dois arm
 
 ### Configurar as localizações
 
-Vá a `Settings` → `Inventory Locations`. Existe sempre uma localização integrada, a predefinida, cujo nome pode alterar. Clique em `New Inventory Location` para adicionar outras. Cada uma tem `Name` e, opcionalmente, `Code`.
+Vá a `Settings` → `Inventory Locations`. Existe sempre uma localização incorporada, a predefinida, cujo nome pode alterar. Clique em `New Inventory Location` para adicionar outras. Cada uma tem `Name` e, opcionalmente, `Code`.
 
 Quando adiciona as suas primeiras localizações, tudo o que já possui está na localização predefinida. Conte o que está em cada local e depois mova-o com [transferências de inventário](#inventory-transfers).
 
@@ -22,8 +22,8 @@ Quando tem mais de uma localização, os documentos que movimentam fisicamente a
 |---|---|
 | Recibo de mercadorias | `To` |
 | Nota de entrega | `From` |
-| Factura de venda com `Also acts as delivery note` | `Inventory Location` |
-| Factura de compra com `Also acts as goods receipt` | `Inventory Location` |
+| Fatura de venda com `Also acts as delivery note` | `Inventory Location` |
+| Fatura de compra com `Also acts as goods receipt` | `Inventory Location` |
 | Recibo, pagamento ou reembolso de despesa com um item de inventário | `Inventory Location` |
 | Eliminação de inventário, ordem de produção | `Inventory Location` |
 
@@ -52,7 +52,7 @@ Ative `Inventory Transfers` em `Customize`. Clique em `New Inventory Transfer`.
 
 O valor de `Qty on hand` diminui numa localização e aumenta na outra. O total não se altera.
 
-Uma transferência move o que lá estiver fisicamente, quer ainda lhe pertença, quer já o tenha facturado a um cliente.
+Uma transferência move o que lá estiver fisicamente, quer ainda lhe pertença, quer já o tenha faturado a um cliente.
 
 ## Eliminações de inventário
 
@@ -97,7 +97,7 @@ Eliminação de 3 unidades com um custo unitário de 6.00:
 
 ## Inventário que encontra: dar entrada
 
-Por vezes tem mais do que os seus registos indicam: uma contagem encontra unidades a mais, um fornecedor entregou mais do que facturou, ou mercadorias que tinha eliminado voltam a aparecer. Não existe um separador para dar entrada destas quantidades. Use um movimento de diário.
+Por vezes tem mais do que os seus registos indicam: uma contagem encontra unidades a mais, um fornecedor entregou mais do que faturou, ou mercadorias que tinha eliminado voltam a aparecer. Não existe um separador para dar entrada destas quantidades. Use um movimento do diário.
 
 1. `Journal Entries` → `New Journal Entry`.
 2. Marque `Column` → `Item` e `Column` → `Qty`.
@@ -119,7 +119,7 @@ Dar entrada de 2 candeeiros a um custo médio de 196.06:
 | Inventário Atual (Candeeiro de mesa, Qt. 2) | 392.12 | |
 | Eliminações de Inventario | | 392.12 |
 
-Um único movimento de diário pode dar entrada de vários itens: adicione uma linha a débito para cada um e uma linha a crédito pelo total.
+Um único movimento do diário pode dar entrada de vários itens: adicione uma linha a débito para cada um e uma linha a crédito pelo total.
 
 ## Contagens de inventário
 
@@ -131,4 +131,4 @@ Conte o seu inventário regularmente: pelo menos no final do ano.
 4. Para cada item em que a contagem seja **superior**, descubra primeiro o motivo. Normalmente, uma compra ou um recibo de mercadorias não foi introduzido, ou uma venda foi introduzida duas vezes. Corrija isso. Se não encontrar nenhuma causa, dê entrada do excedente. Consulte [Inventário que encontra: dar entrada](#stock-you-find-writing-on).
 5. Execute `Inventory Cost Correction`.
 
-Para introduzir muitas linhas de eliminação de uma só vez, use `Batch Create`. Consulte [Listas e ferramentas em massa](/customize/lists-and-bulk-tools/).
+Para introduzir muitas linhas de eliminação de uma só vez, use `Batch Create`. Consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/).

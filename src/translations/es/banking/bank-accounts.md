@@ -1,6 +1,7 @@
 ---
 title: "Cuentas bancarias y de efectivo"
 description: "Añada sus cuentas bancarias, cajas y tarjetas de crédito, y entienda los saldos que Manager muestra para cada una."
+sourceHash: "cf1b30d7cb99"
 ---
 En Manager, una cuenta bancaria o de efectivo es cualquier lugar donde la empresa guarda dinero: una cuenta corriente, una cuenta de ahorro, una caja registradora, la caja chica, un servicio de pago como PayPal o una tarjeta de crédito. Manager las trata todas de la misma manera.
 

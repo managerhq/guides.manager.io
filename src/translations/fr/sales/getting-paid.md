@@ -1,6 +1,7 @@
 ---
 title: "Se faire payer"
 description: "Enregistrez le paiement d'un client sur une facture. Paiements partiels, un seul paiement pour plusieurs factures, acomptes, et comment Manager affecte lui-même les paiements."
+sourceHash: "1d26f8855b38"
 ---
 Lorsqu'un client paie une facture, vous enregistrez un reçu. Le reçu s'impute à `Accounts receivable`, et non à un compte de ventes : la vente a déjà été comptée lorsque vous avez émis la facture. L'enregistrer de nouveau en ventes reviendrait à la compter deux fois.
 
@@ -15,9 +16,9 @@ Lorsqu'un client paie une facture, vous enregistrez un reçu. Le reçu s'impute 
 
 Sur un nouveau reçu :
 
-1. `Paid by` : `Customer`, puis choisissez le client.
-2. Sur la ligne, `Account` : `Accounts receivable`.
-3. Deux champs supplémentaires apparaissent. `Customer` : choisissez le client. `Invoice` : choisissez la facture, ou laissez `Automatic` affiché.
+1. `Paid by` : `Customer`, puis choisissez le client.
+2. Sur la ligne, `Account` : `Accounts receivable`.
+3. Deux champs supplémentaires apparaissent. `Customer` : choisissez le client. `Invoice` : choisissez la facture, ou laissez `Automatic` affiché.
 4. Saisissez le montant.
 
 ## Effet sur vos comptes
@@ -70,14 +71,14 @@ Un client paie avant que vous n'ayez facturé.
 2. La valeur `Status` du client devient `Overpaid` et son solde est négatif : vous lui devez des marchandises ou la restitution de son argent.
 3. Lorsque vous émettez la facture, l'acompte lui est affecté automatiquement.
 
-D'ici là, cet argent n'est pas un produit. Il se trouve sur votre compte bancaire, mais vous en êtes redevable au client.
+D'ici là, cet argent n'est pas un revenu. Il se trouve sur votre compte bancaire, mais vous en êtes redevable au client.
 
 Points d'attention :
 
 - **Ne choisissez rien dans `Item`** sur la ligne de l'acompte, même si l'acompte porte sur des marchandises. Un item enregistrerait une vente. La vente est enregistrée plus tard, par la facture.
 - **Taxe.** Un acompte ne comporte généralement pas de valeur dans `Tax Code`, car rien n'a encore été fourni. Certaines administrations fiscales taxent toutefois les acomptes dès leur encaissement. Vérifiez la règle applicable chez vous.
 - **Quelqu'un d'autre paie l'acompte.** Réglez `Paid by` sur `Other` et saisissez le nom du payeur. Sur la ligne `Accounts receivable`, vous pouvez alors choisir n'importe quel client.
-- **L'acompte n'est utilisé que par une facture.** Si vous enregistrez plus tard la vente comme un simple reçu sur un compte de produits, l'acompte reste intact sur le compte du client. Émettez une facture pour la vente et enregistrez sur celle-ci un reçu pour la partie que l'acompte n'a pas couverte.
+- **L'acompte n'est utilisé que par une facture.** Si vous enregistrez plus tard la vente comme un simple reçu sur un compte de revenus, l'acompte reste intact sur le compte du client. Émettez une facture pour la vente et enregistrez sur celle-ci un reçu pour la partie que l'acompte n'a pas couverte.
 - **Le client a des factures impayées plus anciennes.** Un acompte enregistré de cette manière leur est affecté en premier, en commençant par l'échéance la plus ancienne, ce qui n'est peut-être pas ce dont vous étiez convenus. Pour l'éviter, tenez l'acompte hors de `Accounts receivable`, comme décrit ci-après.
 
 ### Tenir un acompte à part
@@ -147,7 +148,7 @@ Une facture affichant `Overpaid` ne signifie pas que le total du client est faux
 | Le client a retenu une taxe sur le paiement | [Retenue à la source](/tax/withholding-tax/) |
 | Vous devez de l'argent à la même partie en tant que fournisseur et vous convenez d'une compensation | Une entrée du journal : débit de `Accounts payable` → fournisseur, crédit de `Accounts receivable` → client |
 | La créance ne sera jamais payée | Passez-la en perte : voir [Entrées du journal](/accountants/journal-entries/) |
-| La banque a prélevé des frais sur le paiement | Deux lignes sur le reçu : `Accounts receivable` pour le montant total de la facture, et une ligne négative sur un compte de charges de frais bancaires pour les frais |
+| La banque a prélevé des frais sur le paiement | Deux lignes sur le reçu : `Accounts receivable` pour le montant total de la facture, et une ligne négative sur un compte de dépenses de frais bancaires pour les frais |
 
 ## Paiements qui arrivent dans un import bancaire
 
@@ -155,6 +156,6 @@ Lorsque vous importez un relevé bancaire, le paiement d'un client arrive comme 
 
 ## Vérifier qui a payé
 
-- Onglet `Sales Invoices` : triez par `Status` ou par `Days overdue`.
-- Onglet `Customers` : la colonne `Accounts receivable`.
+- Onglet `Sales Invoices` : triez par `Status` ou par `Days overdue`.
+- Onglet `Customers` : la colonne `Accounts receivable`.
 - `Reports` → `Aged Receivables`.

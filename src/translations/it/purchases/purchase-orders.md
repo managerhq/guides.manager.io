@@ -54,7 +54,7 @@ Attivare `Purchase Orders`. Fare clic su `New Purchase Order`, inserire il forni
 
 Un ordine d'acquisto di articoli d'inventario aumenta il valore `Qty on order` di quegli articoli: così si sa che la merce è in arrivo prima di riordinarla per errore.
 
-Le righe di un ordine d'acquisto possono riportare un valore nel campo `Project`. La scheda [Progetti](/accountants/divisions-and-projects/) mostra gli ordini d'acquisto non fatturati come costi impegnati.
+Le righe di un ordine d'acquisto possono riportare un valore nel campo `Project`. La scheda [Divisioni e progetti](/accountants/divisions-and-projects/) mostra gli ordini d'acquisto non fatturati come costi impegnati.
 
 Selezionare `Cancelled` su un ordine che non verrà evaso.
 
@@ -69,7 +69,7 @@ Una ricevuta di beni registra che la merce è fisicamente arrivata. Contiene qua
 | Non si tiene merce a magazzino | No |
 | Merce e fattura arrivano insieme, o quasi | No. Selezionare `Also acts as goods receipt` sulle fatture d'acquisto |
 | La merce arriva prima o dopo la fattura, e occorre sapere che cosa non è arrivato | Sì |
-| Ci sono più ubicazioni e occorre registrare dove è andata la merce | Sì |
+| Ci sono più posizioni e occorre registrare dove è andata la merce | Sì |
 
 ::: warning Se si acquistano articoli d'inventario, scegliere una delle due soluzioni
 Una fattura d'acquisto di articoli d'inventario rende la merce di proprietà dell'azienda in Manager, ma non la mette sullo scaffale. La merce resta in attesa in `Qty to receive` finché non viene inserita una ricevuta di beni, oppure finché sulla fattura non è selezionata l'opzione `Also acts as goods receipt`.
@@ -86,7 +86,7 @@ Attivare `Goods Receipts`. Copiare dall'ordine d'acquisto o dalla fattura, oppur
 | `Date` | Quando è arrivata la merce |
 | `Reference` | Il proprio numero, oppure il numero del documento di trasporto del fornitore |
 | `From` | Il fornitore |
-| `To` | L'ubicazione di magazzino in cui è stata messa la merce |
+| `To` | La posizione dell'inventario in cui è stata messa la merce |
 | Collegamenti a ordine e fattura | L'ordine d'acquisto e la fattura d'acquisto |
 | Righe | `Item`, `Qty` |
 

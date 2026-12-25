@@ -1,6 +1,7 @@
 ---
 title: "Zrážková daň"
 description: "Keď si zákazníci musia ponechať časť toho, čo vám dlhujú, a odviesť ju štátu, alebo to isté musíte robiť vy voči dodávateľom."
+sourceHash: "342a3184fd9f"
 ---
 V niektorých krajinách musí platiteľ faktúry zraziť určité percento a odviesť ho daňovému úradu v mene dodávateľa. Dodávateľ dostane menej peňazí a k tomu potvrdenie, na základe ktorého si daň uplatní ako zápočet.
 
@@ -17,7 +18,7 @@ Manager rieši oba smery.
 
 ## Zapnutie
 
-Prejdite na `Settings` → `Withholding tax` a začiarknite jednu alebo obe možnosti. Každá pridá svoj súvahový účet a zaškrtávacie políčko `Withholding tax` na faktúrach.
+Prejdite na `Settings` → `Withholding tax` a zaškrtnite jednu alebo obe možnosti. Každá pridá svoj súvahový účet a zaškrtávacie políčko `Withholding tax` na faktúrach.
 
 Zrážková daň sa zaznamenáva len na faktúrach. Príjem ani platba také políčko nemajú, preto predaj so zrážkou treba zadať ako predajnú faktúru, aj keď je zaplatený na mieste.
 
@@ -25,14 +26,14 @@ Zrážková daň sa zaznamenáva len na faktúrach. Príjem ani platba také pol
 
 ### Na faktúre
 
-Na predajnej faktúre začiarknite `Withholding tax` a zadajte percento do poľa `Rate` alebo sumu do poľa `Amount`.
+Na predajnej faktúre zaškrtnite `Withholding tax` a zadajte percento do poľa `Rate` alebo sumu do poľa `Amount`.
 
 Hodnota v poli `Rate` sa uplatní na celkovú sumu faktúry vrátane prípadnej dane z obratu, DPH alebo GST. Ak je vaše pravidlo iné, napríklad percento zo sumy bez dane alebo rôzne sadzby pre rôzne riadky, vypočítajte sumu sami a zadajte ju do poľa `Amount`.
 
 Celková suma faktúry sa nemení. Zrazená časť sa odpočíta z toho, čo vám zákazník dlhuje, a presunie sa na samostatný zostatok, vedený tiež za každého zákazníka: `Withholding tax receivable`.
 
 ::: example
-Faktúra na 1,000. Zákazník musí zraziť 10%.
+Faktúra na 1,000. Zákazník musí zraziť 10 %.
 
 | Účet | Debet | Kredit |
 |---|--:|--:|
@@ -45,7 +46,7 @@ Zákazník vám zaplatí 900 a faktúra je uhradená v plnej výške.
 
 Karta `Customers` má stĺpec `Withholding tax receivable`, ktorý ukazuje, koľko každý zákazník zrazil a ešte nedoložil potvrdením.
 
-[Prijatý dobropis](/sales/credit-notes/) má rovnaké zaškrtávacie políčko `Withholding tax`. Použite ho, keď dobropisujete faktúru, z ktorej bola zrazená daň, aby sa znížila aj zrazená suma.
+[Dobropis](/sales/credit-notes/) má rovnaké zaškrtávacie políčko `Withholding tax`. Použite ho, keď dobropisujete faktúru, z ktorej bola zrazená daň, aby sa znížila aj zrazená suma.
 
 ### Keď príde potvrdenie
 
@@ -82,10 +83,10 @@ Váš účtovník vám povie, ktorý prípad sa vás týka.
 
 ### Na nákupnej faktúre
 
-Nákupnú faktúru zadajte v plnej výške, s obvyklými účtami a daňovými kódmi. Potom začiarknite `Withholding tax` a zadajte sadzbu alebo sumu. Zrážka nie je váš náklad: náklad zostáva v plnej výške a znižuje sa len to, čo dlhujete dodávateľovi.
+Nákupnú faktúru zadajte v plnej výške, s obvyklými účtami a daňovými kódmi. Potom zaškrtnite `Withholding tax` a zadajte sadzbu alebo sumu. Zrážka nie je váš náklad: náklad zostáva v plnej výške a znižuje sa len to, čo dlhujete dodávateľovi.
 
 ::: example
-Faktúra od dodávateľa na 2,000. Musíte zraziť 5%.
+Faktúra od dodávateľa na 2,000. Musíte zraziť 5 %.
 
 | Účet | Debet | Kredit |
 |---|--:|--:|

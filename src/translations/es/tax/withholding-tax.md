@@ -1,6 +1,7 @@
 ---
 title: "Retención de impuestos"
 description: "Cuando los clientes deben retener una parte de lo que le deben y pagarla al gobierno, o usted debe hacer lo mismo con los proveedores."
+sourceHash: "342a3184fd9f"
 ---
 En algunos países, quien paga una factura debe retener un porcentaje y pagarlo a la autoridad fiscal por cuenta del proveedor. El proveedor recibe menos dinero y obtiene un certificado para reclamar el impuesto como un crédito a su favor.
 

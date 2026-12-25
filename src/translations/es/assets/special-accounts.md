@@ -1,6 +1,7 @@
 ---
 title: "Cuentas especiales"
 description: "Un lugar flexible para préstamos, depósitos, retenciones de garantía y cualquier otra cosa para la que necesite muchos saldos separados."
+sourceHash: "d98f10bb54f2"
 ---
 A veces usted necesita muchas cuentas del mismo tipo, cada una con su propio saldo, que no son clientes, proveedores, empleados ni cuentas bancarias. Crear una cuenta separada en el catálogo de cuentas para cada una recargaría su estado de situación financiera. Las cuentas especiales resuelven este problema.
 

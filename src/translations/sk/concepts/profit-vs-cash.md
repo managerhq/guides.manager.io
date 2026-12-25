@@ -1,6 +1,7 @@
 ---
 title: "Zisk nie sú peniaze"
 description: "Prečo sa ziskovej firme môžu minúť peniaze, čo znamená akruálna a hotovostná metóda a ako vám Manager umožňuje vidieť obe."
+sourceHash: "eaab2c916b02"
 ---
 Noví podnikatelia často posudzujú, ako sa firme darí, podľa zostatku v banke. Na to je to nesprávne číslo. Firma môže byť zisková a mať málo peňazí, alebo byť v strate a mať zdravý zostatok v banke.
 

@@ -1,6 +1,7 @@
 ---
 title: "Nákupné faktúry"
 description: "Zadávajte faktúry, ktoré vám posielajú dodávatelia, aby sa náklad započítal k správnemu dátumu a aby ste vedeli, koľko dlhujete."
+sourceHash: "27d4f869ecb0"
 ---
 Nákupná faktúra je faktúra od dodávateľa, ktorú zaplatíte neskôr. Nevystavujete ju vy, ale dodávateľ. Do Managera ju zadávate preto, aby vaše účtovníctvo ukazovalo náklad aj dlh.
 
@@ -88,7 +89,7 @@ Rovnaké ako pri predajných faktúrach, len z vašej strany:
 | `Paid in full` | Nezostáva nič na zaplatenie |
 | `Overpaid` | Zaplatili ste viac, než je celková suma faktúry |
 
-Platenie opisuje časť [Úhrady dodávateľom](/purchases/paying-suppliers/).
+Platenie opisuje časť [Platby dodávateľom](/purchases/paying-suppliers/).
 
 ### Faktúra, ktorá ukazuje preplatok
 

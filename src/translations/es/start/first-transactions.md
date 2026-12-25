@@ -1,6 +1,7 @@
 ---
 title: "Sus primeras transacciones"
 description: "Un recorrido de media hora. Añada una cuenta bancaria, registre un pago y un recibo, facture a un cliente, cobre y lea el resultado en la pestaña Resumen."
+sourceHash: "a1d2e2c4a81c"
 ---
 Este recorrido lleva una empresa nueva y vacía por lo que la mayoría de las empresas hace cada semana. Si lo prefiere, use una empresa de prueba: cree una llamada «Práctica» desde la pantalla `Businesses` y elimínela después. Consulte [Practique en una empresa de prueba](/start/practice-business/).
 

@@ -1,6 +1,7 @@
 ---
-title: "Úhrady dodávateľom"
+title: "Platby dodávateľom"
 description: "Zaevidujte úhradu dodávateľských faktúr, čiastočné úhrady, platby vopred a zápočty."
+sourceHash: "f6985db32757"
 ---
 Keď platíte faktúru dodávateľa, evidujete platbu na účet `Accounts payable`. Náklad sa započítal už vtedy, keď ste zadali nákupnú faktúru, takže platba nesmie ísť na nákladový účet znova.
 

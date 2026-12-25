@@ -1,6 +1,7 @@
 ---
 title: "Zákazníci"
 description: "Pridajte ľudí a firmy, ktorým predávate na faktúru, zistite, koľko vám kto dlhuje, a posielajte výpisy."
+sourceHash: "66e975dfe4be"
 ---
 Zákazník je v Manageri niekto, komu posielate faktúry a kto platí neskôr. Pre niekoho, kto platí hneď na mieste, záznam zákazníka nepotrebujete: zaznamenajte [príjem](/banking/receipts-and-payments/) a napíšte jeho meno.
 
@@ -35,7 +36,7 @@ Nový zákazník nedlhuje nič. Ak vám zákazník dlhoval peniaze už vtedy, ke
 
 ## Odstránenie zákazníka
 
-Zákazníka môžete vymazať, len kým sa naňho nič neodkazuje: `Edit`, potom `Delete`. Keď už má zákazník faktúry alebo iné transakcie, Manager to odmietne a vypíše, čo sa naňho odkazuje. Namiesto toho začiarknite `Inactive`. Ak sa zákazník vráti, začiarknutie zrušte.
+Zákazníka môžete vymazať, len kým sa naňho nič neodkazuje: `Edit`, potom `Delete`. Keď už má zákazník faktúry alebo iné transakcie, Manager to odmietne a vypíše, čo sa naňho odkazuje. Namiesto toho zaškrtnite `Inactive`. Ak sa zákazník vráti, zaškrtnutie zrušte.
 
 ## Čítanie zoznamu
 
@@ -74,7 +75,7 @@ Výpis je prehľad, ktorý posielate zákazníkovi, aby ste mu pripomenuli, koľ
 
 Kliknite na výkaz, potom na `New Report`, vyberte zákazníka a dátumy a kliknite na `Create`. Výpis môžete vytlačiť cez `Print`, uložiť cez `PDF` alebo odoslať cez `Email`.
 
-Výpis nemá žiadny vplyv na vaše účty. Na výpise transakcií sú faktúry na strane Má dať (zákazník dlhuje viac) a platby na strane Dal (zákazník dlhuje menej).
+Výpis nemá žiadny vplyv na vaše účty. Na výpise transakcií sú faktúry na strane Debet (zákazník dlhuje viac) a platby na strane Kredit (zákazník dlhuje menej).
 
 ::: note Predaj za hotové na výpisoch nie je
 Výpis ukazuje to, čo prešlo cez zostatok zákazníka na účte `Accounts receivable`. Predaj zaznamenaný len ako príjem na výnosový účet sa tohto zostatku nikdy nedotkol, takže sa na výpise neobjaví, ani keď ste zákazníka vybrali v poli `Paid by`.
@@ -90,7 +91,7 @@ V serverovej a cloudovej verzii môžete zákazníkovi umožniť, aby si svoje d
 
 ### Vytvorenie portálu
 
-Prejdite na `Settings` → `Customer Portals`, kliknite na `New Customer Portal`, vyberte zákazníka a začiarknite, čo smie vidieť: predajné ponuky, predajné objednávky, predajné faktúry, dobropisy, dodacie listy.
+Prejdite na `Settings` → `Customer Portals`, kliknite na `New Customer Portal`, vyberte zákazníka a zaškrtnite, čo smie vidieť: predajné ponuky, predajné objednávky, predajné faktúry, dobropisy, dodacie listy.
 
 ### Sprístupnenie zákazníkovi
 
@@ -103,7 +104,7 @@ Nie je tu žiadne používateľské meno ani heslo. Portál je webová adresa, k
 ### Čo zákazník vidí
 
 - Stránku `Summary` so svojím menom, fakturačnou adresou, doručovacou adresou a e-mailom tak, ako ich máte v evidencii.
-- Zoznam pre každý druh dokladu, ktorý ste začiarkli. Zoznam faktúr ukazuje pri každej faktúre celkovú sumu, splatný zostatok a to, či je zaplatená.
+- Zoznam pre každý druh dokladu, ktorý ste zaškrtli. Zoznam faktúr ukazuje pri každej faktúre celkovú sumu, splatný zostatok a to, či je zaplatená.
 - Každý doklad sa dá otvoriť a vytlačiť.
 
 Portál je len na čítanie. Zákazník nemôže nič meniť a nevidí príjmy, výpisy ani výkazy. Portál číta vaše aktuálne údaje, takže nová alebo upravená faktúra sa zobrazí, keď sa zákazník pozrie nabudúce.
@@ -111,11 +112,11 @@ Portál je len na čítanie. Zákazník nemôže nič meniť a nevidí príjmy, 
 ### Čo je dobré vedieť
 
 - Prehliadač zákazníka sa musí vedieť spojiť s vaším Managerom. V cloudovej verzii je to tak vždy. V serverovej verzii musí byť váš server dostupný z internetu. V desktopovej verzii sa odkaz otvorí len na vašom vlastnom počítači.
-- Ak chcete zmeniť, čo zákazník vidí, upravte portál a začiarknite druhy dokladov alebo ich začiarknutie zrušte.
+- Ak chcete zmeniť, čo zákazník vidí, upravte portál a zaškrtnite druhy dokladov alebo ich zaškrtnutie zrušte.
 - Ak chcete portál zrušiť, upravte ho a kliknite na `Delete`. Adresa okamžite prestane fungovať.
 
 ::: warning S odkazom zaobchádzajte ako s kľúčom
-Každý, kto sa k adrese dostane, vidí tie isté doklady aj s vašimi cenami. Uhádnuť sa nedá, ale dá sa preposlať. Začiarknite len tie druhy dokladov, ktoré zákazník potrebuje, a ak sa adresa dostane do nesprávnych rúk, portál vymažte.
+Každý, kto sa k adrese dostane, vidí tie isté doklady aj s vašimi cenami. Uhádnuť sa nedá, ale dá sa preposlať. Zaškrtnite len tie druhy dokladov, ktoré zákazník potrebuje, a ak sa adresa dostane do nesprávnych rúk, portál vymažte.
 :::
 
 ## Dodávateľ, ktorý je zároveň zákazníkom

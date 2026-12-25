@@ -1,6 +1,7 @@
 ---
 title: "Courriel"
 description: "Envoyez factures, relevés et fiches de salaire directement depuis Manager. Configuration du serveur de messagerie et rédaction des modèles."
+sourceHash: "ade6c2793dca"
 ---
 Une fois le courriel configuré, un bouton `Email` apparaît sur les documents et les rapports. Un clic ouvre un message auquel le document est joint en PDF, prêt à être envoyé.
 
@@ -68,7 +69,7 @@ Vous envoyez par courriel un devis pour une installation d'éclairage. Le plan e
 
 Pour ne pas retaper le même message à chaque fois, définissez un sujet et un message par défaut pour chaque type de document.
 
-Allez dans `Settings` → `Email Settings` → `Email Templates`. Il existe un modèle pour les devis, les commandes clients et les factures de vente, les notes de crédit, les bons de livraison, les relevés de compte client, les offres d'achat, les bons de commande et les factures d'achat, les notes de débit, les recettes, les paiements et les fiches de salaire. Chacun apparaît dans la liste dès que son onglet est activé.
+Allez dans `Settings` → `Email Settings` → `Email Templates`. Il existe un modèle pour les devis, les commandes clients et les factures de vente, les notes de crédit, les bons de livraison, les relevés de compte client, les offres d'achat, les bons de commande et les factures d'achat, les notes de débit, les reçus, les paiements et les fiches de salaire. Chacun apparaît dans la liste dès que son onglet est activé.
 
 Chaque modèle comporte un champ `Subject` et un champ `Message body`. Vous pouvez toujours modifier les deux sur chaque courriel avant de l'envoyer.
 

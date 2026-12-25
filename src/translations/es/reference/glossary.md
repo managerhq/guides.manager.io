@@ -1,6 +1,7 @@
 ---
 title: "Glosario"
 description: "Términos contables y términos propios de Manager, explicados cada uno en una o dos frases."
+sourceHash: "d3977723109e"
 ---
 Los términos escritos con `this style` son nombres que usted ve en la pantalla de Manager.
 
@@ -102,7 +103,7 @@ Los términos escritos con `this style` son nombres que usted ve en la pantalla 
 
 **Pie de página.** Texto en la parte inferior de un documento impreso.
 
-**Ganancia o pérdida cambiaria.** La variación del valor en moneda local de un saldo en moneda extranjera causada por una variación del tipo de cambio.
+**Ganancia o pérdida por diferencias de cambio.** La variación del valor en moneda local de un saldo en moneda extranjera causada por una variación del tipo de cambio.
 
 **`Form Defaults`.** Valores predefinidos para los registros nuevos de una pestaña.
 
@@ -112,7 +113,7 @@ Los términos escritos con `this style` son nombres que usted ve en la pantalla 
 
 **Recibo de bienes.** Un documento que registra los bienes que llegan de un proveedor. Modifica cantidades, no cuentas.
 
-**Utilidad bruta.** Las ventas menos el costo de los bienes vendidos.
+**Ganancia bruta.** Las ventas menos el costo de los bienes vendidos.
 
 ## I
 
@@ -140,7 +141,7 @@ Los términos escritos con `this style` son nombres que usted ve en la pantalla 
 
 **Salario neto.** Los ingresos menos las deducciones: lo que recibe un empleado.
 
-**Utilidad neta.** Los ingresos menos todos los gastos.
+**Ganancia neta.** Los ingresos menos todos los gastos.
 
 **Artículo fuera de inventario.** Una línea reutilizable, para un servicio o un cargo, sin control de cantidades.
 

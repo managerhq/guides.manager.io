@@ -1,6 +1,7 @@
 ---
 title: "Le bénéfice n'est pas la trésorerie"
 description: "Pourquoi une entreprise rentable peut se retrouver à court d'argent, ce que signifient la comptabilité d'exercice et la comptabilité de caisse, et comment Manager vous permet de voir les deux."
+sourceHash: "eaab2c916b02"
 ---
 Les nouveaux chefs d'entreprise regardent souvent le solde bancaire pour juger de la santé de l'entreprise. Ce n'est pas le bon chiffre pour cela. Une entreprise peut être rentable et à court de trésorerie, ou perdre de l'argent avec un solde bancaire confortable.
 
@@ -41,7 +42,7 @@ Les totaux concordent. Seul le moment diffère.
 
 ## Dans Manager, vous choisissez rapport par rapport
 
-Vous ne dites jamais à Manager « cette entreprise est en comptabilité de caisse ». Vous saisissez toujours les factures à la date où elles ont été émises et les recettes à la date où l'argent est arrivé. Ensuite, dans chaque rapport, vous choisissez une option dans `Accounting method` : `Accrual basis` ou `Cash basis`.
+Vous ne dites jamais à Manager « cette entreprise est en comptabilité de caisse ». Vous saisissez toujours les factures à la date où elles ont été émises et les reçus à la date où l'argent est arrivé. Ensuite, dans chaque rapport, vous choisissez une option dans `Accounting method` : `Accrual basis` ou `Cash basis`.
 
 - Les rapports `Profit and Loss Statement`, `Balance Sheet`, `Trial Balance` et les rapports de taxes ont tous cette option.
 - L'onglet `Summary` a une case à cocher, `Show balances on cash basis`, dans son formulaire `Edit`.

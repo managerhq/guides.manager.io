@@ -28,7 +28,7 @@ Un piè di pagina è un blocco di testo stampato in fondo a un documento. Piè d
 ### Creare un piè di pagina
 
 1. Andare in `Settings` → `Footers`.
-2. Scegliere il tipo di documento: fatture di vendita, preventivi di vendita, ordini di acquisto, buste paga e così via. Ogni tipo ha il proprio elenco.
+2. Scegliere il tipo di documento: fatture di vendita, preventivi di vendita, ordini d'acquisto, buste paga e così via. Ogni tipo ha il proprio elenco.
 3. Fare clic su `New Footer`.
 4. Inserire in `Name` un nome a uso interno e compilare `Content`.
 

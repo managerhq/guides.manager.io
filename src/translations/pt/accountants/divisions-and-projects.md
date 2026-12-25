@@ -2,7 +2,7 @@
 title: "Divisões e projetos"
 description: "Duas formas de ver o lucro de uma parte da empresa. Divisões para partes permanentes, como filiais, e projetos para trabalhos com princípio e fim."
 ---
-Um único conjunto de livros consegue, ainda assim, responder a “como está a filial de Sydney?” ou “ganhámos dinheiro com a renovação dos Smith?”. O Manager tem duas ferramentas para isso.
+Um único conjunto de livros consegue, ainda assim, responder a “como está a filial de Sydney?” ou “tivemos lucro com a renovação dos Smith?”. O Manager tem duas ferramentas para isso.
 
 | | Divisões | Projetos |
 |---|---|---|
@@ -35,7 +35,7 @@ Assim que existe uma divisão, aparece um campo `Division` em dois tipos de luga
 - ativos fixos e intangíveis
 - itens de inventário
 - contas de capital e contas especiais
-- pagadores de reembolsos de despesas
+- pagadores de reembolsos de despesa
 
 Um registo sem divisão pertence à empresa no seu todo. O saldo dele aparece nas demonstrações da empresa inteira e não na coluna de nenhuma divisão.
 
@@ -65,7 +65,7 @@ Ative o separador `Projects` com o botão `Customize`. Clique em `New Project` e
 
 ### Classificar as transações
 
-Aparece um campo `Project` nas linhas de recibos, pagamentos, facturas de venda e de compra, notas de crédito e de débito, movimentos de diário, reembolsos de despesas, recibos de vencimento, eliminações de inventário e ordens de compra. É proposto quando a linha é uma receita ou uma despesa. As linhas que apenas movimentam dinheiro entre contas do balanço, como o pagamento de uma factura, não são classificadas. A receita ou a despesa já foi classificada na factura, e classificar também o pagamento iria contá-la duas vezes.
+Aparece um campo `Project` nas linhas de recibos, pagamentos, faturas de venda e de compra, notas de crédito e de débito, movimentos do diário, reembolsos de despesa, recibos de vencimento, eliminações de inventário e ordens de compra. É proposto quando a linha é uma receita ou uma despesa. As linhas que apenas movimentam dinheiro entre contas do balanço, como o pagamento de uma fatura, não são classificadas. A receita ou a despesa já foi classificada na fatura, e classificar também o pagamento iria contá-la duas vezes.
 
 Não adicione contas ao seu plano de contas para um projeto. Os projetos terminam, e as contas ficam nas suas demonstrações para sempre.
 
@@ -76,7 +76,7 @@ Não adicione contas ao seu plano de contas para um projeto. Os projetos termina
 | `Income` | Receitas classificadas no projeto |
 | `Expenses` | Despesas classificadas no projeto |
 | `Profit` | Receitas menos despesas. Clique nele para obter uma demonstração do lucro do projeto |
-| `Purchase Orders` | Ordens de compra do projeto que ainda não foram facturadas: custos com que já se comprometeu |
+| `Purchase Orders` | Ordens de compra do projeto que ainda não foram faturadas: custos com que já se comprometeu |
 | `Revised profit` | Lucro menos esses compromissos |
 
 Quando um projeto estiver concluído, marque nele a opção `Inactive`. Desaparece das listas e mantém o seu histórico.

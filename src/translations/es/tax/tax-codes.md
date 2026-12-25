@@ -1,6 +1,7 @@
 ---
 title: "Códigos de impuestos"
 description: "Configure el impuesto sobre las ventas, el IVA o el GST. Tasas, impuestos compuestos, inversión del sujeto pasivo y la cuenta en la que se acumula el impuesto."
+sourceHash: "c373a0837853"
 ---
 Si usted cobra impuesto sobre las ventas, IVA o GST, o puede recuperar el impuesto de lo que compra, se lo indica a Manager mediante códigos de impuestos. Un código de impuesto es una tasa con nombre que usted pone en una línea de una transacción. Manager calcula entonces el impuesto y lleva un total acumulado de lo que usted debe a la autoridad fiscal.
 

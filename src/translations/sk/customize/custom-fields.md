@@ -1,6 +1,7 @@
 ---
 title: "Vlastné polia"
 description: "Pridajte si do formulárov vlastné polia: číslo objednávky na faktúrach, daňové identifikačné číslo pri zákazníkoch, sériové číslo na riadkoch."
+sourceHash: "5227818c96b7"
 ---
 Formuláre v Manageri obsahujú polia, ktoré potrebuje každá firma. Vlastné polia vám umožnia pridať tie, ktoré potrebuje len tá vaša.
 
@@ -45,7 +46,7 @@ Pri textových poliach si navyše vyberiete typ (jeden riadok, odsek, rozbaľova
 
 Do podrobností o firme; k bankovým účtom, zákazníkom, dodávateľom, zamestnancom, skladovým položkám, mimoskladovým položkám, dlhodobému a nehmotnému majetku, kapitálovým a špeciálnym účtom, daňovým kódom a priečinkom; a takmer na každý druh dokladu.
 
-Pri predajných ponukách, objednávkach, faktúrach, prijatých dobropisoch, dodacích listoch, vydaných dobropisoch, príjmoch skladových položiek a prenosoch skladových položiek môžete pole umiestniť buď na doklad ako celok, alebo na **každý riadok**.
+Pri predajných ponukách, objednávkach, faktúrach, dobropisoch, dodacích listoch, ťarchopisoch, príjemkách a prenosoch skladových položiek môžete pole umiestniť buď na doklad ako celok, alebo na **každý riadok**.
 
 ## Čo sa dá s vlastným poľom robiť
 
@@ -65,7 +66,7 @@ Pole pri zákazníkovi, napríklad jeho daňové identifikačné číslo, možno
 
 ## Číselné polia na riadkoch
 
-Číselné vlastné pole umiestnené na riadkoch zobrazí na vytlačenom doklade súčet na konci stĺpca. Ak súčet nedáva zmysel, ako pri poli „Šírka“, začiarknite pri poli možnosť `Hide total amount`.
+Číselné vlastné pole umiestnené na riadkoch zobrazí na vytlačenom doklade súčet na konci stĺpca. Ak súčet nedáva zmysel, ako pri poli „Šírka“, zaškrtnite pri poli možnosť `Hide total amount`.
 
 ## Vlastné pole, projekt, divízia alebo účet?
 

@@ -1,6 +1,7 @@
 ---
 title: "La pestaña Resumen"
 description: "Cómo leer la primera pantalla de cada empresa, establecer el período que abarca y usarla para encontrar problemas."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` es la primera pestaña de cada empresa. Muestra sus dos estados financieros principales uno junto al otro, siempre actualizados:
 
@@ -68,7 +69,7 @@ Si registró facturas antiguas impagas con fecha anterior a su fecha de inicio, 
 | `Exclude zero balances` | Oculta las cuentas que no tienen nada |
 | `Groups to collapse` | Muestra cada uno de los grupos elegidos como una sola línea, para que la pantalla sea más corta |
 
-## Ganancias retenidas y utilidad neta
+## Ganancias retenidas y ganancia neta
 
 `Retained earnings`, a la izquierda, ya incluye la cifra de `Net profit (loss)` que se muestra a la derecha. La ganancia pertenece a los propietarios, así que forma parte del patrimonio desde el momento en que se obtiene. Manager no tiene ningún paso que la «transfiera» al cierre del ejercicio.
 

@@ -1,6 +1,7 @@
 ---
 title: "Príjmy a platby"
 description: "Zaznamenávajte prichádzajúce a odchádzajúce peniaze. Všetky polia formulárov a podrobne rozobrané bežné prípady."
+sourceHash: "1afc8d0c0824"
 ---
 **Príjem** zaznamenáva peniaze, ktoré prišli na bankový alebo hotovostný účet. **Platba** zaznamenáva peniaze, ktoré z neho odišli. Spolu pokrývajú väčšinu toho, čo malá firma zaznamenáva.
 
@@ -59,9 +60,9 @@ Ak pole `Account` necháte prázdne, suma pôjde na účet `Suspense`, kým sa k
 
 Sumy pri príjmoch a platbách sa považujú za sumy **vrátane** dane, ak neurčíte inak. Ak ste prijali 110 a daňový kód je 10 %, zadajte 110 a Manager vypočíta, že 100 je výnos a 10 je daň.
 
-Ak zadávate sumy pred zdanením, začiarknite `Amounts are tax exclusive`.
+Ak zadávate sumy pred zdanením, zaškrtnite `Amounts are tax exclusive`.
 
-Pri faktúrach je to naopak: tam sú sumy bez dane, ak nezačiarknete `Amounts are tax inclusive`. Pozrite [Daň v transakciách](/tax/tax-on-transactions/).
+Pri faktúrach je to naopak: tam sú sumy bez dane, ak nezaškrtnete `Amounts are tax inclusive`. Pozrite [Daň na transakciách](/tax/tax-on-transactions/).
 
 ## Možnosti pod riadkami
 
@@ -92,7 +93,7 @@ Príjem, ktorý ide priamo na výnosový účet alebo na položku, sa účtu `Ac
 
 ### Zákazník uhrádza faktúru
 
-Rýchly spôsob: otvorte faktúru, kliknite na `Copy to` → `New Receipt`, vyberte bankový účet a kliknite na `Create`. Pozrite [Prijímanie úhrad](/sales/getting-paid/).
+Rýchly spôsob: otvorte faktúru, kliknite na `Copy to` → `New Receipt`, vyberte bankový účet a kliknite na `Create`. Pozrite [Prijímanie platieb](/sales/getting-paid/).
 
 ### Jedna platba za viac vecí
 
@@ -107,7 +108,7 @@ Bankový výpis ukazuje jeden výber 1,340 a Manager tiež, pričom vaše nákla
 - `Paid by`: `Supplier`, vyberte dodávateľa.
 - Riadok: ten istý nákladový účet, na ktorý išiel pôvodný nákup. Vrátené peniaze tento náklad znížia.
 
-Ak bol pôvodný nákup nákupnou faktúrou s vydaným dobropisom, použite namiesto toho účet `Accounts payable` a dodávateľa. Pozrite [Vydané dobropisy](/purchases/debit-notes/).
+Ak bol pôvodný nákup nákupnou faktúrou s ťarchopisom, použite namiesto toho účet `Accounts payable` a dodávateľa. Pozrite [Ťarchopisy](/purchases/debit-notes/).
 
 ### Platba, ktorá sa vráti
 
@@ -125,14 +126,14 @@ Funkcia `Find & recode` v spodnej časti kariet `Receipts` a `Payments` zmení �
 
 1. Kliknite na `Find & recode`. Manager vypíše riadky príjmov (alebo riadky platieb), jeden riadok zoznamu na každý riadok transakcie, takže jeden riadok rozdelenej transakcie možno zmeniť bez ostatných.
 2. Písaním do vyhľadávacieho poľa zoznam zúžite. Hľadá sa v dátume, bankovom účte, popise, účte a daňovom kóde.
-3. Začiarknite riadky, ktoré chcete zmeniť.
+3. Zaškrtnite riadky, ktoré chcete zmeniť.
 4. Dole vyberte nový `Account`, nový daňový kód alebo oboje. Čo necháte prázdne, zostane tak, ako je.
 5. Kliknite na `Bulk Update`.
 
 Riadky s položkou sa nezobrazujú, lebo ich účet určuje položka.
 
 ::: example Rozdelenie jedného výnosového účtu na tri
-Majiteľka cateringovej firmy zaznamenávala každý predaj na jeden účet „Tržby“. Teraz chce svadby a súkromné akcie vidieť oddelene. Premenuje „Tržby“ na „Firemný catering“, pridá dva výnosové účty, vo funkcii `Find & recode` nájde príjmy za svadby, začiarkne ich a presunie na účet „Svadby“. Potom urobí to isté so súkromnými akciami.
+Majiteľka cateringovej firmy zaznamenávala každý predaj na jeden účet „Tržby“. Teraz chce svadby a súkromné akcie vidieť oddelene. Premenuje „Tržby“ na „Firemný catering“, pridá dva výnosové účty, vo funkcii `Find & recode` nájde príjmy za svadby, zaškrtne ich a presunie na účet „Svadby“. Potom urobí to isté so súkromnými akciami.
 :::
 
 Je to aj rýchla náprava, keď [bankové pravidlo](/banking/bank-rules/) poslalo importované riadky na nesprávny účet alebo keď váš účtovník na konci roka rozhodne, že celá skupina platieb patrí na iný nákladový účet.

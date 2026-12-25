@@ -1,6 +1,7 @@
 ---
 title: "Notes de débit"
 description: "Enregistrez une réduction de ce que vous devez à un fournisseur, en cas de retour, de surfacturation ou de ristourne."
+sourceHash: "c7f8e7cf32bd"
 ---
 Une note de débit est le pendant, côté achats, de la note de crédit. Elle réduit ce que vous devez à un fournisseur et réduit la dépense ou le stock que vous aviez enregistré.
 
@@ -51,7 +52,7 @@ Une note de débit de 100 plus 10 % de taxe :
 Si vous avez choisi une facture déjà payée dans `Purchase Invoice`, le crédit reste sur cette facture et c'est la facture elle-même qui affiche `Overpaid`. Laissez le champ sur `Automatic` si vous voulez que le crédit aille à la prochaine facture. Voir [Factures d'achat](/purchases/purchase-invoices/).
 
 ::: note Si l'achat n'était pas une facture
-Une note de débit réduit le compte `Accounts payable`. Si vous avez acheté avec un simple paiement, rien n'est passé par `Accounts payable` : n'en utilisez donc pas. Lorsque l'argent vous revient, enregistrez une recette sur le même compte de dépenses ou le même item que l'achat.
+Une note de débit réduit le compte `Accounts payable`. Si vous avez acheté avec un simple paiement, rien n'est passé par `Accounts payable` : n'en utilisez donc pas. Lorsque l'argent vous revient, enregistrez un reçu sur le même compte de dépenses ou le même item que l'achat.
 :::
 
 ## Se faire rembourser

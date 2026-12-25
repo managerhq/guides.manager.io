@@ -1,6 +1,7 @@
 ---
 title: "Prijímanie platieb"
 description: "Zaznamenajte platbu zákazníka k faktúre. Čiastočné platby, jedna platba za viac faktúr, zálohy a to, ako Manager páruje platby sám."
+sourceHash: "1d26f8855b38"
 ---
 Keď zákazník zaplatí faktúru, zaznamenáte príjem. Príjem ide na účet `Accounts receivable`, nie na účet predaja: predaj sa započítal už vtedy, keď ste vystavili faktúru. Keby ste ho zaznamenali ako predaj znova, započítal by sa dvakrát.
 
@@ -22,7 +23,7 @@ Na novom príjme:
 
 ## Čo to robí s vašimi účtami
 
-| Účet | Má dať | Dal |
+| Účet | Debet | Kredit |
 |---|--:|--:|
 | Hotovosť a ekvivalenty hotovosti (bankový účet) | 1,100.00 | |
 | Pohľadávky (zákazník) | | 1,100.00 |
@@ -145,7 +146,7 @@ Faktúra v stave `Overpaid` neznamená, že celková suma zákazníka je nesprá
 |---|---|
 | Zákazník vrátil tovar alebo ste sa dohodli na znížení ceny | [Dobropis](/sales/credit-notes/) |
 | Zákazník zrazil z platby daň | [Zrážková daň](/tax/withholding-tax/) |
-| Tej istej strane dlhujete peniaze ako dodávateľovi a dohodnete sa na započítaní | Účtovný zápis: na strane Má dať `Accounts payable` → dodávateľ, na strane Dal `Accounts receivable` → zákazník |
+| Tej istej strane dlhujete peniaze ako dodávateľovi a dohodnete sa na započítaní | Účtovný zápis: debet `Accounts payable` → dodávateľ, kredit `Accounts receivable` → zákazník |
 | Dlh nikdy nebude zaplatený | Odpíšte ho: pozrite [Účtovné zápisy](/accountants/journal-entries/) |
 | Banka si z platby strhla poplatok | Dva riadky na príjme: `Accounts receivable` na plnú sumu faktúry a záporný riadok na nákladový účet bankových poplatkov vo výške poplatku |
 

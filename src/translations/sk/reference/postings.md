@@ -1,6 +1,7 @@
 ---
 title: "Čo ktorá transakcia účtuje"
 description: "Referenčný prehľad: debety a kredity, ktoré Manager odvodzuje z každého druhu dokladu, vrátane vplyvu dane, zásob a cudzej meny."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager ukladá doklady a hlavnú knihu odvodzuje z nich. Na tejto stránke je uvedené, čo ktorý doklad účtuje. Použite ju, keď chcete predvídať účinok dokladu, vysvetliť nejaké číslo alebo keď píšete softvér, ktorý vytvára doklady cez [API](/admin/api/).
 
@@ -22,7 +23,7 @@ Zaznamenávajú zámery alebo fyzické pohyby. Zostatok účtu nikdy neovplyvnia
 | Predajná objednávka | `Qty reserved` |
 | Nákupná objednávka | `Qty on order` |
 | Dodací list | `Qty on hand` klesne, `Qty to deliver` klesne |
-| Príjem skladových položiek | `Qty on hand` stúpne, `Qty to receive` klesne |
+| Príjemka | `Qty on hand` stúpne, `Qty to receive` klesne |
 | Prenos skladových položiek | `Qty on hand` sa presúva medzi skladmi |
 
 Pozrite si [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
@@ -62,7 +63,7 @@ Riadok so skladovou položkou sa zaúčtuje na debet účtu `Inventory on hand` 
 
 Na oba bankové účty sa účtuje priamo. Účet `Inter Account Transfers` sa použije iba vtedy, keď je prevod zaznamenaný ako samostatná platba a samostatný príjem a oba sú zaúčtované naň: pozrite si [Prevody medzi účtami](/banking/transfers/).
 
-### Bankové zmierenie
+### Odsúhlasenie bankového účtu
 
 Neúčtuje nič. Porovnáva zostatok na výpise so zúčtovanými transakciami.
 
@@ -73,7 +74,7 @@ Neúčtuje nič. Porovnáva zostatok na výpise so zúčtovanými transakciami.
 | | Účet |
 |---|---|
 | Dr | `Accounts receivable` (zákazník, táto faktúra), celková suma |
-| Cr | Účet riadka, čistá suma každého riadka. Pri skladovej položke: `Inventory - sales` alebo vlastný príjmový účet položky |
+| Cr | Účet riadka, čistá suma každého riadka. Pri skladovej položke: `Inventory - sales` alebo vlastný výnosový účet položky |
 | Cr | Účet daňového kódu, daň |
 
 Pri každom riadku so skladovou položkou navyše:
@@ -200,11 +201,11 @@ Tržba z predaja zaúčtovaná na majetok v obstarávacej cene, s dátumom najne
 
 ## Sklad
 
-### Vyradenie zásob
+### Odpis skladových položiek
 
 | | Účet | Suma |
 |---|---|---|
-| Dr | Vybraný účet vyradenia (predvolene: nákladový účet vyradenia zásob) | Množstvo × jednotková obstarávacia cena k danému dátumu |
+| Dr | Vybraný účet odpisu (predvolene: nákladový účet odpisov skladových položiek) | Množstvo × jednotková obstarávacia cena k danému dátumu |
 | Cr | `Inventory on hand` | To isté |
 
 ### Výrobný príkaz

@@ -1,6 +1,7 @@
 ---
 title: "Clients"
 description: "Ajoutez les personnes et les entreprises à qui vous vendez à crédit, voyez ce que chacune vous doit et envoyez des relevés de compte."
+sourceHash: "66e975dfe4be"
 ---
 Dans Manager, un client est une personne ou une entreprise à qui vous envoyez des factures et qui paie plus tard. Vous n'avez pas besoin de fiche client pour quelqu'un qui paie sur-le-champ : enregistrez un [reçu](/banking/receipts-and-payments/) et saisissez son nom.
 
@@ -65,7 +66,7 @@ Ce crédit est utilisé automatiquement par sa prochaine facture. Pour lui rendr
 
 ## Relevés de compte
 
-Un relevé de compte est un récapitulatif que vous envoyez à un client pour lui rappeler ce qu'il doit. Il en existe deux sortes, toutes deux sous `Reports` :
+Un relevé de compte est un récapitulatif que vous envoyez à un client pour lui rappeler ce qu'il doit. Il en existe deux sortes, toutes deux sous `Reports` :
 
 | Rapport | Ce qu'il montre | Quand l'utiliser |
 |---|---|---|
@@ -77,7 +78,7 @@ Cliquez sur le rapport, puis sur `New Report`, choisissez le client et les dates
 Un relevé n'a aucun effet sur vos comptes. Sur un relevé des transactions, les factures sont des débits (le client doit davantage) et les paiements sont des crédits (le client doit moins).
 
 ::: note Les ventes au comptant ne figurent pas sur les relevés
-Un relevé montre ce qui est passé par le solde `Accounts receivable` du client. Une vente enregistrée uniquement comme un reçu sur un compte de produits n'a jamais touché ce solde ; elle n'y figure donc pas, même si vous avez choisi le client dans `Paid by`.
+Un relevé montre ce qui est passé par le solde `Accounts receivable` du client. Une vente enregistrée uniquement comme un reçu sur un compte de revenus n'a jamais touché ce solde ; elle n'y figure donc pas, même si vous avez choisi le client dans `Paid by`.
 :::
 
 ## Qui vous doit de l'argent, et depuis combien de temps

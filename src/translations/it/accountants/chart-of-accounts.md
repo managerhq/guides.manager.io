@@ -46,7 +46,7 @@ Creare una seconda azienda, costruirvi il piano dei conti e inserire qualche tra
 | `Group` | Il gruppo in cui si trova. Un conto senza gruppo è mostrato sotto `Uncategorized` |
 | `Cash Flow Statement` | Se i movimenti rientrano nelle attività operative, di investimento o di finanziamento |
 | `Autofill` → `Line description` | Testo inserito in una riga quando si sceglie questo conto |
-| `Autofill` → `Tax Code` | Aliquota fiscale inserita in una riga quando si sceglie questo conto. Compare quando esiste almeno un'aliquota fiscale |
+| `Autofill` → `Tax Code` | Codice di tassazione inserito in una riga quando si sceglie questo conto. Compare quando esiste almeno un codice di tassazione |
 | `Inactive` | Nasconde il conto dagli elenchi senza toccarne lo storico |
 
 ::: tip Iniziare con pochi conti
@@ -89,7 +89,7 @@ Prima di creare un conto dello stato patrimoniale, verificare che Manager non ab
 | Molti finanziamenti o depositi dello stesso tipo | `Special Accounts` |
 | Retribuzioni dovute al personale | `Employees` e `Payslips` |
 
-Ognuna di queste funzioni tiene un saldo per ogni conto bancario, cliente, cespite o persona, cosa che un conto semplice non può fare.
+Ognuna di queste funzioni tiene un saldo per ogni conto bancario, cliente, immobilizzazione o persona, cosa che un conto semplice non può fare.
 
 ::: warning Non creare un proprio conto «Crediti vs. Clienti»
 Se si crea un conto semplice con quel nome, Manager non può collegare le fatture di vendita ai clienti, calcolare l'anzianità dei crediti né applicare un acconto o un pagamento in eccesso a una fattura. Lo stesso vale per un conto «Debiti vs. Fornitori» fatto in casa. Basta aggiungere un cliente o un fornitore e compare il conto vero.
@@ -102,11 +102,11 @@ Quando si inizia a usare una funzione, i conti di cui ha bisogno compaiono nel p
 | Conto | Compare quando |
 |---|---|
 | `Retained earnings` | Sempre |
-| `Cash & cash equivalents` | Si aggiunge un conto bancario o di cassa |
+| `Cash & cash equivalents` | Si aggiunge un conto bancario o in contanti |
 | `Accounts receivable` | Si aggiunge un cliente |
 | `Accounts payable` | Si aggiunge un fornitore |
 | `Inventory on hand`, `Inventory - sales`, `Inventory - cost` | Si aggiunge un articolo di inventario |
-| `Tax payable` | Si aggiunge un'aliquota fiscale con una percentuale |
+| `Tax payable` | Si aggiunge un codice di tassazione con una percentuale |
 | `Employee clearing account` | Si aggiunge un dipendente |
 | `Fixed assets, at cost`, `Fixed assets, accumulated depreciation`, `Fixed assets - depreciation` | Si aggiunge un'immobilizzazione |
 | `Capital Accounts` | Si aggiunge un conto capitale |
@@ -125,7 +125,7 @@ Usare le frecce di ogni riga per spostare conti e gruppi. L'ordine impostato qui
 ## Modificare il piano dei conti in seguito
 
 - **Rinominare o spostare** un conto è sicuro in qualsiasi momento. I rendiconti dei periodi precedenti usano il nuovo nome e la nuova posizione, perché il libro mastro viene ricalcolato ogni volta.
-- **Unire** due conti: non esiste un pulsante per l'unione. Usare `Batch Recode` nelle schede che contengono le transazioni, oppure una ricerca con ricodifica, per spostare le transazioni da un conto all'altro, poi eliminare quello rimasto vuoto. Vedere [Elenchi e strumenti in blocco](/customize/lists-and-bulk-tools/).
+- **Unire** due conti: non esiste un pulsante per l'unione. Usare `Batch Recode` nelle schede che contengono le transazioni, oppure una ricerca con ricodifica, per spostare le transazioni da un conto all'altro, poi eliminare quello rimasto vuoto. Vedere [Elenchi e strumenti per operazioni in blocco](/customize/lists-and-bulk-tools/).
 - **Eliminare** un conto funziona solo quando nulla lo utilizza. Altrimenti contrassegnarlo come `Inactive`.
 
 ## Piani dei conti già pronti

@@ -1,6 +1,7 @@
 ---
 title: "Factures d'achat"
 description: "Saisissez les factures que vos fournisseurs vous envoient, pour que la dépense soit comptée à la bonne date et que vous sachiez ce que vous devez."
+sourceHash: "27d4f869ecb0"
 ---
 Une facture d'achat est une facture d'un fournisseur que vous paierez plus tard. Ce n'est pas vous qui la créez : c'est le fournisseur. Vous la saisissez dans Manager pour que votre comptabilité fasse apparaître la dépense et la dette.
 
@@ -36,9 +37,9 @@ Les options sous les lignes :
 | Option | Ce qu'elle fait |
 |---|---|
 | `Amounts are tax inclusive` | Les prix que vous avez saisis comprennent la taxe |
-| `Freight-in` | Ajoute les frais de transport et les frais similaires au coût des items d'inventaire de la facture. Voir [Valorisation des stocks](/inventory/costing/). Si le transport est facturé par quelqu'un d'autre que le fournisseur des marchandises, voir [Transport facturé par un tiers](/inventory/costing/#freight-billed-by-someone-else) |
+| `Freight-in` | Ajoute les frais de transport et les frais similaires au coût des items d'inventaire de la facture. Voir [Coût de l'inventaire](/inventory/costing/). Si le transport est facturé par quelqu'un d'autre que le fournisseur des marchandises, voir [Transport facturé par un tiers](/inventory/costing/#freight-billed-by-someone-else) |
 | `Withholding tax` | Si vous devez retenir une taxe à la source lorsque vous payez ce fournisseur |
-| `Also acts as goods receipt` | Pour les items d'inventaire : les marchandises sont arrivées avec cette facture. Voir [Les quantités que Manager suit](/inventory/quantities/) |
+| `Also acts as goods receipt` | Pour les items d'inventaire : les marchandises sont arrivées avec cette facture. Voir [Les quantités suivies par Manager](/inventory/quantities/) |
 | `Closed invoice` | Masque la facture dans les listes où l'on choisit une facture |
 
 Cliquez sur `Create`.
@@ -99,7 +100,7 @@ Le statut `Overpaid` sur une facture signifie que les montants qui lui ont été
 | Le paiement a été saisi avec un montant erroné | Modifiez le paiement |
 | Le paiement a été imputé à la mauvaise facture | Modifiez le paiement et choisissez la bonne facture |
 | Vous avez réellement trop payé | Modifiez le paiement et scindez-le en deux lignes : l'une du montant total de la facture, avec la facture choisie, l'autre de l'excédent, en laissant `Invoice` sur `Automatic`. L'excédent va aux autres factures impayées du fournisseur, en commençant par l'échéance la plus ancienne, ou reste en attente comme crédit pour la prochaine |
-| Une note de débit est arrivée après le paiement de la facture | Soit vous obtenez un remboursement et vous enregistrez la recette sur la facture, soit vous modifiez la note de débit et videz son champ `Purchase Invoice` pour que le crédit soit conservé pour la prochaine facture |
+| Une note de débit est arrivée après le paiement de la facture | Soit vous obtenez un remboursement et vous enregistrez le reçu sur la facture, soit vous modifiez la note de débit et videz son champ `Purchase Invoice` pour que le crédit soit conservé pour la prochaine facture |
 
 Dites au fournisseur ce que vous préférez : un remboursement, ou le crédit conservé sur votre compte.
 

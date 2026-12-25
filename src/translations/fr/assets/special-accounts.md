@@ -1,6 +1,7 @@
 ---
 title: "Comptes spéciaux"
 description: "Un emplacement souple pour les prêts, les dépôts, les retenues de garantie et tout ce pour quoi il vous faut de nombreux soldes distincts."
+sourceHash: "d98f10bb54f2"
 ---
 Vous avez parfois besoin de nombreux comptes de même nature, chacun avec son propre solde, qui ne sont ni des clients, ni des fournisseurs, ni des employés, ni des comptes bancaires. Créer pour chacun un compte distinct dans la liste des comptes encombrerait votre bilan. Les comptes spéciaux règlent ce problème.
 
@@ -38,11 +39,11 @@ Les comptes spéciaux sont uniquement des comptes de bilan. Ils ne peuvent pas s
 
 ## Utilisation
 
-Sur n'importe quelle ligne de recette, de paiement, de facture ou d'entrée du journal, choisissez le compte de contrôle (par exemple « Emprunts à payer »), puis le compte spécial.
+Sur n'importe quelle ligne de reçu, de paiement, de facture ou d'entrée du journal, choisissez le compte de contrôle (par exemple « Emprunts à payer »), puis le compte spécial.
 
 ::: example Un prêt
 1. Compte de contrôle « Emprunts à payer » parmi les passifs. Il contient le compte spécial « Prêt matériel, First Bank ».
-2. Le prêt est versé : recette de 30,000 sur « Emprunts à payer » → « Prêt matériel, First Bank ».
+2. Le prêt est versé : reçu de 30,000 sur « Emprunts à payer » → « Prêt matériel, First Bank ».
 3. Chaque mois, vous remboursez 900, dont 200 d'intérêts : paiement à deux lignes, 700 sur le compte spécial et 200 sur un compte « Charges d'intérêts ».
 
 L'onglet `Special Accounts` indique le solde restant dû.
@@ -50,7 +51,7 @@ L'onglet `Special Accounts` indique le solde restant dû.
 
 ::: example Le dépôt de garantie d'un client
 1. Compte de contrôle « Dépôts de clients détenus » parmi les passifs. Un compte spécial par client.
-2. Dépôt reçu : recette sur le compte spécial.
+2. Dépôt encaissé : reçu sur le compte spécial.
 3. Dépôt restitué : paiement sur le compte spécial.
 :::
 
@@ -60,8 +61,8 @@ Une gestionnaire immobilière encaisse les loyers pour le compte des propriétai
 
 ::: example Avoir en magasin
 1. Compte de contrôle « Avoirs en magasin » parmi les passifs. Un compte spécial pour chaque carte-cadeau ou chaque client.
-2. Une carte-cadeau est vendue 400 : recette sur le compte spécial.
-3. Le client achète pour 500 et utilise la carte : une recette à deux lignes, 500 sur votre compte de ventes et −400 sur le compte spécial. Le client paie les 100 restants.
+2. Une carte-cadeau est vendue 400 : reçu sur le compte spécial.
+3. Le client achète pour 500 et utilise la carte : un reçu à deux lignes, 500 sur votre compte de ventes et −400 sur le compte spécial. Le client paie les 100 restants.
 
 Le compte spécial est revenu à zéro : le même avoir ne peut donc pas être utilisé deux fois. Vous pouvez consulter le solde d'un client sous l'onglet `Special Accounts` même s'il a oublié sa carte.
 :::

@@ -1,16 +1,17 @@
 ---
 title: "Manager pour les comptables"
 description: "Ce qui distingue Manager si vous connaissez déjà la comptabilité en partie double. Le grand livre, les comptes de contrôle, la fin d'exercice et ce qui risque de vous surprendre."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Si vous avez utilisé d'autres logiciels de comptabilité, l'essentiel de Manager vous semblera familier. Quelques choix de conception sont toutefois assez différents pour qu'il vaille la peine de les connaître avant de commencer. Cette page les énumère et renvoie aux explications détaillées.
 
 ## Le grand livre est calculé, pas enregistré
 
-Manager enregistre des documents : reçus, paiements, factures, fiches de salaire, entrées de journal. Il n'enregistre pas d'écritures de grand livre. Le grand livre est généré à partir des documents chaque fois qu'un chiffre est nécessaire.
+Manager enregistre des documents : reçus, paiements, factures, fiches de salaire, entrées du journal. Il n'enregistre pas d'écritures de grand livre. Le grand livre est généré à partir des documents chaque fois qu'un chiffre est nécessaire.
 
-Conséquences :
+Conséquences :
 
-- **Pas d'étape de validation, pas de lots, pas d'état « non comptabilisé ».** Un document enregistré est dans le grand livre.
+- **Pas d'étape de validation, pas de lots, pas d'état « non comptabilisé ».** Un document enregistré est dans le grand livre.
 - **Une modification recalcule le passé.** Modifier une ancienne facture, le compte associé à un item d'inventaire, le compte de contrôle d'un client ou le taux d'un code de taxation modifie le grand livre pour toutes les transactions concernées, à leurs dates d'origine.
 - **Une suppression ne laisse aucune écriture de contrepassation.** La piste d'audit est l'écran `History`, qui consigne chaque création, modification et suppression avec les valeurs avant et après, et non une chaîne de contrepassations.
 - **L'intégrité des périodes relève de vous.** Utilisez la [date de verrouillage](/accountants/lock-date/) dès qu'une période a fait l'objet d'une déclaration ou d'un rapport.
@@ -23,7 +24,7 @@ Un compte de résultat se contente d'additionner les comptes de revenus et de d�
 
 ## Les livres auxiliaires sont des comptes de contrôle, automatiquement
 
-Les clients, les fournisseurs, les comptes bancaires, les employés, les items d'inventaire, les immobilisations corporelles, les investissements, les comptes de capital et les comptes spéciaux sont des livres auxiliaires. Chacun est centralisé dans un compte de contrôle que Manager crée lorsque le premier enregistrement est ajouté : `Accounts receivable`, `Accounts payable`, `Cash & cash equivalents`, `Employee clearing account`, `Inventory on hand`, etc.
+Les clients, les fournisseurs, les comptes bancaires, les employés, les items d'inventaire, les immobilisations corporelles, les investissements, les comptes de capital et les comptes spéciaux sont des livres auxiliaires. Chacun est centralisé dans un compte de contrôle que Manager crée lorsque le premier enregistrement est ajouté : `Accounts receivable`, `Accounts payable`, `Cash & cash equivalents`, `Employee clearing account`, `Inventory on hand`, etc.
 
 - Vous ne pouvez pas imputer un montant à un compte de contrôle sans indiquer le sous-compte. Une ligne sur `Accounts receivable` demande le client. Si le sous-compte manque, le montant va dans `Suspense`.
 - Le livre auxiliaire concorde toujours avec son compte de contrôle, puisqu'il s'agit des mêmes données.
@@ -31,13 +32,13 @@ Les clients, les fournisseurs, les comptes bancaires, les employés, les items d
 
 ## La liste des comptes est presque vide au départ
 
-Il n'y a ni plan de comptes modèle ni champ « type » de compte. La nature d'un compte découle de l'endroit où vous le placez : du côté du bilan, sous `Assets`, `Liabilities` ou `Equity`, ou du côté du compte de résultat, dans un groupe de revenu ou de dépense. Vous construisez vous-même la présentation du compte de résultat à l'aide de groupes et de sous-totaux. Voir [Liste des comptes](/accountants/chart-of-accounts/).
+Il n'y a ni plan de comptes modèle ni champ « type » de compte. La nature d'un compte découle de l'endroit où vous le placez : du côté du bilan, sous `Assets`, `Liabilities` ou `Equity`, ou du côté du compte de résultat, dans un groupe de revenu ou de dépense. Vous construisez vous-même la présentation du compte de résultat à l'aide de groupes et de sous-totaux. Voir [Liste des comptes](/accountants/chart-of-accounts/).
 
 Les codes de compte sont facultatifs.
 
 ## Un compte d'attente plutôt que des erreurs de validation
 
-Manager préfère enregistrer un document incomplet et le signaler plutôt que de refuser de l'enregistrer. Une ligne sans compte, une entrée de journal déséquilibrée ou une importation bancaire non catégorisée porte le montant inexpliqué dans `Suspense`, qui n'apparaît dans l'onglet `Summary` que lorsqu'il présente un solde. Voir [Le compte d'attente](/accountants/suspense/).
+Manager préfère enregistrer un document incomplet et le signaler plutôt que de refuser de l'enregistrer. Une ligne sans compte, une entrée du journal déséquilibrée ou une importation bancaire non catégorisée porte le montant inexpliqué dans `Suspense`, qui n'apparaît dans l'onglet `Summary` que lorsqu'il présente un solde. Voir [Le compte d'attente](/accountants/suspense/).
 
 ## Des livres en comptabilité d'exercice, la comptabilité de caisse à la demande
 
@@ -49,17 +50,17 @@ Un reçu imputé à `Accounts receivable` pour un client, sans facture sélectio
 
 ## Les devises étrangères sont réévaluées dans les rapports, jamais par une écriture
 
-Les soldes en devise étrangère (comptes bancaires, clients, fournisseurs, employés, comptes spéciaux) sont convertis au dernier taux de change connu à la date du rapport ou avant, chaque fois qu'un rapport est généré. L'écart va dans `Foreign exchange gains (losses)`. Vous ne passez jamais d'écriture de réévaluation. Les montants réalisés et latents ne sont pas séparés dans le compte de résultat ; un rapport distinct donne la partie réalisée. Voir [Gains et pertes de change](/currencies/gains-and-losses/).
+Les soldes en devise étrangère (comptes bancaires, clients, fournisseurs, employés, comptes spéciaux) sont convertis au dernier taux de change connu à la date du rapport ou avant, chaque fois qu'un rapport est généré. L'écart va dans `Foreign exchange gains (losses)`. Vous ne passez jamais d'écriture de réévaluation. Les montants réalisés et latents ne sont pas séparés dans le compte de résultat ; un rapport distinct donne la partie réalisée. Voir [Gains et pertes de change](/currencies/gains-and-losses/).
 
-## Stocks : inventaire permanent, avec une étape de calcul des coûts que vous lancez
+## Stocks : inventaire permanent, avec une étape de calcul des coûts que vous lancez
 
-Les stocks sont tenus en inventaire permanent. Les achats débitent `Inventory on hand`. Les ventes comptabilisent le coût des ventes à la date de la facture à partir d'un coût unitaire daté. Ces coûts unitaires ne sont pas tenus à jour automatiquement : vous lancez `Inventory Cost Correction`, qui calcule un coût moyen pondéré mobile à partir de l'historique des transactions et les met à jour. Tant que vous ne l'avez pas fait, les ventes d'un item sans coût unitaire comptabilisent un coût nul. Voir [Calcul du coût des stocks](/inventory/costing/).
+Les stocks sont tenus en inventaire permanent. Les achats débitent `Inventory on hand`. Les ventes comptabilisent le coût des ventes à la date de la facture à partir d'un coût unitaire daté. Ces coûts unitaires ne sont pas tenus à jour automatiquement : vous lancez `Inventory Cost Correction`, qui calcule un coût moyen pondéré mobile à partir de l'historique des transactions et les met à jour. Tant que vous ne l'avez pas fait, les ventes d'un item sans coût unitaire comptabilisent un coût nul. Voir [Coût de l'inventaire](/inventory/costing/).
 
 Les quantités sont suivies selon deux dimensions, la propriété et la localisation physique, de sorte que les marchandises facturées mais non livrées restent visibles. Voir [Les quantités suivies par Manager](/inventory/quantities/).
 
 ## L'amortissement se saisit, il n'est pas planifié
 
-Il n'y a pas de calcul automatique des amortissements. Un rapport de travail calcule les montants selon la méthode dégressive et peut créer l'entrée pour vous ; dans tous les autres cas, vous saisissez le montant vous-même. Voir [Immobilisations et amortissement](/assets/fixed-assets/).
+Il n'y a pas de calcul automatique des amortissements. Un rapport de travail calcule les montants selon la méthode dégressive et peut créer l'entrée pour vous ; dans tous les autres cas, vous saisissez le montant vous-même. Voir [Immobilisations corporelles et amortissement](/assets/fixed-assets/).
 
 ## Les soldes d'ouverture n'ont pas de date
 
@@ -69,7 +70,7 @@ Les soldes d'ouverture se saisissent sous `Settings` → `Starting Balances`. Il
 
 - Un client qui utilise l'édition de bureau peut vous envoyer un fichier de sauvegarde. Vous l'importez, vous travaillez, puis vous lui renvoyez une sauvegarde. Une seule personne à la fois doit saisir des données.
 - Avec l'édition serveur ou l'édition Cloud, le client vous ajoute comme utilisateur. Voir [Utilisateurs et permissions](/admin/users-and-permissions/).
-- Les modifications en masse se font en copiant une liste dans un tableur, en la modifiant, puis en la recollant. Voir [Listes et outils de traitement par lots](/customize/lists-and-bulk-tools/).
+- Les modifications en masse se font en copiant une liste dans un tableur, en la modifiant, puis en la recollant. Voir [Listes et outils de traitement en lot](/customize/lists-and-bulk-tools/).
 
 ## Aide-mémoire
 
@@ -78,6 +79,6 @@ Les soldes d'ouverture se saisissent sous `Settings` → `Starting Balances`. Il
 | Voir la balance générale | `Reports` → `Trial Balance` |
 | Voir le grand livre d'un compte | Cliquez sur son solde dans `Summary`, ou `Reports` → `General Ledger Transactions` |
 | Passer une écriture d'ajustement | `Journal Entries` |
-| Voir ce qu'un document comptabilise | [Ce que comptabilise chaque transaction](/reference/postings/) |
+| Voir ce qu'un document comptabilise | [Les écritures de chaque transaction](/reference/postings/) |
 | Verrouiller une période | `Settings` → `Lock Date` |
 | Voir qui a modifié quoi | `History`, en haut à droite dans l'entreprise |

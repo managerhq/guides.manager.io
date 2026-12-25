@@ -1,6 +1,7 @@
 ---
 title: "Oceňovanie zásob"
 description: "Ako Manager zisťuje, koľko vás stál tovar, ktorý ste predali. Priemerná obstarávacia cena, jednotkové obstarávacie ceny a oprava obstarávacej ceny zásob, ktorú musíte spúšťať."
+sourceHash: "88594c6d35e8"
 ---
 Keď predáte položku, Manager potrebuje vedieť, koľko vás stála, aby mohol ukázať zisk. Ak ste tú istú položku v priebehu času kupovali za rôzne ceny, ktorá cena platí?
 
@@ -90,8 +91,8 @@ Kým opravu nespustíte, položka nemá jednotkovú obstarávaciu cenu a posledn
 | Nákupná faktúra, platba alebo nárok na výdavok s položkou | Pripočíta sumu riadka, prepočítanú na domácu menu výmenným kurzom dokladu, na účet `Inventory on hand` |
 | `Freight-in` na nákupnej faktúre | Pripočíta prepravu, clo a podobné náklady k skladovým položkám na tejto faktúre, rozdelené v pomere k hodnote jednotlivých riadkov |
 | Riadok nákupu s položkou a prázdnym poľom `Qty` | Pripočíta sumu k hodnote položky bez zmeny množstva. Pozrite [Prepravu fakturuje niekto iný](#freight-billed-by-someone-else) |
-| Vydaný dobropis | Odpočíta vrátenú sumu |
-| Výrobný príkaz | Obstarávacia cena dokončenej položky sú spotrebované materiály plus všetky ďalšie náklady, ktoré pridáte. Pozrite [Sety a výroba](/inventory/kits-and-production/) |
+| Ťarchopis | Odpočíta vrátenú sumu |
+| Výrobný príkaz | Obstarávacia cena dokončenej položky sú spotrebované materiály plus všetky ďalšie náklady, ktoré pridáte. Pozrite [Sety a výrobné príkazy](/inventory/kits-and-production/) |
 | Počiatočný zostatok | Množstvo vo vlastníctve × priemerná obstarávacia cena, ktorú zadáte |
 
 Daň, ktorú si môžete nárokovať späť, nie je súčasťou obstarávacej ceny.
@@ -125,7 +126,7 @@ Oba doklady môžu mať rôzne dátumy. Dodatočný náklad sa počíta od dátu
 
 ## Kedy sa náklad vykáže
 
-Náklady na predaj sa zaznamenajú k **dátumu faktúry** (alebo k dátumu príjmu, ak ide o predaj v hotovosti), nie k dátumu dodania. Príjem a náklad, ktorý k nemu patrí, sa dostanú do rovnakého obdobia.
+Náklady na predaj sa zaznamenajú k **dátumu faktúry** (alebo k dátumu príjmu, ak ide o predaj v hotovosti), nie k dátumu dodania. Výnos a náklad, ktorý k nemu patrí, sa dostanú do rovnakého obdobia.
 
 ## Aj počiatočný zostatok potrebuje jednotkovú obstarávaciu cenu
 

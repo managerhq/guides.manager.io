@@ -2,6 +2,7 @@
 title: "API a prístupové tokeny"
 navTitle: "API"
 description: "Umožnite inému softvéru čítať a zapisovať vaše údaje v Manageri. Čo API dokáže, ako získať prístupový token a kde nájdete referenčnú dokumentáciu."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager má programové rozhranie, API, cez ktoré môže s vašimi údajmi pracovať iný softvér: internetový obchod, ktorý vytvára faktúry, skript, ktorý importuje transakcie, alebo reportovací nástroj, ktorý číta zostatky.
 
@@ -65,6 +66,6 @@ Ak posielate požiadavky rýchlejšie, než ich server prijíma, odpovie stavom 
 
 [Rozšírenie](/customize/extensions/) je webová stránka zobrazená vnútri Managera, ktorá volá toto API ako prihlásený používateľ. Ak chcete nástroj pre ľudí, ktorí Manager používajú, a nie prepojenie s iným systémom, napíšte rozšírenie.
 
-## Tieto príručky sú dostupné aj pre agentov AI
+## Tieto návody sú dostupné aj pre agentov AI
 
-Každá príručka na tomto webe je zverejnená aj ako čistý Markdown, s indexom na [/llms.txt](/llms.txt) a so všetkým v jednom súbore na [/llms-full.txt](/llms-full.txt). Asistent AI, ktorý vám pomáha s Managerom alebo píše integráciu, si ich môže prečítať.
+Každý návod na tomto webe je zverejnený aj ako čistý Markdown, s indexom na [/llms.txt](/llms.txt) a so všetkým v jednom súbore na [/llms-full.txt](/llms-full.txt). Asistent AI, ktorý vám pomáha s Managerom alebo píše integráciu, si ich môže prečítať.

@@ -59,7 +59,7 @@ Experimente. O cliente abaixo tem três faturas por pagar. Indique um valor rece
 A mesma associação aplica-se às notas de crédito sem fatura escolhida e, do lado das compras, aos pagamentos que faz a fornecedores.
 
 ::: tip Quando indicar a fatura
-Deixe em automático quando o cliente simplesmente paga o que deve, começando pelo mais antigo. Indique a fatura quando o cliente lhe diz qual está a ser paga, sobretudo se ele contesta uma fatura mais antiga.
+Deixe em automático quando o cliente simplesmente paga o que deve, começando pelo mais antigo. Indique a fatura quando o cliente lhe diz qual é a fatura que paga, sobretudo se ele contesta uma fatura mais antiga.
 :::
 
 ## Adiantamentos e pagamentos antecipados
@@ -75,7 +75,7 @@ Até lá, o dinheiro não é receita. Está na sua conta bancária, mas é devid
 Pontos a ter em atenção:
 
 - **Não escolha nada em `Item`** na linha do adiantamento, mesmo que o adiantamento seja para mercadorias. Um item lançaria uma venda. A venda é lançada mais tarde, pela fatura.
-- **Imposto.** Um adiantamento normalmente não leva `Tax Code`, porque ainda nada foi fornecido. Algumas autoridades fiscais tributam os adiantamentos no momento em que são recebidos. Verifique a regra que se aplica no seu caso.
+- **Imposto.** Um adiantamento normalmente não leva `Tax Code`, porque ainda nada foi fornecido. Algumas autoridades tributárias tributam os adiantamentos no momento em que são recebidos. Verifique a regra que se aplica no seu caso.
 - **É outra pessoa que paga o adiantamento.** Defina `Paid by` como `Other` e escreva o nome de quem paga. Na linha de `Accounts receivable` pode então escolher qualquer cliente.
 - **O adiantamento só é usado por uma fatura.** Se mais tarde lançar a venda como um simples recibo para uma conta de receita, o adiantamento fica intacto na conta do cliente. Emita uma fatura para a venda e lance um recibo nessa fatura pela parte que o adiantamento não cobriu.
 - **O cliente tem faturas mais antigas por pagar.** Um adiantamento lançado desta forma é aplicado primeiro a essas faturas, começando pela data de vencimento mais antiga, o que pode não ser o que foi combinado. Para evitar isso, mantenha o adiantamento fora de `Accounts receivable`, como se descreve a seguir.
@@ -146,7 +146,7 @@ Uma fatura `Overpaid` não significa que o total do cliente esteja errado. O val
 | O cliente devolveu mercadorias ou foi combinada uma redução | Uma [nota de crédito](/sales/credit-notes/) |
 | O cliente reteve imposto no pagamento | [Retenção na fonte](/tax/withholding-tax/) |
 | Deve dinheiro à mesma entidade como fornecedor e combinam compensar os valores | Um movimento do diário: débito em `Accounts payable` → fornecedor, crédito em `Accounts receivable` → cliente |
-| A dívida nunca será paga | Dê-a como perdida: veja [Movimentos do diário](/accountants/journal-entries/) |
+| A dívida nunca será paga | Dê-a como perdida: consulte [Movimentos do diário](/accountants/journal-entries/) |
 | O banco descontou uma comissão do pagamento | Duas linhas no recibo: `Accounts receivable` pelo valor total da fatura, e uma linha negativa para uma conta de despesas bancárias pela comissão |
 
 ## Pagamentos que chegam numa importação bancária

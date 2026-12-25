@@ -1,6 +1,7 @@
 ---
 title: "Import bankových výpisov"
 description: "Stiahnite si z banky súbor s výpisom, importujte ho a premeňte jeho riadky na kategorizované príjmy a platby."
+sourceHash: "620e975c6a2b"
 ---
 Namiesto ručného zadávania každého príjmu a platby si môžete z banky stiahnuť súbor a nechať Manager, aby ich vytvoril. Vy mu potom poviete, čoho sa každý z nich týkal.
 
@@ -66,11 +67,11 @@ Pri každom riadku sú tri možnosti:
 
 | Situácia | Čo urobiť |
 |---|---|
-| Zodpovedá mu bankové pravidlo | Manager zobrazí účet, ktorý pravidlo navrhuje. Začiarknite riadok |
+| Zodpovedá mu bankové pravidlo | Manager zobrazí účet, ktorý pravidlo navrhuje. Zaškrtnite riadok |
 | Nezodpovedá mu žiadne pravidlo a takáto transakcia sa bude opakovať | Vytvorte z riadka pravidlo. Popis riadka sa doň vyplní za vás. Pozrite [Bankové pravidlá](/banking/bank-rules/) |
 | Jednorazová transakcia | Otvorte transakciu cez `Edit` a vyberte účet |
 
-Keď ste začiarkli riadky, ktorých návrhy sú správne, kliknite na `Batch Update`. Manager použije navrhnuté účty na všetky naraz.
+Keď ste zaškrtli riadky, ktorých návrhy sú správne, kliknite na `Batch Update`. Manager použije navrhnuté účty na všetky naraz.
 
 To isté zopakujte pri platbách.
 
@@ -97,7 +98,7 @@ Prejdite si, čo sa importovalo a ako sa to kategorizovalo. Pravidlo môže zach
 
 ## 5. Skontrolujte zostatok
 
-Po kategorizácii porovnajte `Cleared balance` účtu so záverečným zostatkom na bankovom výpise. Mali by sa rovnať. Potom to formálne zaznamenajte [bankovým zmierením](/banking/reconciliation/).
+Po kategorizácii porovnajte `Cleared balance` účtu so záverečným zostatkom na bankovom výpise. Mali by sa rovnať. Potom to formálne zaznamenajte [odsúhlasením bankového účtu](/banking/reconciliation/).
 
 ## Vrátenie importu späť
 

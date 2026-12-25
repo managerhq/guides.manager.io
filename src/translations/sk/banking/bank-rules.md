@@ -1,6 +1,7 @@
 ---
 title: "Bankové pravidlá"
 description: "Naučte Manager kategorizovať importované bankové transakcie za vás podľa slov v ich popise."
+sourceHash: "aab639849be3"
 ---
 Bankové pravidlo hovorí: „keď importovaná transakcia vyzerá takto, kategorizuj ju takto“. Po niekoľkých mesiacoch vytvárania pravidiel sa väčšina každého importu kategorizuje sama.
 
@@ -58,7 +59,7 @@ Ak chcete transakciu rozdeliť, pridajte viac riadkov. Každý riadok má buď p
 - Zaplatené od: zákazník Blue Harbour Café
 - Riadok: účet `Accounts receivable` → Blue Harbour Café
 
-Manager potom peniaze priradí k najstaršej neuhradenej faktúre tohto zákazníka. Pozrite [Prijímanie úhrad](/sales/getting-paid/).
+Manager potom peniaze priradí k najstaršej neuhradenej faktúre tohto zákazníka. Pozrite [Prijímanie platieb](/sales/getting-paid/).
 
 ## Keď zodpovedá viac pravidiel
 
@@ -69,10 +70,10 @@ Manager použije to najkonkrétnejšie: pravidlo, ktorého slová z popisu sú s
 1. Na karte `Bank and Cash Accounts` kliknite na číslo v stĺpci `Uncategorized Receipts` alebo `Uncategorized Payments`.
 2. Riadky, ktorým zodpovedá nejaké pravidlo, zobrazujú navrhnutý účet.
 3. Ak je návrh nesprávny, lebo je nesprávne pravidlo, kliknite v riadku na `Edit Bank Rule` a pravidlo opravte.
-4. Začiarknite riadky, s ktorými súhlasíte, alebo začiarknite všetky.
+4. Zaškrtnite riadky, s ktorými súhlasíte, alebo zaškrtnite všetky.
 5. Kliknite na `Batch Update`.
 
-Transakcie, ktoré kategorizujete ručne cez `Edit`, zo zoznamu hneď zmiznú, takže začiarkujete spravidla len to, čomu zodpovedali pravidlá.
+Transakcie, ktoré kategorizujete ručne cez `Edit`, zo zoznamu hneď zmiznú, takže zaškrtávete spravidla len to, čomu zodpovedali pravidlá.
 
 ## Tipy na dobré pravidlá
 

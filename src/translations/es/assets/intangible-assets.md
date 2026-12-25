@@ -2,6 +2,7 @@
 title: "Activos intangibles y amortización"
 navTitle: "Activos intangibles"
 description: "Software, licencias, patentes y fondo de comercio. La misma idea que los activos fijos, para cosas que no se pueden tocar."
+sourceHash: "d767ff305c8a"
 ---
 Un activo intangible es algo valioso que no tiene forma física y dura más de un año: software comprado, una licencia, una patente, una marca registrada, un derecho de franquicia, el fondo de comercio surgido al comprar una empresa.
 

@@ -1,15 +1,15 @@
 {
   "skip": "Preskočiť na obsah",
-  "search": "Hľadať v príručkách",
-  "noResults": "Žiadna príručka nespomína „{query}“. Skúste kratšie slovo alebo sa opýtajte na fóre.",
+  "search": "Hľadať v návodoch",
+  "noResults": "Žiadny návod nespomína „{query}“. Skúste kratšie slovo alebo sa opýtajte na fóre.",
   "forum": "Fórum",
   "download": "Stiahnuť",
   "language": "Jazyk",
   "operatedBy": "{name} prevádzkuje {legalName}",
   "forAi": "Pre agentov AI",
   "privacy": "Zásady ochrany osobných údajov",
-  "guides": "Príručky",
-  "allGuides": "Všetky príručky",
+  "guides": "Návody",
+  "allGuides": "Všetky návody",
   "previous": "Predchádzajúca",
   "next": "Ďalšia",
   "onThisPage": "Na tejto stránke",
@@ -21,18 +21,18 @@
   "labelHint": "Názvy tlačidiel, kariet a polí sa zobrazujú tak, ako ich v tomto jazyku uvádza Manager. Keď na niektorý ukážete myšou, zobrazí sa v angličtine.",
   "inEnglish": "po anglicky",
   "home": {
-    "description": "Naučte sa pracovať s účtovným softvérom Manager.io od prvej faktúry až po koncoročné výkazy. Zrozumiteľné príručky s interaktívnymi príkladmi pre majiteľov firiem a účtovníkov.",
+    "description": "Naučte sa pracovať s účtovným softvérom Manager.io od prvej faktúry až po koncoročné výkazy. Zrozumiteľné návody s interaktívnymi príkladmi pre majiteľov firiem a účtovníkov.",
     "title": "Naučte sa Manager, jeden jasný krok za druhým",
-    "intro": "Všetko, čo potrebujete na vedenie účtovníctva v Manager.io: od inštalácie a odoslania prvej faktúry až po sklad, cudzie meny a koniec roka. Mnohé príručky obsahujú príklady, ktoré môžete meniť a sledovať, ako na to reagujú účty.",
+    "intro": "Všetko, čo potrebujete na vedenie účtovníctva v Manager.io: od inštalácie a odoslania prvej faktúry až po sklad, cudzie meny a koniec roka. Mnohé návody obsahujú príklady, ktoré môžete meniť a sledovať, ako na to reagujú účty.",
     "card1Label": "Som v Manageri nový",
     "card1Title": "Začnite tu",
-    "card1Text": "Nainštalujte Manager, vytvorte firmu a zhruba za pol hodiny zaevidujte predaj a výdavok.",
+    "card1Text": "Nainštalujte Manager, vytvorte firmu a zhruba za pol hodiny zaevidujte predaj a náklad.",
     "card2Label": "Vediem firmu",
     "card2Title": "Základy účtovníctva",
     "card2Text": "Nepotrebujete žiadne účtovné vzdelanie. Zistite, čo čísla znamenajú, tak, že sa s nimi pohráte.",
     "card3Label": "Som účtovník",
     "card3Title": "Manager pre účtovníkov",
-    "card3Text": "Strany Má dať a Dal poznáte. Pozrite sa, ako v Manageri funguje hlavná kniha, kontrolné účty a koniec roka."
+    "card3Text": "Debet a kredit poznáte. Pozrite sa, ako v Manageri funguje hlavná kniha, kontrolné účty a koniec roka."
   },
   "notFound": {
     "title": "Stránka sa nenašla",
@@ -62,15 +62,15 @@
     },
     "banking": {
       "title": "Banka a hotovosť",
-      "description": "Bankové účty, príjmy, platby, importy výpisov, bankové pravidlá a bankové zmierenie."
+      "description": "Bankové účty, príjmy, platby, importy výpisov, bankové pravidlá a odsúhlasenie bankových účtov."
     },
     "sales": {
       "title": "Predaj",
-      "description": "Zákazníci, ponuky, objednávky, faktúry, dobropisy a inkaso platieb."
+      "description": "Zákazníci, ponuky, objednávky, faktúry, dobropisy a prijímanie platieb."
     },
     "purchases": {
       "title": "Nákupy",
-      "description": "Dodávatelia, nákupné objednávky, nákupné faktúry, dobropisy od dodávateľov a nároky na výdavky."
+      "description": "Dodávatelia, nákupné objednávky, nákupné faktúry, ťarchopisy a nároky na výdavky."
     },
     "inventory": {
       "title": "Sklad",
@@ -98,7 +98,7 @@
     },
     "customize": {
       "title": "Prispôsobiť",
-      "description": "Vlastné polia, témy, pätičky, e-mail, opakujúce sa transakcie a hromadné nástroje."
+      "description": "Vlastné polia, témy, päty, e-mail, opakujúce sa transakcie a hromadné nástroje."
     },
     "admin": {
       "title": "Údaje, používatelia a verzie",

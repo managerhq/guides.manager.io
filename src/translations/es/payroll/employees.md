@@ -1,6 +1,7 @@
 ---
 title: "Empleados"
 description: "Añada a las personas a las que paga y entienda el saldo que Manager lleva de cada una."
+sourceHash: "8b2e4ff1237c"
 ---
 La pestaña `Employees` contiene a las personas de su nómina. Manager lleva un saldo acumulado de cada una: lo que la empresa le debe, o lo que ella le debe a la empresa.
 

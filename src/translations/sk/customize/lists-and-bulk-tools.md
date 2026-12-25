@@ -1,6 +1,7 @@
 ---
 title: "Zoznamy a hromadné nástroje"
 description: "Vyberte si stĺpce, nastavte predvolené hodnoty pre nové záznamy, exportujte do tabuľkového procesora a vytvárajte, meňte alebo mažte mnoho záznamov naraz."
+sourceHash: "38eaa623057d"
 ---
 Štyri malé tlačidlá vpravo dole pri každom zozname zastanú veľa práce: `Edit columns`, `Form Defaults`, `Batch Operations` a `Copy to clipboard`.
 
@@ -9,7 +10,7 @@ description: "Vyberte si stĺpce, nastavte predvolené hodnoty pre nové záznam
 Každý zoznam dokáže zobraziť oveľa viac stĺpcov, než koľko ukazuje na začiatku.
 
 1. Kliknite na `Edit columns`.
-2. Začiarknite stĺpce, ktoré sa majú zobraziť. Ich poradie zmeníte ťahaním.
+2. Zaškrtnite stĺpce, ktoré sa majú zobraziť. Ich poradie zmeníte ťahaním.
 3. Kliknite na `Update`.
 
 Ako stĺpce sa ponúkajú aj vlastné polia. Rovnako aj stĺpec `Timestamp`, ktorý ukazuje, kedy bol každý záznam naposledy zmenený.
@@ -56,8 +57,8 @@ Najužitočnejšie predvolené hodnoty:
 
 | Karta | Predvolená hodnota |
 |---|---|
-| `Sales Invoices` | Začiarknuté `Automatic reference`; vaša obvyklá lehota v poli `Due date`; päta s platobnými údajmi; `Also acts as delivery note`, ak nepoužívate dodacie listy |
-| `Purchase Invoices` | `Also acts as goods receipt`, ak nepoužívate príjmy skladových položiek |
+| `Sales Invoices` | Zaškrtnuté `Automatic reference`; vaša obvyklá lehota v poli `Due date`; päta s platobnými údajmi; `Also acts as delivery note`, ak nepoužívate dodacie listy |
+| `Purchase Invoices` | `Also acts as goods receipt`, ak nepoužívate príjemky |
 | `Sales Quotes` | `Automatic reference`; počet dní v poli `Valid for` |
 | `Receipts`, `Payments` | Váš hlavný bankový účet |
 | Ktorýkoľvek doklad | `Custom theme`; hodnoty vlastných polí |
@@ -72,7 +73,7 @@ Predvolené hodnoty ovplyvňujú len nové záznamy. Ak chcete zmeniť existujú
 
 ### Referenčné čísla
 
-Do poľa `Reference` na doklade možno zadať ľubovoľný text: vaše vlastné číslo, číslo šeku, číslo faktúry dodávateľa. Ak namiesto toho začiarknete `Automatic reference`, Manager číslo doplní, keď kliknete na `Create`.
+Do poľa `Reference` na doklade možno zadať ľubovoľný text: vaše vlastné číslo, číslo šeku, číslo faktúry dodávateľa. Ak namiesto toho zaškrtnete `Automatic reference`, Manager číslo doplní, keď kliknete na `Create`.
 
 Automatické číslo je o jedna vyššie než najvyššie číslo, ktoré sa už na danom druhu dokladu použilo. Pri hľadaní najvyššieho čísla si Manager v každej existujúcej referencii všíma len číslice a písmená a interpunkciu ignoruje.
 
@@ -82,7 +83,7 @@ Ak ste poslednú faktúru zadali ako „INV2018-45“, Manager to prečíta ako 
 
 Každý druh dokladu má vlastný číselný rad. Predajné faktúry môžete číslovať automaticky a na nákupných faktúrach naďalej zadávať čísla samotných dodávateľov.
 
-Ak chcete rad začať od určitého čísla, zadajte toto číslo na prvom doklade a `Automatic reference` začiarknite od druhého dokladu.
+Ak chcete rad začať od určitého čísla, zadajte toto číslo na prvom doklade a `Automatic reference` zaškrtnite od druhého dokladu.
 
 ## Skopírovanie do schránky
 
@@ -97,7 +98,7 @@ Rozbaľovací zoznam `Batch Operations` ponúka:
 | `Batch Create` | Vytvorí mnoho záznamov z riadkov tabuľky |
 | `Batch Update` | Zmení mnoho existujúcich záznamov z riadkov tabuľky |
 | `Batch Recode` | Zmení jedno pole na rovnakú hodnotu pri mnohých záznamoch. Presun riadkov príjmov a platieb na iný účet opisuje `Find & recode` v návode [Príjmy a platby](/banking/receipts-and-payments/) |
-| `Batch Delete` | Vymaže záznamy, ktoré začiarknete |
+| `Batch Delete` | Vymaže záznamy, ktoré zaškrtnete |
 | `Batch View` | Zobrazí mnoho dokladov na jednej stránke, na tlač |
 
 ::: warning Najprv zálohujte
@@ -133,7 +134,7 @@ Rovnaký postup tam a späť, len sa začína od existujúcich údajov.
 3. Vložte ich do tabuľkového procesora a zmeňte, čo potrebujete. **Stĺpec s kľúčom nemeňte ani nemažte** a ponechajte aj všetky ostatné stĺpce, aj tie, ktoré nemeníte. Riadky, ktoré nechcete meniť, môžete vymazať.
 4. Všetko skopírujte späť, kliknite na `Next`, skontrolujte a kliknite na `Batch Update`.
 
-Typické použitia: nové predajné ceny všetkých položiek; kontrolný účet pre mnohých zákazníkov; začiarknutie `Also acts as delivery note` na všetkých minulých faktúrach.
+Typické použitia: nové predajné ceny všetkých položiek; kontrolný účet pre mnohých zákazníkov; zaškrtnutie `Also acts as delivery note` na všetkých minulých faktúrach.
 
 `Batch Update` nedokáže záznamy pridávať, pretože nový riadok nemá kľúč. Na to použite `Batch Create`.
 
@@ -143,7 +144,7 @@ Nastaví jedno pole na jednu hodnotu pri všetkých záznamoch, ktoré vyberiete
 
 ### Hromadné vymazanie
 
-Začiarknite záznamy a potvrďte. Záznamy chránené [dátumom uzamknutia](/accountants/lock-date/) a záznamy, od ktorých závisia iné záznamy, sa vymazať nedajú.
+Zaškrtnite záznamy a potvrďte. Záznamy chránené [dátumom uzamknutia](/accountants/lock-date/) a záznamy, od ktorých závisia iné záznamy, sa vymazať nedajú.
 
 Typické použitia: odstránenie bankového výpisu, ktorý bol importovaný dvakrát alebo do nesprávneho účtu, a vyčistenie vzorových záznamov. Najprv použite `Search`, aby boli v zozname len riadky, ktoré naozaj chcete vymazať.
 
@@ -152,7 +153,7 @@ Typické použitia: odstránenie bankového výpisu, ktorý bol importovaný dva
 Zobrazí vybrané doklady jeden za druhým na jedinej stránke. Vytlačením stránky ich vytlačíte všetky: faktúry za mesiac, výplatné pásky z jedného výplatného termínu, dodacie listy za deň. Ak ich chcete mať všetky v jednom PDF, dajte tlačiť a vyberte tlačiareň „Uložiť ako PDF“ vo svojom počítači.
 
 ::: example
-Zákazník prestal platiť. Na karte `Sales Invoices` vyhľadajte jeho meno, vyberte `Batch View`, začiarknite faktúry po splatnosti a vytlačte jednu sadu kópií, ktorú pošlete s upomienkou.
+Zákazník prestal platiť. Na karte `Sales Invoices` vyhľadajte jeho meno, vyberte `Batch View`, zaškrtnite faktúry po splatnosti a vytlačte jednu sadu kópií, ktorú pošlete s upomienkou.
 :::
 
 ## Klonovanie a skopírovanie do iného dokladu
@@ -160,7 +161,7 @@ Zákazník prestal platiť. Na karte `Sales Invoices` vyhľadajte jeho meno, vyb
 Na obrazovke zobrazenia dokladu:
 
 - `Clone` založí nový doklad rovnakého druhu s rovnakým obsahom.
-- `Copy to` z neho založí doklad iného druhu: z ponuky objednávku, z objednávky faktúru, z faktúry prijatý dobropis, z faktúry príjem, z ktoréhokoľvek dokladu opakujúcu sa transakciu.
+- `Copy to` z neho založí doklad iného druhu: z ponuky objednávku, z objednávky faktúru, z faktúry dobropis, z faktúry príjem, z ktoréhokoľvek dokladu opakujúcu sa transakciu.
 
 Ani jedno z nich nič neuloží, kým nekliknete na `Create`, takže nový doklad môžete najprv upraviť.
 
@@ -183,9 +184,9 @@ Na obrazovke zobrazenia dokladu a záznamov, ako sú zákazníci, dodávatelia a
 - Ak chcete prílohu pridať, kliknite na `New Attachment` v dolnej časti obrazovky zobrazenia a vyberte súbor, alebo súbor do tejto oblasti presuňte myšou.
 - Kliknutím na názov prílohy ju otvoríte. Jej odstránenie zo záznamu sa nedotkne pôvodného súboru vo vašom počítači.
 - `Attachments` vpravo hore vo firme uvádza každý priložený súbor spolu so záznamom, ku ktorému patrí. Ak chcete niektorý premenovať, použite tam `Edit`.
-- Keď doklad [posielate emailom](/customize/email/), môžete s ním poslať aj jeho prílohy.
+- Keď doklad [posielate e-mailom](/customize/email/), môžete s ním poslať aj jeho prílohy.
 
-Priložené súbory sa ukladajú oddelene od ostatných údajov vašej firmy. Pri vytváraní [zálohy](/admin/backup/) začiarknite `Attachments`, inak sa do nej nedostanú.
+Priložené súbory sa ukladajú oddelene od ostatných údajov vašej firmy. Pri vytváraní [zálohy](/admin/backup/) zaškrtnite `Attachments`, inak sa do nej nedostanú.
 
 ## Priečinky
 

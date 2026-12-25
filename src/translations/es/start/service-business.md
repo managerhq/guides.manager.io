@@ -2,6 +2,7 @@
 title: "Configurar una empresa unipersonal de servicios"
 navTitle: "Una empresa unipersonal de servicios"
 description: "Una configuración para profesionales independientes, consultores, técnicos de oficios y otros trabajadores por cuenta propia que venden su tiempo. Qué pestañas activar, qué cuentas crear y qué dejar fuera."
+sourceHash: "dbb04d141310"
 ---
 Esta configuración le conviene si trabaja por cuenta propia y vende servicios: un contador, un abogado, un consultor, un plomero, un carpintero, un técnico de reparaciones, un diseñador, un programador. No mantiene inventario, no tiene empleados, por lo general paga las cosas en el momento de comprarlas y no tiene socios.
 

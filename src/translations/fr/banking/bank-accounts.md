@@ -1,6 +1,7 @@
 ---
 title: "Comptes bancaires et de trésorerie"
 description: "Ajoutez vos comptes bancaires, vos caisses et vos cartes de crédit, et comprenez les soldes que Manager affiche pour chacun."
+sourceHash: "cf1b30d7cb99"
 ---
 Dans Manager, un compte bancaire ou de trésorerie est tout endroit où l'entreprise conserve de l'argent : un compte courant, un compte d'épargne, une caisse, une petite caisse, un service de paiement tel que PayPal ou une carte de crédit. Manager les traite tous de la même façon.
 
@@ -26,7 +27,7 @@ Activez l'onglet `Bank and Cash Accounts` avec `Customize` si ce n'est pas déj�
 Un nouveau compte a un solde nul. Pour saisir l'argent qui s'y trouve déjà, allez dans `Settings` → `Starting Balances` → `Bank and Cash Accounts`. Voir [Soldes d'ouverture](/accountants/starting-balances/).
 
 ::: note N'ajoutez que les comptes qui appartiennent à l'entreprise
-N'ajoutez pas un compte bancaire personnel ou une carte personnelle qui ne sert à l'entreprise que de temps en temps. Enregistrez plutôt ce qui a été acheté avec comme une [demande de remboursement](/purchases/expense-claims/).
+N'ajoutez pas un compte bancaire personnel ou une carte personnelle qui ne sert à l'entreprise que de temps en temps. Enregistrez plutôt ce qui a été acheté avec comme une [note de frais](/purchases/expense-claims/).
 :::
 
 L'ajout de votre premier compte crée deux comptes dans votre liste des comptes : `Cash & cash equivalents`, qui totalise au bilan tous vos comptes bancaires et de trésorerie, et `Inter Account Transfers`, expliqué dans [Transferts entre comptes](/banking/transfers/).

@@ -2,6 +2,7 @@
 title: "Časté otázky a problémy"
 navTitle: "Časté otázky"
 description: "Stručné odpovede na otázky, ktoré ľudia kladú najčastejšie, každá s odkazom na podrobný návod."
+sourceHash: "2faf14128f93"
 ---
 ## Začíname
 
@@ -35,7 +36,7 @@ description: "Stručné odpovede na otázky, ktoré ľudia kladú najčastejšie
 
 ## Banka
 
-**Zostatok v Manageri nesedí so zostatkom v banke.** S výpisom porovnávajte `Cleared balance`, nie `Actual balance`, a potom účet odsúhlaste. Pozrite si [Bankové zmierenie](/banking/reconciliation/).
+**Zostatok v Manageri nesedí so zostatkom v banke.** S výpisom porovnávajte `Cleared balance`, nie `Actual balance`, a potom účet odsúhlaste. Pozrite si [Odsúhlasenie bankového účtu](/banking/reconciliation/).
 
 **Ten istý výpis sa importoval dvakrát.** Riadky s rovnakým dátumom a sumou, aké už majú existujúce zúčtované transakcie, sa preskočia, takže zvyčajne sa nič nezdvojí. Pozrite si [Import bankových výpisov](/banking/import-bank-statements/).
 
@@ -55,13 +56,13 @@ description: "Stručné odpovede na otázky, ktoré ľudia kladú najčastejšie
 
 **Automatické číslo faktúry preskočilo na obrovské číslo.** Niektorá staršia faktúra má v referencii písmená alebo interpunkciu, napríklad „INV2018-45“. Manager číta iba číslice, takže ju počíta ako 201845. Zmeňte túto referenciu na obyčajné číslo. Pozrite si [Zoznamy a hromadné nástroje](/customize/lists-and-bulk-tools/).
 
-**Ako dostanem na faktúry svoje bankové údaje?** Pomocou pätičky. Pozrite si [Témy a päty](/customize/themes-and-footers/).
+**Ako dostanem na faktúry svoje bankové údaje?** Pomocou päty. Pozrite si [Témy a päty](/customize/themes-and-footers/).
 
-**Môžem s faktúrou poslanou e-mailom odoslať aj ďalšie súbory?** Áno. Najprv ich priložte k faktúre a potom ich označte na obrazovke e-mailu. Pozrite si [Email](/customize/email/).
+**Môžem s faktúrou poslanou e-mailom odoslať aj ďalšie súbory?** Áno. Najprv ich priložte k faktúre a potom ich označte na obrazovke e-mailu. Pozrite si [E-mail](/customize/email/).
 
 **Vidím, či si zákazník môj e-mail otvoril?** Nie. Zoznam `Emails` ukazuje, čo bolo odoslané, komu a kedy.
 
-**Môžem do šablóny e-mailu vložiť meno zákazníka?** Nie. Jediný zástupný symbol je `{{reference}}`, teda číslo dokladu. Pozrite si [Email](/customize/email/).
+**Môžem do šablóny e-mailu vložiť meno zákazníka?** Nie. Jediný zástupný symbol je `{{reference}}`, teda číslo dokladu. Pozrite si [E-mail](/customize/email/).
 
 **Ako odpíšem nedobytnú pohľadávku?** Pozrite si [Účtovné zápisy](/accountants/journal-entries/).
 
@@ -69,7 +70,7 @@ description: "Stručné odpovede na otázky, ktoré ľudia kladú najčastejšie
 
 ## Sklad
 
-**Množstvo na sklade sa nikdy nemení.** Označte `Also acts as delivery note` na predajných faktúrach a `Also acts as goods receipt` na nákupných faktúrach, alebo používajte dodacie listy a príjmy skladových položiek. Pozrite si [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
+**Množstvo na sklade sa nikdy nemení.** Označte `Also acts as delivery note` na predajných faktúrach a `Also acts as goods receipt` na nákupných faktúrach, alebo používajte dodacie listy a príjemky. Pozrite si [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
 
 **Náklady na predaj sú nulové.** Spustite `Inventory Cost Correction`. Pozrite si [Oceňovanie zásob](/inventory/costing/).
 

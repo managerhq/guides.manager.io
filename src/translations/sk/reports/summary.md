@@ -1,6 +1,7 @@
 ---
 title: "Karta Súhrn"
 description: "Ako čítať prvú obrazovku každej firmy, nastaviť obdobie, ktoré pokrýva, a použiť ju na hľadanie problémov."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` je prvá karta každej firmy. Ukazuje vaše dva hlavné finančné výkazy vedľa seba, vždy aktuálne:
 

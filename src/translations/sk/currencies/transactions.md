@@ -1,6 +1,7 @@
 ---
 title: "Transakcie v cudzej mene"
 description: "Faktúry, príjmy, platby a prevody v cudzej mene vrátane úhrady zahraničnej faktúry z bankového účtu v domácej mene."
+sourceHash: "0b6732fe6993"
 ---
 Transakcia v cudzej mene sa zadáva rovnako ako každá iná, len s jedným alebo dvoma poľami navyše. Ktoré polia sa objavia, závisí od mien toho, čoho sa transakcia týka.
 
@@ -92,4 +93,4 @@ Zásoby a dlhodobý majetok sa vždy vedú v domácej mene. Zahraničná nákupn
 
 ## Tlač zahraničnej faktúry so súčtom v domácej mene
 
-Na predajnej faktúre zahraničnému zákazníkovi začiarknite `Total amount in base currency`, ak chcete vytlačiť súčet aj vo vlastnej mene. Niektoré daňové úrady to vyžadujú.
+Na predajnej faktúre zahraničnému zákazníkovi zaškrtnite `Total amount in base currency`, ak chcete vytlačiť súčet aj vo vlastnej mene. Niektoré daňové úrady to vyžadujú.

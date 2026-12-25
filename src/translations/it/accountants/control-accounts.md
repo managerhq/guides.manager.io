@@ -76,7 +76,7 @@ Un'azienda vuole terreni e fabbricati, automezzi e mobili su righe separate, cia
 1. In `Settings` → `Control Accounts`, creare tre conti di controllo per le immobilizzazioni al costo: «Terreni e fabbricati», «Automezzi» e «Mobili».
 2. Crearne altri tre per il fondo ammortamento: «Terreni e fabbricati, fondo ammortamento» e lo stesso per gli altri due.
 3. Mettere tutti e sei nello stesso gruppo dello stato patrimoniale, così ogni riga di costo sta accanto alla sua riga di ammortamento.
-4. Modificare ogni cespite nella scheda `Fixed Assets` e scegliere i suoi due conti di controllo.
+4. Modificare ogni immobilizzazione nella scheda `Fixed Assets` e scegliere i suoi due conti di controllo.
 :::
 
 ::: example Una carta di credito

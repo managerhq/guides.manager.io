@@ -2,7 +2,7 @@
 title: "Prospetti di bilancio"
 description: "Come creare conto economico, stato patrimoniale, stato dei flussi di cassa e prospetto delle variazioni del patrimonio netto, con colonne comparative."
 ---
-I prospetti di bilancio sono i rendiconti da consegnare a proprietari, banche e autorità fiscali. Si trovano nella scheda `Reports`, sotto `Financial Statements`.
+I prospetti di bilancio sono i rendiconti da consegnare a titolari, banche e autorità fiscali. Si trovano nella scheda `Reports`, sotto `Financial Statements`.
 
 ## Come funzionano i rendiconti in Manager
 
@@ -85,7 +85,7 @@ Spiega perché il saldo bancario è cambiato in un periodo, in tre sezioni:
 |---|---|
 | Attività operativa | Denaro incassato dai clienti, denaro pagato a fornitori e personale, imposte |
 | Attività di investimento | Acquisto e vendita di attrezzature e investimenti |
-| Attività di finanziamento | Prestiti ricevuti e rimborsati, apporti e prelievi dei proprietari |
+| Attività di finanziamento | Prestiti ricevuti e rimborsati, apporti e prelievi dei titolari |
 
 Esiste in due forme: `Direct method`, che elenca il denaro incassato e pagato, e `Indirect method`, che parte dall'utile e lo rettifica per le voci che non sono movimenti di cassa.
 
@@ -95,7 +95,7 @@ La sezione in cui ricadono i movimenti di un conto si imposta sul conto stesso, 
 
 Per ogni conto di patrimonio netto, in un periodo: saldo iniziale, movimenti, saldo finale. Per `Retained earnings` mostra l'utile o la perdita del periodo su una riga a sé. È qui che l'utile dell'anno si vede separato da quello degli anni precedenti.
 
-## Bilancio di Verifica e contabilità generale
+## Bilancio di Verifica e libro mastro
 
 Sotto `General Ledger`:
 

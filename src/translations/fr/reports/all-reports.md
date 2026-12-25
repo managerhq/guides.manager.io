@@ -1,6 +1,7 @@
 ---
 title: "Tous les rapports"
 description: "Tous les rapports intégrés, regroupés comme dans l'onglet Rapports, avec ce que chacun montre et quand l'utiliser."
+sourceHash: "c36742b912e4"
 ---
 L'onglet `Reports` regroupe les rapports sous des titres. Un rapport n'apparaît que lorsque la fonctionnalité dont il dépend est utilisée : les rapports d'inventaire apparaissent dès que vous avez l'onglet `Inventory Items`, les rapports de taxe dès que vous avez un code de taxation.
 

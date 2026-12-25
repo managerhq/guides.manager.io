@@ -2,12 +2,13 @@
 title: "Koniec roka a zadržané zisky"
 navTitle: "Koniec roka"
 description: "Manager nemá uzávierkový zápis. Ako fungujú zadržané zisky, čo urobiť na konci účtovného roka a kontrolný zoznam."
+sourceHash: "44fa56712d7b"
 ---
-V mnohých účtovných systémoch sa „uzatvára rok“: proces presunie zisk za rok do zadržaných ziskov a vynuluje príjmové a nákladové účty. Manager taký proces nemá, pretože ho nepotrebuje.
+V mnohých účtovných systémoch sa „uzatvára rok“: proces presunie zisk za rok do zadržaných ziskov a vynuluje výnosové a nákladové účty. Manager taký proces nemá, pretože ho nepotrebuje.
 
 ## Ako to funguje
 
-Každá suma zaúčtovaná na príjmový alebo nákladový účet sa v tom istom okamihu započíta aj do účtu `Retained earnings` v súvahe.
+Každá suma zaúčtovaná na výnosový alebo nákladový účet sa v tom istom okamihu započíta aj do účtu `Retained earnings` v súvahe.
 
 Preto:
 
@@ -41,11 +42,11 @@ Súvaha ukazuje jeden údaj `Retained earnings`. Ak chcete vidieť, z čoho sa s
 
 | Podnik | Čo sa zvyčajne deje | Ako |
 |---|---|---|
-| Živnostník | Zisk patrí vlastníkovi. Mnohí ho nechávajú na účte `Retained earnings`; niektorí ho presúvajú na kapitálový účet vlastníka | Účtovný zápis: na ťarchu účtu `Retained earnings`, v prospech účtu `Capital Accounts` → vlastník |
-| Osobná spoločnosť | Zisk sa delí medzi spoločníkov podľa zmluvy | Účtovný zápis: na ťarchu účtu `Retained earnings`, v prospech kapitálového účtu každého spoločníka |
-| Kapitálová spoločnosť | Zisk zostáva na účte `Retained earnings`, kým sa neschváli dividenda | Účtovný zápis: na ťarchu účtu `Retained earnings`, v prospech účtu „Záväzky z dividend“ |
+| Živnostník | Zisk patrí vlastníkovi. Mnohí ho nechávajú na účte `Retained earnings`; niektorí ho presúvajú na kapitálový účet vlastníka | Účtovný zápis: debet `Retained earnings`, kredit `Capital Accounts` → vlastník |
+| Osobná spoločnosť | Zisk sa delí medzi spoločníkov podľa zmluvy | Účtovný zápis: debet `Retained earnings`, kredit kapitálový účet každého spoločníka |
+| Kapitálová spoločnosť | Zisk zostáva na účte `Retained earnings`, kým sa neschváli dividenda | Účtovný zápis: debet `Retained earnings`, kredit účet „Záväzky z dividend“ |
 
-Vzorové príklady sú v príručke [Účtovné zápisy](/accountants/journal-entries/).
+Vzorové príklady sú v návode [Účtovné zápisy](/accountants/journal-entries/).
 
 ## Jednoduchšie nastavenie pre živnostníkov
 
@@ -61,9 +62,9 @@ Toto sa hodí len pre firmu s jedným vlastníkom. Pri spoločníkoch alebo akci
 
 ## Kontrolný zoznam na koniec roka
 
-| Krok | Príručka |
+| Krok | Návod |
 |---|---|
-| Odsúhlaste každý bankový účet s jeho výpisom k dátumu konca roka | [Odsúhlasenie bankových účtov](/banking/reconciliation/) |
+| Odsúhlaste každý bankový účet s jeho výpisom k dátumu konca roka | [Odsúhlasenie bankového účtu](/banking/reconciliation/) |
 | Vyčistite účet `Suspense` a nezaradené bankové transakcie | [Dočasný účet](/accountants/suspense/) |
 | Skontrolujte výkaz `Aged Receivables`. Odpíšte pohľadávky, ktoré nebudú zaplatené | [Zákazníci](/sales/customers/) |
 | Skontrolujte výkaz `Aged Payables`. Overte, či nechýbajú ešte nezadané dodávateľské faktúry | [Dodávatelia](/purchases/suppliers/) |

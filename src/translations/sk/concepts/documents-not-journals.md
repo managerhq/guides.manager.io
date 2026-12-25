@@ -2,6 +2,7 @@
 title: "Ako Manager vedie účtovníctvo za vás"
 navTitle: "Ako Manager vedie účtovníctvo"
 description: "Čo sa stalo, zaznamenáte ako príjem, platbu alebo faktúru. Manager z toho urobí podvojný zápis. Takto to spolu súvisí."
+sourceHash: "1e9c951303ec"
 ---
 Staršie účtovné systémy a väčšina učebníc vychádzajú z denníka: napíšete zápis a potom ho zaúčtujete do hlavnej knihy. Manager pracuje opačne. Zaznamenáte, **čo sa stalo**, pomocou dokladu, aký firma aj tak má, a zápis z neho Manager odvodí.
 

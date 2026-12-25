@@ -1,6 +1,7 @@
 ---
 title: "Sklady, prenosy a odpisy"
 description: "Sledujte zásoby na viacerých miestach, presúvajte ich medzi nimi a zaznamenávajte zásoby, ktoré sa stratili, poškodili alebo spotrebovali."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Sklady
 

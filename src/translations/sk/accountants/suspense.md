@@ -1,6 +1,7 @@
 ---
 title: "Dočasný účet"
 description: "Čo je Dočasný účet, čo naň dostáva sumy a ako ho vyčistiť."
+sourceHash: "a7119c5a9774"
 ---
 Účet `Suspense` je miesto, kam Manager dá sumu, keď nevie, kam patrí. Umožňuje vám uložiť rozpracovanú prácu bez toho, aby účtovníctvo prestalo byť vyrovnané.
 

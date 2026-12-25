@@ -1,6 +1,7 @@
 ---
 title: "Ako funguje práca s viacerými menami"
 description: "Princípy, na ktorých stoja cudzie meny v Manageri, a faktúra v eurách, s ktorou môžete experimentovať."
+sourceHash: "efb9b375152b"
 ---
 Ak pracujete vždy len s jednou menou, túto časť preskočte. Ak máte bankový účet v inej mene alebo zákazníkov či dodávateľov, ktorí v inej mene fakturujú a platia, čítajte ďalej.
 
@@ -48,7 +49,7 @@ Potom tlačidlom „+ Pridať“ v hornej časti príkladu pridajte medzi ne vý
 - Zvýšte kurz pri platbe. Z eur sa stane viac dolárov, než ste zaznamenali ako tržby: zisk.
 - S pridaným výkazom ku koncu mesiaca zvýšte kurz ku koncu januára. Dlh má hodnotu viac dolárov: zisk sa objaví v januári, hoci nič nebolo zaplatené. To je **nerealizovaný** zisk.
 - Znova zmeňte kurz pri platbe. Keď zákazník zaplatí, zisk je daný tým, čo skutočne prišlo. To je **realizovaný** zisk.
-- S pridanou neuhradenou faktúrou zrušte začiarknutie pri „Zákazník zaplatí“. Dlh zostáva otvorený a ďalej sa preceňuje.
+- S pridanou neuhradenou faktúrou zrušte zaškrtnutie pri „Zákazník zaplatí“. Dlh zostáva otvorený a ďalej sa preceňuje.
 
 ## Ten istý príklad v číslach
 
@@ -66,8 +67,8 @@ Na väčšine dokladov menu nevyberáte. Vyplýva z toho, pre koho alebo pre čo
 
 | Doklad | Jeho mena je menou |
 |---|---|
-| Predajná ponuka, objednávka, faktúra; prijatý dobropis | Zákazníka |
-| Nákupná ponuka, objednávka, faktúra; vydaný dobropis | Dodávateľa |
+| Predajná ponuka, objednávka, faktúra; dobropis | Zákazníka |
+| Nákupná ponuka, objednávka, faktúra; ťarchopis | Dodávateľa |
 | Príjem, platba | Bankového alebo hotovostného účtu |
 | Výplatná páska | Zamestnanca |
 | Účtovný zápis, nárok na výdavok | Vyberáte ju vo formulári |

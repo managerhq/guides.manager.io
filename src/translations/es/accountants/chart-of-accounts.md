@@ -1,6 +1,7 @@
 ---
 title: "Catálogo de cuentas"
 description: "Cómo construir su lista de cuentas. Los grupos, los subtotales, las cuentas que Manager añade por sí solo y cómo la estructura determina sus informes."
+sourceHash: "ec0c81c82ef0"
 ---
 El catálogo de cuentas es la lista de cuentas en las que se clasifican sus transacciones. En Manager es también la estructura de su pestaña `Summary`, de su estado de situación financiera y de su estado de resultados: el orden que establezca aquí es el orden en que se muestran.
 

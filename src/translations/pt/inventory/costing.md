@@ -68,9 +68,9 @@ A correção respeita a [data de bloqueio](/accountants/lock-date/): os custos u
 
 | Data | Documento | Qt. | Valor | Quantidade em estoque | Custo total | Média |
 |---|---|--:|--:|--:|--:|--:|
-| 1 mar. | Factura de compra, 10 a 5.00 | +10 | +50.00 | 10 | 50.00 | 5.00 |
-| 8 mar. | Factura de compra, 10 a 7.00 | +10 | +70.00 | 20 | 120.00 | 6.00 |
-| 15 mar. | Factura de venda, 8 a 12.00 | −8 | −48.00 | 12 | 72.00 | 6.00 |
+| 1 mar. | Fatura de compra, 10 a 5.00 | +10 | +50.00 | 10 | 50.00 | 5.00 |
+| 8 mar. | Fatura de compra, 10 a 7.00 | +10 | +70.00 | 20 | 120.00 | 6.00 |
+| 15 mar. | Fatura de venda, 8 a 12.00 | −8 | −48.00 | 12 | 72.00 | 6.00 |
 
 `Inventory Cost Correction` cria um custo unitário para o item: 15 de março, 6.00. A venda de 15 de março gera então estes lançamentos:
 
@@ -87,27 +87,27 @@ Até executar a correção, o item não tem custo unitário e as duas últimas l
 
 | Documento | Efeito no custo |
 |---|---|
-| Factura de compra, pagamento ou reembolso de despesa com o item | Acrescenta a `Inventory on hand` o valor da linha, convertido para a moeda base à taxa de câmbio do documento |
-| `Freight-in` numa factura de compra | Acrescenta o transporte, os direitos aduaneiros e custos semelhantes aos itens de inventário dessa factura, repartidos em proporção do valor de cada linha |
-| Uma linha de compra com o item e com `Qty` em branco | Acrescenta o valor ao valor do item sem alterar a quantidade. Consulte [Frete facturado por outra entidade](#freight-billed-by-someone-else) |
+| Fatura de compra, pagamento ou reembolso de despesa com o item | Acrescenta a `Inventory on hand` o valor da linha, convertido para a moeda base à taxa de câmbio do documento |
+| `Freight-in` numa fatura de compra | Acrescenta o transporte, os direitos aduaneiros e custos semelhantes aos itens de inventário dessa fatura, repartidos em proporção do valor de cada linha |
+| Uma linha de compra com o item e com `Qty` em branco | Acrescenta o valor ao valor do item sem alterar a quantidade. Consulte [Frete faturado por outra entidade](#freight-billed-by-someone-else) |
 | Nota de débito | Retira o valor devolvido |
-| Ordem de produção | O custo do item acabado é o dos materiais utilizados mais quaisquer outros custos que acrescente. Consulte [Kits e produção](/inventory/kits-and-production/) |
+| Ordem de produção | O custo do item acabado é o dos materiais utilizados mais quaisquer outros custos que acrescente. Consulte [Kits e ordens de produção](/inventory/kits-and-production/) |
 | Saldo inicial | Quantidade que lhe pertence × o custo médio que introduzir |
 
 O imposto que pode recuperar não faz parte do custo.
 
 ### Exemplo de frete
 
-Uma factura de compra tem duas linhas: item A por 600 e item B por 400. O transporte é 100. Marque `Freight-in` e adicione uma linha de 100.
+Uma fatura de compra tem duas linhas: item A por 600 e item B por 400. O transporte é 100. Marque `Freight-in` e adicione uma linha de 100.
 
 - O custo do item A passa a ser 600 + 60 = 660.
 - O custo do item B passa a ser 400 + 40 = 440.
 
-### Frete facturado por outra entidade
+### Frete faturado por outra entidade
 
-`Freight-in` só funciona quando o transporte está na mesma factura de compra que as mercadorias. Muitas vezes não está: uma transportadora, um despachante ou a alfândega facturam-lhe em separado, ou paga-lhes no momento.
+`Freight-in` só funciona quando o transporte está na mesma fatura de compra que as mercadorias. Muitas vezes não está: uma transportadora, um despachante ou a alfândega faturam-lhe em separado, ou paga-lhes no momento.
 
-Acrescente esses custos aos itens por si. Na factura de compra ou no pagamento relativo ao frete:
+Acrescente esses custos aos itens por si. Na fatura de compra ou no pagamento relativo ao frete:
 
 1. Adicione uma linha e escolha o item de inventário a que o custo pertence.
 2. Apague o conteúdo do campo `Qty`, para que fique em branco.
@@ -116,16 +116,16 @@ Acrescente esses custos aos itens por si. Na factura de compra ou no pagamento r
 O valor é acrescentado ao valor do item em `Inventory on hand`. A quantidade não muda, por isso o custo médio do item sobe. Adicione uma linha para cada item que partilha o custo.
 
 ::: example
-Compra 100 unidades a 4.00 a um fornecedor. Uma transportadora factura-lhe 20.00 pela entrega. Na factura da transportadora, adicione uma linha com o item, sem quantidade e com 20.00. O item passa a ter 100 unidades que custaram 420.00: uma média de 4.20.
+Compra 100 unidades a 4.00 a um fornecedor. Uma transportadora fatura-lhe 20.00 pela entrega. Na fatura da transportadora, adicione uma linha com o item, sem quantidade e com 20.00. O item passa a ter 100 unidades que custaram 420.00: uma média de 4.20.
 :::
 
-O mesmo tipo de linha funciona na factura do próprio fornecedor, em vez de `Freight-in`, quando o custo não deve ser repartido em proporção do valor. Um item pesado e barato pode merecer uma parte maior do transporte do que um item leve e caro. A repartição é decidida por si.
+O mesmo tipo de linha funciona na fatura do próprio fornecedor, em vez de `Freight-in`, quando o custo não deve ser repartido em proporção do valor. Um item pesado e barato pode merecer uma parte maior do transporte do que um item leve e caro. A repartição é decidida por si.
 
 Os dois documentos podem ter datas diferentes. O custo adicional conta a partir da data do documento do frete. Execute `Inventory Cost Correction` a seguir.
 
 ## Quando o custo é reconhecido
 
-O custo de vendas é registado na **data da factura** (ou na data do recibo, numa venda a dinheiro), e não na data de entrega. A receita e o respetivo custo ficam no mesmo período.
+O custo de vendas é registado na **data da fatura** (ou na data do recibo, numa venda a dinheiro), e não na data de entrega. A receita e o respetivo custo ficam no mesmo período.
 
 ## Um saldo inicial também precisa de um custo unitário
 

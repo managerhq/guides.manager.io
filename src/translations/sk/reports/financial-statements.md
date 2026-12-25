@@ -1,6 +1,7 @@
 ---
 title: "Finančné výkazy"
 description: "Vytvorte výkaz ziskov a strát, súvahu, výkaz peňažných tokov a výkaz o zmenách vo vlastnom kapitále, aj s porovnávacími stĺpcami."
+sourceHash: "3a6493047119"
 ---
 Finančné výkazy sú výkazy, ktoré odovzdávate vlastníkom, bankám a daňovým úradom. Nájdete ich na karte `Reports` pod nadpisom `Financial Statements`.
 

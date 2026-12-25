@@ -2,6 +2,7 @@
 title: "La contabilidad en diez minutos"
 navTitle: "La contabilidad en diez minutos"
 description: "Toda la idea de la contabilidad en una página, para quienes nunca la han estudiado. Con una pequeña panadería que usted mismo puede dirigir."
+sourceHash: "d15c51860822"
 ---
 No hace falta ser contador para usar Manager. Sí hace falta tener una idea general de lo que significan los números de la pantalla, porque Manager se los muestra desde el primer día. Esta página le da esa idea.
 

@@ -1,6 +1,7 @@
 ---
 title: "Se repérer dans Manager"
 description: "Les parties de l'écran et les boutons qui fonctionnent de la même façon dans tous les onglets."
+sourceHash: "026399421cb0"
 ---
 Manager a la même apparence sur tous les écrans. Une fois que vous savez comment fonctionne un onglet, vous les connaissez tous.
 
@@ -56,7 +57,7 @@ Cliquez sur un onglet, par exemple `Customers`, et vous obtenez une liste. Toute
 | `Batch Operations` | En bas à droite | Créer, modifier ou supprimer de nombreux enregistrements à la fois |
 | `Copy to clipboard` | En bas à droite | Copier la liste pour la coller dans un tableur |
 
-Les quatre dernières sont expliquées dans [Listes et outils de traitement par lots](/customize/lists-and-bulk-tools/).
+Les quatre dernières sont expliquées dans [Listes et outils de traitement en lot](/customize/lists-and-bulk-tools/).
 
 ## Un formulaire crée ou modifie un enregistrement
 

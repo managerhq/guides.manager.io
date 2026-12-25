@@ -1,6 +1,7 @@
 ---
 title: "Transferts entre comptes"
 description: "Déplacez de l'argent entre vos propres comptes bancaires et de trésorerie sans que cela ressemble à un revenu ou à une dépense."
+sourceHash: "5e8de1d3eefe"
 ---
 Déplacer de l'argent de l'un de vos comptes vers un autre ne rend l'entreprise ni plus riche ni plus pauvre. Cela ne doit pas apparaître comme un revenu dans un compte et comme une dépense dans l'autre. Manager a un document prévu pour cela : le transfert entre comptes.
 

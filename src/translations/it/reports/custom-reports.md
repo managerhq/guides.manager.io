@@ -1,7 +1,7 @@
 ---
 title: "Rendiconti personalizzati e query avanzate"
 navTitle: "Rendiconti personalizzati"
-description: "Come costruire un rendiconto su misura a partire dalla contabilità generale, o una vista su misura di qualsiasi elenco, scegliendo colonne, filtri, ordinamento e raggruppamento."
+description: "Come costruire un rendiconto su misura a partire dal libro mastro, o una vista su misura di qualsiasi elenco, scegliendo colonne, filtri, ordinamento e raggruppamento."
 ---
 Quando nessun rendiconto predefinito risponde alla domanda, Manager offre due strumenti per progettarne uno su misura. Entrambi usano gli stessi quattro elementi:
 
@@ -16,8 +16,8 @@ Quando nessun rendiconto predefinito risponde alla domanda, Manager offre due st
 
 | | Rendiconti personalizzati | Query avanzate |
 |---|---|---|
-| Lavorano su | Le transazioni della contabilità generale: ogni registrazione dell'azienda | Le righe di una scheda, per esempio le fatture di vendita o i clienti |
-| Dove si trovano | `Reports` → `Custom Reports` | Nel menu a discesa accanto a `Search`, in qualsiasi elenco |
+| Lavorano su | Le transazioni del libro mastro: ogni registrazione dell'azienda | Le righe di una scheda, per esempio le fatture di vendita o i clienti |
+| Dove si trovano | `Reports` → `Custom Reports` | Nell'elenco a discesa accanto a `Search`, in qualsiasi elenco |
 | Adatti per | «Costi per fornitore», «vendite per progetto e per mese» | «Fatture non pagate superiori a 1,000», «clienti di una stessa città» |
 
 ## Query avanzate
@@ -27,13 +27,13 @@ Una query avanzata è una vista salvata di un elenco.
 ### Crearne una
 
 1. Aprire la scheda, per esempio `Sales Invoices`.
-2. Aprire il menu a discesa accanto alla casella `Search` e fare clic su `New Advanced Query`.
+2. Aprire l'elenco a discesa accanto alla casella `Search` e fare clic su `New Advanced Query`.
 3. Assegnarle un nome nel campo `Name`.
 4. In `Select` scegliere le colonne.
 5. Se serve, aggiungere condizioni, ordinamento e raggruppamento.
 6. Fare clic su `Create`.
 
-La query viene salvata per quella scheda. Basta sceglierla dallo stesso menu a discesa ogni volta che serve.
+La query viene salvata per quella scheda. Basta sceglierla dallo stesso elenco a discesa ogni volta che serve.
 
 ### Condizioni
 
@@ -59,7 +59,7 @@ Con `Copy to clipboard` si porta il risultato in un foglio di calcolo.
 
 ## Rendiconti personalizzati
 
-Un rendiconto personalizzato interroga la contabilità generale: ogni dare e ogni avere che Manager ricava dai documenti inseriti.
+Un rendiconto personalizzato interroga il libro mastro: ogni dare e ogni avere che Manager ricava dai documenti inseriti.
 
 ### Crearne uno
 
@@ -73,7 +73,7 @@ Ogni riga di `Select` diventa una colonna. Se il nome del campo è lungo, si pu�
 
 ### Che cosa si può chiedere
 
-Ogni registrazione in contabilità conosce la propria data, il conto, l'importo, il documento da cui proviene e, dove pertinente, il cliente, il fornitore, l'articolo di inventario, il progetto, la divisione e l'aliquota fiscale. Si possono quindi porre domande come queste:
+Ogni registrazione in contabilità conosce la propria data, il conto, l'importo, il documento da cui proviene e, dove pertinente, il cliente, il fornitore, l'articolo di inventario, il progetto, la divisione e il codice di tassazione. Si possono quindi porre domande come queste:
 
 | Domanda | Raggruppamento per | Condizione |
 |---|---|---|
@@ -94,7 +94,7 @@ Per creare una variante di un rendiconto, aprirlo con `View`, fare clic su `Clon
 
 | Che cosa serve | Che cosa usare |
 |---|---|
-| Un insieme diverso di colonne in un elenco | `Edit columns`: vedere [Elenchi e strumenti di modifica in blocco](/customize/lists-and-bulk-tools/) |
+| Un insieme diverso di colonne in un elenco | `Edit columns`: vedere [Elenchi e strumenti per operazioni in blocco](/customize/lists-and-bulk-tools/) |
 | Un elenco di documenti filtrato o con totali | Una query avanzata |
 | Totali dei movimenti dei conti secondo una certa dimensione | Un rendiconto personalizzato |
 | Prospetti standard | I [rendiconti predefiniti](/reports/all-reports/) |

@@ -2,6 +2,7 @@
 title: "La comptabilité en dix minutes"
 navTitle: "La comptabilité en dix minutes"
 description: "Toute l'idée de la tenue des comptes sur une seule page, pour ceux qui ne l'ont jamais étudiée. Avec une petite boulangerie que vous pouvez gérer vous-même."
+sourceHash: "d15c51860822"
 ---
 Vous n'avez pas besoin d'être comptable pour utiliser Manager. Vous avez en revanche besoin d'une idée générale de ce que signifient les chiffres à l'écran, car Manager vous les montre dès le premier jour. Cette page vous donne cette idée.
 
@@ -73,7 +74,7 @@ Après avoir ajouté le stock :
 - Cliquez sur `Invoice a café 1,200 for cakes`. Cette fois, la vente fait aussi passer 500 d'ingrédients de l'étagère vers une dépense, si bien que le bénéfice augmente de 700, et non de 1,200.
 
 ::: manager Comment cela se présente dans Manager
-Vous ne saisissez jamais d'écritures comme celles ci-dessus. Vous remplissez une recette, un paiement, une facture de vente ou une facture d'achat, et Manager passe l'écriture. Les comptes `Cash & cash equivalents`, `Accounts receivable` et `Accounts payable` de la boulangerie sont des comptes que Manager crée pour vous. Voir [Comment Manager tient les comptes pour vous](/concepts/documents-not-journals/).
+Vous ne saisissez jamais d'écritures comme celles ci-dessus. Vous remplissez un reçu, un paiement, une facture de vente ou une facture d'achat, et Manager passe l'écriture. Les comptes `Cash & cash equivalents`, `Accounts receivable` et `Accounts payable` de la boulangerie sont des comptes que Manager crée pour vous. Voir [Comment Manager tient les comptes pour vous](/concepts/documents-not-journals/).
 :::
 
 ## Le même exemple dans un tableau

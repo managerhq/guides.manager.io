@@ -58,8 +58,8 @@ Se le richieste arrivano più velocemente di quanto il server accetti, il server
 - **Sviluppare su una copia.** Importare un backup come seconda azienda e far puntare il programma a quella durante lo sviluppo.
 - **Guardare prima un record reale.** Crearne uno a video, leggerlo attraverso l'API e usare il risultato come modello per ciò che si invia.
 - **Nomi e codici.** Compilare il campo `Code` di clienti, articoli e conti se serve un identificativo proprio e stabile con cui ritrovarli.
-- **Non registrare scritture contabili.** Creare documenti: una fattura di vendita, un incasso. Manager ne ricava la contabilità, esattamente come per i documenti inseriti a mano. Vedere [Cosa registra ogni transazione](/reference/postings/).
-- **Importazioni in blocco senza codice.** Se si tratta di un'importazione una tantum, può bastare `Batch Create` a partire da un foglio di calcolo: vedere [Elenchi e strumenti in blocco](/customize/lists-and-bulk-tools/).
+- **Non registrare scritture contabili.** Creare documenti: una fattura di vendita, un incasso. Manager ne ricava la contabilità, esattamente come per i documenti inseriti a mano. Vedere [Che cosa registra ogni transazione](/reference/postings/).
+- **Importazioni in blocco senza codice.** Se si tratta di un'importazione una tantum, può bastare `Batch Create` a partire da un foglio di calcolo: vedere [Elenchi e strumenti per operazioni in blocco](/customize/lists-and-bulk-tools/).
 
 ## Le estensioni usano la stessa API
 

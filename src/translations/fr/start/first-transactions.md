@@ -1,6 +1,7 @@
 ---
 title: "Vos premières transactions"
-description: "Un parcours guidé d'une demi-heure. Ajoutez un compte bancaire, enregistrez un paiement et une recette, facturez un client, encaissez son paiement et lisez le résultat dans l'onglet Sommaire."
+description: "Un parcours guidé d'une demi-heure. Ajoutez un compte bancaire, enregistrez un paiement et un reçu, facturez un client, encaissez son paiement et lisez le résultat dans l'onglet Sommaire."
+sourceHash: "a1d2e2c4a81c"
 ---
 Ce parcours guidé fait passer une entreprise neuve et vide par ce que la plupart des entreprises font chaque semaine. Utilisez une entreprise de test si vous le souhaitez : créez-en une appelée « Exercice » depuis l'écran `Businesses` et supprimez-la ensuite. Voir [S'exercer dans une entreprise de test](/start/practice-business/).
 
@@ -87,8 +88,8 @@ Cliquez sur n'importe lequel de ces chiffres. Chacun ouvre les transactions qui 
 
 ## Ce que vous avez appris
 
-- L'argent qui entre est une **recette**. L'argent qui sort est un **paiement**. Chacun a besoin d'un compte bancaire ou de trésorerie et d'un compte qui dit à quoi il correspondait.
-- Une **facture de vente** enregistre un revenu le jour où vous facturez, ainsi qu'une dette du client envers vous. Une **recette** imputée au compte `Accounts receivable` solde cette dette.
+- L'argent qui entre est un **reçu**. L'argent qui sort est un **paiement**. Chacun a besoin d'un compte bancaire ou de trésorerie et d'un compte qui dit à quoi il correspondait.
+- Une **facture de vente** enregistre un revenu le jour où vous facturez, ainsi qu'une dette du client envers vous. Un **reçu** imputé au compte `Accounts receivable` solde cette dette.
 - Certains comptes sont créés par Manager. Les comptes de revenus et de dépenses sont créés par vous.
 - L'onglet `Summary` affiche toujours la situation actuelle. Rien n'a besoin d'être reporté ni clôturé.
 

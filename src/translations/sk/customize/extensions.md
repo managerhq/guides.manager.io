@@ -1,6 +1,7 @@
 ---
 title: "Rozšírenia"
 description: "Doplnky, ktoré nastavia dane vašej krajiny, zostavia rozvrh účtov, dodajú témy dokladov a ďalšie."
+sourceHash: "388f8d754fd8"
 ---
 Rozšírenia pridávajú do Managera veci, ktoré v ňom nie sú zabudované pre všetkých: daňové nastavenia a daňové priznania pre jednotlivé krajiny, hotové rozvrhy účtov, vzhľady dokladov a nástroje na konkrétne úlohy.
 

@@ -1,6 +1,7 @@
 ---
 title: "Importer des relevés bancaires"
 description: "Téléchargez un fichier de relevé auprès de votre banque, importez-le et transformez les lignes en reçus et en paiements catégorisés."
+sourceHash: "620e975c6a2b"
 ---
 Au lieu de saisir chaque reçu et chaque paiement, vous pouvez télécharger un fichier auprès de votre banque et laisser Manager les créer. Vous indiquez ensuite à Manager à quoi correspond chacun d'eux.
 

@@ -1,6 +1,7 @@
 ---
 title: "Champs personnalisés"
 description: "Ajoutez vos propres champs aux formulaires : un numéro de bon de commande sur les factures, un numéro d'identification fiscale sur les clients, un numéro de série sur les lignes."
+sourceHash: "5227818c96b7"
 ---
 Les formulaires de Manager contiennent les champs dont toute entreprise a besoin. Les champs personnalisés vous permettent d'ajouter ceux dont seule la vôtre a besoin.
 

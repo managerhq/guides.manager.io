@@ -36,7 +36,7 @@ Opzioni sotto le righe:
 | Opzione | Che cosa fa |
 |---|---|
 | `Amounts are tax inclusive` | I prezzi digitati comprendono l'imposta |
-| `Freight-in` | Aggiunge le spese di spedizione e costi simili al costo degli articoli d'inventario della fattura. Vedere [Valorizzazione delle scorte](/inventory/costing/). Se la spedizione è fatturata da un soggetto diverso dal fornitore della merce, vedere [Trasporto fatturato da qualcun altro](/inventory/costing/#freight-billed-by-someone-else) |
+| `Freight-in` | Aggiunge le spese di spedizione e costi simili al costo degli articoli d'inventario della fattura. Vedere [Valorizzazione dell'inventario](/inventory/costing/). Se la spedizione è fatturata da un soggetto diverso dal fornitore della merce, vedere [Trasporto fatturato da terzi](/inventory/costing/#freight-billed-by-someone-else) |
 | `Withholding tax` | Se, pagando questo fornitore, si deve operare una ritenuta |
 | `Also acts as goods receipt` | Per gli articoli d'inventario: la merce è arrivata insieme a questa fattura. Vedere [Le quantità che Manager tiene sotto controllo](/inventory/quantities/) |
 | `Closed invoice` | Nasconde la fattura dagli elenchi in cui si sceglie una fattura |
@@ -74,7 +74,7 @@ Se una riga contiene un articolo d'inventario, l'importo va nel conto `Inventory
 | Un costo di esercizio: affitto, energia, telefono, riparazioni | Il conto di costo |
 | Merce destinata alla rivendita, gestita a magazzino | Scegliere l'articolo d'inventario sulla riga |
 | Attrezzature, veicoli, mobili | `Fixed assets, at cost`, poi il bene. Creare prima il bene nella scheda `Fixed Assets` |
-| Qualcosa che sarà riaddebitato a un cliente | `Billable expenses`, poi il cliente. Vedere [Tempo e spese fatturabili](/sales/billable-time/) |
+| Qualcosa che sarà riaddebitato a un cliente | `Billable expenses`, poi il cliente. Vedere [Tempo fatturabile e spese fatturabili](/sales/billable-time/) |
 | Un costo che copre i mesi futuri, come un'assicurazione annuale | Un conto dell'attivo «Risconti attivi», rilasciato mese per mese con una [scrittura contabile](/accountants/journal-entries/) |
 
 ## Stati
@@ -90,7 +90,7 @@ Gli stessi delle fatture di vendita, visti dal lato di chi acquista:
 
 Il pagamento è trattato in [Pagare i fornitori](/purchases/paying-suppliers/).
 
-### Una fattura che mostra Overpaid
+### Una fattura con stato Sovrapagato
 
 `Overpaid` su una fattura significa che le è stato imputato più del suo totale. Fare clic sull'importo `Balance due` della fattura per vedere tutte le transazioni che le sono state applicate. Di solito la causa è una di queste:
 

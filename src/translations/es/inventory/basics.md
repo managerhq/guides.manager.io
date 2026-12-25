@@ -1,6 +1,7 @@
 ---
 title: "Conceptos básicos de inventario"
 description: "Qué es un artículo de inventario, cómo se crea y qué ocurre cuando lo compra y lo vende."
+sourceHash: "8b1343ea0c40"
 ---
 Un artículo de inventario es algo físico que usted compra o fabrica, guarda y vende. Manager lleva el control de dos cosas: **cuántas unidades** tiene y **cuánto le costaron**.
 

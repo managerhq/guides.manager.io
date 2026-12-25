@@ -1,6 +1,7 @@
 ---
 title: "Extensiones"
 description: "Complementos que configuran los impuestos de su país, crean un catálogo de cuentas, aportan temas para documentos y más."
+sourceHash: "388f8d754fd8"
 ---
 Las extensiones añaden a Manager cosas que no vienen incorporadas para todos: configuraciones y declaraciones de impuestos de cada país, catálogos de cuentas ya preparados, diseños de documentos y herramientas para tareas concretas.
 

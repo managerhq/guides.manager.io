@@ -1,6 +1,7 @@
 ---
 title: "Poplatky za oneskorenú platbu a zľavy za skorú platbu"
 description: "Účtujte poplatky zákazníkom, ktorí platia neskoro, a odmeňte tých, ktorí platia skôr."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Poplatky za oneskorenú platbu
 
@@ -9,7 +10,7 @@ Poplatok za oneskorenú platbu je suma účtovaná navyše k faktúre po splatno
 ### Nastavenie
 
 1. Kartu `Late Payment Fees` zapnite cez `Customize`.
-2. Na každej faktúre, pri ktorej sa majú poplatky účtovať, začiarknite `Late payment fees` a zadajte mesačné percento. Ak to chcete mať na každej novej faktúre, nastavte to v časti `Form Defaults` pre predajné faktúry.
+2. Na každej faktúre, pri ktorej sa majú poplatky účtovať, zaškrtnite `Late payment fees` a zadajte mesačné percento. Ak to chcete mať na každej novej faktúre, nastavte to v časti `Form Defaults` pre predajné faktúry.
 
 ### Účtovanie poplatkov
 
@@ -17,7 +18,7 @@ Manager nepridáva poplatky potichu. Vypočíta, ktoré sú splatné, a opýta s
 
 1. Otvorte kartu `Late Payment Fees`. Ak sú nejaké poplatky splatné, Manager zobrazí oznámenie s počtom čakajúcich.
 2. Otvorte zoznam čakajúcich. Každý riadok je faktúra po splatnosti s poplatkom, ktorý Manager vypočítal.
-3. Začiarknite tie, ktoré chcete účtovať, a kliknite na `New Late Payment Fee`.
+3. Zaškrtnite tie, ktoré chcete účtovať, a kliknite na `New Late Payment Fee`.
 
 Ako sa poplatok počíta:
 
@@ -38,14 +39,14 @@ Podrobnosti, ktoré sa oplatí poznať:
 - Faktúra označená ako `Closed invoice` už poplatky nevytvára.
 
 ::: tip Dohoda na nižšej sume
-Ak sa dohodnete na nižšom poplatku, aby bola stará faktúra zaplatená, vymažte už účtované poplatky na karte `Late Payment Fees`, zadajte dohodnutú sumu ručne ako jeden poplatok a na faktúre zrušte začiarknutie `Late payment fees`, aby sa nenavrhovali ďalšie.
+Ak sa dohodnete na nižšom poplatku, aby bola stará faktúra zaplatená, vymažte už účtované poplatky na karte `Late Payment Fees`, zadajte dohodnutú sumu ručne ako jeden poplatok a na faktúre zrušte zaškrtnutie `Late payment fees`, aby sa nenavrhovali ďalšie.
 :::
 
 Poplatok môžete zadať aj ručne: `New Late Payment Fee` a potom polia `Date`, `Customer`, `Sales Invoice` a `Amount`.
 
 ### Čo poplatok urobí
 
-| Účet | Má dať | Dal |
+| Účet | Debet | Kredit |
 |---|--:|--:|
 | Pohľadávky (zákazník, na danej faktúre) | 15.00 | |
 | Poplatky za neskorú platbu (výnosy) | | 15.00 |
@@ -58,7 +59,7 @@ Zľava za skorú platbu je ponuka: zaplaťte do určitého počtu dní a zaplat�
 
 ### Ponúknutie zľavy
 
-Na faktúre začiarknite `Early payment discount`. Zadajte zľavu ako percento alebo sumu a počet dní do poľa `If paid within`.
+Na faktúre zaškrtnite `Early payment discount`. Zadajte zľavu ako percento alebo sumu a počet dní do poľa `If paid within`.
 
 Ponuka sa vytlačí na faktúre. Vo vašich účtoch sa zatiaľ nič nemení, pretože neviete, či ju zákazník využije.
 
@@ -70,7 +71,7 @@ Nie je to to isté ako stĺpec `Discount` v riadkoch. Zľava v riadku znižuje c
 
 Zákazník zaplatí zníženú sumu včas. Zaznamenajte príjem na sumu, ktorú ste skutočne dostali.
 
-Na faktúre teraz zostáva malý zostatok: zľava. Manager si všimne, že faktúra bola zaplatená v lehote na zľavu, a zaradí ju medzi čakajúce zľavy na karte `Credit Notes`. Otvorte zoznam čakajúcich, začiarknite faktúru a kliknite na `New Credit Note`. Dobropis vyrovná zvyšný zostatok a zníži vaše výnosy o zľavu.
+Na faktúre teraz zostáva malý zostatok: zľava. Manager si všimne, že faktúra bola zaplatená v lehote na zľavu, a zaradí ju medzi čakajúce zľavy na karte `Credit Notes`. Otvorte zoznam čakajúcich, zaškrtnite faktúru a kliknite na `New Credit Note`. Dobropis vyrovná zvyšný zostatok a zníži vaše výnosy o zľavu.
 
 Aby mal zákazník na zľavu nárok, musí do termínu zaplatiť všetko okrem zľavy. Menšia čiastočná platba nárok nezakladá.
 
@@ -79,7 +80,7 @@ Faktúra na 300.00 plus 10 % daň má spolu 330.00 a ponúka 5 % pri zaplatení 
 
 Zákazník zaplatí 313.50 na 8. deň. K faktúre zaznamenáte príjem 313.50, takže zostáva 16.50 na úhradu. Manager zaradí faktúru medzi čakajúce zľavy. `New Credit Note` vytvorí toto:
 
-| Účet | Má dať | Dal |
+| Účet | Debet | Kredit |
 |---|--:|--:|
 | Predaj | 15.00 | |
 | Splatná daň | 1.50 | |

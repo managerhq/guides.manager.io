@@ -2,6 +2,7 @@
 title: "Offres d'achat, bons de commande et réceptions de marchandises"
 description: "Demandez des prix aux fournisseurs, passez des commandes et enregistrez l'arrivée des marchandises séparément de la facture."
 navTitle: "Commandes et réceptions"
+sourceHash: "a1ae255f2e3c"
 ---
 Ces trois documents entourent la facture d'achat. Aucun d'eux n'a d'effet sur vos comptes.
 
@@ -69,7 +70,7 @@ Une réception de marchandises constate que les marchandises sont physiquement a
 | Vous ne tenez pas de stock | Non |
 | Les marchandises et la facture arrivent ensemble, ou presque | Non. Cochez `Also acts as goods receipt` sur les factures d'achat |
 | Les marchandises arrivent avant ou après la facture, et vous devez savoir ce qui n'est pas encore arrivé | Oui |
-| Vous avez plusieurs emplacements et devez noter où les marchandises ont été rangées | Oui |
+| Vous avez plusieurs localisations et devez noter où les marchandises ont été rangées | Oui |
 
 ::: warning Si vous achetez des items d'inventaire, choisissez l'une des deux solutions
 Une facture d'achat portant sur des items d'inventaire fait que les marchandises vous appartiennent dans Manager, mais elle ne les met pas sur vos étagères. Elles attendent dans `Qty to receive` jusqu'à ce qu'une réception de marchandises soit saisie, ou que la case `Also acts as goods receipt` soit cochée sur la facture.
@@ -90,7 +91,7 @@ Activez l'onglet `Goods Receipts`. Copiez depuis le bon de commande ou la factur
 | Liens vers la commande et la facture | Le bon de commande et la facture d'achat |
 | Lignes | `Item`, `Qty` |
 
-Elle augmente `Qty on hand` et réduit `Qty to receive`. Voir [Les quantités que Manager suit](/inventory/quantities/).
+Elle augmente `Qty on hand` et réduit `Qty to receive`. Voir [Les quantités suivies par Manager](/inventory/quantities/).
 
 ## Livraisons incomplètes
 

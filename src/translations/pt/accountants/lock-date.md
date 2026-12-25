@@ -49,7 +49,7 @@ Se tiver mesmo de corrigir alguma coisa num período bloqueado:
 
 Enquanto o bloqueio está desativado, o cadeado é mostrado aberto, como lembrete para o voltar a ativar.
 
-A data de bloqueio é uma proteção contra acidentes, não uma barreira de segurança: quem conseguir abrir a configuração `Lock Date` pode alterá-la. Nas edições para servidor e na nuvem, dê essa permissão apenas às pessoas que a devem ter. Consulte [Usuários e permissões](/admin/users-and-permissions/).
+A data de bloqueio é uma proteção contra acidentes, não uma barreira de segurança: quem conseguir abrir a configuração `Lock Date` pode alterá-la. Nas edições para servidor e na nuvem, dê essa permissão apenas às pessoas que a devem ter. Consulte [Utilizadores e permissões](/admin/users-and-permissions/).
 
 ::: warning Pense antes de desbloquear
 Se os valores do período já foram enviados a uma autoridade tributária, a um banco ou a acionistas, uma alteração significa que os livros deixam de corresponder ao que foi reportado. Muitas vezes é preferível fazer a correção no período atual e anotar o motivo.

@@ -57,8 +57,8 @@ As instruções completas estão em [Saldos iniciais](/accountants/starting-bala
 
 | Passo | Guia |
 |---|---|
-| Fazer uma cópia de segurança e decidir com que frequência a fará | [Cópia de segurança e restauro](/admin/backup/) |
-| Na edição de servidor ou na nuvem, adicionar usuários e definir o que cada um pode fazer | [Usuários e permissões](/admin/users-and-permissions/) |
+| Fazer uma cópia de segurança e decidir com que frequência a fará | [Fazer e restaurar cópias de segurança](/admin/backup/) |
+| Na edição de servidor ou na nuvem, adicionar utilizadores e definir o que cada um pode fazer | [Utilizadores e permissões](/admin/users-and-permissions/) |
 
 ## Verificar
 

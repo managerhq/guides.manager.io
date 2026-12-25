@@ -1,6 +1,7 @@
 ---
 title: "Codes de taxation"
 description: "Configurez la taxe de vente, la TVA ou la TPS. Taux, taxes composées, autoliquidation et compte dans lequel la taxe s'accumule."
+sourceHash: "c373a0837853"
 ---
 Si vous facturez une taxe de vente, la TVA ou la TPS, ou si vous pouvez récupérer la taxe sur ce que vous achetez, vous l'indiquez à Manager au moyen de codes de taxation. Un code de taxation est un taux doté d'un nom, que vous placez sur une ligne d'une transaction. Manager calcule alors la taxe et tient à jour le total de ce que vous devez à l'administration fiscale.
 
@@ -41,10 +42,10 @@ Créez-en un pour chaque traitement que votre déclaration fiscale vous demande 
 |---|---|---|
 | Taux normal | Le taux de votre pays | La plupart des ventes et des achats |
 | Taux réduit | Un taux plus bas | Les biens et services taxés à un taux réduit |
-| Taux zéro | `Zero (0%)` | Les opérations taxables à 0%, comme les exportations. Elles sont tout de même déclarées |
+| Taux zéro | `Zero (0%)` | Les opérations taxables à 0 %, comme les exportations. Elles sont tout de même déclarées |
 | Exonéré | `Zero (0%)` | Les opérations exonérées, si votre déclaration en demande le total |
 
-Un code à taux zéro ne calcule aucune taxe, mais la transaction apparaît dans les rapports de taxes. Une ligne sans aucun code de taxation est exclue des rapports de taxes. C'est la différence entre « taxable à 0% » et « sans rapport avec la taxe ».
+Un code à taux zéro ne calcule aucune taxe, mais la transaction apparaît dans les rapports de taxes. Une ligne sans aucun code de taxation est exclue des rapports de taxes. C'est la différence entre « taxable à 0 % » et « sans rapport avec la taxe ».
 
 ## Plusieurs taux dans un même code
 
@@ -55,14 +56,14 @@ Chaque composante est calculée séparément sur le montant de la ligne. Si une 
 Si les composantes sont payées à des administrations différentes, ou à des dates différentes, donnez à chaque composante son propre compte de passif. `Summary` montre alors ce que vous devez à chaque administration, et vous payez chacune par un paiement affecté à son propre compte.
 
 ::: example Taxe d'État, taxe de comté et taxe de transport
-Une vente est taxée à 4% par l'État, à 1.5% par le comté et à 0.75% par un district de transport. Un seul code, « Taxe de vente 6.25% », a trois composantes, imputées à « Taxe de vente d'État à payer », « Taxe de vente de comté à payer » et « Taxe de transport à payer ».
+Une vente est taxée à 4 % par l'État, à 1.5 % par le comté et à 0.75 % par un district de transport. Un seul code, « Taxe de vente 6.25% », a trois composantes, imputées à « Taxe de vente d'État à payer », « Taxe de vente de comté à payer » et « Taxe de transport à payer ».
 
 Les ventes livrées hors du comté ne supportent pas la taxe de comté. Pour celles-ci, créez un second code, « Taxe de vente 4.75% », avec seulement les composantes de l'État et du transport, imputées aux deux mêmes comptes.
 :::
 
 Créez un code pour chaque combinaison de composantes susceptible de s'appliquer. Quand le taux d'une composante change, créez de nouveaux codes avec le nouveau taux et gardez les mêmes comptes.
 
-## Intermédiaire (100%)
+## Intermédiaire (100 %)
 
 Avec `Pass-through (100%)`, tout le montant de la ligne est de la taxe. Utilisez-le quand vous payez la taxe seule, sans montant hors taxes, comme la TVA à l'importation payée à la douane ou à un transitaire.
 
@@ -72,7 +73,7 @@ Dans le cadre d'une autoliquidation, vous achetez quelque chose sans que la taxe
 
 Cochez `Reverse charged` sur un code `Custom %`. Manager calcule alors la taxe et l'inscrit deux fois, une fois comme taxe due et une fois comme taxe récupérable. Les deux s'annulent dans `Tax payable`, le montant que vous payez au fournisseur ne change pas, et les deux chiffres apparaissent dans vos rapports de taxes.
 
-::: example Logiciel acheté à l'étranger pour 1,000, avec une autoliquidation de 5%
+::: example Logiciel acheté à l'étranger pour 1,000, avec une autoliquidation de 5 %
 | Compte | Débit | Crédit |
 |---|--:|--:|
 | Frais informatiques | 1,000.00 | |
@@ -96,7 +97,7 @@ Configurez cela sous la forme d'un code `Multiple rates` à deux composantes :
 | La taxe que voit le client | Par exemple « GST » | 10 | Votre compte de taxe |
 | La part que vous gardez | Laissez vide | -3 | Le même compte de taxe |
 
-Le client se voit facturer 10%. Seuls 7% restent dans le compte de taxe. Les 3% restants s'ajoutent au compte de revenus de la ligne.
+Le client se voit facturer 10 %. Seuls 7 % restent dans le compte de taxe. Les 3 % restants s'ajoutent au compte de revenus de la ligne.
 
 ::: example Une vente de 100 avec ce code
 | Compte | Débit | Crédit |

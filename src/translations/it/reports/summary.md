@@ -22,7 +22,7 @@ Si parte da cinque numeri.
 | `Cash & cash equivalents` | Quanto denaro è disponibile |
 | `Accounts receivable` | Quanto devono i clienti all'azienda |
 | `Accounts payable` | Quanto l'azienda deve ai fornitori |
-| Totale di `Equity` | Che cosa resterebbe ai proprietari se tutto fosse venduto e ogni debito pagato al valore contabile |
+| Totale di `Equity` | Che cosa resterebbe ai titolari se tutto fosse venduto e ogni debito pagato al valore contabile |
 
 Due controlli per verificare che la contabilità sia in ordine:
 
@@ -53,7 +53,7 @@ Una nuova azienda mostra tutto ciò che è stato inserito fino a quel momento. P
 
 Lo stato patrimoniale viene quindi mostrato alla data indicata in `To`, mentre il conto economico copre il periodo compreso tra le date indicate in `From` e `To`.
 
-All'inizio di ogni esercizio basta tornare qui e spostare in avanti la data in `From`. Per iniziare un nuovo anno in Manager non serve altro: vedere [Chiusura dell'esercizio](/accountants/year-end/).
+All'inizio di ogni esercizio basta tornare qui e spostare in avanti la data in `From`. Per iniziare un nuovo anno in Manager non serve altro: vedere [Fine dell'esercizio](/accountants/year-end/).
 
 ::: tip Si proviene da un altro sistema?
 Se sono state inserite vecchie fatture non pagate con data anteriore alla data di inizio, impostare subito il periodo. Altrimenti i ricavi di quelle vecchie fatture rientrano nell'utile mostrato.
@@ -70,7 +70,7 @@ Se sono state inserite vecchie fatture non pagate con data anteriore alla data d
 
 ## Utili non distribuiti e utile netto
 
-La voce `Retained earnings` a sinistra comprende già la voce `Net profit (loss)` mostrata a destra. L'utile appartiene ai proprietari, quindi fa parte del patrimonio netto dal momento stesso in cui viene realizzato. In Manager non esiste un passaggio che lo «trasferisca» a fine anno.
+La voce `Retained earnings` a sinistra comprende già la voce `Net profit (loss)` mostrata a destra. L'utile appartiene ai titolari, quindi fa parte del patrimonio netto dal momento stesso in cui viene realizzato. In Manager non esiste un passaggio che lo «trasferisca» a fine anno.
 
 ## Il Sommario non è un rendiconto da inviare
 

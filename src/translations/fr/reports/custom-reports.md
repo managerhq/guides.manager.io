@@ -2,6 +2,7 @@
 title: "Rapports personnalisés et requêtes avancées"
 navTitle: "Rapports personnalisés"
 description: "Construisez votre propre rapport à partir du grand livre, ou votre propre vue de n'importe quelle liste, en choisissant les colonnes, les filtres, le tri et le regroupement."
+sourceHash: "1ab2f21e90d6"
 ---
 Quand aucun rapport intégré ne répond à votre question, Manager propose deux outils qui vous permettent de concevoir le vôtre. Ils reposent sur les quatre mêmes éléments :
 

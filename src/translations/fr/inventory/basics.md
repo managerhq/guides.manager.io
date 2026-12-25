@@ -1,6 +1,7 @@
 ---
 title: "Les bases de l'inventaire"
 description: "Ce qu'est un item d'inventaire, comment en créer un et ce qui se passe quand vous l'achetez et le vendez."
+sourceHash: "8b1343ea0c40"
 ---
 Un item d'inventaire est un bien matériel que vous achetez ou fabriquez, que vous conservez et que vous vendez. Manager en suit deux choses : **combien** vous en avez et **ce qu'ils vous ont coûté**.
 
@@ -8,7 +9,7 @@ Utilisez les items d'inventaire quand vous avez besoin de connaître les quantit
 
 ## L'idée en un paragraphe
 
-Acheter du stock n'est pas une charge. Vous échangez de l'argent contre des marchandises, et ces marchandises figurent à votre bilan dans le compte `Inventory on hand`. Quand vous vendez un item, deux choses se produisent : le prix de vente est un revenu (`Inventory - sales`), et le coût de cet item passe du compte `Inventory on hand` à une charge (`Inventory - cost`). La différence est votre marge brute sur la vente.
+Acheter du stock n'est pas une dépense. Vous échangez de l'argent contre des marchandises, et ces marchandises figurent à votre bilan dans le compte `Inventory on hand`. Quand vous vendez un item, deux choses se produisent : le prix de vente est un revenu (`Inventory - sales`), et le coût de cet item passe du compte `Inventory on hand` à une dépense (`Inventory - cost`). La différence est votre marge brute sur la vente.
 
 ## Créer un item
 
@@ -42,7 +43,7 @@ Quand vous ajoutez votre premier item, quatre comptes apparaissent dans votre li
 |---|---|---|
 | `Inventory on hand` | Actif | Le coût du stock qui vous appartient |
 | `Inventory - sales` | Revenu | Les ventes d'items d'inventaire |
-| `Inventory - cost` | Charge | Le coût des items que vous avez vendus |
+| `Inventory - cost` | Dépense | Le coût des items que vous avez vendus |
 | `Negative inventory clearing` | Actif | Généralement vide. Voir [Problèmes d'inventaire](/inventory/troubleshooting/) |
 
 ## Acheter du stock
@@ -56,7 +57,7 @@ Un achat de 10 unités à 5.00 :
 | Inventaire physique | 50.00 | |
 | Comptes à payer | | 50.00 |
 
-Aucune charge pour l'instant.
+Aucune dépense pour l'instant.
 
 ## Vendre du stock
 

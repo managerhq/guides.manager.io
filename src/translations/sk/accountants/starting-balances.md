@@ -1,8 +1,9 @@
 ---
 title: "Počiatočné zostatky"
 description: "Ako preniesť existujúcu firmu do Managera. Výber počiatočného dátumu a zadanie toho, čo ste v ten deň mali a čo ste dlhovali."
+sourceHash: "54928ee58f72"
 ---
-Úplne nová firma nemá čo prenášať: túto príručku preskočte. Firma, ktorá už existuje, má v deň, keď začne používať Manager, zostatky na bankových účtoch, nezaplatené faktúry, zásoby, vybavenie a dlhy. To sú jej počiatočné zostatky.
+Úplne nová firma nemá čo prenášať: tento návod preskočte. Firma, ktorá už existuje, má v deň, keď začne používať Manager, zostatky na bankových účtoch, nezaplatené faktúry, zásoby, vybavenie a dlhy. To sú jej počiatočné zostatky.
 
 ## Zvoľte si počiatočný dátum
 
@@ -31,7 +32,7 @@ Prejdite na `Settings` → `Starting Balances`. Obrazovka obsahuje sekciu pre ka
 | `Balance Sheet Accounts` | Pri účtoch, ktoré ste vytvorili sami: `Debit` alebo `Credit` a sumu |
 | `Exchange Rates` | Kurz každej cudzej meny k začiatku |
 
-Príjmové a nákladové účty nemajú počiatočné zostatky. Začínajú od nuly.
+Výnosové a nákladové účty nemajú počiatočné zostatky. Začínajú od nuly.
 
 ::: tip Debet alebo kredit?
 Aktíva sú debetné. Záväzky a vlastný kapitál sú kreditné. Úver, ktorý dlhujete, je teda kredit. Mzda, ktorú dlhujete zamestnancovi, je kredit. Peniaze, ktoré zamestnanec dlhuje vám, sú debet.
@@ -41,7 +42,7 @@ Aktíva sú debetné. Záväzky a vlastný kapitál sú kreditné. Úver, ktorý
 
 Do poľa `Cleared balance` zadajte zostatok uvedený na bankovom výpise ku koncu dňa pred vaším počiatočným dátumom.
 
-Ak šeky, ktoré ste vystavili, alebo vklady, ktoré ste urobili, ešte neboli na výpise, zadajte každý z nich ako bežnú platbu alebo príjem s dátumom, keď vznikol, a nechajte ho ako čakajúci. Pozrite si [Odsúhlasenie bankových účtov](/banking/reconciliation/).
+Ak šeky, ktoré ste vystavili, alebo vklady, ktoré ste urobili, ešte neboli na výpise, zadajte každý z nich ako bežnú platbu alebo príjem s dátumom, keď vznikol, a nechajte ho ako čakajúci. Pozrite si [Odsúhlasenie bankového účtu](/banking/reconciliation/).
 
 Na kontrolu si pozrite kartu `Bank and Cash Accounts`. Údaj `Cleared balance` by sa mal rovnať výpisu a údaj `Actual balance` zostatku vo vašom starom účtovníctve, pričom rozdiel tvoria údaje `Pending deposits` a `Pending withdrawals`.
 
@@ -108,4 +109,4 @@ Ak sa účet `Retained earnings` líši od starého systému, niečo chýba aleb
 
 Použite ju ako kontrolný zoznam. Každý súvahový riadok v nej sa musí dostať do Managera cez niektorú z uvedených sekcií. Výsledkové riadky v skúšobnej bilancii ku koncu roka sú už obsiahnuté v zadržaných ziskoch a nezadávajú sa.
 
-Ak začínate v priebehu roka a chcete mať v Manageri tohtoročné príjmy a náklady k danému dňu, buď zadajte transakcie od začiatku roka, alebo zaúčtujte jeden účtovný zápis s dátumom dňa pred vaším počiatočným dátumom so súčtami každého príjmového a nákladového účtu od začiatku roka, vyrovnaný oproti účtu `Retained earnings`.
+Ak začínate v priebehu roka a chcete mať v Manageri tohtoročné výnosy a náklady k danému dňu, buď zadajte transakcie od začiatku roka, alebo zaúčtujte jeden účtovný zápis s dátumom dňa pred vaším počiatočným dátumom so súčtami každého výnosového a nákladového účtu od začiatku roka, vyrovnaný oproti účtu `Retained earnings`.

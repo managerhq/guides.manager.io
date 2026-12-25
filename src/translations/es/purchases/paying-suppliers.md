@@ -1,6 +1,7 @@
 ---
 title: "Pagar a los proveedores"
 description: "Registre el pago de las facturas de proveedores, los pagos parciales, los pagos por adelantado y las compensaciones."
+sourceHash: "f6985db32757"
 ---
 Cuando paga la factura de un proveedor, registra un pago a `Accounts payable`. El gasto ya se contó cuando introdujo la factura de compra, así que el pago no debe ir otra vez a una cuenta de gastos.
 

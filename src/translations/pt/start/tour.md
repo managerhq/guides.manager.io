@@ -71,7 +71,7 @@ Os formulários têm campos de cima para baixo e botões no fundo.
 
 O que convém saber sobre os formulários:
 
-- **As caixas de seleção revelam mais campos.** Muitas funcionalidades opcionais são uma caixa de seleção. Assinale-a e os campos dessa funcionalidade aparecem. Se não encontrar um campo descrito num guia, procure uma caixa de seleção com esse nome.
+- **As caixas de seleção revelam mais campos.** Muitas funcionalidades opcionais são uma caixa de seleção. Marque-a e os campos dessa funcionalidade aparecem. Se não encontrar um campo descrito num guia, procure uma caixa de seleção com esse nome.
 - **Os campos só aparecem quando podem ser usados.** `Tax Code` só é mostrado depois de ter criado um código de imposto. `Currency` só é mostrado depois de ter adicionado uma moeda estrangeira. `Division` só é mostrado depois de ter criado uma divisão.
 - **Linhas.** Documentos como as faturas têm linhas. Clique em `Add line` para obter mais uma.
 - **Não pode eliminar algo que está em uso.** Se tentar eliminar um cliente que tem faturas, o Manager recusa e apresenta a lista das faturas.
@@ -99,7 +99,7 @@ Pode anexar ficheiros, como a digitalização da fatura de um fornecedor, a qual
 
 ## Configurações
 
-O separador `Settings` é um conjunto de mosaicos por ordem alfabética. Os que já usa estão no topo. Os que ainda não usou estão esbatidos, por baixo de uma linha. Alguns mosaicos só aparecem depois de ativar o separador a que pertencem: `Inventory Kits`, por exemplo, precisa do separador `Inventory Items`. A lista completa está em [Todas as definições](/reference/settings/).
+O separador `Settings` é um conjunto de mosaicos por ordem alfabética. Os que já usa estão no topo. Os que ainda não usou estão esbatidos, por baixo de uma linha. Alguns mosaicos só aparecem depois de ativar o separador a que pertencem: `Inventory Kits`, por exemplo, precisa do separador `Inventory Items`. A lista completa está em [Todas as configurações](/reference/settings/).
 
 ## Obter ajuda
 

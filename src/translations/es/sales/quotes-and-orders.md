@@ -2,6 +2,7 @@
 title: "Cotizaciones de ventas y órdenes de venta"
 navTitle: "Cotizaciones y órdenes"
 description: "Envíe una cotización, conviértala en una orden y luego en una factura. Para qué sirve cada documento y qué significa su estado."
+sourceHash: "a3e31f9e1ec4"
 ---
 Las cotizaciones y las órdenes van antes de la factura. Ninguna afecta a su contabilidad: registran intenciones, no ventas.
 

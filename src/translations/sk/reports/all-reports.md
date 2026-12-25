@@ -1,6 +1,7 @@
 ---
 title: "Všetky výkazy"
 description: "Všetky vstavané výkazy, zoskupené tak ako na karte Výkazy, s tým, čo každý ukazuje a kedy ho použiť."
+sourceHash: "c36742b912e4"
 ---
 Karta `Reports` zoskupuje výkazy pod nadpismi. Výkaz sa zobrazí iba vtedy, keď sa používa funkcia, ku ktorej patrí: skladové výkazy sa zobrazia, keď máte kartu `Inventory Items`, daňové výkazy, keď máte daňový kód.
 

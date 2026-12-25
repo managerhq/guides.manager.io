@@ -2,12 +2,13 @@
 title: "Ce qui n'est ni un revenu ni une dépense"
 navTitle: "Ni revenu ni dépense"
 description: "Les prêts, l'argent du propriétaire, le matériel, le stock, les taxes que vous collectez et les transferts entre comptes. Où chacun a sa place et comment l'enregistrer dans Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 La plupart des erreurs dans la comptabilité d'une petite entreprise viennent de ce qu'on place au compte de résultat quelque chose qui a sa place au bilan. L'argent qui entre ressemble à un revenu. L'argent qui sort ressemble à une dépense. Souvent, ce n'est ni l'un ni l'autre.
 
 ## L'argent qui entre sans être un revenu
 
-| Ce qui est arrivé | Ce que c'est en réalité | Imputez la recette à |
+| Ce qui est arrivé | Ce que c'est en réalité | Imputez le reçu à |
 |---|---|---|
 | Un prêt d'une banque ou d'une personne | Un passif : vous devez le rembourser | Un compte de passif que vous créez, par exemple « Emprunt bancaire », ou un compte spécial. Voir [Comptes spéciaux](/assets/special-accounts/). |
 | L'argent personnel du propriétaire | Des capitaux propres | Le compte de capital du propriétaire. Voir [Comptes de capital](/assets/capital-accounts/). |
@@ -43,5 +44,5 @@ Si les deux réponses sont non, c'est un revenu ou une dépense.
 Supposons que vous empruntiez 20,000 et que vous l'enregistriez comme un revenu. Votre bénéfice est trop élevé de 20,000. Vous risquez de payer de l'impôt sur de l'argent que vous devez rendre, et le bilan ne montre aucun prêt. Quand vous le remboursez et l'enregistrez comme une dépense, c'est une année ultérieure qui est fausse, dans le sens opposé.
 
 ::: tip Corriger une ancienne erreur
-Comme Manager calcule les comptes à partir de vos documents, vous pouvez ouvrir la recette ou le paiement d'origine, changer le compte, et tous les rapports se corrigent d'eux-mêmes. Si la période est déjà verrouillée ou déclarée à l'administration fiscale, parlez-en d'abord à votre comptable.
+Comme Manager calcule les comptes à partir de vos documents, vous pouvez ouvrir le reçu ou le paiement d'origine, changer le compte, et tous les rapports se corrigent d'eux-mêmes. Si la période est déjà verrouillée ou déclarée à l'administration fiscale, parlez-en d'abord à votre comptable.
 :::

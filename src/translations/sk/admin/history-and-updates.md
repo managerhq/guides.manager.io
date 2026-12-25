@@ -2,6 +2,7 @@
 title: "História, aktualizácie a údržba"
 navTitle: "História a aktualizácie"
 description: "Zistite, kto čo zmenil a kedy, udržiavajte Manager aktuálny a porozumejte číslam verzií."
+sourceHash: "0a3f02673854"
 ---
 ## História
 
@@ -84,14 +85,14 @@ Ak sa niekedy budete musieť vrátiť k staršej verzii, jediný spôsob je obno
 
 ### Čo zmena jazyka preloží a čo nie
 
-Manager prekladá svoje vlastné slová: názvy kariet, označenia polí, tlačidlá, názvy výkazov a názvy vstavaných účtov. Neprekladá nič, čo ste napísali vy: účty a skupiny, ktoré ste vytvorili, názvy položiek, popisy, názvy vlastných polí, pätičky.
+Manager prekladá svoje vlastné slová: názvy kariet, označenia polí, tlačidlá, názvy výkazov a názvy vstavaných účtov. Neprekladá nič, čo ste napísali vy: účty a skupiny, ktoré ste vytvorili, názvy položiek, popisy, názvy vlastných polí, päty.
 
 Vstavané označenia na tlačených dokladoch sa riadia jazykom, v ktorom práve pracujete. Ak chcete pre jedného zákazníka vyhotoviť faktúru vo francúzštine, prepnite na francúzštinu, otvorte faktúru a vytlačte ju alebo odošlite e-mailom, potom prepnite späť.
 
 Ak pracujete v dvoch jazykoch:
 
 - Vlastné účty pomenujte v oboch, napríklad „Donaciones | Donations“. Vstavané účty sa preložia za vás.
-- Popisy, platobné podmienky a pätičky píšte v jazyku človeka, ktorý bude doklad čítať.
+- Popisy, platobné podmienky a päty píšte v jazyku človeka, ktorý bude doklad čítať.
 - Prepínajte medzi jazykmi a pozrite si svoje doklady v každom z nich, skôr než niektorý odošlete.
 
 Pri arabčine, divehi, hebrejčine, kurdčine, paštčine, perzštine alebo urdčine sa celá obrazovka aj vaše doklady zobrazujú sprava doľava.
@@ -102,4 +103,4 @@ Na obrazovke `Businesses` sa pri každej firme zobrazuje veľkosť jej súboru. 
 
 ## Dátum uzamknutia
 
-Ako zabrániť zmenám v uzavretých obdobiach, sa dozviete v príručke [Dátum uzamknutia](/accountants/lock-date/).
+Ako zabrániť zmenám v uzavretých obdobiach, sa dozviete v návode [Dátum uzamknutia](/accountants/lock-date/).

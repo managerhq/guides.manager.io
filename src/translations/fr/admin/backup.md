@@ -1,6 +1,7 @@
 ---
 title: "Sauvegarder et restaurer"
 description: "Faites une copie d'une entreprise que vous pourrez restaurer après une erreur, une panne d'ordinateur ou un vol. À quelle fréquence, où la conserver et comment la récupérer."
+sourceHash: "2274e2bbb696"
 ---
 Une sauvegarde est une copie d'une entreprise dans un seul fichier. Elle vous permet de retrouver votre comptabilité après une panne de disque, le vol d'un ordinateur portable ou une erreur que vous ne pouvez pas annuler. Sans elle, vous risquez de tout perdre.
 

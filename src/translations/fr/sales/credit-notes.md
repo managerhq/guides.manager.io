@@ -1,8 +1,9 @@
 ---
 title: "Notes de crédit et remboursements"
 description: "Réduisez ce que doit un client en cas de retour, d'erreur ou de remise, et rendez-lui de l'argent."
+sourceHash: "d6652e82c708"
 ---
-Une note de crédit est l'inverse d'une facture. Elle réduit ce que le client vous doit et réduit vos produits du même montant. Utilisez-en une lorsque :
+Une note de crédit est l'inverse d'une facture. Elle réduit ce que le client vous doit et réduit vos revenus du même montant. Utilisez-en une lorsque :
 
 - le client retourne des marchandises,
 - vous avez trop facturé,
@@ -30,7 +31,7 @@ Ou bien cliquez sur `New Credit Note` dans l'onglet `Credit Notes`.
 Saisissez les quantités et les montants sous forme de nombres positifs. Une note de crédit signifie déjà « moins ».
 
 ::: tip Une réduction de prix sans retour de marchandises
-Si vous accordez une réduction sur un item d'inventaire et que le client garde les marchandises, laissez `Qty` vide sur cette ligne et saisissez le montant de la réduction dans `Unit price`. Sans quantité, la note de crédit réduit les produits et ne touche pas au stock.
+Si vous accordez une réduction sur un item d'inventaire et que le client garde les marchandises, laissez `Qty` vide sur cette ligne et saisissez le montant de la réduction dans `Unit price`. Sans quantité, la note de crédit réduit les revenus et ne touche pas au stock.
 :::
 
 Si vous utilisez les bons de livraison et que vous ne cochez pas `Also acts as delivery note`, enregistrez le retour des marchandises avec un [bon de livraison](/sales/delivery-notes/) dont la valeur `Qty` est négative.
@@ -55,24 +56,24 @@ Pour les items d'inventaire, les marchandises retournées reviennent dans `Inven
 Si le client dispose d'un crédit et souhaite être remboursé plutôt que de le conserver pour la prochaine fois, enregistrez un paiement :
 
 1. `Payments` → `New Payment`.
-2. `Payee` : `Customer`, puis choisissez le client.
+2. `Payee` : `Customer`, puis choisissez le client.
 3. Ligne : `Account` `Accounts receivable`, puis le client. Montant : le remboursement.
 4. `Create`.
 
-Le solde du client revient à zéro. Saisissez le montant sous forme de nombre positif. Si le remboursement se rapporte à une seule facture, choisissez-la dans `Invoice` ; sinon, laissez `Automatic`.
+Le solde du client revient à zéro. Saisissez le montant sous forme de nombre positif. Si le remboursement se rapporte à une seule facture, choisissez-la dans `Invoice` ; sinon, laissez `Automatic`.
 
 ::: warning Le paiement ne fait que déplacer de l'argent
-Un paiement de remboursement imputé à `Accounts receivable` ne réduit ni vos produits ni votre taxe, et ne remet pas de marchandises en stock. C'est la note de crédit qui le fait. Si le client a droit à un remboursement à la suite d'un retour ou d'un trop-facturé, émettez d'abord la note de crédit, puis versez-lui le crédit qu'elle crée.
+Un paiement de remboursement imputé à `Accounts receivable` ne réduit ni vos revenus ni votre taxe, et ne remet pas de marchandises en stock. C'est la note de crédit qui le fait. Si le client a droit à un remboursement à la suite d'un retour ou d'un trop-facturé, émettez d'abord la note de crédit, puis versez-lui le crédit qu'elle crée.
 :::
 
 ## Rembourser une vente au comptant
 
-Une vente enregistrée avec un reçu et sans facture n'est jamais passée par `Accounts receivable` ; une note de crédit n'a donc rien à réduire. Annulez la vente de la manière dont elle a été enregistrée : avec un reçu, en utilisant des nombres négatifs.
+Une vente enregistrée avec un reçu et sans facture n'est jamais passée par `Accounts receivable` ; une note de crédit n'a donc rien à réduire. Annulez la vente de la manière dont elle a été enregistrée : avec un reçu, en utilisant des nombres négatifs.
 
 1. Ouvrez le reçu d'origine et cliquez sur `Clone`, ou commencez par `New Receipt`.
 2. Gardez une ligne pour chaque élément remboursé, avec la même valeur dans `Item` ou `Account` et la même valeur dans `Tax Code` que pour la vente.
 3. Rendez la valeur `Qty` négative pour les marchandises qui reviennent. S'il n'y a pas de colonne `Qty`, cochez `Column` → `Qty`. Pour une réduction sans retour de marchandises, laissez `Qty` vide et saisissez le montant sous forme de nombre négatif.
-4. `Create`. Le reçu a un total négatif : de l'argent sort du compte bancaire, et les produits et la taxe diminuent.
+4. `Create`. Le reçu a un total négatif : de l'argent sort du compte bancaire, et les revenus et la taxe diminuent.
 
 ::: warning Ne remboursez pas des ventes d'items avec un paiement
 Sur un paiement, un item d'inventaire signifie que vous l'achetez. Un remboursement saisi de cette façon est traité comme un achat : il n'annule ni la vente ni son coût, et il modifie le coût moyen de l'item. Un reçu avec une quantité négative est traité comme une vente inversée. Les marchandises reviennent dans `Inventory on hand` et le coût des ventes est repris.

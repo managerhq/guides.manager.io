@@ -6,7 +6,7 @@ Este percurso leva um negócio novo e vazio pelas operações que a maioria dos 
 
 ## 1. Ativar os separadores
 
-Clique em `Customize` e assinale `Bank and Cash Accounts`, `Receipts`, `Payments`, `Customers` e `Sales Invoices`. Clique em `Update`.
+Clique em `Customize` e marque `Bank and Cash Accounts`, `Receipts`, `Payments`, `Customers` e `Sales Invoices`. Clique em `Update`.
 
 ## 2. Adicionar uma conta bancária
 

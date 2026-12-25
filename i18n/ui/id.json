@@ -1,0 +1,112 @@
+{
+  "skip": "Langsung ke konten",
+  "search": "Cari di panduan",
+  "noResults": "Tidak ada panduan yang menyebut “{query}”. Coba kata yang lebih pendek, atau tanyakan di forum.",
+  "forum": "Forum",
+  "download": "Unduh",
+  "language": "Bahasa",
+  "operatedBy": "{name} dioperasikan oleh {legalName}",
+  "forAi": "Untuk agen AI",
+  "privacy": "Kebijakan Privasi",
+  "guides": "Panduan",
+  "allGuides": "Semua panduan",
+  "previous": "Sebelumnya",
+  "next": "Berikutnya",
+  "onThisPage": "Di halaman ini",
+  "feedback": "Ada yang kurang jelas atau keliru? Tanyakan di forum.",
+  "interactive": "Interaktif",
+  "interactiveTitle": "Memiliki contoh interaktif",
+  "translated": "Halaman ini diterjemahkan secara otomatis dari bahasa Inggris.",
+  "suggest": "Usulkan koreksi",
+  "labelHint": "Nama tombol, tabulasi, dan kolom ditampilkan sebagaimana tertulis di Manager dalam bahasa ini. Arahkan kursor ke salah satunya untuk melihatnya dalam bahasa Inggris.",
+  "inEnglish": "dalam bahasa Inggris",
+  "home": {
+    "description": "Pelajari perangkat lunak akuntansi Manager.io dari faktur pertama hingga laporan akhir tahun. Panduan dengan bahasa yang mudah dipahami, dilengkapi contoh interaktif, untuk pemilik bisnis dan akuntan.",
+    "title": "Pelajari Manager, selangkah demi selangkah dengan jelas",
+    "intro": "Semua yang Anda perlukan untuk menyelenggarakan pembukuan di Manager.io: dari memasangnya dan mengirim faktur pertama hingga persediaan, valuta asing, dan akhir tahun. Banyak panduan memiliki contoh yang dapat Anda ubah sambil mengamati reaksi akun-akunnya.",
+    "card1Label": "Baru mengenal Manager",
+    "card1Title": "Mulai di sini",
+    "card1Text": "Pasang Manager, buat bisnis, lalu catat satu penjualan dan satu biaya dalam waktu sekitar setengah jam.",
+    "card2Label": "Saya menjalankan bisnis",
+    "card2Title": "Dasar-dasar akuntansi",
+    "card2Text": "Tidak perlu latar belakang akuntansi. Pahami arti angka-angkanya dengan mengutak-atiknya.",
+    "card3Label": "Saya seorang akuntan",
+    "card3Title": "Manager untuk akuntan",
+    "card3Text": "Anda sudah paham debit dan kredit. Lihat cara kerja buku besar, akun pengontrol, dan akhir tahun di Manager."
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "text": "Maaf, kami tidak dapat menemukan halaman yang Anda cari."
+  },
+  "boxes": {
+    "note": "Catatan",
+    "tip": "Kiat",
+    "warning": "Hati-hati",
+    "example": "Contoh",
+    "accountant": "Untuk akuntan",
+    "owner": "Dengan bahasa sederhana",
+    "manager": "Di Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Mulai di sini",
+      "description": "Pasang Manager, buat bisnis, dan kenali tata letak layarnya."
+    },
+    "concepts": {
+      "title": "Dasar-dasar akuntansi",
+      "description": "Untuk pemilik bisnis: arti angka-angkanya dan cara kerja pembukuan berpasangan, dengan contoh yang dapat Anda utak-atik."
+    },
+    "accountants": {
+      "title": "Untuk akuntan",
+      "description": "Perbedaan buku besar, akun pengontrol, saldo awal, dan akhir tahun di Manager dengan sistem yang Anda kenal."
+    },
+    "banking": {
+      "title": "Bank dan kas",
+      "description": "Rekening bank, penerimaan, pembayaran, impor rekening koran, aturan bank, dan rekonsiliasi."
+    },
+    "sales": {
+      "title": "Penjualan",
+      "description": "Pelanggan, penawaran, pesanan, faktur, nota kredit, dan penerimaan pembayaran."
+    },
+    "purchases": {
+      "title": "Pembelian",
+      "description": "Pemasok, pesanan pembelian, faktur pembelian, nota debit, dan klaim pengeluaran."
+    },
+    "inventory": {
+      "title": "Persediaan",
+      "description": "Barang, kuantitas yang dilacak Manager, perhitungan biaya, lokasi, perakitan, dan produksi."
+    },
+    "payroll": {
+      "title": "Pegawai dan penggajian",
+      "description": "Pegawai, slip gaji, dan komponen slip gaji."
+    },
+    "assets": {
+      "title": "Aset dan pemilik",
+      "description": "Aset tetap, penyusutan, aset tak berwujud, investasi, akun modal, dan akun spesial."
+    },
+    "tax": {
+      "title": "Pajak",
+      "description": "Kode pajak, pajak pada faktur, laporan pajak, dan pemotongan pajak."
+    },
+    "currencies": {
+      "title": "Multi-mata uang",
+      "description": "Valuta asing, kurs, serta laba dan rugi selisih kurs."
+    },
+    "reports": {
+      "title": "Laporan",
+      "description": "Ringkasan, laporan keuangan, dan setiap laporan bawaan."
+    },
+    "customize": {
+      "title": "Kustomisasi",
+      "description": "Kolom kustom, tema, catatan kaki, email, transaksi berulang, dan alat massal."
+    },
+    "admin": {
+      "title": "Data, pengguna, dan edisi",
+      "description": "Cadangan, pemindahan data, pengguna, izin, edisi server, dan API."
+    },
+    "reference": {
+      "title": "Referensi",
+      "description": "Glosarium, apa yang diposting setiap transaksi, setiap tabulasi, dan setiap pengaturan."
+    }
+  }
+}

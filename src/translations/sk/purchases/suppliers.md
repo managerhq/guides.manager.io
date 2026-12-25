@@ -1,6 +1,7 @@
 ---
 title: "Dodávatelia"
 description: "Pridajte firmy, od ktorých nakupujete na faktúru so splatnosťou, a sledujte, koľko každej z nich dlhujete."
+sourceHash: "a8b1b4b19487"
 ---
 Dodávateľ je v Manageri niekto, kto vám posiela faktúry, ktoré platíte neskôr. Na to, čo platíte hneď na mieste, záznam dodávateľa nepotrebujete: zaevidujte [platbu](/banking/receipts-and-payments/) a meno jednoducho napíšte.
 

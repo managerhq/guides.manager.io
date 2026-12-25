@@ -1,6 +1,7 @@
 ---
 title: "Date de verrouillage"
 description: "Empêchez l'ajout, la modification ou la suppression de transactions dans une période terminée."
+sourceHash: "39a4e0c0ca23"
 ---
 Comme Manager calcule ses rapports à partir de vos documents, modifier un ancien document modifie d'anciens rapports. C'est utile tant qu'une période est ouverte, et dangereux une fois qu'elle a fait l'objet d'une déclaration ou d'un rapport. La date de verrouillage protège les périodes terminées.
 
@@ -15,7 +16,7 @@ Un cadenas apparaît en haut de l'entreprise tant qu'une date de verrouillage es
 
 ## Ce qu'elle bloque
 
-Les transactions datées **du jour de la date de verrouillage ou d'avant** ne peuvent pas être :
+Les transactions datées **du jour de la date de verrouillage ou d'avant** ne peuvent pas être :
 
 - créées,
 - supprimées, ni
@@ -23,7 +24,7 @@ Les transactions datées **du jour de la date de verrouillage ou d'avant** ne pe
 
 Sur une transaction verrouillée, vous pouvez toujours corriger ce qui n'a pas d'incidence sur les chiffres, une description par exemple.
 
-Elle bloque aussi :
+Elle bloque aussi :
 
 - les taux de change et les coûts unitaires des stocks datés dans la période verrouillée,
 - `Batch Delete` pour les transactions verrouillées,
@@ -41,7 +42,7 @@ Elle bloque aussi :
 
 ## Modifier une période verrouillée
 
-Si vous devez corriger quelque chose dans une période verrouillée :
+Si vous devez corriger quelque chose dans une période verrouillée :
 
 1. Allez dans `Settings` → `Lock Date` et reculez la date, ou décochez la case.
 2. Faites la modification.
@@ -49,7 +50,7 @@ Si vous devez corriger quelque chose dans une période verrouillée :
 
 Tant que le verrouillage est désactivé, le cadenas est affiché ouvert, pour vous rappeler de le réactiver.
 
-La date de verrouillage est un garde-fou contre les accidents, pas une barrière de sécurité : toute personne qui peut ouvrir le paramètre `Lock Date` peut la modifier. Dans les éditions serveur et Cloud, n'accordez cette permission qu'aux personnes qui doivent l'avoir. Voir [Utilisateurs et permissions](/admin/users-and-permissions/).
+La date de verrouillage est un garde-fou contre les accidents, pas une barrière de sécurité : toute personne qui peut ouvrir le paramètre `Lock Date` peut la modifier. Dans les éditions serveur et Cloud, n'accordez cette permission qu'aux personnes qui doivent l'avoir. Voir [Utilisateurs et permissions](/admin/users-and-permissions/).
 
 ::: warning Réfléchissez avant de déverrouiller
 Si les chiffres de la période ont déjà été communiqués à une administration fiscale, à une banque ou à des actionnaires, une modification signifie que les livres ne correspondent plus à ce qui a été déclaré. Il vaut souvent mieux faire la correction dans la période en cours et noter pourquoi.

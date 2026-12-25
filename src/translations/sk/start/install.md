@@ -2,6 +2,7 @@
 title: "Inštalácia Managera a vytvorenie firmy"
 navTitle: "Inštalácia a vytvorenie firmy"
 description: "Stiahnite si desktopovú verziu, nainštalujte ju, vytvorte svoju prvú firmu a zadajte jej údaje."
+sourceHash: "33e4dbfb909d"
 ---
 Tento návod používa bezplatnú desktopovú verziu. Ak používate cloudovú alebo serverovú verziu, prejdite na časť [Vytvorenie firmy](#create-a-business): od nej je všetko rovnaké.
 
@@ -53,13 +54,13 @@ Stále na karte `Settings`:
 - `Currencies` → `Base Currency`: zadajte kód (napríklad USD), názov a symbol. Domáca mena je mena, v ktorej sú vaše výkazy. Nastavte ju skôr, než začnete zadávať transakcie.
 - `Date & Number Format`: vyberte, ako sa majú zobrazovať dátumy, časy a čísla a ktorým dňom sa začína týždeň v kalendári, z ktorého vyberáte dátumy. Tieto formáty patria k tejto firme. Iná firma môže používať iné.
 
-Ak obchodujete vo viacerých menách, prečítajte si neskôr návod [Viac mien](/currencies/how-it-works/). Zatiaľ ho nepotrebujete.
+Ak obchodujete vo viacerých menách, prečítajte si neskôr návod [Ako funguje práca s viacerými menami](/currencies/how-it-works/). Zatiaľ ho nepotrebujete.
 
 ## Údaje sa ukladajú priebežne
 
 Pre firmu ako celok neexistuje tlačidlo Uložiť. Vždy, keď vo formulári kliknete na `Create` alebo `Update`, zmena sa zapíše na disk.
 
-Každá firma je jeden súbor pomenovaný podľa firmy, s príponou `.manager`. V desktopovej verzii sú tieto súbory v priečinku `Manager.io` vo vašom priečinku Dokumenty. Aby boli v bezpečí, robte si zálohy: pozrite si [Zálohovanie a obnovenie](/admin/backup/).
+Každá firma je jeden súbor pomenovaný podľa firmy, s príponou `.manager`. V desktopovej verzii sú tieto súbory v priečinku `Manager.io` vo vašom priečinku Dokumenty. Aby boli v bezpečí, robte si zálohy: pozrite si [Zálohovanie a obnova](/admin/backup/).
 
 ## Ďalej
 

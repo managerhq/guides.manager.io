@@ -1,6 +1,7 @@
 ---
 title: "Kapitálové účty"
 description: "Sledujte, čo každý majiteľ do firmy vložil, čo si z nej vybral a čo zarobil."
+sourceHash: "7187821dab87"
 ---
 Kapitálový účet eviduje podiel jedného majiteľa na firme. Používajte ho pri živnostníkoch, spoločníkoch a členoch podobných firiem, ktoré vedú sami majitelia.
 
@@ -29,7 +30,7 @@ Keď majiteľ odíde, jeho kapitálový účet nemožno vymazať, pretože naň 
 | Majiteľ si peniaze vyberie | Platba | `Capital Accounts` → majiteľ |
 | Firma zaplatí za majiteľa súkromný účet | Platba | `Capital Accounts` → majiteľ |
 | Majiteľ zaplatí firemný náklad z vlastného vrecka | [Nárok na výdavok](/purchases/expense-claims/), kde je majiteľ v poli `Paid by` | Nákladový účet |
-| Majiteľ si vezme zásoby pre seba | [Vyradenie zásob](/inventory/locations-and-write-offs/) | Účet: `Capital Accounts` → majiteľ |
+| Majiteľ si vezme zásoby pre seba | [Odpis skladových položiek](/inventory/locations-and-write-offs/) | Účet: `Capital Accounts` → majiteľ |
 | Platba je sčasti súkromná, napríklad účet za telefón | Platba s dvoma riadkami | Nákladový účet za firemnú časť, `Capital Accounts` → majiteľ za zvyšok |
 
 Nič z toho nie je výnos ani náklad, takže nič z toho nemení zisk.

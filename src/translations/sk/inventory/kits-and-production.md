@@ -1,6 +1,7 @@
 ---
 title: "Sety a výrobné príkazy"
 description: "Predávajte niekoľko položiek ako jeden balík a premieňajte materiál na hotové výrobky."
+sourceHash: "874ed90b192b"
 ---
 S položkami, ktoré sa skladajú z iných položiek, pracujú dve funkcie. Líšia sa v jednej veci: **set** sám nikdy nie je na sklade, kým **výrobný príkaz** vytvára novú položku, ktorá na sklade je.
 

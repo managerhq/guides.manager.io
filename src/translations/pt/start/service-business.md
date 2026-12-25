@@ -13,7 +13,7 @@ Crie-o e introduza os seus dados e o logótipo: consulte [Instalar e criar um ne
 
 ## 2. Ativar os separadores
 
-Clique em `Customize` e assinale os seguintes.
+Clique em `Customize` e marque os seguintes.
 
 | Separador | Porquê |
 |---|---|
@@ -24,7 +24,7 @@ Clique em `Customize` e assinale os seguintes.
 
 Adicione os seguintes apenas se forem aplicáveis.
 
-| Separador ou definição | Adicione-o se |
+| Separador ou configuração | Adicione-o se |
 |---|---|
 | `Sales Quotes` | Os clientes esperam um orçamento, uma estimativa ou uma proposta antes de começar |
 | `Billable Time` | Cobra à hora. Consulte [Tempo faturável e despesas faturáveis](/sales/billable-time/) |
@@ -76,7 +76,7 @@ Se tiver de cobrar imposto sobre vendas, IVA ou GST sobre os seus serviços, cri
 | Um cliente pede um preço | Um orçamento de vendas. Quando o aceitar, use `Copy to` para criar a fatura |
 | Trabalha à hora | Tempo faturável, à medida que trabalha. Fature-o quando faturar ao cliente |
 | Termina um trabalho | Uma fatura de venda |
-| O cliente paga | Um recibo associado à fatura. Consulte [Receber pagamentos](/sales/getting-paid/) |
+| O cliente paga | Um recibo associado à fatura. Consulte [Receber dos clientes](/sales/getting-paid/) |
 | Compra algo para o negócio com a conta do negócio | Um pagamento, lançado na conta de despesa |
 | Compra algo para o negócio com o seu próprio dinheiro | Um reembolso de despesa, com o seu nome em `Paid by` |
 | Compra materiais para o trabalho de um cliente | Um pagamento lançado em `Billable expenses`, com o cliente escolhido |
