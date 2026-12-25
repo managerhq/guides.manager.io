@@ -44,6 +44,8 @@ Enter the balance shown on the bank statement at the end of the day before your 
 
 If cheques you had written or deposits you had made were not yet on the statement, enter each as an ordinary payment or receipt, dated when it was written, and leave it pending. See [Bank reconciliation](/banking/reconciliation/).
 
+To check, look at the `Bank and Cash Accounts` tab. `Cleared balance` should equal the statement, and `Actual balance` should equal the balance in your old books, with `Pending deposits` and `Pending withdrawals` making up the difference.
+
 ## Customers and suppliers
 
 There is no single "opening balance" for a customer. Manager needs to know which invoices are unpaid, so that payments can be matched and statements and ageing reports are right.
@@ -70,6 +72,15 @@ For each item, in `Settings` → `Starting Balances` → `Inventory Items`:
 
 Then add a unit cost for the item so that your first sales pick up a cost: see [Inventory costing](/inventory/costing/).
 
+::: warning Old invoices move stock too
+An unpaid invoice that you enter with its original date still counts its inventory items. An old sales invoice takes its units out of stock, and an old purchase invoice puts its units into stock, on top of the starting balance. So the starting quantity for an item is the quantity **before** those invoices:
+
+- add the units on old unpaid sales invoices to what you counted, and
+- leave out the units on old unpaid purchase invoices.
+
+If the goods had already been handed over or received, tick `Also acts as delivery note` or `Also acts as goods receipt` on the old invoice. Then check that `Qty on hand` on the `Inventory Items` tab equals what was really on the shelf at your start date.
+:::
+
 ## Fixed assets
 
 Create each asset on the `Fixed Assets` tab first. Then under `Starting Balances` → `Fixed Assets` enter its original `Acquisition cost` and the `Accumulated depreciation` up to the start date. The difference is its book value.
@@ -92,7 +103,7 @@ When you have entered everything, `Retained earnings` equals assets minus liabil
 2. Compare it line by line with the closing balance sheet from your old system.
 3. Compare the total of `Accounts receivable` with your old list of unpaid customer invoices, and `Accounts payable` with unpaid supplier invoices.
 
-If `Retained earnings` differs from the old system, something is missing or entered on the wrong side.
+If `Retained earnings` differs from the old system, something is missing or entered on the wrong side, or the old balance sheet did not balance. Find the cause and fix that starting balance. Do not post an adjustment to `Retained earnings` to force the figures to agree: that hides the error and leaves another account wrong.
 
 ## If your old system can export a trial balance
 

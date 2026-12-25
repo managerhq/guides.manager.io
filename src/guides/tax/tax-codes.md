@@ -51,6 +51,18 @@ A zero-rate code calculates no tax, but the transaction appears in tax reports. 
 
 Some places charge two taxes on the same sale, such as a federal and a state tax. Choose `Custom %`, then `Multiple rates`, and add a line for each component with its `Name`, `Rate` and `Account`. The rates add up, and reports show each component.
 
+Each component is calculated on the line amount by itself. If one tax is charged on top of another, enter the effective rate for that component.
+
+If the components are paid to different authorities, or on different dates, give each component its own liability account. `Summary` then shows what you owe each authority, and you pay each one with a payment to its own account.
+
+::: example State, county and transit tax
+A sale is taxed 4% by the state, 1.5% by the county and 0.75% by a transit district. One code, "Sales tax 6.25%", has three components, posting to "State sales tax payable", "County sales tax payable" and "Transit tax payable".
+
+Sales delivered outside the county do not carry the county tax. For those, create a second code, "Sales tax 4.75%", with only the state and transit components, posting to the same two accounts.
+:::
+
+Create one code for each combination of components that can apply. When the rate of one component changes, create new codes with the new rate and keep the same accounts.
+
 ## Pass-through (100%)
 
 With `Pass-through (100%)` the whole line amount is tax. Use it when you pay tax by itself with no net amount, such as import VAT paid to customs or to a freight agent.
@@ -60,6 +72,42 @@ With `Pass-through (100%)` the whole line amount is tax. Use it when you pay tax
 Under a reverse charge you buy something without being charged tax and must account for the tax yourself, as if you were both seller and buyer. It is common for services bought from abroad.
 
 Tick `Reverse charged` on a `Custom %` code. Manager then calculates the tax and posts it twice, once as tax owed and once as tax claimable. The two cancel in `Tax payable`, the amount you pay the supplier is unchanged, and both figures appear in your tax reports.
+
+::: example Software bought from abroad for 1,000, with a 5% reverse charge
+| Account | Debit | Credit |
+|---|--:|--:|
+| Computer expenses | 1,000.00 | |
+| Tax payable | 50.00 | |
+| Tax payable | | 50.00 |
+| Accounts payable | | 1,000.00 |
+
+You pay the supplier 1,000. The 50 is reported both as tax on sales and as tax on purchases for this code.
+:::
+
+A zero-rate code would leave the same balance, but tax returns usually ask for both figures. That is what a reverse charge code is for.
+
+## Flat rate schemes
+
+Under a flat rate scheme you charge customers the standard rate but pay the tax authority a lower percentage, and you do not claim tax on purchases. The difference is yours to keep as income.
+
+Set this up as a `Multiple rates` code with two components:
+
+| Component | `Name` | `Rate` | `Account` |
+|---|---|--:|---|
+| The tax the customer sees | For example "GST" | 10 | Your tax account |
+| The part you keep | Leave empty | -3 | The same tax account |
+
+The customer is charged 10%. Only 7% stays in the tax account. The other 3% is added to the income account on the line.
+
+::: example A sale of 100 under this code
+| Account | Debit | Credit |
+|---|--:|--:|
+| Accounts receivable | 110.00 | |
+| Sales | | 103.00 |
+| Tax payable | | 7.00 |
+:::
+
+Both components are worked out on the amount before tax. If your scheme states its percentage as a share of the total including tax, convert it first. Under such a scheme, do not use a tax code on purchases: enter them with the tax included in the cost.
 
 ## Separate tax accounts
 
@@ -77,6 +125,8 @@ You rarely want to choose a tax code by hand on every line.
 ## Changing a rate
 
 When the government changes a rate, **create a new tax code** for the new rate and mark the old one `Inactive`. Do not edit the rate on the existing code: that would recalculate the tax on every past transaction that used it.
+
+An inactive code is no longer offered when you choose a tax code on a line. Past transactions keep it, and you can untick `Inactive` if the code comes back into use. A code that has been used cannot be deleted. Renaming the old code, for example to "GST 10% (until 2025)", makes old reports easier to read.
 
 ## Next
 

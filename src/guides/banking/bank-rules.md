@@ -69,12 +69,17 @@ Manager uses the most specific one: the rule whose description words are longest
 
 1. On `Bank and Cash Accounts`, click the number under `Uncategorized Receipts` or `Uncategorized Payments`.
 2. Rows with a matching rule show the suggested account.
-3. Tick the rows you agree with, or tick all.
-4. Click `Batch Update`.
+3. If a suggestion is wrong because the rule is wrong, click `Edit Bank Rule` on the row and correct the rule.
+4. Tick the rows you agree with, or tick all.
+5. Click `Batch Update`.
+
+Transactions you categorize by hand with `Edit` leave the list straight away, so what you tick is normally only what the rules matched.
 
 ## Tips for good rules
 
 - **Use the shortest text that is unique.** Bank descriptions often contain dates and reference numbers that change. Match `NETFLIX`, not `NETFLIX.COM 0412 REF 88213`.
 - **Use the amount condition to tell apart** two things from the same payee, such as a monthly subscription and an annual one.
+- **Put the name in the rule.** Imported transactions arrive without a customer or supplier. A rule is the easiest way to fill in `Paid by` or `Payee`.
+- **Keep one-offs out.** A transaction that will not come again is quicker to categorize with `Edit` than with a rule you will never use twice.
 - **Review suggestions before applying them.** A rule that matches `SHELL` will also match "SHELLEY CONSULTING".
 - **Clean up.** Mark rules for suppliers you no longer use as inactive.

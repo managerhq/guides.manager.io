@@ -12,7 +12,7 @@ Because Manager works its reports out from your documents, changing an old docum
 3. Enter the last day of the period you want to protect in `Until`.
 4. Click `Update`.
 
-A padlock appears at the top of the business while a lock date is set.
+A padlock appears at the top of the business while a lock date is set. Hover over it to see the date. Click it to go straight to the `Lock Date` form.
 
 ## What it blocks
 
@@ -47,6 +47,8 @@ If you must correct something in a locked period:
 1. Go to `Settings` → `Lock Date` and move the date back, or untick the box.
 2. Make the change.
 3. Set the lock date again.
+
+While the lock is switched off the padlock is shown open, as a reminder to switch it back on.
 
 The lock date is a safeguard against accidents, not a security barrier: anyone who can open the `Lock Date` setting can change it. On the server and cloud editions, give that permission only to the people who should have it. See [Users and permissions](/admin/users-and-permissions/).
 

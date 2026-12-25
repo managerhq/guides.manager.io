@@ -41,12 +41,18 @@ A "business" in Manager is one set of books. If you run two separate legal entit
 4. To add a logo, use the `Image` field.
 5. Click `Update`.
 
+`Address` is one box, printed as you type it. Put everything in it that customers need from you: postal address, phone number, email address. A tax or company registration number can go there too, or in a [custom field](/customize/custom-fields/) placed on `Business Details`.
+
+::: note Two names
+A business has two names. The name you typed when you created it is the name of its file and what the `Businesses` screen shows. `Business Name` under `Business Details` is what is printed on invoices and reports. They can differ: a short name in the list, the full trading name on documents. If you leave `Business Name` empty, documents show the first name.
+:::
+
 ## Set your currency and formats
 
 Still in `Settings`:
 
 - `Currencies` → `Base Currency`: enter the code (for example USD), the name, and the symbol. The base currency is the currency your reports are in. Set it before you enter transactions.
-- `Date & Number Format`: choose how dates and numbers are shown, and which day the week starts on.
+- `Date & Number Format`: choose how dates, times and numbers are shown, and which day the week starts on in the calendar you pick dates from. These formats belong to this business. Another business can use different ones.
 
 If you deal in more than one currency, read [Multi-currency](/currencies/how-it-works/) later. You do not need it yet.
 
@@ -61,3 +67,4 @@ Each business is one file, named after the business with the extension `.manager
 - [Find your way around](/start/tour/)
 - [Choose your tabs](/start/tabs/)
 - [Your first transactions](/start/first-transactions/)
+- [Practise in a test business](/start/practice-business/)

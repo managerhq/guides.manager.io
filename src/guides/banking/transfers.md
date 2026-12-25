@@ -30,6 +30,10 @@ If either account can have pending transactions, each side has its own `Cleared`
 
 Click `Create`. One account goes down and the other goes up by the same amount.
 
+A transfer does not appear on the `Receipts` or `Payments` tabs. You see it on the `Inter Account Transfers` tab and in the transactions of each of the two accounts.
+
+Recording a transfer does not move any money. You still have to make the transfer at the bank, or carry the cash.
+
 ## Transfers between currencies
 
 If the two accounts are in different currencies, a second `Amount` appears next to `Received in`. Enter what left the first account and what arrived in the second. The exchange rate the bank gave you is implied by the two amounts.

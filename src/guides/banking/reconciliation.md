@@ -37,9 +37,25 @@ Manager compares the statement balance with the total of all transactions in the
 
 There is no ticking off of individual lines. If the totals agree on the statement date, the account is reconciled.
 
+Click `View` on a reconciliation to see the working, which you can print for your records:
+
+| Line | Meaning |
+|---|---|
+| `Closing balance as per bank statement` | The figure you entered |
+| `Pending deposit`, `Pending withdrawal` | One line for each transaction in your books by that date that the bank had not yet processed |
+| `Adjusted closing balance as per bank statement` | The statement balance after those pending items |
+| `Closing balance as per balance sheet` | The balance of the account in your books on that date |
+| `Discrepancy` | The difference between the last two. Zero when reconciled |
+
 ## Find a discrepancy
 
-Click the `Discrepancy` amount. Manager lists the cleared transactions in the account up to the reconciliation date. Compare them with the statement.
+Click the `Discrepancy` amount. Manager walks you through the check:
+
+1. It shows the closing balance you entered, and the one from the reconciliation before it if there is one. Make sure you typed them correctly.
+2. It lists transactions that are still pending. Check whether any of them had in fact reached the bank by the statement date. If so, click `Edit` and enter the cleared date.
+3. It lists the cleared transactions since the previous reconciliation, with `New Receipt` and `New Payment` buttons for lines that are missing. The net movement of these transactions must equal the difference between the two closing balances.
+
+Compare the list with the statement.
 
 | What you find | Fix |
 |---|---|
@@ -55,6 +71,7 @@ Useful tricks:
 - **The discrepancy equals one transaction's amount:** that transaction is missing or duplicated.
 - **The discrepancy is twice a transaction's amount:** a receipt was entered as a payment or the other way round.
 - **The discrepancy is divisible by 9:** two digits were swapped, for example 540 typed as 450.
+- **The list is long:** Manager offers to take a closing balance for a date in the middle of the period. Read that day's balance off your statement and enter it. The half that agrees is now reconciled, and you only check the other half. Repeat, and you are soon looking at a few days instead of a month.
 - **The discrepancy has existed since an earlier statement:** reconcile the earlier date first. Work forward from the last date that reconciled.
 
 Once you have fixed the cause, the status changes to `Reconciled` by itself. You do not need to edit the reconciliation.

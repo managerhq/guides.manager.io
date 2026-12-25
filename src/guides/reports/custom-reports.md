@@ -9,9 +9,11 @@ When no built-in report answers your question, Manager has two tools that let yo
 | Block | Decides |
 |---|---|
 | `Select` | Which columns to show |
-| Where | Which rows to include |
-| Order by | How to sort |
-| Group by | What to total by |
+| `Where` | Which rows to include |
+| `Order by` | How to sort |
+| `Group by` | What to total by |
+
+`Select` is always there. The other three are checkboxes: tick one to add its lines.
 
 | | Custom reports | Advanced queries |
 |---|---|---|
@@ -68,6 +70,8 @@ A custom report queries the general ledger: every debit and credit Manager deriv
 4. Build the query with `Select`, and optionally conditions, order and grouping.
 5. Click `Create`.
 
+Each `Select` line becomes a column. Type a shorter heading for it in `Alias` if the field name is long. With `Group by` ticked you can also tick `Groups to collapse`, which shows each group as a single total line.
+
 ### What you can ask
 
 Each ledger posting knows its date, account, amount, the document it came from, and where relevant the customer, supplier, inventory item, project, division and tax code. So you can ask things like:
@@ -79,6 +83,13 @@ Each ledger posting knows its date, account, amount, the document it came from, 
 | Spending by division and account | Division, account | – |
 
 Start with a small selection and a short period, look at the result, then refine.
+
+Two things catch people out:
+
+- **Rows are postings, not documents.** One sales invoice for an inventory item posts to receivables, sales, tax, inventory and cost of sales, so without a condition it appears several times. Add a `Where` condition on the account to keep the postings you want.
+- **Conditions are joined by "and".** A posting must pass every one. There is no "or": to get "this or that", exclude everything else instead.
+
+To make a variation of a report, open it with `View`, click `Clone` and change the copy.
 
 ## When to use which
 

@@ -26,7 +26,7 @@ Switching a tab off never deletes anything. A tab that holds records stays visib
 
 | You are | Start with these tabs |
 |---|---|
-| A freelancer or consultant | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Customers`, `Sales Invoices` |
+| A freelancer or consultant | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Customers`, `Sales Invoices`. See [A one-person service business](/start/service-business/) |
 | A shop selling for cash | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Inventory Items`, `Suppliers`, `Purchase Invoices` |
 | A trading or wholesale business | The above plus `Customers`, `Sales Invoices`, `Sales Orders`, `Purchase Orders`, `Delivery Notes`, `Goods Receipts` |
 | A business with staff | Add `Employees` and `Payslips` |
@@ -34,6 +34,21 @@ Switching a tab off never deletes anything. A tab that holds records stays visib
 | A partnership, or a sole owner who moves money in and out | Add `Capital Accounts` |
 
 Start small. You can add a tab at any time, and earlier records are not affected.
+
+Fewer tabs also means a simpler program everywhere else. The accounts, reports, settings and form fields that belong to a tab appear only once the tab is on.
+
+## Tabs you may not need
+
+| Tab | You can do without it if |
+|---|---|
+| `Customers`, `Sales Invoices` | Everyone pays you on the spot. Record a receipt and type the buyer's name |
+| `Suppliers`, `Purchase Invoices` | You pay for everything when you buy it, even if the seller hands you an invoice. Record a payment |
+| `Sales Quotes`, `Sales Orders`, `Purchase Quotes`, `Purchase Orders` | You do not need the paperwork. None of them changes your accounts |
+| `Inter Account Transfers` | You have a single bank or cash account |
+| `Inventory Transfers` | All stock is in one place |
+| `Production Orders` | You buy everything you sell ready-made |
+| `Employees`, `Payslips` | Someone else runs your payroll and you only record the totals |
+| `Capital Accounts` | The business is a company with shareholders. See [Capital accounts](/assets/capital-accounts/) |
 
 ## All tabs
 

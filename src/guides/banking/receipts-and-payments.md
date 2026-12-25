@@ -85,6 +85,12 @@ A customer buys goods for 55.00 including 10% tax and pays cash.
 
 Manager records 50.00 of sales and 5.00 of tax owed.
 
+A cash sale does not have to be paid in notes and coins. It is any sale where the customer pays on the spot, so no invoice is needed. A shop with many small sales can enter one receipt for the whole day's takings instead of one per sale.
+
+::: note What a cash sale leaves out
+A receipt that goes straight to an income account or an item never touches `Accounts receivable`. So it does not use up a credit the customer has with you, and it does not appear on the customer's statement, even if you choose the customer in `Paid by`. If you need either, issue a sales invoice and record the receipt against it. The same is true of buying from a supplier with a plain payment.
+:::
+
 ### A customer pays an invoice
 
 The quick way: open the invoice, click `Copy to` → `New Receipt`, choose the bank account, click `Create`. See [Getting paid](/sales/getting-paid/).
@@ -104,9 +110,33 @@ The bank statement shows one withdrawal of 1,340 and so does Manager, while your
 
 If the original purchase was a purchase invoice with a debit note, use `Accounts payable` and the supplier instead. See [Debit notes](/purchases/debit-notes/).
 
+### A payment that bounces
+
+A customer's cheque is returned unpaid, or the bank takes back a deposit. See [Bounced and reversed payments](/banking/bounced-payments/).
+
 ## The lists
 
 The `Receipts` and `Payments` lists show the date, when the transaction cleared, the reference, who paid or was paid, the bank account, the description, the accounts used and the amount. Use `Search` to find a transaction by amount, name or reference.
+
+Inter account transfers are not in these lists. They have their own tab. All three kinds appear together when you click an account's balance on the `Bank and Cash Accounts` tab.
+
+## Move many lines to another account
+
+`Find & recode`, at the bottom of the `Receipts` and `Payments` tabs, changes the account or the tax code on many lines at once.
+
+1. Click `Find & recode`. Manager lists receipt lines (or payment lines), one row per line, so one line of a split transaction can be changed without the others.
+2. Type in the search box to narrow the list. It searches the date, bank account, description, account and tax code.
+3. Tick the lines to change.
+4. At the bottom, choose the new `Account`, the new tax code, or both. What you leave empty stays as it is.
+5. Click `Bulk Update`.
+
+Lines with an item are not listed, because the item decides their account.
+
+::: example Splitting one income account into three
+A caterer has recorded every sale to one "Sales" account. She now wants to see weddings and private events separately. She renames "Sales" to "Business catering", adds two income accounts, finds the wedding receipts in `Find & recode`, ticks them and moves them to "Weddings". Then she does the same for private events.
+:::
+
+It is also the quick fix when a [bank rule](/banking/bank-rules/) sent imported lines to the wrong account, or when your accountant decides at year end that a whole group of payments belongs in a different expense account.
 
 ## Receipts and payments you do not type
 

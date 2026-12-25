@@ -24,6 +24,22 @@ One way to hold it in your head: **assets and expenses are where money went, so 
 
 <div data-widget="dc-rule"></div>
 
+## Where the rule comes from
+
+The table is not arbitrary. Start from the accounting equation:
+
+Assets = Liabilities + Equity
+
+Profit belongs to the owners, so until it is counted into equity, income adds to the right side and expenses take away from it:
+
+Assets = Liabilities + Equity + Income − Expenses
+
+Move expenses to the other side:
+
+**Assets + Expenses = Liabilities + Equity + Income**
+
+The kinds of account on the left go up with a debit, which means "left". The kinds on the right go up with a credit, which means "right". Because every entry has equal debits and credits, the two sides stay equal after every transaction.
+
 ## Reading an entry
 
 Here is a sale of 1,200 on credit, as an entry:

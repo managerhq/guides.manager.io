@@ -20,6 +20,8 @@ You can use both at once.
 
 `Settings` → `Divisions` → `New Division`. Enter a `Name` and optionally a `Code`.
 
+When a division closes, edit it and tick `Inactive`. It is no longer offered on new transactions and stays in reports for earlier periods.
+
 ### Tag transactions
 
 Once a division exists, a `Division` field appears in two kinds of place.
@@ -36,15 +38,25 @@ Once a division exists, a `Division` field appears in two kinds of place.
 - capital accounts and special accounts
 - expense claim payers
 
+A record with no division belongs to the business as a whole. Its balance appears on statements for the whole business and not in any division's column.
+
+To share one cost between divisions, enter it on several lines, one per division, each with its part of the amount.
+
+::: tip Adding divisions to an existing business
+You do not need to start again. Create the divisions, then edit each bank account, customer, supplier, asset and other record and choose its division. Their earlier transactions follow.
+:::
+
 ### When divisions deal with each other
 
 If one division's bank account pays another division's expense, the first division has lent the second money. Manager keeps each division in balance by posting the difference to an account called `Interdivisional loan`. It shows on a division's balance sheet and nets to zero across the whole business.
 
 ### Report by division
 
-On the `Profit and Loss Statement`, `Balance Sheet` and `Trial Balance`, each column can be set to a division. Add a column per division to compare them side by side. See [Financial statements](/reports/financial-statements/).
+On the `Profit and Loss Statement`, `Balance Sheet` and `Trial Balance`, each column can be set to a division. Add a column per division to compare them side by side, and leave `Division` empty in one more column to show the whole business. See [Financial statements](/reports/financial-statements/).
 
-`Reports` → `Division Exception Report` lists transactions that have no division, so you can find what you forgot to tag.
+A division's column contains only what is tagged with that division. Untagged income and expenses appear in the whole-business column alone, so the division columns may not add up to it.
+
+`Reports` → `Division Exception Report` finds what you forgot to tag. For a period, it lists the income and expense accounts that have amounts with no division. Click an amount to see the transactions, and open each with `Edit` to add the division. The report can only tell you that a division is missing, not that the one chosen is right.
 
 ## Projects
 
@@ -54,7 +66,9 @@ Switch on the `Projects` tab with `Customize`. Click `New Project` and enter a `
 
 ### Tag transactions
 
-A `Project` field appears on lines of receipts, payments, sales and purchase invoices, credit and debit notes, journal entries, expense claims, payslips, inventory write-offs and purchase orders. It is offered when the line is income or an expense. Lines that only move money between balance sheet accounts, such as paying an invoice, are not tagged.
+A `Project` field appears on lines of receipts, payments, sales and purchase invoices, credit and debit notes, journal entries, expense claims, payslips, inventory write-offs and purchase orders. It is offered when the line is income or an expense. Lines that only move money between balance sheet accounts, such as paying an invoice, are not tagged. The income or expense was already tagged on the invoice, and tagging the payment as well would count it twice.
+
+Do not add accounts to your chart of accounts for a project. Projects end, and accounts stay on your statements for good.
 
 ### Read the Projects tab
 

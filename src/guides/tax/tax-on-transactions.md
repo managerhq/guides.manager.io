@@ -37,6 +37,10 @@ The reasoning: an invoice is usually built up from prices before tax. A receipt 
 
 If you always work one way, set the checkbox in `Form Defaults` for that tab.
 
+::: warning Item prices are not converted
+A sales price or purchase price saved on an inventory or non-inventory item is filled in as it is. Ticking or clearing the checkbox does not recalculate it. Decide whether your item prices include tax, and set the checkbox to match.
+:::
+
 ## What gets posted
 
 The net amount goes to the account on the line. The tax goes to the tax code's account, normally `Tax payable`.
@@ -65,6 +69,30 @@ After both, `Tax payable` is zero: you collected 10 and paid 10.
 - **Money that is not a sale or purchase:** transfers, loans, owner's money, wages.
 - **Paying the tax authority.** That is a payment to `Tax payable` with no tax code.
 - **Purchases where you cannot claim the tax.** Enter the full amount with no tax code, so the tax becomes part of the cost.
+
+## Partly private expenses
+
+When part of a purchase is for the owner's private use, the tax on that part usually cannot be claimed. Split the purchase into two lines: the business share with the tax code, and the private share, including its tax, with no tax code and posted to the owner.
+
+::: example Fuel for 110 including 10% tax, half of it private
+Entered on a payment, where amounts include tax:
+
+| Line | Account | Amount | Tax code |
+|---|---|--:|---|
+| Business share | Motor vehicle expenses | 55.00 | GST 10% |
+| Private share | The owner's capital account, as drawings | 55.00 | None |
+
+| Account | Debit | Credit |
+|---|--:|--:|
+| Motor vehicle expenses | 50.00 | |
+| Tax payable | 5.00 | |
+| Capital Accounts (owner) | 55.00 | |
+| Cash & cash equivalents | | 110.00 |
+
+Only 5 of the 10 tax is claimed, and tax reports show a purchase of 50.
+:::
+
+The same split works on a purchase invoice or an expense claim. Ask your accountant what share is allowed.
 
 ## Tax on journal entries
 

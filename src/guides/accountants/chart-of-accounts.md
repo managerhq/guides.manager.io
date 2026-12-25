@@ -20,6 +20,21 @@ Each row has an `Edit` button and arrows for moving it up or down.
 
 There is no "account type" to choose. An account is an asset because you put it under `Assets`. It is an expense because you put it in an expense group.
 
+`Assets` and `Liabilities` cannot be renamed. `Equity` can: click `Edit` beside it to call it, for example, "Members' funds" for a club or "Accumulated funds" for a charity.
+
+## Plan before you build
+
+The chart decides what your reports can tell you, so spend a few minutes on it before entering transactions.
+
+- **Start from the forms you must file.** If your tax return asks for motor expenses and travel separately, make them separate accounts. It is far easier to post to accounts that match the form than to split one account at the deadline.
+- **Think about what you will want to compare.** Make one account for each figure you want to see month against month or year against year. Do not collect detail you will never use.
+- **Make accounts that last.** An account that has transactions cannot be deleted. "Events" is a good account. "2026 charity dinner" is not: it will still be on your statements years later. Use a [project](/accountants/divisions-and-projects/) for one-off jobs, and never make an account per customer.
+- **Write down what goes where.** One line per account, saying which transactions belong in it, helps whoever does the books after you.
+
+::: tip Try it in a test business
+Create a second business, build the chart there and enter a handful of typical transactions. Look at `Summary` and the reports. Throwing away a test business is easier than reorganising real books.
+:::
+
 ## Add an income or expense account
 
 1. On the `Profit and Loss Statement` side click `New Account`.
@@ -29,7 +44,7 @@ There is no "account type" to choose. An account is an asset because you put it 
 |---|---|
 | `Name` | What the account is called on screen and in reports |
 | `Code` | Optional. If you use codes, the account shows as "Code - Name" in lists |
-| `Group` | Which group it sits in |
+| `Group` | Which group it sits in. An account with no group is shown under `Uncategorized` |
 | `Cash Flow Statement` | Whether movements count as operating, investing or financing activities |
 | `Autofill` → `Line description` | Text put on a line when this account is chosen |
 | `Autofill` → `Tax Code` | Tax code put on a line when this account is chosen. Shown once you have a tax code |
@@ -77,9 +92,13 @@ Before you create a balance sheet account, check that Manager does not already h
 
 Each of those keeps a balance per bank account, customer, asset or person, which a plain account cannot.
 
+::: warning Do not make your own "Accounts receivable"
+If you create a plain account with that name, Manager cannot tie sales invoices to customers, age what is owed, or apply a deposit or overpayment to an invoice. The same goes for a home-made "Accounts payable". Add a customer or a supplier and the real account appears.
+:::
+
 ## Accounts Manager adds for you
 
-When you start using a feature, the accounts it needs appear in the chart. You can rename them, give them a code and move them to another group. You cannot delete them while the feature is in use. Examples:
+When you start using a feature, the accounts it needs appear in the chart. You can rename them, give them a code and move them to another group. You cannot delete them while the feature is in use. A renamed built-in account still shows its original name, struck through, beside the new one on this screen, so you can always tell what it is. Examples:
 
 | Account | Appears when |
 |---|---|
@@ -95,6 +114,10 @@ When you start using a feature, the accounts it needs appear in the chart. You c
 | `Foreign exchange gains (losses)` | You add a foreign currency |
 
 The complete list is in [Built-in accounts](/reference/built-in-accounts/).
+
+::: tip Arrange built-in accounts in advance
+A built-in account only appears once its feature has a record. To place, rename and code it before you start, add one record now: a bank account, a customer, a fixed asset. The account appears and you can arrange it.
+:::
 
 ## Put things in order
 

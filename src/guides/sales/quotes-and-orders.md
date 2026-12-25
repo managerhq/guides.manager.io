@@ -38,6 +38,13 @@ The form is like an invoice, with these differences:
 | `Cancelled` | Tick to mark a quote the customer declined or you withdrew |
 | `Hide total amount` | For quotes that list prices per unit without a grand total |
 
+Uses beyond a plain price offer:
+
+- **A quote for someone who is not a customer yet.** Leave `Customer` empty and type the name and address in `Billing address`. They print in the usual place. If the quote turns into business, create the customer then. Until you do, the name is not carried over when you copy the quote to an order or invoice.
+- **A choice of options.** List each option on its own line and tick `Hide total amount`, so the quote does not add up alternatives the customer will only pick one of.
+- **A pro forma invoice, proposal or price list.** Tick `Custom title` and type the name the document should carry.
+- **Updated prices for a repeat order.** Open the earlier invoice and `Copy to` → `New Sales Quote`.
+
 ### Quote status
 
 Manager works the status out. You do not set it.
@@ -48,6 +55,10 @@ Manager works the status out. You do not set it.
 | `Accepted` | A sales order or sales invoice has been created from it |
 | `Expired` | The validity period has passed with no order or invoice |
 | `Cancelled` | You ticked `Cancelled` |
+
+A quote becomes `Accepted` only through its link to an order or invoice. `Copy to` creates the link. If you type the order or invoice yourself, choose the quote in its `Sales Quote` field.
+
+`Active` and `Expired` quotes are the ones waiting for a decision. Keep the list honest: when a customer says no, tick `Cancelled` rather than deleting the quote, so you keep the record of what you offered.
 
 ## Sales orders
 
@@ -75,6 +86,8 @@ A sales order for inventory items reserves them. `Qty reserved` for the item goe
 ### Invoicing part of an order
 
 Copy the order to an invoice and remove or reduce the lines you are not billing yet. The order shows `Partially Invoiced`. Repeat for the rest later. Each invoice must keep its link to the order: the `Sales Order` field on the invoice.
+
+`Invoice Status` compares amounts, not lines. The order is `Invoiced` once its linked invoices add up to at least the `Order Amount`. If you end up invoicing less than the order said, for example after a price change, the order stays `Partially Invoiced` until you edit the order to match. An invoice typed from scratch and not linked to the order is not counted at all.
 
 ### Delivering in stages
 

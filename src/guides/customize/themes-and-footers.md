@@ -35,9 +35,19 @@ A footer is a block of text printed at the bottom of a document. Typical footers
 
 `Content` can be plain text or HTML. The form lists merge tags you can insert: placeholders that are replaced with values from the document when it is printed.
 
+Plain text keeps its line breaks. HTML gives you control over the look:
+
+| You want | Content |
+|---|---|
+| Terms in small grey print | `<span style="font-size: 8px; color: #999999">Payment is due upon presentation of invoice.</span>` |
+| An empty box for a signature | `<div style="border: 1px solid #000; width: 200px; height: 40px"></div>` |
+
+Use a footer for text that is the same on every document, such as bank details and terms. Use a [custom field](/customize/custom-fields/) for something that changes from one document to the next. Put formatted text in a footer, not in a description or a text custom field: those are printed as typed, so HTML there shows up as code.
+
 ### Use a footer
 
-On a document, choose it in the `Footers` field. You can choose more than one.
+On a document, choose it in the `Footers` field. You can choose more than one: they are printed one after another.
+
 
 To have a footer on every new document of that kind, set it in `Form Defaults` on the tab: open `Sales Invoices`, click `Form Defaults`, choose the footer, click `Update`.
 

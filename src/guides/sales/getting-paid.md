@@ -72,9 +72,74 @@ A customer pays before you have invoiced.
 2. The customer's `Status` becomes `Overpaid` and their balance is negative: you owe them goods or their money back.
 3. When you issue the invoice, the deposit is applied to it automatically.
 
+Until then the money is not income. It is in your bank account, but you owe the customer for it.
+
+Things to watch:
+
+- **Do not choose an `Item`** on the deposit line, even if the deposit is for goods. An item would record a sale. The sale is recorded later, by the invoice.
+- **Tax.** A deposit usually carries no `Tax Code`, because nothing has been supplied yet. Some tax authorities do tax deposits on receipt. Check the rule where you are.
+- **Someone else pays the deposit.** Set `Paid by` to `Other` and type the payer's name. On the `Accounts receivable` line you can then choose any customer.
+- **The deposit is only used by an invoice.** If you later record the sale as a plain receipt to an income account, the deposit stays on the customer's account untouched. Issue an invoice for the sale, and record a receipt against it for the part the deposit did not cover.
+- **The customer has older unpaid invoices.** A deposit recorded this way is applied to those first, oldest due date first, which may not be what you agreed. To prevent that, keep the deposit out of `Accounts receivable` as described next.
+
+### Keeping a deposit apart
+
+If a deposit must not be swallowed by other invoices, or you want deposits to show as their own figure on the balance sheet, hold it in a [special account](/assets/special-accounts/).
+
+1. Create a special account for the customer's deposit, in a control account under liabilities such as "Customer deposits held".
+2. Record the receipt to that special account instead of `Accounts receivable`. The customer's invoices stay unpaid and the special account shows what you hold.
+3. When you invoice the job, add a line to the invoice for the same special account with the deposit as a negative amount. The invoice total is what the customer still has to pay, and the special account returns to zero.
+
+::: example
+A customer with two unpaid invoices pays 5,000 as a deposit on a new order. Recorded to `Accounts receivable`, the 5,000 would pay off the two old invoices. Recorded to the special account, the old invoices stay due. The order is later invoiced at 12,000 with a second line of −5,000 to the special account, so the invoice asks for 7,000.
+:::
+
+This is optional. For most businesses the simple way above is enough.
+
 ## Overpayments
 
 If a customer pays more than they owe, record what you received. The extra stays as a credit on their account. Either leave it for the next invoice or [refund it](/sales/credit-notes/).
+
+## When the matching surprises you
+
+### A new invoice is already partly paid
+
+You create an invoice and its `Balance due` is lower than its total straight away. The customer had a credit on their account, and Manager used it. Usually that is right: you should not ask a customer for money you already hold.
+
+If you did not expect a credit, find where it came from:
+
+1. Click the invoice's `Balance due`. The list shows which receipt or credit note was applied.
+2. For the whole picture, click the customer's `Accounts receivable` figure on the `Customers` tab, or create a `Customer Statements (Transactions)` report for them.
+
+The usual causes:
+
+| Cause | Fix |
+|---|---|
+| The customer really did overpay or pay in advance | Nothing. This is correct |
+| A receipt was recorded against the wrong customer | Edit the receipt and choose the right customer |
+| A receipt or credit note meant for one invoice was left on `Automatic`, and that invoice was not the oldest | Edit it and choose the invoice |
+
+### An invoice shows `Overpaid`
+
+More has been applied to the invoice than its total, so its `Balance due` is negative. Click the `Balance due` to see everything applied to it, then edit the transaction that is wrong.
+
+| Cause | Fix |
+|---|---|
+| The customer paid more than the invoice | Edit the receipt and split it into two lines: the invoice amount with the invoice chosen, and the rest with `Invoice` left on `Automatic`. The rest goes to their other unpaid invoices or stays as a credit |
+| A receipt names the wrong invoice | Edit the receipt and choose the right one |
+| A credit note names an invoice that was already paid | Nothing is wrong with the customer's balance. To let the credit move to other invoices, edit the credit note and clear `Sales Invoice` |
+| You named an invoice on one receipt and the customer meant another | See the example |
+
+::: example Naming the wrong invoice
+A customer has two unpaid invoices: an older one for 5,000 and a newer one for 150.
+
+1. They pay 150 without saying what it is for. You record it against the older invoice, which now shows 4,850 due.
+2. They pay 5,000 and say it is for the older invoice. You record it that way.
+
+The older invoice is now `Overpaid` by 150 and the newer one still shows 150 due, although the customer owes nothing. The first receipt was the mistake. Edit it and clear the `Invoice` field. Manager moves the 150 to the invoice that still needs it, and both show `Paid in full`.
+:::
+
+An `Overpaid` invoice does not mean the customer's total is wrong. The customer's `Accounts receivable` is the same either way. It means the money is sitting against the wrong document. Clear these up before you send statements.
 
 ## Payment by something other than money
 

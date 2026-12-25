@@ -49,7 +49,7 @@ A new business shows everything ever entered. That is fine for the first year. A
 1. On the `Summary` tab click `Edit`, next to the title.
 2. Tick `Show balances for specified period`.
 3. Enter `From`: the first day of your current financial year.
-4. Leave `To` on today, or choose a date.
+4. Leave `To` on today, or choose a date. With today, the screen is always current, and transactions dated in the future are left out until their day comes.
 5. Click `Update`.
 
 The balance sheet is then shown as at the `To` date, and the profit and loss statement covers `From` to `To`.

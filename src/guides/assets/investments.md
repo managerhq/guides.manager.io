@@ -24,7 +24,17 @@ Record a payment.
 
 ## Sell
 
-Record a receipt the same way, with a **negative** quantity for the units sold and the amount you received.
+Record a receipt the same way: the account `Investments`, the investment, the `Qty` sold and the price. Enter the quantity as a positive number. A payment adds units to your holding and a receipt takes them out.
+
+## Brokerage and other fees
+
+A fee on a sale reduces the money you receive. Add it to the receipt as a second line, to an expense account such as "Brokerage fees", with a **negative** amount.
+
+::: example
+You sell 10 shares at 75.00 and the broker keeps 15.00. The receipt has a line of 10 shares at 75.00 to `Investments`, and a line of −15.00 to "Brokerage fees". The total, 735.00, is what reaches your bank account.
+:::
+
+A fee on a purchase is a second, positive line on the payment. Whether it goes to an expense account or is added to the cost of the investment, by posting it to `Investments` → the investment, depends on your tax and accounting rules. Ask your accountant.
 
 ## Market prices
 

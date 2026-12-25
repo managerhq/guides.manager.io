@@ -50,6 +50,10 @@ If you have not opened Manager for three months, a monthly template is three per
 
 Go to `Settings` → `Recurring Transactions`, open the template and edit it. Changes apply to documents created from then on. To stop it, set an end date or delete the template. Documents already created are not affected.
 
+To skip one period, for example when a customer pauses a subscription for a month, edit the template and move the next issue date forward to the next date you do want a document.
+
+To change one document only, create it first and then edit the document.
+
 ## Things that vary a little
 
 If the amount changes each time, such as an electricity bill, a recurring transaction still saves work: create it from the pending list, then edit the amount on the document.

@@ -22,8 +22,10 @@ For how to create, clone and share a report, see [Financial statements](/reports
 
 | Report | Shows |
 |---|---|
-| `Profit and Loss Statement (Actual vs Budget)` | Actual figures against a forecast |
-| `Forecast Profit & Loss Statement` | The projected profit and loss from a forecast |
+| `Profit and Loss Statement (Actual vs Budget)` | Actual figures against budget amounts you enter in the report |
+| `Forecast Profit & Loss Statement` | The projected profit and loss from your forecasts. Appears once a forecast exists under `Settings` → `Forecasts` |
+
+See [Budgets and forecasts](/reports/financial-statements/#budgets-and-forecasts).
 
 ## Cash & cash equivalents
 
@@ -115,7 +117,7 @@ See [Inventory basics](/inventory/basics/).
 
 | Heading | Report | Shows |
 |---|---|---|
-| Expense Claims | `Expense Claims Summary` | Claims by payer |
+| Expense Claims | `Expense Claims Summary` | Claims paid by expense claim payers, by payer. Claims paid by employees and owners are not included |
 | Capital Accounts | `Capital Accounts Summary` | Movements on each owner's account |
 | Billable Time | `Billable Time Summary` | Time by customer and status |
 | Divisions | `Division Exception Report` | Transactions with no division |

@@ -7,6 +7,16 @@ The `Employees` tab holds the people on your payroll. For each one Manager keeps
 
 Switch on `Employees` with `Customize`.
 
+## Do you need this tab?
+
+::: note Who counts as an employee
+Local law decides. Someone who is paid regularly may still be a partner or sole proprietor, whose pay is [drawings](/assets/capital-accounts/), or a subcontractor, who is a [supplier](/purchases/suppliers/). Enter a person as an employee when what you pay them is a wage.
+:::
+
+If a payroll service or your accountant works out the pay and keeps each person's records, you may not need `Employees` or `Payslips` at all. Record each pay run as a few lump sums instead, from the figures the service gives you: the wages paid out, and the tax and other amounts paid over. This is the simpler choice where payroll rules are complicated or change often.
+
+Use the tabs when you want Manager to produce payslips and keep a balance for each person.
+
 ## Add an employee
 
 Open `Employees`, click `New Employee`, fill in the form and click `Create`.
@@ -20,7 +30,9 @@ Open `Employees`, click `New Employee`, fill in the form and click `Create`.
 | `Currency` | If the employee is paid in a foreign currency |
 | `Division` | If you use divisions |
 | `Control account` | If you created custom control accounts for employees |
-| `Inactive` | Hides someone who has left. Their history stays |
+| `Inactive` | Hides someone who has left. Their history stays. Untick it if they come back |
+
+If you owed an employee wages, or they owed you money, on the day you started using Manager, enter that under `Settings` → `Starting Balances` → `Employees`. See [Starting balances](/accountants/starting-balances/).
 
 ## The employee's balance
 
@@ -56,6 +68,15 @@ The `Amount to pay` button lists every employee you owe money to, which is handy
 To give an advance, record a payment to `Employee clearing account` → the employee. Their status becomes `Paid in advance`. The next payslip reduces it.
 
 For a longer loan repaid over many months, you may prefer a separate custom control account for employees called, for example, "Staff loans", so loans are not mixed with wages owed. See [Control accounts](/accountants/control-accounts/).
+
+Another way is to keep the loan out of the employee's balance and take the repayments from their pay:
+
+1. Create an asset account in the chart of accounts, such as "Staff loans".
+2. When you hand over the loan, record a payment to that account.
+3. Create a deduction [payslip item](/payroll/payslips/), such as "Loan repayment", with "Staff loans" as its account.
+4. Add the deduction to each payslip until the loan is repaid.
+
+Each payslip then reduces the loan and the employee's net pay by the same amount. A plain account holds one total for all staff, so this suits a business with only a few loans to follow.
 
 ## Reports
 

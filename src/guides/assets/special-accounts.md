@@ -18,6 +18,9 @@ A special account works like a customer or supplier: it has its own balance, and
 | Retentions held on contracts | One contract | Assets or liabilities |
 | Money held in trust for clients | One client | Liabilities |
 | Directors' or shareholders' loan accounts | One person | Liabilities or assets |
+| Gift cards and store credit | One card or customer | Liabilities |
+
+Special accounts are balance sheet accounts only. They cannot be used for income or expenses.
 
 ## Set up
 
@@ -51,6 +54,20 @@ The `Special Accounts` tab shows the balance still owed.
 2. Deposit received: receipt to the special account.
 3. Deposit returned: payment to the special account.
 :::
+
+::: example Money held in trust
+A property manager collects rent for the owners of the buildings she looks after. She creates a control account "Trust funds payable" under liabilities and one special account for each property. Rent received goes to the property's special account. Money paid on to the owner, or spent on the property, comes out of it. The balance sheet shows one line however many properties she manages, and the `Special Accounts` tab shows what is held for each.
+:::
+
+::: example Store credit
+1. Control account "Store credit" under liabilities. One special account for each gift card or customer.
+2. A gift card is sold for 400: receipt to the special account.
+3. The customer buys something for 500 and uses the card: a receipt with two lines, 500 to your sales account and −400 to the special account. The customer pays the remaining 100.
+
+The special account is back to zero, so the same credit cannot be used twice. You can look up a customer's balance on the `Special Accounts` tab even if they forget the card.
+:::
+
+When a special account is finished with, such as a loan that has been repaid, edit it and tick `Inactive`. It cannot be deleted while transactions refer to it.
 
 ## Special account or something else?
 

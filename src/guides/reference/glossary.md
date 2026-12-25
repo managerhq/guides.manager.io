@@ -27,6 +27,8 @@ Terms in `this style` are names you see on screen in Manager.
 
 **Asset.** Something the business has that is worth money: cash, debts owed to it, stock, equipment.
 
+**Attachment.** A file, such as a scanned bill, stored with a record. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).
+
 **Average cost.** The cost of the stock you hold divided by its quantity. See [Inventory costing](/inventory/costing/).
 
 ## B
@@ -94,6 +96,10 @@ Terms in `this style` are names you see on screen in Manager.
 ## F
 
 **Fixed asset.** Something bought to use for several years. See [Fixed assets](/assets/fixed-assets/).
+
+**Flat rate scheme.** A tax scheme where you charge the standard rate, pay the tax authority a lower percentage and claim no tax on purchases. See [Tax codes](/tax/tax-codes/).
+
+**Folder.** A place to attach files that do not belong to one transaction.
 
 **Footer.** Text at the bottom of a printed document.
 
@@ -181,7 +187,7 @@ All explained in [The quantities Manager tracks](/inventory/quantities/).
 
 **`Retained earnings`.** All profit the business has made and kept. In Manager it includes the current period's profit at all times. See [Year-end](/accountants/year-end/).
 
-**Reverse charge.** A rule under which the buyer accounts for the tax on a purchase.
+**Reverse charge.** A rule under which the buyer accounts for the tax on a purchase, as tax owed and tax claimable at once. See [Tax codes](/tax/tax-codes/).
 
 ## S
 
@@ -216,5 +222,10 @@ All explained in [The quantities Manager tracks](/inventory/quantities/).
 ## W
 
 **Withholding tax.** Tax the payer of an invoice keeps back and pays to the tax authority. See [Withholding tax](/tax/withholding-tax/).
+
+**`Withholding tax receivable`.** Tax your customers have kept back from invoices and not yet certified as paid. Once certified, it moves to `Withholding tax`, a credit against your own tax.
+
+**`Withholding tax payable`.** Tax you have kept back from suppliers' invoices and not yet paid to the tax authority.
+
 
 **Write-off.** Removing something from the books because it is lost or will not be collected: stock, or a debt.

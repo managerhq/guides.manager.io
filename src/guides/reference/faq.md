@@ -50,11 +50,19 @@ order: 6
 
 **A customer paid in advance.** Record the receipt to `Accounts receivable` → the customer. It is applied to their next invoice. See [Getting paid](/sales/getting-paid/).
 
-**How do I refund a customer?** A credit note, then a payment to `Accounts receivable`. See [Credit notes and refunds](/sales/credit-notes/).
+**How do I refund a customer?** For an invoiced sale: a credit note, then a payment to `Accounts receivable`. For a cash sale recorded as a receipt: a negative receipt. See [Credit notes and refunds](/sales/credit-notes/).
 
 **How do I get automatic invoice numbers?** Tick `Automatic reference`, and set it in `Form Defaults` so it is always on. See [Sales invoices](/sales/sales-invoices/).
 
+**The automatic invoice number jumped to a huge number.** An earlier invoice has a reference with letters or punctuation in it, such as "INV2018-45". Manager reads only the digits, so it counts as 201845. Change that reference to a plain number. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).
+
 **How do I put my bank details on invoices?** With a footer. See [Themes and footers](/customize/themes-and-footers/).
+
+**Can I send other files with an emailed invoice?** Yes. Attach them to the invoice first, then tick them on the email screen. See [Email](/customize/email/).
+
+**Can I see whether the customer opened my email?** No. `Emails` shows what was sent, to whom and when.
+
+**Can I put the customer's name in an email template?** No. The only placeholder is `{{reference}}`, the document's number. See [Email](/customize/email/).
 
 **How do I write off a bad debt?** See [Journal entries](/accountants/journal-entries/).
 
@@ -77,6 +85,12 @@ order: 6
 **How do I record paying my tax bill?** A payment to `Tax payable`, with no tax code. See [Tax reports](/tax/tax-reports/).
 
 **The tax rate changed.** Create a new tax code. Do not edit the old one. See [Tax codes](/tax/tax-codes/).
+
+**Part of an expense is private.** Split it into two lines: the business share with the tax code, the private share with none, posted to the owner. See [Tax on transactions](/tax/tax-on-transactions/).
+
+**I buy from abroad and must account for the tax myself.** Use a tax code with `Reverse charged` ticked. See [Tax codes](/tax/tax-codes/).
+
+**A customer paid less because they withheld tax.** Record the withholding on the sales invoice, not on the receipt. See [Withholding tax](/tax/withholding-tax/).
 
 ## Payroll
 
@@ -101,6 +115,11 @@ order: 6
 **Can I import data from a spreadsheet?** Yes, with `Batch Create`. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).
 
 **Can I export to a spreadsheet?** Yes: `Copy to clipboard` on any list or report.
+
+**Can I type a sum into an amount field?** Yes. Type `1200/12` or `(40+25)*2` and Manager uses the result. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).
+
+**Search finds nothing, but I know the record is there.** Search looks only in the columns shown. Add the column with `Edit columns`. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).
+
 
 **Manager says a newer version is required.** The file was saved by a newer version. Update. See [History and updates](/admin/history-and-updates/).
 

@@ -29,6 +29,16 @@ The top bar also has a language switch and a dark mode switch. On the server and
 | Left side | The tabs. A number beside a tab is how many records it holds |
 | Under the tabs | `Customize`, which switches tabs on and off |
 | Right side | The tab you are working in |
+| Bottom of every screen | The version of Manager you are running, in grey |
+
+Two small icons sit on the line above the tab you are working in:
+
+| Icon | What it does |
+|---|---|
+| Three bars | Shrinks the tabs on the left to icons, to leave more room on a small screen. Point at an icon to see the tab's name. Click the bars again to bring the names back |
+| Mask | Blurs the figures on `Summary` and in lists, for when someone can see your screen: a customer at the counter, a visitor at your desk. A banner says `Obscure mode is on. Financial figures are concealed.` Point at a figure to read just that one. Forms, views and reports are not blurred |
+
+Both choices are remembered by your browser, not stored in the business.
 
 ## A tab is a list
 
@@ -80,7 +90,9 @@ Click `View` on a row to see the document as your customer would. The buttons ac
 | `PDF` | Downloads it as a PDF file |
 | `Email` | Emails it as a PDF. Shown after you set up [email](/customize/email/) |
 
-You can attach files, such as a scan of a supplier's bill, to any record from its view screen.
+Manager keeps the document as simple as what you entered. A column that no line uses is left off: an invoice whose lines have no `Qty` is printed without quantity and unit price columns.
+
+You can attach files, such as a scan of a supplier's bill, to any record from its view screen. The small `History` button at the bottom of a view lists every change made to that record. See [History](/admin/history-and-updates/).
 
 ## Blue numbers are links
 

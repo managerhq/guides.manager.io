@@ -44,7 +44,8 @@ Tabs are switched on and off with `Customize`, below the tab list. Four are alwa
 | `Capital Accounts` | Owners' stakes | – | | [Capital accounts](/assets/capital-accounts/) |
 | `Special Accounts` | Loans, deposits and similar | – | | [Special accounts](/assets/special-accounts/) |
 | `Journal Entries` | Manual debits and credits | Yes | Always on | [Journal entries](/accountants/journal-entries/) |
-| `Folders` | Groups of related records | No | | [Lists and bulk tools](/customize/lists-and-bulk-tools/) |
+| `Folders` | Places to attach files that do not belong to one transaction | No |
+ | [Lists and bulk tools](/customize/lists-and-bulk-tools/) |
 | `Reports` | Saved reports | – | Always on | [All reports](/reports/all-reports/) |
 | `Settings` | Setup | – | Always on | [Every setting](/reference/settings/) |
 

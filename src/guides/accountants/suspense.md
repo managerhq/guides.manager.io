@@ -7,6 +7,8 @@ order: 6
 
 It appears on the `Summary` tab, under `Equity`, only when it has a balance. **A finished set of books has no Suspense line.**
 
+You cannot create, rename, move or delete `Suspense`, and it is not listed in the chart of accounts. Wherever a form shows `Suspense` in grey in an empty account field, that is where the amount will go until you choose something.
+
 ## What puts amounts into Suspense
 
 | Cause | How to fix it |
@@ -19,6 +21,7 @@ It appears on the `Summary` tab, under `Equity`, only when it has a balance. **A
 | A receipt or payment with no bank account chosen | Choose the account |
 | A non-inventory item that has no account set | Set the account on the item under `Settings` → `Non-inventory Items` |
 | A payslip item that has no account set | Set the account under `Settings` → `Payslip Items` |
+| An expense claim with nothing chosen in `Paid by` | Open the claim and choose who paid |
 
 ## Clear it
 
@@ -27,6 +30,10 @@ It appears on the `Summary` tab, under `Equity`, only when it has a balance. **A
 3. Open each one with `Edit` and complete it.
 
 When the last one is fixed, the line disappears.
+
+::: warning Do not clear Suspense with a journal entry
+A journal entry that moves the balance somewhere else makes the line go away and leaves every faulty transaction as it was. The balance sheet and the profit and loss statement are then both wrong, and the problems are much harder to find. Fix the transactions themselves.
+:::
 
 ::: tip Many at once
 If dozens of transactions are in Suspense for the same reason, for example hundreds of imported bank lines, do not fix them one at a time. Use [bank rules](/banking/bank-rules/) for imported lines, or `Batch Update` for anything else. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).

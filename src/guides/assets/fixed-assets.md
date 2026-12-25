@@ -26,8 +26,8 @@ Switch on `Fixed Assets` with `Customize`. Click `New Fixed Asset`.
 
 | Field | What to enter |
 |---|---|
-| `Code` | Optional: an asset number |
-| `Name` | For example "Delivery van, ABC-123" |
+| `Item code` | Optional: an asset number |
+| `Item name` | For example "Delivery van, ABC-123" |
 | `Description` | Optional: serial number, location |
 | `Depreciation rate` | Per cent per year. Used by the depreciation worksheet |
 | `Division` | If you use divisions |
@@ -51,6 +51,19 @@ On the payment or purchase invoice for the asset:
 
 The asset's `Acquisition cost` now shows on the `Fixed Assets` tab.
 
+Creating the asset records nothing in your accounts. Until you enter the purchase, it sits on the `Fixed Assets` tab with no cost. Which document you use depends on how you paid:
+
+| How you bought it | Record |
+|---|---|
+| Paid at once from a bank or cash account | Payment |
+| On credit from a supplier | [Purchase invoice](/purchases/purchase-invoices/) |
+| Someone paid from their own pocket | [Expense claim](/purchases/expense-claims/) |
+| With a loan that paid the seller directly | [Journal entry](/accountants/journal-entries/): debit `Fixed assets, at cost` → the asset, credit the loan account |
+
+::: note Loan repayments are not part of the asset
+When a loan pays for an asset, create a liability account for the loan first. Repayments go to that loan account, and the interest to an expense account. They do not change the asset's cost, depreciation or book value.
+:::
+
 Later costs that improve the asset, such as a new engine, are added the same way. Repairs and servicing are ordinary expenses.
 
 If you already owned the asset before starting with Manager, enter its cost and depreciation to date under `Settings` → `Starting Balances` → `Fixed Assets`.
@@ -72,15 +85,26 @@ Switch on `Depreciation Entries`. Click `New Depreciation Entry`.
 | Fixed assets - depreciation | 4,000.00 | |
 | Fixed assets, accumulated depreciation (Delivery van) | | 4,000.00 |
 
+Manager adds up what you enter. On the `Fixed Assets` tab, click an asset's `Depreciation` figure to see every entry made for it.
+
+::: example Straight line, monthly
+A packaging machine costs 10,500 and should last 10 years, which is 120 months. Each month you enter 10,500 ÷ 120 = 87.50.
+:::
+
 ### Let Manager calculate it
 
 `Reports` → `Depreciation Calculation Worksheet` works the amounts out for you.
 
 1. Click `New Report` and enter the period.
 2. For each asset it shows the depreciation it calculates, the depreciation you have already entered for the period, and the difference.
-3. Use the button on the report to create a depreciation entry for the differences.
+3. Click `New Depreciation Entry` on the report. Manager fills in a depreciation entry with the differences, dated the last day of the period. Check the figures, change any you need to, and click `Create`.
 
 The worksheet uses the **declining balance** method: each period it applies the asset's `Depreciation rate` to the book value at the start, in proportion to the number of days. Assets bought during the period are depreciated from the day you bought them.
+
+Two things to know:
+
+- **Work in date order.** The worksheet starts from each asset's book value on the first day of the period. If depreciation for an earlier period has not been entered yet, that book value is too high and so is the result. Enter earlier periods first.
+- **The rate is per 365 days.** A day's depreciation is the yearly rate ÷ 365, so a leap year comes out very slightly higher than a normal year.
 
 ### Two methods compared
 
@@ -106,26 +130,52 @@ If you use straight line, or any method your tax rules prescribe, work the amoun
 
 ## 4. Sell or scrap an asset
 
-1. Edit the asset. Tick `Disposed fixed asset` and enter the `Date of disposal`.
-2. Click `Update`.
+When an asset is sold, scrapped, lost or given away, take it off the balance sheet. Otherwise cost and accumulated depreciation keep growing with assets you no longer have.
 
-On that date Manager removes the asset's cost and its accumulated depreciation from the balance sheet, and puts what was left, the book value, into the expense account `Fixed assets - loss on disposal`.
+Do it in this order:
 
-3. If you sold it, record the money received as a receipt and choose `Fixed assets - loss on disposal` as the account.
+1. **Charge depreciation** up to the disposal date, if your policy is to do so.
+2. **If you sold it, record the sale first.** Enter a receipt (or a sales invoice, if the buyer pays later) dated on or before the disposal date. On the line choose the account `Fixed assets, at cost` and then the asset, and enter the sale price. This reduces what the asset stands at in your books.
+3. **Mark it disposed.** Edit the asset, tick `Disposed fixed asset`, enter the `Date of disposal` and click `Update`.
 
-The account then holds the book value written off, less the sale price. The net figure is your loss on the sale. If the sale price was higher than the book value, the net figure is a gain.
+On the disposal date Manager removes whatever is left for the asset in `Fixed assets, at cost` and in `Fixed assets, accumulated depreciation`, and puts the difference into the expense account `Fixed assets - loss on disposal`. To use another account, choose it in the `Account` field that appears next to the date.
+
+Because the sale price was already taken off the asset, the amount that reaches `Fixed assets - loss on disposal` is the book value less the sale price: your loss on the sale. If you sold for more than book value it is a negative expense, which is a gain. If you scrapped the asset and got nothing, it is the whole book value.
 
 ::: example
 The van cost 20,000 and has 12,000 of accumulated depreciation, so its book value is 8,000. You sell it for 9,500.
 
-| | Amount |
-|---|--:|
-| Book value written off (debit to loss on disposal) | 8,000.00 |
-| Sale proceeds (credit to loss on disposal) | 9,500.00 |
-| **Gain on sale** | **1,500.00** |
+The receipt:
+
+| Account | Debit | Credit |
+|---|--:|--:|
+| Cash & cash equivalents | 9,500.00 | |
+| Fixed assets, at cost (Delivery van) | | 9,500.00 |
+
+The disposal, made by Manager:
+
+| Account | Debit | Credit |
+|---|--:|--:|
+| Fixed assets, accumulated depreciation (Delivery van) | 12,000.00 | |
+| Fixed assets, at cost (Delivery van) | | 10,500.00 |
+| Fixed assets - loss on disposal | | 1,500.00 |
+
+A credit of 1,500 in an expense account: a gain on the sale of 1,500.
 :::
 
-Charge depreciation up to the disposal date before you dispose of the asset, if your policy is to do so.
+::: warning Record the sale before you tick the box
+A disposed asset can no longer be chosen on new transactions, and only amounts dated on or before the disposal date are included in the disposal. If you have already disposed of the asset, either untick the box, enter the sale and tick it again, or record the receipt straight to `Fixed assets - loss on disposal`. The profit figure is the same either way.
+:::
+
+`Reports` → `Fixed Asset Summary` shows the whole story for a period. For each asset, purchases appear under `Acquisition cost`, a sale recorded as above under `Consideration received`, and the amounts removed on disposal under `Profit (loss)`. A sale recorded straight to `Fixed assets - loss on disposal` does not appear on this report, because it was not posted to the asset.
+
+A disposed asset stays on the `Fixed Assets` tab with the status `Disposed`, and its history is kept.
+
+## Writing off the whole cost in the first year
+
+Some tax rules let you deduct the full cost of an asset in the year you buy it. Still create the asset and record the purchase as above. Then enter a depreciation entry for the whole cost. The asset stays on your register with a book value of zero, which is what you want: you still own it, and if you sell it later the sale price is a gain.
+
+If such rules require the asset to stay in use for a number of years, keep track with [custom fields](/customize/custom-fields/) on fixed assets, for example the date it was put into service, the method used and the date the period ends. Shown as columns, they turn the `Fixed Assets` tab into a register you can check before disposing of anything.
 
 ## Low-value items
 

@@ -69,7 +69,16 @@ Once at least one custom control account exists for a subledger, every record in
 
 Leaving the field empty keeps the record on the default control account. Fixed assets have two fields, one for cost and one for accumulated depreciation.
 
-All of the record's transactions, past and future, move to the new control account at once. If no record uses the default control account any more, it disappears from the chart of accounts.
+All of the record's transactions, past and future, move to the new control account at once. If no record uses the default control account any more, it disappears from the chart of accounts. It is still the default: a new record with an empty `Control account` field brings it back.
+
+::: example Fixed assets by category
+A business wants land and buildings, motor vehicles and furniture on separate lines, each with its own accumulated depreciation.
+
+1. Under `Settings` → `Control Accounts`, create three control accounts for fixed assets at cost: "Land and buildings", "Motor vehicles" and "Furniture".
+2. Create three more for accumulated depreciation: "Land and buildings, accumulated depreciation" and the same for the other two.
+3. Put all six in the same balance sheet group, so each cost line sits with its depreciation line.
+4. Edit each asset on the `Fixed Assets` tab and choose its two control accounts.
+:::
 
 ::: example A credit card
 1. `Settings` → `Control Accounts`, kind bank accounts, `New Control Account`, name "Credit cards", group `Liabilities`.
@@ -78,3 +87,7 @@ All of the record's transactions, past and future, move to the new control accou
 
 The card's balance now appears under liabilities.
 :::
+
+## When you no longer need one
+
+Open the control account with `Edit` and tick `Inactive`. It is hidden from selection lists and keeps its history. Only control accounts you created can be made inactive, not the built-in ones.

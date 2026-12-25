@@ -17,7 +17,7 @@ Open `Sales Invoices` and click `New Sales Invoice`.
 |---|---|
 | `Issue date` | The date of the invoice. Income counts from this date |
 | `Due date` | `Immediate`, `Net` a number of days after the issue date, or `By` a fixed date |
-| `Reference` | The invoice number. Tick `Automatic reference` and Manager uses the next number after the highest one already used |
+| `Reference` | The invoice number. Tick `Automatic reference` and Manager uses the next number after the highest one already used. Only the digits of existing references are read, so avoid prefixes such as INV- with automatic numbering: see [Lists and bulk tools](/customize/lists-and-bulk-tools/#reference-numbers) |
 | `Customer` | Who you are invoicing. Their payment terms and billing address are filled in |
 | `Sales Quote`, `Sales Order` | Optional links to the quote or order this invoice came from. Shown after you choose a customer |
 | `Billing address` | From the customer. You can change it for this invoice |
@@ -38,6 +38,8 @@ Open `Sales Invoices` and click `New Sales Invoice`.
 | `Project`, `Division` | Shown if you use them |
 
 Line total = `Qty` × `Unit price` − `Discount`. Click `Add line` for more.
+
+A discount entered in the `Discount` column is not posted to an account of its own. It makes the line smaller, so less income is recorded, exactly as if you had typed a lower price. If you want to see discounts given as a figure in your accounts, add a separate line instead: choose an account such as "Discounts given", describe the discount and enter it as a negative `Unit price`.
 
 You do not need items. For a simple business, type a description, choose your sales account and enter a price. Items save typing when you sell the same things repeatedly: see [Non-inventory items](#non-inventory-items) below.
 
@@ -66,6 +68,21 @@ Click `Create`. You see the finished invoice.
 
 ::: tip Set it once
 If you tick the same options on every invoice, set them as defaults. On the `Sales Invoices` list click `Form Defaults`, fill in the form the way a new invoice should start, and click `Update`. Automatic numbering, payment terms and footers are the usual ones. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).
+:::
+
+## Start from an existing document
+
+You rarely need to type an invoice from scratch.
+
+| Starting point | How |
+|---|---|
+| An earlier invoice for the same thing | Open it and click `Clone` |
+| A quote, order or delivery note | Open it, `Copy to` → `New Sales Invoice`. See [Quotes and orders](/sales/quotes-and-orders/) |
+| A purchase invoice for goods you are selling on | Open it, `Copy to` → `New Sales Invoice`. The lines come across at your sales prices. Choose the customer |
+| Billable time and expenses | From the `Uninvoiced` column on the `Customers` tab. See [Billable time and expenses](/sales/billable-time/) |
+
+::: tip Bring an old price up to date
+A cloned or copied invoice carries the prices of the document it came from. If you have changed an item's price since then, clear the `Item` field on the line and choose the same item again. Manager fills in the item's current price, along with its usual description, quantity and tax code, so check those afterwards. This works on every form that has items.
 :::
 
 ## Send it
@@ -129,3 +146,7 @@ For a customer you bill the same amount every month, set up a recurring sales in
 | `Sales Invoice Totals by Customer` | Who you sold most to in a period |
 | `Sales Invoice Totals by Item` | What you sold most of |
 | `Sales Invoice Totals by Custom Field` | Sales grouped by a field of your own, such as salesperson |
+
+The three totals reports count sales invoices only. A sale recorded as a receipt with no invoice is not in them, so their totals can be lower than your sales accounts.
+
+`Sales Invoice Totals by Custom Field` can group by a custom field on the invoice, on the invoice line, on the customer, on the inventory item or on the non-inventory item. That covers most questions: sales by salesperson (a field on the invoice), by country (a field on the customer), by brand (a field on the item). Sales where the field is empty are left out of the report. See [Custom fields](/customize/custom-fields/).

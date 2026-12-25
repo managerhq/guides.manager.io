@@ -26,6 +26,10 @@ Switch on the `Bank and Cash Accounts` tab with `Customize` if you have not alre
 
 A new account has a zero balance. To enter the money already in it, go to `Settings` → `Starting Balances` → `Bank and Cash Accounts`. See [Starting balances](/accountants/starting-balances/).
 
+::: note Only add accounts that belong to the business
+Do not add a personal bank account or personal card that is only used for the business now and then. Record what was bought with it as an [expense claim](/purchases/expense-claims/) instead.
+:::
+
 Adding your first account creates two accounts in your chart of accounts: `Cash & cash equivalents`, which totals all your bank and cash accounts on the balance sheet, and `Inter Account Transfers`, explained in [Transfers between accounts](/banking/transfers/).
 
 ## Money in, money out
@@ -66,7 +70,11 @@ If `Can have pending transactions` is ticked on the account, each receipt, payme
 
 In your books the transaction counts from its own date. For matching the bank statement it counts from its cleared date. That difference is what makes [bank reconciliation](/banking/reconciliation/) work.
 
-For a cash till, leave `Can have pending transactions` unticked. Cash is never pending.
+For a cash till, leave `Can have pending transactions` unticked. Cash is never pending. You can also leave it unticked for a bank account you only ever fill by importing statements: imported transactions are always cleared on their own date.
+
+### When a pending transaction clears
+
+On the `Bank and Cash Accounts` tab, click the figure under `Pending deposits` or `Pending withdrawals` for the account. Manager lists the transactions that are still waiting. Click `Edit` on the one that has reached the bank and enter the date from the statement.
 
 ## Cash accounts
 
@@ -76,12 +84,22 @@ Count the cash regularly and compare it with the balance in Manager. If they dif
 
 ## Credit cards
 
-A credit card is a bank account with a negative balance.
+A credit card that belongs to the business is a bank account with a negative balance. Purchases are payments from the card, so the balance goes down. Refunds and paying the card bill bring it back up.
 
-1. Create a custom control account for bank accounts under liabilities, called for example "Credit cards". See [Control accounts](/accountants/control-accounts/).
-2. Add the card as a bank account and choose that control account.
-3. Record each purchase as a payment from the card.
-4. Record paying the card bill as an inter account transfer from your bank account to the card.
+1. Add the card as a bank account. Tick `Credit limit` to record the card's limit.
+2. Record each purchase as a payment from the card.
+3. Record paying the card bill as an inter account transfer from your bank account to the card.
+
+If you already owed money on the card when you started using Manager, enter its starting balance as a negative amount.
+
+You can show the card on the balance sheet in two ways. Both are correct.
+
+| Where the card shows | How | Good for |
+|---|---|---|
+| Inside `Cash & cash equivalents`, reducing it | Do nothing. This is the default | Seeing at a glance how much money you have left once the card is paid |
+| As a liability | Create a custom control account for bank accounts under liabilities, called for example "Credit cards", and choose it in `Control account` on the card. See [Control accounts](/accountants/control-accounts/) | Seeing what you have and what you owe separately. Better if you do not clear the card every month |
+
+On the `Bank and Cash Accounts` tab the card's balance is negative either way. Under liabilities on the `Summary` tab the same balance is shown as a positive amount owed.
 
 ## Import statements instead of typing
 

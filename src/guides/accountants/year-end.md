@@ -48,6 +48,18 @@ What happens to profit depends on the kind of business. None of this is automati
 
 Worked examples are in [Journal entries](/accountants/journal-entries/).
 
+## A simpler set-up for sole traders
+
+If you are the only owner, all of the profit is yours and so is everything in `Retained earnings`. You can then do without capital accounts and year-end transfers altogether.
+
+1. Go to `Settings` → `Chart of Accounts`, click `Edit` beside `Retained earnings` and rename it, for example to "Owner's equity".
+2. When you put money into the business, record the receipt against that account. When you take money out, record the payment against it.
+3. Give those lines a consistent description, such as "Drawings" and "Funds introduced".
+
+The balance sheet then has a single equity line. To see how much you have drawn this year, create a `Statement of Changes in Equity` for the year: movements on the account are totalled by description, so all lines described "Drawings" appear as one figure beside the year's profit.
+
+This suits a business with one owner only. With partners or shareholders you need to know each person's share, which is what [capital accounts](/assets/capital-accounts/) are for.
+
 ## Year-end checklist
 
 | Step | Guide |

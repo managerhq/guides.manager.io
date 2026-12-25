@@ -20,6 +20,8 @@ On the desktop and server editions, **backups are your responsibility**. Nothing
 
 4. Save the file.
 
+A backup holds one business. If you keep several businesses, back up each one.
+
 ::: warning Attachments are separate
 The `.manager` file holds all your accounting data: transactions, settings, history and the log of sent email. It does **not** hold attached files such as scanned bills. If you use attachments, tick `Attachments`, or they are not in your backup.
 :::
@@ -35,6 +37,8 @@ A backup on the same disk as the original protects you from mistakes but not fro
 Keep more than one. If something went wrong three weeks ago and you only noticed today, yesterday's backup has the same problem.
 
 ## How often
+
+The test is simple: back up often enough that you would be willing, and able, to enter again everything recorded since the last backup.
 
 | Activity | Back up |
 |---|---|
@@ -55,6 +59,12 @@ Restoring means importing the backup as a business.
 4. Click `Import Business`.
 
 The import **never overwrites** an existing business. If a business with the same name exists, the imported one is added with a number after its name, such as "Northwind(1)". Check that it is the one you want, then remove the old one and rename the new one.
+
+The imported business is named after the file. A backup made with `Timestamp` therefore arrives with the date in its name, such as "Northwind (2026-03-31)", which tells you which copy you are looking at. To drop the date, rename the file before you import it, or use `Rename` afterwards. The name printed on your documents is not affected: that is `Business Name` under `Settings` → `Business Details`.
+
+Open the imported business and look at `Summary` before you rely on it. Then make sure only one copy is in use. Two businesses with nearly the same name invite entries in the wrong one.
+
+Practise a restore once, before you need it.
 
 A backup made by a newer version of Manager cannot be opened by an older version. Update Manager first.
 

@@ -17,6 +17,8 @@ On the desktop and server editions the files are in a **data folder**. By defaul
 | `Trash` | Businesses you removed |
 | `Users` | User accounts (server edition) |
 
+The `Businesses` screen lists the `.manager` files it finds in the `Businesses` folder each time it opens. Nothing about your books is stored in the program itself.
+
 Installations from earlier versions may keep their data in the application data folder of your system instead. Manager goes on using that folder if it finds your businesses there.
 
 ### Change the data folder (desktop)
@@ -51,7 +53,8 @@ The same two steps move a business between the desktop, server and cloud edition
 | From → to | Notes |
 |---|---|
 | Desktop → Cloud or Server | Afterwards add users for your team. Stop using the desktop copy, or remove it, so nobody enters data in the wrong place |
-| Cloud or Server → Desktop | Users and permissions are not part of a business file |
+| Cloud or Server → Desktop | User accounts are not part of a business file, and the desktop edition has no logins |
+| Server → Cloud, or one server → another | User accounts do not travel: create them again. The permissions set for each username are stored in the business, so they apply again once a user with the same username is given the business |
 
 ## Work with your accountant
 
@@ -76,6 +79,8 @@ Under `Extensions` there is also a tool for copying setup, without transactions,
 ## Rename a business
 
 Open it and click `Rename` beside its name. The file on disk is renamed too.
+
+This changes the name in the `Businesses` list only. The name printed on invoices and reports is `Business Name` under `Settings` → `Business Details`, and you change it there. Neither change touches your accounting data or backups you made earlier.
 
 ## A file that will not open
 

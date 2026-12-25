@@ -36,6 +36,14 @@ Switch on `Delivery Notes`. The usual way is from the invoice or the sales order
 | `Delivery address` | From the customer record |
 | Lines | `Item`, `Description`, `Qty` |
 
+Things to know about the form:
+
+- `Delivery address` is filled in only if the customer has a `Delivery address` on their record. Manager does not fall back to the billing address, so type the address if the field is empty.
+- A delivery note takes goods from one inventory location. Goods leaving from two locations need two delivery notes.
+- The link to the sales order is what lets Manager work out the order's `Delivery Status`. `Copy to` fills the links in for you. If you type a delivery note from scratch, choose the order and invoice yourself.
+- `Custom title` renames the document, for example to "Packing List".
+- Goods coming back from the customer: enter a delivery note with a negative `Qty` to go with the [credit note](/sales/credit-notes/), unless the credit note has `Also acts as delivery note` ticked.
+
 ## What it does
 
 For each inventory item on the note:

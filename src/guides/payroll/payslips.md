@@ -28,6 +28,13 @@ Create the accounts first in your [chart of accounts](/accountants/chart-of-acco
 
 An item with no account sends its amounts to `Suspense`.
 
+Some things that help when you decide on items and accounts:
+
+- **Items are what the employee sees. Accounts are what you see.** Several items can share one account. "Regular wages", "Holiday pay" and "Overtime" can all go to "Wages and salaries", or each to its own account if you want them apart on the profit and loss statement. Check whether your tax authority asks for some kinds of pay to be reported separately.
+- **Choose a deduction's account by asking who gets the money.** Tax goes to the tax authority and union fees to the union, so those are liability accounts. A deduction that the business itself keeps, such as the repayment of a staff loan, goes to the asset account that holds the loan. See [Advances and loans to staff](/payroll/employees/#advances-and-loans-to-staff).
+- **A contribution is both a cost and a debt.** You pay it on top of the employee's pay, so it is an expense. You have not paid it over yet, so it is also a liability. That is why a contribution item has two accounts. The employer's and the employee's pension contributions can share one liability account, since both go to the same fund.
+- **Old items.** Tick `Inactive` on an item you no longer use. It stays on past payslips.
+
 ## 2. Create a payslip
 
 Switch on `Payslips` with `Customize`. Click `New Payslip`.
@@ -75,11 +82,17 @@ Your wage cost for the month is 3,240. You owe Maria 2,400, the tax authority 45
 
 ## 4. Pay the employee
 
-1. `Payments` → `New Payment`.
-2. `Paid from`: your bank account.
-3. Line: `Account` `Employee clearing account`, then the employee. Amount: the net pay.
+There are three ways to start the payment. All of them end in the same posting.
 
-Or use `Amount to pay` on the `Employees` tab to see who is owed what.
+| Situation | Do this |
+|---|---|
+| One payslip for one employee | Open the payslip and click `Copy to` → `New Payment`. The line is filled in with `Employee clearing account`, the employee and the net pay. Choose the bank account in `Paid from` |
+| Everyone at once, on pay day | On the `Employees` tab open `Amount to pay` and click `New Payment`. The payment has one line for each employee you owe, with the amount owed. In `Payee`, enter something like "Payroll" |
+| By hand | `Payments` → `New Payment`. `Paid from`: your bank account. Line: `Account` `Employee clearing account`, then the employee. Amount: what you are paying |
+
+If you owe an employee for more than one payslip, or for expense claims as well, pay their whole balance in one line. Click the balance on the `Employees` tab to see what it is made of.
+
+Recording a payment does not send any money. Make the bank transfers, write the cheques or fill the pay envelopes as well.
 
 | Account | Debit | Credit |
 |---|--:|--:|

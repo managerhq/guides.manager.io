@@ -44,6 +44,10 @@ See [The quantities Manager tracks](/inventory/quantities/).
 
 Click the quantity to see the transactions in date order and find where it first went negative.
 
+::: note Cash sales of goods you do not have yet
+A receipt always takes the goods off the shelf at once. If you take payment for something that is out of stock, the item goes negative, and nothing appears in `Qty to deliver` to remind you that the customer is still waiting. Keep your own note of what is owed. Or record the sale as a sales invoice without `Also acts as delivery note`, and a receipt against that invoice: the goods then show in `Qty to deliver` until you hand them over.
+:::
+
 ## A balance in Negative inventory clearing
 
 **Symptom.** An account called `Negative inventory clearing` shows a balance on the `Summary` tab.

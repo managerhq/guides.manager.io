@@ -65,7 +65,7 @@ Manager adds accounts to your [chart of accounts](/accountants/chart-of-accounts
 | `Fixed assets - depreciation` | You add a fixed asset | Depreciation for the period |
 | `Fixed assets - loss on disposal` | You dispose of a fixed asset | Book value of assets disposed of, less proceeds |
 | `Intangible assets - amortization` | You add an intangible asset | Amortization for the period |
-| `Intangible assets - loss on disposal` | You dispose of an intangible asset | Book value of intangibles disposed of |
+| `Intangible assets - loss on disposal` | You dispose of an intangible asset | Book value of intangibles disposed of, less proceeds |
 | `Foreign exchange gains (losses)` | You add a foreign currency | Exchange gains and losses, realized and unrealized |
 | `Rounding expense` | You use `Rounding` on a sales invoice | Rounding differences |
 

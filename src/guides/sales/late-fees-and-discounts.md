@@ -26,7 +26,21 @@ How the fee is calculated:
 - Each later fee falls due one month after the previous one.
 - The amount is the invoice's balance due at that time multiplied by the monthly percentage.
 
-An invoice marked `Closed invoice` no longer generates fees.
+::: example Fees compound
+An invoice for 100.00 charges 1.5% a month. The day after it falls due, Manager proposes a fee of 1.50 and the balance due becomes 101.50. A month later it is still unpaid, so the next fee is 1.5% of 101.50, which is 1.52. Each fee is worked out on what is owed including earlier fees.
+:::
+
+Details worth knowing:
+
+- **One fee per invoice at a time.** If an invoice is several months behind, the pending list shows only its next fee. Create it and the list shows the following one. Repeat until nothing is pending. This is needed because each fee depends on the one before.
+- **Short months.** "One month later" keeps to the calendar. A fee dated 31 October is followed by 30 November, then 30 December.
+- **The clock runs from the latest fee on the invoice**, including one you entered by hand. A manual fee dated today pushes the next automatic one a month from today.
+- **A paid invoice attracts nothing more.** Fees stop when the balance due reaches zero.
+- An invoice marked `Closed invoice` no longer generates fees.
+
+::: tip Settling for less
+If you agree a smaller fee to get an old invoice paid, delete the fees already charged on the `Late Payment Fees` tab, enter the agreed amount as one fee by hand, and untick `Late payment fees` on the invoice so no more are proposed.
+:::
 
 You can also enter a fee by hand: `New Late Payment Fee`, then the `Date`, `Customer`, `Sales Invoice` and `Amount`.
 
@@ -37,7 +51,7 @@ You can also enter a fee by hand: `New Late Payment Fee`, then the `Date`, `Cust
 | Accounts receivable (the customer, on that invoice) | 15.00 | |
 | Late payment fees (income) | | 15.00 |
 
-The invoice's balance due goes up by the fee.
+The invoice's balance due goes up by the fee. The `Late payment fees` income account is added to your chart of accounts by Manager. You can rename it or move it to another group under `Settings` → `Chart of Accounts`.
 
 ## Early payment discounts
 
@@ -49,11 +63,37 @@ On the invoice, tick `Early payment discount`. Enter the discount as a percentag
 
 The offer is printed on the invoice. Nothing changes in your accounts yet, because you do not know whether the customer will take it.
 
+The days count from the invoice's issue date. A percentage is taken of the invoice total, tax included.
+
+This is not the same thing as the `Discount` column on the lines. A line discount lowers the price for everyone, at once. An early payment discount is conditional and covers the whole invoice.
+
 ### When the customer takes it
 
 The customer pays the reduced amount in time. Record the receipt for what you actually received.
 
 The invoice now has a small balance left: the discount. Manager notices that the invoice was paid within the discount period and lists it as a pending discount on the `Credit Notes` tab. Open the pending list, tick the invoice and click `New Credit Note`. The credit note clears the remaining balance and reduces your income by the discount.
+
+To qualify, the customer must have paid everything except the discount by the deadline. A smaller part payment does not earn it.
+
+::: example
+An invoice for 300.00 plus 10% tax totals 330.00 and offers 5% if paid within 10 days. The discount is 16.50.
+
+The customer pays 313.50 on day 8. You record a receipt of 313.50 against the invoice, which leaves 16.50 due. Manager lists the invoice as a pending discount. `New Credit Note` creates this:
+
+| Account | Debit | Credit |
+|---|--:|--:|
+| Sales | 15.00 | |
+| Tax payable | 1.50 | |
+| Accounts receivable (the customer, on that invoice) | | 16.50 |
+
+The invoice is now `Paid in full`.
+:::
+
+The credit note is dated the day you create it. It uses the same accounts and tax codes as the invoice lines and spreads the discount across them in proportion, so both income and tax go down.
+
+::: warning Tax on the discount
+In most places an early payment discount reduces the taxable price, which is what the credit note does. In some, tax stays due on the full price. If that applies to you, edit the credit note and remove the tax code from its lines, so the whole discount comes off income. Ask your accountant which rule applies.
+:::
 
 ### When the customer pays late
 

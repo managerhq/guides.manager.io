@@ -91,6 +91,7 @@ Until you run it, the item has no unit cost and the last two lines are zero.
 |---|---|
 | Purchase invoice, payment or expense claim with the item | Adds the line amount, converted to base currency at the document's exchange rate, to `Inventory on hand` |
 | `Freight-in` on a purchase invoice | Adds shipping, duty and similar costs to the inventory items on that invoice, shared in proportion to each line's value |
+| A purchase line with the item and an empty `Qty` | Adds the amount to the item's value without changing the quantity. See [Freight billed by someone else](#freight-billed-by-someone-else) |
 | Debit note | Takes the returned amount out |
 | Production order | The finished item's cost is the materials used plus any other costs you add. See [Kits and production](/inventory/kits-and-production/) |
 | Starting balance | Quantity owned × the average cost you enter |
@@ -103,6 +104,26 @@ A purchase invoice has two lines: item A for 600 and item B for 400. Shipping is
 
 - Item A's cost becomes 600 + 60 = 660.
 - Item B's cost becomes 400 + 40 = 440.
+
+### Freight billed by someone else
+
+`Freight-in` only works when the shipping is on the same purchase invoice as the goods. Often it is not: a freight company, a customs broker or the customs office bills you separately, or you pay them on the spot.
+
+Add those costs to the items yourself. On the purchase invoice or payment for the freight:
+
+1. Add a line and choose the inventory item the cost belongs to.
+2. Clear the `Qty` field, so it is empty.
+3. Enter the cost as the amount and say what it is in the description.
+
+The amount is added to the item's value in `Inventory on hand`. The quantity does not change, so the item's average cost goes up. Add one line for each item that shares the cost.
+
+::: example
+You buy 100 units at 4.00 from a supplier. A courier bills you 20.00 to deliver them. On the courier's invoice, add a line with the item, no quantity and 20.00. The item now holds 100 units that cost 420.00: an average of 4.20.
+:::
+
+The same kind of line works on the supplier's own invoice, in place of `Freight-in`, when the cost should not be shared in proportion to value. A heavy, cheap item may deserve more of the shipping than a light, expensive one. You decide the split.
+
+The two documents can have different dates. The extra cost counts from the date of the freight document. Run `Inventory Cost Correction` afterwards.
 
 ## When cost is recognised
 

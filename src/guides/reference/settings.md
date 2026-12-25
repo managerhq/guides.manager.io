@@ -24,7 +24,7 @@ The `Settings` tab shows tiles in alphabetical order. The ones in use are at the
 | `Email Settings` | Mail server and email templates | | [Email](/customize/email/) |
 | `Expense Claim Payers` | People, other than employees and owners, who pay costs personally | `Expense Claims` | [Expense claims](/purchases/expense-claims/) |
 | `Footers` | Text blocks for the bottom of documents | | [Themes and footers](/customize/themes-and-footers/) |
-| `Forecasts` | Budgets for comparison with actual results | | [Financial statements](/reports/financial-statements/) |
+| `Forecasts` | Projected income and expenses with a repeat interval and growth rate, for the `Forecast Profit & Loss Statement` | | [Financial statements](/reports/financial-statements/#budgets-and-forecasts) |
 | `Inventory Kits` | Bundles of items sold as one line | `Inventory Items` | [Kits and production](/inventory/kits-and-production/) |
 | `Inventory Locations` | Places where stock is kept | | [Locations, transfers and write-offs](/inventory/locations-and-write-offs/) |
 | `Inventory Unit Costs` | Dated unit costs used to cost sales; `Inventory Cost Correction` | `Inventory Items` | [Inventory costing](/inventory/costing/) |

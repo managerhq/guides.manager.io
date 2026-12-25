@@ -3,7 +3,7 @@ title: Your first transactions
 description: A half-hour walkthrough. Add a bank account, record a payment and a receipt, invoice a customer, get paid, and read the result on the Summary tab.
 order: 5
 ---
-This walkthrough takes a new, empty business through the things most businesses do every week. Use a test business if you like: create one called "Practice" from the `Businesses` screen and remove it afterwards.
+This walkthrough takes a new, empty business through the things most businesses do every week. Use a test business if you like: create one called "Practice" from the `Businesses` screen and remove it afterwards. See [Practise in a test business](/start/practice-business/).
 
 ## 1. Switch on the tabs
 

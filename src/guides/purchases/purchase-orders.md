@@ -25,11 +25,15 @@ Each can be copied to the next with `Copy to`:
 
 The new document is linked to the one it came from.
 
+`Copy to` also crosses from sales to purchases. If you buy goods only once a customer has ordered them, open the sales quote, sales order or sales invoice and use `Copy to` → `New Purchase Order`. The lines come across and you choose the supplier. When the lines come from several suppliers, copy once for each and delete the lines that do not apply.
+
 ## Purchase quotes
 
 Switch on `Purchase Quotes`. Use them to record offers from suppliers, or to send a request.
 
 Tick `Request for quotation` to produce a document that lists what you want with no prices, to send to suppliers.
+
+When the supplier answers, either edit the request, untick `Request for quotation` and fill in their prices, or leave the request as it is and enter their offer as a second purchase quote. The second way keeps a record of both.
 
 | Status | When |
 |---|---|

@@ -16,6 +16,12 @@ The business and its owner are separate in the books, even if the law treats the
 
 All capital accounts add up to the line `Capital Accounts` under equity on the balance sheet. The balance of each is on the `Capital Accounts` tab.
 
+How many you need depends on the business: one for a sole proprietor, one for each partner in a partnership, one for each beneficiary of a trust, one for each member of a fund.
+
+You can rename the balance sheet line, for example to "Owner's equity" for a sole proprietor. Edit the account under `Settings` → `Chart of Accounts`.
+
+When an owner leaves, their capital account cannot be deleted, because transactions refer to it. Edit it and tick `Inactive`.
+
 ## Record owner transactions
 
 | What happened | Record | Line |
@@ -46,7 +52,7 @@ The same subaccounts apply to every capital account. When you post to `Capital A
 Profit is not added to capital accounts automatically. It accumulates in `Retained earnings`.
 
 - **Sole proprietor:** you can leave it there. Equity is `Capital Accounts` plus `Retained earnings`, and both belong to you.
-- **Partnership:** at year-end, share the profit between the partners with a journal entry.
+- **Partnership:** at year-end, share the profit between the partners with a journal entry. This stops profit piling up in `Retained earnings` year after year, and shows how much of it now belongs to each partner.
 
 | Account | Debit | Credit |
 |---|--:|--:|

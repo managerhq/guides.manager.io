@@ -11,6 +11,10 @@ If you keep stock in more than one place, such as a warehouse and a shop, or two
 
 Go to `Settings` → `Inventory Locations`. There is always one built-in location, the default one, which you can rename. Click `New Inventory Location` to add others. Each has a `Name` and an optional `Code`.
 
+When you add your first locations, everything you already hold is at the default location. Count what is where, then move it with [inventory transfers](#inventory-transfers).
+
+When you stop using a location, edit it and tick `Inactive`. It disappears from the lists and its history stays.
+
 ### Use them
 
 Once you have more than one location, documents that physically move goods ask where:
@@ -48,6 +52,8 @@ Switch on `Inventory Transfers` with `Customize`. Click `New Inventory Transfer`
 | Lines | `Item`, `Qty` |
 
 `Qty on hand` goes down at one location and up at the other. The total is unchanged.
+
+A transfer moves whatever is physically there, whether you still own it or have already invoiced it to a customer.
 
 ## Inventory write-offs
 
@@ -90,6 +96,32 @@ Writing off 3 units with a unit cost of 6.00:
 | Stock turned into equipment for the business | `Fixed assets, at cost`, then the asset |
 | Goods taken by the owner | `Capital Accounts` → the owner, as drawings |
 
+## Stock you find: writing on
+
+Sometimes you have more than your records say: a count finds extra units, a supplier delivered more than they invoiced, or goods you wrote off turn up again. There is no write-on tab. Use a journal entry.
+
+1. `Journal Entries` → `New Journal Entry`.
+2. Tick `Column` → `Item` and `Column` → `Qty`.
+3. On the first line choose the inventory item. The account becomes `Inventory on hand`. Enter the `Qty` found and, as the `Debit`, the value of those units.
+4. On the second line, credit the same amount to the account you use for stock adjustments. The account your write-offs go to is the usual choice, so that gains and losses from counts net off in one place.
+
+Manager does not work out the value for you. You choose it:
+
+| Situation | Value to use |
+|---|---|
+| Extra units found in a count | Quantity × the item's current `Average cost`. The average stays the same |
+| Goods written off earlier that have turned up | The amount of the original write-off, so it is reversed exactly |
+| An item not bought for a long time | Quantity × a current supplier price, if your accounting rules allow |
+
+Writing on 2 lamps at an average cost of 196.06:
+
+| Account | Debit | Credit |
+|---|--:|--:|
+| Inventory on hand (Table lamp, Qty 2) | 392.12 | |
+| Inventory write-offs | | 392.12 |
+
+One journal entry can write on several items: add a debit line for each and one credit line for the total.
+
 ## Stock counts
 
 Count your stock regularly: at year-end at least.
@@ -97,7 +129,7 @@ Count your stock regularly: at year-end at least.
 1. Add the `Qty on hand` column to the `Inventory Items` list, and click `Copy to clipboard` to paste it into a spreadsheet as a count sheet.
 2. Count.
 3. For each item where the count is **lower** than Manager's figure, enter a write-off for the difference.
-4. For each item where the count is **higher**, find out why first. Usually a purchase or goods receipt was not entered, or a sale was entered twice. Fix that. If you find no cause, record the surplus with a journal entry that debits `Inventory on hand` with the item and quantity and credits the write-off account.
+4. For each item where the count is **higher**, find out why first. Usually a purchase or goods receipt was not entered, or a sale was entered twice. Fix that. If you find no cause, write the surplus on. See [Stock you find: writing on](#stock-you-find-writing-on).
 5. Run `Inventory Cost Correction`.
 
 To enter many write-off lines at once, use `Batch Create`. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).

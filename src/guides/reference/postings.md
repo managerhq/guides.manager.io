@@ -197,6 +197,8 @@ Not a document: it follows from ticking the disposal checkbox on the asset. On t
 | Dr | `Fixed assets - loss on disposal`, or the account chosen | Book value |
 | Cr | `Fixed assets, at cost` (asset) | Cost |
 
+Sale proceeds recorded against the asset at cost, dated on or before the disposal date, reduce the amount that goes to loss on disposal. See [Fixed assets](/assets/fixed-assets/).
+
 ## Inventory
 
 ### Inventory write-off

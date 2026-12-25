@@ -32,6 +32,10 @@ Or click `New Debit Note`.
 
 Enter positive numbers.
 
+If you use goods receipts and the returned goods had been received with one, you can instead leave `Also acts as goods receipt` unticked and record the goods leaving with a goods receipt that has a negative quantity.
+
+A debit note is for your own records. You do not normally send it to the supplier.
+
 ## What it does
 
 A debit note for 100 plus 10% tax:
@@ -44,6 +48,12 @@ A debit note for 100 plus 10% tax:
 
 - If the invoice is unpaid, its balance drops.
 - If you had already paid, the supplier owes you. Their status becomes `Overpaid`. The credit is used by their next invoice.
+
+If you chose a paid invoice in `Purchase Invoice`, the credit stays on that invoice and the invoice itself shows `Overpaid`. Leave the field on `Automatic` if you want the credit to go to the next invoice. See [Purchase invoices](/purchases/purchase-invoices/).
+
+::: note If the purchase was not an invoice
+A debit note reduces `Accounts payable`. If you bought with a plain payment, nothing went through `Accounts payable`, so do not use one. When the money comes back, record a receipt to the same expense account or item as the purchase.
+:::
 
 ## Getting money back
 

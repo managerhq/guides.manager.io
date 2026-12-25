@@ -15,6 +15,11 @@ Reports are saved, like documents.
 
 The report is worked out fresh each time you open it, so it always reflects your current data. To make this year's version, open last year's, click `Clone` and change the dates.
 
+What Manager saves is the report's definition: its dates, title, columns and options. It does not save the figures. Two things follow:
+
+- Deleting a saved report loses nothing. You can create it again and get the same figures, because the transactions are untouched.
+- You can set a report up for the whole year on the first day of the year. Each time you open it, it shows the year so far.
+
 Every figure in a report can be clicked to see the transactions behind it. From a report you can `Print`, make a `PDF`, `Email` it, or `Copy to clipboard` to paste into a spreadsheet.
 
 ## Options most reports share
@@ -103,13 +108,55 @@ Under `General Ledger`:
 
 These are what an accountant or auditor will ask for.
 
-## Budgets
+## Statements from figures you already have
 
-Under `Forecasts`:
+Sometimes you need a statement for a period that was never entered in Manager: a bank asks for last year's profit and loss, or you want earlier years as comparative columns. If you know the totals, for example from a spreadsheet, you do not have to enter every transaction.
 
-1. Create a forecast at `Settings` → `Forecasts` with expected amounts for your income and expense accounts.
-2. `Forecast Profit & Loss Statement` shows the projection.
-3. `Profit and Loss Statement (Actual vs Budget)` compares what happened with what you planned.
+1. Create one journal entry dated the last day of the period.
+2. Credit each income account with its total for the period and debit each expense account with its total.
+3. Balance the entry against `Retained earnings`: a debit if the period made a profit.
+4. Create the `Profit and Loss Statement` for that period. Repeat for each earlier period and add them as comparative columns.
+
+The balance sheet is not affected, because profit is part of `Retained earnings` anyway. See [Journal entries](/accountants/journal-entries/).
+
+## Budgets and forecasts
+
+Under `Forecasts` on the `Reports` tab there are two reports. They work differently.
+
+### Budget
+
+A budget is a plan for one period that you compare with what really happened. It is typed into the report itself.
+
+1. Click `Profit and Loss Statement (Actual vs Budget)`, then `New Report`.
+2. Enter `From` and `To`, choose the `Accounting method`, and a `Division` if the budget is for one division.
+3. Add a line for each income and expense account you are budgeting, with its `Amount` for the period. Enter income as a positive number and expenses as negative numbers.
+4. Optionally tick `Exclude zero balances` and `Round decimals`. Click `Create`.
+
+The report shows actual and budgeted figures side by side for that period. One report holds one budget. For a budget per month, create the first, then `Clone` it for each following month and change the dates and amounts.
+
+Build your [chart of accounts](/accountants/chart-of-accounts/) first: you can only budget for accounts that exist.
+
+### Forecast
+
+A forecast projects income and expenses into the future from a starting amount and a growth rate.
+
+1. Go to `Settings` → `Forecasts` and click `New Forecast`.
+2. Enter the `Date` of the first forecast amount and choose how often it repeats in `Repeat`, from `Every day` to `Every year`, or `Never` for a single amount.
+3. If it repeats, enter `Growth`: the percentage by which each amount is larger than the one before. Use a negative figure for a decline.
+4. Add a line for each account with its starting `Amount`. Income is positive, expenses are negative.
+5. Go to `Reports` → `Forecast Profit & Loss Statement` → `New Report` and add a column for each period you want to see. This report appears once you have a forecast.
+
+::: example
+A forecast dated 1 April, `Every month`, `Growth` 5%, with sales of 10,000, gives 10,000 in April, 10,500 in May and 11,025 in June.
+:::
+
+Things to know:
+
+- **Every forecast counts in every forecast report.** You cannot choose which ones a report uses. Tick `Inactive` on a forecast to leave it out.
+- You can use that to your advantage. Make one forecast for income growing at 5% and another for expenses growing at 2%, and the report combines them.
+- Match `Repeat` to the columns you intend to report. For monthly columns, enter monthly amounts repeating `Every month`.
+
+When you are happy with a forecast, type its figures into a budget report to track actual results against it.
 
 ## Sharing statements
 

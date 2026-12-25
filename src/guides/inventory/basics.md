@@ -17,9 +17,9 @@ Switch on `Inventory Items` with `Customize`. Open it and click `New Inventory I
 
 | Field | What it does |
 |---|---|
-| `Item code` | Optional. A stock code or SKU. Shown as "code - name" |
+| `Item code` | Optional. A stock code or SKU. Shown as "code - name". Do not use serial numbers: every unit would become a separate item |
 | `Item name` | What the item is called on documents |
-| `Unit Name` | Optional: each, box, kg, metre. Printed after quantities |
+| `Unit Name` | Optional: each, box, kg, metre. Printed after quantities. An item has one unit, so buy, sell and count it in that unit |
 | `Valuation method` | A label recording the method you use. See [Inventory costing](/inventory/costing/) for how Manager calculates cost |
 | `Division` | If you use divisions |
 | `Control account` | If you created custom control accounts for inventory |
@@ -32,6 +32,8 @@ Switch on `Inventory Items` with `Customize`. Open it and click `New Inventory I
 | `Autofill` → `Tax Code` | The tax code put on the line |
 | `Hide item name on printed documents` | Prints only the code |
 | `Inactive` | Hides an item you no longer sell |
+
+Changing an item's autofill prices or text later affects new documents only. Documents you have already entered keep their figures.
 
 A new item has no quantity. For stock you already hold, enter a starting balance: see [Starting balances](/accountants/starting-balances/).
 
@@ -77,6 +79,25 @@ Gross profit: 28.00. You never type the second pair of lines. Manager adds them,
 
 **2. Keep unit costs up to date.** The cost of a sale comes from the item's unit cost, and unit costs are updated when you run `Inventory Cost Correction`. If an item has no unit cost, its sales are recorded with a cost of zero. See [Inventory costing](/inventory/costing/).
 :::
+
+## Returns and exchanges
+
+Goods that come back from a customer you invoiced are recorded with a [credit note](/sales/credit-notes/). Goods you send back to a supplier who invoiced you are recorded with a [debit note](/purchases/debit-notes/).
+
+When no invoice is involved, because the goods were paid for on the spot, you can record a swap in one document. Give each item its own line, and enter a **negative** quantity for the item being returned.
+
+| Who | Document | Positive quantity | Negative quantity |
+|---|---|---|---|
+| A customer swaps an item | Receipt | The item the customer takes | The item the customer brings back |
+| You swap an item with a supplier | Payment | The item you get | The item you send back |
+
+Use the same price and tax code on the returned item as on the original sale or purchase. The total is the difference in price. A negative total means the money goes the other way: on a receipt, you are refunding the customer.
+
+::: example
+A customer who paid 195 in cash for a lamp brings it back and takes a lamp kit priced at 87 instead. Enter a receipt with two lines: lamp kit, quantity 1, price 87, and lamp, quantity −1, price 195. The total is −108, the amount you hand back. Lamps go up by one and lamp kits go down by one.
+:::
+
+Use a receipt for a customer and a payment for a supplier, not the other way round. A receipt treats its lines as sales, so the returned item reverses income and cost of sales. A payment treats its lines as purchases, so the returned item comes out of `Inventory on hand` at the price you enter.
 
 ## Read the Inventory Items tab
 
