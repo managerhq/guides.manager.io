@@ -1,0 +1,112 @@
+{
+  "skip": "Skip to content",
+  "search": "Search the guides",
+  "noResults": "No guide mentions “{query}”. Try a shorter word, or ask on the forum.",
+  "forum": "Forum",
+  "download": "Download",
+  "language": "Language",
+  "operatedBy": "{name} is operated by {legalName}",
+  "forAi": "For AI agents",
+  "privacy": "Privacy Policy",
+  "guides": "Guides",
+  "allGuides": "All guides",
+  "previous": "Previous",
+  "next": "Next",
+  "onThisPage": "On this page",
+  "feedback": "Something unclear or wrong? Ask on the forum.",
+  "interactive": "Interactive",
+  "interactiveTitle": "Has an interactive example",
+  "translated": "This page was translated automatically from English.",
+  "suggest": "Suggest a correction",
+  "labelHint": "Names of buttons, tabs and fields are shown as they appear in Manager in this language. Hover over one to see it in English.",
+  "inEnglish": "in English",
+  "home": {
+    "description": "Learn Manager.io accounting software from the first invoice to the year-end reports. Plain-language guides, with interactive examples, for business owners and accountants.",
+    "title": "Learn Manager, one clear step at a time",
+    "intro": "Everything you need to keep your books in Manager.io: from installing it and sending your first invoice to inventory, foreign currencies and year-end. Many guides have examples you can change and watch the accounts react.",
+    "card1Label": "New to Manager",
+    "card1Title": "Start here",
+    "card1Text": "Install it, create a business, and record a sale and an expense in about half an hour.",
+    "card2Label": "I run a business",
+    "card2Title": "Accounting basics",
+    "card2Text": "No accounting background needed. Learn what the numbers mean by playing with them.",
+    "card3Label": "I am an accountant",
+    "card3Title": "Manager for accountants",
+    "card3Text": "You know debits and credits. See how Manager's ledger, control accounts and year-end work."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "Sorry, we couldn't find the page you're looking for."
+  },
+  "boxes": {
+    "note": "Note",
+    "tip": "Tip",
+    "warning": "Careful",
+    "example": "Example",
+    "accountant": "For accountants",
+    "owner": "In plain words",
+    "manager": "In Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Start here",
+      "description": "Install Manager, create a business and learn your way around the screen."
+    },
+    "concepts": {
+      "title": "Accounting basics",
+      "description": "For business owners: what the numbers mean and how double-entry works, with examples you can play with."
+    },
+    "accountants": {
+      "title": "For accountants",
+      "description": "How Manager's ledger, control accounts, starting balances and year-end differ from the systems you know."
+    },
+    "banking": {
+      "title": "Bank and cash",
+      "description": "Bank accounts, receipts, payments, statement imports, bank rules and reconciliation."
+    },
+    "sales": {
+      "title": "Sales",
+      "description": "Customers, quotes, orders, invoices, credit notes and getting paid."
+    },
+    "purchases": {
+      "title": "Purchases",
+      "description": "Suppliers, purchase orders, purchase invoices, debit notes and expense claims."
+    },
+    "inventory": {
+      "title": "Inventory",
+      "description": "Items, the quantities Manager tracks, costing, locations, kits and production."
+    },
+    "payroll": {
+      "title": "Employees and payroll",
+      "description": "Employees, payslips and payslip items."
+    },
+    "assets": {
+      "title": "Assets and owners",
+      "description": "Fixed assets, depreciation, intangible assets, investments, capital accounts and special accounts."
+    },
+    "tax": {
+      "title": "Tax",
+      "description": "Tax codes, tax on invoices, tax reports and withholding tax."
+    },
+    "currencies": {
+      "title": "Multi-currency",
+      "description": "Foreign currencies, exchange rates and currency gains and losses."
+    },
+    "reports": {
+      "title": "Reports",
+      "description": "The Summary, financial statements and every built-in report."
+    },
+    "customize": {
+      "title": "Customize",
+      "description": "Custom fields, themes, footers, email, recurring transactions and bulk tools."
+    },
+    "admin": {
+      "title": "Data, users and editions",
+      "description": "Backups, moving data, users, permissions, the server edition and the API."
+    },
+    "reference": {
+      "title": "Reference",
+      "description": "Glossary, what every transaction posts, every tab and every setting."
+    }
+  }
+}

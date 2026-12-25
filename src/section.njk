@@ -1,32 +1,36 @@
 ---
 layout: layout.njk
 pagination:
-  data: sections
+  data: localPages.sections
   size: 1
-  alias: item
-permalink: "/{{ item.slug }}/"
+  alias: entry
+permalink: "{{ entry.url }}"
 eleventyComputed:
-  title: "{{ item.title }}"
-  description: "{{ item.description }}"
+  lang: "{{ entry.lang }}"
+  key: "/{{ entry.item.slug }}/"
+  title: "{{ ui[entry.lang].sections[entry.item.slug].title }}"
+  description: "{{ ui[entry.lang].sections[entry.item.slug].description }}"
 ---
+{% set item = entry.item %}
+{% set T = ui[lang] %}
 {# One page per section in src/_data/sections.json, listing its guides. #}
 {% from "icons.njk" import icon %}
-{% set pages = collections.guides | inSection(item.slug) %}
+{% set pages = collections.guides | inLang(lang) | inSection(item.slug) %}
 <div class="mx-auto w-full max-w-3xl px-4 py-10 sm:px-6 lg:px-8">
-    <nav class="mb-4 text-sm text-slate-500" aria-label="Breadcrumb"><a href="/" class="hover:text-slate-800">Guides</a></nav>
+    <nav class="mb-4 text-sm text-slate-500" aria-label="Breadcrumb"><a href="{{ lang | home }}" class="hover:text-slate-800">{{ T.guides }}</a></nav>
     <h1 class="flex items-center gap-3 text-3xl font-semibold tracking-tight text-slate-900">
         <span class="flex h-10 w-10 flex-none items-center justify-center rounded-lg bg-indigo-50 text-indigo-700">{{ icon(item.icon, "h-6 w-6") }}</span>
-        {{ item.title }}
+        {{ title }}
     </h1>
-    <p class="mt-3 text-lg text-slate-600">{{ item.description }}</p>
+    <p class="mt-3 text-lg text-slate-600">{{ description }}</p>
     <ol class="mt-8 divide-y divide-slate-200 border-y border-slate-200">
         {% for guide in pages %}
         <li>
             <a href="{{ guide.url }}" class="flex gap-4 py-4 hover:bg-slate-50">
-                <span class="w-6 flex-none pt-0.5 text-right text-sm font-semibold text-slate-400">{{ loop.index }}</span>
-                <span>
+                <span class="w-6 flex-none pt-0.5 text-end text-sm font-semibold text-slate-400">{{ loop.index }}</span>
+                <span{% if guide.data.lang != lang %} lang="{{ guide.data.lang }}" dir="ltr"{% endif %}>
                     <span class="font-semibold text-indigo-700">{{ guide.data.title }}</span>
-                    {% if guide.data.widgets %}<span class="ml-1 rounded bg-amber-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold uppercase tracking-wide text-amber-800">Interactive</span>{% endif %}
+                    {% if guide.data.widgets %}<span class="ms-1 rounded bg-amber-100 px-1.5 py-0.5 align-middle text-[10px] font-semibold uppercase tracking-wide text-amber-800">{{ T.interactive }}</span>{% endif %}
                     {% if guide.data.description %}<span class="mt-1 block text-sm text-slate-600">{{ guide.data.description }}</span>{% endif %}
                 </span>
             </a>

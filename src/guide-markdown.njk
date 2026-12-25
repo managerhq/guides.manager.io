@@ -12,4 +12,4 @@ Source: {{ site.url }}{{ guide.url }}
 {% if guide.data.description %}
 {{ guide.data.description }}
 {% endif %}
-{{ guide.rawInput | portable | safe }}
+{{ guide.rawInput | portable(guide.data.lang) | safe }}

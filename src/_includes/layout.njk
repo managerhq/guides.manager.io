@@ -5,10 +5,16 @@
       description  meta description, plain text
       noindex      keeps the page out of search engines and out of sitemap.xml
       widgets      interactive examples used on the page: file names in public/js/widgets/ without ".js"
+    Set by data files, not by hand:
+      lang         language of the page ("en" unless the page is a translation)
+      key          address of the page without its language, shared by all its translations
 #}
+{%- set T = ui[lang] %}
+{%- set language = lang | language %}
+{%- set versions = collections.guides | alternates(key, section) if key else [] %}
 {%- set pageTitle = (title + " | " + site.name) if title else site.name %}
 {%- set pageUrl = site.url + page.url %}
-<html lang="en" dir="ltr">
+<html lang="{{ lang }}" dir="{{ language.dir }}" data-home="{{ lang | home }}" data-no-results="{{ T.noResults }}">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,6 +26,9 @@
     <meta name="robots" content="noindex, follow">
     {%- else %}
     <link rel="canonical" href="{{ pageUrl }}">
+    {%- for version in versions %}{% if version.exists %}
+    <link rel="alternate" hreflang="{{ version.code }}" href="{{ site.url }}{{ version.url }}">
+    {%- endif %}{% endfor %}
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ site.name }}">
     <meta property="og:title" content="{{ title or site.name }}">
@@ -31,10 +40,13 @@
     <meta name="twitter:card" content="summary">
     {%- endif %}
     <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
-    <link rel="alternate" type="text/plain" title="All guides as plain text" href="/llms-full.txt">
+    <link rel="alternate" type="text/plain" title="All guides as plain text" href="{{ lang | home }}llms-full.txt">
     <link rel="stylesheet" href="/style.css">
     <script src="/js/site.js" defer></script>
     {%- if widgets %}
+    {%- if lang != "en" %}
+    <script src="/js/widgets/i18n/{{ lang }}.js" defer></script>
+    {%- endif %}
     <script src="/js/widgets/kit.js" defer></script>
     {%- for widget in widgets %}
     <script src="/js/widgets/{{ widget }}.js" defer></script>
@@ -42,7 +54,7 @@
     {%- endif %}
 </head>
 <body class="flex min-h-screen flex-col bg-white text-slate-700 antialiased">
-    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:shadow">Skip to content</a>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:shadow">{{ T.skip }}</a>
     {% include "header.njk" %}
     <main id="main" class="flex-auto">
         {{ content | safe }}

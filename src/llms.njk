@@ -1,16 +1,28 @@
 ---
-permalink: /llms.txt
+pagination:
+  data: localPages.homes
+  size: 1
+  alias: entry
+permalink: "{{ entry.url }}llms.txt"
 eleventyExcludeFromCollections: true
 ---
-# {{ site.name }}
+{%- set T = ui[entry.lang] -%}
+{%- set language = entry.lang | language -%}
+# {{ site.name }}{% if entry.lang != "en" %} ({{ language.name }}){% endif %}
 
 > Guides that teach how to use Manager.io accounting software (desktop, server and cloud editions): setup, everyday bookkeeping, inventory, tax, multi-currency, reports, and how its double-entry ledger works.
 
-Every guide is also available as Markdown: add `index.md` to its address. All guides in one file: {{ site.url }}/llms-full.txt
+Every guide is also available as Markdown: add `index.md` to its address. All guides in one file: {{ site.url }}{{ entry.url }}llms-full.txt
 
-Names of buttons, tabs, fields and accounts in Manager are written in `code style`, exactly as they appear on screen in English.
-{% for item in sections %}{% set pages = collections.guides | inSection(item.slug) %}{% if pages.length %}
-## {{ item.title }}
+Names of buttons, tabs, fields and accounts in Manager are written in `code style`, exactly as they appear on screen in {{ language.name }}.
+{% if entry.lang == "en" %}
+The guides are written in English. Translations: {% for other in languages %}{% if other.code != "en" %}[{{ other.name }}]({{ site.url }}/{{ other.code }}/llms.txt){% if not loop.last %}, {% endif %}{% endif %}{% endfor %}. In a translation, on-screen names use the wording of Manager in that language.
+{% else %}
+This is the {{ language.name }} translation. The English original is at {{ site.url }}/llms.txt. Guides not translated yet are listed in English.
+{% endif %}
+{%- set localGuides = collections.guides | inLang(entry.lang) %}
+{% for item in sections %}{% set pages = localGuides | inSection(item.slug) %}{% if pages.length %}
+## {{ T.sections[item.slug].title }}
 
 {% for guide in pages %}- [{{ guide.data.title }}]({{ site.url }}{{ guide.url }}index.md){% if guide.data.description %}: {{ guide.data.description }}{% endif %}
 {% endfor %}{% endif %}{% endfor %}

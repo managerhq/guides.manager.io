@@ -82,7 +82,7 @@ Your data folder is separate from the program and is not touched. Businesses are
 ## Forgotten administrator password
 
 1. Stop the server.
-2. In the data folder, open the `Users` folder and delete the file named `administrator`.
+2. In the data folder, open the ``Users`` folder and delete the file named `administrator`.
 3. Start the server. You are asked to create a new administrator password.
 
 The server prints this procedure each time it starts.

@@ -46,7 +46,7 @@ html {
 }
 
 .guide th {
-    @apply whitespace-nowrap px-3 py-2 text-left font-semibold text-slate-700;
+    @apply whitespace-nowrap px-3 py-2 text-start font-semibold text-slate-700;
 }
 
 .guide td {
@@ -60,7 +60,7 @@ html {
 
 /* Boxes written in Markdown as ::: tip ... ::: */
 .box {
-    @apply my-6 rounded-lg border-l-4 px-5 py-4;
+    @apply my-6 rounded-lg border-s-4 px-5 py-4;
 }
 
 .box-title {
@@ -97,7 +97,7 @@ html {
 }
 
 .guide-menu li > a {
-    @apply -ml-px block border-l border-transparent py-1 pl-3.5 text-slate-600 hover:border-slate-400 hover:text-slate-900;
+    @apply -ms-px block border-s border-transparent py-1 ps-3.5 text-slate-600 hover:border-slate-400 hover:text-slate-900;
 }
 
 .guide-menu li > a[aria-current="page"] {
@@ -155,7 +155,7 @@ html {
 }
 
 .widget th {
-    @apply border-b border-slate-200 px-2.5 py-1.5 text-left text-xs font-semibold uppercase tracking-wide text-slate-500;
+    @apply border-b border-slate-200 px-2.5 py-1.5 text-start text-xs font-semibold uppercase tracking-wide text-slate-500;
 }
 
 .widget td {
@@ -163,7 +163,7 @@ html {
 }
 
 .widget .num {
-    @apply whitespace-nowrap text-right tabular-nums;
+    @apply whitespace-nowrap text-end tabular-nums;
 }
 
 .widget-panel {
@@ -189,4 +189,20 @@ html {
 
 @media (prefers-reduced-motion: reduce) {
     .flash { animation: none; }
+}
+
+/* Right-to-left languages: Markdown marks number columns with text-align:right, which means "the far
+   edge". In a right-to-left table the far edge is the left. Figures themselves stay left-to-right. */
+[dir="rtl"] .guide th[style*="right"],
+[dir="rtl"] .guide td[style*="right"] {
+    text-align: left !important;
+}
+
+[dir="rtl"] .guide td[style*="right"],
+[dir="rtl"] .widget .num {
+    direction: ltr;
+}
+
+[dir="rtl"] .widget .num {
+    text-align: left;
 }

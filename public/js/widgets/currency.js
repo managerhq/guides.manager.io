@@ -6,10 +6,10 @@
 Kit.widget("currency", function (root) {
   "use strict";
   var h = Kit.h, money = Kit.money;
-  var frame = Kit.frame(root, "An invoice in euros, books in dollars");
+  var frame = Kit.frame(root, Kit.t("An invoice in euros, books in dollars"));
 
   // Starts with two rates (invoice and payment). The reader adds: 1 a month-end report in between, 2 an unpaid invoice.
-  var levels = Kit.levels(["the basics", "a month-end report", "an unpaid invoice"], function (level) {
+  var levels = Kit.levels([Kit.t("the basics"), Kit.t("a month-end report"), Kit.t("an unpaid invoice")], function (level) {
     if (level < 2) { state.paid = true; paidBox.checked = true; }
     render();
   });
@@ -21,11 +21,11 @@ Kit.widget("currency", function (root) {
     return { element: h("label.block", h("span.flex.justify-between.text-xs.font-semibold.text-slate-600", h("span", label), out), input), out: out, input: input };
   }
 
-  var sInvoice = slider("10 January: rate when the invoice is issued", "invoiceRate", 0.9, 1.3, 0.01);
-  var sJan = slider("31 January: rate at the end of the month", "janRate", 0.9, 1.3, 0.01);
-  var sPay = slider("15 February: rate the bank gives when the customer pays", "payRate", 0.9, 1.3, 0.01);
+  var sInvoice = slider(Kit.t("10 January: rate when the invoice is issued"), "invoiceRate", 0.9, 1.3, 0.01);
+  var sJan = slider(Kit.t("31 January: rate at the end of the month"), "janRate", 0.9, 1.3, 0.01);
+  var sPay = slider(Kit.t("15 February: rate the bank gives when the customer pays"), "payRate", 0.9, 1.3, 0.01);
   var paidBox = h("input", { type: "checkbox", checked: state.paid, onchange: function () { state.paid = paidBox.checked; render(); } });
-  var paidLabel = h("label.mt-1.flex.items-center.gap-1.5.text-xs.text-slate-600", paidBox, "The customer pays in February");
+  var paidLabel = h("label.mt-1.flex.items-center.gap-1.5.text-xs.text-slate-600", paidBox, Kit.t("The customer pays in February"));
   var controls = h("div.grid.gap-4", sInvoice.element, sJan.element, h("div", sPay.element, paidLabel));
   var output = h("div.space-y-4");
   frame.body.appendChild(levels.element);
@@ -33,6 +33,9 @@ Kit.widget("currency", function (root) {
   frame.body.appendChild(output);
 
   function signed(value) { return (value > 0 ? "+" : value < 0 ? "−" : "") + money(Math.abs(value)); }
+  function gainOrLoss(value) {
+    return value > 0 ? Kit.t("The extra {0} is a foreign exchange gain.", money(Math.abs(value))) : Kit.t("The missing {0} is a foreign exchange loss.", money(Math.abs(value)));
+  }
   function tone(value) { return value > 0 ? "text-emerald-700" : value < 0 ? "text-rose-600" : "text-slate-500"; }
 
   function render() {
@@ -57,17 +60,17 @@ Kit.widget("currency", function (root) {
     Kit.clear(output);
 
     output.appendChild(h("div.widget-panel",
-      h("div.widget-panel-title", "What is recorded"),
+      h("div.widget-panel-title", Kit.t("What is recorded")),
       h("div.overflow-x-auto", h("table",
-        h("thead", h("tr", h("th", "Date"), h("th", "Document"), h("th", "Account"), h("th.num", "EUR"), h("th.num", "Debit USD"), h("th.num", "Credit USD"))),
+        h("thead", h("tr", h("th", Kit.t("Date")), h("th", Kit.t("Document")), h("th", Kit.t("Account")), h("th.num", "EUR"), h("th.num", Kit.t("Debit USD")), h("th.num", Kit.t("Credit USD")))),
         h("tbody",
-          h("tr", h("td", "10 Jan"), h("td", "Sales invoice"), h("td", "Accounts receivable"), h("td.num", money(eur)), h("td.num", money(booked)), h("td.num", "")),
-          h("tr", h("td"), h("td"), h("td.pl-8", "Sales"), h("td.num", ""), h("td.num", ""), h("td.num", money(booked))),
+          h("tr", h("td", Kit.t("10 Jan")), h("td", Kit.t("Sales invoice")), h("td", Kit.t("Accounts receivable")), h("td.num", money(eur)), h("td.num", money(booked)), h("td.num", "")),
+          h("tr", h("td"), h("td"), h("td.ps-8", Kit.t("Sales")), h("td.num", ""), h("td.num", ""), h("td.num", money(booked))),
           state.paid ? [
-            h("tr", h("td", "15 Feb"), h("td", "Receipt"), h("td", "Cash & cash equivalents (USD bank account)"), h("td.num", ""), h("td.num", money(received)), h("td.num", "")),
-            h("tr", h("td"), h("td"), h("td.pl-8", "Accounts receivable"), h("td.num", "−" + money(eur)), h("td.num", ""), h("td.num", money(received))),
+            h("tr", h("td", Kit.t("15 Feb")), h("td", Kit.t("Receipt")), h("td", Kit.t("Cash & cash equivalents (USD bank account)")), h("td.num", ""), h("td.num", money(received)), h("td.num", "")),
+            h("tr", h("td"), h("td"), h("td.ps-8", Kit.t("Accounts receivable")), h("td.num", "−" + money(eur)), h("td.num", ""), h("td.num", money(received))),
           ] : null))),
-      h("p.px-3.py-2.text-xs.text-slate-500", "That is all you enter. Manager never asks you to post an exchange difference: it works the difference out each time a report is opened.")));
+      h("p.px-3.py-2.text-xs.text-slate-500", Kit.t("That is all you enter. Manager never asks you to post an exchange difference: it works the difference out each time a report is opened."))));
 
     function card(title, rows) {
       return h("div.widget-panel", h("div.widget-panel-title", title), h("table", h("tbody", rows.map(function (r) {
@@ -76,34 +79,35 @@ Kit.widget("currency", function (root) {
     }
 
     if (level < 1) {
-      output.appendChild(card("The result", [
-        ["Sales recorded on 10 January", money(booked), "", false, money(eur) + " EUR × " + state.invoiceRate.toFixed(2)],
-        ["Dollars received on 15 February", money(received), "", false, money(eur) + " EUR × " + state.payRate.toFixed(2)],
-        ["Foreign exchange gain (loss)", signed(totalGain), tone(totalGain), true, "the difference between the two"],
+      output.appendChild(card(Kit.t("The result"), [
+        [Kit.t("Sales recorded on 10 January"), money(booked), "", false, money(eur) + " EUR × " + state.invoiceRate.toFixed(2)],
+        [Kit.t("Dollars received on 15 February"), money(received), "", false, money(eur) + " EUR × " + state.payRate.toFixed(2)],
+        [Kit.t("Foreign exchange gain (loss)"), signed(totalGain), tone(totalGain), true, Kit.t("the difference between the two")],
       ]));
       output.appendChild(h("div.widget-say", totalGain === 0
-        ? "The rate was the same on both days, so you received exactly what you recorded. No gain, no loss."
-        : "You recorded " + money(booked) + " USD of sales, but the euros turned into " + money(received) + " USD. The " + (totalGain > 0 ? "extra " : "missing ") + money(Math.abs(totalGain)) + " is a foreign exchange " + (totalGain > 0 ? "gain" : "loss") + ". Manager works it out by itself. Next, add a month-end report to see what happens while the invoice is still unpaid."));
+        ? Kit.t("The rate was the same on both days, so you received exactly what you recorded. No gain, no loss.")
+        : Kit.t("You recorded {0} USD of sales, but the euros turned into {1} USD.", money(booked), money(received)) + " " + gainOrLoss(totalGain) + " " + Kit.t("Manager works it out by itself. Next, add a month-end report to see what happens while the invoice is still unpaid.")));
       return;
     }
 
     output.appendChild(h("div.grid.gap-4.md:grid-cols-2",
-      card("Reports as at 31 January", [
-        ["Accounts receivable", money(janValue), "", false, money(eur) + " EUR × " + state.janRate.toFixed(2)],
-        ["Sales (January)", money(booked), "", false, "fixed at the invoice-date rate"],
-        ["Foreign exchange gains (losses), January", signed(janGain), tone(janGain), true, "not yet in the bank: unrealized"],
+      card(Kit.t("Reports as at 31 January"), [
+        [Kit.t("Accounts receivable"), money(janValue), "", false, money(eur) + " EUR × " + state.janRate.toFixed(2)],
+        [Kit.t("Sales (January)"), money(booked), "", false, Kit.t("fixed at the invoice-date rate")],
+        [Kit.t("Foreign exchange gains (losses), January"), signed(janGain), tone(janGain), true, Kit.t("not yet in the bank: unrealized")],
       ]),
-      card("Reports as at 28 February", [
-        ["Accounts receivable", money(febValue), "", false, state.paid ? "the invoice is paid" : money(eur) + " EUR × " + state.payRate.toFixed(2) + " (latest rate)"],
-        state.paid ? ["Cash & cash equivalents", money(received), "", false, "what actually arrived"] : ["Cash & cash equivalents", money(0), "", false, "nothing received yet"],
-        ["Foreign exchange gains (losses), February", signed(febGain), tone(febGain), true, "only the movement since 31 January"],
-        ["Foreign exchange gains (losses), year to date", signed(totalGain), tone(totalGain), true, state.paid ? "now realized: " + money(received) + " received for an invoice booked at " + money(booked) : "still unrealized"],
+      card(Kit.t("Reports as at 28 February"), [
+        [Kit.t("Accounts receivable"), money(febValue), "", false, state.paid ? Kit.t("the invoice is paid") : Kit.t("{0} EUR × {1} (latest rate)", money(eur), state.payRate.toFixed(2))],
+        state.paid ? [Kit.t("Cash & cash equivalents"), money(received), "", false, Kit.t("what actually arrived")] : [Kit.t("Cash & cash equivalents"), money(0), "", false, Kit.t("nothing received yet")],
+        [Kit.t("Foreign exchange gains (losses), February"), signed(febGain), tone(febGain), true, Kit.t("only the movement since 31 January")],
+        [Kit.t("Foreign exchange gains (losses), year to date"), signed(totalGain), tone(totalGain), true, state.paid ? Kit.t("now realized: {0} received for an invoice booked at {1}", money(received), money(booked)) : Kit.t("still unrealized")],
       ])));
 
     var text;
-    if (totalGain === 0) text = "The rate ended where it started, so there is no gain or loss overall.";
-    else if (state.paid) text = "You booked " + money(booked) + " USD of sales but the bank gave you " + money(received) + " USD. The " + (totalGain > 0 ? "extra " : "missing ") + money(Math.abs(totalGain)) + " is a foreign exchange " + (totalGain > 0 ? "gain" : "loss") + ". " + (janGain !== 0 ? "Part of it (" + signed(janGain) + ") already showed in January's report, when the invoice was still unpaid." : "");
-    else text = "The customer still owes 1,000 EUR. In your books that debt is now worth " + money(febValue) + " USD instead of " + money(booked) + ", a " + (totalGain > 0 ? "gain" : "loss") + " of " + money(Math.abs(totalGain)) + " that could still change before they pay.";
+    if (totalGain === 0) text = Kit.t("The rate ended where it started, so there is no gain or loss overall.");
+    else if (state.paid) text = Kit.t("You booked {0} USD of sales but the bank gave you {1} USD.", money(booked), money(received)) + " " + gainOrLoss(totalGain) + (janGain !== 0 ? " " + Kit.t("Part of it ({0}) already showed in January's report, when the invoice was still unpaid.", signed(janGain)) : "");
+    else if (totalGain > 0) text = Kit.t("The customer still owes 1,000 EUR. In your books that debt is now worth {0} USD instead of {1}, a gain of {2} that could still change before they pay.", money(febValue), money(booked), money(Math.abs(totalGain)));
+    else text = Kit.t("The customer still owes 1,000 EUR. In your books that debt is now worth {0} USD instead of {1}, a loss of {2} that could still change before they pay.", money(febValue), money(booked), money(Math.abs(totalGain)));
     output.appendChild(h("div.widget-say", text));
   }
   render();

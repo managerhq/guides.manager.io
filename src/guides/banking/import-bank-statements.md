@@ -25,9 +25,9 @@ PDF statements cannot be imported.
 A CSV file is a plain table, and banks lay theirs out differently. Manager needs:
 
 - A first row of column headings.
-- A date column, headed for example `Date` or `Transaction Date`.
-- An amount column, headed for example `Amount`. Or two columns, `Debit` and `Credit`.
-- Optionally `Description`, `Payee` and `Reference`.
+- A date column, headed for example ``Date`` or ``Transaction Date``.
+- An amount column, headed for example ``Amount``. Or two columns, ``Debit`` and ``Credit``.
+- Optionally ``Description``, ``Payee`` and ``Reference``.
 
 If your bank's file has different headings, open it in a spreadsheet, rename the headings, and save it as CSV again.
 

@@ -12,12 +12,12 @@ On the desktop and server editions the files are in a **data folder**. By defaul
 
 | Inside the data folder | Holds |
 |---|---|
-| `Businesses` | One `.manager` file per business |
-| `Blobs`, `Packs` | The contents of attachments |
-| `Trash` | Businesses you removed |
-| `Users` | User accounts (server edition) |
+| ``Businesses`` | One `.manager` file per business |
+| ``Blobs``, ``Packs`` | The contents of attachments |
+| ``Trash`` | Businesses you removed |
+| ``Users`` | User accounts (server edition) |
 
-The `Businesses` screen lists the `.manager` files it finds in the `Businesses` folder each time it opens. Nothing about your books is stored in the program itself.
+The `Businesses` screen lists the `.manager` files it finds in the ``Businesses`` folder each time it opens. Nothing about your books is stored in the program itself.
 
 Installations from earlier versions may keep their data in the application data folder of your system instead. Manager goes on using that folder if it finds your businesses there.
 

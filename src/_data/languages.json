@@ -1,0 +1,5 @@
+[
+  { "code": "en", "name": "English", "native": "English", "dir": "ltr" },
+  { "code": "de", "name": "German", "native": "Deutsch", "dir": "ltr" },
+  { "code": "ar", "name": "Arabic", "native": "العربية", "dir": "rtl" }
+]

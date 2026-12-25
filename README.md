@@ -50,6 +50,8 @@ Opening paragraph, then `##` sections.
 - Plain, second-person prose. One idea per sentence.
 - Anything the reader sees on screen (buttons, tabs, fields, account names) goes in backticks,
   spelled and capitalised exactly as in the software: `` `New Sales Invoice` ``. They render as chips.
+- A literal name that is not on-screen wording but could be mistaken for it (the `Users` folder on disk)
+  goes in double backticks, ``` ``Users`` ```, so that translated pages leave it alone.
 - Postings are shown as tables with `Account`, `Debit`, `Credit` columns.
 - Every interactive example has a static table or worked example beside it that says the same thing,
   so the page works without JavaScript and in the Markdown versions.
@@ -92,6 +94,46 @@ say what the simple version shows and what can be added.
 | `depreciation` | `depreciation.js` | Fixed assets |
 | `tax` | `tax.js` | Tax on transactions |
 | `currency` | `currency.js` | How multi-currency works |
+
+## Languages
+
+English is the source. Other languages are listed in `src/_data/languages.json` and live at `/<code>/…`
+with the same addresses otherwise (`/de/sales/sales-invoices/`). A guide with no translation yet is shown in
+English inside the translated site, so a language can go live before it is complete.
+
+| Path | Contents |
+|---|---|
+| `src/translations/<code>/<section>/<slug>.md` | A translated guide. Front matter: `title`, `description`, `navTitle`, `sourceHash` only |
+| `i18n/ui/<code>.json` | Text of the site itself: header, footer, home page, section names, box titles |
+| `i18n/widgets/<code>.json` | Text of the interactive examples: `{ "English": "translation" }`. The build turns it into `/js/widgets/i18n/<code>.js` |
+| `i18n/manager/<code>.json`, `i18n/labels.json` | Manager's own translations and the key of each English label. Copied from the Manager source, never edited here |
+| `i18n/widget-strings.json` | Every English string the interactive examples use, extracted by `scripts/widget-strings.mjs` |
+| `i18n/TRANSLATING.md` | The brief for translators |
+
+**Terminology comes from Manager.** A translated guide keeps on-screen names in English inside backticks,
+exactly as the English guide has them. When the page is built, each is replaced by the wording Manager uses in
+that language, and the English stays as a tooltip. So a guide can never disagree with the screen, and when
+Manager's translation changes, refreshing `i18n/manager` updates every guide.
+
+Headings in a translated guide get the same ids as in the English guide (by position), so `#anchor` links
+work in every language. Links between guides are written as in English (`/section/slug/`) and are pointed at
+the translation when one exists.
+
+```
+node scripts/i18n.mjs sync <path to Manager source>   # refresh Manager's terms after a Manager release
+node scripts/i18n.mjs status de                       # which guides are missing or out of date
+node scripts/i18n.mjs glossary de sales/customers.md  # the terms a translator of that guide must use
+node scripts/i18n.mjs term de "Credit note"           # look up one term
+node scripts/i18n.mjs check de                        # translation has the same labels, links, tables… as its source
+node scripts/i18n.mjs stamp de                        # record which version of the source a new translation was made from
+node scripts/widget-strings.mjs                       # refresh the list of strings in the interactive examples
+```
+
+When an English guide changes, `status` reports its translations as out of date (the `sourceHash` in the
+translation no longer matches). Re-translate, remove the old `sourceHash` line and run `stamp`.
+
+To add a language: add it to `src/_data/languages.json` (code as in `i18n/manager`, `dir` `ltr` or `rtl`),
+create `i18n/ui/<code>.json` and `i18n/widgets/<code>.json`, and translate the guides.
 
 ## Output for AI agents
 

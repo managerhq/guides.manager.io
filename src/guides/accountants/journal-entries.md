@@ -90,11 +90,11 @@ Electricity used in December, 400, will be billed in January.
 | Electricity | 400.00 | |
 | Accrued expenses | | 400.00 |
 
-Dated 31 December. When the bill arrives in January, enter the purchase invoice against `Accrued expenses` instead of `Electricity`.
+Dated 31 December. When the bill arrives in January, enter the purchase invoice against "Accrued expenses" instead of `Electricity`.
 
 ### Record a prepayment
 
-On 1 October you paid 1,200 for a year's insurance and recorded the payment against `Prepaid expenses`. At 31 December, three months are used up.
+On 1 October you paid 1,200 for a year's insurance and recorded the payment against "Prepaid expenses". At 31 December, three months are used up.
 
 | Account | Debit | Credit |
 |---|--:|--:|
@@ -175,7 +175,7 @@ See [Capital accounts](/assets/capital-accounts/).
 | Retained earnings | 10,000.00 | |
 | Dividends payable | | 10,000.00 |
 
-Paying it later is a payment against `Dividends payable`.
+Paying it later is a payment against "Dividends payable".
 
 ## Recurring journal entries
 

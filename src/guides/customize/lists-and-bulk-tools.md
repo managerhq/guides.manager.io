@@ -179,8 +179,7 @@ Totals on the form update as you type. If the calculation is not complete or not
 
 ## Attachments
 
-On the view screen of a document, and of records such as customers, suppliers and inventory items, you can attach files
-: a scanned bill, a signed contract, a photo of a receipt.
+On the view screen of a document, and of records such as customers, suppliers and inventory items, you can attach files: a scanned bill, a signed contract, a photo of a receipt.
 
 - To add one, click `New Attachment` at the bottom of the view screen and choose the file, or drag the file onto that area.
 - Click an attachment's name to open it. Removing it from the record does not touch the original file on your computer.

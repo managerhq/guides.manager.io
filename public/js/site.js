@@ -33,10 +33,13 @@
   var selected = -1;
   var base = (document.querySelector('link[rel="stylesheet"][href$="style.css"]') || {}).href || "/style.css";
   base = base.replace(/style\.css.*$/, ""); // works when the site is served from a sub-folder too
+  // Each language has its own index: /search.json, /de/search.json, …
+  var home = (document.documentElement.getAttribute("data-home") || "/").replace(/^\//, "");
+  var noResults = document.documentElement.getAttribute("data-no-results") || "No guide mentions “{query}”.";
 
   function load() {
     if (!loading) {
-      loading = fetch(base + "search.json").then(function (response) { return response.json(); }).then(function (data) {
+      loading = fetch(base + home + "search.json").then(function (response) { return response.json(); }).then(function (data) {
         index = data.map(function (entry) {
           return {
             entry: entry,
@@ -99,7 +102,7 @@
     selected = -1;
     if (!query.trim()) { box.hidden = true; return; }
     if (!results.length) {
-      box.innerHTML = '<p class="px-3 py-4 text-sm text-slate-500">No guide mentions “' + escapeHtml(query) + '”. Try a shorter word, or ask on the forum.</p>';
+      box.innerHTML = '<p class="px-3 py-4 text-sm text-slate-500">' + escapeHtml(noResults).replace("{query}", escapeHtml(query)) + "</p>";
       box.hidden = false;
       return;
     }

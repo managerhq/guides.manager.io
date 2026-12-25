@@ -1,12 +1,16 @@
 ---
-permalink: /search.json
+pagination:
+  data: localPages.homes
+  size: 1
+  alias: entry
+permalink: "{{ entry.url }}search.json"
 eleventyExcludeFromCollections: true
 ---
-{#- Search index read by public/js/site.js: one entry per guide. -#}
+{#- Search index read by public/js/site.js: one file per language, one entry per guide.
+    Guides not translated yet are listed in English, so a search still finds them. -#}
+{%- set T = ui[entry.lang] -%}
 [
-{%- for guide in collections.guides %}
-{%- set sectionTitle = "" %}
-{%- for item in sections %}{% if item.slug == guide.data.section %}{% set sectionTitle = item.title %}{% endif %}{% endfor %}
-{"url":{{ guide.url | json | safe }},"title":{{ guide.data.title | json | safe }},"section":{{ sectionTitle | json | safe }},"description":{{ (guide.data.description or "") | json | safe }},"headings":{{ guide.content | toc | json | safe }},"text":{{ guide.content | plain | json | safe }}}{% if not loop.last %},{% endif %}
+{%- for guide in collections.guides | inLang(entry.lang) %}
+{"url":{{ guide.url | json | safe }},"title":{{ guide.data.title | json | safe }},"section":{{ T.sections[guide.data.section].title | json | safe }},"description":{{ (guide.data.description or "") | json | safe }},"headings":{{ guide.content | toc | json | safe }},"text":{{ guide.content | plain | json | safe }}}{% if not loop.last %},{% endif %}
 {%- endfor %}
 ]

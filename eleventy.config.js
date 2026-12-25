@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import { HtmlBasePlugin } from "@11ty/eleventy";
@@ -12,16 +13,46 @@ const plain = (html) => html.replace(/<(script|style)\b[\s\S]*?<\/\1>/g, " ").re
   .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&nbsp;/g, " ")
   .replace(/\s+/g, " ").trim();
 
-// Boxes written in Markdown as  ::: tip Optional title  ...  :::
-const boxes = {
-  note: "Note",
-  tip: "Tip",
-  warning: "Careful",
-  example: "Example",
-  accountant: "For accountants",
-  owner: "In plain words",
-  manager: "In Manager",
-};
+const json = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
+const languages = json("src/_data/languages.json");
+const home = (lang) => (!lang || lang === "en" ? "/" : `/${lang}/`);
+
+// Site text per language, English filling the gaps (same rule as src/_data/ui.js).
+const uiEnglish = json("i18n/ui/en.json");
+const ui = (lang) => (lang && lang !== "en" && fs.existsSync(`i18n/ui/${lang}.json`) ? json(`i18n/ui/${lang}.json`) : uiEnglish);
+
+// Boxes written in Markdown as  ::: tip Optional title  ...  :::  The default titles are in i18n/ui/<lang>.json.
+const boxes = uiEnglish.boxes;
+const boxTitle = (name, lang) => ui(lang).boxes?.[name] || boxes[name];
+
+// Names of things on screen. The guides write them in English inside backticks; on a translated page
+// each is replaced by the wording Manager itself uses in that language (i18n/manager/<lang>.json,
+// refreshed with "node scripts/i18n.mjs sync"). A label Manager has no translation for stays in English.
+const labelKeys = json("i18n/labels.json");
+const managerStrings = new Map();
+// Text of the interactive examples (i18n/widgets/<lang>.json, English to translation). A guide that quotes a
+// button of an example in backticks shows it the way the example does.
+const widgetText = new Map();
+function widgetStrings(lang) {
+  const file = `i18n/widgets/${lang}.json`;
+  if (!widgetText.has(lang)) widgetText.set(lang, fs.existsSync(file) ? json(file) : {});
+  return widgetText.get(lang);
+}
+function label(english, lang) {
+  if (!lang || lang === "en") return null;
+  if (!(english in labelKeys)) return widgetStrings(lang)[english] || null;
+  if (!managerStrings.has(lang)) {
+    const file = `i18n/manager/${lang}.json`;
+    managerStrings.set(lang, fs.existsSync(file) ? json(file).strings : {});
+  }
+  const translated = managerStrings.get(lang)[labelKeys[english]];
+  return translated && translated !== english ? translated : null;
+}
+const localizeLabels = (source, lang) => (!lang || lang === "en" ? source : source.split(/(^```[\s\S]*?^```)/m)
+  .map((part, i) => (i % 2 ? part : part.replace(/(?<!`)`([^`\n]+)`(?!`)/g, (all, text) => "`" + (label(text, lang) ?? text) + "`"))).join(""));
+
+// Which guides exist in which language, to point links at the translation when there is one.
+const translated = (lang, key) => fs.existsSync(`src/translations/${lang}${key.replace(/\/$/, "")}.md`);
 
 export default function (eleventyConfig) {
   // Rewrites root-relative URLs when the site is built with --pathprefix
@@ -32,15 +63,16 @@ export default function (eleventyConfig) {
   eleventyConfig.addWatchTarget("./src/css/");
   eleventyConfig.addWatchTarget("./public/js/");
   eleventyConfig.addWatchTarget("./tailwind.config.js");
+  eleventyConfig.addWatchTarget("./i18n/");
 
   const markdown = markdownIt({ html: true, linkify: false, typographer: true })
     .use(anchor, { slugify, level: [2, 3], tabIndex: false });
-  for (const [name, label] of Object.entries(boxes)) {
+  for (const name of Object.keys(boxes)) {
     markdown.use(container, name, {
-      render(tokens, index) {
+      render(tokens, index, options, env) {
         const token = tokens[index];
         if (token.nesting !== 1) return "</div></div>\n";
-        const title = token.info.trim().slice(name.length).trim() || label;
+        const title = token.info.trim().slice(name.length).trim() || boxTitle(name, env?.lang);
         return `<div class="box box-${name}"><div class="box-title">${markdown.utils.escapeHtml(title)}</div><div class="box-body">\n`;
       },
     });
@@ -48,7 +80,50 @@ export default function (eleventyConfig) {
   // Wide tables scroll inside their own box instead of stretching the page.
   markdown.renderer.rules.table_open = () => '<div class="table-wrap"><table>\n';
   markdown.renderer.rules.table_close = () => "</table></div>\n";
+
+  // On a translated page: labels in Manager's wording (the English stays as a tooltip), links to the
+  // translated guide where one exists, and the same heading ids as the English page so that
+  // "#anchors" work in every language and in every script.
+  const renderCode = markdown.renderer.rules.code_inline;
+  markdown.renderer.rules.code_inline = (tokens, index, options, env, self) => {
+    const token = tokens[index];
+    const local = token.markup === "`" ? label(token.content, env?.lang) : null; // ``double backticks`` are literal
+    if (local) { token.attrSet("title", token.content); token.content = local; }
+    return renderCode(tokens, index, options, env, self);
+  };
+  const englishIds = new Map();
+  const headingIds = (key) => {
+    if (!englishIds.has(key)) {
+      const file = `src/guides${key.replace(/\/$/, "")}.md`;
+      const body = fs.existsSync(file) ? fs.readFileSync(file, "utf8").replace(/^---[\s\S]*?\n---\r?\n/, "") : "";
+      englishIds.set(key, markdown.parse(body, { lang: "en" }).filter((t) => t.type === "heading_open" && t.attrGet("id")).map((t) => t.attrGet("id")));
+    }
+    return englishIds.get(key);
+  };
+  markdown.core.ruler.push("localize", (state) => {
+    const lang = state.env?.lang;
+    if (!lang || lang === "en") return;
+    const ids = state.env.key ? headingIds(state.env.key) : [];
+    const rtl = languages.find((language) => language.code === lang)?.dir === "rtl";
+    let heading = 0;
+    for (const token of state.tokens) {
+      if (token.type === "heading_open" && (token.tag === "h2" || token.tag === "h3")) {
+        const id = ids[heading++];
+        if (id) token.attrSet("id", id);
+        else if (!token.attrGet("id")) token.attrSet("id", `section-${heading}`);
+      }
+      for (const child of token.children ?? []) {
+        // "Settings → Tax Codes" reads from the right in a right-to-left language, so the arrow turns round.
+        if (rtl && child.type === "text") child.content = child.content.replace(/→/g, "←");
+        if (child.type !== "link_open") continue;
+        const href = child.attrGet("href") ?? "";
+        const match = href.match(/^(\/[a-z0-9-]+\/[a-z0-9-]+\/)(#.*)?$/);
+        if (match && translated(lang, match[1])) child.attrSet("href", `/${lang}${href}`);
+      }
+    }
+  });
   eleventyConfig.setLibrary("md", markdown);
+  eleventyConfig.addGlobalData("lang", "en");
 
   // Guides in reading order: by section (src/_data/sections.json), then by "order", then by title.
   eleventyConfig.addCollection("guides", (collection) => {
@@ -61,6 +136,23 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addFilter("inSection", (guides, slug) => guides.filter((guide) => guide.data.section === slug));
+  // The guides as a reader of one language sees them: the translation where there is one, otherwise the English guide.
+  eleventyConfig.addFilter("inLang", (guides, lang) => {
+    const english = guides.filter((guide) => guide.data.lang === "en");
+    if (!lang || lang === "en") return english;
+    const local = new Map(guides.filter((guide) => guide.data.lang === lang).map((guide) => [guide.data.key, guide]));
+    return english.map((guide) => local.get(guide.data.key) ?? guide);
+  });
+  eleventyConfig.addFilter("home", home);
+  // The same page in every language: [{ code, native, dir, url, exists }]. A guide that has no
+  // translation yet points at that language's home page and is marked exists: false.
+  eleventyConfig.addFilter("alternates", (guides, key, isGuide) => languages.map((language) => {
+    if (!isGuide) return { ...language, url: home(language.code) + String(key ?? "/").replace(/^\//, ""), exists: true };
+    const guide = guides.find((item) => item.data.key === key && item.data.lang === language.code);
+    return { ...language, url: guide ? guide.url : home(language.code), exists: Boolean(guide) };
+  }));
+  eleventyConfig.addFilter("fill", (text, values) => String(text ?? "").replace(/\{(\w+)\}/g, (all, name) => values?.[name] ?? all));
+  eleventyConfig.addFilter("language", (code) => languages.find((language) => language.code === code) ?? languages[0]);
   eleventyConfig.addFilter("neighbour", (guides, url, step) => {
     const index = guides.findIndex((guide) => guide.url === url);
     return index < 0 ? null : guides[index + step] ?? null;
@@ -71,14 +163,20 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("plain", (html) => plain(String(html ?? "")));
   eleventyConfig.addFilter("json", (value) => JSON.stringify(value).replace(/</g, "\\u003c"));
   // Markdown source of a guide without the bits that only make sense in a browser.
-  eleventyConfig.addFilter("portable", (source) => String(source ?? "")
+  eleventyConfig.addFilter("portable", (source, lang) => localizeLabels(String(source ?? ""), lang)
     .replace(/<div data-widget="[^"]*"[^>]*><\/div>\n?/g, "")
-    .replace(/^:::[ \t]*(\w+)[ \t]*(.*)$/gm, (line, name, title) => (boxes[name] ? `> **${title || boxes[name]}**` : line))
+    .replace(/^:::[ \t]*(\w+)[ \t]*(.*)$/gm, (line, name, title) => (boxes[name] ? `> **${title || boxTitle(name, lang)}**` : line))
     .replace(/^:::\s*$/gm, "")
     .trim());
 
   // Tailwind scans the generated HTML, so it runs after every Eleventy build.
   eleventyConfig.on("eleventy.after", async () => {
+    // Text of the interactive examples: one small script per language, empty when nothing is translated yet.
+    fs.mkdirSync("_site/js/widgets/i18n", { recursive: true });
+    for (const { code } of languages) {
+      if (code === "en") continue;
+      fs.writeFileSync("_site/js/widgets/i18n/" + code + ".js", "window.KitStrings = " + JSON.stringify(widgetStrings(code)) + ";\n");
+    }
     await run(process.execPath, [
       "node_modules/tailwindcss/lib/cli.js",
       "-i", "src/css/input.css",

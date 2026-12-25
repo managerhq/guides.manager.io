@@ -59,9 +59,9 @@ window.Kit = (function () {
   function frame(root, title) {
     clear(root);
     root.classList.add("widget", "not-prose");
-    var actions = h("div.ml-auto.flex.flex-wrap.gap-2");
+    var actions = h("div.ms-auto.flex.flex-wrap.gap-2");
     var body = h("div.widget-body");
-    root.appendChild(h("div.widget-head", h("span.widget-badge", "Try it"), h("span.widget-title", title), actions));
+    root.appendChild(h("div.widget-head", h("span.widget-badge", t("Try it")), h("span.widget-title", title), actions));
     root.appendChild(body);
     return { body: body, actions: actions };
   }
@@ -78,7 +78,7 @@ window.Kit = (function () {
         if (root.dataset.ready) return;
         root.dataset.ready = "1";
         try { build(root); } catch (error) {
-          root.textContent = "This interactive example could not start.";
+          root.textContent = t("This interactive example could not start.");
           if (window.console) console.error(error);
         }
       });
@@ -111,20 +111,31 @@ window.Kit = (function () {
     function set(next) { level = next; draw(); onChange(level); }
     function draw() {
       clear(element);
-      element.appendChild(h("span.font-semibold.text-slate-500", level === 0 ? "This is the simple version." : "Added:"));
+      element.appendChild(h("span.font-semibold.text-slate-500", level === 0 ? t("This is the simple version.") : t("Added:")));
       names.forEach(function (name, index) {
         if (index === 0 || index > level) return;
-        element.appendChild(h("button.rounded-full.border.border-indigo-200.bg-indigo-50.px-2.5.py-1.font-semibold.text-indigo-800", { type: "button", title: "Remove this part", onclick: function () { set(index - 1); } }, name + " ×"));
+        element.appendChild(h("button.rounded-full.border.border-indigo-200.bg-indigo-50.px-2.5.py-1.font-semibold.text-indigo-800", { type: "button", title: t("Remove this part"), onclick: function () { set(index - 1); } }, name + " ×"));
       });
       if (level < names.length - 1) {
-        element.appendChild(h("button.rounded-full.border.border-dashed.border-indigo-400.bg-white.px-2.5.py-1.font-semibold.text-indigo-700", { type: "button", onclick: function () { set(level + 1); } }, "+ Add " + names[level + 1]));
+        element.appendChild(h("button.rounded-full.border.border-dashed.border-indigo-400.bg-white.px-2.5.py-1.font-semibold.text-indigo-700", { type: "button", onclick: function () { set(level + 1); } }, t("+ Add {0}", names[level + 1])));
       } else {
-        element.appendChild(h("span.text-slate-500", "That is the full picture."));
+        element.appendChild(h("span.text-slate-500", t("That is the full picture.")));
       }
     }
     draw();
     return { element: element, level: function () { return level; } };
   }
 
-  return { levels: levels, h: h, clear: clear, money: money, qty: qty, round: round, frame: frame, flash: flash, widget: widget, numberField: numberField, select: select };
+  // Text shown by an example goes through Kit.t so it can be translated. The English sentence is the key:
+  //   Kit.t("Undo")    Kit.t("{0} is left over.", money(left))
+  // A translated page loads /js/widgets/i18n/<language>.js first, which sets window.KitStrings to
+  // { "English sentence": "translation", ... }. A sentence with no translation is shown in English.
+  function t(text) {
+    var strings = window.KitStrings || {};
+    var out = Object.prototype.hasOwnProperty.call(strings, text) && strings[text] ? strings[text] : text;
+    var args = arguments;
+    return out.replace(/\{(\d+)\}/g, function (match, n) { var value = args[Number(n) + 1]; return value === undefined ? match : String(value); });
+  }
+
+  return { t: t, levels: levels, h: h, clear: clear, money: money, qty: qty, round: round, frame: frame, flash: flash, widget: widget, numberField: numberField, select: select };
 })();

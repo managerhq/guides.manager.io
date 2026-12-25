@@ -1,11 +1,16 @@
 ---
-permalink: /llms-full.txt
+pagination:
+  data: localPages.homes
+  size: 1
+  alias: entry
+permalink: "{{ entry.url }}llms-full.txt"
 eleventyExcludeFromCollections: true
 ---
+{%- set language = entry.lang | language -%}
 # {{ site.name }}: all guides
 
-Guides that teach how to use Manager.io accounting software. Names of buttons, tabs, fields and accounts in Manager are written in `code style`, exactly as they appear on screen in English.
-{% for guide in collections.guides %}
+Guides that teach how to use Manager.io accounting software. Names of buttons, tabs, fields and accounts in Manager are written in `code style`, exactly as they appear on screen in {{ language.name }}{% if entry.lang != "en" %} (guides not translated yet are included in English){% endif %}.
+{% for guide in collections.guides | inLang(entry.lang) %}
 
 ---
 
@@ -15,5 +20,5 @@ Source: {{ site.url }}{{ guide.url }}
 {% if guide.data.description %}
 {{ guide.data.description }}
 {% endif %}
-{{ guide.rawInput | portable | safe }}
+{{ guide.rawInput | portable(guide.data.lang) | safe }}
 {% endfor %}

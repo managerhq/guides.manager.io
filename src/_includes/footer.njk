@@ -1,9 +1,9 @@
 <footer class="mt-16 border-t border-slate-200 bg-slate-50">
     <div class="mx-auto flex w-full max-w-[90rem] flex-wrap gap-x-5 gap-y-2 px-4 py-8 text-sm text-slate-500 sm:px-6 lg:px-8">
-        <span>{{ site.name }} is operated by {{ site.legalName }}</span>
+        <span>{{ T.operatedBy | fill(site) }}</span>
         <a href="{{ site.main }}" class="hover:text-slate-800">Manager.io</a>
-        <a href="{{ site.forum }}" class="hover:text-slate-800">Forum</a>
-        <a href="/llms.txt" class="hover:text-slate-800">For AI agents</a>
-        <a href="{{ site.main }}/privacy-policy/" class="hover:text-slate-800">Privacy Policy</a>
+        <a href="{{ site.forum }}" class="hover:text-slate-800">{{ T.forum }}</a>
+        <a href="{{ lang | home }}llms.txt" class="hover:text-slate-800">{{ T.forAi }}</a>
+        <a href="{{ site.main }}/privacy-policy/" class="hover:text-slate-800">{{ T.privacy }}</a>
     </div>
 </footer>
