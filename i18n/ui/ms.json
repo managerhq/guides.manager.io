@@ -1,0 +1,112 @@
+{
+  "skip": "Langkau ke kandungan",
+  "search": "Cari dalam panduan",
+  "noResults": "Tiada panduan yang menyebut “{query}”. Cuba perkataan yang lebih pendek, atau tanya di forum.",
+  "forum": "Forum",
+  "download": "Muat turun",
+  "language": "Bahasa",
+  "operatedBy": "{name} dikendalikan oleh {legalName}",
+  "forAi": "Untuk ejen AI",
+  "privacy": "Dasar Privasi",
+  "guides": "Panduan",
+  "allGuides": "Semua panduan",
+  "previous": "Sebelumnya",
+  "next": "Seterusnya",
+  "onThisPage": "Di halaman ini",
+  "feedback": "Ada yang kurang jelas atau salah? Tanya di forum.",
+  "interactive": "Interaktif",
+  "interactiveTitle": "Mempunyai contoh interaktif",
+  "translated": "Halaman ini diterjemah secara automatik daripada bahasa Inggeris.",
+  "suggest": "Cadangkan pembetulan",
+  "labelHint": "Nama butang, tab dan medan ditunjukkan seperti yang tertera dalam Manager dalam bahasa ini. Tuding pada mana-mana satu untuk melihatnya dalam bahasa Inggeris.",
+  "inEnglish": "dalam bahasa Inggeris",
+  "home": {
+    "description": "Pelajari perisian perakaunan Manager.io daripada invois pertama hingga laporan akhir tahun. Panduan dalam bahasa yang mudah, dengan contoh interaktif, untuk pemilik perniagaan dan akauntan.",
+    "title": "Pelajari Manager, satu langkah yang jelas pada satu masa",
+    "intro": "Semua yang anda perlukan untuk menyimpan buku akaun anda dalam Manager.io: daripada memasangnya dan menghantar invois pertama hinggalah inventori, mata wang asing dan akhir tahun. Banyak panduan mempunyai contoh yang boleh anda ubah sambil melihat akaun bertindak balas.",
+    "card1Label": "Baru mengenali Manager",
+    "card1Title": "Mula di sini",
+    "card1Text": "Pasang Manager, cipta perniagaan, dan rekodkan satu jualan dan satu perbelanjaan dalam masa kira-kira setengah jam.",
+    "card2Label": "Saya menjalankan perniagaan",
+    "card2Title": "Asas perakaunan",
+    "card2Text": "Latar belakang perakaunan tidak diperlukan. Fahami maksud angka-angka itu dengan mencubanya sendiri.",
+    "card3Label": "Saya seorang akauntan",
+    "card3Title": "Manager untuk akauntan",
+    "card3Text": "Anda sudah mahir dengan debit dan kredit. Lihat cara lejar, akaun kawalan dan akhir tahun berfungsi dalam Manager."
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemui",
+    "text": "Maaf, kami tidak menemui halaman yang anda cari."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Petua",
+    "warning": "Awas",
+    "example": "Contoh",
+    "accountant": "Untuk akauntan",
+    "owner": "Dalam bahasa mudah",
+    "manager": "Dalam Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Mula di sini",
+      "description": "Pasang Manager, cipta perniagaan dan kenali susun atur skrinnya."
+    },
+    "concepts": {
+      "title": "Asas perakaunan",
+      "description": "Untuk pemilik perniagaan: maksud angka-angka dan cara catatan bergu berfungsi, dengan contoh yang boleh anda cuba sendiri."
+    },
+    "accountants": {
+      "title": "Untuk akauntan",
+      "description": "Bagaimana lejar, akaun kawalan, baki permulaan dan akhir tahun dalam Manager berbeza daripada sistem yang anda kenali."
+    },
+    "banking": {
+      "title": "Bank dan tunai",
+      "description": "Akaun bank, resit, bayaran, import penyata, peraturan bank dan penyesuaian bank."
+    },
+    "sales": {
+      "title": "Jualan",
+      "description": "Pelanggan, sebut harga, pesanan, invois, nota kredit dan menerima bayaran."
+    },
+    "purchases": {
+      "title": "Belian",
+      "description": "Pembekal, pesanan belian, invois belian, nota debit dan tuntutan perbelanjaan."
+    },
+    "inventory": {
+      "title": "Inventori",
+      "description": "Item, kuantiti yang dijejaki oleh Manager, pengekosan, lokasi, kit dan pengeluaran."
+    },
+    "payroll": {
+      "title": "Pekerja dan gaji",
+      "description": "Pekerja, penyata gaji dan butiran penyata gaji."
+    },
+    "assets": {
+      "title": "Aset dan pemilik",
+      "description": "Aset tetap, susut nilai, aset tak ketara, pelaburan, akaun modal dan akaun khas."
+    },
+    "tax": {
+      "title": "Cukai",
+      "description": "Kod cukai, cukai pada invois, laporan cukai dan cukai pegangan."
+    },
+    "currencies": {
+      "title": "Pelbagai mata wang",
+      "description": "Mata wang asing, kadar tukaran serta keuntungan dan kerugian mata wang."
+    },
+    "reports": {
+      "title": "Laporan",
+      "description": "Ringkasan, penyata kewangan dan setiap laporan terbina dalam."
+    },
+    "customize": {
+      "title": "Ubahsuai",
+      "description": "Ruangan khas, tema, pengaki, e-mel, transaksi berulang dan alat pukal."
+    },
+    "admin": {
+      "title": "Data, pengguna dan edisi",
+      "description": "Sandaran, pemindahan data, pengguna, kebenaran, edisi pelayan dan API."
+    },
+    "reference": {
+      "title": "Rujukan",
+      "description": "Glosari, apa yang dipos oleh setiap transaksi, setiap tab dan setiap tetapan."
+    }
+  }
+}

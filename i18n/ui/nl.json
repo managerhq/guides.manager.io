@@ -1,0 +1,112 @@
+{
+  "skip": "Naar de inhoud",
+  "search": "Zoek in de handleidingen",
+  "noResults": "Geen enkele handleiding noemt “{query}”. Probeer een korter woord of stel je vraag op het forum.",
+  "forum": "Forum",
+  "download": "Downloaden",
+  "language": "Taal",
+  "operatedBy": "{name} wordt beheerd door {legalName}",
+  "forAi": "Voor AI-agents",
+  "privacy": "Privacybeleid",
+  "guides": "Handleidingen",
+  "allGuides": "Alle handleidingen",
+  "previous": "Vorige",
+  "next": "Volgende",
+  "onThisPage": "Op deze pagina",
+  "feedback": "Is er iets onduidelijk of onjuist? Vraag het op het forum.",
+  "interactive": "Interactief",
+  "interactiveTitle": "Bevat een interactief voorbeeld",
+  "translated": "Deze pagina is automatisch uit het Engels vertaald.",
+  "suggest": "Een verbetering voorstellen",
+  "labelHint": "Namen van knoppen, tabbladen en velden staan er zoals ze in Manager in deze taal verschijnen. Houd de muis erboven om de Engelse naam te zien.",
+  "inEnglish": "in het Engels",
+  "home": {
+    "description": "Leer werken met de boekhoudsoftware Manager.io, van de eerste factuur tot de rapporten aan het eind van het boekjaar. Handleidingen in gewone taal, met interactieve voorbeelden, voor ondernemers en accountants.",
+    "title": "Leer Manager kennen, stap voor stap",
+    "intro": "Alles wat je nodig hebt om je boekhouding in Manager.io te voeren: van de installatie en je eerste factuur tot voorraad, vreemde valuta en het jaareinde. Veel handleidingen bevatten voorbeelden die je kunt aanpassen, zodat je ziet hoe de rekeningen reageren.",
+    "card1Label": "Nieuw bij Manager",
+    "card1Title": "Begin hier",
+    "card1Text": "Installeer Manager, maak een bedrijf aan en leg in ongeveer een halfuur een verkoop en een uitgave vast.",
+    "card2Label": "Ik heb een bedrijf",
+    "card2Title": "Basiskennis boekhouden",
+    "card2Text": "Je hebt geen boekhoudkennis nodig. Ontdek wat de cijfers betekenen door ermee te spelen.",
+    "card3Label": "Ik ben accountant",
+    "card3Title": "Manager voor accountants",
+    "card3Text": "Debet en credit ken je. Bekijk hoe het grootboek, de controlerekeningen en het jaareinde in Manager werken."
+  },
+  "notFound": {
+    "title": "Pagina niet gevonden",
+    "text": "Sorry, we hebben de pagina die je zoekt niet kunnen vinden."
+  },
+  "boxes": {
+    "note": "Opmerking",
+    "tip": "Tip",
+    "warning": "Let op",
+    "example": "Voorbeeld",
+    "accountant": "Voor accountants",
+    "owner": "In gewone taal",
+    "manager": "In Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Begin hier",
+      "description": "Installeer Manager, maak een bedrijf aan en leer de weg op het scherm kennen."
+    },
+    "concepts": {
+      "title": "Basiskennis boekhouden",
+      "description": "Voor ondernemers: wat de cijfers betekenen en hoe dubbel boekhouden werkt, met voorbeelden om zelf mee te spelen."
+    },
+    "accountants": {
+      "title": "Voor accountants",
+      "description": "Waarin het grootboek, de controlerekeningen, de beginsaldi en het jaareinde van Manager verschillen van de systemen die je kent."
+    },
+    "banking": {
+      "title": "Bank en kas",
+      "description": "Bankrekeningen, ontvangsten, betalingen, import van afschriften, bankregels en afstemming."
+    },
+    "sales": {
+      "title": "Verkopen",
+      "description": "Klanten, offertes, orders, facturen, creditnota's en betaald krijgen."
+    },
+    "purchases": {
+      "title": "Aankopen",
+      "description": "Leveranciers, inkooporders, inkoopfacturen, debetnota's en onkostendeclaraties."
+    },
+    "inventory": {
+      "title": "Voorraad",
+      "description": "Artikelen, de hoeveelheden die Manager bijhoudt, kostprijs, locaties, pakketten en productie."
+    },
+    "payroll": {
+      "title": "Werknemers en salarissen",
+      "description": "Werknemers, loonstroken en loonstrookitems."
+    },
+    "assets": {
+      "title": "Activa en eigenaren",
+      "description": "Vaste activa, afschrijving, immateriële vaste activa, beleggingen, kapitaalrekeningen en bijzondere rekeningen."
+    },
+    "tax": {
+      "title": "Belastingen",
+      "description": "Btw-tarieven, btw op transacties, btw-rapporten en bronbelasting."
+    },
+    "currencies": {
+      "title": "Meerdere valuta",
+      "description": "Vreemde valuta, wisselkoersen en valutawinsten en -verliezen."
+    },
+    "reports": {
+      "title": "Rapporten",
+      "description": "Het Overzicht, de financiële overzichten en elk ingebouwd rapport."
+    },
+    "customize": {
+      "title": "Aanpassen",
+      "description": "Eigen velden, sjablonen, voetteksten, e-mail, terugkerende transacties en bulkfuncties."
+    },
+    "admin": {
+      "title": "Gegevens, gebruikers en edities",
+      "description": "Back-ups, gegevens verplaatsen, gebruikers, rechten, de servereditie en de API."
+    },
+    "reference": {
+      "title": "Naslag",
+      "description": "Woordenlijst, wat elke transactie boekt, elk tabblad en elke instelling."
+    }
+  }
+}

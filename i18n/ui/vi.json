@@ -1,0 +1,112 @@
+{
+  "skip": "Chuyển đến nội dung",
+  "search": "Tìm trong các hướng dẫn",
+  "noResults": "Không có hướng dẫn nào nhắc đến “{query}”. Hãy thử một từ ngắn hơn, hoặc hỏi trên diễn đàn.",
+  "forum": "Diễn đàn",
+  "download": "Tải xuống",
+  "language": "Ngôn ngữ",
+  "operatedBy": "{name} do {legalName} vận hành",
+  "forAi": "Dành cho tác nhân AI",
+  "privacy": "Chính sách quyền riêng tư",
+  "guides": "Hướng dẫn",
+  "allGuides": "Tất cả hướng dẫn",
+  "previous": "Trước",
+  "next": "Tiếp theo",
+  "onThisPage": "Trên trang này",
+  "feedback": "Có chỗ nào chưa rõ hoặc chưa đúng? Hãy hỏi trên diễn đàn.",
+  "interactive": "Tương tác",
+  "interactiveTitle": "Có ví dụ tương tác",
+  "translated": "Trang này được dịch tự động từ tiếng Anh.",
+  "suggest": "Đề xuất chỉnh sửa",
+  "labelHint": "Tên các nút, thẻ và trường được hiển thị đúng như trong Manager bằng ngôn ngữ này. Di chuột lên một tên để xem tên đó bằng tiếng Anh.",
+  "inEnglish": "bằng tiếng Anh",
+  "home": {
+    "description": "Học phần mềm kế toán Manager.io từ hóa đơn đầu tiên đến các báo cáo cuối năm. Các hướng dẫn viết bằng ngôn ngữ dễ hiểu, kèm ví dụ tương tác, dành cho chủ doanh nghiệp và kế toán viên.",
+    "title": "Học Manager, từng bước rõ ràng",
+    "intro": "Mọi thứ bạn cần để ghi sổ kế toán trong Manager.io: từ cài đặt và gửi hóa đơn đầu tiên đến hàng tồn kho, ngoại tệ và cuối năm. Nhiều hướng dẫn có ví dụ mà bạn có thể thay đổi và quan sát các tài khoản phản ứng ra sao.",
+    "card1Label": "Mới dùng Manager",
+    "card1Title": "Bắt đầu từ đây",
+    "card1Text": "Cài đặt, tạo một doanh nghiệp, rồi ghi một khoản bán hàng và một khoản chi phí trong khoảng nửa giờ.",
+    "card2Label": "Tôi điều hành doanh nghiệp",
+    "card2Title": "Kế toán cơ bản",
+    "card2Text": "Không cần nền tảng kế toán. Hãy tìm hiểu ý nghĩa của các con số bằng cách tự tay thay đổi chúng.",
+    "card3Label": "Tôi là kế toán viên",
+    "card3Title": "Manager dành cho kế toán viên",
+    "card3Text": "Bạn đã biết Nợ và Có. Hãy xem sổ cái, tài khoản kiểm soát và công việc cuối năm trong Manager vận hành ra sao."
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "text": "Rất tiếc, chúng tôi không tìm thấy trang bạn đang tìm."
+  },
+  "boxes": {
+    "note": "Lưu ý",
+    "tip": "Mẹo",
+    "warning": "Cẩn thận",
+    "example": "Ví dụ",
+    "accountant": "Dành cho kế toán viên",
+    "owner": "Nói đơn giản",
+    "manager": "Trong Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Bắt đầu từ đây",
+      "description": "Cài đặt Manager, tạo một doanh nghiệp và làm quen với màn hình."
+    },
+    "concepts": {
+      "title": "Kế toán cơ bản",
+      "description": "Dành cho chủ doanh nghiệp: các con số có ý nghĩa gì và ghi sổ kép hoạt động ra sao, với các ví dụ để bạn tự tay thử."
+    },
+    "accountants": {
+      "title": "Dành cho kế toán viên",
+      "description": "Sổ cái, tài khoản kiểm soát, số dư đầu kỳ và công việc cuối năm của Manager khác gì so với các hệ thống bạn đã biết."
+    },
+    "banking": {
+      "title": "Ngân hàng và tiền mặt",
+      "description": "Tài khoản ngân hàng, phiếu thu, phiếu chi, nhập sao kê, quy tắc ngân hàng và đối chiếu."
+    },
+    "sales": {
+      "title": "Bán hàng",
+      "description": "Khách hàng, báo giá, đơn đặt hàng, hóa đơn, giấy báo có và thu tiền."
+    },
+    "purchases": {
+      "title": "Mua hàng",
+      "description": "Nhà cung cấp, đơn đặt hàng mua, hóa đơn mua hàng, phiếu ghi nợ và chi phí xin thanh toán."
+    },
+    "inventory": {
+      "title": "Hàng tồn kho",
+      "description": "Mặt hàng, các số lượng Manager theo dõi, tính giá, vị trí kho, bộ tồn kho và lệnh sản xuất."
+    },
+    "payroll": {
+      "title": "Nhân viên và tiền lương",
+      "description": "Nhân viên, phiếu trả lương và các khoản mục lương."
+    },
+    "assets": {
+      "title": "Tài sản và chủ sở hữu",
+      "description": "Tài sản cố định, khấu hao, tài sản vô hình, đầu tư, tài khoản vốn và tài khoản đặc biệt."
+    },
+    "tax": {
+      "title": "Thuế",
+      "description": "Mã thuế, thuế trên hóa đơn, báo cáo thuế và thuế khấu trừ tại nguồn."
+    },
+    "currencies": {
+      "title": "Đa tiền tệ",
+      "description": "Ngoại tệ, tỷ giá hối đoái và lãi lỗ chênh lệch tỷ giá."
+    },
+    "reports": {
+      "title": "Báo cáo",
+      "description": "Thẻ Tổng hợp, báo cáo tài chính và mọi báo cáo có sẵn."
+    },
+    "customize": {
+      "title": "Tùy chỉnh",
+      "description": "Trường tùy chỉnh, chủ đề, chân trang, email, giao dịch định kỳ và công cụ xử lý hàng loạt."
+    },
+    "admin": {
+      "title": "Dữ liệu, người dùng và phiên bản",
+      "description": "Sao lưu, di chuyển dữ liệu, người dùng, phân quyền, phiên bản máy chủ và API."
+    },
+    "reference": {
+      "title": "Tham khảo",
+      "description": "Bảng thuật ngữ, mỗi giao dịch được hạch toán như thế nào, mọi thẻ và mọi cài đặt."
+    }
+  }
+}

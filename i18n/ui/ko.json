@@ -1,0 +1,112 @@
+{
+  "skip": "본문으로 건너뛰기",
+  "search": "가이드 검색",
+  "noResults": "“{query}”이(가) 나오는 가이드가 없습니다. 더 짧은 단어로 검색하거나 포럼에 질문해 보세요.",
+  "forum": "포럼",
+  "download": "다운로드",
+  "language": "언어",
+  "operatedBy": "{name}의 운영사는 {legalName}입니다",
+  "forAi": "AI 에이전트용",
+  "privacy": "개인정보 처리방침",
+  "guides": "가이드",
+  "allGuides": "모든 가이드",
+  "previous": "이전",
+  "next": "다음",
+  "onThisPage": "이 페이지의 내용",
+  "feedback": "이해하기 어렵거나 틀린 내용이 있나요? 포럼에 질문해 주세요.",
+  "interactive": "대화형",
+  "interactiveTitle": "대화형 예제가 있습니다",
+  "translated": "이 페이지는 영어에서 자동으로 번역되었습니다.",
+  "suggest": "수정 제안하기",
+  "labelHint": "버튼, 탭, 필드의 이름은 이 언어의 Manager 화면에 나오는 그대로 표시됩니다. 이름 위에 마우스를 올리면 영어 이름을 볼 수 있습니다.",
+  "inEnglish": "영어로",
+  "home": {
+    "description": "첫 송장부터 연말 결산 보고서까지 Manager.io 회계 소프트웨어를 배워 보세요. 사업주와 회계사를 위해 쉬운 말로 쓴 가이드이며, 대화형 예제가 함께 있습니다.",
+    "title": "Manager를 한 단계씩 알기 쉽게 배우세요",
+    "intro": "설치와 첫 송장 발송부터 재고, 외화, 연말 결산까지, Manager.io로 장부를 관리하는 데 필요한 모든 것이 여기 있습니다. 많은 가이드에 값을 바꾸면 계정이 어떻게 반응하는지 볼 수 있는 예제가 들어 있습니다.",
+    "card1Label": "Manager가 처음이라면",
+    "card1Title": "시작하기",
+    "card1Text": "30분 정도면 설치하고, 비즈니스를 만들고, 매출 한 건과 비용 한 건을 기록할 수 있습니다.",
+    "card2Label": "사업을 운영합니다",
+    "card2Title": "회계 기초",
+    "card2Text": "회계 지식이 없어도 됩니다. 숫자를 직접 바꿔 보면서 그 의미를 익히세요.",
+    "card3Label": "회계사입니다",
+    "card3Title": "회계사를 위한 Manager",
+    "card3Text": "차변과 대변은 이미 알고 계십니다. Manager의 원장, 통제계정, 연말 결산이 어떻게 작동하는지 살펴보세요."
+  },
+  "notFound": {
+    "title": "페이지를 찾을 수 없습니다",
+    "text": "죄송합니다. 찾으시는 페이지를 찾을 수 없습니다."
+  },
+  "boxes": {
+    "note": "참고",
+    "tip": "팁",
+    "warning": "주의",
+    "example": "예시",
+    "accountant": "회계사를 위한 설명",
+    "owner": "쉽게 말하면",
+    "manager": "Manager에서는"
+  },
+  "sections": {
+    "start": {
+      "title": "시작하기",
+      "description": "Manager를 설치하고, 비즈니스를 만들고, 화면 구성을 익힙니다."
+    },
+    "concepts": {
+      "title": "회계 기초",
+      "description": "사업주를 위한 안내: 숫자가 무엇을 뜻하는지, 복식부기가 어떻게 작동하는지를 직접 다뤄 볼 수 있는 예제로 설명합니다."
+    },
+    "accountants": {
+      "title": "회계사를 위한 안내",
+      "description": "Manager의 원장, 통제계정, 시작 잔액, 연말 결산이 익숙한 다른 시스템과 어떻게 다른지 설명합니다."
+    },
+    "banking": {
+      "title": "은행과 현금",
+      "description": "은행 계좌, 영수증, 지불, 은행 명세서 가져오기, 은행 규칙, 은행 대조."
+    },
+    "sales": {
+      "title": "판매",
+      "description": "고객, 견적, 주문, 송장, 대변 메모, 대금 받기."
+    },
+    "purchases": {
+      "title": "구매",
+      "description": "공급자, 구매 주문, 구매 송장, 차변 메모, 비용 청구."
+    },
+    "inventory": {
+      "title": "재고",
+      "description": "품목, Manager가 추적하는 수량, 원가 계산, 위치, 키트, 생산."
+    },
+    "payroll": {
+      "title": "직원과 급여",
+      "description": "직원, 급여명세서, 급여명세서 항목."
+    },
+    "assets": {
+      "title": "자산과 소유주",
+      "description": "고정자산, 감가상각, 무형 자산, 투자, 자본계정, 특별 계정."
+    },
+    "tax": {
+      "title": "세금",
+      "description": "세금코드, 송장의 세금, 세금 보고서, 원천징수세."
+    },
+    "currencies": {
+      "title": "다중 통화",
+      "description": "외화, 환율, 외환차익과 외환차손."
+    },
+    "reports": {
+      "title": "보고서",
+      "description": "요약 화면, 재무제표, 모든 기본 제공 보고서."
+    },
+    "customize": {
+      "title": "사용자 지정",
+      "description": "사용자 정의 필드, 테마, 바닥글, 이메일, 반복 거래, 일괄 도구."
+    },
+    "admin": {
+      "title": "데이터, 사용자, 에디션",
+      "description": "백업, 데이터 옮기기, 사용자, 권한, 서버 에디션, API."
+    },
+    "reference": {
+      "title": "참조",
+      "description": "용어집, 거래별 전기 내용, 모든 탭과 모든 설정."
+    }
+  }
+}

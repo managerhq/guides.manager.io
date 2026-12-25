@@ -1,0 +1,112 @@
+{
+  "skip": "Przejdź do treści",
+  "search": "Szukaj w przewodnikach",
+  "noResults": "Żaden przewodnik nie wspomina o „{query}”. Spróbuj krótszego słowa albo zapytaj na forum.",
+  "forum": "Forum",
+  "download": "Pobierz",
+  "language": "Język",
+  "operatedBy": "Serwis {name} prowadzi {legalName}",
+  "forAi": "Dla agentów AI",
+  "privacy": "Polityka prywatności",
+  "guides": "Przewodniki",
+  "allGuides": "Wszystkie przewodniki",
+  "previous": "Poprzedni",
+  "next": "Następny",
+  "onThisPage": "Na tej stronie",
+  "feedback": "Coś jest niejasne albo błędne? Zapytaj na forum.",
+  "interactive": "Interaktywny",
+  "interactiveTitle": "Zawiera interaktywny przykład",
+  "translated": "Ta strona została przetłumaczona automatycznie z języka angielskiego.",
+  "suggest": "Zaproponuj poprawkę",
+  "labelHint": "Nazwy przycisków, zakładek i pól są podane tak, jak wyświetla je Manager w tym języku. Najedź na nazwę kursorem, żeby zobaczyć ją po angielsku.",
+  "inEnglish": "po angielsku",
+  "home": {
+    "description": "Poznaj program księgowy Manager.io od pierwszej faktury po sprawozdania na koniec roku. Przewodniki napisane prostym językiem, z interaktywnymi przykładami, dla właścicieli firm i księgowych.",
+    "title": "Poznaj Managera krok po kroku",
+    "intro": "Wszystko, czego potrzeba do prowadzenia ksiąg w Manager.io: od instalacji i wysłania pierwszej faktury po zapasy, waluty obce i zamknięcie roku. Wiele przewodników zawiera przykłady, które można zmieniać i obserwować, jak reagują konta.",
+    "card1Label": "Pierwszy raz w Managerze",
+    "card1Title": "Zacznij tutaj",
+    "card1Text": "Zainstaluj program, utwórz firmę i zapisz sprzedaż oraz wydatek w około pół godziny.",
+    "card2Label": "Prowadzę firmę",
+    "card2Title": "Podstawy rachunkowości",
+    "card2Text": "Nie trzeba znać się na księgowości. Dowiedz się, co znaczą liczby, bawiąc się nimi.",
+    "card3Label": "Jestem księgowym",
+    "card3Title": "Manager dla księgowych",
+    "card3Text": "Znasz stronę Winien i Ma. Zobacz, jak w Managerze działają księga główna, konta kontrolne i koniec roku."
+  },
+  "notFound": {
+    "title": "Nie znaleziono strony",
+    "text": "Niestety nie udało się znaleźć strony, której szukasz."
+  },
+  "boxes": {
+    "note": "Uwaga",
+    "tip": "Wskazówka",
+    "warning": "Ostrożnie",
+    "example": "Przykład",
+    "accountant": "Dla księgowych",
+    "owner": "Prostymi słowami",
+    "manager": "W Managerze"
+  },
+  "sections": {
+    "start": {
+      "title": "Zacznij tutaj",
+      "description": "Zainstaluj Managera, utwórz firmę i naucz się poruszać po ekranie."
+    },
+    "concepts": {
+      "title": "Podstawy rachunkowości",
+      "description": "Dla właścicieli firm: co znaczą liczby i jak działa podwójny zapis, z przykładami, którymi można się pobawić."
+    },
+    "accountants": {
+      "title": "Dla księgowych",
+      "description": "Czym księga główna, konta kontrolne, salda początkowe i koniec roku w Managerze różnią się od systemów, które znasz."
+    },
+    "banking": {
+      "title": "Bank i kasa",
+      "description": "Konta bankowe, wpływy, płatności, import wyciągów, reguły bankowe i uzgadnianie sald."
+    },
+    "sales": {
+      "title": "Sprzedaż",
+      "description": "Klienci, oferty, zlecenia sprzedaży, faktury, noty kredytowe i otrzymywanie zapłaty."
+    },
+    "purchases": {
+      "title": "Zakupy",
+      "description": "Dostawcy, zamówienia, faktury zakupowe, noty debetowe i rozliczenia wydatków."
+    },
+    "inventory": {
+      "title": "Zapasy",
+      "description": "Pozycje zapasów, ilości śledzone przez Managera, wycena, lokalizacje, zestawy i produkcja."
+    },
+    "payroll": {
+      "title": "Pracownicy i płace",
+      "description": "Pracownicy, odcinki wypłaty i ich pozycje."
+    },
+    "assets": {
+      "title": "Majątek i właściciele",
+      "description": "Środki trwałe, amortyzacja, wartości niematerialne i prawne, inwestycje, konta kapitałowe i konta specjalne."
+    },
+    "tax": {
+      "title": "Podatki",
+      "description": "Kody podatkowe, podatek na fakturach, raporty podatkowe i podatek u źródła."
+    },
+    "currencies": {
+      "title": "Wiele walut",
+      "description": "Waluty obce, kursy wymiany oraz różnice kursowe."
+    },
+    "reports": {
+      "title": "Raporty",
+      "description": "Podsumowanie, sprawozdania finansowe i wszystkie wbudowane raporty."
+    },
+    "customize": {
+      "title": "Modyfikacje",
+      "description": "Pola niestandardowe, motywy, stopki, e-mail, transakcje cykliczne i narzędzia zbiorcze."
+    },
+    "admin": {
+      "title": "Dane, użytkownicy i wersje",
+      "description": "Kopie zapasowe, przenoszenie danych, użytkownicy, uprawnienia, wersja serwerowa i API."
+    },
+    "reference": {
+      "title": "Informator",
+      "description": "Słownik pojęć, co księguje każda transakcja, każda zakładka i każde ustawienie."
+    }
+  }
+}
