@@ -1,6 +1,7 @@
 ---
 title: "Lijsten en bulkfuncties"
 description: "Kies kolommen, stel standaardwaarden in voor nieuwe records, exporteer naar een spreadsheet en maak, wijzig of verwijder veel records tegelijk."
+sourceHash: "38eaa623057d"
 ---
 Vier kleine knoppen rechtsonder bij elke lijst doen veel werk: `Edit columns`, `Form Defaults`, `Batch Operations` en `Copy to clipboard`.
 

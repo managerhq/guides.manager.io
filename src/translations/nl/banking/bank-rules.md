@@ -1,6 +1,7 @@
 ---
 title: "Bankregels"
 description: "Leer Manager om geïmporteerde banktransacties voor je te categoriseren aan de hand van woorden in hun omschrijving."
+sourceHash: "aab639849be3"
 ---
 Een bankregel zegt: “als een geïmporteerde transactie er zo uitziet, categoriseer haar dan zo”. Als je een paar maanden regels hebt opgebouwd, categoriseert het grootste deel van elke import zichzelf.
 

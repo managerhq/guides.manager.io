@@ -2,6 +2,7 @@
 title: "Cara Manager menyimpan kira untuk anda"
 navTitle: "Cara Manager menyimpan kira"
 description: "Anda merekodkan apa yang berlaku sebagai resit, bayaran atau invois. Manager menukarnya kepada catatan bergu. Beginilah kedua-duanya berkait."
+sourceHash: "1e9c951303ec"
 ---
 Sistem perakaunan lama, dan kebanyakan buku teks, bermula dengan jurnal: anda menulis catatan, kemudian mengeposnya ke lejar. Manager bekerja dengan cara yang sebaliknya. Anda merekodkan **apa yang berlaku**, menggunakan jenis dokumen yang memang sudah ada dalam perniagaan, dan Manager menerbitkan catatannya.
 

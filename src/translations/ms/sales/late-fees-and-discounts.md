@@ -1,6 +1,7 @@
 ---
 title: "Caj lewat bayar dan diskaun bayaran awal"
 description: "Kenakan caj kepada pelanggan yang lewat membayar, dan beri ganjaran kepada yang membayar awal."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Caj lewat bayar
 

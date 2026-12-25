@@ -1,6 +1,7 @@
 ---
 title: "Listy przewozowe"
 description: "Rejestruj wydanie towaru z firmy niezależnie od jego fakturowania."
+sourceHash: "59d324a9d52e"
 ---
 List przewozowy wymienia towary przekazane klientowi. Zawiera ilości, a nie zawiera cen. Towarzyszy towarowi, a klient go podpisuje.
 

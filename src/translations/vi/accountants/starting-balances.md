@@ -1,6 +1,7 @@
 ---
 title: "Số dư đầu kỳ"
 description: "Cách đưa một doanh nghiệp đang hoạt động vào Manager. Chọn ngày bắt đầu và nhập những gì bạn có và nợ vào ngày đó."
+sourceHash: "54928ee58f72"
 ---
 Một doanh nghiệp hoàn toàn mới không có gì để đưa vào: hãy bỏ qua hướng dẫn này. Một doanh nghiệp đã tồn tại thì có số dư ngân hàng, hóa đơn chưa thanh toán, hàng trong kho, thiết bị và các khoản nợ vào ngày bắt đầu dùng Manager. Đó là số dư đầu kỳ của doanh nghiệp.
 

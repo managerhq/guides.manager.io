@@ -1,6 +1,7 @@
 ---
 title: "Báo cáo tài chính"
 description: "Tạo báo cáo thu nhập, bảng cân đối kế toán, báo cáo lưu chuyển dòng tiền và báo cáo biến động vốn chủ sở hữu, có các cột so sánh."
+sourceHash: "3a6493047119"
 ---
 Báo cáo tài chính là những báo cáo bạn gửi cho chủ sở hữu, ngân hàng và cơ quan thuế. Chúng nằm trên thẻ `Reports`, trong nhóm `Financial Statements`.
 

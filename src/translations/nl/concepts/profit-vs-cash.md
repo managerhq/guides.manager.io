@@ -1,6 +1,7 @@
 ---
 title: "Winst is geen geld"
 description: "Waarom een winstgevend bedrijf zonder geld kan komen te zitten, wat transactiebasis en kasbasis betekenen en hoe Manager je beide laat zien."
+sourceHash: "eaab2c916b02"
 ---
 Beginnende ondernemers kijken vaak naar het banksaldo om te beoordelen hoe het bedrijf ervoor staat. Daarvoor is het het verkeerde getal. Een bedrijf kan winst maken en krap bij kas zitten, of verlies lijden met een gezond banksaldo.
 

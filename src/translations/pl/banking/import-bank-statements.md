@@ -1,6 +1,7 @@
 ---
 title: "Import wyciągów bankowych"
 description: "Pobierz plik wyciągu z banku, zaimportuj go i zamień jego pozycje w skategoryzowane wpływy i płatności."
+sourceHash: "620e975c6a2b"
 ---
 Zamiast wpisywać każdy wpływ i każdą płatność, możesz pobrać plik z banku i pozwolić, by Manager utworzył je za Ciebie. Potem wskazujesz Managerowi, czego dotyczyła każda transakcja.
 

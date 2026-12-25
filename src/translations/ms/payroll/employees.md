@@ -1,6 +1,7 @@
 ---
 title: "Pekerja"
 description: "Tambah orang yang anda bayar gaji, dan fahami baki yang disimpan oleh Manager bagi setiap orang."
+sourceHash: "8b2e4ff1237c"
 ---
 Tab `Employees` menyimpan orang yang berada dalam senarai gaji anda. Bagi setiap orang, Manager menyimpan baki berjalan: apa yang perniagaan berhutang kepada mereka, atau apa yang mereka berhutang kepada perniagaan.
 

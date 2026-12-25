@@ -1,6 +1,7 @@
 ---
 title: "Penyesuaian bank"
 description: "Buktikan bahawa rekod anda sepadan dengan penyata bank, dan cari perbezaannya apabila tidak sepadan."
+sourceHash: "27eb22e19144"
 ---
 Penyesuaian bermaksud menyemak bahawa baki dalam Manager sama dengan baki dalam penyata bank anda pada tarikh yang sama. Penyesuaian mengesan transaksi yang tertinggal, pendua, amaun yang salah dan transaksi dalam akaun yang salah. Lakukannya bagi setiap akaun, setiap kali penyata tiba.
 

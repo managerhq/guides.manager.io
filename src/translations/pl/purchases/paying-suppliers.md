@@ -1,6 +1,7 @@
 ---
 title: "Płacenie dostawcom"
 description: "Rejestruj zapłatę faktur dostawców, płatności częściowe, zaliczki i kompensaty."
+sourceHash: "f6985db32757"
 ---
 Gdy płacisz fakturę dostawcy, rejestrujesz płatność na konto `Accounts payable`. Koszt został ujęty przy wprowadzaniu faktury zakupowej, więc płatność nie może trafić drugi raz na konto kosztów.
 

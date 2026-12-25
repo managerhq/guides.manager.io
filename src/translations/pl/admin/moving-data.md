@@ -2,6 +2,7 @@
 title: "Przenoszenie firmy i miejsce przechowywania danych"
 navTitle: "Przenoszenie firmy"
 description: "Gdzie Manager przechowuje dane, jak przenieść firmę na inny komputer lub do innej wersji programu i jak udostępnić ją księgowemu."
+sourceHash: "5a6219c20207"
 ---
 ## Gdzie są Twoje dane
 

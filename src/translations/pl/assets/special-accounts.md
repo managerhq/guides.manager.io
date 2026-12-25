@@ -1,6 +1,7 @@
 ---
 title: "Konta specjalne"
 description: "Elastyczne miejsce na pożyczki, kaucje, kwoty zatrzymane i wszystko inne, dla czego potrzeba wielu osobnych sald."
+sourceHash: "d98f10bb54f2"
 ---
 Czasem potrzeba wielu kont tego samego rodzaju, każdego z własnym saldem, które nie są ani klientami, ani dostawcami, ani pracownikami, ani kontami bankowymi. Zakładanie dla każdego z nich osobnego konta w planie kont zaśmieciłoby bilans. Rozwiązaniem są konta specjalne.
 

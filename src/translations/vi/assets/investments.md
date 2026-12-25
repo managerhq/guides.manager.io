@@ -1,6 +1,7 @@
 ---
 title: "Đầu tư"
 description: "Ghi nhận cổ phiếu và các chứng khoán khác mà doanh nghiệp nắm giữ, và trình bày chúng theo giá trị thị trường."
+sourceHash: "7a347889c95d"
 ---
 Thẻ `Investments` dành cho các chứng khoán doanh nghiệp sở hữu: cổ phiếu, chứng chỉ quỹ, trái phiếu. Manager theo dõi số lượng của từng loại và trình bày chúng trên bảng cân đối kế toán theo giá trị thị trường.
 

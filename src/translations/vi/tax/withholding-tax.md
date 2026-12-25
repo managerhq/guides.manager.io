@@ -1,6 +1,7 @@
 ---
 title: "Thuế khấu trừ tại nguồn"
 description: "Khi khách hàng phải giữ lại một phần số tiền họ nợ bạn để nộp cho nhà nước, hoặc khi bạn phải làm như vậy với nhà cung cấp."
+sourceHash: "342a3184fd9f"
 ---
 Ở một số nước, bên thanh toán hóa đơn phải giữ lại một tỷ lệ phần trăm và nộp cho cơ quan thuế thay cho nhà cung cấp. Nhà cung cấp nhận ít tiền hơn và được cấp một chứng từ khấu trừ thuế để được trừ khoản thuế đó vào số thuế phải nộp của mình.
 

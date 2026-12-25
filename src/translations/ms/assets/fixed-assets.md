@@ -1,6 +1,7 @@
 ---
 title: "Aset tetap dan susut nilai"
 description: "Rekodkan peralatan, kenderaan dan bangunan, agihkan kosnya sepanjang tahun-tahun anda menggunakannya, dan uruskan penjualan atau pelupusannya."
+sourceHash: "60f9b8881bfa"
 ---
 Aset tetap ialah sesuatu yang dibeli oleh perniagaan untuk digunakan selama beberapa tahun: kenderaan, mesin, komputer, perabot, bangunan. Kosnya bukan perbelanjaan bagi tahun anda membelinya. Kos itu diagihkan sepanjang hayat bergunanya. Bahagian yang dicaj setiap tahun dipanggil **susut nilai**.
 

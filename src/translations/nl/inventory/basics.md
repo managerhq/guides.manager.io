@@ -1,6 +1,7 @@
 ---
 title: "Basisprincipes van voorraad"
 description: "Wat een voorraadartikel is, hoe je er een aanmaakt en wat er gebeurt als je het inkoopt en verkoopt."
+sourceHash: "8b1343ea0c40"
 ---
 Een voorraadartikel is iets tastbaars dat je inkoopt of maakt, bewaart en verkoopt. Manager houdt er twee dingen van bij: **hoeveel** je ervan hebt en **wat ze je hebben gekost**.
 

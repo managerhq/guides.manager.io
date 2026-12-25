@@ -1,6 +1,7 @@
 ---
 title: "Bộ tồn kho và lệnh sản xuất"
 description: "Bán nhiều mặt hàng thành một gói, và biến nguyên vật liệu thành thành phẩm."
+sourceHash: "874ed90b192b"
 ---
 Có hai tính năng xử lý các mặt hàng được tạo thành từ những mặt hàng khác. Chúng khác nhau ở một điểm: bản thân **bộ tồn kho** không bao giờ nằm trong kho, còn **lệnh sản xuất** (trên màn hình, Manager gọi là “Đơn đặt hàng”) tạo ra một mặt hàng mới có nằm trong kho.
 

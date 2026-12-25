@@ -2,6 +2,7 @@
 title: "Persediaan sebenar"
 navTitle: "Senarai semak persediaan"
 description: "Senarai semak untuk menyediakan perniagaan sebenar dalam Manager, mengikut urutan yang paling kurang memerlukan kerja semula."
+sourceHash: "f716d3b98d47"
 ---
 Ikuti senarai ini sekali dari awal hingga akhir. Kebanyakan langkah mengambil masa seminit. Setiap langkah dipautkan kepada panduan yang menerangkannya.
 

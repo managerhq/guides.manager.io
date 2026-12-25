@@ -1,6 +1,7 @@
 ---
 title: "Manager dành cho kế toán viên"
 description: "Manager khác gì nếu bạn đã quen với kế toán kép. Sổ cái, tài khoản kiểm soát, cuối năm tài chính và những điều sẽ khiến bạn bất ngờ."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Nếu bạn đã dùng các phần mềm kế toán khác, phần lớn Manager sẽ quen thuộc với bạn. Một vài lựa chọn thiết kế khác biệt đủ nhiều để bạn nên biết trước khi bắt đầu. Trang này liệt kê những điểm đó và dẫn đến phần chi tiết.
 

@@ -1,6 +1,7 @@
 ---
 title: "Bộ phận và dự án"
 description: "Hai cách để xem lợi nhuận của một phần doanh nghiệp. Bộ phận cho những phần cố định như chi nhánh, dự án cho những công việc có khởi đầu và kết thúc."
+sourceHash: "bb71ad9292a0"
 ---
 Một bộ sổ vẫn có thể trả lời “chi nhánh Sydney đang hoạt động thế nào?” hoặc “chúng ta có lãi với công trình cải tạo nhà Smith không?”. Manager có hai công cụ cho việc này: bộ phận (trên màn hình, Manager gọi là “Mục theo dõi”) và dự án.
 

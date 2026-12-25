@@ -1,6 +1,7 @@
 ---
 title: "Przelewy między kontami"
 description: "Przenoś pieniądze między własnymi kontami bankowymi i gotówkowymi tak, aby nie wyglądało to na przychód ani na koszt."
+sourceHash: "5e8de1d3eefe"
 ---
 Przeniesienie pieniędzy z jednego Twojego konta na inne nie sprawia, że firma jest bogatsza albo biedniejsza. Nie może więc pojawić się jako przychód na jednym koncie i koszt na drugim. Manager ma na to osobny dokument: przelew między kontami.
 

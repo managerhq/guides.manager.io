@@ -1,6 +1,7 @@
 ---
 title: "Transakcje w walutach obcych"
 description: "Faktury, wpływy, płatności i przelewy z udziałem waluty obcej, w tym zapłata faktury walutowej z konta bankowego w walucie podstawowej."
+sourceHash: "0b6732fe6993"
 ---
 Transakcję w walucie obcej wprowadza się tak samo jak każdą inną, z jednym lub dwoma dodatkowymi polami. To, które pola się pojawią, zależy od walut kont i kontrahentów, których dotyczy transakcja.
 

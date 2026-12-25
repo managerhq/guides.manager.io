@@ -1,6 +1,7 @@
 ---
 title: "Werknemers"
 description: "Voeg de mensen toe die je betaalt en begrijp het saldo dat Manager voor ieder van hen bijhoudt."
+sourceHash: "8b2e4ff1237c"
 ---
 Op het tabblad `Employees` staan de mensen op je loonlijst. Voor ieder van hen houdt Manager een lopend saldo bij: wat het bedrijf hun schuldig is, of wat zij het bedrijf schuldig zijn.
 

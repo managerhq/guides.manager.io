@@ -1,6 +1,7 @@
 ---
 title: "Konta bankowe i gotówkowe"
 description: "Dodaj konta bankowe, kasy i karty kredytowe oraz poznaj salda, które Manager pokazuje dla każdego z nich."
+sourceHash: "cf1b30d7cb99"
 ---
 Konto bankowe lub gotówkowe w Managerze to każde miejsce, w którym firma trzyma pieniądze: rachunek bieżący, rachunek oszczędnościowy, kasa sklepowa, kasa podręczna, serwis płatniczy taki jak PayPal albo karta kredytowa. Manager traktuje je wszystkie tak samo.
 

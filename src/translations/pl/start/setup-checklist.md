@@ -2,6 +2,7 @@
 title: "Konfiguracja na poważnie"
 navTitle: "Lista kontrolna konfiguracji"
 description: "Lista kontrolna konfiguracji prawdziwej firmy w Managerze, w kolejności, która wymaga najmniej poprawek."
+sourceHash: "f716d3b98d47"
 ---
 Przejdź przez tę listę jeden raz. Większość kroków zajmuje minutę. Każdy prowadzi do przewodnika, który go objaśnia.
 

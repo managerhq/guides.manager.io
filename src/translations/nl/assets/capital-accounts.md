@@ -1,6 +1,7 @@
 ---
 title: "Kapitaalrekeningen"
 description: "Houd bij wat elke eigenaar in het bedrijf heeft gestoken, eruit heeft gehaald en heeft verdiend."
+sourceHash: "7187821dab87"
 ---
 Een kapitaalrekening legt het aandeel van één eigenaar in het bedrijf vast. Gebruik haar voor eenmanszaken, vennoten en leden van vergelijkbare bedrijven die door de eigenaren zelf worden geleid.
 

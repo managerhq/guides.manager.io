@@ -1,6 +1,7 @@
 ---
 title: "Membayar pembekal"
 description: "Rekodkan bayaran invois pembekal, bayaran sebahagian, bayaran pendahuluan dan pengimbangan baki."
+sourceHash: "f6985db32757"
 ---
 Apabila anda membayar invois pembekal, anda merekodkan bayaran ke `Accounts payable`. Perbelanjaan itu sudah diambil kira semasa anda memasukkan invois belian, jadi bayaran tersebut tidak boleh direkodkan ke akaun perbelanjaan sekali lagi.
 

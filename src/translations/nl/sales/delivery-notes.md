@@ -1,6 +1,7 @@
 ---
 title: "Pakbonnen"
 description: "Leg goederen die je bedrijf verlaten apart van het factureren vast."
+sourceHash: "59d324a9d52e"
 ---
 Op een pakbon staan de goederen die aan een klant zijn overhandigd. Er staan aantallen op en geen prijzen. De pakbon gaat met de goederen mee en de klant tekent ervoor.
 

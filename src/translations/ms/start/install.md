@@ -2,6 +2,7 @@
 title: "Pasang Manager dan cipta perniagaan"
 navTitle: "Pasang dan cipta perniagaan"
 description: "Muat turun edisi desktop, pasangkannya, cipta perniagaan pertama anda dan masukkan butirannya."
+sourceHash: "33e4dbfb909d"
 ---
 Panduan ini menggunakan edisi desktop yang percuma. Jika anda menggunakan edisi awan atau edisi pelayan, langkau ke [Cipta perniagaan](#create-a-business): semuanya sama dari situ dan seterusnya.
 

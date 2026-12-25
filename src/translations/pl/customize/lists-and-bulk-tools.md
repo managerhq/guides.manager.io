@@ -1,6 +1,7 @@
 ---
 title: "Listy i narzędzia zbiorcze"
 description: "Wybieraj kolumny, ustawiaj wartości domyślne nowych rekordów, eksportuj do arkusza kalkulacyjnego oraz twórz, zmieniaj i usuwaj wiele rekordów naraz."
+sourceHash: "38eaa623057d"
 ---
 Cztery małe przyciski w prawym dolnym rogu każdej listy wykonują mnóstwo pracy: `Edit columns`, `Form Defaults`, `Batch Operations` i `Copy to clipboard`.
 

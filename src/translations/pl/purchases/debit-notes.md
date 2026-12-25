@@ -1,6 +1,7 @@
 ---
 title: "Noty debetowe"
 description: "Rejestruj zmniejszenie kwoty należnej dostawcy z tytułu zwrotów, zawyżonych faktur i rabatów."
+sourceHash: "c7f8e7cf32bd"
 ---
 Nota debetowa to po stronie zakupów odpowiednik noty kredytowej. Zmniejsza kwotę, którą masz do zapłaty dostawcy, oraz zarejestrowany wcześniej koszt lub zapas.
 

@@ -1,6 +1,7 @@
 ---
 title: "Rozszerzenia"
 description: "Dodatki, które konfigurują podatki Twojego kraju, budują plan kont, dostarczają motywy dokumentów i nie tylko."
+sourceHash: "388f8d754fd8"
 ---
 Rozszerzenia dodają do Managera to, co nie jest wbudowane dla wszystkich: konfiguracje podatków i deklaracje dla poszczególnych krajów, gotowe plany kont, wzory dokumentów oraz narzędzia do konkretnych zadań.
 

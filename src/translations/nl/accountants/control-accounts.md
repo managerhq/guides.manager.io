@@ -1,6 +1,7 @@
 ---
 title: "Controlerekeningen"
 description: "De balansregels die je klanten, leveranciers, bankrekeningen en andere subadministraties bij elkaar optellen, en hoe je ze opsplitst."
+sourceHash: "9ddcd3f29660"
 ---
 Een controlerekening is één regel op de balans die voor veel afzonderlijke saldi staat.
 

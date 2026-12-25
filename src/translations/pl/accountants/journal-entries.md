@@ -1,6 +1,7 @@
 ---
 title: "Wpisy do księgi"
 description: "Kiedy używać wpisu do księgi, a kiedy nie, jak wypełnić formularz oraz typowe korekty z przykładami."
+sourceHash: "f523927e0799"
 ---
 Wpis do księgi to jedyne miejsce w Managerze, w którym samodzielnie wpisuje się kwoty po stronie Winien i po stronie Ma. Służy do korekt, których nie obejmuje żaden inny dokument.
 

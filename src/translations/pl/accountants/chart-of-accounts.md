@@ -1,6 +1,7 @@
 ---
 title: "Plan kont"
 description: "Jak zbudować własną listę kont. Grupy, sumy częściowe, konta dodawane przez Managera samodzielnie oraz wpływ układu planu na raporty."
+sourceHash: "ec0c81c82ef0"
 ---
 Plan kont to lista kont, na które trafiają transakcje. W Managerze jest to zarazem układ zakładki `Summary`, bilansu oraz rachunku zysków i strat: kolejność ustawiona tutaj jest kolejnością, w jakiej są one wyświetlane.
 

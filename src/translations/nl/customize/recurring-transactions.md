@@ -1,6 +1,7 @@
 ---
 title: "Terugkerende transacties"
 description: "Stel facturen, inkoopfacturen, loonstroken en memoriaalboekingen in die zich herhalen, en maak ze elke periode met een paar klikken aan."
+sourceHash: "1a0ba54e5fab"
 ---
 Sommige transacties zijn elke maand hetzelfde: huur, een factuur voor een vast maandbedrag, een salaris, een aflossing van een lening. Een terugkerende transactie is een sjabloon met een schema. Wanneer er een aan de beurt is, herinnert Manager je eraan en maakt het document voor je aan.
 

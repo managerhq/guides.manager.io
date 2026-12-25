@@ -1,6 +1,7 @@
 ---
 title: "Beleggingen"
 description: "Leg aandelen en andere effecten vast die het bedrijf bezit, en toon ze tegen marktwaarde."
+sourceHash: "7a347889c95d"
 ---
 Het tabblad `Investments` is voor effecten die het bedrijf bezit: aandelen, participaties in fondsen, obligaties. Manager houdt van elk het aantal bij en toont ze op de balans tegen hun marktwaarde.
 

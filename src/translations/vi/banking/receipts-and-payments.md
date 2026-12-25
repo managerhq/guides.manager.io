@@ -1,6 +1,7 @@
 ---
 title: "Phiếu thu và phiếu chi"
 description: "Ghi nhận tiền vào và tiền ra. Giải thích từng trường trên biểu mẫu, kèm cách xử lý các trường hợp thường gặp."
+sourceHash: "1afc8d0c0824"
 ---
 **Phiếu thu** ghi nhận tiền vào một tài khoản ngân hàng hoặc tiền mặt. **Phiếu chi** ghi nhận tiền ra khỏi tài khoản đó. Hai loại chứng từ này bao quát phần lớn những gì một doanh nghiệp nhỏ cần ghi sổ.
 

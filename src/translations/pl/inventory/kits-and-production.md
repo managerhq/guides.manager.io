@@ -1,6 +1,7 @@
 ---
 title: "Zestawy i zlecenia produkcyjne"
 description: "Sprzedawaj kilka pozycji jako jeden pakiet i zamieniaj materiały w wyroby gotowe."
+sourceHash: "874ed90b192b"
 ---
 Pozycje złożone z innych pozycji obsługują dwie funkcje. Różni je jedno: **zestaw** sam nigdy nie jest na stanie, a **zlecenie produkcyjne** tworzy nową pozycję, która na stanie jest.
 

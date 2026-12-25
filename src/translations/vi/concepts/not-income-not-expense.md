@@ -2,6 +2,7 @@
 title: "Những khoản không phải thu nhập hay chi phí"
 navTitle: "Không phải thu nhập, không phải chi phí"
 description: "Khoản vay, tiền của chủ sở hữu, thiết bị, hàng tồn kho, thuế bạn thu hộ và các lần chuyển tiền giữa các tài khoản. Mỗi khoản thuộc về đâu, và cách ghi nhận nó trong Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 Hầu hết sai sót trong sổ sách của một doanh nghiệp nhỏ đến từ việc đưa lên báo cáo thu nhập một khoản lẽ ra thuộc về bảng cân đối kế toán. Tiền vào trông giống thu nhập. Tiền ra trông giống chi phí. Nhiều khi nó chẳng phải cái nào trong hai.
 

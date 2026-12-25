@@ -1,6 +1,7 @@
 ---
 title: "Phiên bản máy chủ"
 description: "Chạy Manager trên máy tính của chính bạn để cả nhóm có thể dùng nó từ trình duyệt. Cài đặt, tùy chọn và bảo trì."
+sourceHash: "6dc7d03bb100"
 ---
 Phiên bản máy chủ là Manager dưới dạng một trang web riêng trên một máy tính do bạn kiểm soát. Mọi người trong nhóm mở nó bằng trình duyệt web và làm việc trong cùng các doanh nghiệp, cùng một lúc.
 

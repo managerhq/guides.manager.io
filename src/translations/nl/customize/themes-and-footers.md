@@ -1,6 +1,7 @@
 ---
 title: "Sjablonen en voetteksten"
 description: "Bepaal hoe facturen en andere documenten eruitzien, en zet tekst zoals bankgegevens en voorwaarden onderaan."
+sourceHash: "6bffc3093548"
 ---
 Drie dingen bepalen hoe een afgedrukt document eruitziet:
 

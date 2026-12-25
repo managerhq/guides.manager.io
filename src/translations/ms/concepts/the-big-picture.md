@@ -2,6 +2,7 @@
 title: "Perakaunan dalam sepuluh minit"
 navTitle: "Perakaunan dalam sepuluh minit"
 description: "Keseluruhan idea simpan kira pada satu halaman, untuk orang yang tidak pernah mempelajarinya. Dengan sebuah kedai roti kecil yang boleh anda jalankan sendiri."
+sourceHash: "d15c51860822"
 ---
 Anda tidak perlu menjadi akauntan untuk menggunakan Manager. Namun anda perlu mempunyai gambaran kasar tentang maksud angka-angka pada skrin, kerana Manager menunjukkannya kepada anda sejak hari pertama. Halaman ini memberi anda gambaran itu.
 

@@ -1,6 +1,7 @@
 ---
 title: "Email"
 description: "Gửi hóa đơn, bản kê và phiếu trả lương ngay từ Manager. Cách thiết lập máy chủ thư và soạn mẫu thư."
+sourceHash: "ade6c2793dca"
 ---
 Khi email đã được thiết lập, nút `Email` sẽ xuất hiện trên các chứng từ và báo cáo. Bấm vào nút này sẽ mở một thư có đính kèm chứng từ dưới dạng PDF, sẵn sàng để gửi.
 

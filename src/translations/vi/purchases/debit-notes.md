@@ -1,6 +1,7 @@
 ---
 title: "Phiếu ghi nợ"
 description: "Ghi nhận khoản giảm số tiền bạn nợ nhà cung cấp khi trả lại hàng, bị tính giá quá cao hoặc được chiết khấu sau."
+sourceHash: "c7f8e7cf32bd"
 ---
 Phiếu ghi nợ là chứng từ tương ứng với giấy báo có ở phía mua hàng. Nó làm giảm số tiền bạn nợ nhà cung cấp, đồng thời làm giảm khoản chi phí hoặc hàng tồn kho bạn đã ghi nhận.
 

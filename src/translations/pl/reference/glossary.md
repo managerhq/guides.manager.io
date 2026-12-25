@@ -1,6 +1,7 @@
 ---
 title: "Słownik pojęć"
 description: "Pojęcia księgowe i własne terminy Managera, każde wyjaśnione w jednym lub dwóch zdaniach."
+sourceHash: "d3977723109e"
 ---
 Terminy zapisane w ten sposób: `this style`, to nazwy, które widzisz na ekranie w Managerze.
 

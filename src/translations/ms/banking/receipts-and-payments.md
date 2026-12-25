@@ -1,6 +1,7 @@
 ---
 title: "Resit dan bayaran"
 description: "Rekodkan wang masuk dan wang keluar. Setiap medan pada borang, berserta contoh bagi kes-kes yang biasa."
+sourceHash: "1afc8d0c0824"
 ---
 **Resit** merekodkan wang yang masuk ke dalam akaun bank atau tunai. **Bayaran** merekodkan wang yang keluar daripadanya. Kedua-duanya meliputi sebahagian besar perkara yang direkodkan oleh perniagaan kecil.
 

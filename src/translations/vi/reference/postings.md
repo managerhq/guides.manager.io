@@ -1,6 +1,7 @@
 ---
 title: "Mỗi giao dịch hạch toán những gì"
 description: "Tra cứu: các khoản ghi Nợ và ghi Có mà Manager suy ra từ từng loại chứng từ, kể cả ảnh hưởng về thuế, hàng tồn kho và ngoại tệ."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager lưu các chứng từ và suy ra sổ cái từ chúng. Trang này liệt kê những gì mỗi chứng từ hạch toán. Hãy dùng nó để đoán trước ảnh hưởng của một chứng từ, để giải thích một con số, hoặc khi viết phần mềm tạo chứng từ qua [API](/admin/api/).
 

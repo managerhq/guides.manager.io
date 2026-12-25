@@ -1,6 +1,7 @@
 ---
 title: "Onkostendeclaraties"
 description: "Leg zakelijke kosten vast die iemand uit eigen zak heeft betaald, en betaal ze terug."
+sourceHash: "c3de8b983313"
 ---
 Een werknemer koopt printerpapier met een eigen betaalpas. De eigenaar betaalt een zakenlunch contant uit eigen portemonnee. Het bedrijf heeft niet betaald, dus er valt geen betaling te boeken. Maar er zijn wel kosten gemaakt, en het bedrijf is die persoon nu geld verschuldigd.
 

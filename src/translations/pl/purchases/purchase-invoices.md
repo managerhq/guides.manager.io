@@ -1,6 +1,7 @@
 ---
 title: "Faktury zakupowe"
 description: "Wprowadzaj faktury przysyłane przez dostawców, aby koszt został ujęty z właściwą datą i aby było wiadomo, ile masz do zapłaty."
+sourceHash: "27d4f869ecb0"
 ---
 Faktura zakupowa to rachunek od dostawcy, który zapłacisz później. Nie Ty ją wystawiasz, tylko dostawca. Wprowadzasz ją do Managera, aby księgi pokazywały koszt i dług.
 

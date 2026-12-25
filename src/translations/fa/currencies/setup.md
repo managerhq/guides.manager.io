@@ -1,6 +1,7 @@
 ---
 title: "تنظیم ارزها"
 description: "واحد پول اصلی را تعیین کنید، ارزهای خارجی را اضافه کنید و نرخ‌های مبادله را وارد کنید."
+sourceHash: "679d68fe80f9"
 ---
 تنظیمات ارز در `Settings` → `Currencies` قرار دارد. سه قسمت وجود دارد: `Base Currency`، `Foreign Currencies` و `Exchange Rates`.
 

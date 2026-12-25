@@ -1,6 +1,7 @@
 ---
 title: "Thu tiền khách hàng"
 description: "Ghi nhận khoản thanh toán của khách hàng cho một hóa đơn. Thanh toán một phần, một khoản thanh toán cho nhiều hóa đơn, tiền cọc, và cách Manager tự khớp các khoản thanh toán."
+sourceHash: "1d26f8855b38"
 ---
 Khi khách hàng thanh toán một hóa đơn, bạn ghi một phiếu thu. Phiếu thu được ghi vào `Accounts receivable`, không phải vào tài khoản bán hàng: khoản bán hàng đã được tính khi bạn phát hành hóa đơn. Ghi nó là bán hàng thêm lần nữa sẽ thành tính hai lần.
 

@@ -1,6 +1,7 @@
 ---
 title: "Btw-tarieven"
 description: "Omzetbelasting, btw of GST instellen. Percentages, samengestelde belastingen, verlegde heffing en de rekening waarop de belasting terechtkomt."
+sourceHash: "c373a0837853"
 ---
 Als je omzetbelasting, btw of GST in rekening brengt, of de belasting op je inkopen kunt terugvragen, leg je dat in Manager vast met btw-tarieven. Een btw-tarief is een percentage met een naam, dat je op een regel van een transactie zet. Manager rekent dan de btw uit en houdt doorlopend bij wat je de belastingdienst verschuldigd bent.
 

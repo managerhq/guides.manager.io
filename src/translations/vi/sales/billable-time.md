@@ -2,6 +2,7 @@
 title: "Thời gian tính phí và chi phí chi hộ"
 navTitle: "Thời gian tính phí và chi phí chi hộ"
 description: "Ghi lại số giờ làm việc và các chi phí trả thay cho khách hàng ngay khi phát sinh, rồi lập hóa đơn sau chỉ bằng một bước."
+sourceHash: "ae06c467bf8b"
 ---
 Nếu bạn tính phí theo giờ, hoặc trả chi phí thay cho khách hàng rồi tính lại cho họ, bạn cần một nơi để tập hợp các khoản đó cho đến khi lập hóa đơn. Manager có một nơi cho mỗi loại.
 

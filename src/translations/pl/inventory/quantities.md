@@ -2,6 +2,7 @@
 title: "Ilości śledzone przez Managera"
 navTitle: "Rodzaje ilości"
 description: "Ilość na stanie, Ilość posiadanego, Ilość do dostarczenia, Ilość do otrzymania, Zarezerwowana ilość i pozostałe. Co każda z nich oznacza, co ją zmienia, oraz symulator do wypróbowania."
+sourceHash: "7a78d14c9cc2"
 ---
 Większość systemów magazynowych przechowuje dla każdej pozycji jedną liczbę: ile jej jest. Manager przechowuje kilka, bo na pytanie „ile tego mamy?” jest więcej niż jedna uczciwa odpowiedź.
 

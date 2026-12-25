@@ -2,6 +2,7 @@
 title: "Eigen rapporten en geavanceerde zoekopdrachten"
 navTitle: "Eigen rapporten"
 description: "Bouw je eigen rapport op basis van het grootboek, of je eigen weergave van een lijst, door kolommen, filters, sortering en groepering te kiezen."
+sourceHash: "1ab2f21e90d6"
 ---
 Als geen enkel ingebouwd rapport je vraag beantwoordt, heeft Manager twee hulpmiddelen waarmee je er zelf een ontwerpt. Ze gebruiken dezelfde vier bouwstenen:
 

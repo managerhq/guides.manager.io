@@ -2,6 +2,7 @@
 title: "Jaareinde en niet uitgekeerde winst"
 description: "Manager kent geen afsluitboeking. Hoe de niet uitgekeerde winst werkt, wat je aan het einde van een boekjaar doet, en een controlelijst."
 navTitle: "Jaareinde"
+sourceHash: "44fa56712d7b"
 ---
 In veel boekhoudsystemen “sluit je het jaar af”: een procedure brengt de winst van het jaar over naar de niet uitgekeerde winst en zet de opbrengsten- en kostenrekeningen terug op nul. Manager heeft zo'n procedure niet, omdat het die niet nodig heeft.
 

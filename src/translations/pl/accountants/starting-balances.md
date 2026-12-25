@@ -1,6 +1,7 @@
 ---
 title: "Salda początkowe"
 description: "Jak przenieść istniejącą firmę do Managera. Wybór daty początkowej i wprowadzenie tego, co firma miała i była winna w tym dniu."
+sourceHash: "54928ee58f72"
 ---
 Zupełnie nowa firma nie ma czego przenosić: ten przewodnik można pominąć. Firma, która już istnieje, w dniu rozpoczęcia pracy z Managerem ma salda bankowe, niezapłacone faktury, zapasy, sprzęt i długi. To są jej salda początkowe.
 

@@ -1,6 +1,7 @@
 ---
 title: "Debit dan kredit"
 description: "Maksud dua perkataan ini, satu peraturan yang merangkumi setiap kes, dan kuiz supaya anda mengingatinya."
+sourceHash: "a68ec4320b0d"
 ---
 Debit dan kredit ialah dua belah bagi setiap catatan. Orang mendapatinya mengelirukan kerana bahasa seharian menggunakan perkataan ini dengan cara yang berbeza (“kami telah mengkreditkan akaun anda” kedengaran seperti berita baik). Dalam simpan kira, kedua-duanya tidak membawa maksud baik atau buruk. Kedua-duanya hanyalah **kiri** dan **kanan**.
 

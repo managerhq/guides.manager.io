@@ -1,6 +1,7 @@
 ---
 title: "کرنسیاں ترتیب دیں"
 description: "بنیادی کرنسی مقرر کریں، غیر ملکی کرنسیاں شامل کریں اور شرح مبادلہ درج کریں۔"
+sourceHash: "679d68fe80f9"
 ---
 کرنسی کی ترتیبات `Settings` → `Currencies` میں ہیں۔ ان کے تین حصے ہیں: `Base Currency`، `Foreign Currencies` اور `Exchange Rates`۔
 

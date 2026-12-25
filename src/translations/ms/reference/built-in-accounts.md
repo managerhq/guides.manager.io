@@ -1,6 +1,7 @@
 ---
 title: "Akaun terbina dalam"
 description: "Rujukan: setiap akaun yang dicipta sendiri oleh Manager, kedudukannya, apa yang menyebabkannya muncul dan kegunaannya."
+sourceHash: "1efad2ad0ded"
 ---
 Manager menambah akaun ke dalam [carta akaun](/accountants/chart-of-accounts/) anda apabila anda mula menggunakan sesuatu ciri. Anda boleh menamakannya semula, memberinya kod dan memindahkannya ke kumpulan lain. Anda tidak boleh memadamnya selagi ciri yang memerlukannya masih digunakan. Akaun itu hilang apabila ciri tersebut tidak lagi digunakan.
 

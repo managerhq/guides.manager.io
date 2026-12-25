@@ -1,6 +1,7 @@
 ---
 title: "Lokasi, pemindahan dan hapus kira"
 description: "Jejaki stok di lebih daripada satu tempat, pindahkannya antara tempat itu, dan rekodkan stok yang hilang, rosak atau digunakan."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Lokasi inventori
 

@@ -1,6 +1,7 @@
 ---
 title: "Beginsaldi"
 description: "Hoe je een bestaand bedrijf in Manager onderbrengt. Een begindatum kiezen en invoeren wat je op die dag bezat en schuldig was."
+sourceHash: "54928ee58f72"
 ---
 Een gloednieuw bedrijf heeft niets om in te brengen: sla deze handleiding over. Een bedrijf dat al bestaat, heeft banksaldi, onbetaalde facturen, voorraad, apparatuur en schulden op de dag dat het Manager gaat gebruiken. Dat zijn de beginsaldi.
 

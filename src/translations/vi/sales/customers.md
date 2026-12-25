@@ -1,6 +1,7 @@
 ---
 title: "Khách hàng"
 description: "Thêm những cá nhân và doanh nghiệp mà bạn bán chịu, xem mỗi khách hàng đang nợ bao nhiêu và gửi bản kê công nợ."
+sourceHash: "66e975dfe4be"
 ---
 Trong Manager, khách hàng là người mà bạn gửi hóa đơn và họ thanh toán sau. Bạn không cần tạo hồ sơ khách hàng cho người trả tiền ngay: chỉ cần ghi một [phiếu thu](/banking/receipts-and-payments/) và gõ tên của họ.
 

@@ -1,6 +1,7 @@
 ---
 title: "Tài khoản có sẵn"
 description: "Tra cứu: mọi tài khoản do Manager tự tạo, vị trí của từng tài khoản, điều gì làm nó xuất hiện và nó dùng để làm gì."
+sourceHash: "1efad2ad0ded"
 ---
 Manager thêm tài khoản vào [sơ đồ tài khoản](/accountants/chart-of-accounts/) của bạn khi bạn bắt đầu dùng các tính năng. Bạn có thể đổi tên, gán mã và chuyển chúng sang nhóm khác. Bạn không thể xóa chúng khi tính năng cần đến chúng còn đang được sử dụng. Khi tính năng đó không còn được dùng nữa, chúng tự biến mất.
 

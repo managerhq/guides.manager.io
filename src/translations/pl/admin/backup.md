@@ -1,6 +1,7 @@
 ---
 title: "Kopia zapasowa i jej przywracanie"
 description: "Zrób kopię firmy, którą można przywrócić po pomyłce, awarii komputera albo kradzieży. Jak często ją robić, gdzie ją trzymać i jak odzyskać z niej dane."
+sourceHash: "2274e2bbb696"
 ---
 Kopia zapasowa to kopia jednej firmy w jednym pliku. Dzięki niej odzyskasz księgi po awarii dysku, kradzieży laptopa albo pomyłce, której nie da się cofnąć. Bez niej możesz stracić wszystko.
 

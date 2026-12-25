@@ -1,6 +1,7 @@
 ---
 title: "Zakładka „Podsumowanie”"
 description: "Jak czytać pierwszy ekran każdej firmy, ustawić okres, który obejmuje, i wykorzystać go do wyszukiwania problemów."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` to pierwsza zakładka każdej firmy. Pokazuje obok siebie Twoje dwa główne sprawozdania finansowe, zawsze aktualne:
 

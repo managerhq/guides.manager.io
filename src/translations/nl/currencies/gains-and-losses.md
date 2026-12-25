@@ -1,6 +1,7 @@
 ---
 title: "Valutawinsten en -verliezen"
 description: "Waar het bedrag bij Valutawinsten (verliezen) vandaan komt, gerealiseerd tegenover ongerealiseerd, en hoe je het controleert."
+sourceHash: "4ab156596423"
 ---
 Als je saldi in vreemde valuta hebt, staat er op je winst- en verliesrekening een regel `Foreign exchange gains (losses)`. Je boekt er nooit zelf op. Deze pagina legt uit hoe Manager aan dat bedrag komt.
 

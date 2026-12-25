@@ -1,6 +1,7 @@
 ---
 title: "Kod cukai"
 description: "Sediakan cukai jualan, VAT atau GST. Kadar, cukai gabungan, caj berbalik, dan akaun tempat cukai terkumpul."
+sourceHash: "c373a0837853"
 ---
 Jika anda mengenakan cukai jualan, VAT atau GST, atau boleh menuntut balik cukai atas belian anda, anda memberitahu Manager tentangnya melalui kod cukai. Kod cukai ialah kadar bernama yang anda letakkan pada baris sesuatu transaksi. Manager kemudian mengira cukainya dan menyimpan jumlah terkini yang anda terhutang kepada pihak berkuasa cukai.
 

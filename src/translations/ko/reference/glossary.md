@@ -1,6 +1,7 @@
 ---
 title: "용어집"
 description: "회계 용어와 Manager 고유의 용어를 각각 한두 문장으로 설명합니다."
+sourceHash: "d3977723109e"
 ---
 `this style`처럼 표시된 용어는 Manager 화면에 보이는 이름입니다.
 

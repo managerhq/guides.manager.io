@@ -1,6 +1,7 @@
 ---
 title: "Zyski i straty kursowe"
 description: "Skąd bierze się kwota na koncie „Różnice kursowe (straty)”, czym różnią się różnice zrealizowane od niezrealizowanych i jak ją sprawdzić."
+sourceHash: "4ab156596423"
 ---
 Jeśli masz salda w walutach obcych, w rachunku zysków i strat jest wiersz o nazwie `Foreign exchange gains (losses)`. Nigdy nie księgujesz na nim niczego samodzielnie. Ta strona wyjaśnia, jak Manager dochodzi do tej kwoty.
 

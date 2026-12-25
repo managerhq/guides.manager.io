@@ -1,6 +1,7 @@
 ---
 title: "Gebruikers en rechten"
 description: "Geef in de server- en de cloudeditie iedereen een eigen login en bepaal wat hij of zij mag zien en doen."
+sourceHash: "51271923cc98"
 ---
 De desktopeditie heeft één gebruiker, die alles kan, en geen login. Het tabblad `Users` vertelt je daar alleen dat je voor toegang met meerdere gebruikers de server- of de cloudeditie nodig hebt.
 

@@ -1,6 +1,7 @@
 ---
 title: "Wat is Manager?"
 description: "Wat Manager doet, in welke drie edities het bestaat en welke je het beste kunt kiezen."
+sourceHash: "f8ae63982c3d"
 ---
 Manager is boekhoudsoftware voor kleine bedrijven. Je gebruikt het om facturen te versturen, je uitgaven vast te leggen, bij te houden wie jou nog moet betalen en wie jij nog moet betalen, je voorraad en salarisadministratie te beheren en de rapporten te maken waar je accountant en de belastingdienst om vragen.
 

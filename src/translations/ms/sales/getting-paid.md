@@ -1,6 +1,7 @@
 ---
 title: "Menerima bayaran"
 description: "Rekodkan bayaran pelanggan terhadap invois. Bayaran sebahagian, satu bayaran untuk beberapa invois, deposit, dan cara Manager memadankan bayaran dengan sendirinya."
+sourceHash: "1d26f8855b38"
 ---
 Apabila pelanggan membayar invois, anda merekodkan resit. Resit itu masuk ke `Accounts receivable`, bukan ke akaun jualan: jualan itu sudah dikira semasa anda mengeluarkan invois. Merekodkannya sebagai jualan sekali lagi akan mengiranya dua kali.
 

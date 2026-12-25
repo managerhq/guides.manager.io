@@ -1,6 +1,7 @@
 ---
 title: "Giao dịch định kỳ"
 description: "Thiết lập các hóa đơn bán hàng, hóa đơn mua hàng, phiếu trả lương và bút toán nhật ký lặp lại, rồi tạo chúng mỗi kỳ chỉ bằng vài cú bấm."
+sourceHash: "1a0ba54e5fab"
 ---
 Có những giao dịch tháng nào cũng giống nhau: tiền thuê, hóa đơn phí dịch vụ cố định, tiền lương, khoản trả nợ vay. Giao dịch định kỳ là một mẫu có kèm lịch. Khi đến hạn, Manager nhắc bạn và tạo chứng từ cho bạn.
 

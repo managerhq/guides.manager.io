@@ -2,6 +2,7 @@
 title: "Các vấn đề về hàng tồn kho và cách khắc phục"
 navTitle: "Các vấn đề về hàng tồn kho"
 description: "Số lượng âm, giá vốn hàng bán bằng không, số dư trong Xóa hàng tồn kho âm, và những số lượng không bao giờ giảm."
+sourceHash: "2d39c5898243"
 ---
 Phần lớn các vấn đề về hàng tồn kho bắt nguồn từ một trong ba nguyên nhân: chứng từ được nhập sai thứ tự, ô đánh dấu “cũng đóng vai trò như”, hoặc chi phí đơn vị chưa được cập nhật. Trang này liệt kê các triệu chứng và cách khắc phục cho từng trường hợp.
 

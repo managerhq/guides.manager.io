@@ -2,6 +2,7 @@
 title: "Laporan khas dan pertanyaan lanjutan"
 navTitle: "Laporan khas"
 description: "Bina laporan anda sendiri daripada lejar, atau paparan anda sendiri bagi mana-mana senarai, dengan memilih lajur, tapisan, susunan dan pengumpulan."
+sourceHash: "1ab2f21e90d6"
 ---
 Apabila tiada laporan terbina dalam yang menjawab soalan anda, Manager mempunyai dua alat yang membolehkan anda mereka laporan sendiri. Kedua-duanya berkongsi empat blok binaan yang sama:
 

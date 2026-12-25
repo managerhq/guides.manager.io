@@ -1,6 +1,7 @@
 ---
 title: "Peraturan bank"
 description: "Ajar Manager mengkategorikan transaksi bank yang diimport untuk anda, dengan memadankan perkataan dalam keterangannya."
+sourceHash: "aab639849be3"
 ---
 Peraturan bank menyatakan: “apabila transaksi yang diimport kelihatan begini, kategorikannya begitu”. Selepas beberapa bulan membina peraturan, sebahagian besar setiap import akan terkategori dengan sendirinya.
 

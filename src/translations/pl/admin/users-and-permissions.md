@@ -1,6 +1,7 @@
 ---
 title: "Użytkownicy i uprawnienia"
 description: "W wersji serwerowej i w wersji w chmurze daj każdej osobie własne dane logowania i zdecyduj, co może widzieć i robić."
+sourceHash: "51271923cc98"
 ---
 Wersja desktopowa ma jednego użytkownika, który może wszystko, i nie wymaga logowania. Zakładka `Users` informuje tam tylko, że dostęp dla wielu użytkowników wymaga wersji serwerowej lub wersji w chmurze.
 

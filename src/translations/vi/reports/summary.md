@@ -1,6 +1,7 @@
 ---
 title: "Thẻ Tổng hợp"
 description: "Cách đọc màn hình đầu tiên của mọi doanh nghiệp, đặt kỳ mà nó bao trùm và dùng nó để tìm ra vấn đề."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` là thẻ đầu tiên của mọi doanh nghiệp. Nó hiển thị hai báo cáo tài chính chính của bạn cạnh nhau, luôn được cập nhật:
 

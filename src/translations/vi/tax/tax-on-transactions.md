@@ -1,6 +1,7 @@
 ---
 title: "Thuế trên giao dịch"
 description: "Gán mã thuế cho một dòng, số tiền đã bao gồm thuế và chưa bao gồm thuế, và ô đánh dấu khác nhau thế nào giữa các loại chứng từ."
+sourceHash: "faf4d62d41a2"
 ---
 Khi bạn đã có ít nhất một [mã thuế](/tax/tax-codes/), cột `Tax Code` sẽ xuất hiện trên các dòng của giao dịch. Chọn một mã trên một dòng và Manager sẽ tính thuế cho dòng đó.
 

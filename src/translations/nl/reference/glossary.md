@@ -1,6 +1,7 @@
 ---
 title: "Woordenlijst"
 description: "Boekhoudtermen en de eigen begrippen van Manager, elk in een of twee zinnen uitgelegd."
+sourceHash: "d3977723109e"
 ---
 Termen in `this style` zijn namen die je in Manager op het scherm ziet.
 

@@ -1,6 +1,7 @@
 ---
 title: "Nhà cung cấp"
 description: "Thêm các doanh nghiệp bạn mua chịu và theo dõi số tiền bạn nợ từng bên."
+sourceHash: "a8b1b4b19487"
 ---
 Nhà cung cấp trong Manager là bên gửi cho bạn những hóa đơn mà bạn thanh toán sau. Bạn không cần tạo nhà cung cấp cho những thứ trả tiền ngay tại chỗ: hãy ghi một [phiếu chi](/banking/receipts-and-payments/) và gõ tên vào.
 

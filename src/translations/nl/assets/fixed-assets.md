@@ -1,6 +1,7 @@
 ---
 title: "Vaste activa en afschrijving"
 description: "Leg apparatuur, voertuigen en gebouwen vast, spreid de kosten over de jaren waarin je ze gebruikt, en verwerk de verkoop of het afdanken ervan."
+sourceHash: "60f9b8881bfa"
 ---
 Een vast activum is iets wat het bedrijf koopt om meerdere jaren te gebruiken: een voertuig, een machine, een computer, meubilair, een gebouw. De aanschafprijs is geen kostenpost van het jaar waarin je het koopt. Hij wordt gespreid over de gebruiksduur. Het deel dat elk jaar ten laste van het resultaat komt, heet **afschrijving**.
 

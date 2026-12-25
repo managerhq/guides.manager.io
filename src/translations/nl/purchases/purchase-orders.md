@@ -2,6 +2,7 @@
 title: "Inkoopoffertes, inkooporders en goederenontvangsten"
 navTitle: "Orders en goederenontvangsten"
 description: "Vraag prijzen op bij leveranciers, plaats bestellingen en leg de binnenkomst van goederen los van de factuur vast."
+sourceHash: "a1ae255f2e3c"
 ---
 Deze drie documenten horen rond de inkoopfactuur. Geen van de drie heeft invloed op je rekeningen.
 

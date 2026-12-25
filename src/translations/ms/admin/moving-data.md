@@ -2,6 +2,7 @@
 title: "Pindahkan perniagaan, dan di mana data anda disimpan"
 navTitle: "Pindahkan perniagaan"
 description: "Di mana Manager menyimpan data anda, cara memindahkan perniagaan ke komputer lain atau edisi lain, dan cara berkongsinya dengan akauntan anda."
+sourceHash: "5a6219c20207"
 ---
 ## Di mana data anda
 

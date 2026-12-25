@@ -2,6 +2,7 @@
 title: "Wat geen opbrengsten of kosten zijn"
 navTitle: "Geen opbrengst, geen kosten"
 description: "Leningen, geld van de eigenaar, apparatuur, voorraad, belasting die je int en overboekingen tussen rekeningen. Waar elk daarvan thuishoort en hoe je het in Manager vastlegt."
+sourceHash: "e14ef41f7fbe"
 ---
 De meeste fouten in de boekhouding van een klein bedrijf ontstaan doordat iets op de winst- en verliesrekening wordt gezet wat op de balans thuishoort. Geld dat binnenkomt, lijkt een opbrengst. Geld dat eruit gaat, lijkt een kostenpost. Vaak is het geen van beide.
 

@@ -2,6 +2,7 @@
 title: "Raporty niestandardowe i zaawansowane zapytania"
 navTitle: "Raporty niestandardowe"
 description: "Zbuduj własny raport z księgi głównej albo własny widok dowolnej listy, wybierając kolumny, filtry, sortowanie i grupowanie."
+sourceHash: "1ab2f21e90d6"
 ---
 Gdy żaden wbudowany raport nie odpowiada na Twoje pytanie, Manager ma dwa narzędzia, które pozwalają zaprojektować własny. Oba korzystają z tych samych czterech elementów:
 

@@ -1,6 +1,7 @@
 ---
 title: "Financiële overzichten"
 description: "Maak een winst- en verliesrekening, balans, geldstroomoverzicht en overzicht van mutaties in eigen vermogen, met vergelijkende kolommen."
+sourceHash: "3a6493047119"
 ---
 De financiële overzichten zijn de rapporten die je aan eigenaren, banken en de belastingdienst geeft. Je vindt ze op het tabblad `Reports` onder `Financial Statements`.
 

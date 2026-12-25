@@ -1,6 +1,7 @@
 ---
 title: "Rozliczenia wydatków"
 description: "Rejestruj koszty firmowe, za które ktoś zapłacił z własnych pieniędzy, i zwracaj mu te pieniądze."
+sourceHash: "c3de8b983313"
 ---
 Pracownik kupuje papier do drukarki własną kartą. Właściciel płaci za służbowy lunch gotówką z własnego portfela. Firma nie zapłaciła, więc nie ma płatności do zarejestrowania, ale jest koszt, a firma jest teraz winna pieniądze tej osobie.
 

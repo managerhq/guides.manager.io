@@ -1,6 +1,7 @@
 ---
 title: "Kies je tabbladen"
 description: "Een nieuw bedrijf heeft vier tabbladen. De andere zet je aan wanneer je ze nodig hebt. Welke je kiest voor veelvoorkomende soorten bedrijven."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager kan veel, en de meeste bedrijven hebben daar maar een deel van nodig. Daarom toont een nieuw bedrijf vier tabbladen die er altijd zijn:
 

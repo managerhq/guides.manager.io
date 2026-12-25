@@ -2,6 +2,7 @@
 title: "Báo giá mua hàng, đơn đặt hàng và phiếu biên nhận"
 navTitle: "Đơn đặt hàng và phiếu biên nhận"
 description: "Hỏi giá nhà cung cấp, đặt hàng và ghi nhận hàng về tách riêng với hóa đơn."
+sourceHash: "a1ae255f2e3c"
 ---
 Ba loại chứng từ này xoay quanh hóa đơn mua hàng. Không chứng từ nào trong số đó ảnh hưởng đến các tài khoản của bạn.
 

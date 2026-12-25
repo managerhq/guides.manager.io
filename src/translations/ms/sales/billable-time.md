@@ -2,6 +2,7 @@
 title: "Masa boleh dibil dan perbelanjaan boleh dibil"
 navTitle: "Masa dan perbelanjaan boleh dibil"
 description: "Rekodkan jam kerja dan kos yang dibayar bagi pihak pelanggan dari semasa ke semasa, dan invoiskannya kemudian dalam satu langkah."
+sourceHash: "ae06c467bf8b"
 ---
 Jika anda mengenakan caj mengikut jam, atau membayar kos untuk klien dan mengebilnya semula kepada mereka, anda memerlukan tempat untuk mengumpulkan amaun itu sehingga anda mengeluarkan invois. Manager mempunyai satu tempat untuk setiap satunya.
 

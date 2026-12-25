@@ -1,6 +1,7 @@
 ---
 title: "Đa tiền tệ hoạt động như thế nào"
 description: "Những ý tưởng đằng sau ngoại tệ trong Manager, kèm một hóa đơn bằng euro để bạn thử nghiệm."
+sourceHash: "e65e509fb28f"
 ---
 Nếu bạn chỉ giao dịch bằng một loại tiền tệ, hãy bỏ qua phần này. Nếu bạn có tài khoản ngân hàng bằng một loại tiền tệ khác, hoặc có khách hàng hay nhà cung cấp lập hóa đơn và thanh toán bằng một loại tiền tệ khác, hãy đọc tiếp.
 

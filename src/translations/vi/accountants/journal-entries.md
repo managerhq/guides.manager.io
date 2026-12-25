@@ -1,6 +1,7 @@
 ---
 title: "Bút toán nhật ký"
 description: "Khi nào nên dùng bút toán nhật ký, khi nào không, cách điền biểu mẫu và các bút toán điều chỉnh thường gặp kèm ví dụ cụ thể."
+sourceHash: "f523927e0799"
 ---
 Bút toán nhật ký là nơi duy nhất trong Manager mà bạn tự nhập số Nợ và số Có. Nó dành cho những điều chỉnh mà không chứng từ nào khác đáp ứng được.
 

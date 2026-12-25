@@ -1,6 +1,7 @@
 ---
 title: "Akaun modal"
 description: "Jejaki berapa yang dimasukkan oleh setiap pemilik ke dalam perniagaan, berapa yang dikeluarkan, dan berapa yang diperoleh."
+sourceHash: "7187821dab87"
 ---
 Akaun modal merekodkan kepentingan seorang pemilik dalam perniagaan. Gunakannya untuk pemilik tunggal, rakan kongsi, dan ahli perniagaan seumpamanya yang diuruskan oleh pemilik sendiri.
 

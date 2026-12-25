@@ -1,6 +1,7 @@
 ---
 title: "Chi phí xin thanh toán"
 description: "Ghi nhận các khoản chi phí kinh doanh mà ai đó đã trả bằng tiền riêng, và hoàn trả lại cho họ."
+sourceHash: "c3de8b983313"
 ---
 Một nhân viên mua giấy in bằng thẻ cá nhân. Chủ doanh nghiệp rút tiền mặt trong ví để trả một bữa trưa tiếp khách. Doanh nghiệp không trả tiền nên không có phiếu chi nào để ghi, nhưng có một khoản chi phí, và giờ đây doanh nghiệp nợ người đó.
 

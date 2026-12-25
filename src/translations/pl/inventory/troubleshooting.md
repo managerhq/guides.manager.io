@@ -2,6 +2,7 @@
 title: "Problemy z zapasami i jak je rozwiązać"
 navTitle: "Problemy z zapasami"
 description: "Ujemne ilości, zerowy koszt własny sprzedaży, saldo na koncie „Negatywne rozliczanie zapasów” i ilości, które nigdy nie maleją."
+sourceHash: "2d39c5898243"
 ---
 Większość problemów z zapasami ma jedną z trzech przyczyn: dokumenty wprowadzone w złej kolejności, pole wyboru „pełni również rolę” albo nieaktualne koszty jednostkowe. Na tej stronie znajdziesz objawy i sposób rozwiązania każdego z nich.
 

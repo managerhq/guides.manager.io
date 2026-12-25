@@ -1,6 +1,7 @@
 ---
 title: "Pilih tab anda"
 description: "Perniagaan baharu mempunyai empat tab. Hidupkan tab yang lain apabila anda memerlukannya. Tab mana yang patut dipilih untuk jenis perniagaan yang lazim."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager boleh melakukan banyak perkara, dan kebanyakan perniagaan hanya memerlukan sebahagian daripadanya. Oleh itu, perniagaan baharu menunjukkan empat tab yang sentiasa ada:
 

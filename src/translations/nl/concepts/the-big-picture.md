@@ -2,6 +2,7 @@
 title: "Boekhouden in tien minuten"
 navTitle: "Boekhouden in tien minuten"
 description: "Het hele idee achter boekhouden op één pagina, voor wie het nooit heeft geleerd. Met een kleine bakkerij die je zelf kunt runnen."
+sourceHash: "d15c51860822"
 ---
 Je hoeft geen accountant te zijn om Manager te gebruiken. Je hebt wel een globaal beeld nodig van wat de getallen op het scherm betekenen, want Manager laat ze je vanaf de eerste dag zien. Deze pagina geeft je dat beeld.
 

@@ -1,6 +1,7 @@
 ---
 title: "Phí thanh toán chậm và chiết khấu thanh toán sớm"
 description: "Tính phí những khách hàng trả chậm và thưởng cho những khách hàng trả sớm."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Phí thanh toán chậm
 

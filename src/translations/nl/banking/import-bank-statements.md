@@ -1,6 +1,7 @@
 ---
 title: "Bankafschriften importeren"
 description: "Download een afschriftbestand bij je bank, importeer het en maak van de regels gecategoriseerde ontvangsten en betalingen."
+sourceHash: "620e975c6a2b"
 ---
 In plaats van elke ontvangst en betaling in te typen, kun je een bestand bij je bank downloaden en Manager ze laten aanmaken. Daarna vertel je Manager waarvoor elke transactie was.
 

@@ -1,6 +1,7 @@
 ---
 title: "Nhân viên"
 description: "Thêm những người bạn trả lương, và hiểu số dư mà Manager theo dõi cho từng người."
+sourceHash: "8b2e4ff1237c"
 ---
 Thẻ `Employees` chứa những người trong bảng lương của bạn. Với mỗi người, Manager theo dõi một số dư lũy kế: doanh nghiệp đang nợ họ bao nhiêu, hoặc họ đang nợ doanh nghiệp bao nhiêu.
 

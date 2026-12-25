@@ -1,6 +1,7 @@
 ---
 title: "Đối chiếu ngân hàng"
 description: "Chứng minh rằng sổ sách của bạn khớp với sao kê ngân hàng, và tìm ra chênh lệch khi chúng không khớp."
+sourceHash: "27eb22e19144"
 ---
 Đối chiếu nghĩa là kiểm tra xem số dư trong Manager có khớp với số dư trên sao kê ngân hàng vào cùng một ngày hay không. Việc này giúp phát hiện giao dịch bị thiếu, giao dịch trùng, số tiền sai và giao dịch ghi nhầm tài khoản. Hãy làm cho mọi tài khoản, mỗi khi có sao kê mới.
 

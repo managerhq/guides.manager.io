@@ -1,6 +1,7 @@
 ---
 title: "Hoe meerdere valuta werken"
 description: "De ideeën achter vreemde valuta in Manager, met een factuur in euro's waarmee je kunt experimenteren."
+sourceHash: "e65e509fb28f"
 ---
 Als je altijd maar met één valuta werkt, kun je dit onderdeel overslaan. Heb je een bankrekening in een andere valuta, of klanten of leveranciers die in een andere valuta factureren en betalen, lees dan verder.
 

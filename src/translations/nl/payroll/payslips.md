@@ -1,6 +1,7 @@
 ---
 title: "Loonstroken"
 description: "Stel loonstrookitems in, maak een loonstrook aan, betaal de werknemer en draag af wat je hebt ingehouden. Met een uitgewerkt voorbeeld."
+sourceHash: "594e5123bd7a"
 ---
 Een loonstrook vermeldt wat een werknemer in een loonperiode heeft verdiend, wat daarop is ingehouden en wat hij of zij ontvangt. In je boekhouding legt de loonstrook de loonkosten vast en wat je schuldig bent aan de werknemer, de belastingdienst en anderen.
 

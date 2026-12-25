@@ -2,6 +2,7 @@
 title: "Aset tak ketara dan pelunasan"
 navTitle: "Aset tak ketara"
 description: "Perisian, lesen, paten dan muhibah. Idea yang sama seperti aset tetap, untuk benda yang tidak boleh disentuh."
+sourceHash: "d767ff305c8a"
 ---
 Aset tak ketara ialah sesuatu yang bernilai, tidak mempunyai bentuk fizikal dan bertahan lebih daripada setahun: perisian yang dibeli, lesen, paten, cap dagangan, yuran francais, muhibah daripada pembelian sesebuah perniagaan.
 

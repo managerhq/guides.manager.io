@@ -2,6 +2,7 @@
 title: "Jak Manager prowadzi księgi za Ciebie"
 navTitle: "Jak Manager prowadzi księgi"
 description: "To, co się wydarzyło, zapisujesz jako wpływ, płatność lub fakturę. Manager zamienia to na podwójny zapis. Oto jak jedno łączy się z drugim."
+sourceHash: "1e9c951303ec"
 ---
 Starsze systemy księgowe i większość podręczników zaczynają od dziennika: tworzy się zapis, a potem przenosi go do księgi głównej. Manager działa odwrotnie. Zapisujesz, **co się wydarzyło**, używając takiego dokumentu, jaki firma i tak już ma, a Manager sam wyprowadza z niego zapis księgowy.
 

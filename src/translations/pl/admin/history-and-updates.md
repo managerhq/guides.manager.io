@@ -2,6 +2,7 @@
 title: "Historia, aktualizacje i konserwacja"
 navTitle: "Historia i aktualizacje"
 description: "Sprawdź, kto, co i kiedy zmienił, dbaj o aktualność Managera i dowiedz się, co oznaczają numery wersji."
+sourceHash: "0a3f02673854"
 ---
 ## Historia
 

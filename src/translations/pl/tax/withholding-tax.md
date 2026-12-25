@@ -1,6 +1,7 @@
 ---
 title: "Podatek u źródła"
 description: "Gdy klienci muszą potrącić część tego, co są Ci winni, i wpłacić ją państwu albo gdy Ty musisz tak samo postąpić wobec dostawców."
+sourceHash: "342a3184fd9f"
 ---
 W niektórych krajach płacący fakturę musi potrącić określony procent i wpłacić go do urzędu skarbowego w imieniu dostawcy. Dostawca otrzymuje mniej pieniędzy i dostaje zaświadczenie, na podstawie którego zalicza ten podatek na poczet własnego.
 

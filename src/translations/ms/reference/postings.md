@@ -1,6 +1,7 @@
 ---
 title: "Apa yang dipos oleh setiap transaksi"
 description: "Rujukan: debit dan kredit yang diterbitkan oleh Manager daripada setiap jenis dokumen, termasuk kesan cukai, inventori dan mata wang asing."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager menyimpan dokumen dan menerbitkan lejar am daripadanya. Halaman ini menyenaraikan apa yang dipos oleh setiap dokumen. Gunakannya untuk meramal kesan sesuatu dokumen, untuk menjelaskan sesuatu angka, atau semasa menulis perisian yang mencipta dokumen melalui [API](/admin/api/).
 

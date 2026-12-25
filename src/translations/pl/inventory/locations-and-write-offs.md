@@ -1,6 +1,7 @@
 ---
 title: "Lokalizacje, przeniesienia i odpisy"
 description: "Śledź towar w więcej niż jednym miejscu, przenoś go między nimi i ewidencjonuj towar utracony, uszkodzony lub zużyty."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Lokalizacje zapasów
 

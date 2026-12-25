@@ -2,6 +2,7 @@
 title: "Een dienstverlenende eenmanszaak inrichten"
 navTitle: "Een dienstverlenende eenmanszaak"
 description: "Een inrichting voor freelancers, consultants, vakmensen en andere zelfstandigen die hun tijd verkopen. Welke tabbladen je aanzet, welke rekeningen je aanmaakt en wat je weglaat."
+sourceHash: "dbb04d141310"
 ---
 Deze inrichting past bij je als je voor jezelf werkt en diensten verkoopt: een accountant, een advocaat, een consultant, een loodgieter, een timmerman, een reparateur, een ontwerper, een ontwikkelaar. Je houdt geen voorraad, hebt geen werknemers, betaalt dingen meestal op het moment dat je ze koopt en hebt geen vennoten.
 

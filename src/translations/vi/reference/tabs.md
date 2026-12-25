@@ -1,6 +1,7 @@
 ---
 title: "Mọi thẻ"
 description: "Tra cứu: tất cả các thẻ theo thứ tự xuất hiện, mỗi thẻ dùng để làm gì, cần có gì, và bài hướng dẫn giải thích nó."
+sourceHash: "befda6fa3c38"
 ---
 Các thẻ được bật và tắt bằng `Customize`, bên dưới danh sách thẻ. Bốn thẻ luôn được bật. Một thẻ đang chứa bản ghi vẫn hiển thị ngay cả khi đã bỏ đánh dấu. Xem [Chọn các thẻ của bạn](/start/tabs/).
 

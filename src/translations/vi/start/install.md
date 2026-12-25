@@ -2,6 +2,7 @@
 title: "Cài đặt Manager và tạo một doanh nghiệp"
 navTitle: "Cài đặt và tạo doanh nghiệp"
 description: "Tải phiên bản dành cho máy tính để bàn, cài đặt, tạo doanh nghiệp đầu tiên và nhập thông tin của doanh nghiệp."
+sourceHash: "33e4dbfb909d"
 ---
 Bài hướng dẫn này dùng phiên bản dành cho máy tính để bàn, vốn miễn phí. Nếu bạn dùng phiên bản đám mây hoặc phiên bản máy chủ, hãy chuyển thẳng đến [Tạo một doanh nghiệp](#create-a-business): từ đó trở đi mọi thứ đều giống nhau.
 

@@ -1,6 +1,7 @@
 ---
 title: "Tài khoản kiểm soát"
 description: "Các dòng trên bảng cân đối kế toán tổng hợp khách hàng, nhà cung cấp, tài khoản ngân hàng và các sổ chi tiết khác của bạn, và cách tách chúng."
+sourceHash: "9ddcd3f29660"
 ---
 Tài khoản kiểm soát là một dòng trên bảng cân đối kế toán đại diện cho nhiều số dư riêng lẻ.
 

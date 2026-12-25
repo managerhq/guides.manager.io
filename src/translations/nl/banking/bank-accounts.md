@@ -1,6 +1,7 @@
 ---
 title: "Bank- en kasrekeningen"
 description: "Voeg je bankrekeningen, kassa's en creditcards toe en begrijp de saldi die Manager voor elk daarvan toont."
+sourceHash: "cf1b30d7cb99"
 ---
 Een bank- of kasrekening in Manager is elke plek waar het bedrijf geld bewaart: een betaalrekening, een spaarrekening, een kassa, een kleine kas, een betaaldienst zoals PayPal of een creditcard. Manager behandelt ze allemaal op dezelfde manier.
 

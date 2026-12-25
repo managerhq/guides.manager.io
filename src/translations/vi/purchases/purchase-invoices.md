@@ -1,6 +1,7 @@
 ---
 title: "Hóa đơn mua hàng"
 description: "Nhập các hóa đơn nhà cung cấp gửi cho bạn, để chi phí được tính đúng ngày và bạn biết mình đang nợ bao nhiêu."
+sourceHash: "27d4f869ecb0"
 ---
 Hóa đơn mua hàng là hóa đơn của nhà cung cấp mà bạn sẽ thanh toán sau. Bạn không tạo ra nó: nhà cung cấp mới là người lập. Bạn nhập nó vào Manager để sổ sách của bạn thể hiện khoản chi phí và khoản nợ.
 

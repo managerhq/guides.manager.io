@@ -1,6 +1,7 @@
 ---
 title: "Bankafstemming"
 description: "Toon aan dat je boekhouding overeenkomt met het bankafschrift, en vind het verschil als dat niet zo is."
+sourceHash: "27eb22e19144"
 ---
 Afstemmen betekent controleren of het saldo in Manager op dezelfde datum gelijk is aan het saldo op je bankafschrift. Je vindt er ontbrekende transacties, dubbele transacties, verkeerde bedragen en transacties op de verkeerde rekening mee. Doe het voor elke rekening, elke keer dat je een afschrift ontvangt.
 

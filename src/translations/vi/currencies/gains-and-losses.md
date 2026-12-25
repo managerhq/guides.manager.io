@@ -1,6 +1,7 @@
 ---
 title: "Lãi và lỗ chênh lệch tỷ giá"
 description: "Con số trong Lãi (lỗ) tỷ giá hoán đổi từ đâu ra, đã thực hiện khác chưa thực hiện thế nào, và cách kiểm tra nó."
+sourceHash: "4ab156596423"
 ---
 Nếu bạn có các số dư ngoại tệ, báo cáo thu nhập của bạn có một dòng tên là `Foreign exchange gains (losses)`. Bạn không bao giờ ghi sổ vào đó. Trang này giải thích Manager tính ra con số ấy như thế nào.
 

@@ -2,6 +2,7 @@
 title: "Voorraadproblemen en hoe je ze oplost"
 navTitle: "Voorraadproblemen"
 description: "Negatieve hoeveelheden, een kostprijs van de verkopen van nul, een saldo op Negatieve voorraad afboeking en hoeveelheden die nooit dalen."
+sourceHash: "2d39c5898243"
 ---
 De meeste voorraadproblemen hebben een van deze drie oorzaken: documenten die in de verkeerde volgorde zijn ingevoerd, het selectievakje “Fungeert tevens als”, of eenheidskosten die niet actueel zijn. Deze pagina geeft per symptoom de oplossing.
 

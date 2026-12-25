@@ -1,6 +1,7 @@
 ---
 title: "Tema dan pengaki"
 description: "Ubah rupa invois dan dokumen lain, dan tambah teks seperti butiran bank dan terma di bahagian bawah."
+sourceHash: "6bffc3093548"
 ---
 Tiga perkara menentukan rupa dokumen bercetak:
 

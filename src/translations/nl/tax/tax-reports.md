@@ -2,6 +2,7 @@
 title: "Btw-rapporten en de btw betalen"
 description: "Haal de cijfers voor je btw-aangifte op, controleer ze en leg de betaling aan de belastingdienst vast."
 navTitle: "Btw-rapporten"
+sourceHash: "b35b156167b0"
 ---
 Aan het eind van elk btw-tijdvak heb je twee dingen nodig: de cijfers die je in de aangifte invult, en een boeking van de betaling of de teruggaaf.
 

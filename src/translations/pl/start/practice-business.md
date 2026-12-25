@@ -2,6 +2,7 @@
 title: "Ćwicz w firmie testowej"
 navTitle: "Ćwicz w firmie testowej"
 description: "Utwórz drugą firmę do eksperymentów, żeby błędy nic nie kosztowały. Co wypróbować i jak ćwiczyć na kopii prawdziwych ksiąg."
+sourceHash: "08933ee0bd37"
 ---
 Najbezpieczniej uczyć się Managera albo wypróbować funkcję, której jeszcze nie znasz, w firmie, która nie ma znaczenia. W każdej wersji można prowadzić dowolną liczbę firm, a każda z nich to osobny plik. Nic, co zrobisz w jednej, nie wpływa na drugą.
 

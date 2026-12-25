@@ -1,6 +1,7 @@
 ---
 title: "Cukai pegangan"
 description: "Apabila pelanggan mesti menahan sebahagian daripada jumlah yang mereka terhutang kepada anda dan membayarnya kepada kerajaan, atau anda mesti berbuat demikian terhadap pembekal."
+sourceHash: "342a3184fd9f"
 ---
 Di sesetengah negara, pembayar invois mesti menahan sebahagian peratusan dan membayarnya kepada pihak berkuasa cukai bagi pihak pembekal. Pembekal menerima tunai yang kurang dan mendapat sijil untuk menuntut cukai itu sebagai kredit.
 

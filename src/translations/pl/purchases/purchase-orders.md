@@ -2,6 +2,7 @@
 title: "Oferty zakupu, zamówienia i odbiór towaru"
 navTitle: "Zamówienia i odbiór towaru"
 description: "Pytaj dostawców o ceny, składaj zamówienia i rejestruj przyjęcie towaru niezależnie od faktury."
+sourceHash: "a1ae255f2e3c"
 ---
 Te trzy dokumenty towarzyszą fakturze zakupowej. Żaden z nich nie wpływa na Twoje konta.
 

@@ -1,6 +1,7 @@
 ---
 title: "Tab Ringkasan"
 description: "Cara membaca skrin pertama setiap perniagaan, menetapkan tempoh yang diliputinya dan menggunakannya untuk mencari masalah."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` ialah tab pertama setiap perniagaan. Tab ini memaparkan dua penyata kewangan utama anda bersebelahan, sentiasa terkini:
 

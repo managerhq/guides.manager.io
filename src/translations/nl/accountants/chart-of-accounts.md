@@ -1,6 +1,7 @@
 ---
 title: "Rekeningschema"
 description: "Hoe je je lijst met rekeningen opbouwt. Groepen, subtotalen, de rekeningen die Manager zelf toevoegt en hoe de indeling je rapporten bepaalt."
+sourceHash: "ec0c81c82ef0"
 ---
 Het rekeningschema is de lijst met rekeningen waarover je transacties worden verdeeld. In Manager is het ook de indeling van je tabblad `Summary`, je balans en je winst- en verliesrekening: de volgorde die je hier instelt, is de volgorde waarin ze worden getoond.
 

@@ -1,6 +1,7 @@
 ---
 title: "Het tabblad Overzicht"
 description: "Hoe je het eerste scherm van elk bedrijf leest, de periode instelt die het beslaat en het gebruikt om problemen op te sporen."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` is het eerste tabblad van elk bedrijf. Het toont je twee belangrijkste financiële overzichten naast elkaar, altijd actueel:
 

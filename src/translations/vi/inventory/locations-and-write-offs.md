@@ -1,6 +1,7 @@
 ---
 title: "Vị trí kho, chuyển kho và ghi giảm"
 description: "Theo dõi hàng tồn kho ở nhiều nơi, di chuyển hàng giữa các nơi đó, và ghi nhận hàng bị mất, hư hỏng hoặc đã đem dùng."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Vị trí tồn kho
 

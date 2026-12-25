@@ -1,6 +1,7 @@
 ---
 title: "Tất cả báo cáo"
 description: "Mọi báo cáo có sẵn, xếp nhóm như trên thẻ Báo cáo, kèm nội dung mỗi báo cáo hiển thị và khi nào nên dùng."
+sourceHash: "c36742b912e4"
 ---
 Thẻ `Reports` xếp các báo cáo thành nhóm dưới các tiêu đề. Một báo cáo chỉ xuất hiện khi tính năng mà nó thuộc về đang được sử dụng: báo cáo hàng tồn kho xuất hiện khi bạn có thẻ `Inventory Items`, báo cáo thuế xuất hiện khi bạn có một mã thuế.
 

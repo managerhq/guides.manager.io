@@ -1,6 +1,7 @@
 ---
 title: "Penyata kewangan"
 description: "Cipta penyata untung rugi, kunci kira-kira, penyata aliran tunai dan penyata perubahan dalam ekuiti, dengan lajur perbandingan."
+sourceHash: "3a6493047119"
 ---
 Penyata kewangan ialah laporan yang anda berikan kepada pemilik, bank dan pihak berkuasa cukai. Semuanya terdapat pada tab `Reports` di bawah `Financial Statements`.
 

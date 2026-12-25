@@ -1,6 +1,7 @@
 ---
 title: "Środki trwałe i amortyzacja"
 description: "Rejestruj sprzęt, pojazdy i budynki, rozkładaj ich koszt na lata użytkowania i rozliczaj ich sprzedaż lub likwidację."
+sourceHash: "60f9b8881bfa"
 ---
 Środek trwały to coś, co firma kupuje, aby używać tego przez kilka lat: pojazd, maszyna, komputer, meble, budynek. Jego koszt nie jest kosztem roku, w którym został kupiony. Rozkłada się go na okres użytkowania. Część obciążająca każdy rok nazywa się **amortyzacją**.
 

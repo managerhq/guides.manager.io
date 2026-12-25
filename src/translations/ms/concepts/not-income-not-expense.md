@@ -2,6 +2,7 @@
 title: "Perkara yang bukan pendapatan atau perbelanjaan"
 navTitle: "Bukan pendapatan, bukan perbelanjaan"
 description: "Pinjaman, wang pemilik, peralatan, stok, cukai yang anda kutip dan pemindahan antara akaun. Di mana tempat setiap satunya, dan cara merekodkannya dalam Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 Kebanyakan kesilapan dalam buku akaun perniagaan kecil berpunca daripada meletakkan sesuatu pada penyata untung rugi sedangkan tempatnya ialah kunci kira-kira. Wang yang masuk kelihatan seperti pendapatan. Wang yang keluar kelihatan seperti perbelanjaan. Sering kali, kedua-duanya bukan.
 

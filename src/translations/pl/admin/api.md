@@ -2,6 +2,7 @@
 title: "API i tokeny dostępu"
 navTitle: "API"
 description: "Pozwól innym programom odczytywać i zapisywać dane w Managerze. Co potrafi API, jak uzyskać token dostępu i gdzie znaleźć dokumentację."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager ma interfejs programistyczny, czyli API, dzięki któremu inne programy mogą pracować na Twoich danych: sklep internetowy wystawia faktury, skrypt importuje transakcje, narzędzie raportowe odczytuje salda.
 

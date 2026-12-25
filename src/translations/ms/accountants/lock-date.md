@@ -1,6 +1,7 @@
 ---
 title: "Tarikh kunci"
 description: "Halang transaksi dalam tempoh yang telah selesai daripada ditambah, diubah atau dipadam."
+sourceHash: "39a4e0c0ca23"
 ---
 Oleh sebab Manager menghasilkan laporannya daripada dokumen anda, mengubah dokumen lama akan mengubah laporan lama. Perkara itu berguna selagi sesuatu tempoh masih terbuka dan berbahaya sebaik sahaja tempoh itu telah dilaporkan. Tarikh kunci melindungi tempoh yang telah selesai.
 

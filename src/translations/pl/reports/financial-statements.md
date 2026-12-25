@@ -1,6 +1,7 @@
 ---
 title: "Sprawozdania finansowe"
 description: "Utwórz rachunek zysków i strat, bilans, sprawozdanie z przepływów pieniężnych i zestawienie zmian w kapitale własnym, z kolumnami porównawczymi."
+sourceHash: "3a6493047119"
 ---
 Sprawozdania finansowe to raporty, które przekazujesz właścicielom, bankom i urzędom skarbowym. Znajdują się na zakładce `Reports` pod nagłówkiem `Financial Statements`.
 

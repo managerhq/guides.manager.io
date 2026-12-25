@@ -1,6 +1,7 @@
 ---
 title: "Kit dan pesanan pengeluaran"
 description: "Jual beberapa item sebagai satu pakej, dan tukar bahan menjadi barang siap."
+sourceHash: "874ed90b192b"
 ---
 Dua ciri mengendalikan item yang terdiri daripada item lain. Bezanya satu sahaja: **kit** itu sendiri tidak pernah ada dalam stok, manakala **pesanan pengeluaran** menghasilkan item baharu yang ada dalam stok.
 

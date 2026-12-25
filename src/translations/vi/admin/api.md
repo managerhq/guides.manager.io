@@ -2,6 +2,7 @@
 title: "API và token truy cập"
 navTitle: "API"
 description: "Cho phép phần mềm khác đọc và ghi dữ liệu Manager của bạn. API làm được gì, cách lấy token truy cập và tài liệu tham chiếu nằm ở đâu."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager có một giao diện lập trình, gọi là API, cho phép phần mềm khác làm việc với dữ liệu của bạn: một cửa hàng trực tuyến tạo hóa đơn, một đoạn script nhập giao dịch, một công cụ báo cáo đọc số dư.
 

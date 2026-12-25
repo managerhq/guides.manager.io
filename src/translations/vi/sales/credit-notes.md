@@ -1,6 +1,7 @@
 ---
 title: "Giấy báo có và hoàn tiền"
 description: "Giảm số tiền khách hàng nợ do trả hàng, sai sót hoặc chiết khấu, và trả lại tiền cho khách."
+sourceHash: "d6652e82c708"
 ---
 Giấy báo có là chứng từ ngược với hóa đơn. Nó làm giảm số tiền khách hàng nợ bạn và giảm thu nhập của bạn đúng bằng số tiền đó. Hãy dùng giấy báo có khi:
 

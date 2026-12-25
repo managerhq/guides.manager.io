@@ -1,6 +1,7 @@
 ---
 title: "Akaun bank dan tunai"
 description: "Tambah akaun bank, laci tunai dan kad kredit anda, serta fahami baki yang dipaparkan oleh Manager bagi setiap satunya."
+sourceHash: "cf1b30d7cb99"
 ---
 Akaun bank atau tunai dalam Manager ialah mana-mana tempat perniagaan menyimpan wang: akaun semasa, akaun simpanan, laci tunai, tunai runcit, perkhidmatan pembayaran seperti PayPal, atau kad kredit. Manager melayan kesemuanya dengan cara yang sama.
 

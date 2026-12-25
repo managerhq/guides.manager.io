@@ -2,6 +2,7 @@
 title: "Koniec roku i zyski zatrzymane"
 description: "Manager nie ma zapisu zamykającego. Jak działają zyski zatrzymane, co zrobić na koniec roku obrotowego i lista kontrolna."
 navTitle: "Koniec roku"
+sourceHash: "44fa56712d7b"
 ---
 W wielu systemach księgowych „zamyka się rok”: specjalna procedura przenosi zysk roku do zysków zatrzymanych i zeruje konta przychodów i kosztów. Manager nie ma takiej procedury, bo jej nie potrzebuje.
 

@@ -1,6 +1,7 @@
 ---
 title: "Konta kontrolne"
 description: "Pozycje bilansu, które sumują klientów, dostawców, konta bankowe i inne księgi pomocnicze, oraz sposób ich podziału."
+sourceHash: "9ddcd3f29660"
 ---
 Konto kontrolne to jedna pozycja bilansu, która zastępuje wiele pojedynczych sald.
 

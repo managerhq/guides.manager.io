@@ -1,6 +1,7 @@
 ---
 title: "Leveranciers betalen"
 description: "Boek de betaling van inkoopfacturen, deelbetalingen, vooruitbetalingen en verrekeningen."
+sourceHash: "f6985db32757"
 ---
 Wanneer je de factuur van een leverancier betaalt, boek je een betaling op `Accounts payable`. De kosten zijn al meegeteld toen je de inkoopfactuur invoerde. De betaling mag dus niet nog een keer op een kostenrekening terechtkomen.
 

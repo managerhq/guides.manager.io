@@ -1,6 +1,7 @@
 ---
 title: "Pengguna dan kebenaran"
 description: "Pada edisi pelayan dan edisi awan, beri setiap orang log masuk sendiri dan tentukan apa yang boleh mereka lihat dan lakukan."
+sourceHash: "51271923cc98"
 ---
 Edisi desktop mempunyai seorang pengguna, yang boleh melakukan semuanya, dan tiada log masuk. Tab `Users` di situ hanya memberitahu anda bahawa akses berbilang pengguna memerlukan edisi pelayan atau edisi awan.
 

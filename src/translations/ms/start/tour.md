@@ -1,6 +1,7 @@
 ---
 title: "Kenali selok-belok Manager"
 description: "Bahagian-bahagian skrin, dan butang yang berfungsi dengan cara yang sama pada setiap tab."
+sourceHash: "026399421cb0"
 ---
 Manager kelihatan sama pada setiap skrin. Sebaik sahaja anda tahu cara satu tab berfungsi, anda tahu kesemuanya.
 

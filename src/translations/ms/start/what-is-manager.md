@@ -1,6 +1,7 @@
 ---
 title: "Apakah itu Manager?"
 description: "Apa yang dilakukan oleh Manager, tiga edisi yang ditawarkan, dan edisi mana yang patut dipilih."
+sourceHash: "f8ae63982c3d"
 ---
 Manager ialah perisian perakaunan untuk perniagaan kecil. Anda menggunakannya untuk menghantar invois, merekodkan perbelanjaan anda, menjejaki siapa yang berhutang dengan anda dan kepada siapa anda berhutang, menguruskan stok dan gaji, serta menghasilkan laporan yang diminta oleh akauntan dan pihak berkuasa cukai anda.
 

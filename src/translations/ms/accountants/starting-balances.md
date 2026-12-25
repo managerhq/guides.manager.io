@@ -1,6 +1,7 @@
 ---
 title: "Baki permulaan"
 description: "Cara membawa perniagaan sedia ada ke dalam Manager. Memilih tarikh mula dan memasukkan apa yang anda miliki dan hutang pada hari itu."
+sourceHash: "54928ee58f72"
 ---
 Perniagaan yang baru ditubuhkan tidak mempunyai apa-apa untuk dibawa masuk: langkau panduan ini. Perniagaan yang sudah wujud mempunyai baki bank, invois belum dibayar, stok, peralatan dan hutang pada hari perniagaan itu mula menggunakan Manager. Itulah baki permulaannya.
 

@@ -1,6 +1,7 @@
 ---
 title: "Eigen velden"
 description: "Voeg je eigen velden toe aan formulieren: een inkoopordernummer op facturen, een btw-nummer bij klanten, een serienummer op factuurregels."
+sourceHash: "5227818c96b7"
 ---
 De formulieren van Manager bevatten de velden die elk bedrijf nodig heeft. Met eigen velden voeg je de velden toe die alleen jouw bedrijf nodig heeft.
 

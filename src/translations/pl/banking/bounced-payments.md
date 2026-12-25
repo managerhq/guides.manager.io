@@ -2,6 +2,7 @@
 title: "Płatności odrzucone i cofnięte"
 description: "Co zrobić, gdy czek klienta wraca bez pokrycia albo bank cofa wpłatę, którą masz już zapisaną."
 navTitle: "Płatności odrzucone"
+sourceHash: "15e4fd83a520"
 ---
 Masz zapisany wpływ od klienta. Potem czek wraca bez pokrycia albo bank cofa wpłatę. Klient nadal jest Ci winien pieniądze i księgi muszą to pokazywać.
 

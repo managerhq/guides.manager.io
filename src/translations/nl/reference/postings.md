@@ -1,6 +1,7 @@
 ---
 title: "Wat elke transactie boekt"
 description: "Naslag: de debet- en creditboekingen die Manager uit elk soort document afleidt, inclusief de effecten van btw, voorraad en vreemde valuta."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager slaat documenten op en leidt het grootboek daaruit af. Deze pagina laat zien wat elk document boekt. Gebruik haar om het effect van een document te voorspellen, om een cijfer te verklaren, of wanneer je software schrijft die via de [API](/admin/api/) documenten aanmaakt.
 

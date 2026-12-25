@@ -1,6 +1,7 @@
 ---
 title: "Wpływy i płatności"
 description: "Zapisuj pieniądze przychodzące i wychodzące. Wszystkie pola formularzy oraz typowe przypadki omówione krok po kroku."
+sourceHash: "1afc8d0c0824"
 ---
 **Wpływ** (na ekranach Managera nazywany „Rachunek”) zapisuje pieniądze, które trafiają na konto bankowe lub gotówkowe. **Płatność** zapisuje pieniądze, które z niego wychodzą. Razem obejmują większość tego, co zapisuje mała firma.
 

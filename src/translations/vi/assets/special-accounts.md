@@ -1,6 +1,7 @@
 ---
 title: "Tài khoản đặc biệt"
 description: "Một nơi linh hoạt cho các khoản vay, tiền cọc, tiền giữ lại bảo hành và bất cứ thứ gì khác mà bạn cần nhiều số dư riêng biệt."
+sourceHash: "d98f10bb54f2"
 ---
 Đôi khi bạn cần nhiều tài khoản cùng loại, mỗi tài khoản có số dư riêng, mà chúng không phải là khách hàng, nhà cung cấp, nhân viên hay tài khoản ngân hàng. Tạo cho mỗi cái một tài khoản riêng trong sơ đồ tài khoản sẽ làm bảng cân đối kế toán của bạn rối rắm. Tài khoản đặc biệt giải quyết việc này.
 

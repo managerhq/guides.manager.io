@@ -1,6 +1,7 @@
 ---
 title: "Pracownicy"
 description: "Dodaj osoby, którym wypłacasz wynagrodzenie, i dowiedz się, czym jest saldo, które Manager prowadzi dla każdej z nich."
+sourceHash: "8b2e4ff1237c"
 ---
 Zakładka `Employees` zawiera osoby z Twojej listy płac. Dla każdej z nich Manager prowadzi bieżące saldo: ile firma jest jej winna albo ile ona jest winna firmie.
 

@@ -1,6 +1,7 @@
 ---
 title: "Trường tùy chỉnh"
 description: "Thêm các trường của riêng bạn vào biểu mẫu: số đơn đặt hàng của khách trên hóa đơn, mã số người nộp thuế của khách hàng, số sê-ri trên từng dòng."
+sourceHash: "5227818c96b7"
 ---
 Các biểu mẫu của Manager có sẵn những trường mà doanh nghiệp nào cũng cần. Trường tùy chỉnh (trên màn hình, Manager còn gọi là “dữ liệu tùy biến”) cho phép bạn thêm những trường mà chỉ riêng doanh nghiệp bạn cần.
 

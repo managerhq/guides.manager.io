@@ -1,6 +1,7 @@
 ---
 title: "Wersja serwerowa"
 description: "Uruchom Managera na własnym komputerze, żeby cały zespół mógł z niego korzystać w przeglądarce. Instalacja, opcje i utrzymanie."
+sourceHash: "6dc7d03bb100"
 ---
 Wersja serwerowa to Manager działający jako prywatna witryna na komputerze, nad którym masz kontrolę. Każda osoba z zespołu otwiera go w przeglądarce internetowej i wszyscy pracują w tych samych firmach w tym samym czasie.
 

@@ -1,6 +1,7 @@
 ---
 title: "Bahagian dan projek"
 description: "Dua cara untuk melihat untung bagi sebahagian daripada perniagaan. Bahagian untuk unit yang kekal seperti cawangan, projek untuk kerja yang ada permulaan dan penghujung."
+sourceHash: "bb71ad9292a0"
 ---
 Satu set buku masih dapat menjawab “bagaimana prestasi cawangan Sydney?” atau “adakah kita mendapat untung daripada kerja pengubahsuaian Smith?”. Manager mempunyai dua alat untuk tujuan ini.
 

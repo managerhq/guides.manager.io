@@ -1,6 +1,7 @@
 ---
 title: "Ingebouwde rekeningen"
 description: "Naslag: elke rekening die Manager zelf aanmaakt, waar ze staat, waardoor ze verschijnt en waarvoor ze dient."
+sourceHash: "1efad2ad0ded"
 ---
 Manager voegt rekeningen toe aan je [rekeningschema](/accountants/chart-of-accounts/) zodra je functies gaat gebruiken. Je kunt ze een andere naam en een code geven en ze naar een andere groep verplaatsen. Je kunt ze niet verwijderen zolang de functie die ze nodig heeft in gebruik is. Ze verdwijnen wanneer dat niet meer zo is.
 

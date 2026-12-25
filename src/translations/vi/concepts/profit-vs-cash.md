@@ -1,6 +1,7 @@
 ---
 title: "Lợi nhuận không phải là tiền"
 description: "Vì sao một doanh nghiệp có lãi vẫn có thể hết tiền, cơ sở dồn tích và cơ sở tiền mặt nghĩa là gì, và Manager cho bạn xem cả hai như thế nào."
+sourceHash: "eaab2c916b02"
 ---
 Những người mới làm chủ doanh nghiệp thường nhìn số dư ngân hàng để đánh giá doanh nghiệp đang làm ăn ra sao. Đó là con số không dùng được cho việc này. Một doanh nghiệp có thể có lãi mà vẫn thiếu tiền, hoặc đang lỗ mà số dư ngân hàng vẫn dồi dào.
 

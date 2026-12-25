@@ -1,6 +1,7 @@
 ---
 title: "Inkoopfacturen"
 description: "Voer de facturen in die leveranciers je sturen, zodat de kosten op de juiste datum meetellen en je weet wat je verschuldigd bent."
+sourceHash: "27d4f869ecb0"
 ---
 Een inkoopfactuur is een factuur van een leverancier die je later betaalt. Je maakt haar niet zelf: dat doet de leverancier. Je voert haar in Manager in, zodat je boekhouding de kosten en de schuld laat zien.
 

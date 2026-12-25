@@ -1,6 +1,7 @@
 ---
 title: "Akaun kawalan"
 description: "Baris kunci kira-kira yang menjumlahkan pelanggan, pembekal, akaun bank dan lejar subsidiari anda yang lain, serta cara memecahkannya."
+sourceHash: "9ddcd3f29660"
 ---
 Akaun kawalan ialah satu baris pada kunci kira-kira yang mewakili banyak baki individu.
 

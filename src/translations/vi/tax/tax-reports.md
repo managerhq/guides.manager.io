@@ -2,6 +2,7 @@
 title: "Báo cáo thuế và nộp thuế"
 navTitle: "Báo cáo thuế"
 description: "Lấy số liệu cho tờ khai thuế, kiểm tra chúng, và ghi nhận khoản nộp cho cơ quan thuế."
+sourceHash: "b35b156167b0"
 ---
 Cuối mỗi kỳ tính thuế, bạn cần hai thứ: số liệu để điền vào tờ khai, và bản ghi về khoản nộp thuế hoặc khoản hoàn thuế.
 

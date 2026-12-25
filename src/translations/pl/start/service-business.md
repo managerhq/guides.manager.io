@@ -2,6 +2,7 @@
 title: "Konfiguracja jednoosobowej firmy usługowej"
 navTitle: "Jednoosobowa firma usługowa"
 description: "Konfiguracja dla freelancerów, konsultantów, rzemieślników i innych osób samozatrudnionych, które sprzedają swój czas. Które zakładki włączyć, jakie konta utworzyć i co pominąć."
+sourceHash: "dbb04d141310"
 ---
 Ta konfiguracja jest dla Ciebie, jeśli pracujesz na własny rachunek i sprzedajesz usługi: jako księgowy, prawnik, konsultant, hydraulik, stolarz, serwisant, projektant czy programista. Nie masz zapasów ani pracowników, za zakupy płacisz zwykle od razu i nie masz wspólników.
 

@@ -1,6 +1,7 @@
 ---
 title: "목록과 일괄 도구"
 description: "열을 선택하고, 새 레코드의 기본값을 정하고, 스프레드시트로 내보내고, 여러 레코드를 한꺼번에 만들거나 변경하거나 삭제합니다."
+sourceHash: "38eaa623057d"
 ---
 모든 목록의 오른쪽 아래에 있는 작은 버튼 네 개가 많은 일을 합니다. `Edit columns`, `Form Defaults`, `Batch Operations`, `Copy to clipboard`입니다.
 

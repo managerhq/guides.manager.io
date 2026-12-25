@@ -2,6 +2,7 @@
 title: "Historie, updates en onderhoud"
 navTitle: "Historie en updates"
 description: "Zie wie wat heeft gewijzigd en wanneer, houd Manager up-to-date en begrijp de versienummers."
+sourceHash: "0a3f02673854"
 ---
 ## Historie
 

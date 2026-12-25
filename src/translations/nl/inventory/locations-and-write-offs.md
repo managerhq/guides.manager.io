@@ -1,6 +1,7 @@
 ---
 title: "Locaties, verplaatsingen en afschrijvingen"
 description: "Houd voorraad bij op meer dan één plek, verplaats die ertussen en leg voorraad vast die verloren, beschadigd of verbruikt is."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Voorraadlocaties
 

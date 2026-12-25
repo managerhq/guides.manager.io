@@ -1,6 +1,7 @@
 ---
 title: "Nhập sao kê ngân hàng"
 description: "Tải tệp sao kê từ ngân hàng, nhập vào Manager, rồi biến các dòng thành phiếu thu và phiếu chi đã phân loại."
+sourceHash: "620e975c6a2b"
 ---
 Thay vì gõ từng phiếu thu và phiếu chi, bạn có thể tải một tệp từ ngân hàng về và để Manager tạo chúng. Sau đó bạn cho Manager biết mỗi khoản là cho việc gì.
 

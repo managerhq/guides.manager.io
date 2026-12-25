@@ -1,6 +1,7 @@
 ---
 title: "Làm quen với giao diện"
 description: "Các phần của màn hình, và những nút hoạt động giống nhau trên mọi thẻ."
+sourceHash: "026399421cb0"
 ---
 Manager trông giống nhau trên mọi màn hình. Một khi đã biết một thẻ hoạt động thế nào, bạn biết hết các thẻ còn lại.
 

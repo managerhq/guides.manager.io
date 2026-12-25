@@ -2,6 +2,7 @@
 title: "Các loại số lượng Manager theo dõi"
 navTitle: "Các loại số lượng"
 description: "SL tồn, SL hiện có, SL chờ giao, Số lượng nhận, Số lượng đặt trước và các loại còn lại. Mỗi loại có nghĩa gì, điều gì làm nó thay đổi, và một trình mô phỏng để bạn thử."
+sourceHash: "7a78d14c9cc2"
 ---
 Phần lớn các hệ thống quản lý kho chỉ giữ một con số cho mỗi mặt hàng: có bao nhiêu. Manager giữ nhiều con số, vì câu hỏi “chúng ta có bao nhiêu?” có hơn một câu trả lời trung thực.
 

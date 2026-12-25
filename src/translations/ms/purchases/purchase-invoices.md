@@ -1,6 +1,7 @@
 ---
 title: "Invois belian"
 description: "Masukkan bil yang dihantar oleh pembekal, supaya perbelanjaan diambil kira pada tarikh yang betul dan anda tahu berapa yang anda hutang."
+sourceHash: "27d4f869ecb0"
 ---
 Invois belian ialah bil daripada pembekal yang akan anda bayar kemudian. Bukan anda yang menciptanya: pembekal yang mengeluarkannya. Anda memasukkannya ke dalam Manager supaya buku anda menunjukkan perbelanjaan dan hutang itu.
 

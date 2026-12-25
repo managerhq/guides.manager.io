@@ -1,6 +1,7 @@
 ---
 title: "Edisi pelayan"
 description: "Jalankan Manager pada komputer anda sendiri supaya seluruh pasukan anda boleh menggunakannya daripada pelayar masing-masing. Pemasangan, pilihan dan penjagaan."
+sourceHash: "6dc7d03bb100"
 ---
 Edisi pelayan ialah Manager sebagai laman web peribadi pada komputer yang anda kawal. Semua ahli pasukan anda membukanya dalam pelayar web dan bekerja dalam perniagaan yang sama pada masa yang sama.
 

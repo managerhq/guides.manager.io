@@ -1,6 +1,7 @@
 ---
 title: "Manager là gì?"
 description: "Manager làm được gì, ba phiên bản của nó, và nên chọn phiên bản nào."
+sourceHash: "f8ae63982c3d"
 ---
 Manager là phần mềm kế toán dành cho doanh nghiệp nhỏ. Bạn dùng nó để gửi hóa đơn, ghi lại các khoản chi, theo dõi ai nợ bạn và bạn nợ ai, quản lý hàng tồn kho và tiền lương, và lập các báo cáo mà kế toán viên và cơ quan thuế của bạn yêu cầu.
 

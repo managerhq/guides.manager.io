@@ -1,6 +1,7 @@
 ---
 title: "Wszystkie zakładki"
 description: "Informator: wszystkie zakładki w kolejności, w jakiej się pojawiają, do czego każda służy, czego wymaga i który przewodnik ją wyjaśnia."
+sourceHash: "befda6fa3c38"
 ---
 Zakładki włącza się i wyłącza za pomocą `Customize`, pod listą zakładek. Cztery są włączone zawsze. Zakładka, która zawiera rekordy, pozostaje widoczna nawet po odznaczeniu. Zobacz [Wybierz zakładki](/start/tabs/).
 

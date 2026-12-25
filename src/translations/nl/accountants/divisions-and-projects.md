@@ -1,6 +1,7 @@
 ---
 title: "Divisies en projecten"
 description: "Twee manieren om de winst van een deel van het bedrijf te zien. Divisies voor blijvende onderdelen zoals vestigingen, projecten voor klussen met een begin en een einde."
+sourceHash: "bb71ad9292a0"
 ---
 Ook één boekhouding kan antwoord geven op “hoe doet de vestiging in Sydney het?” of “hebben we geld verdiend aan de verbouwing voor Smith?”. Manager heeft daar twee hulpmiddelen voor.
 

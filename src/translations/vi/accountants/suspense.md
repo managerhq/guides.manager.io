@@ -1,6 +1,7 @@
 ---
 title: "Tài khoản “Đang đợi” (tài khoản tạm treo)"
 description: "Tài khoản “Đang đợi” là gì, những gì đưa số tiền vào đó và cách xử lý hết số dư của nó."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` là nơi Manager đặt một số tiền khi không biết số tiền đó thuộc về đâu. Trong kế toán, đây là tài khoản tạm treo. Nó cho phép bạn lưu công việc còn dang dở mà sổ sách không bị mất cân đối.
 

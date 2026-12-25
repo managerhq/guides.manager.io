@@ -2,6 +2,7 @@
 title: "De hoeveelheden die Manager bijhoudt"
 navTitle: "Soorten hoeveelheden"
 description: "Aanwezige hoeveelheid, Aantal in eigendom, Aantal te leveren, Te ontvangen aantal, Aantal gereserveerd en de rest. Wat ze betekenen, waardoor ze veranderen, en een simulator om het uit te proberen."
+sourceHash: "7a78d14c9cc2"
 ---
 De meeste voorraadsystemen houden één getal per artikel bij: hoeveel er zijn. Manager houdt er meerdere bij, omdat er op de vraag “hoeveel hebben we er?” meer dan één eerlijk antwoord is.
 

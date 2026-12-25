@@ -2,6 +2,7 @@
 title: "Manager ghi sổ kế toán giúp bạn như thế nào"
 navTitle: "Manager ghi sổ kế toán như thế nào"
 description: "Bạn ghi lại việc đã xảy ra dưới dạng phiếu thu, phiếu chi hoặc hóa đơn. Manager chuyển nó thành bút toán kép. Đây là cách hai thứ đó nối với nhau."
+sourceHash: "1e9c951303ec"
 ---
 Các hệ thống kế toán đời cũ, và hầu hết sách giáo khoa, bắt đầu từ sổ nhật ký: bạn viết một bút toán, rồi chuyển nó vào sổ cái. Manager làm theo chiều ngược lại. Bạn ghi lại **việc đã xảy ra**, bằng loại chứng từ mà doanh nghiệp vốn đã có, và Manager suy ra bút toán.
 

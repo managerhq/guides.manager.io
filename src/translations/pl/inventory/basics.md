@@ -1,6 +1,7 @@
 ---
 title: "Podstawy zapasów"
 description: "Czym jest pozycja zapasów, jak ją utworzyć i co się dzieje, gdy ją kupujesz i sprzedajesz."
+sourceHash: "8b1343ea0c40"
 ---
 Pozycja zapasów to coś fizycznego, co kupujesz lub wytwarzasz, przechowujesz i sprzedajesz. Manager śledzi dla niej dwie rzeczy: **ile sztuk** masz i **ile Cię one kosztowały**.
 

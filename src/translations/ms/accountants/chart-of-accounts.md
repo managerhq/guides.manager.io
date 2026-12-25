@@ -1,6 +1,7 @@
 ---
 title: "Carta akaun"
 description: "Cara membina senarai akaun anda. Kumpulan, jumlah kecil, akaun yang ditambah sendiri oleh Manager, dan cara susun atur menentukan laporan anda."
+sourceHash: "ec0c81c82ef0"
 ---
 Carta akaun ialah senarai akaun tempat transaksi anda diasingkan. Dalam Manager, carta ini juga menjadi susun atur tab `Summary`, kunci kira-kira dan penyata untung rugi anda: susunan yang anda tetapkan di sini ialah susunan yang dipaparkan di sana.
 

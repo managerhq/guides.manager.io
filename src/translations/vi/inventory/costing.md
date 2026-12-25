@@ -1,6 +1,7 @@
 ---
 title: "Tính giá hàng tồn kho"
 description: "Cách Manager xác định giá vốn của hàng bạn đã bán. Chi phí trung bình, chi phí đơn vị, và thao tác Điều chỉnh chi phí tồn kho mà bạn cần chạy."
+sourceHash: "88594c6d35e8"
 ---
 Khi bạn bán một mặt hàng, Manager cần biết mặt hàng đó đã tốn của bạn bao nhiêu để có thể hiển thị lợi nhuận. Nếu bạn đã mua cùng một mặt hàng với nhiều mức giá khác nhau theo thời gian, thì áp dụng mức giá nào?
 

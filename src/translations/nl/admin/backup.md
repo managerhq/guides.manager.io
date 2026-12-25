@@ -1,6 +1,7 @@
 ---
 title: "Back-up maken en terugzetten"
 description: "Maak een kopie van een bedrijf die je kunt terugzetten na een fout, een kapotte computer of een diefstal. Hoe vaak, waar je hem bewaart en hoe je hem terugzet."
+sourceHash: "2274e2bbb696"
 ---
 Een back-up is een kopie van één bedrijf in één bestand. Daarmee krijg je je boekhouding terug na een kapotte schijf, een gestolen laptop of een fout die je niet ongedaan kunt maken. Zonder back-up kun je alles kwijtraken.
 

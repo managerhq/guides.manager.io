@@ -1,6 +1,7 @@
 ---
 title: "Sandaran dan pemulihan"
 description: "Buat salinan perniagaan yang boleh dipulihkan selepas kesilapan, komputer rosak atau kecurian. Berapa kerap, di mana hendak disimpan, dan cara mendapatkannya semula."
+sourceHash: "2274e2bbb696"
 ---
 Sandaran ialah salinan satu perniagaan dalam satu fail. Dengan sandaran, anda boleh mendapatkan semula buku akaun anda selepas cakera rosak, komputer riba dicuri, atau kesilapan yang tidak dapat dibatalkan. Tanpa sandaran, anda mungkin kehilangan semuanya.
 

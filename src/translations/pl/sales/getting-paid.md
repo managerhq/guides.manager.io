@@ -1,6 +1,7 @@
 ---
 title: "Otrzymywanie zapłaty"
 description: "Zarejestruj zapłatę klienta za fakturę. Wpłaty częściowe, jedna wpłata za kilka faktur, zaliczki oraz to, jak Manager sam przypisuje wpłaty do faktur."
+sourceHash: "1d26f8855b38"
 ---
 Gdy klient płaci fakturę, rejestrujesz wpływ (Manager nazywa go „Rachunek”). Wpływ trafia na konto `Accounts receivable`, a nie na konto sprzedaży: sprzedaż została już ujęta w chwili wystawienia faktury. Zarejestrowanie jej ponownie jako sprzedaży policzyłoby ją dwa razy.
 

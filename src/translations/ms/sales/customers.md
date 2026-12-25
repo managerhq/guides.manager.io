@@ -1,6 +1,7 @@
 ---
 title: "Pelanggan"
 description: "Tambah orang dan perniagaan yang membeli daripada anda secara kredit, baca jumlah hutang setiap satu, dan hantar penyata."
+sourceHash: "66e975dfe4be"
 ---
 Pelanggan dalam Manager ialah pihak yang anda hantar invois kepadanya dan yang membayar kemudian. Anda tidak memerlukan rekod pelanggan bagi orang yang membayar serta-merta: rekodkan [resit](/banking/receipts-and-payments/) dan taip namanya.
 

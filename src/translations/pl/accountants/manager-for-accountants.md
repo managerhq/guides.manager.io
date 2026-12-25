@@ -1,6 +1,7 @@
 ---
 title: "Manager dla księgowych"
 description: "Czym Manager różni się od innych programów, jeśli znasz już zasadę podwójnego zapisu. Księga główna, konta kontrolne, koniec roku i to, co może zaskoczyć."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Jeśli znasz inne programy księgowe, większość Managera będzie wyglądać znajomo. Kilka decyzji projektowych różni się jednak na tyle, że warto je poznać przed rozpoczęciem pracy. Ta strona je wymienia i odsyła do szczegółów.
 

@@ -1,6 +1,7 @@
 ---
 title: "Motywy i stopki"
 description: "Zmień wygląd faktur i innych dokumentów oraz dodaj u dołu tekst, na przykład dane bankowe i warunki."
+sourceHash: "6bffc3093548"
 ---
 O wyglądzie wydrukowanego dokumentu decydują trzy rzeczy:
 

@@ -2,6 +2,7 @@
 title: "Manager installeren en een bedrijf aanmaken"
 navTitle: "Installeren en een bedrijf aanmaken"
 description: "Download de desktopeditie, installeer die, maak je eerste bedrijf aan en vul de gegevens ervan in."
+sourceHash: "33e4dbfb909d"
 ---
 Deze handleiding gaat uit van de gratis desktopeditie. Gebruik je de cloud- of servereditie, ga dan meteen naar [Een bedrijf aanmaken](#create-a-business): vanaf daar is alles hetzelfde.
 

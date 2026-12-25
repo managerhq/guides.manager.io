@@ -1,6 +1,7 @@
 ---
 title: "E-mail"
 description: "Wysyłaj faktury, wyciągi i odcinki wypłaty prosto z Managera. Konfiguracja serwera pocztowego i pisanie szablonów."
+sourceHash: "ade6c2793dca"
 ---
 Po skonfigurowaniu poczty na dokumentach i raportach pojawia się przycisk `Email`. Kliknięcie go otwiera wiadomość z dokumentem załączonym jako PDF, gotową do wysłania.
 

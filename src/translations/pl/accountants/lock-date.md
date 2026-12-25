@@ -1,6 +1,7 @@
 ---
 title: "Data zablokowania"
 description: "Jak uniemożliwić dodawanie, zmienianie i usuwanie transakcji w zakończonym okresie."
+sourceHash: "39a4e0c0ca23"
 ---
 Ponieważ Manager wylicza raporty z dokumentów, zmiana starego dokumentu zmienia stare raporty. Jest to pomocne, dopóki okres jest otwarty, i niebezpieczne, gdy dane za ten okres zostały już przekazane dalej. Data zablokowania chroni zakończone okresy.
 

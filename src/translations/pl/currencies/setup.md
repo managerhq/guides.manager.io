@@ -1,6 +1,7 @@
 ---
 title: "Konfiguracja walut"
 description: "Ustaw walutę podstawową, dodaj waluty obce i wprowadź kursy walutowe."
+sourceHash: "679d68fe80f9"
 ---
 Ustawienia walut znajdują się w `Settings` → `Currencies`. Składają się z trzech części: `Base Currency`, `Foreign Currencies` i `Exchange Rates`.
 

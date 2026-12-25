@@ -1,6 +1,7 @@
 ---
 title: "Penyata gaji"
 description: "Sediakan butiran penyata gaji, cipta penyata gaji, bayar pekerja, dan serahkan apa yang telah anda potong. Disertai contoh lengkap."
+sourceHash: "594e5123bd7a"
 ---
 Penyata gaji menyatakan apa yang diperoleh seorang pekerja dalam sesuatu tempoh gaji, apa yang dipotong, dan apa yang diterimanya. Dalam buku akaun anda, penyata gaji merekodkan kos gaji dan apa yang anda berhutang kepada pekerja, pihak berkuasa cukai dan pihak lain.
 

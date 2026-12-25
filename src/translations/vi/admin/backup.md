@@ -1,6 +1,7 @@
 ---
 title: "Sao lưu và khôi phục"
 description: "Tạo một bản sao của doanh nghiệp để có thể khôi phục sau một sai sót, khi máy tính hỏng hoặc bị mất trộm. Sao lưu bao lâu một lần, cất ở đâu và cách lấy lại dữ liệu."
+sourceHash: "2274e2bbb696"
 ---
 Bản sao lưu là bản sao của một doanh nghiệp, gói trong một tệp duy nhất. Nhờ nó bạn lấy lại được sổ sách sau khi ổ đĩa hỏng, máy tính xách tay bị mất trộm, hoặc sau một sai sót không thể hoàn tác. Không có nó, bạn có thể mất tất cả.
 

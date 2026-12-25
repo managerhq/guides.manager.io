@@ -2,6 +2,7 @@
 title: "Verkoopoffertes en verkooporders"
 navTitle: "Offertes en orders"
 description: "Verstuur een offerte, zet die om in een order en daarna in een factuur. Waar elk document voor dient en wat de status ervan betekent."
+sourceHash: "a3e31f9e1ec4"
 ---
 Offertes en orders gaan aan de factuur vooraf. Geen van beide heeft invloed op je boekhouding: ze leggen voornemens vast, geen verkopen.
 

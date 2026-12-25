@@ -1,6 +1,7 @@
 ---
 title: "Chọn các thẻ của bạn"
 description: "Một doanh nghiệp mới có bốn thẻ. Hãy bật thêm các thẻ khác khi bạn cần. Nên chọn thẻ nào cho những loại hình doanh nghiệp thường gặp."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager làm được rất nhiều việc, và hầu hết doanh nghiệp chỉ cần một phần trong số đó. Vì vậy một doanh nghiệp mới hiển thị bốn thẻ luôn có mặt:
 

@@ -1,6 +1,7 @@
 ---
 title: "Những giao dịch đầu tiên của bạn"
 description: "Bài hướng dẫn thực hành trong nửa giờ. Thêm một tài khoản ngân hàng, ghi một phiếu chi và một phiếu thu, lập hóa đơn cho khách hàng, nhận tiền thanh toán và đọc kết quả trên thẻ Tổng hợp."
+sourceHash: "a1d2e2c4a81c"
 ---
 Bài hướng dẫn này đưa một doanh nghiệp mới, còn trống, đi qua những việc mà hầu hết doanh nghiệp làm hằng tuần. Nếu muốn, bạn hãy dùng một doanh nghiệp thử: tạo một doanh nghiệp tên là “Thực hành” từ màn hình `Businesses` rồi xóa đi khi xong. Xem [Thực hành trong một doanh nghiệp thử](/start/practice-business/).
 

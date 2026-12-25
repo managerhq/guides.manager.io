@@ -1,6 +1,7 @@
 ---
 title: "Pelaburan"
 description: "Rekodkan saham dan sekuriti lain yang dipegang oleh perniagaan, dan paparkannya pada nilai pasaran."
+sourceHash: "7a347889c95d"
 ---
 Tab `Investments` adalah untuk sekuriti yang dimiliki oleh perniagaan: saham, unit dalam dana, bon. Manager menjejak kuantiti setiap satunya dan memaparkannya pada kunci kira-kira mengikut nilai pasaran.
 

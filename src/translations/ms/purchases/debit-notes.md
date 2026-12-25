@@ -1,6 +1,7 @@
 ---
 title: "Nota debit"
 description: "Rekodkan pengurangan jumlah yang anda hutang kepada pembekal, untuk pemulangan barang, caj berlebihan dan rebat."
+sourceHash: "c7f8e7cf32bd"
 ---
 Nota debit ialah pasangan nota kredit di bahagian belian. Nota ini mengurangkan jumlah yang anda hutang kepada pembekal dan mengurangkan perbelanjaan atau stok yang telah anda rekodkan.
 

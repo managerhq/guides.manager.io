@@ -1,6 +1,7 @@
 ---
 title: "Danh sách và công cụ xử lý hàng loạt"
 description: "Chọn cột, đặt giá trị mặc định cho bản ghi mới, xuất ra bảng tính, và tạo, sửa hoặc xóa nhiều bản ghi cùng lúc."
+sourceHash: "38eaa623057d"
 ---
 Bốn nút nhỏ ở góc dưới bên phải của mọi danh sách làm được rất nhiều việc: `Edit columns`, `Form Defaults`, `Batch Operations` và `Copy to clipboard`.
 

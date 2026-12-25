@@ -1,6 +1,7 @@
 ---
 title: "Akaun khas"
 description: "Tempat yang fleksibel untuk pinjaman, deposit, wang tahanan dan apa-apa lagi yang memerlukan banyak baki berasingan."
+sourceHash: "d98f10bb54f2"
 ---
 Kadangkala anda memerlukan banyak akaun daripada jenis yang sama, masing-masing dengan bakinya sendiri, yang bukan pelanggan, pembekal, pekerja mahupun akaun bank. Mencipta akaun berasingan dalam carta akaun untuk setiap satunya akan menyemakkan kunci kira-kira anda. Akaun khas menyelesaikan masalah ini.
 

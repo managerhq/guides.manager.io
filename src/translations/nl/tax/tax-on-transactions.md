@@ -1,6 +1,7 @@
 ---
 title: "Btw op transacties"
 description: "Een btw-tarief op een regel zetten, bedragen inclusief en exclusief btw, en waar het selectievakje per document verschilt."
+sourceHash: "faf4d62d41a2"
 ---
 Zodra je ten minste één [btw-tarief](/tax/tax-codes/) hebt, verschijnt op de regels van je transacties de kolom `Tax Code`. Kies op een regel een btw-tarief en Manager berekent de btw voor die regel.
 

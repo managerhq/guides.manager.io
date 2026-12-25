@@ -1,6 +1,7 @@
 ---
 title: "Phiếu trả lương"
 description: "Thiết lập các khoản mục lương, tạo phiếu trả lương, trả lương cho nhân viên và nộp những khoản bạn đã khấu trừ. Kèm một ví dụ minh họa."
+sourceHash: "594e5123bd7a"
 ---
 Phiếu trả lương cho biết một nhân viên đã kiếm được bao nhiêu trong một kỳ trả lương, đã bị trừ những gì, và họ thực nhận bao nhiêu. Trong sổ sách của bạn, nó ghi nhận chi phí tiền lương và khoản bạn nợ nhân viên, cơ quan thuế và các bên khác.
 

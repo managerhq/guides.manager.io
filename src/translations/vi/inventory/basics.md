@@ -1,6 +1,7 @@
 ---
 title: "Hàng tồn kho: những điều cơ bản"
 description: "Mặt hàng tồn kho là gì, cách tạo một mặt hàng, và điều gì xảy ra khi bạn mua và bán nó."
+sourceHash: "8b1343ea0c40"
 ---
 Mặt hàng tồn kho là một thứ hữu hình mà bạn mua hoặc làm ra, lưu giữ rồi bán. Manager theo dõi hai điều về nó: bạn đang có **bao nhiêu**, và chúng **tốn của bạn bao nhiêu tiền**.
 

@@ -1,6 +1,7 @@
 ---
 title: "মুদ্রা সেট আপ করুন"
 description: "ভিত্তি মুদ্রা নির্ধারণ করুন, বৈদেশিক মুদ্রা যোগ করুন এবং বিনিময় হার লিখুন।"
+sourceHash: "679d68fe80f9"
 ---
 মুদ্রার সেটিংস আছে `Settings` → `Currencies`-এ। এর তিনটি অংশ: `Base Currency`, `Foreign Currencies` ও `Exchange Rates`।
 

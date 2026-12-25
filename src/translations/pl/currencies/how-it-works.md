@@ -1,6 +1,7 @@
 ---
 title: "Jak działa wielowalutowość"
 description: "Zasady, na których opierają się waluty obce w Managerze, oraz faktura w euro, na której możesz eksperymentować."
+sourceHash: "e65e509fb28f"
 ---
 Jeśli zawsze rozliczasz się tylko w jednej walucie, pomiń tę sekcję. Jeśli masz konto bankowe w innej walucie albo klientów lub dostawców, z którymi faktury i zapłaty są w innej walucie, czytaj dalej.
 

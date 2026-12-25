@@ -1,6 +1,7 @@
 ---
 title: "Noty kredytowe i zwroty pieniędzy"
 description: "Zmniejsz to, co klient jest winien, z powodu zwrotu towaru, błędu lub rabatu, i oddaj pieniądze."
+sourceHash: "d6652e82c708"
 ---
 Nota kredytowa jest odwrotnością faktury. Zmniejsza to, co klient jest Ci winien, i o tę samą kwotę zmniejsza Twój przychód. Wystaw ją, gdy:
 

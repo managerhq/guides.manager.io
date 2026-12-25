@@ -1,6 +1,7 @@
 ---
 title: "Zysk to nie gotówka"
 description: "Dlaczego rentownej firmie mogą skończyć się pieniądze, co oznaczają metoda memoriałowa i kasowa i jak Manager pozwala zobaczyć obie."
+sourceHash: "eaab2c916b02"
 ---
 Początkujący właściciele firm często oceniają kondycję firmy po saldzie konta bankowego. To niewłaściwa liczba do tego celu. Firma może być rentowna i nie mieć gotówki albo przynosić straty przy pokaźnym saldzie w banku.
 

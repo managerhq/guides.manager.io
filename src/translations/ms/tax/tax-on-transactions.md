@@ -1,6 +1,7 @@
 ---
 title: "Cukai pada transaksi"
 description: "Meletakkan kod cukai pada baris, amaun termasuk cukai dan tidak termasuk cukai, dan bagaimana kotak semaknya berbeza antara dokumen."
+sourceHash: "faf4d62d41a2"
 ---
 Setelah anda mempunyai sekurang-kurangnya satu [kod cukai](/tax/tax-codes/), lajur `Tax Code` muncul pada baris transaksi anda. Pilih kod pada sesuatu baris dan Manager mengira cukai bagi baris itu.
 

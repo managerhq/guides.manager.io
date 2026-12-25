@@ -1,6 +1,7 @@
 ---
 title: "E-mail"
 description: "Verstuur facturen, rekeningoverzichten en loonstroken rechtstreeks vanuit Manager. De mailserver instellen en sjablonen schrijven."
+sourceHash: "ade6c2793dca"
 ---
 Zodra e-mail is ingesteld, verschijnt op documenten en rapporten de knop `Email`. Als je erop klikt, opent een bericht met het document als pdf-bijlage, klaar om te versturen.
 

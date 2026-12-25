@@ -2,6 +2,7 @@
 title: "Báo giá và đơn đặt hàng"
 navTitle: "Báo giá và đơn đặt hàng"
 description: "Gửi báo giá, chuyển nó thành đơn đặt hàng rồi thành hóa đơn. Mỗi chứng từ dùng để làm gì và trạng thái của nó có ý nghĩa gì."
+sourceHash: "a3e31f9e1ec4"
 ---
 Báo giá và đơn đặt hàng đi trước hóa đơn. Cả hai đều không ảnh hưởng đến sổ sách của bạn: chúng ghi nhận ý định, không phải doanh thu.
 

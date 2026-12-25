@@ -2,6 +2,7 @@
 title: "Czas rozliczeniowy i koszty do refakturowania"
 navTitle: "Czas i koszty do refakturowania"
 description: "Na bieżąco rejestruj przepracowane godziny i koszty poniesione w imieniu klienta, a później zafakturuj je w jednym kroku."
+sourceHash: "ae06c467bf8b"
 ---
 Jeśli rozliczasz się za godziny albo ponosisz koszty za klienta i potem je na niego przenosisz, potrzebujesz miejsca, w którym te kwoty będą się zbierać do czasu wystawienia faktury. Manager ma takie miejsce dla każdego z tych przypadków.
 

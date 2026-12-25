@@ -2,6 +2,7 @@
 title: "Masalah inventori dan cara membetulkannya"
 navTitle: "Masalah inventori"
 description: "Kuantiti negatif, kos jualan sifar, baki dalam Penghapusan inventori negatif, dan kuantiti yang tidak pernah berkurang."
+sourceHash: "2d39c5898243"
 ---
 Kebanyakan masalah inventori berpunca daripada salah satu daripada tiga sebab: dokumen dimasukkan dalam urutan yang salah, kotak semak “juga bertindak sebagai”, atau kos seunit yang tidak terkini. Halaman ini menyenaraikan simptom dan cara membetulkan setiap satunya.
 

@@ -1,7 +1,8 @@
 # Wording in Manager's own translations that translators questioned
 
 Collected while the guides were translated (machine translation, December 2026). Covered: German, Arabic, Spanish,
-French, Slovak, Portuguese, Italian, Russian, Turkish, Indonesian, Hindi, Japanese and Chinese (Simplified).
+French, Slovak, Portuguese, Italian, Russian, Turkish, Indonesian, Hindi, Japanese, Chinese (Simplified), Dutch,
+Polish, Ukrainian, Korean, Vietnamese, Thai, Malay, Bengali, Persian and Urdu (23 languages).
 These are in Manager's translation files, not in the guides: the guides show whatever Manager shows. Fixing
 them in Manager and running `node scripts/i18n.mjs sync <Manager source>` updates every guide.
 None of this has been reviewed by a native-speaking accountant.
@@ -591,15 +592,622 @@ Inconsistent
 - Payslip → "工资单" but Payslip Items → "工资条项目". Custom Reports → "自订报告" but Custom Report → "自定义报表".
 - Supplier Statements → "供应商声明" but Customer Statements → "客户对帐单". Qty owned → "库存数量" reads like Qty on hand → "现有数量".
 
+## Dutch
+
+Likely wrong
+- Add → "Bij": the "bij / af" of a bank statement, not a button verb. "Toevoegen".
+- To (end of a report period) → "Aan": the email "To". Should be "Tot" or "t/m"; for an inventory location "Naar".
+- Group by → "Rangschik op": means "sort by". "Groepeer op".
+- Groups to collapse → "Groepen om samen te voegen": "groups to merge". "Groepen om in te klappen".
+- Valid for → "Geldig tot": "valid until", but the field is a number of days.
+- Net (due date) → "Na": means "after".
+- Form Defaults → "Standaardformulieren": "standard forms". "Standaardwaarden formulier".
+- Disposed (fixed asset) → "Verwijderd": means "deleted". Elsewhere Disposed fixed asset → "Vervreemd Vast Activum" and Date of disposal → "Datum van desinvestering".
+- Write-off → "Afschrijven"; Inventory Write-offs → "Afschrijvingen Voorraad"; New Write-off → "Nieuwe Afschrijving": the word for depreciation
+  (Depreciation → "Afschrijving"). "Afboeken", "Voorraadafboekingen".
+- Cleared → "Vrijgegeven" ("released"); Cleared balance → "Goedgekeurd saldo" ("approved"): neither means processed by the bank, and they differ. "Verwerkt".
+- Actual balance → "Huidig saldo": "current balance". "Werkelijk saldo".
+- Negative inventory clearing → "Negatieve voorraad afboeking": reads as a write-off. Employee clearing account → "Werknemer rekening": loses "clearing".
+- Pass-through (100%) → "Passeren (100%)": meaningless. Custom % → "Gebruik %": "use %" ("Aangepast %").
+- Impersonate → "Nadoen": "to mimic" ("Inloggen als"). Number Custom Fields → "Eigen Velden Aantal": "aantal" is a quantity ("Getal").
+- Realized investment gains (losses) → "Vermogenswinst op beleggingen": drops "realized" and the losses.
+- Aged Receivables / Aged Payables → "Openstaande Vorderingen" / "Openstaande Schulden": outstanding; the ageing is lost. "Ouderdomsanalyse debiteuren / crediteuren".
+- Tax → "BTW" in every label (Tax payable → "Af te dragen BTW", Tax Transactions → "BTW Transacties"): fits VAT only; yet Tax Amount → "Belastingbedrag".
+- Tax Code(s) → "BTW-tarief" / "BTW-tarieven": "tarief" is a rate, and Rate is "Tarief" too. "Btw-code".
+- Tax Reconciliation → "BTW-overzicht (samenvatting)": "VAT overview (summary)", almost the same as Tax Summary → "BTW-overzicht".
+- Expenses / Income → "Uitgaven" / "Inkomsten": cash words ("Kosten" / "Opbrengsten"); the group labels do use "Lasten groep" / "Baten groep".
+- Gross pay / Net pay → "Bruto Betaling" / "Netto Betaling": "payment" ("Brutoloon" / "Nettoloon"). Bill of materials → "Materiaalbon": a materials slip ("Stuklijst").
+- First in, first out → "First in, First out": left in English. Footers → "Voettekst" and Currencies → "Valuta": the same as the singular.
+- Spelling: Intangible Asset → "Immateriëel Vast Activum" (Intangible asset is "Immaterieel Vast Activum"); Action → "Aktie"; Exact amount → "Precieze bedrag";
+  Bank and Cash Accounts → "Bank en Kasrekeningen" (needs "Bank- en"); Date & Number Format → "Datum & Getal Notatie".
+
+Two English terms, one Dutch word
+- Themes and email templates → "Sjablonen" / "E-mail Sjablonen"; Custom theme and Custom template → both "Eigen sjabloon".
+- New Write-off and New Depreciation Entry → both "Nieuwe Afschrijving". Batch Update and Bulk Update → both "In Bulk Bijwerken".
+- Customers / Suppliers → "Debiteuren/Klanten" / "Crediteuren/Leveranciers": two alternatives with a slash, and half of each repeats the accounts
+  Accounts receivable → "Debiteuren" and Accounts payable → "Crediteuren".
+
+Inconsistent
+- Credit Notes (tab) → "Crediteringen" but Credit Note → "Creditnota", New Credit Note → "Nieuwe Creditnota".
+- Journal Entries → "Memoriaalboekingen" but Recurring Journal Entries → "Terugkerende Journaalposten"; Depreciation Entries → "Journaalposten Afschr. Vaste Activa" and
+  Amortization Entries → "Journaalposten Afschr. Immat. Activa" (abbreviated); New Amortization Entry → "Nieuwe Afschrijvingsregel".
+- Starting Balances → "Beginsaldi" but New Starting Balance → "Nieuwe beginbalans" (an opening balance sheet).
+- Delivery Note → "Pakbon" but Also acts as delivery note → "Fungeert tevens als leveringsbewijs".
+- Expense Claim Payers → "Declaratie Betalers" but New Expense Claim Payer → "Nieuwe declarant" (the person who claims, not who pays).
+- Custom Reports → "Eigen Overzichten" but New Custom Report → "Nieuw Aangepast Rapport". Forecasts → "Prognoses" but Forecast Profit & Loss Statement → "Voorspelling Winst & Verlies Overzicht".
+- Batch Create → "In Bulk Aanmaken"; Batch Operations → "Batchbewerkingen"; Batch Recode → "Batch opnieuw coderen"; Batch View → "Bekijk in batch"; Find & recode → "Zoeken & hercoderen".
+- Payslip → "Loonstrook" but Payslip Totals per Item and Employee → "Totalen Salarisstrook per regel en medewerker" (Employee is "Werknemer").
+- Statement balance → "Saldo overzicht" and Import bank statement → "Importeer bankoverzicht", but Closing balance as per bank statement → "Eindsaldo conform het bankafschrift".
+- Acquisition cost → "Aanschafwaarde"; Fixed assets, at cost → "Vaste Activa - Aanschafprijs"; Intangible assets, at cost → "Immateriële Activa, aanschafprijs".
+- Compounds split or not: Inventory Items → "Voorraad Artikelen" but Inventory Item → "Voorraadartikel"; Bank Rules → "Bank Regels" but Edit Bank Rule → "Wijzig Bankregel";
+  Purchase Quote → "Inkoop Offerte" but Sales Quote → "Verkoopofferte"; also "Goederen Ontvangst", "Loonstrook Items", "Factuur Status", "Regel nummer", "Divisie Uitzonderings Rapport".
+- English-style Title Case in most labels ("Liquide Middelen", "Eigen Vermogen", "Verschuldigd Saldo"), applied unevenly; Dutch uses sentence case.
+
+Awkward (not the profession's terms)
+- Control account → "Controlerekening" ("verzamelrekening"); Cash Flow Statement → "Geldstroomoverzicht" ("Kasstroomoverzicht"); Trial Balance → "Proefbalans" ("Saldibalans").
+- Accrual basis / Cash basis → "Transactiebasis" / "Kasbasis" ("factuurstelsel" / "kasstelsel"); Drawings → "Opnames" ("Privéopnamen").
+
+## Polish
+
+Likely wrong
+- Debit / Credit → „Uznanie (Debit)” / „Obciążenie Kredytowe”; Total debits / Total credits → „Suma uznań” / „Suma obciążeń”: reversed.
+  „Uznanie” is a credit and „obciążenie” a debit. "Winien" / "Ma" (or "Debet" / "Kredyt").
+- Accounting method → „Sposób płatności”: "payment method". Accrual basis → „Rozliczenia okresowe”: accruals. Cash basis → „Raport kasowy”: a cash report.
+  "Metoda rachunkowości", "Metoda memoriałowa", "Metoda kasowa".
+- Receipt / Receipts → „Rachunek” / „Rachunki”: a bill or an account. "Wpływ" / "Wpływy". Also New Receipt → „Nowy Paragon”,
+  Uncategorized Receipts → „Nieskategoryzowane Paragony”, Receipt Rules → „Zasady Paragonu”: „paragon” is a till slip.
+- Payslips → „Wyciągi”: bank statements. "Odcinki wypłaty" (Payslip is „Odcinek wypłaty”).
+- Drawings → „Szkice”: sketches. "Wypłaty właściciela".
+- Earnings (payslip) → „Zyski”: profits. "Składniki wynagrodzenia". Deductions → „Odliczenia”: tax deductions (payroll: "Potrącenia").
+- Financial Statements → „Zeznania finansowe”: testimony, or a tax return. "Sprawozdania finansowe".
+- Intangible assets, at cost → „Nietykalne aktywa, w cenie kosztów”: "untouchable assets". "Wartości niematerialne i prawne, w cenie nabycia".
+- Inventory Write-off → „Spis z natury”: a stocktake. "Odpis zapasów". Inventory Write-offs → „Spisywanie zapasów” ends with a line break.
+- Credit Notes → „Noty kredytowe / obciążeniowe”: „obciążeniowe” are debit notes (Credit Note is „Nota kredytowa”).
+- Balance → „Bilans (Balance)”; Cleared balance → „Rozliczony bilans”; Adjusted closing balance as per bank statement →
+  „Dostosowany bilans końcowy zgodnie z wyciągiem bankowym”: „bilans” is the balance sheet. "Saldo".
+- Balance due → „Należności”: identical to Accounts receivable, and the wrong side on a purchase invoice. "Pozostało do zapłaty".
+- Overdue → „Przedawnione”; Expired → „Przedawniony”: time-barred by law. "Po terminie" / "Wygasły".
+- Aged Receivables / Aged Payables → „Przeterminowane należności” / „Przeterminowane zobowiązania”: overdue, not aged. "Wiekowanie należności / zobowiązań".
+- Customer Statements (Unpaid Invoices) → „Wyjaśnienia Klienta (Nieopłacone Faktury)” (explanations); Customer Statement → „Oświadczenie nabywcy” (declaration);
+  Supplier Statements → „Wyrażenia dostawcy” (expressions); Supplier Statements (Unpaid Invoices) → „Oświadczenia dostawcy (niezapłacone faktury)”. "Wyciąg", "Zestawienie".
+- Inventory Profit Margin → „Inwentaryzacja Marży Zysku”: "stocktake of the profit margin". "Marża zysku na zapasach". Manual (valuation method) → „Instrukcja”: a handbook. "Ręczna".
+- Number Custom Fields → „Liczba pól niestandardowych”: "the number of custom fields". "Pola niestandardowe liczbowe".
+- Form Defaults → „Domyślne formularze”: "default forms". "Wartości domyślne formularzy". Emails → „Adresy email”: "email addresses".
+- Valid for → „Ważny do”: "valid until", but the field is a number of days. By (due date) → „przez”: "by someone". Net → „Netto”.
+- Date of disposal → „Data dyspozycji”: date of an instruction. "Data zbycia". Disposed intangible asset → „Zbyt wartości niematerialnej”: „zbyt” also reads "too".
+- Qty to be available → „Ilość do udostępnienia”: "to be made available". Qty owned → „Ilość posiadanego”: unfinished phrase.
+- Realized investment gains (losses) → „Zyski kapitałowe z inwestycji”: drops "realized" and the losses.
+- Impersonate → „Udawać” (to pretend); Vacuum → „Próżnia”; Pass-through (100%) → „Przejście (100%)”; Obsolete Features → „Cechy przestarzałe” ("traits");
+  Finished item → „Skończony przedmiot”; Out of balance → „Poza równowagą”: literal.
+- Bulk Update → „Duża aktualizacja.”: "big update", with a full stop. Batch Recode → „Przebudowa wsadowa”: "batch rebuild".
+- Typos: Column → „Klumna”; Balanced → „Zbilanswane”; New Total → „Nowy Total”; Net pay → „Netto wynagrodzenie”; Starting balance equity → „Saldo początkowe kapitału własnych”.
+- Grammar: New Intangible Asset → „Nowy Niematerialny Aktywa”; New Inventory Transfer → „Nowy Przenoszenie Zapasów”; New Goods Receipt → „Nowy przyjęcie towarów”;
+  New Withholding Tax Receipt → „Nowy Pokwitowanie z Podatku Dochodowego”; New Recurring Purchase Invoice → „Nowy cykliczny faktura zakupu”.
+- Plural for a singular name: Purchase Invoice → „Faktury zakupowe”; Debit Note → „Noty Debetowe”; Image → „Obrazy”. Singular for a plural: Exchange Rates → „Kurs wymiany”.
+
+Two English terms, one Polish word
+- Depreciation Entries and Amortization Entries → both „Wpisy amortyzacji”; both rates → „Stopa amortyzacji”; both "New ... Entry" → „Nowy wpis amortyzacji”
+  (one Polish word, but two tabs). Yet Depreciation Entry → „Zapis Deprecjacji” and Amortization Entry → „Księgowanie amortyzacji”.
+- Expense Claim and Expenses → both „Wydatki”. Narration and Description → both „Opis”.
+
+Inconsistent
+- Payslip → „Odcinek wypłaty”; New Payslip → „Nowy List Płac”; Payslip Items → „Pozycje na pasku wynagrodzenia”; Payslip Summary → „Podsumowanie listy płac”;
+  New Recurring Payslip → „Nowy cykliczny druk wypłaty”.
+- Expense Claims → „Oświadczenia dotyczące wydatków”; account → „Oświadczenia wydatków”; New Expense Claim → „Nowy wydatek osobisty”;
+  Expense Claims Summary → „Podsumowanie roszczeń kosztów”; Expense Claim Payers → „Osoby płacące roszczenia dotyczące wydatków”.
+- Inventory Items → „Asortyment”; Inventory Item → „Pozycja Zapasów”; Inventory - cost → „Inwentarz - koszt”; Inventory on hand → „Stan magazynu”;
+  Inventory Kits → „Zestawy Inwentaryzacyjne”; Non-inventory Items → „Pozycje poza inwentarzem” but Non-inventory Item → „Pozycja nieinwentaryzowana”.
+- Bank Reconciliation → „Uzgodnienie sald”; Bank Reconciliations → „Bankowe Rozliczenia”; New Bank Reconciliation → „Nowa bankowa rekonsyliacja”.
+- Withholding tax → „Podatek u źródła”; receivable → „Należne zaliczki na podatek dochodowy”; payable → „Podatek odliczony do zapłaty”;
+  Withholding Tax Receipts → „Pokwitowania z podatku dochodowego”.
+- Billable Time → „Czas rozliczeniowy”; account → „Płatny czas”; Billable Time Summary → „Podsumowanie fakturującego czasu”.
+  Billable Expenses → „Koszty do Faktury” but account → „Wydatki podlegające zwrotowi” (reimbursable).
+- Goods Receipt → „Odbiór towaru”; New Goods Receipt → „Nowy przyjęcie towarów”; Also acts as goods receipt → „Może również służyć jako potwierdzenie odbioru towaru”
+  next to Also acts as delivery note → „Pełni również rolę listu przewozowego”.
+- Inter Account Transfers → „Przelewy między kontami”; singular → „Transfer między kontami”; New → „Nowy transfer międzykontowy”.
+  Bank Rules → „Zasady Bankowe” but Edit Bank Rule → „Edytuj regułę bankową”.
+- Fixed asset → „Aktywa trwałe” but Fixed Asset → „Środek trwały”; Disposed → „Zlikwidowany” but Disposed fixed asset → „Zbyte aktywa trwałe”.
+  Capital Accounts → „Rachunki kapitałowe” but Capital Account → „Konto Kapitałowe”.
+- Batch Create → „Tworzenie wsadowe”; Batch Update → „Aktualizacja partii”; Batch Delete → „Usuń seryjnie”; Batch View → „Widok partii” (a batch of goods).
+- Themes → „Szablony” (as Email Templates → „Szablony emaili”) but Custom theme → „Niestandardowy motyw”.
+  Foreign Currencies → „Obce Waluty” but New Foreign Currency → „Nowa Waluta Zagraniczna”.
+
+## Ukrainian
+
+Likely wrong
+- Pending → «Vykdoma»; By (due date) → «Iki»: Lithuanian strings in the Ukrainian file. «Очікує» / «До».
+- Sales Order / Sales Orders / New Sales Order → «Рахунок-Фактура» / «Рахунки-Фактури» / «Новий Рахунок-Фактура»: an invoice, not an order. «Замовлення на продаж».
+- Tax Code / New Tax Code → «Податковий номер» / «Новий Податковий Номер»: a taxpayer identification number. «Код податку».
+  Tax Codes → «Податкові коди користувача» adds "of the user".
+- Capital Accounts → «Баланс руху капіталів і кредитів»: a balance-of-payments term (Capital Account → «Рахунок капіталу» is right).
+  Capital subaccounts / New Subaccount → «Підрахунки капіталу» / «Новий підрахунок»: "counts, tallies". «Субрахунки».
+- Inventory Item → «Склад»: "warehouse". Inventory Items → «Товари складу»; New Inventory Item → «Новий позиція складу» (gender error).
+- Inventory on hand → «Облік складу»: "warehouse accounting", not an asset account. «Запаси». Inventory - cost → «Інвентар - вартість»: «інвентар» is equipment,
+  and not parallel to Inventory - sales → «Продаж товару зі складу».
+- Inventory Cost Correction → «Корекція витрат на інвентаризацію»; Inventory Value Summary → «Підсумок вартості інвентаризації»;
+  Inventory Profit Margin → «Прибуткова маржа інвентаризації»; Inventory Location → «Місцезнаходження інвентаризації»: «інвентаризація» is a stock-take.
+- Negative inventory clearing → «Негативне очищення залишків»: "negative cleaning of balances", meaningless.
+- Earnings (payslip) → «Прибуток»: profit. «Нарахування». Payslip Totals per Item and Employee → «Загальні суми відрядження за кожним пунктом та працівником»:
+  «відрядження» is a business trip.
+- Employee Summary → «Резюме працівника»: the employee's CV. Impersonate → «Відображати»: "to display".
+- Disposed (fixed asset) → «Відмовлено»: "refused". «Вибув» or «Списано».
+- Cleared → «Очищено»: "erased". Cleared balance → «Врегульований баланс»: "settled balance", a different word.
+- Closing balance as per balance sheet → «Закриття балансу згідно з балансом»: "closing of the balance according to the balance".
+  Out of balance → «Поза балансом»: off-balance-sheet.
+- Withholding tax receivable → «Податок на отримання від утримання»; Withholding tax payable → «Податок на виплату до сплати»: unintelligible.
+- Tax payable → «оплачуваний податок»: "tax being paid", lower case. «Податок до сплати».
+- Bill of materials → «Рахунок матеріалів»: "invoice of materials". Batch Create → «Створити партію»: "create a lot of goods".
+- Customer Statements (Unpaid Invoices) → «Заяви клієнтів (Неоплачені рахунки)»; Supplier Statements (Transactions) → «Заяви постачальника (Транзакції)»:
+  «заяви» are applications. «Виписки».
+- Reference / Automatic reference → «Посилання» / «Автоматичне посилання»: a hyperlink. «Номер», «Автоматична нумерація».
+- Business Details → «Адреса компанії»: "company address". Form Defaults → «Форми за замовчуванням»: "default forms".
+- Profit and Loss Statement → «Звіт про доходи»: "income report". «Звіт про прибутки та збитки».
+- Update → «Зберегти»: "save". Remove Business → «Видалити Бізнес»: the same verb as Delete → «Видалити».
+- Net (due date) → «Чистий»; Exact amount → «Точна кількість» (quantity); Rate (tax) → «Тариф» («Ставка»); Pass-through (100%) → «Прохід (100%)»; Vacuum → «Вакуум».
+- Number Custom Fields → «Номер власних полів»; Date Custom Fields → «Дата Користувацькі Поля»: ungrammatical, word for word.
+- Realized investment gains (losses) → «Капітальні прибутки від інвестицій»: drops "realized" and the losses.
+- Line / Lines / Line description → «Лінія» / «Лінії» / «Опис лінії»: a drawn line. «Рядок». Qty on hand → «Кількість на руках» («в наявності»).
+- Grammar: New Payslip → «Новий платіжний відомість»; New Withholding Tax Receipt → «Новий квитанції про утримання податків»;
+  New Recurring Receipt → «Новий повторюваний квитанція»; New Total → «Новий загалом»; Fixed total → «Фіксований загалом»;
+  Coming due → «Наближає термін»; Financing activities → «Фінансові діяльності»; Subgroup of → «Підгрупа з».
+- Typos and Russian forms: Production Orders → «Виробничі замовлвення»; New Supplier → «Новий постачальний»; New Late Payment Fee → «Новий штраф за просрочений платіж»;
+  Days overdue → «Дні прострочки»; Undo → «Відмінити»; Bulk Update → «Груповий апдейт»; Tax Reconciliation → «Податкова реконсиліація»;
+  Closing balance as per bank statement → «Заключний баланс за банківським виписом»; Statement of Changes in Equity → «Звіт по змінам в структурі капіталу».
+- Punctuation and case: From → «Від:»; To → «До:»; Paid from → «Сплачено від:»; Received in → «Отримано на:»; trailing space in Delivery Notes → «Пакувальний Лист »
+  and Production Order → «Виробництво »; lower case in Credit Note → «кредитове авізо», Inter Account Transfers → «міжрахункові перекази», Users → «користувачі», Discount → «знижка».
+
+Two English terms, one Ukrainian word
+- Sales Invoice and Invoice → both «Видаткова накладна» (a goods delivery document; the Invoice field is shown on supplier payments too).
+- Depreciation Entries and Amortization Entries → both «Записи амортизації» (one Ukrainian word, but two tabs). Paid by and Paid → both «Оплачено».
+- Debit Note and Debit Notes → both «дебетовий меморандум». Fixed asset and Fixed Assets → both «Основні засоби». Issue date and Date → both «Дата».
+  Narration and Description → both «Опис».
+
+Inconsistent
+- Receipt → «Квитанція (оплата)»; Receipts → «Отримання»; Receipt Rules → «Правила отримання» but New Receipt Rule → «Нове правило квитанції».
+  Payment → «Оплата» but Payments → «Платежі», New Payment → «Новий платіж».
+- Credit Note → «кредитове авізо»; Credit Notes → «Кредитні ноти»; New Credit Note → «Нова кредитна примітка».
+  Goods Receipt → «Отримання товарів»; Goods Receipts → «Прийняття товарів»; New Goods Receipt → «Новий товарний чек».
+  Delivery Note → «Пакувальний Лист» (a packing list) but Also acts as delivery note → «Також виконує функцію накладної».
+- Bank Reconciliation → «Банківська звірка»; Bank Reconciliations → «Банківські погодження»; New Bank Reconciliation → «Нова банківська відповідність»;
+  Last Bank Reconciliation → «Остання банківська реконсиляція»; Reconciled → «Звірено» but Not reconciled → «Не узгоджено».
+- Expense Claims → «Авансові звіти» but New Expense Claim → «Нова вимога про витрати», Expense Claims Summary → «Підсумок вимог про витрати»,
+  Expense Claim Payers → «Платники витрат за вимогами».
+- Billable Expenses → «Відшкодовувані витрати»; Billable expenses → «Відраховувані витрати» ("deductible"); Billable expense → «Платний витрата» (gender error).
+  Billable Time → «Оплачувані години» but Billable time → «Час для оплати».
+- Inventory kit → «Інвентарний набір»; Inventory Kits → «Комплекти Інвентаризації»; New Inventory Kit → «Новий комплект інвентарю».
+  Non-inventory Item → «Позиція поза інвентарем» but Non-inventory Items → «Елементи, що не є обліковими одиницями».
+- Division → «Відділ» but Divisions → «Підрозділи». Deduction → «Вирахування» but Deductions → «Відрахування». Footer → «Нижній колонтитул» but Footers → «Підвали».
+  Custom Fields → «Спеціальні поля»; New Custom Field → «Нове налаштоване поле»; Text Custom Fields → «Текстові налаштовувані поля».
+- Disposed fixed asset → «Списаний основний засіб» but Disposed intangible asset → «Виведений нематеріальний актив»; Depreciation rate → «Ставка амортизації» but
+  Amortization rate → «Темп амортизації»; Fixed assets - loss on disposal → «Основні засоби - збитки від виведення з експлуатації» but
+  Intangible assets - loss on disposal → «Нематеріальні активи - збитки від вибуття».
+- Late Payment Fees (tab) → «Пеня за прострочений платіж»; account → «Пеня за прострочення платежу»; Late Payment Fee → «Пеня за прострочення оплати».
+  Pending deposits → «Депозити на розгляді» but Pending deposit → «Депозит в очікуванні»; Pending withdrawals → «Очікувані виводи коштів».
+
+## Korean
+
+Likely wrong
+- Credit Note(s) → "약속어음": a promissory note. "대변 메모" (Debit Note is "차변 메모"). Also New Credit Note → "약속어음 생성";
+  Custom credit note title → "맞춤 신용 노트 제목".
+- Credit → "신용": creditworthiness. The ledger side is "대변" (Debit is "차변").
+- Suspense → "미정계좌?": the question mark is in the label, and "계좌" is a bank account. "가계정".
+- Cost of sales → "판매 비용": selling expenses. "매출원가".
+- Unit cost / Average cost / Total cost / Acquisition cost → "단위 비용" / "평균 비용" / "총 비용" / "취득 비용": "비용" is an expense; cost is "원가".
+  Also Inventory - cost → "재고 - 비용", Inventory Cost Correction → "재고 비용 수정".
+- Aged Receivables / Aged Payables → "외상매출금" / "외상매입금": the account names; the ageing is lost. "채권 / 채무 연령 분석".
+- Expense Claim(s) → "청구서": a bill or invoice (New Expense Claim → "청구서 생성"); the account is "비용 청구".
+- Receipt(s) → "영수증": the paper receipt, not money received. "입금".
+- Journal Entry / Journal Entries → "분개장": the journal book; an entry is "분개". New Journal Entry → "전표입력".
+- Customize → "고객화": "customer-isation". "사용자 지정". History → "역사": history as a school subject. "변경 기록".
+- From / To → "발신" / "수신": email sender / recipient, wrong for date ranges and inventory locations.
+- More than → "이상": means "or more"; misleads in bank rule conditions. "초과".
+- Order by → "주문 기준…": a purchase order. Where → "어디에…": "at what place". Query words translated literally.
+- Net / By (due date) → "순수" / "에 의해": "pure" / "by someone". Never → "결코". Rate → "률": a bare suffix. Multiple rates → "다중 요금" (fees).
+- Amortization Entries → "상각분 개입"; Amortization Entry → "상각분 개별 기록": garbled ("개입" is intervention). "상각 분개".
+- Intangible assets - amortization → "무형 자산 - 감가 상각": depreciation. "상각".
+- Accumulated depreciation → "감가상각충당금"; Fixed assets, accumulated depreciation → "고정자산감가상각충당금": an allowance. "감가상각누계액".
+- Operating activities / Financing activities → "운영 활동" / "재정 활동": the cash flow terms are "영업활동" / "재무활동".
+  Direct method / Indirect method → "직접적인 방법" / "간접적인 방법" ("직접법" / "간접법").
+- Realized investment gains (losses) → "투자로 얻은 자본 이득": drops "realized" and the losses.
+- Share of profit → "이익배당금": a dividend. Write-off → "대손상각": bad debts only. Freight-in → "배송비": delivery charge.
+- Name → "성명": a person's full name; accounts, items and reports need "이름".
+- Reference → "참고사항": remarks. "참조 번호". Issue date → "청구일자": billing date. "발행일".
+- Due date → "납기일": a delivery deadline. "지급 기한".
+- Manual (valuation method) → "매뉴얼": a handbook. Line → "선": a drawn line (Lines → "라인"). Hours → "시": o'clock. "시간".
+- Vacuum → "진공"; Impersonate → "역할을 하다" ("to play a role"); Pass-through (100%) → "통과 (100%)"; Reverse charged → "역방향 청구";
+  Obsolete Features → "무용지물 기능" ("useless"): literal.
+- Contribution(s) → "기여": not a payroll word. If bank account is: → "은행 계좌가 있다면:": "if there is a bank account". Are you sure? → "확인".
+- Also acts as goods receipt → "수령 증명서로도 작용합니다" with the quotation marks inside the label; Also acts as delivery note →
+  "배송 명세서로도 사용됩니다." with a full stop and a different noun (Delivery Note is "배송노트").
+- First in, first out → "선입선출 (First in, first out)": English left in. Three labels end with a line break:
+  sale or sale adjustment, Billable Time Summary, Expense Claims Summary.
+- Dictionary forms and sentences as labels: Hide → "숨기다"; Enforce multi-factor authentication → "다요소 인증을 강제하다";
+  Show totals for the period → "기간 동안의 총합을 보여주세요"; Can have pending transactions → "보류 중인 거래가 있을 수 있습니다".
+
+Two English terms, one Korean word
+- Profit and Earnings → both "수익", which means revenue (Income → "수입"; Revised profit → "수정된 이익"). Profit should be "이익".
+- Qty available and Qty to be available → both "사용 가능한 수량". Qty on order → "주문 수량" next to Qty to order → "주문할 수량".
+
+Inconsistent
+- Sales Invoice → "송장"; Sales Invoices → "영업송장"; New Sales Invoice → "판매송장생성".
+- Payment → "결제"; Payments → "지불"; Paid from → "지급계정". Debit Note → "차변 메모"; Debit Notes → "차변 노트"; New Debit Note → "새로운 직불 노트".
+- Goods Receipt → "상품 수령"; Goods Receipts → "상품 수신증"; New Goods Receipt → "새 상품 수령증".
+- Control account → "제어 계정" but New Control Account → "새로운 컨트롤 계정" (profession: "통제계정").
+- Employee → "직원" but Employees → "종업원". Tax Code → "세금코드" but Tax Codes → "세무코드". Capital Account → "자본 계좌" but Capital Accounts → "자본계정".
+- Business(es) → "비즈니스" but Business Name → "사업 이름", Remove Business → "사업 제거". Division(s) → "부문" but New Division → "새로운 부서".
+- Bank Reconciliations → "은행 대조" but Bank Reconciliation → "은행계정조정표"; Reconciled → "조정".
+- Late Payment Fees → "지불 지연 수수료"; account → "지불 연체료"; Late Payment Fee → "늦은 결제 수수료".
+- Pending deposit → "보류 중인 예금" but Pending deposits → "보류 중인 입금"; Pending withdrawal → "대기 중인 출금" but Pending withdrawals → "보류 중인 인출".
+
+## Vietnamese
+
+Likely wrong
+- Bank Reconciliations → "Phí Ngân hàng": "bank charges", identical to the Bank charges account. New Bank Reconciliation → "Phí ngân hàng mới".
+  The singular Bank Reconciliation → "Đối chiếu ngân hàng" is right.
+- Bank Rules → "Phí chuyển khoản": "transfer fee". "Quy tắc ngân hàng" (Edit Bank Rule is "Chỉnh sửa quy tắc ngân hàng").
+- Tax Code / Tax Codes → "Mã số thuế": a taxpayer identification number. "Mã thuế".
+- Aged Receivables / Aged Payables → "Khoản phải thu dài hạn" / "Khoản phải trả dài hạn": long-term receivables / payables.
+  "Tuổi nợ phải thu / phải trả".
+- Statement of Changes in Equity → "Báo Cáo Chuyển Đổi Giá Trị Tài Sản": "asset value conversion report". "Báo cáo thay đổi vốn chủ sở hữu".
+  Capital Accounts Summary → "Báo Cáo Chuyển Đổi Tài Khoản Vốn": the same wrong "conversion".
+- Credit Notes / Debit Notes (tabs) → "Trả hàng" / "Trả hàng nhập": "returns". The singulars are "Giấy báo có" / "Phiếu ghi nợ".
+- Uncategorized Receipts → "Hóa đơn không được phân loại": says "invoices". "Phiếu thu chưa phân loại".
+- Employee → "Tài khoản thanh toán nhân viên": the name of the Employee clearing account. "Nhân viên".
+- Intangible asset → "Tài sản cố định": "fixed asset". "Tài sản vô hình" (as in the Intangible Assets tab).
+- Cost of sales → "Chi phí bán hàng": selling expenses. "Giá vốn hàng bán".
+- Issue date → "Ngày mua hàng": "purchase date". "Ngày phát hành".
+- Starting balance → "Bắt đầu cân đối": meaningless. "Số dư đầu kỳ" (as in Starting Balances).
+- Suspense → "Đang đợi": "waiting". "Tài khoản tạm treo".
+- Drawings → "Rút sec": "cheque withdrawal". "Rút vốn". Funds contributed → "Góp quỹ": "contribute to a fund". "Vốn góp".
+- Consideration received → "Đã nhận xét": "commented". "Số tiền thu được".
+- Withholding tax payable → "Thuế thu nhập chịu trách nhiệm nộp": "income tax one is responsible for paying". "Thuế khấu trừ phải nộp".
+- Withholding Tax Receipts → "Biên lai thuế TNCN": names personal income tax. New Withholding Tax Receipt → "Biên lai Thuế Tạm Thu mới": another wording.
+- Bill of materials → "Hóa đơn nguyên vật liệu": "hóa đơn" is an invoice. "Định mức nguyên vật liệu".
+- Manual (valuation method) → "Sách hướng dẫn": a handbook. "Thủ công". Freight-in → "Giao nhận": "delivery and receipt".
+- Contribution (payslip) → "Đóng góp bởi nhân viên": "contributed by the employee", but it is the employer's contribution.
+- Net / By (due date) → "Tiền thực nhận" / "Bởi": "take-home pay" / "by someone". Never → "Chưa bao giờ": "never yet". Where → "Ở đâu": "at what place".
+- Control account → "Điều khiển tài khoản": a verb phrase, "to control the account". "Tài khoản kiểm soát" (as in Control Accounts).
+- Fixed assets - loss on disposal → "Tài sản cố định - thanh lý": drops "loss". Statement balance → "Số dư": drops "statement".
+  Realized investment gains (losses) → "Lợi nhuận vốn từ đầu tư": drops "realized" and the losses.
+- Negative inventory clearing → "Xóa hàng tồn kho âm": "delete negative inventory". Cleared balance → "Số dư đã thanh toán": "paid balance".
+- Inventory Kits → "Hạng mục tồn kho": "inventory category" (Inventory kit is "Bộ tồn kho"). Custom Reports → "Tùy chỉnh báo cáo":
+  "customise the report".
+- Typos: Actual balance → "Số dư thưc tế" ("thực"); Exact amount → "Số tiền chính các" ("chính xác"); Report Transformation → "Báo báo chuyển đổi";
+  Exclude from copying or cloning → "Loại trừ khỏi sao chép hoặc sao chép"; Are you sure? → "Bạn có chắc chắn ?"; Port → "Cổng TCP/ IP".
+- Broken strings: Intangible assets, accumulated amortization → "Khấu hao lũy kế tài sản vô hình," (trailing comma); New Inventory Unit Cost carries
+  its own quotation marks; New Report Transformation starts with a line break; Inventory Value Summary → "Luân chuyển hàng tồn kho- giá trị".
+
+Two English terms, one Vietnamese word
+- Production Order, Production Orders, Purchase Order, Purchase Orders and Sales Order → all "Đơn đặt hàng" (Sales Orders → "Các đơn đặt hàng");
+  New Production Order, New Purchase Order and New Sales Order → all "Đơn đặt hàng mới". Suggested for Production Order: "Lệnh sản xuất".
+- Depreciation Entries and Amortization Entries → both "Mục nhập khấu hao"; both calculation worksheets → "Bảng tính toán khấu hao";
+  Depreciation rate and Amortization rate → both "Tỷ lệ khấu hao".
+- Qty on order and Qty to order → both "Số lượng đặt hàng". Qty owned → "SL hiện có" reads like Qty on hand → "SL tồn".
+
+Inconsistent
+- Receipts → "Phiếu thu" but New Receipt → "Biên nhận mới"; Payments → "Phiếu chi" but New Payment → "Thanh toán mới".
+- Receipt Rules → "Quy tắc biên lai"; New Receipt Rule → "Quy tắc hóa đơn mới" ("invoice rule"); Payment Rules → "Quy định thanh toán";
+  New Payment Rule → "Quy tắc thanh toán mới".
+- Credit Note → "Giấy báo có" but New Credit Note → "Giấy ghi có mới", Custom credit note title → "Tiêu đề ghi chú tín dụng tùy chỉnh";
+  New Debit Note → "Ghi nợ mới".
+- Profit and Loss Statement → "Báo cáo thu nhập" but (Actual vs Budget) → "Báo cáo lợi nhuận và lỗ (Thực tế so với ngân sách)".
+- Payslip → "Trả lương" ("pay wages"); Payslips → "Phiếu trả lương"; New Payslip → "Phiếu lương mới".
+  Journal Entry → "Bút toán nhật ký" but Journal Entries → "Nhật ký ghi sổ".
+- Division(s) → "Mục theo dõi" / "Các mục theo dõi" but Interdivisional loan → "Khoản vay giữa các bộ phận".
+  Custom Fields → "Các dữ liệu tùy biến" but Number Custom Fields → "Số Trường Tùy Chỉnh".
+- Inventory Items → "Hàng tồn kho" but Inventory Item → "Mục hàng tồn kho"; Inventory Locations → "Vị trí kho" but
+  Inventory Location → "Vị trí tồn kho".
+- Inventory Write-offs → "Ghi giảm hàng tồn kho" but New Write-off → "Xóa sổ mới". Disposed → "Đã loại bỏ" but
+  Disposed fixed asset → "Tài sản cố định đã thanh lý".
+
+Awkward
+- Unit cost / Average cost / Acquisition cost → "Chi phí đơn vị" / "Chi phí trung bình" / "Chi phí mua sắm" (profession: "giá vốn", "nguyên giá");
+  Total cost → "Tổng tiền" ("total money").
+- Form Defaults → "Form mặc định": half English. Inactive → "Hủy kích hoạt" ("deactivate"); Clone → "Bản sao" ("a copy"); Delivered → "Giao hàng" ("deliver").
+
+## Thai
+
+Likely wrong
+- Special Account(s) → "บัญชีออมเพื่อเกษียณอายุ" / "บัญชีออมเพื่อเกษียณอายุหลายอัน": "retirement savings account". "บัญชีพิเศษ".
+- Expense Claim(s) → "ค่าจัดการค่าสินไหมทดแทน": an insurer's "claims handling expense". Also Expense Claims Summary → "สรุปค่าจัดการค่าสินไหมทดแทน",
+  Expense Claim Payers → "ผู้จ่ายเงินค่าจัดการสินไหมทดแทน". The account Expense claims → "เบิกค่าใช้จ่าย" is right.
+- Tabs → "จุดตั้งระยะ": the tab stops of a word processor. "แท็บ".
+- Journal Entry → "รายการปกติของกิจการ": "ordinary items of the business". "รายการบันทึกบัญชี" (the tab is "บันทึกบัญชี").
+- Lock Date → "วันที่ถูกกำหนด": "the date that was set". "วันที่ล็อก".
+- Cost of sales → "ค่าใช้จ่ายในการขาย": selling expenses. "ต้นทุนขาย". Inventory - cost → "สินค้าคงคลัง - มูลค่า": "value", not cost.
+- Billable Time → "วันที่เรียกเก็บเงิน": "billing date". Also Billable time - invoiced → "วันที่เรียกเก็บเงิน - แจ้งหนี้แล้ว",
+  New Billable Time → "สร้างวันที่เรียกเก็บเงินใหม่". "เวลาที่เรียกเก็บเงินได้".
+- Billable expenses → "ค่าใช้จ่ายในการเรียกเก็บเงิน": "the cost of billing". "ค่าใช้จ่ายที่เรียกเก็บได้".
+- Received in → "ได้รับจาก": "received from", the opposite sense. "รับเข้าบัญชี".
+- Order number → "จำนวนการสั่งซื้อ": "order quantity", and identical to Order Amount. Sales price → "ลดราคา": "discount". "ราคาขาย".
+- History → "ประวัติศาสตร์": history as a school subject ("ประวัติ"). Administrator → "ผู้บริหาร": an executive ("ผู้ดูแลระบบ").
+- Inventory Kits / Inventory kit → "ชุดอุปกรณ์ที่ใช้จัดการกับสินค้าคงคลัง": "equipment used to manage inventory". "ชุดสินค้า".
+- Written-off → "การแก้ไขข้อผิดพลาดทางบัญชีแล้ว"; New Write-off → "การแก้ไขข้อผิดพลาดทางการบัญชีใหม่": "accounting error correction".
+  Write-off → "การแก้ไขข้อผิดพลาดทางการบัญชีหรือตัดออก"; Inventory Write-offs → "การปรับปรุงสินค้าคงคลัง" ("adjustment"). "ตัดจำหน่าย".
+- Contributions → "การบริจาค": donations (singular Contribution → "เงินสมทบ" is right). Funds contributed → "เงินสมทบ": the payroll word.
+- Deduction → "รายจ่ายที่สามารถนำมาหักออกจากรายรับ": a tax-deductible expense. Gross pay → "รายจ่ายรวม": "total expenses". Net pay → "การจ่ายสุทธิ".
+- Consideration received → "ได้รับการพิจารณา": "was considered". Disposed → "ทิ้งไปแล้ว": "thrown away".
+  Realized investment gains (losses) → "กำไรทุนจากการลงทุน": drops "realized" and the losses.
+- Batch Recode → "การเรียกคืนจำนวนมาก": "bulk recall". Find & recode → "ค้นหาและบันทึกใหม่": "find and save again".
+- Receipt Rules → "กฎการรับรอง": "certification rules". Bank Rules → "กฎระเบียบของธนาคาร": "the bank's regulations". "กฎธนาคาร".
+- Coming due → "ครบกำหนดชำระเงิน": already due. Days overdue → "วันที่เกินกำหนด": "overdue date". Issue date → "วันที่ส่งออกไป": "date sent out".
+  Cleared balance → "ยอดคงเหลือที่ชำระแล้ว": "paid balance".
+- By (due date) → "โดย": "by someone". Never → "ไม่เคย": "has never". Where → "ณ ที่"; Order by → "สั่งโดย" ("ordered by someone").
+- Manual (valuation method) → "คู่มือ": a handbook. Weighted average cost → "ค่าใช้จ่ายเฉลี่ยถ่วงน้ำหนัก": "expense", not cost ("ต้นทุน").
+- Theme → "หัวข้อ หรือ แนว": "topic or style", two alternatives in one label; New Theme → "เพิ่มหัวข้อใหม่". "ธีม".
+- Import Business → "ธุรกิจนำเข้า": an import-trade business. "นำเข้าธุรกิจ". Investments → "ลงทุน": the verb "invest".
+- Supplier Statements (Unpaid Invoices) → "คำชี้แจงจากผู้ผลิต (ใบแจ้งหนี้ที่ยังไม่ได้ชำระ)": "explanation from the manufacturer"; Supplier is "ผู้จัดจำหน่าย".
+  Also Customer Statements (Unpaid Invoices) → "คำชี้แจงของลูกค้า (ใบแจ้งหนี้ที่ยังไม่ได้ชำระ)"; Customer Statement → "งบการเงินลูกค้า" ("financial statements").
+- Vacuum → "สุญญากาศ"; Protocol → "พิธีสาร" (diplomatic); Alias → "ชื่อเล่น" (nickname); Impersonate → "แอบอ้างตัวเองว่าเป็น";
+  Round decimals → "กลมทศนิยม"; Pass-through (100%) → "ผ่านทาง (100%)"; Reverse charged → "คิดค่าบริการย้อนกลับ": literal.
+- Dictionary definitions as labels: Copy to clipboard → "คัดลอกไปยังเนื้อที่ในหน่วยความจำที่กันไว้เก็บข้อมูลชั่วคราว"; Port → "Port ของ TCP/IP ในการสื่อสาร";
+  Download → "การบรรจุข้อมูลลงเครื่อง"; Forum → "ฟอรั่มหรือที่ประชุมหารือในอินเตอร์เน็ต"; Guides → "คำแนะนำหรือคู่มือ".
+- Plurals marked with "หลายอัน" ("several pieces"): Inter Account Transfers → "การโอนเงินระหว่างบัญชีหลายอัน"; Goods Receipts → "ใบรับสินค้าหลายอัน";
+  Folders → "แฟ้มหลายอัน"; Themes → "หัวข้อ หรือ แนวหลายอัน"; Bank Reconciliations → "การกระทบยอดเงินฝากธนาคารหลายอัน".
+- Stray brackets and spacing: New Credit Note → "(สร้าง)ใบลดหนี้ใหม่"; Profit and Loss Statement (Actual vs Budget) → "งบกำไรขาดทุน('[งบตามจริงvsงบประมาณ)";
+  Fixed assets, accumulated depreciation → "สินทรัพย์ถาวร,ค่าเสื่อมราคาสะสม". Spelling: Balanced / Unbalanced → "สมดุลย์" / "ไม่สมดุลย์" ("สมดุล").
+
+Two English terms, one Thai word
+- Depreciation Entries and Amortization Entries → both "รายการเสื่อมราคา"; Amortization rate → "อัตราการเสื่อมราคา" (yet Amortization → "ค่าตัดจำหน่าย").
+- Inventory Items, Inventory Item and Inventory on hand (account) → all "สินค้าคงคลัง".
+- Narration and Description → both "คำอธิบาย". Earnings and Income → both "รายได้". Email and Emails → both "อีเมล์".
+
+Inconsistent
+- Sales Invoice → "ใบกำกับสินค้า" but New Sales Invoice → "ใบแจ้งหนี้ใหม่"; reports use "ใบแจ้งหนี้การขาย" (Sales Invoice Totals by Customer).
+- Credit Note → "ใบหักหนี้" but Credit Notes → "ใบลดหนี้". Payment → "การชำระหนี้" but Payments → "การชำระเงิน".
+- Receipts → "ใบเสร็จรับเงิน"; New Receipt → "สร้างการรับเงิน"; Uncategorized Receipts → "ใบเสร็จที่ไม่ได้จัดหมวดหมู่".
+- Payslip → "ใบรับเงินเดือน" but Payslips → "สลิปเงินเดือน". Control account → "บัญชีคุมยอด" but Control Accounts → "บัญชีควบคุม".
+  Starting Balances → "ยอดยกมา" but New Starting Balance → "ยอดคงเหลือเริ่มต้นใหม่".
+- Balance Sheet → "งบแสดงฐานะการเงิน" but Closing balance as per balance sheet → "ยอดคงเหลือปิดบัญชีตามงบดุล".
+  Cash Flow Statement → "รายงานกระแสเงินสด" but Cash Flow Statement Groups → "กลุ่มของงบแสดงกระแสเงินสด".
+- Equity → "ส่วนของเจ้าของ หรือ ส่วนทุน" (two alternatives) but Statement of Changes in Equity → "งบแสดงการเปลี่ยนแปลงส่วนของผู้ถือหุ้น".
+- Custom Fields → "ช่องกรอกข้อมูลเพิ่มเติม" but Text Custom Fields → "ฟิลด์ที่กำหนดเองของข้อความ"; Classic Custom Fields → "ฟิลด์ที่กำหนดเองแบบคลาสิก".
+- Footers → "ท้ายเอกสาร"; Footer → "ข้อความท้ายหน้า"; New Footer → "ส่วนท้ายใหม่". Line → "แถว" but Lines → "บรรทัด".
+- Withholding tax → "ภาษีเงินได้หัก ณ ที่จ่าย"; payable → "ภาษีหัก ณ ที่จ่ายที่ต้องชำระ"; receivable → "ภาษีเงินได้หัก ณ ที่จ่าย ของลูกหนี้" ("of the debtor").
+
+## Malay
+
+Likely wrong
+- Paid from → "Bayaran Terima Daripada": "payment received from", the opposite. "Dibayar daripada".
+- Tax payable → "Cukai berbayar": "tax paid". "Cukai kena bayar".
+- Custom income account → "Akaun perbelanjaan khas": says expense account, next to Custom expense account → "Akaun perbelanjaan khusus". "Akaun pendapatan khas".
+- Cash & cash equivalents → "Baki & baki setara": "balance & equivalent balance". "Tunai & kesetaraan tunai".
+- Folders / Folder / New Folder → "Fail" / "Fail" / "Fail Baru": means "file". "Folder".
+- Coming due → "Tempoh berakhir": "period ended", the opposite sense. "Belum sampai tempoh".
+- Net pay → "Jumlah Bayaran": "total payment". "Gaji bersih". Gross pay → "Bayaran kasar" ("Gaji kasar").
+- Amount to pay → "Nilai dibayar": reads "value paid". "Amaun perlu dibayar".
+- Reconciled → "Pelarasan": a noun, "adjustment" (Not reconciled is "Belum diselaraskan"). "Telah diselaraskan".
+- Statement balance → "Penyata baki": word order reversed, "balance statement" ("Baki penyata"). Closing balance as per balance sheet →
+  "Baki penutup mengikut penyata baki" repeats it; the balance sheet is "Kunci Kira-kira".
+- Amortization Entries → "Penyusutan Kemasukan": garbled, "depreciation of admission". "Catatan Pelunasan".
+- Intangible assets, accumulated amortization → "Aset Tak Berwujud, Penyusutan Tertumpu": depreciation, and "tertumpu" is "focused". "pelunasan terkumpul".
+- Intangible assets - amortization → "Aset tidak ketara - penjeluaran": not a word ("pelunasan"). Amortization Calculation Worksheet →
+  "Helaian Kerja Pengiraan Penyusutan": says depreciation.
+- Intangible assets - loss on disposal → "Aset tidak ketara - kehilangan akibat pelupusan": "kehilangan" is losing something;
+  Fixed assets - loss on disposal has the right "kerugian atas pelupusan".
+- Inventory Write-offs → "Pembatalan Inventori": "inventory cancellation" (Write-off → "hapus kira" is right, but lower-case).
+- Negative inventory clearing → "Penghapusan inventori negatif": "elimination"; clearing is "penjelasan" (as in Employee clearing account).
+- Classic Custom Fields → "Padang Klasik Tersuai": "padang" is a grass field.
+- Consideration received → "Pertimbangan diterima": consideration as deliberation ("Balasan diterima"). Narration → "Penceritaan": storytelling ("Keterangan").
+- Realized investment gains (losses) → "Keuntungan modal pada pelaburan": drops "realized" and the losses.
+- Rounding expense → "Penggenapan perbelanjaan": word order reversed, "rounding of expenses". Form Defaults → "Borang lalai": "default form".
+- Aged Receivables / Aged Payables → "Penghutang Lama" / "Pemiutang Lama": "old debtors / creditors". "Pengumuran ...".
+- Billable Time → "Masa Kerja Yang Dibayar" ("working time that is paid"); Billable Expenses → "Perbelanjaan Boleh Dibayar" ("payable"): not billable. "boleh dibil".
+- General Ledger Summary → "Kesimpulan Lejar Am": "conclusion". Inventory Value Summary / Inventory Quantity Summary → "Pergerakan Nilai Inventori" /
+  "Pergerakan Kuantiti Inventori": "movement".
+- Vacuum → "Vakum"; Pass-through (100%) → "Laluan (100%)"; Groups to collapse → "Kumpulan untuk runtuh" (to fall down); Impersonate → "Menyamar sebagai" (dangling "as").
+- Delete → "Hapus" and Remove Business → "Hapus Perniagaan": the same verb for two different actions; Removed Businesses → "Perniagaan yang Dihapuskan".
+- Typos and stray marks: New Project → "Projeck Baru"; Also acts as goods receipt → "Juga bertindak sebagai resit barang." (full stop);
+  Purchase Quotes → "Sebutharga Belian" (Sales Quotes → "Sebut Harga Jualan"); Username → "Katanama"; Currency → "Matawang"; Email → "Emel" but Emails → "E-mel".
+  Left in English: Backup → "Backup"; Undo → "Undo".
+
+Two English terms, one Malay word
+- Earnings (payslip) and Retained earnings → both "Perdapatan terkumpul" (also misspelt: "Pendapatan"). Earnings should be "Pendapatan".
+- Overdue → "Tamat Tempoh" and Expired → "Tamat tempoh". Days overdue has "Hari lewat tempoh". "Lewat tempoh".
+- Drawings and Withdrawal → both "Pengeluaran", which also means production (Production Orders → "Pesanan Pengeluaran"). "Ambilan".
+
+Inconsistent
+- Depreciation → "Susutan Nilai"; Depreciation Entries → "Entri Penyusutan"; Depreciation Entry → "Kemasukan Susut Nilai"; New Depreciation Entry → "Catatan Susutan Nilai baru".
+- Amortization → "Pelunasan" but Amortization Entry → "Kemasukan Amortisasi". Intangible Assets → "Aset Tak Ketara"; Intangible asset → "Aset tidak ketara";
+  Intangible Asset Summary → "Ringkasan Harta Tidak Ketara".
+- Bank Reconciliations → "Pelarasan Bank"; Bank Reconciliation → "Penyesuaian Bank"; Last Bank Reconciliation → "Penyelarasan Bank Terakhir".
+- Billable time → "Masa boleh dibayar"; Billable time - invoiced → "Masa Boleh Dibayar - Difaktur"; Billable time - movement → "Masa boleh dikenakan bayaran - pergerakan";
+  Billable expenses → "Perbelanjaan yang boleh ditagih"; Billable expense → "Perbelanjaan dapat ditaksir".
+- Custom Fields → "Ruangan Khas"; Text Custom Fields → "Medan Teks Kustom"; Number Custom Fields → "Medan Tersuai Nombor".
+  Custom Reports → "Laporan Khas" but New Custom Report → "Laporan Kustom Baru".
+- Invoiced → "Telah diinvois"; Uninvoiced → "Tidak diinvoiskan"; Partially Invoiced → "Separuh Difakturkan" ("faktur" is Indonesian).
+- Withholding tax → "Cukai pegangan"; payable → "Cukai ditahan yang perlu dibayar"; Withholding Tax Receipts → "Resit Cukai Tahanan".
+  Tax Codes → "Kod Percukaian" but Tax Code → "Kod Cukai".
+- Late Payment Fees (tab) → "Fi Lewat Bayar"; account → "Caj lewat bayar"; New Late Payment Fee → "Fi Bayaran Lewat Baru".
+- Footers → "Pengaki"; Footer → "Nota Kaki" (footnote); New Footer → "Kaki Halaman Baru". Extensions → "Penyambungan" but Extension → "Pelanjutan".
+- User Permissions → "Izin Pengguna" but New User Permissions → "Kebenaran Pengguna Baru". Attachments → "Lampiran" but New Attachment → "Kepilan Baru".
+- Deductions → "Pemotongan" but Deduction → "Potongan". Contributions → "Sumbangan" (donations) but Contribution → "Caruman". Employees → "Pekerja" but Employee → "Kakitangan".
+
+## Bengali
+
+Likely wrong
+- Balance Sheet → "আর্থিক বিবরণী": means "financial statement", and nearly the same as Financial Statements → "আর্থিক বিবৃতি". "ব্যালেন্স শিট" or "উদ্বৃত্তপত্র".
+- Assets → "স্থায়ী সম্পদ বিবরণী": "fixed asset statement". "সম্পদ".
+- Accrual basis → "অগ্রিম ভিত্তিক": "advance basis". "বকেয়া ভিত্তিক".
+- Qty to receive → "প্রাপ্ত পরিমাণ": "quantity received", the opposite. "প্রাপ্য পরিমাণ".
+- Amount to pay → "পরিশোধিত টাকা": "amount paid", the opposite. "পরিশোধযোগ্য পরিমাণ".
+- Copy to clipboard → "ক্লিপবোর্ড থেকে অনুলিপি করুন": "copy from the clipboard". "ক্লিপবোর্ডে অনুলিপি করুন".
+- Find & recode → "সন্ধান করুন এবং সংরক্ষন করুন": "find and save".
+- Interdivisional loan → "ব্যাক্তিগত ঋণ": "personal loan", and misspelt. "আন্তঃবিভাগীয় ঋণ".
+- Expense Claim Payers → "ব্যয় দাবিগুলির সংক্ষিপ্ত বিবরনী": "expense claims summary" (Expense Claims Summary is "খরচ দাবিগুলির সংক্ষিপ্ত বিবরণী").
+- New Withholding Tax Receipt → "নতুন কর্তনকৃত কর দায়": "new withholding tax liability".
+- Sales Quotes (tab) → "বিক্রয় মূল্য": "sales price", almost identical to Sales price → "বিক্রয় মুল্য". Sales Quote is "বিক্রয় উদ্ধৃতি",
+  New Sales Quote → "বিক্রয়ের নতুন বাজারদর" ("new market rate of sales").
+- Customer Portals → "নতুন গ্রাহক পোর্টাল"; Production Orders → "নতুন উৎপাদন নির্দেশ": the tab names say "New ...".
+- Book value → "ক্রয়মুল্য": "purchase price", and misspelt. "বহি মূল্য".
+- From / To → "প্রেরক" / "প্রাপক": sender / recipient, wrong for date ranges and inventory locations ("থেকে" / "পর্যন্ত").
+- Coming due → "কারণে আসছে": "coming because of", nonsense. Overdue → "পরিশোধসময়াতীত": a coined word. "মেয়াদোত্তীর্ণ".
+- Consideration received → "বিবেচনা গৃহীত": consideration as deliberation. "প্রাপ্ত মূল্য".
+- Settlement amount → "বিবরণী পরিমাণ": "statement amount". "নিষ্পত্তির পরিমাণ".
+- Due date → "নির্দিষ্ট তারিখ": "specified date". Days overdue → "দিন অতিবাহিত": "days elapsed". Delivery date → "প্রদানের তারিখ": "payment date".
+- Form Defaults → "ডিফল্ট ফর্ম": "default form". Corrupt Database → "দুর্নীতিগ্রস্ত ডেটাবেস": corrupt in the bribery sense.
+- Reorder point → "পুনর্বিন্যাস বিন্দু": "rearrangement point". "পুনরায় অর্ডারের সীমা".
+- Inventory on hand → "সমাপনি মজুদ পণ্য": closing stock. Inventory - cost / Inventory - sales → "মালামাল ক্রয় মুল্য" / "মালামাল বিক্রয় মুল্য":
+  purchase price / selling price.
+- Disposed → "ধ্বংস": destroyed; wrong when the asset is sold. Fixed assets - loss on disposal → "স্থায়ী সম্পদ বিক্রয় জনিত ক্ষতি": "loss on sale".
+- Realized investment gains (losses) → "বিনিয়োগে মূলধন লাভ": drops "realized" and the losses. Realized Currency Gains and Losses → "প্রাপ্ত মুদ্রার মুনাফা ও ক্ষতি"
+  ("received currency"); Unrealized gains → "অবাস্তব লাভ" ("unreal").
+- Payee → "পাওনাদার": creditor. Paid by → "প্রদত্ত" ("given"); Paid from → "থেকে অর্থ দেওয়া"; Received in → "প্রাপ্তি স্থল" ("place of receipt").
+- Cleared → "পরিষ্কৃত" (cleaned); Actual balance → "প্রকৃত হিসাব" ("actual account"); Active → "কর্মক্ষম" (able to work); Rounding → "সমান করুন" ("make equal").
+- Truncated: Inventory Value Summary → "ইনভেন্টরি মূল্যের"; Valid for → "বৈধ"; Copy to → "অনুলিপি"; Subgroup of → "সাব-গ্রুপ";
+  For tax purposes, this is → "ট্যাক্স এর উদ্দেশ্য"; New Late Payment Fee → "নতুন পরিশোধের ফী" (drops "late"); Payslip Summary → "সংক্ষিপ্ত মাসিক বিবরনী" (drops "pay").
+- Customer → "ক্রেতার নাম"; Supplier → "সরবরাহকারীর নাম": "customer's name" / "supplier's name". Address → "ঠিকানা:" with a colon.
+- Spelling: Lock Date → "লাক ডেট"; Business → "ব্যাবসা"; Users → "ব্যাবহারকারী"; Rename → "পুনঃনামকরণ করুণ"; Capital Accounts → "মুলধন হিসাব"; Finished item → "ফিনিশড আইতেম";
+  Qty owned → "পরিমান ওন্ড" (English "owned" in Bengali letters); Inter Account Transfers → "আন্তঃ হিসেবে স্থানান্তর সমুহ"; General Ledger Transactions → "জেনারেল লেজার লেনদে্ন";
+  Issue date → "ইস্যু্র তারিখ"; Amortization → "এমোটাইজেশন"; Custom access → "কাস্টম এক্সেক্স"; New Attachment → "নতুন সুংযুক্তি"; Group by → "গ্রপ দ্বারা"; Backup → "ব্যাকাপ রাখুন";
+  Retained earnings → "রিটেইন্ড আরনিং"; Exclude from copying or cloning carries its own quotation marks.
+
+Two English terms, one Bengali word
+- Qty on order and Order Amount → both "অর্ডারের পরিমাণ" (a quantity and a money value).
+- New Expense Claim Payer and New Expense Claim → both "নতুন ব্যয় দাবি".
+- Customer Portals and New Customer Portal → both "নতুন গ্রাহক পোর্টাল". Receipts and Receipt → both "প্রাপ্তি", yet New Receipt → "নতুন গ্রহণ".
+
+Inconsistent
+- Payments → "প্রদান" but Payment → "পরিশোধ". Customers → "গ্রাহকগণ" but Customer → "ক্রেতার নাম".
+- Starting Balances → "প্রারম্ভিক হিসাব"; New Starting Balance → "নতুন শুরু ব্যালেন্স"; Opening balance → "প্রারম্ভিক ব্যালেন্স"; Closing balance → "সমাপনী জের".
+- Payslips → "বেতন রসিদ"; Payslip → "মাসিক বেতন বিবরনী"; Payslip Items → "পে-স্লিপ আইটেম সমুহ".
+- Bank Reconciliations → "ব্যাংক সমন্বয়" but Bank Reconciliation → "ব্যাংক পুনর্মিলন" (a reunion). Bank Rules → "ব্যাংক নীতি" but Edit Bank Rule → "ব্যাংক বিধি সম্পাদনা করুন".
+- Goods Receipts → "মালামাল প্রাপ্তি"; Goods Receipt → "মালামাল সমুহ প্রাপ্তি"; Also acts as goods receipt → "এটি পণ্য গ্রহণ হিসাবেও কাজ করে".
+- Expense Claims → "ব্যয় দাবী"; Expense Claim → "ব্যয় দাবি"; account Expense claims → "ব্যায় দাবি"; Expense Claims Summary → "খরচ দাবিগুলির সংক্ষিপ্ত বিবরণী".
+- Custom Fields → "পরিবর্তনযোগ্য ক্ষেত্রসমূহ" ("changeable fields") but Custom theme → "কাস্টম থিম"; Themes → "ডিজাইন সমুহ". Footers → "ফুটার" but Footer → "পদটিকা" (footnote).
+- Batch Create → "এক সাথে তৈরি করুন"; Batch Update → "অনেকগুলো এক সাথে আপডেট"; Bulk Update → "একসাথে আপডেট"; Batch Operations → "ব্যাচ অপারেশন".
+
+Awkward
+- Credit → "ক্রেডিট/ বকেয়া"; Equity → "মূলধন/তহবিল"; Trial Balance → "রেওয়ামিল/ট্রায়েল ব্যালেন্স"; General Ledger Summary → "খতিয়ান/লেজারের সারসংক্ষেপ":
+  two alternatives with a slash in one label.
+
+## Persian
+
+Likely wrong
+- Cleared balance → «سرمایه اولیه»: means "initial capital". «مانده قطعی‌شده». Cleared → «پاک شد»: "erased".
+- Retained earnings → «درآمد های محقق شده»: "realised income". «سود انباشته».
+- Accrual basis / Cash basis → «حسابهای غیر نقدی» / «حسابهای نقدی»: "non-cash accounts" / "cash accounts". «مبنای تعهدی» / «مبنای نقدی».
+- Withholding tax → «مالیات»: identical to Tax. Receivable → «مالیات دریافتنی» (word lost); payable → «مالیات قابل پرداخت معاونت»
+  (ends with "deputy", nonsense). «مالیات تکلیفی».
+- Tax Transactions → «مذاکرات مالیاتی»: "tax negotiations". Tax Reconciliation → «مصالحه مالیاتی»: "tax compromise".
+- Acquisition cost → «هزینه ا acquisition»: broken string, half English.
+- Inventory Write-off → «ردیابی موجودی»: "inventory tracking" (the tab Inventory Write-offs is «کسر موجودی انبار»).
+- New Recurring Sales Invoice → «برگشت فاکتور فروش جدید»: "return of a new sales invoice".
+- Bulk Update → «به روز رسانی موجودی»: "inventory update".
+- Create & add another → «ایجاد و افزودن شخص دیگر»: "create and add another person".
+- Intangible Asset Summary → «خلاصه دارایی گمشده»: "lost asset summary".
+- Billable Time / Billable expenses → «زمان قابل پرداخت» / «هزینه های قابل پرداخت»: "payable", not billable. «قابل صورت‌حساب».
+- Bill of materials → «صورت حساب مواد»: "materials invoice". «فهرست مواد».
+- Request for quotation → «درخواست برای نقل قول»: a quotation as a citation. «استعلام قیمت». Also New Recurring Sales Quote → «نقل قول فروش تکراری جدید».
+- Payslip Items → «فیش های حقوقی»: means "payslips" (Payslips is «فیش حقوق»).
+- Qty on hand → «تعداد دستی»: "manual count". Qty owned → «تعداد دارایی»: "asset count".
+- Bank Reconciliations → «عدم مغایرت‌های بانکی» ("non-discrepancies"); Bank Reconciliation → «مصالحه بانک» ("compromise");
+  New Bank Reconciliation → «اصلاح بانکی جدید» ("correction"). Reconciled → «تسویه شده»: "settled".
+- Closing balance as per balance sheet / bank statement → «مانده پایان دوره برای هر ترازنامه» / «... برای هر صورت حساب بانک»: "as per" became "for each".
+- Due date → «تاریخ بازپرداخت»: "repayment date". Balance due → «مانده معوق»: "overdue balance". Net / By (due date) → «خالص» / «توسط»: wrong sense.
+- Aged Receivables / Aged Payables → «حسابهای دریافتنی معوق» / «حسابهای پرداختنی معوق»: overdue, not aged.
+- Fixed assets - loss on disposal → «دارایی های ثابت - ضرر در دفع»; Date of disposal → «تاریخ دفع»: «دفع» is waste disposal. «واگذاری».
+  Disposed → «مستغنی شده» ("made needless").
+- General Ledger Transactions → «تراکنش های دفتر معین»: «دفتر معین» is the subsidiary ledger. «دفتر کل».
+- Order Amount → «مقدار سفارش»: "order quantity", but it is a money value.
+- Available credit / Credit limit → «بستانکاری موجود» / «حد بستانکاری»: credit as the credit side of an account. «اعتبار».
+- Consideration received → «دریافت در نظر گرفته شده» ("receipt taken into account"); Realized Gain → «سود واقعی» ("real profit");
+  Realized investment gains (losses) → «سود سرمایه از سرمایه گذاری ها» (drops "realized" and the losses).
+- Statement balance → «مانده»: loses "statement". Find & recode → «جستجو و ثبت»: loses "recode". Negative inventory clearing → «تراز منفی موجودی»: loses "clearing".
+- Forecast Profit & Loss Statement → «پیش بینی صورتحساب سود و زیان»: «صورتحساب» is an invoice.
+  Customer Statements (Unpaid Invoices) → «بیانیه مشتری (فاکتورهای پرداخت نشده)»: «بیانیه» is a declaration.
+- Vacuum → «خلاء»; Impersonate → «تقلید کردن» ("to imitate"); Pass-through (100%) → «گذرگاه (100%)»; Reverse charged → «شارژ معکوس»;
+  Obscure Mode → «حالت مبهم»: literal. Test email settings → «تنظیمات ایمیل آزمایشی»: "trial email settings", not an action.
+- Typos and broken strings: Starting Balances → «مانده های انتدای دوره» (ابتدای); Access Tokens → «توکن های دستریابی» (دسترسی);
+  Purchases → «خرید های» (dangling plural suffix); Lock Date → «تاریخ قفل/بلوکه» and New Inventory Item → «موجودی کالا/اموال جدید» (two alternatives with a slash);
+  invisible direction marks inside Assets, Batch Update and Production Orders.
+
+Two English terms, one Persian word
+- Inventory Item and Inventory on hand (account) → both «موجودی کالا».
+- Depreciation Entries and Amortization Entries → both «ورودی های استهلاک»; both calculation worksheets → «برگه محاسبه استهلاک».
+- Equity → «سرمایه»: the word for capital, as in Capital Accounts → «حساب‌های سرمایه». «حقوق مالکانه».
+
+Inconsistent
+- Journal Entry → «سند روزانه»; New Journal Entry → «سند روزنامه جدید»; Journal Entries → «ثبت های دفتر روزنامه».
+- Credit Note → «یادداشت بستانکار»; Credit Notes → «یادداشت اعتبار»; New Credit Note → «یادداشت بستانکاری جدید»; Custom credit note title → «عنوان سفارشی اعلامیه اعتباری».
+- Custom Fields → «زمینه های سفارشی»; Number Custom Fields → «زمینه های سفارشی شماره»; Text Custom Fields → «متن فیلدهای سفارشی»; Checkbox Custom Fields → «فیلدهای سفارشی چک باکس».
+- Footers → «پابرگ ها»; Footer → «پانویس» (footnote); New Footer → «فوتر جدید».
+- Currency → «پول رایج»; Currencies → «ارزها»; Base Currency → «واحد پول اصلی»; Foreign Currency → «ارز جانبی» ("side currency").
+  Exchange rate → «نرخ مبادله» but New Exchange Rate → «ایجاد نرخ تبادل».
+- Inventory Items → «موارد موجودی کالا»; Inventory - cost → «فهرست موجودی - هزینه»; Inventory kit → «بسته فهرست موجودی» ("inventory list").
+  Inventory Location → «موقعیت موجودی» but Inventory Locations → «مکان های موجودی کالا».
+- Expense Claims → «مطالبه هزینه ها»; Expense Claim Payers → «پرداخت کنندگان درخواست هزینه»; New Expense Claim Payer → «پرداخت کننده جدید ادعای هزینه».
+- Batch Create / Delete / View → «ایجاد دسته» / «حذف دسته» / «مشاهده دسته» ("create a batch") but Batch Operations → «عملیات دسته‌ای», Batch Recode → «تغییر کد دسته‌ای».
+
+## Urdu
+
+Likely wrong
+- Debit / Credit → «وصولی» / «ادائیگی»: "collection" / "payment", and Credit is identical to Payment → «ادائیگی». Manager itself has «ڈیبٹ نوٹ» / «کریڈٹ نوٹ».
+- Default Inventory Location → «پہیہ تبدیلی کے لیے ہماری ویب ایپ اور 'مدیر ایپ ترتیب' میں صارف کی مالک خصوصیات کو ترتیب دیں»:
+  an unrelated sentence about "our web app"; the wrong string.
+- Interest received → «حرام کمائی»: "forbidden (sinful) earnings". «وصول شدہ سود».
+- Retained earnings → «مقررہ آمدنی»: "fixed income". «محفوظ شدہ منافع».
+- Less than → «کم سے کم»: "at least"; misleads in bank rule conditions. «سے کم».
+- Balance Sheet → «تختہ میزان/آمدن اور خرچ کا گوشوار»: the second half means "income and expense statement" and is cut off.
+- Uninvoiced → «بلا مقابلہ۔»: "unopposed", with a full stop. Invoiced → «رسید شدہ» but Partially Invoiced → «جزوی طور پر انوائس کیا گیا».
+- Reports → «کھاتوں کی خبریں»: "news of the accounts". New Report → «نئی دستاویز»: "new document". «رپورٹس».
+- Suspense → «نامعلوم»: "unknown". Currencies → «سکے»: "coins"; Foreign Currencies → «خارجی معیاری اکائیاں» ("foreign standard units").
+- Paid from → «کس نے ادا کئے»: "who paid". Received in → «موصول ہوئے»: "received", loses the account.
+- Written-off → «لکھا ہوا»: "written". Inventory Write-offs → «انوینٹری لکھیں»: "write inventory". New Write-off → «نیا اثاثہ کم کریں».
+- Also acts as delivery note → «کسٹمر نوٹ کے طور پر بھی کام کرتا ہے»: says "customer note".
+  Also acts as goods receipt → «بھی رسید مال کے طور پر کام کرتا ہے»: broken word order.
+- Pending withdrawals → «معلق انسداد» ("prevention"); Pending withdrawal → «موجودہ نکسی»; Pending deposits → «زیر التوا ذخائر» ("reserves").
+- Fixed assets - depreciation → «فکسڈ اثاثے - استحصال»: "exploitation". Fixed assets, accumulated depreciation → «قائم/فکسڈ اثاثے, مکمل فرسودگی»:
+  "complete depreciation". Fixed assets, at cost → «جمود اثاثے، قیمت پر»: "stagnation assets".
+- Intangible assets - amortization → «املاک اثاثہ»: "property asset". Intangible assets, accumulated amortization → «غیر مادی اثاثے - جمع شدہ قرضہ جات»:
+  "accumulated loans". Intangible Asset → «غیر منقولہ اثاثہ»: "immovable asset".
+- Consideration received → «موصولہ سوچ بچار»: "deliberation received". Book value → «اصل کاروباری سرمايہ/بک ویلیو»: first half is "original business capital".
+- Realized investment gains (losses) → «سرمایہ کاری پر سرمایہ کی حاصل»: drops "realized" and the losses, and ends with a line break.
+- Capital Account and Capital subaccounts → both «بڑے ذیلی اکاؤنٹ»: "big sub-accounts". Capital Accounts → «سرمايہ کھاتہ» (singular).
+- Contributions → «حصص»: "shares". Payslip Items → «رسید تنخواہ»: "salary receipt". Drawings → «نکالنا»: the infinitive "to take out".
+- Billable Expenses (setting) → «قابل ضمانت اخراجات»: "bailable expenses". The account is «قابل بل اخراجات».
+- Purchase Quotes → «خریداری کے اقتباسات»: "excerpts". Purchase Quote → «خریداری کی قیمت»: "purchase price". Request for quotation → «اقتباس کے لئے درخواست».
+- Production Orders → «پیداواری ترتیبات»: "production settings" (Settings → «ترتیبات»). Reorder point → «دوبارہ ترتیب دینے کا نقطہ»: "re-arranging point".
+- Accrual basis / Cash basis → «اضافہ کاری لین دین» / «نقد لین دین»: "transactions", not "basis".
+- Cost of sales → «فروخت کی مالیت»: "value of sales". Negative inventory clearing → «منفی انوینٹری کی صفائی»: "cleaning".
+- Employee clearing account → «ملازم تبادلہ آمدن کھاتہ»; Expense Claim Payers → «دعویٰ ادا کرنے والے اخراجات» ("expenses that pay a claim");
+  Taxable Sales per Customer → «گاہک فی سیلز ٹیکس» ("customer per sales tax"): unintelligible.
+- Withholding Tax Receipts → «محفوظ کردہ ٹیکس کی رسیدیں»: "saved tax". Early payment discount → «ابتدائی ادائیگی کی چھوٹ»: "initial payment".
+- Backup → «متبادل/بیک اپ» ("alternative"); Update → «تازہ کریں» ("refresh"); Port → «بندرگاہ» (seaport); Every → «ہر کوئی» ("everyone"); Alias → «الیاس» (a personal name).
+- From / To → «منجانب» / «بجانب»: sender / addressee, wrong for dates and locations. Where → «کہاں…»: "at what place".
+- Typos: «نقدی اور متبال نقدی» (متبادل); Accounting method → «کھاتون کے طریقہ کار»; Rounding expense → «رائڈنگ خرچ»; Minutes → «مینٹ»;
+  Date of disposal → «تلفی/ڈسپوسل کی تایخ»; Login → «لاگن کریں»; Weighted average cost → «اوست کی اوسط لاگت»; «قابل بل کھرچ - لاگت»;
+  Sales Orders → «فروخت کے احکامات/آڈڑز»; Delivery Notes → «یاداشت ترسیل/ڈیلیوڑی نوٹس»; New Sales Invoice → «نیا ‏فروخت رسيد/پل بنائيے» («پل» for «بل»).
+- Stray characters: Equity → «سرمایہ‏» and Until → «جبتک‏» end with an invisible direction mark; Find & recode → «تلاش کریں اور دوبارہ کوڈ کریں۔»
+  and Add non-inventory cost into production end with a full stop; Inventory Items → «اسٹاک اشیأء» (hamza).
+- Grammar: New Payment → «نیا ادائیگی»; New Investment → «نیا سرمایہ کاری»; New Project → «نئی پروجیکٹ» (gender); Until further notice → «مزید اطلاع کے تک»;
+  If paid within → «اگر اندر ادائیگی کی جائے»; Email Templates → «ای میل کے سانچوں»; New Inter Account Transfer → «کھاتوں کے درمیان منتقلی» (no "New").
+- Two alternatives with a slash in one label: Customers → «گاہک/خریدار»; Suppliers → «سپلائر/فراہم کنندہ»; Code → «ضابطہ/کوڈ»; Edit → «ترمیم / تبدیلی»;
+  Item → «چیز/شے»; Payee → «وصول کنندہ / لینے والا»; Tax payable → «ٹیکس/محصول واجب الادا»; Statement → «گوشوارہ/سٹیٹمنٹ».
+
+Two English terms, one Urdu word
+- Sales Invoice → «رسید فروخت», Purchase Invoice → «رسید خریداری», Invoice → «رسید/بل» and Receipt → «رسید»: invoice and receipt share one word.
+  Receipts → «رسیدیں/بل» adds "bill". Suggested for invoice: «انوائس».
+- Custom Field → «مرضی کا شعبہ/فیلڈ» and Division → «شعبہ»: «شعبہ» for two things.
+- Qty on hand → «دستیاب تعداد» and Qty available → «دستیاب مقدار»: both "available quantity". Market price → «بازار کی قیمت» and Market value → «بازاری قیمت».
+
+Inconsistent
+- Fixed Assets → «قائم اثاثہ جات»; Fixed asset → «جمودات مستقلہ»; Fixed Asset → «فکسڈ /قائم اثاثے».
+- Depreciation → «فرسودگی/گھٹاؤ»; Depreciation rate → «مالیت کمی کی شرح»; Depreciation Entries → «زوال کی اندراجات»;
+  Amortization Entries → «مالیت کی کمی کی اندراجات»; Amortization rate → «قسط بندی کی شرح» ("instalment rate").
+- Bank Reconciliation → «بنک مصالحت/ریکونسیلیشن»; Bank Reconciliations → «بینک میلان»; Tax Reconciliation → «ٹیکس مصالحتی».
+- Tax Code → «محصول ضابطہ/ٹیکس کوڈ» but Tax Codes → «ضابطہ محصول». Theme → «موضوع» ("topic") but Themes → «تھیمز». Footer → «فوٹر» but Footers → «فٹرز».
+- Late Payment Fees (tab) → «دیر سے ادائیگی کی فیس» but account → «تاخیر ادائیگی جرمانہ». Billable Time → «قابل بل وقت» but Billable time → «بل کے قابل وقت».
+
 ## Labels with no translation (shown in English on translated pages)
 
-The same in all thirteen languages.
+The same in all twenty-three languages.
 
 Confirmed as missing by the term command: `Forgot password?`, `Custom Buttons`, `New Custom Button`, `Tax Totals`,
 `Employee Statements (Transactions)`, `Profit and Loss Statement by Group`, `Balance Sheet by Group`.
 
 Reported by translators, but not in the term list at all, so the command cannot confirm them: `Immediate`, `Days`,
-`Go to Customer Portal`, `Template`, `Reply-to`, `Units`, `Telephone`, `Transaction Date`; desktop menu items `File`, `Help`,
+`Go to Customer Portal`, `Template`, `Reply-to`, `Units`, `Telephone`, `Transaction Date`, `API`; desktop menu items `File`, `Help`,
 `About`, `Change Data Folder...`, `Reset Data Folder`; the combined permission levels `View, Create`, `View, Create, Update`,
 `View, Create, Update, Delete`; the equation options `Assets - Liabilities = Equity`, `Assets = Liabilities + Equity`,
 `Assets = Equity + Liabilities`.

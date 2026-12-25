@@ -1,6 +1,7 @@
 ---
 title: "Akaun Tergantung"
 description: "Apa itu akaun Tergantung, perkara yang memasukkan amaun ke dalamnya, dan cara mengosongkannya."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` ialah tempat Manager meletakkan sesuatu amaun apabila Manager tidak tahu ke mana amaun itu patut pergi. Akaun ini membolehkan anda menyimpan kerja yang belum siap tanpa menyebabkan buku menjadi tidak seimbang.
 

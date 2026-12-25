@@ -1,6 +1,7 @@
 ---
 title: "Phiếu giao hàng"
 description: "Ghi nhận hàng rời khỏi cơ sở của bạn tách riêng với việc lập hóa đơn cho số hàng đó."
+sourceHash: "59d324a9d52e"
 ---
 Phiếu giao hàng liệt kê hàng hóa đã bàn giao cho khách hàng. Trên phiếu có số lượng và không có giá. Phiếu đi kèm với hàng, và khách hàng ký vào đó.
 

@@ -1,6 +1,7 @@
 ---
 title: "Thiết lập tiền tệ"
 description: "Đặt loại tiền tệ mặc định, thêm ngoại tệ và nhập tỷ giá hối đoái."
+sourceHash: "679d68fe80f9"
 ---
 Phần thiết lập tiền tệ nằm ở `Settings` → `Currencies`. Có ba phần: `Base Currency`, `Foreign Currencies` và `Exchange Rates`.
 

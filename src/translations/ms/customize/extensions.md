@@ -1,6 +1,7 @@
 ---
 title: "Sambungan"
 description: "Tambahan yang menyediakan cukai negara anda, membina carta akaun, membekalkan tema dokumen, dan banyak lagi."
+sourceHash: "388f8d754fd8"
 ---
 Sambungan menambah perkara yang tidak terbina dalam Manager untuk semua orang: persediaan cukai dan penyata cukai khusus negara, carta akaun siap pakai, reka bentuk dokumen, dan alat untuk tugas tertentu.
 

@@ -1,6 +1,7 @@
 ---
 title: "Wszystkie ustawienia"
 description: "Informator: wszystko, co znajduje się na zakładce „Ustawienia”, w kolejności wyświetlania, z opisem działania i przewodnikiem, który to wyjaśnia."
+sourceHash: "6cd77df801e3"
 ---
 Zakładka `Settings` pokazuje kafelki w kolejności alfabetycznej. Używane znajdują się na górze; te, z których jeszcze nie korzystasz, są wyszarzone pod linią. Niektóre pojawiają się dopiero po włączeniu zakładki, od której zależą.
 

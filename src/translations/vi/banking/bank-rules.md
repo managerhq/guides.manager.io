@@ -1,6 +1,7 @@
 ---
 title: "Quy tắc ngân hàng"
 description: "Dạy Manager tự phân loại các giao dịch ngân hàng đã nhập bằng cách so khớp các từ trong phần mô tả của chúng."
+sourceHash: "aab639849be3"
 ---
 Một quy tắc ngân hàng nói rằng: “khi một giao dịch nhập từ sao kê trông như thế này thì phân loại nó như thế kia”. Sau vài tháng xây dựng quy tắc, phần lớn mỗi lần nhập sẽ tự được phân loại.
 

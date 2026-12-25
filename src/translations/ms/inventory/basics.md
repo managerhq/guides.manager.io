@@ -1,6 +1,7 @@
 ---
 title: "Asas inventori"
 description: "Apa itu item inventori, cara menciptanya, dan apa yang berlaku apabila anda membeli dan menjualnya."
+sourceHash: "8b1343ea0c40"
 ---
 Item inventori ialah barang fizikal yang anda beli atau hasilkan, simpan dan jual. Pada skrin, Manager menamakannya “Butiran Inventori”. Manager menjejaki dua perkara tentangnya: **berapa banyak** yang anda ada, dan **berapa kosnya** kepada anda.
 

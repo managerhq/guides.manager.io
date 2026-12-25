@@ -2,6 +2,7 @@
 title: "Akhir tahun dan perdapatan terkumpul"
 navTitle: "Akhir tahun"
 description: "Manager tidak mempunyai catatan penutup. Cara perdapatan terkumpul berfungsi, apa yang perlu dilakukan pada akhir tahun kewangan, dan senarai semak."
+sourceHash: "44fa56712d7b"
 ---
 Dalam banyak sistem perakaunan, anda “menutup tahun”: satu proses memindahkan untung tahun itu ke perdapatan terkumpul (perolehan tertahan) dan menetapkan semula akaun pendapatan dan perbelanjaan kepada sifar. Manager tidak mempunyai proses sebegitu, kerana Manager tidak memerlukannya.
 

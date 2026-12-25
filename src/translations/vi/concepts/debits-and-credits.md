@@ -1,6 +1,7 @@
 ---
 title: "Nợ và Có"
 description: "Hai từ này có nghĩa gì, một quy tắc bao quát mọi trường hợp, và một bài trắc nghiệm để bạn nhớ lâu."
+sourceHash: "a68ec4320b0d"
 ---
 Nợ và Có là hai bên của mọi bút toán. Người ta thấy chúng khó hiểu vì ngôn ngữ thường ngày dùng hai từ này theo nghĩa khác (“chúng tôi đã ghi có vào tài khoản của bạn” nghe như tin vui). Trong kế toán, chúng không mang nghĩa tốt hay xấu. Chúng chỉ là **bên trái** và **bên phải**.
 

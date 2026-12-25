@@ -1,6 +1,7 @@
 ---
 title: "Podatek w transakcjach"
 description: "Przypisywanie kodu podatkowego do wiersza, kwoty z podatkiem i bez podatku oraz różnice w działaniu pola wyboru na poszczególnych dokumentach."
+sourceHash: "faf4d62d41a2"
 ---
 Gdy masz już przynajmniej jeden [kod podatkowy](/tax/tax-codes/), w wierszach transakcji pojawia się kolumna `Tax Code`. Wybierz kod w wierszu, a Manager obliczy podatek dla tego wiersza.
 

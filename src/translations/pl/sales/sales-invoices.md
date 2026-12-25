@@ -1,6 +1,7 @@
 ---
 title: "Faktury sprzedaży"
 description: "Utwórz fakturę, poznaj każdą opcję formularza i naucz się czytać statusy faktur."
+sourceHash: "16e51014e493"
 ---
 Faktura sprzedaży informuje klienta, ile jest Ci winien i do kiedy ma zapłacić. W Twoich księgach z datą wystawienia robi dwie rzeczy: rejestruje przychód i rejestruje, że klient jest Ci winien pieniądze.
 

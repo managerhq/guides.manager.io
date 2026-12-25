@@ -1,6 +1,7 @@
 ---
 title: "Nota kredit dan bayaran balik"
 description: "Kurangkan hutang pelanggan kerana pulangan barang, kesilapan atau diskaun, dan pulangkan wang."
+sourceHash: "d6652e82c708"
 ---
 Nota kredit ialah lawan kepada invois. Nota kredit mengurangkan hutang pelanggan kepada anda dan mengurangkan pendapatan anda sebanyak jumlah yang sama. Gunakannya apabila:
 

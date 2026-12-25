@@ -1,6 +1,7 @@
 ---
 title: "Pierwsze transakcje"
 description: "Półgodzinny przewodnik krok po kroku. Dodaj konto bankowe, zapisz płatność i wpływ, wystaw klientowi fakturę, przyjmij zapłatę i odczytaj wynik na zakładce Podsumowanie."
+sourceHash: "a1d2e2c4a81c"
 ---
 Ten przewodnik przeprowadza nową, pustą firmę przez czynności, które większość firm wykonuje co tydzień. Jeśli chcesz, użyj firmy testowej: utwórz na ekranie `Businesses` firmę o nazwie „Ćwiczenia” i potem ją usuń. Zobacz [Ćwicz w firmie testowej](/start/practice-business/).
 

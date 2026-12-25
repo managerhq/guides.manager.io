@@ -1,6 +1,7 @@
 ---
 title: "Transakcje cykliczne"
 description: "Skonfiguruj cykliczne faktury sprzedaży i zakupu, odcinki wypłaty i wpisy do księgi, a potem twórz je w każdym okresie kilkoma kliknięciami."
+sourceHash: "1a0ba54e5fab"
 ---
 Niektóre transakcje są co miesiąc takie same: czynsz, faktura za stałą obsługę, wynagrodzenie, rata kredytu. Transakcja cykliczna to szablon z harmonogramem. Gdy nadchodzi jej termin, Manager przypomina o tym i tworzy za Ciebie dokument.
 

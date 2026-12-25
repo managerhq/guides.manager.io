@@ -1,6 +1,7 @@
 ---
 title: "Keuntungan dan kerugian mata wang"
 description: "Dari mana datangnya angka dalam Keuntungan (kerugian) tukaran asing, terealisasi berbanding belum terealisasi, dan cara menyemaknya."
+sourceHash: "4ab156596423"
 ---
 Jika anda memegang baki asing, penyata untung rugi anda mempunyai satu baris bernama `Foreign exchange gains (losses)`. Anda tidak pernah mencatat ke akaun itu. Halaman ini menerangkan cara Manager memperoleh angkanya.
 

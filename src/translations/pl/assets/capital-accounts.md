@@ -1,6 +1,7 @@
 ---
 title: "Konta kapitałowe"
 description: "Śledź, ile każdy właściciel wniósł do firmy, ile z niej wypłacił i ile zarobił."
+sourceHash: "7187821dab87"
 ---
 Konto kapitałowe rejestruje udział jednego właściciela w firmie. Używaj go dla jednoosobowych przedsiębiorców, wspólników i członków podobnych firm prowadzonych przez właścicieli.
 

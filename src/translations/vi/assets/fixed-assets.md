@@ -1,6 +1,7 @@
 ---
 title: "Tài sản cố định và khấu hao"
 description: "Ghi nhận thiết bị, xe cộ và nhà cửa, phân bổ giá mua của chúng cho những năm bạn sử dụng, và xử lý khi bán hoặc thải bỏ."
+sourceHash: "60f9b8881bfa"
 ---
 Tài sản cố định là thứ doanh nghiệp mua để dùng trong nhiều năm: một chiếc xe, một cỗ máy, một máy tính, đồ nội thất, một tòa nhà. Giá mua của nó không phải là chi phí của năm bạn mua. Nó được phân bổ suốt thời gian sử dụng hữu ích. Phần được tính vào mỗi năm gọi là **khấu hao**.
 

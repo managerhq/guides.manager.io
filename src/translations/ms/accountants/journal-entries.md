@@ -1,6 +1,7 @@
 ---
 title: "Catatan jurnal"
 description: "Bila patut menggunakan catatan jurnal, bila tidak, cara mengisi borangnya, dan pelarasan lazim dengan contoh berangka."
+sourceHash: "f523927e0799"
 ---
 Catatan jurnal ialah satu-satunya tempat dalam Manager di mana anda menaip sendiri debit dan kredit. Catatan ini adalah untuk pelarasan yang tidak diliputi oleh mana-mana dokumen lain.
 

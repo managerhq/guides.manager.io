@@ -1,6 +1,7 @@
 ---
 title: "Uzgodnienie salda bankowego"
 description: "Wykaż, że Twoje zapisy zgadzają się z wyciągiem bankowym, a gdy się nie zgadzają, znajdź różnicę."
+sourceHash: "27eb22e19144"
 ---
 Uzgodnienie polega na sprawdzeniu, czy saldo w Managerze zgadza się z saldem na wyciągu bankowym na ten sam dzień. Wychwytuje brakujące transakcje, duplikaty, błędne kwoty i transakcje zapisane na niewłaściwym koncie. Wykonuj je dla każdego konta, za każdym razem, gdy przychodzi wyciąg.
 

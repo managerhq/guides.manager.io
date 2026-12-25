@@ -1,6 +1,7 @@
 ---
 title: "Pemindahan antara akaun"
 description: "Pindahkan wang antara akaun bank dan tunai anda sendiri tanpa ia kelihatan seperti pendapatan atau perbelanjaan."
+sourceHash: "5e8de1d3eefe"
 ---
 Memindahkan wang dari satu akaun anda ke akaun anda yang lain tidak menjadikan perniagaan lebih kaya atau lebih miskin. Pemindahan itu tidak boleh muncul sebagai pendapatan dalam satu akaun dan perbelanjaan dalam akaun yang satu lagi. Manager mempunyai dokumen untuknya: pemindahan antara akaun.
 

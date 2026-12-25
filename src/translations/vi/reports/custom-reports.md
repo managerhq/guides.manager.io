@@ -2,6 +2,7 @@
 title: "Báo cáo tùy chỉnh và truy vấn nâng cao"
 navTitle: "Báo cáo tùy chỉnh"
 description: "Tự xây dựng báo cáo từ sổ cái, hoặc chế độ xem riêng cho bất kỳ danh sách nào, bằng cách chọn cột, bộ lọc, cách sắp xếp và cách nhóm."
+sourceHash: "1ab2f21e90d6"
 ---
 Khi không có báo cáo có sẵn nào trả lời được câu hỏi của bạn, Manager có hai công cụ cho phép bạn tự thiết kế. Cả hai dùng chung bốn khối cơ bản:
 

@@ -2,6 +2,7 @@
 title: "Sebut harga belian, pesanan belian dan resit barangan"
 navTitle: "Pesanan dan resit barangan"
 description: "Minta harga daripada pembekal, buat pesanan, dan rekodkan ketibaan barang secara berasingan daripada invois."
+sourceHash: "a1ae255f2e3c"
 ---
 Tiga dokumen ini mengelilingi invois belian. Tiada satu pun daripadanya yang menjejaskan akaun anda.
 

@@ -1,6 +1,7 @@
 ---
 title: "Sơ đồ tài khoản"
 description: "Cách xây dựng danh sách tài khoản của bạn. Nhóm, dòng tổng phụ, các tài khoản Manager tự thêm và cách bố cục quyết định các báo cáo của bạn."
+sourceHash: "ec0c81c82ef0"
 ---
 Sơ đồ tài khoản là danh sách các tài khoản mà giao dịch của bạn được phân loại vào. Trong Manager, đó cũng là bố cục của thẻ `Summary`, của bảng cân đối kế toán và của báo cáo thu nhập: thứ tự bạn đặt ở đây chính là thứ tự chúng được hiển thị.
 

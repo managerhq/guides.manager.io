@@ -1,6 +1,7 @@
 ---
 title: "Senarai dan alat pukal"
 description: "Pilih lajur, tetapkan nilai lalai untuk rekod baharu, eksport ke hamparan, dan cipta, ubah atau padam banyak rekod sekali gus."
+sourceHash: "38eaa623057d"
 ---
 Empat butang kecil di bahagian bawah kanan setiap senarai melakukan banyak kerja: `Edit columns`, `Form Defaults`, `Batch Operations` dan `Copy to clipboard`.
 

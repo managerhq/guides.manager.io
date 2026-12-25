@@ -1,6 +1,7 @@
 ---
 title: "Sediakan mata wang"
 description: "Tetapkan mata wang asas, tambah mata wang asing dan masukkan kadar tukaran."
+sourceHash: "679d68fe80f9"
 ---
 Tetapan mata wang terdapat di `Settings` → `Currencies`. Ada tiga bahagian: `Base Currency`, `Foreign Currencies` dan `Exchange Rates`.
 

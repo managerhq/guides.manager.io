@@ -1,6 +1,7 @@
 ---
 title: "Chuyển tiền giữa các tài khoản"
 description: "Chuyển tiền giữa các tài khoản ngân hàng và tiền mặt của chính bạn mà không bị ghi thành thu nhập hay chi phí."
+sourceHash: "5e8de1d3eefe"
 ---
 Chuyển tiền từ tài khoản này sang tài khoản khác của bạn không làm doanh nghiệp giàu lên hay nghèo đi. Nó không được phép xuất hiện là thu nhập ở tài khoản này và chi phí ở tài khoản kia. Manager có một chứng từ riêng cho việc này: chuyển tiền nội bộ.
 

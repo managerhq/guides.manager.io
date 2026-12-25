@@ -1,6 +1,7 @@
 ---
 title: "Co księguje każda transakcja"
 description: "Informator: zapisy po stronie Winien i Ma, które Manager wyprowadza z każdego rodzaju dokumentu, razem ze skutkami dla podatku, zapasów i walut obcych."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager przechowuje dokumenty i na ich podstawie wyprowadza księgę główną. Na tej stronie opisano, co księguje każdy dokument. Skorzystaj z niej, żeby przewidzieć skutek dokumentu, wyjaśnić jakąś kwotę albo gdy piszesz oprogramowanie, które tworzy dokumenty przez [API](/admin/api/).
 

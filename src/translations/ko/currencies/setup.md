@@ -1,6 +1,7 @@
 ---
 title: "통화 설정"
 description: "기준통화를 설정하고, 외화를 추가하고, 환율을 입력합니다."
+sourceHash: "679d68fe80f9"
 ---
 통화 설정은 `Settings` → `Currencies`에 있습니다. `Base Currency`, `Foreign Currencies`, `Exchange Rates`의 세 부분으로 되어 있습니다.
 

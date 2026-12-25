@@ -1,6 +1,7 @@
 ---
 title: "Cara pelbagai mata wang berfungsi"
 description: "Idea di sebalik mata wang asing dalam Manager, dengan invois dalam euro yang boleh anda cuba sendiri."
+sourceHash: "e65e509fb28f"
 ---
 Jika anda hanya berurusan dalam satu mata wang, langkau bahagian ini. Jika anda mempunyai akaun bank dalam mata wang lain, atau pelanggan atau pembekal yang menginvois dan membayar dalam mata wang lain, teruskan membaca.
 

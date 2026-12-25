@@ -2,6 +2,7 @@
 title: "Inrichten voor het echte werk"
 navTitle: "Checklist voor de inrichting"
 description: "Een checklist om een echt bedrijf in Manager in te richten, in de volgorde waarbij je het minst hoeft over te doen."
+sourceHash: "f716d3b98d47"
 ---
 Loop deze lijst één keer door. De meeste stappen kosten een minuut. Bij elke stap staat een link naar de handleiding die hem uitlegt.
 

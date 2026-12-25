@@ -1,6 +1,7 @@
 ---
 title: "Transacties in vreemde valuta"
 description: "Facturen, ontvangsten, betalingen en overboekingen waarbij een vreemde valuta betrokken is, waaronder het betalen van een buitenlandse factuur vanaf een bankrekening in basisvaluta."
+sourceHash: "0b6732fe6993"
 ---
 Een transactie in vreemde valuta voer je net zo in als elke andere, met een of twee extra velden. Welke velden verschijnen, hangt af van de valuta van wat erbij betrokken is.
 

@@ -1,6 +1,7 @@
 ---
 title: "Hóa đơn bán hàng"
 description: "Tạo hóa đơn, hiểu mọi tùy chọn trên biểu mẫu và đọc các trạng thái của hóa đơn."
+sourceHash: "16e51014e493"
 ---
 Hóa đơn bán hàng cho khách hàng biết họ nợ bạn bao nhiêu và phải trả trước ngày nào. Trong sổ sách của bạn, vào ngày phát hành, nó làm hai việc: ghi nhận thu nhập, và ghi nhận rằng khách hàng nợ bạn.
 

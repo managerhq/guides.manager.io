@@ -1,6 +1,7 @@
 ---
 title: "Mã thuế"
 description: "Thiết lập thuế bán hàng, VAT hoặc GST. Thuế suất, thuế gộp nhiều thành phần, cơ chế tính thuế ngược, và tài khoản ghi nhận số thuế thu được."
+sourceHash: "c373a0837853"
 ---
 Nếu bạn tính thuế bán hàng, thuế giá trị gia tăng (VAT) hoặc thuế hàng hóa và dịch vụ (GST), hoặc được khấu trừ thuế trên những gì bạn mua, bạn khai báo điều đó với Manager bằng mã thuế (trên màn hình, Manager gọi là “Mã số thuế”). Trong Manager, mã thuế là một mức thuế suất có tên mà bạn gán cho một dòng của giao dịch. Manager sẽ tính thuế và luôn theo dõi tổng số bạn đang nợ cơ quan thuế.
 

@@ -2,6 +2,7 @@
 title: "To, co nie jest przychodem ani kosztem"
 navTitle: "Ani przychód, ani koszt"
 description: "Pożyczki, pieniądze właściciela, sprzęt, zapasy, pobierany podatek i przelewy między kontami. Gdzie jest miejsce każdej z tych rzeczy i jak ją zapisać w Managerze."
+sourceHash: "e14ef41f7fbe"
 ---
 Większość błędów w księgach małej firmy bierze się z tego, że w rachunku zysków i strat ląduje coś, co powinno być w bilansie. Pieniądze przychodzące wyglądają jak przychód. Pieniądze wychodzące wyglądają jak koszt. Często nie są ani jednym, ani drugim.
 

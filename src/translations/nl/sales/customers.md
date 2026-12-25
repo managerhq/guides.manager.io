@@ -1,6 +1,7 @@
 ---
 title: "Klanten"
 description: "Voeg de personen en bedrijven toe aan wie je op rekening verkoopt, lees af wat elke klant je schuldig is en verstuur rekeningoverzichten."
+sourceHash: "66e975dfe4be"
 ---
 Een klant is in Manager iemand aan wie je facturen stuurt en die later betaalt. Voor iemand die direct betaalt, heb je geen klantgegevens nodig: leg een [ontvangst](/banking/receipts-and-payments/) vast en typ de naam in.
 

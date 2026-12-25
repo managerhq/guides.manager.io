@@ -1,6 +1,7 @@
 ---
 title: "Klienci"
 description: "Dodaj osoby i firmy, którym sprzedajesz z odroczonym terminem płatności, sprawdź, ile każda z nich jest winna, i wysyłaj wyciągi."
+sourceHash: "66e975dfe4be"
 ---
 Klient w Managerze to ktoś, komu wystawiasz faktury i kto płaci później. Dla kogoś, kto płaci od ręki, nie trzeba zakładać klienta: zarejestruj [wpływ](/banking/receipts-and-payments/) (Manager nazywa go „Rachunek”) i wpisz nazwę płacącego.
 

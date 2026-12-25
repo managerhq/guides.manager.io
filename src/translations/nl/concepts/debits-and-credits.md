@@ -1,6 +1,7 @@
 ---
 title: "Debet en credit"
 description: "Wat de twee woorden betekenen, één regel die elk geval dekt, en een quiz om het te laten beklijven."
+sourceHash: "a68ec4320b0d"
 ---
 Debet en credit zijn de twee kanten van elke boeking. Mensen vinden ze verwarrend omdat de woorden in het dagelijks taalgebruik anders worden gebruikt (“we hebben het bedrag op uw rekening gecrediteerd” klinkt als goed nieuws). In de boekhouding hebben ze geen goede of slechte betekenis. Ze betekenen alleen **links** en **rechts**.
 

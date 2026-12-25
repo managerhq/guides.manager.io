@@ -1,6 +1,7 @@
 ---
 title: "Reguły bankowe"
 description: "Naucz Managera kategoryzować zaimportowane transakcje bankowe za Ciebie, na podstawie słów w ich opisach."
+sourceHash: "aab639849be3"
 ---
 Reguła bankowa mówi: „gdy zaimportowana transakcja wygląda tak, skategoryzuj ją w ten sposób”. Po kilku miesiącach tworzenia reguł większość każdego importu kategoryzuje się sama.
 

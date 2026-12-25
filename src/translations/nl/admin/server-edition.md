@@ -1,6 +1,7 @@
 ---
 title: "Servereditie"
 description: "Draai Manager op je eigen computer, zodat je hele team het vanuit de browser kan gebruiken. Installatie, opties en onderhoud."
+sourceHash: "6dc7d03bb100"
 ---
 De servereditie is Manager als besloten website op een computer die jij beheert. Iedereen in je team opent het programma in een webbrowser en werkt tegelijkertijd in dezelfde bedrijven.
 

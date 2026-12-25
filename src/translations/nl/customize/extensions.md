@@ -1,6 +1,7 @@
 ---
 title: "Uitbreidingen"
 description: "Aanvullingen die de belastingen van je land instellen, een rekeningschema opbouwen, documentsjablonen leveren en meer."
+sourceHash: "388f8d754fd8"
 ---
 Uitbreidingen voegen aan Manager dingen toe die niet voor iedereen zijn ingebouwd: landspecifieke belastinginstellingen en aangiftes, kant-en-klare rekeningschema's, documentontwerpen en hulpmiddelen voor bepaalde taken.
 

@@ -1,6 +1,7 @@
 ---
 title: "Transaksi mata wang asing"
 description: "Invois, resit, bayaran dan pemindahan yang melibatkan mata wang asing, termasuk membayar invois asing daripada akaun bank dalam mata wang asas."
+sourceHash: "0b6732fe6993"
 ---
 Memasukkan transaksi mata wang asing sama seperti memasukkan transaksi lain, dengan satu atau dua medan tambahan. Medan yang muncul bergantung pada mata wang pihak-pihak yang terlibat.
 

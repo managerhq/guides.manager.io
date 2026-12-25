@@ -1,6 +1,7 @@
 ---
 title: "Phần mở rộng"
 description: "Các tiện ích bổ sung giúp thiết lập thuế của nước bạn, dựng sơ đồ tài khoản, cung cấp chủ đề cho chứng từ và nhiều việc khác."
+sourceHash: "388f8d754fd8"
 ---
 Phần mở rộng bổ sung cho Manager những thứ không được tích hợp sẵn cho mọi người: các thiết lập thuế và tờ khai thuế riêng của từng nước, sơ đồ tài khoản dựng sẵn, mẫu thiết kế chứng từ và công cụ cho những công việc cụ thể.
 

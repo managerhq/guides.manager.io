@@ -2,6 +2,7 @@
 title: "Wartości niematerialne i prawne oraz ich amortyzacja"
 navTitle: "Wartości niematerialne i prawne"
 description: "Oprogramowanie, licencje, patenty i wartość firmy. Ta sama zasada co przy środkach trwałych, tylko dla rzeczy, których nie można dotknąć."
+sourceHash: "d767ff305c8a"
 ---
 Wartość niematerialna i prawna to coś wartościowego, co nie ma postaci fizycznej i służy dłużej niż rok: zakupione oprogramowanie, licencja, patent, znak towarowy, opłata franczyzowa, wartość firmy powstała przy zakupie przedsiębiorstwa.
 

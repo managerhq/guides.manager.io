@@ -1,6 +1,7 @@
 ---
 title: "Poznaj program"
 description: "Części ekranu oraz przyciski, które na każdej zakładce działają tak samo."
+sourceHash: "026399421cb0"
 ---
 Manager wygląda tak samo na każdym ekranie. Kto wie, jak działa jedna zakładka, zna je wszystkie.
 

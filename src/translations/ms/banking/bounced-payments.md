@@ -2,6 +2,7 @@
 title: "Bayaran yang ditolak dan dibalikkan"
 description: "Apa yang perlu dilakukan apabila cek pelanggan dikembalikan tanpa dibayar atau bank menarik balik deposit yang telah anda rekodkan."
 navTitle: "Bayaran yang ditolak"
+sourceHash: "15e4fd83a520"
 ---
 Anda telah merekodkan resit daripada pelanggan. Kemudian cek itu dikembalikan tanpa dibayar, atau bank membalikkan deposit tersebut. Pelanggan masih berhutang kepada anda, dan buku anda mesti menunjukkannya.
 

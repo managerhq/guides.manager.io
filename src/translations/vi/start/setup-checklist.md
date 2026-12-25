@@ -2,6 +2,7 @@
 title: "Thiết lập để dùng thật"
 navTitle: "Danh sách việc cần thiết lập"
 description: "Danh sách các việc cần làm để thiết lập một doanh nghiệp thật trong Manager, theo thứ tự ít phải làm lại nhất."
+sourceHash: "f716d3b98d47"
 ---
 Hãy làm lần lượt hết danh sách này một lần. Hầu hết các bước chỉ mất một phút. Mỗi bước có liên kết đến bài hướng dẫn giải thích nó.
 

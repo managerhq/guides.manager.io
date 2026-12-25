@@ -2,6 +2,7 @@
 title: "Zainstaluj Managera i utwórz firmę"
 navTitle: "Instalacja i tworzenie firmy"
 description: "Pobierz wersję desktopową, zainstaluj ją, utwórz pierwszą firmę i wpisz jej dane."
+sourceHash: "33e4dbfb909d"
 ---
 Ten przewodnik opiera się na bezpłatnej wersji desktopowej. Jeśli korzystasz z wersji w chmurze lub serwerowej, przejdź od razu do części [Utwórz firmę](#create-a-business): od tego miejsca wszystko wygląda tak samo.
 

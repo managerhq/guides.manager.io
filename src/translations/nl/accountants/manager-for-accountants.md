@@ -1,6 +1,7 @@
 ---
 title: "Manager voor accountants"
 description: "Wat er anders is aan Manager als je het dubbel boekhouden al kent. Het grootboek, controlerekeningen, het jaareinde en de dingen die je zullen verrassen."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Als je met andere boekhoudpakketten hebt gewerkt, zal het grootste deel van Manager je bekend voorkomen. Een paar ontwerpkeuzes wijken zo sterk af dat je ze beter kent voordat je begint. Deze pagina zet ze op een rij en verwijst naar de details.
 

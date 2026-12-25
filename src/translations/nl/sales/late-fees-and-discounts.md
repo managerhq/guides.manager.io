@@ -1,6 +1,7 @@
 ---
 title: "Toeslagen voor te late betaling en kortingen voor vroege betaling"
 description: "Breng klanten die te laat betalen een toeslag in rekening en beloon klanten die vroeg betalen."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Toeslagen voor te late betaling
 

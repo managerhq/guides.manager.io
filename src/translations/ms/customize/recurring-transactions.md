@@ -1,6 +1,7 @@
 ---
 title: "Transaksi berulang"
 description: "Sediakan invois, bil, penyata gaji dan catatan jurnal yang berulang, dan cipta semuanya setiap tempoh dengan beberapa klik."
+sourceHash: "1a0ba54e5fab"
 ---
 Sesetengah transaksi sama setiap bulan: sewa, invois yuran tetap, gaji, bayaran balik pinjaman. Transaksi berulang ialah templat yang mempunyai jadual. Apabila tiba masanya, Manager mengingatkan anda dan mencipta dokumen itu untuk anda.
 

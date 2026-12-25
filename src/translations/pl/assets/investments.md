@@ -1,6 +1,7 @@
 ---
 title: "Inwestycje"
 description: "Rejestruj akcje i inne papiery wartościowe posiadane przez firmę i wykazuj je według wartości rynkowej."
+sourceHash: "7a347889c95d"
 ---
 Zakładka `Investments` służy do papierów wartościowych, które posiada firma: akcji, jednostek uczestnictwa w funduszach, obligacji. Manager śledzi ilość każdego z nich i wykazuje je w bilansie według wartości rynkowej.
 

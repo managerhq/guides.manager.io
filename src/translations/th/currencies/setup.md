@@ -1,6 +1,7 @@
 ---
 title: "ตั้งค่าสกุลเงิน"
 description: "กำหนดสกุลเงินพื้นฐาน เพิ่มสกุลเงินต่างประเทศ และบันทึกอัตราแลกเปลี่ยน"
+sourceHash: "679d68fe80f9"
 ---
 การตั้งค่าสกุลเงินอยู่ที่ `Settings` → `Currencies` มีสามส่วน ได้แก่ `Base Currency`, `Foreign Currencies` และ `Exchange Rates`
 

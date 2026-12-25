@@ -1,6 +1,7 @@
 ---
 title: "Je eerste transacties"
 description: "Een rondleiding van een half uur. Voeg een bankrekening toe, leg een betaling en een ontvangst vast, factureer een klant, krijg betaald en lees het resultaat af op het tabblad Overzicht."
+sourceHash: "a1d2e2c4a81c"
 ---
 In deze rondleiding doorloop je met een nieuw, leeg bedrijf de dingen die de meeste bedrijven elke week doen. Gebruik gerust een testbedrijf: maak er vanuit het scherm `Businesses` een aan met de naam “Oefenen” en verwijder het na afloop. Zie [Oefenen in een testbedrijf](/start/practice-business/).
 

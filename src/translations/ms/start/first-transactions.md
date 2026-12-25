@@ -1,6 +1,7 @@
 ---
 title: "Transaksi pertama anda"
 description: "Panduan langkah demi langkah selama setengah jam. Tambah akaun bank, rekodkan bayaran dan resit, keluarkan invois kepada pelanggan, terima bayaran, dan baca hasilnya pada tab Ringkasan."
+sourceHash: "a1d2e2c4a81c"
 ---
 Panduan ini membawa sebuah perniagaan baharu yang masih kosong melalui perkara yang dilakukan oleh kebanyakan perniagaan setiap minggu. Gunakan perniagaan ujian jika anda mahu: cipta satu perniagaan bernama “Latihan” dari skrin `Businesses` dan buang selepas selesai. Lihat [Berlatih dalam perniagaan ujian](/start/practice-business/).
 

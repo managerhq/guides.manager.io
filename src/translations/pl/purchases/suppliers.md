@@ -1,6 +1,7 @@
 ---
 title: "Dostawcy"
 description: "Dodaj firmy, od których kupujesz z odroczonym terminem płatności, i śledź, ile masz do zapłaty każdej z nich."
+sourceHash: "a8b1b4b19487"
 ---
 Dostawca w Managerze to ktoś, kto wystawia Ci faktury płacone później. Dla zakupów opłacanych od ręki nie trzeba zakładać dostawcy: zarejestruj [płatność](/banking/receipts-and-payments/) i wpisz nazwę.
 

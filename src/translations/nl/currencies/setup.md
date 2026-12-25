@@ -1,6 +1,7 @@
 ---
 title: "Valuta instellen"
 description: "Stel de basisvaluta in, voeg vreemde valuta toe en voer wisselkoersen in."
+sourceHash: "679d68fe80f9"
 ---
 De valuta-instellingen staan onder `Settings` → `Currencies`. Er zijn drie onderdelen: `Base Currency`, `Foreign Currencies` en `Exchange Rates`.
 

@@ -2,6 +2,7 @@
 title: "Sebut harga jualan dan pesanan jualan"
 navTitle: "Sebut harga dan pesanan"
 description: "Hantar sebut harga, tukarkannya kepada pesanan dan kemudian kepada invois. Kegunaan setiap dokumen dan maksud statusnya."
+sourceHash: "a3e31f9e1ec4"
 ---
 Sebut harga dan pesanan datang sebelum invois. Kedua-duanya tidak menjejaskan akaun anda: dokumen ini merekodkan niat, bukan jualan.
 

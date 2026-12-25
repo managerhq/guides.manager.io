@@ -1,6 +1,7 @@
 ---
 title: "Debetnota's"
 description: "Leg vast dat je een leverancier minder verschuldigd bent, bij retouren, te hoge facturen en kortingen achteraf."
+sourceHash: "c7f8e7cf32bd"
 ---
 Een debetnota is de tegenhanger van een creditnota aan de inkoopkant. Ze verlaagt wat je een leverancier verschuldigd bent en verlaagt de kosten of de voorraad die je had geboekt.
 

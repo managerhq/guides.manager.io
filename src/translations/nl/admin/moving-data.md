@@ -2,6 +2,7 @@
 title: "Een bedrijf verplaatsen, en waar je gegevens staan"
 navTitle: "Een bedrijf verplaatsen"
 description: "Waar Manager je gegevens opslaat, hoe je een bedrijf naar een andere computer of een andere editie verplaatst en hoe je het met je accountant deelt."
+sourceHash: "5a6219c20207"
 ---
 ## Waar je gegevens staan
 

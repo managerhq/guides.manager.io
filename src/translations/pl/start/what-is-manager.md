@@ -1,6 +1,7 @@
 ---
 title: "Czym jest Manager?"
 description: "Co potrafi Manager, w jakich trzech wersjach jest dostępny i którą z nich wybrać."
+sourceHash: "f8ae63982c3d"
 ---
 Manager to program księgowy dla małych firm. Służy do wystawiania faktur, zapisywania wydatków, pilnowania, kto jest winien pieniądze firmie i komu winna jest firma, prowadzenia magazynu i płac oraz przygotowywania zestawień, o które proszą księgowy i urząd skarbowy.
 

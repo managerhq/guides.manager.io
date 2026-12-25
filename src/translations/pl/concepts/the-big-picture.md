@@ -2,6 +2,7 @@
 title: "Rachunkowość w dziesięć minut"
 navTitle: "Rachunkowość w dziesięć minut"
 description: "Cała idea księgowości na jednej stronie, dla osób, które nigdy się jej nie uczyły. Z małą piekarnią, którą można samodzielnie poprowadzić."
+sourceHash: "d15c51860822"
 ---
 Żeby korzystać z Managera, nie trzeba być księgowym. Trzeba jednak z grubsza rozumieć, co znaczą liczby na ekranie, bo Manager pokazuje je od pierwszego dnia. Ta strona daje taki obraz.
 

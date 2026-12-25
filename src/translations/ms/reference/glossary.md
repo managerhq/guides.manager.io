@@ -1,6 +1,7 @@
 ---
 title: "Glosari"
 description: "Istilah perakaunan dan istilah Manager sendiri, setiap satu diterangkan dalam satu atau dua ayat."
+sourceHash: "d3977723109e"
 ---
 Istilah dalam `this style` ialah nama yang anda lihat pada skrin Manager.
 

@@ -2,6 +2,7 @@
 title: "Cuối năm tài chính và lợi nhuận giữ lại"
 description: "Manager không có bút toán kết chuyển. Lợi nhuận giữ lại hoạt động thế nào, cần làm gì khi kết thúc năm tài chính, và một danh sách kiểm tra."
 navTitle: "Cuối năm tài chính"
+sourceHash: "44fa56712d7b"
 ---
 Trong nhiều hệ thống kế toán, bạn phải “khóa sổ cuối năm”: một quy trình kết chuyển lợi nhuận của năm vào lợi nhuận giữ lại và đưa các tài khoản thu nhập, chi phí về số không. Manager không có quy trình như vậy, vì không cần đến.
 

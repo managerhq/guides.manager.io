@@ -2,6 +2,7 @@
 title: "Veelgestelde vragen en problemen"
 navTitle: "Veelgestelde vragen"
 description: "Korte antwoorden op de vragen die het vaakst worden gesteld, elk met een link naar de volledige handleiding."
+sourceHash: "2faf14128f93"
 ---
 ## Aan de slag
 

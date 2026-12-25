@@ -1,6 +1,7 @@
 ---
 title: "Người dùng và phân quyền"
 description: "Trên phiên bản máy chủ và phiên bản đám mây, hãy cấp cho mỗi người một tài khoản đăng nhập riêng và quyết định họ được xem gì, làm gì."
+sourceHash: "51271923cc98"
 ---
 Phiên bản máy tính để bàn có một người dùng duy nhất, người này làm được mọi việc và không cần đăng nhập. Ở đó, thẻ `Users` chỉ cho bạn biết rằng muốn nhiều người cùng truy cập thì cần phiên bản máy chủ hoặc phiên bản đám mây.
 

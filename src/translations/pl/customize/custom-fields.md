@@ -1,6 +1,7 @@
 ---
 title: "Pola niestandardowe"
 description: "Dodaj do formularzy własne pola: numer zamówienia na fakturach, numer identyfikacji podatkowej u klientów, numer seryjny w wierszach dokumentu."
+sourceHash: "5227818c96b7"
 ---
 Formularze Managera zawierają pola potrzebne każdej firmie. Pola niestandardowe pozwalają dodać te, których potrzebuje tylko Twoja.
 

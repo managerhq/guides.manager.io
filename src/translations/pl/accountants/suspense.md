@@ -1,6 +1,7 @@
 ---
 title: "Konto „Rachunek zawieszony”"
 description: "Czym jest Rachunek zawieszony, co powoduje, że trafiają na niego kwoty, i jak go wyczyścić."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` to konto, na które Manager odkłada kwotę, gdy nie wie, gdzie ona należy. Dzięki niemu można zapisać niedokończoną pracę, a księgi nadal się bilansują.
 

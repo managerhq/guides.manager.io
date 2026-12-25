@@ -2,6 +2,7 @@
 title: "Oefenen in een testbedrijf"
 navTitle: "Oefenen in een testbedrijf"
 description: "Maak een tweede bedrijf aan om in te experimenteren, zodat fouten niets kosten. Wat je kunt uitproberen, en hoe je oefent op een kopie van je echte boekhouding."
+sourceHash: "08933ee0bd37"
 ---
 De veiligste manier om Manager te leren kennen, of om een functie uit te proberen die je nog niet eerder hebt gebruikt, is in een bedrijf dat er niet toe doet. In elke editie kun je zoveel bedrijven bijhouden als je wilt, en elk bedrijf is een apart bestand. Wat je in het ene doet, heeft geen enkel gevolg voor het andere.
 

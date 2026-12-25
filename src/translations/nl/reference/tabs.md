@@ -1,6 +1,7 @@
 ---
 title: "Alle tabbladen"
 description: "Naslag: alle tabbladen in de volgorde waarin ze verschijnen, waarvoor elk dient, wat het nodig heeft en de handleiding die het uitlegt."
+sourceHash: "befda6fa3c38"
 ---
 Tabbladen schakel je in en uit met `Customize`, onder de lijst met tabbladen. Vier staan er altijd aan. Een tabblad dat records bevat, blijft zichtbaar, ook als het niet is aangevinkt. Zie [Kies je tabbladen](/start/tabs/).
 

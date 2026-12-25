@@ -2,6 +2,7 @@
 title: "Factureerbare tijd en factureerbare kosten"
 navTitle: "Factureerbare tijd en kosten"
 description: "Leg gewerkte uren en kosten die je voor een klant hebt betaald direct vast en factureer ze later in één stap."
+sourceHash: "ae06c467bf8b"
 ---
 Als je per uur rekent, of kosten voor een klant voorschiet en die doorberekent, heb je een plek nodig om die bedragen te verzamelen totdat je factureert. Manager heeft er voor elk een.
 

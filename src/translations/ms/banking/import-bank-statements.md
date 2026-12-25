@@ -1,6 +1,7 @@
 ---
 title: "Import penyata bank"
 description: "Muat turun fail penyata daripada bank anda, import fail itu, dan jadikan baris-barisnya resit dan bayaran yang berkategori."
+sourceHash: "620e975c6a2b"
 ---
 Tanpa perlu menaip setiap resit dan bayaran, anda boleh memuat turun fail daripada bank anda dan membiarkan Manager menciptanya. Selepas itu, anda memberitahu Manager tujuan setiap satunya.
 

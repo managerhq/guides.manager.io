@@ -1,6 +1,7 @@
 ---
 title: "Leveranciers"
 description: "Voeg de bedrijven toe waarbij je op rekening koopt en houd bij wat je elk van hen verschuldigd bent."
+sourceHash: "a8b1b4b19487"
 ---
 Een leverancier is in Manager iemand die je facturen stuurt die je later betaalt. Voor dingen die je meteen afrekent, heb je geen leverancier nodig: boek een [betaling](/banking/receipts-and-payments/) en typ de naam in.
 

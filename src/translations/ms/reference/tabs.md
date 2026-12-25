@@ -1,6 +1,7 @@
 ---
 title: "Setiap tab"
 description: "Rujukan: semua tab mengikut urutan paparannya, kegunaan setiap satu, apa yang diperlukannya dan panduan yang menerangkannya."
+sourceHash: "befda6fa3c38"
 ---
 Tab dihidupkan dan dimatikan dengan `Customize`, di bawah senarai tab. Empat tab sentiasa hidup. Tab yang mengandungi rekod kekal kelihatan walaupun tandanya dibuang. Lihat [Pilih tab anda](/start/tabs/).
 

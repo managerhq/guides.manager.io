@@ -2,6 +2,7 @@
 title: "Tài sản vô hình và khấu hao tài sản vô hình"
 navTitle: "Tài sản vô hình"
 description: "Phần mềm, giấy phép, bằng sáng chế và lợi thế thương mại. Cùng ý tưởng như tài sản cố định, nhưng dành cho những thứ bạn không sờ thấy được."
+sourceHash: "d767ff305c8a"
 ---
 Tài sản vô hình là thứ có giá trị, không có hình thái vật chất và tồn tại hơn một năm: phần mềm mua về, một giấy phép, một bằng sáng chế, một nhãn hiệu, phí nhượng quyền thương mại, lợi thế thương mại khi mua lại một doanh nghiệp.
 

@@ -1,6 +1,7 @@
 ---
 title: "Wybierz zakładki"
 description: "Nowa firma ma cztery zakładki. Pozostałe włączasz, gdy są potrzebne. Które wybrać w typowych rodzajach działalności."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager potrafi dużo, a większość firm potrzebuje tylko części jego możliwości. Dlatego nowa firma pokazuje cztery zakładki, które są zawsze dostępne:
 

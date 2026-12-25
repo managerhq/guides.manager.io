@@ -2,6 +2,7 @@
 title: "Oferty i zlecenia sprzedaży"
 navTitle: "Oferty i zlecenia"
 description: "Wyślij ofertę, zamień ją w zlecenie, a potem w fakturę. Do czego służy każdy dokument i co oznacza jego status."
+sourceHash: "a3e31f9e1ec4"
 ---
 Oferty i zlecenia poprzedzają fakturę. Żadne z nich nie wpływa na Twoje księgi: rejestrują zamiary, a nie sprzedaż.
 

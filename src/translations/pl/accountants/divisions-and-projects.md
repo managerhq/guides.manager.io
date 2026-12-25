@@ -1,6 +1,7 @@
 ---
 title: "Działy i projekty"
 description: "Dwa sposoby, by zobaczyć zysk części firmy. Działy dla stałych części, takich jak oddziały, projekty dla zleceń, które mają początek i koniec."
+sourceHash: "bb71ad9292a0"
 ---
 Jedne księgi mogą mimo wszystko odpowiedzieć na pytanie „jak radzi sobie oddział w Sydney?” albo „czy zarobiliśmy na remoncie u państwa Smith?”. Manager ma do tego dwa narzędzia.
 

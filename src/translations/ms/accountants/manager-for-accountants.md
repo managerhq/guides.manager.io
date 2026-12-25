@@ -1,6 +1,7 @@
 ---
 title: "Manager untuk akauntan"
 description: "Apa yang berbeza tentang Manager jika anda sudah memahami catatan bergu. Lejar, akaun kawalan, akhir tahun dan perkara yang akan mengejutkan anda."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Jika anda pernah menggunakan perisian perakaunan lain, sebahagian besar Manager akan terasa biasa. Beberapa keputusan reka bentuknya cukup berbeza sehingga wajar diketahui sebelum anda bermula. Halaman ini menyenaraikannya dan memberikan pautan kepada butiran lanjut.
 

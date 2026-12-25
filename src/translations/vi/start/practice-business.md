@@ -2,6 +2,7 @@
 title: "Thực hành trong một doanh nghiệp thử"
 navTitle: "Thực hành trong doanh nghiệp thử"
 description: "Tạo một doanh nghiệp thứ hai để thử nghiệm, nơi sai sót không gây thiệt hại gì. Nên thử những gì, và cách thực hành trên một bản sao sổ sách thật của bạn."
+sourceHash: "08933ee0bd37"
 ---
 Cách an toàn nhất để học Manager, hoặc để thử một tính năng bạn chưa từng dùng, là làm trong một doanh nghiệp không quan trọng. Ở mọi phiên bản, bạn có thể giữ bao nhiêu doanh nghiệp tùy thích, và mỗi doanh nghiệp là một tệp riêng. Những gì bạn làm trong doanh nghiệp này không ảnh hưởng đến doanh nghiệp khác.
 

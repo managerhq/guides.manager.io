@@ -1,6 +1,7 @@
 ---
 title: "Wycena zapasów"
 description: "Jak Manager ustala, ile kosztował Cię sprzedany towar. Średni koszt, koszty jednostkowe i korekta kosztów zapasów, którą trzeba uruchamiać."
+sourceHash: "88594c6d35e8"
 ---
 Gdy sprzedajesz pozycję, Manager musi wiedzieć, ile Cię ona kosztowała, żeby pokazać zysk. Jeśli tę samą pozycję kupowano w różnym czasie po różnych cenach, którą cenę przyjąć?
 

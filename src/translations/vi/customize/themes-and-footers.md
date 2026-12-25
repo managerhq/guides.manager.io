@@ -1,6 +1,7 @@
 ---
 title: "Chủ đề và chân trang"
 description: "Thay đổi hình thức của hóa đơn và các chứng từ khác, và thêm vào cuối chứng từ những nội dung như thông tin ngân hàng và điều khoản."
+sourceHash: "6bffc3093548"
 ---
 Có ba thứ quyết định hình thức của một chứng từ in:
 

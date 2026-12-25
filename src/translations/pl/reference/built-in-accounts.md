@@ -1,6 +1,7 @@
 ---
 title: "Konta wbudowane"
 description: "Informator: wszystkie konta, które Manager tworzy sam, gdzie się znajdują, kiedy się pojawiają i do czego służą."
+sourceHash: "1efad2ad0ded"
 ---
 Manager dodaje konta do Twojego [planu kont](/accountants/chart-of-accounts/), gdy zaczynasz korzystać z kolejnych funkcji. Możesz zmienić ich nazwę, nadać im kod i przenieść je do innej grupy. Nie możesz ich usunąć, dopóki używana jest funkcja, która ich potrzebuje. Znikają, gdy przestaje być używana.
 

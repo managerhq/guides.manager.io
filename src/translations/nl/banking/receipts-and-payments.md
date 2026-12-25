@@ -1,6 +1,7 @@
 ---
 title: "Ontvangsten en betalingen"
 description: "Leg vast welk geld binnenkomt en welk geld eruit gaat. Elk veld van de formulieren, met de meest voorkomende gevallen uitgewerkt."
+sourceHash: "1afc8d0c0824"
 ---
 Een **ontvangst** legt vast dat er geld op een bank- of kasrekening binnenkomt. Een **betaling** legt vast dat er geld van een bank- of kasrekening af gaat. Samen dekken ze het grootste deel van wat een klein bedrijf vastlegt.
 

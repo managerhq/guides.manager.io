@@ -1,6 +1,7 @@
 ---
 title: "Memoriaalboekingen"
 description: "Wanneer je een memoriaalboeking gebruikt, wanneer niet, hoe je het formulier invult, en veelvoorkomende correcties met uitgewerkte voorbeelden."
+sourceHash: "f523927e0799"
 ---
 Een memoriaalboeking is de enige plek in Manager waar je zelf debet- en creditbedragen intypt. Ze is bedoeld voor correcties waarvoor geen ander document bestaat.
 

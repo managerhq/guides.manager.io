@@ -1,6 +1,7 @@
 ---
 title: "Semua laporan"
 description: "Setiap laporan terbina dalam, dikumpulkan seperti pada tab Laporan, berserta apa yang ditunjukkannya dan bila hendak menggunakannya."
+sourceHash: "c36742b912e4"
 ---
 Tab `Reports` mengumpulkan laporan di bawah beberapa tajuk. Sesuatu laporan hanya muncul apabila ciri yang berkaitan dengannya digunakan: laporan inventori muncul sebaik sahaja anda mempunyai tab `Inventory Items`, laporan cukai sebaik sahaja anda mempunyai kod cukai.
 

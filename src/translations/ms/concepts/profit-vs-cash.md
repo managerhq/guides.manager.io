@@ -1,6 +1,7 @@
 ---
 title: "Untung bukan tunai"
 description: "Mengapa perniagaan yang menguntungkan boleh kehabisan wang, apa maksud asas akruan dan asas tunai, dan cara Manager membolehkan anda melihat kedua-duanya."
+sourceHash: "eaab2c916b02"
 ---
 Pemilik perniagaan baharu sering melihat baki bank untuk menilai prestasi perniagaan. Itu angka yang salah untuk tujuan tersebut. Sesebuah perniagaan boleh menguntungkan tetapi kekurangan tunai, atau mengalami kerugian dengan baki bank yang sihat.
 

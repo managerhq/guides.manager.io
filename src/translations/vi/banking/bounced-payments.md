@@ -2,6 +2,7 @@
 title: "Khoản thanh toán bị trả lại và bị hủy"
 navTitle: "Thanh toán bị trả lại"
 description: "Cần làm gì khi séc của khách hàng bị trả lại do không được thanh toán, hoặc ngân hàng thu hồi một khoản tiền gửi mà bạn đã ghi nhận."
+sourceHash: "15e4fd83a520"
 ---
 Bạn đã ghi một phiếu thu từ khách hàng. Sau đó séc bị trả lại do không được thanh toán, hoặc ngân hàng hủy khoản tiền đã ghi có. Khách hàng vẫn còn nợ bạn, và sổ sách của bạn phải thể hiện điều đó.
 

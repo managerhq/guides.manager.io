@@ -1,6 +1,7 @@
 ---
 title: "Creditnota's en terugbetalingen"
 description: "Verlaag wat een klant je schuldig is bij retouren, fouten of kortingen, en betaal geld terug."
+sourceHash: "d6652e82c708"
 ---
 Een creditnota is het tegenovergestelde van een factuur. Een creditnota verlaagt wat de klant je schuldig is en verlaagt je opbrengsten met hetzelfde bedrag. Gebruik een creditnota als:
 

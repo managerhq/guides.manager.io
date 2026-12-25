@@ -2,6 +2,7 @@
 title: "De API en toegangstokens"
 navTitle: "De API"
 description: "Laat andere software je gegevens in Manager lezen en schrijven. Wat de API kan, hoe je aan een toegangstoken komt en waar de referentie staat."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager heeft een programmeerinterface, een API, waarmee andere software met je gegevens kan werken: een webwinkel die facturen aanmaakt, een script dat transacties importeert, een rapportagetool die saldi uitleest.
 

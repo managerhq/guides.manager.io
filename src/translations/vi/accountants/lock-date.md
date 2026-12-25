@@ -1,6 +1,7 @@
 ---
 title: "Ngày khóa sổ"
 description: "Ngăn việc thêm, thay đổi hoặc xóa giao dịch trong một kỳ đã hoàn tất."
+sourceHash: "39a4e0c0ca23"
 ---
 Vì Manager tính các báo cáo từ chứng từ của bạn, thay đổi một chứng từ cũ sẽ làm thay đổi các báo cáo cũ. Điều đó hữu ích khi kỳ còn mở và nguy hiểm khi kỳ đã được báo cáo. Ngày khóa sổ bảo vệ các kỳ đã hoàn tất.
 

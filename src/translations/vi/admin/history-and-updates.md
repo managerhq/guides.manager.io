@@ -2,6 +2,7 @@
 title: "Lịch sử, cập nhật và bảo trì"
 navTitle: "Lịch sử và cập nhật"
 description: "Xem ai đã thay đổi gì và khi nào, giữ cho Manager luôn được cập nhật và hiểu số phiên bản."
+sourceHash: "0a3f02673854"
 ---
 ## Lịch sử
 

@@ -2,6 +2,7 @@
 title: "API dan token akses"
 navTitle: "API"
 description: "Benarkan perisian lain membaca dan menulis data Manager anda. Apa yang boleh dilakukan oleh API, cara mendapatkan token akses, dan di mana rujukannya."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager mempunyai antara muka pengaturcaraan, iaitu API, yang membolehkan perisian lain bekerja dengan data anda: kedai dalam talian yang mencipta invois, skrip yang mengimport transaksi, alat pelaporan yang membaca baki.
 

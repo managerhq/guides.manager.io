@@ -1,6 +1,7 @@
 ---
 title: "Odcinki wypłaty"
 description: "Skonfiguruj pozycje odcinka wypłaty, utwórz odcinek wypłaty, wypłać pracownikowi wynagrodzenie i odprowadź to, co potrącono. Z przykładem krok po kroku."
+sourceHash: "594e5123bd7a"
 ---
 Odcinek wypłaty informuje, ile pracownik zarobił w okresie płacowym, co mu potrącono i ile otrzymuje. W księgach zapisuje koszt wynagrodzeń oraz to, co należy się pracownikowi, urzędowi skarbowemu i innym podmiotom.
 

@@ -1,6 +1,7 @@
 ---
 title: "Invois jualan"
 description: "Cipta invois, fahami setiap pilihan pada borang, dan baca status invois."
+sourceHash: "16e51014e493"
 ---
 Invois jualan memberitahu pelanggan jumlah hutangnya kepada anda dan bila perlu dibayar. Dalam buku akaun anda, invois melakukan dua perkara pada tarikh ia dikeluarkan: merekodkan pendapatan, dan merekodkan bahawa pelanggan berhutang dengan anda.
 

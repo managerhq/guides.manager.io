@@ -2,6 +2,7 @@
 title: "Hoe Manager de boekhouding voor je bijhoudt"
 navTitle: "Hoe Manager de boekhouding bijhoudt"
 description: "Je legt wat er is gebeurd vast als ontvangst, betaling of factuur. Manager maakt er een dubbele boeking van. Zo hangen die twee samen."
+sourceHash: "1e9c951303ec"
 ---
 Oudere boekhoudsystemen, en de meeste leerboeken, beginnen bij het journaal: je schrijft een journaalpost en boekt die daarna door naar het grootboek. Manager werkt andersom. Je legt vast **wat er is gebeurd**, met het soort document dat een bedrijf toch al heeft, en Manager leidt de boeking daaruit af.
 

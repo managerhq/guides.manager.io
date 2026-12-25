@@ -1,6 +1,7 @@
 ---
 title: "Winien i Ma"
 description: "Co znaczą te dwa słowa, jedna zasada, która obejmuje każdy przypadek, i quiz, który pomaga ją utrwalić."
+sourceHash: "a68ec4320b0d"
 ---
 Winien (debet) i Ma (kredyt) to dwie strony każdego zapisu. Wielu osobom się mylą, bo w języku potocznym te słowa znaczą co innego („debet na rachunku” brzmi jak zła wiadomość). W księgowości nie oznaczają niczego dobrego ani złego. To tylko **lewa** i **prawa** strona.
 

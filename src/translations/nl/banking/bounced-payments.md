@@ -2,6 +2,7 @@
 title: "Geweigerde en teruggedraaide betalingen"
 navTitle: "Geweigerde betalingen"
 description: "Wat je doet als een cheque van een klant onbetaald terugkomt of de bank een storting terugdraait die je al had vastgelegd."
+sourceHash: "15e4fd83a520"
 ---
 Je hebt een ontvangst van een klant vastgelegd. Daarna komt de cheque onbetaald terug, of de bank draait de storting terug. De klant is je het geld nog steeds verschuldigd, en dat moet in je boekhouding te zien zijn.
 

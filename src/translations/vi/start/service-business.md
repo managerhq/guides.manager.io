@@ -2,6 +2,7 @@
 title: "Thiết lập cho doanh nghiệp dịch vụ một người"
 navTitle: "Doanh nghiệp dịch vụ một người"
 description: "Cách thiết lập cho người làm tự do, chuyên gia tư vấn, thợ lành nghề và những người tự kinh doanh khác bán thời gian làm việc của mình. Nên bật thẻ nào, tạo tài khoản nào và bỏ qua những gì."
+sourceHash: "dbb04d141310"
 ---
 Cách thiết lập này hợp với bạn nếu bạn làm việc cho chính mình và bán dịch vụ: kế toán viên, luật sư, chuyên gia tư vấn, thợ sửa ống nước, thợ mộc, kỹ thuật viên sửa chữa, nhà thiết kế, lập trình viên. Bạn không giữ hàng tồn kho, không có nhân viên, thường trả tiền ngay khi mua và không có người góp vốn chung.
 

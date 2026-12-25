@@ -1,6 +1,7 @@
 ---
 title: "Ruangan khas"
 description: "Tambah medan anda sendiri pada borang: nombor pesanan belian pada invois, nombor pengenalan cukai pada pelanggan, nombor siri pada baris item."
+sourceHash: "5227818c96b7"
 ---
 Borang Manager mengandungi medan yang diperlukan oleh setiap perniagaan. Ruangan khas membolehkan anda menambah medan yang hanya diperlukan oleh perniagaan anda.
 

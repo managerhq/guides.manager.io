@@ -1,6 +1,7 @@
 ---
 title: "Tuntutan perbelanjaan"
 description: "Rekodkan kos perniagaan yang dibayar oleh seseorang dengan wangnya sendiri, dan bayar balik kepadanya."
+sourceHash: "c3de8b983313"
 ---
 Seorang pekerja membeli kertas pencetak dengan kadnya sendiri. Pemilik membayar makan tengah hari urusan perniagaan dengan wang tunai dari dompetnya. Perniagaan tidak membayar apa-apa, jadi tiada bayaran untuk direkodkan. Namun perbelanjaan itu wujud, dan perniagaan kini berhutang kepada orang tersebut.
 

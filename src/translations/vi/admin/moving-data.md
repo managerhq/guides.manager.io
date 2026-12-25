@@ -2,6 +2,7 @@
 title: "Di chuyển doanh nghiệp và nơi lưu dữ liệu của bạn"
 navTitle: "Di chuyển doanh nghiệp"
 description: "Manager lưu dữ liệu của bạn ở đâu, cách chuyển một doanh nghiệp sang máy tính khác hoặc phiên bản khác, và cách chia sẻ nó với kế toán viên của bạn."
+sourceHash: "5a6219c20207"
 ---
 ## Dữ liệu của bạn nằm ở đâu
 

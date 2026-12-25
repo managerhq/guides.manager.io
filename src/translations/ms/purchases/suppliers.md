@@ -1,6 +1,7 @@
 ---
 title: "Pembekal"
 description: "Tambah perniagaan tempat anda membeli secara kredit dan jejaki berapa yang anda hutang kepada setiap satunya."
+sourceHash: "a8b1b4b19487"
 ---
 Pembekal dalam Manager ialah pihak yang menghantar invois kepada anda untuk dibayar kemudian. Anda tidak memerlukan rekod pembekal untuk barang yang anda bayar serta-merta: rekodkan [bayaran](/banking/receipts-and-payments/) dan taip namanya.
 

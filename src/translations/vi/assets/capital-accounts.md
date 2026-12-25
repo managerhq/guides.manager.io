@@ -1,6 +1,7 @@
 ---
 title: "Tài khoản vốn"
 description: "Theo dõi số tiền mỗi chủ sở hữu đã góp vào doanh nghiệp, đã rút ra và phần lợi nhuận họ được hưởng."
+sourceHash: "7187821dab87"
 ---
 Một tài khoản vốn ghi nhận phần vốn của một chủ sở hữu trong doanh nghiệp. Hãy dùng nó cho chủ doanh nghiệp tư nhân, thành viên hợp danh và thành viên của những doanh nghiệp tương tự do chính chủ sở hữu điều hành.
 

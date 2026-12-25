@@ -2,6 +2,7 @@
 title: "Sejarah, kemas kini dan penyelenggaraan"
 navTitle: "Sejarah dan kemas kini"
 description: "Lihat siapa mengubah apa dan bila, pastikan Manager sentiasa dikemas kini, dan fahami nombor versi."
+sourceHash: "0a3f02673854"
 ---
 ## Sejarah
 

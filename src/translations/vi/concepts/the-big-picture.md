@@ -2,6 +2,7 @@
 title: "Kế toán trong mười phút"
 navTitle: "Kế toán trong mười phút"
 description: "Toàn bộ ý tưởng của việc ghi sổ kế toán gói trong một trang, dành cho người chưa từng học về nó. Kèm một tiệm bánh nhỏ để bạn tự mình điều hành."
+sourceHash: "d15c51860822"
 ---
 Bạn không cần là kế toán viên mới dùng được Manager. Nhưng bạn cần hình dung đại khái các con số trên màn hình có nghĩa gì, vì Manager hiển thị chúng cho bạn ngay từ ngày đầu tiên. Trang này giúp bạn có được hình dung đó.
 

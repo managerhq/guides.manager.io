@@ -1,6 +1,7 @@
 ---
 title: "Alle instellingen"
 description: "Naslag: alles op het tabblad Instellingen, in de getoonde volgorde, met wat het doet en de handleiding die het uitlegt."
+sourceHash: "6cd77df801e3"
 ---
 Het tabblad `Settings` toont tegels in alfabetische volgorde. De tegels die in gebruik zijn, staan bovenaan; de tegels die je nog niet hebt gebruikt, staan lichter weergegeven onder een lijn. Sommige verschijnen alleen wanneer een tabblad waarvan ze afhangen is ingeschakeld.
 

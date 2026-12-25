@@ -2,6 +2,7 @@
 title: "Laporan cukai dan pembayaran cukai"
 navTitle: "Laporan cukai"
 description: "Dapatkan angka untuk penyata cukai anda, semak angka itu, dan rekodkan bayaran kepada pihak berkuasa cukai."
+sourceHash: "b35b156167b0"
 ---
 Pada akhir setiap tempoh cukai anda memerlukan dua perkara: angka untuk dimasukkan ke dalam penyata cukai, dan rekod bayaran atau bayaran balik.
 

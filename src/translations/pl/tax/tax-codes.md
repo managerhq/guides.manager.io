@@ -1,6 +1,7 @@
 ---
 title: "Kody podatkowe"
 description: "Konfiguracja podatku od sprzedaży, VAT lub GST. Stawki, podatki złożone, odwrotne obciążenie oraz konto, na którym gromadzi się podatek."
+sourceHash: "c373a0837853"
 ---
 Jeśli naliczasz podatek od sprzedaży, VAT lub GST albo możesz odliczać podatek od tego, co kupujesz, informujesz o tym Managera za pomocą kodów podatkowych. Kod podatkowy to nazwana stawka, którą przypisujesz do wiersza transakcji. Manager oblicza wtedy podatek i na bieżąco sumuje, ile masz do zapłaty w urzędzie skarbowym.
 

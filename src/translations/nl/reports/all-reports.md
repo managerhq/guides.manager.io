@@ -1,6 +1,7 @@
 ---
 title: "Alle rapporten"
 description: "Elk ingebouwd rapport, gegroepeerd zoals op het tabblad Rapporten, met wat het laat zien en wanneer je het gebruikt."
+sourceHash: "c36742b912e4"
 ---
 Het tabblad `Reports` groepeert rapporten onder kopjes. Een rapport verschijnt alleen wanneer de functie waar het bij hoort in gebruik is: voorraadrapporten verschijnen zodra je het tabblad `Inventory Items` hebt, btw-rapporten zodra je een btw-tarief hebt.
 

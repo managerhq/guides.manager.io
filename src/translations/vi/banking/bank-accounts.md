@@ -1,6 +1,7 @@
 ---
 title: "Tài khoản ngân hàng và tiền mặt"
 description: "Thêm tài khoản ngân hàng, két tiền mặt và thẻ tín dụng, và hiểu các số dư Manager hiển thị cho từng tài khoản."
+sourceHash: "cf1b30d7cb99"
 ---
 Trong Manager, tài khoản ngân hàng hoặc tiền mặt là bất kỳ nơi nào doanh nghiệp giữ tiền: tài khoản thanh toán, tài khoản tiết kiệm, két tiền mặt, quỹ tiền mặt lẻ, dịch vụ thanh toán như PayPal, hoặc thẻ tín dụng. Manager xử lý tất cả theo cùng một cách.
 

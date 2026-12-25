@@ -1,6 +1,7 @@
 ---
 title: "Thanh toán cho nhà cung cấp"
 description: "Ghi nhận việc thanh toán hóa đơn của nhà cung cấp, thanh toán một phần, trả trước và bù trừ công nợ."
+sourceHash: "f6985db32757"
 ---
 Khi trả tiền cho hóa đơn của nhà cung cấp, bạn ghi một phiếu chi vào `Accounts payable`. Chi phí đã được tính khi bạn nhập hóa đơn mua hàng, vì vậy phiếu chi không được ghi vào tài khoản chi phí thêm lần nữa.
 

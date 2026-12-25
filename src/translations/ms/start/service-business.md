@@ -2,6 +2,7 @@
 title: "Sediakan perniagaan perkhidmatan seorang diri"
 navTitle: "Perniagaan perkhidmatan seorang diri"
 description: "Persediaan untuk pekerja bebas, perunding, tukang dan orang lain yang bekerja sendiri dan menjual masa mereka. Tab mana yang perlu dihidupkan, akaun mana yang perlu dicipta, dan apa yang boleh ditinggalkan."
+sourceHash: "dbb04d141310"
 ---
 Persediaan ini sesuai jika anda bekerja sendiri dan menjual perkhidmatan: akauntan, peguam, perunding, tukang paip, tukang kayu, juruteknik pembaikan, pereka, pembangun perisian. Anda tidak menyimpan stok, tidak mempunyai pekerja, biasanya membayar terus semasa membeli, dan tidak mempunyai rakan kongsi.
 

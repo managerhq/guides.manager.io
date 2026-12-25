@@ -2,6 +2,7 @@
 title: "Kuantiti yang dijejaki oleh Manager"
 navTitle: "Jenis kuantiti"
 description: "Kuantiti di tangan, Kuantiti dimiliki, Kuantiti untuk dihantar, Kuantiti untuk diterima, Kuantiti ditempah dan yang lain. Maksud setiap satu, apa yang mengubahnya, dan simulator untuk mencubanya."
+sourceHash: "7a78d14c9cc2"
 ---
 Kebanyakan sistem stok menyimpan satu angka bagi setiap item: berapa banyak yang ada. Manager menyimpan beberapa angka, kerana soalan “berapa banyak yang kita ada?” mempunyai lebih daripada satu jawapan yang jujur.
 

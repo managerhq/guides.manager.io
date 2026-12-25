@@ -1,6 +1,7 @@
 ---
 title: "Nota serahan"
 description: "Rekodkan barang yang keluar dari premis anda secara berasingan daripada pengeluaran invois."
+sourceHash: "59d324a9d52e"
 ---
 Nota serahan menyenaraikan barang yang diserahkan kepada pelanggan. Nota ini mengandungi kuantiti tanpa harga. Nota ini dihantar bersama barang, dan pelanggan menandatanganinya.
 

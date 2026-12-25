@@ -1,6 +1,7 @@
 ---
 title: "De weg vinden in Manager"
 description: "De onderdelen van het scherm en de knoppen die op elk tabblad hetzelfde werken."
+sourceHash: "026399421cb0"
 ---
 Manager ziet er op elk scherm hetzelfde uit. Als je weet hoe één tabblad werkt, ken je ze allemaal.
 

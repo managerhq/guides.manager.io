@@ -1,6 +1,7 @@
 ---
 title: "Setiap tetapan"
 description: "Rujukan: semua yang ada pada tab Tetapan, mengikut urutan yang dipaparkan, berserta fungsinya dan panduan yang menerangkannya."
+sourceHash: "6cd77df801e3"
 ---
 Tab `Settings` memaparkan jubin mengikut urutan abjad. Jubin yang sedang digunakan berada di atas; jubin yang belum anda gunakan dimalapkan di bawah satu garisan. Sesetengahnya hanya muncul apabila tab yang diperlukannya dihidupkan.
 

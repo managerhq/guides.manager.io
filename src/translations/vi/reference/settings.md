@@ -1,6 +1,7 @@
 ---
 title: "Mọi thiết lập"
 description: "Tra cứu: mọi thứ trên thẻ Cài đặt, theo thứ tự hiển thị, kèm tác dụng của nó và bài hướng dẫn giải thích nó."
+sourceHash: "6cd77df801e3"
 ---
 Thẻ `Settings` hiển thị các ô theo thứ tự bảng chữ cái. Những ô đang được dùng nằm ở trên cùng; những ô bạn chưa dùng bị làm mờ và nằm bên dưới một đường kẻ. Một số ô chỉ xuất hiện khi thẻ mà chúng phụ thuộc vào đã được bật.
 

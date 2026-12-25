@@ -1,6 +1,7 @@
 ---
 title: "Kostprijs van de voorraad"
 description: "Hoe Manager bepaalt wat de goederen die je hebt verkocht je hebben gekost. Gemiddelde kostprijs, eenheidskosten en de Correctie van de voorraadkosten die je moet uitvoeren."
+sourceHash: "88594c6d35e8"
 ---
 Als je een artikel verkoopt, moet Manager weten wat dat artikel je heeft gekost om de winst te kunnen tonen. Als je hetzelfde artikel in de loop van de tijd tegen verschillende prijzen hebt ingekocht, welke prijs geldt dan?
 

@@ -1,6 +1,7 @@
 ---
 title: "Pakketten en productieorders"
 description: "Verkoop meerdere artikelen als één pakket en maak van materialen eindproducten."
+sourceHash: "874ed90b192b"
 ---
 Er zijn twee functies voor artikelen die uit andere artikelen bestaan. Ze verschillen op één punt: een **pakket** ligt zelf nooit op voorraad, en een **productieorder** maakt een nieuw artikel dat wel op voorraad ligt.
 

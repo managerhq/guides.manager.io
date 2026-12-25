@@ -1,6 +1,7 @@
 ---
 title: "Giao dịch bằng ngoại tệ"
 description: "Hóa đơn, phiếu thu, phiếu chi và chuyển tiền có liên quan đến ngoại tệ, kể cả việc thanh toán một hóa đơn ngoại tệ từ tài khoản ngân hàng dùng loại tiền tệ mặc định."
+sourceHash: "0b6732fe6993"
 ---
 Nhập một giao dịch bằng ngoại tệ cũng giống như nhập bất kỳ giao dịch nào khác, chỉ có thêm một hoặc hai trường. Những trường nào xuất hiện tùy thuộc vào loại tiền tệ của các đối tượng liên quan.
 

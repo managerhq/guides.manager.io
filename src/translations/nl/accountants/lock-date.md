@@ -1,6 +1,7 @@
 ---
 title: "Blokkeerdatum"
 description: "Voorkom dat transacties in een afgeronde periode worden toegevoegd, gewijzigd of verwijderd."
+sourceHash: "39a4e0c0ca23"
 ---
 Omdat Manager zijn rapporten uit je documenten berekent, verandert een wijziging in een oud document ook oude rapporten. Dat is handig zolang een periode open is en gevaarlijk zodra erover is gerapporteerd. De blokkeerdatum beschermt afgeronde perioden.
 

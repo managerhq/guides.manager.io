@@ -1,6 +1,7 @@
 ---
 title: "Betaald krijgen"
 description: "Leg de betaling van een klant vast op een factuur. Deelbetalingen, één betaling voor meerdere facturen, aanbetalingen en hoe Manager betalingen zelf toewijst."
+sourceHash: "1d26f8855b38"
 ---
 Als een klant een factuur betaalt, leg je een ontvangst vast. De ontvangst gaat naar `Accounts receivable`, niet naar een verkooprekening: de verkoop is al meegeteld toen je de factuur uitreikte. Als je de ontvangst nog eens als verkoop vastlegt, telt de verkoop dubbel.
 

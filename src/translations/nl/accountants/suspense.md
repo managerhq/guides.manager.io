@@ -1,6 +1,7 @@
 ---
 title: "De Tussenrekening"
 description: "Wat de Tussenrekening is, waardoor er bedragen op terechtkomen en hoe je haar leegmaakt."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` is de plek waar Manager een bedrag neerzet als het niet weet waar het bedrag thuishoort. Zo kun je onaf werk opslaan zonder dat de boekhouding uit evenwicht raakt.
 

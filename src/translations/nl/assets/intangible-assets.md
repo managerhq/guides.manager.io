@@ -2,6 +2,7 @@
 title: "Immateriële vaste activa en afschrijving"
 navTitle: "Immateriële vaste activa"
 description: "Software, licenties, octrooien en goodwill. Hetzelfde idee als bij vaste activa, voor dingen die je niet kunt aanraken."
+sourceHash: "d767ff305c8a"
 ---
 Een immaterieel vast activum is iets van waarde dat geen fysieke vorm heeft en langer dan een jaar meegaat: gekochte software, een licentie, een octrooi, een handelsmerk, een franchisevergoeding, goodwill uit de overname van een bedrijf.
 

@@ -1,6 +1,7 @@
 ---
 title: "E-mel"
 description: "Hantar invois, penyata dan penyata gaji terus dari Manager. Menyediakan pelayan mel dan menulis templat."
+sourceHash: "ade6c2793dca"
 ---
 Setelah e-mel disediakan, butang `Email` muncul pada dokumen dan laporan. Apabila diklik, satu mesej dibuka dengan dokumen itu dilampirkan sebagai PDF, sedia untuk dihantar.
 

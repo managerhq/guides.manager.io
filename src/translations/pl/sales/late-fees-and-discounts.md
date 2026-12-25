@@ -1,6 +1,7 @@
 ---
 title: "Opłaty za zwłokę i rabaty za wcześniejszą zapłatę"
 description: "Obciążaj klientów, którzy płacą po terminie, i nagradzaj tych, którzy płacą wcześniej."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Opłaty za zwłokę
 

@@ -1,6 +1,7 @@
 ---
 title: "Pengekosan inventori"
 description: "Cara Manager menentukan kos barang yang telah anda jual. Kos purata, kos seunit, dan Pembetulan Kos Inventori yang perlu anda jalankan."
+sourceHash: "88594c6d35e8"
 ---
 Apabila anda menjual sesuatu item, Manager perlu tahu berapa kos item itu kepada anda, supaya ia boleh menunjukkan keuntungan. Jika anda membeli item yang sama pada harga yang berbeza dari semasa ke semasa, harga manakah yang terpakai?
 

@@ -1,6 +1,7 @@
 ---
 title: "Wszystkie raporty"
 description: "Wszystkie wbudowane raporty, pogrupowane tak jak na zakładce „Raporty”, z opisem tego, co każdy pokazuje i kiedy go używać."
+sourceHash: "c36742b912e4"
 ---
 Zakładka `Reports` grupuje raporty pod nagłówkami. Raport pojawia się tylko wtedy, gdy używana jest funkcja, do której należy: raporty dotyczące zapasów pojawiają się, gdy masz zakładkę `Inventory Items`, a raporty podatkowe, gdy masz kod podatkowy.
 

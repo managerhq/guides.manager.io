@@ -2,6 +2,7 @@
 title: "Raporty podatkowe i zapłata podatku"
 description: "Uzyskaj liczby do deklaracji podatkowej, sprawdź je i zarejestruj płatność do urzędu skarbowego."
 navTitle: "Raporty podatkowe"
+sourceHash: "b35b156167b0"
 ---
 Na koniec każdego okresu rozliczeniowego potrzebujesz dwóch rzeczy: liczb, które wpiszesz do deklaracji, oraz zapisu płatności lub zwrotu.
 

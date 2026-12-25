@@ -1,6 +1,7 @@
 ---
 title: "Bảng thuật ngữ"
 description: "Các thuật ngữ kế toán và thuật ngữ riêng của Manager, mỗi thuật ngữ được giải thích trong một hai câu."
+sourceHash: "d3977723109e"
 ---
 Những thuật ngữ viết theo `this style` là tên bạn thấy trên màn hình của Manager.
 

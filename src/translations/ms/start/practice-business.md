@@ -2,6 +2,7 @@
 title: "Berlatih dalam perniagaan ujian"
 navTitle: "Berlatih dalam perniagaan ujian"
 description: "Cipta perniagaan kedua untuk mencuba-cuba, supaya kesilapan tidak membawa sebarang kerugian. Apa yang patut dicuba, dan cara berlatih pada salinan buku akaun sebenar anda."
+sourceHash: "08933ee0bd37"
 ---
 Cara paling selamat untuk mempelajari Manager, atau mencuba ciri yang belum pernah anda gunakan, ialah dalam perniagaan yang tidak penting. Anda boleh menyimpan seberapa banyak perniagaan yang anda mahu dalam setiap edisi, dan setiap satunya ialah fail yang berasingan. Apa-apa yang anda lakukan dalam satu perniagaan tidak menjejaskan perniagaan yang lain.
 

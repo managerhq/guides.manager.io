@@ -1,6 +1,7 @@
 ---
 title: "Bronbelasting"
 description: "Als klanten een deel van wat ze je verschuldigd zijn moeten inhouden en aan de overheid afdragen, of als jij dat bij leveranciers moet doen."
+sourceHash: "342a3184fd9f"
 ---
 In sommige landen moet degene die een factuur betaalt een percentage inhouden en dat namens de leverancier aan de belastingdienst afdragen. De leverancier ontvangt minder geld en krijgt een verklaring om de belasting te kunnen verrekenen.
 

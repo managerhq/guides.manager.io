@@ -1,6 +1,7 @@
 ---
 title: "Bijzondere rekeningen"
 description: "Een flexibele plek voor leningen, waarborgsommen, inhoudingen en al het andere waarvoor je veel aparte saldi nodig hebt."
+sourceHash: "d98f10bb54f2"
 ---
 Soms heb je veel rekeningen van dezelfde soort nodig, elk met een eigen saldo, die geen klanten, leveranciers, werknemers of bankrekeningen zijn. Als je voor elk daarvan een aparte rekening in het rekeningschema zou aanmaken, wordt je balans onoverzichtelijk. Bijzondere rekeningen lossen dat op.
 

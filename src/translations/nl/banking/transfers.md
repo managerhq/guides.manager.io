@@ -1,6 +1,7 @@
 ---
 title: "Overboekingen tussen rekeningen"
 description: "Boek geld over tussen je eigen bank- en kasrekeningen zonder dat het eruitziet als een opbrengst of als kosten."
+sourceHash: "5e8de1d3eefe"
 ---
 Als je geld van een van je rekeningen naar een andere overboekt, wordt het bedrijf daar niet rijker of armer van. Het mag niet op de ene rekening als opbrengst en op de andere als kosten verschijnen. Manager heeft er een eigen document voor: de interne overboeking.
 
