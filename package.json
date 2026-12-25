@@ -1,0 +1,14 @@
+{
+  "name": "manager-guides",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8",
+    "@tailwindcss/typography": "^0.5.19",
+    "tailwindcss": "3.4.19"
+  }
+}

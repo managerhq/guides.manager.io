@@ -1,0 +1,21 @@
+<header class="sticky top-0 z-50 bg-white shadow-md">
+    <div class="flex items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+        <a href="/" class="flex items-center">
+            <svg height="32" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                    <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#FF7F7F"/>
+                        <stop offset="100%" style="stop-color:#8B0000"/>
+                    </linearGradient>
+                </defs>
+                <rect x="0" y="0" width="200" height="200" fill="url(#redGradient)" rx="40" ry="40"/>
+                <text x="100" y="50%" dy="0.35em" font-family="Arial" font-size="150" fill="white" text-anchor="middle">M</text>
+            </svg>
+            <span class="mx-2 text-lg font-semibold text-slate-700">MANAGER <span class="font-normal text-slate-500">GUIDES</span></span>
+        </a>
+        <nav class="flex items-center gap-x-2">
+            <a href="{{ site.forum }}" class="rounded-md px-3 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100 hover:text-gray-900">Forum</a>
+            <a href="{{ site.main }}" class="rounded-md px-3 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-100 hover:text-gray-900">Manager.io</a>
+        </nav>
+    </div>
+</header>

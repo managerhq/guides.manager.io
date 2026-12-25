@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+{#
+    Front matter read here:
+      title        shown as "<title> | Manager.io Guides"
+      description  meta description, plain text
+      noindex      keeps the page out of search engines and out of sitemap.xml
+#}
+{%- set pageTitle = (title + " | " + site.name) if title else site.name %}
+{%- set pageUrl = site.url + page.url %}
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ pageTitle }}</title>
+    {%- if description %}
+    <meta name="description" content="{{ description }}">
+    {%- endif %}
+    {%- if noindex %}
+    <meta name="robots" content="noindex, follow">
+    {%- else %}
+    <link rel="canonical" href="{{ pageUrl }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.name }}">
+    <meta property="og:title" content="{{ title or site.name }}">
+    {%- if description %}
+    <meta property="og:description" content="{{ description }}">
+    {%- endif %}
+    <meta property="og:url" content="{{ pageUrl }}">
+    <meta property="og:image" content="{{ site.url }}{{ site.image }}">
+    <meta name="twitter:card" content="summary">
+    {%- endif %}
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body class="flex min-h-screen flex-col bg-white text-slate-700">
+    {% include "header.njk" %}
+    <main class="flex-auto">
+        {{ content | safe }}
+    </main>
+    {% include "footer.njk" %}
+</body>
+</html>
