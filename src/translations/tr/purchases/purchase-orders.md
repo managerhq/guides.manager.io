@@ -2,6 +2,7 @@
 title: "Satın alma teklifleri, siparişleri ve mal makbuzları"
 navTitle: "Siparişler ve mal makbuzları"
 description: "Satıcılardan fiyat isteyin, sipariş verin ve malların gelişini faturadan ayrı olarak kaydedin."
+sourceHash: "a1ae255f2e3c"
 ---
 Bu üç belge satın alma faturasının çevresinde yer alır. Hiçbiri hesaplarınızı etkilemez.
 
@@ -44,7 +45,7 @@ Satıcı yanıt verdiğinde ya talebi düzenleyin, `Request for quotation` kutus
 
 `Purchase Orders` sekmesini etkinleştirin. `New Purchase Order` düğmesine tıklayın, satıcıyı ve satırları girin ve siparişi `Email`, `PDF` veya `Print` ile satıcıya gönderin.
 
-| Kolon | Anlamı |
+| Sütun | Anlamı |
 |---|---|
 | `Order Amount` | Siparişin değeri |
 | `Invoice Amount` | Siparişe bağlı satın alma faturalarının toplamı |

@@ -1,14 +1,15 @@
 ---
 title: "Banka kuralları"
 description: "Manager'a, içe aktarılan banka işlemlerini açıklamalarındaki sözcükleri eşleştirerek sizin yerinize kategorize etmeyi öğretin."
+sourceHash: "aab639849be3"
 ---
 Bir banka kuralı şunu söyler: “İçe aktarılan bir işlem şuna benziyorsa, onu şöyle kategorize et”. Birkaç ay kural oluşturduktan sonra her içe aktarmanın büyük kısmı kendiliğinden kategorize olur.
 
-Kurallar yalnızca içe aktarılmış, kategorize edilmemiş işlemlere uygulanır. Elle girdiğiniz veya daha önce kategorize ettiğiniz işlemleri asla değiştirmez.
+Kurallar yalnızca içe aktarılmış, kategorilenmemiş işlemlere uygulanır. Elle girdiğiniz veya daha önce kategorize ettiğiniz işlemleri asla değiştirmez.
 
 ## Kural oluşturma
 
-En kolay yol, kategorize edilmemiş işlemler listesinden başlamaktır: eşleşen kuralı olmayan bir işlemin yanındaki düğmeyle kural oluşturun. Manager açıklamayı sizin için doldurur.
+En kolay yol, kategorilenmemiş işlemler listesinden başlamaktır: eşleşen kuralı olmayan bir işlemin yanındaki düğmeyle kural oluşturun. Manager açıklamayı sizin için doldurur.
 
 `Settings` → `Bank Rules` yolunu da izleyebilirsiniz. İki liste vardır: giren para için `Receipt Rules`, çıkan para için `Payment Rules`. `New Receipt Rule` veya `New Payment Rule` düğmesine tıklayın.
 
@@ -58,7 +59,7 @@ Bir işlemi bölmek için birden fazla satır ekleyin. Her satıra ya bir `Exact
 - Ödeyen: müşteri Blue Harbour Café
 - Satır: `Accounts receivable` → Blue Harbour Café
 
-Manager bu durumda parayı o müşterinin en eski ödenmemiş faturasına uygular. Bkz. [Ödeme alma](/sales/getting-paid/).
+Manager bu durumda parayı o müşterinin en eski ödenmemiş faturasına uygular. Bkz. [Tahsilat yapma](/sales/getting-paid/).
 
 ## Birden fazla kural eşleştiğinde
 

@@ -1,8 +1,9 @@
 ---
 title: "Yevmiye kayıtları"
 description: "Yevmiye kaydı ne zaman kullanılır, ne zaman kullanılmaz, form nasıl doldurulur ve çözümlü örneklerle sık yapılan düzeltmeler."
+sourceHash: "f523927e0799"
 ---
-Yevmiye kaydı, Manager’da borç ve alacak tutarlarını kendiniz yazdığınız tek yerdir. Başka hiçbir belgenin karşılamadığı düzeltmeler içindir.
+Yevmiye kaydı, Manager'da borç ve alacak tutarlarını kendiniz yazdığınız tek yerdir. Başka hiçbir belgenin karşılamadığı düzeltmeler içindir.
 
 ## Ne zaman kullanılır, ne zaman kullanılmaz
 
@@ -16,7 +17,7 @@ Bir iş için özel olarak tasarlanmış bir sekme varsa onu kullanın. O sekme 
 | Ücretler | `Payslips` |
 | Amortisman | `Depreciation Entries` |
 | Stok kayıpları | `Inventory Write-offs` |
-| Açılış bakiyeleri | `Settings` → `Starting Balances` |
+| Başlangıç bakiyeleri | `Settings` → `Starting Balances` |
 
 Yevmiye kaydını şunlar için kullanın:
 
@@ -35,7 +36,7 @@ Yevmiye kaydını şunlar için kullanın:
 | Alan | Ne girilir |
 |---|---|
 | `Date` | Düzeltmenin ait olduğu tarih |
-| `Reference` | Bir numara. Kayıtları Manager’ın sizin yerinize numaralandırması için `Automatic reference` kutusunu işaretleyin |
+| `Reference` | Bir numara. Kayıtları Manager'ın sizin yerinize numaralandırması için `Automatic reference` kutusunu işaretleyin |
 | `Narration` | Kaydın neden yapıldığı. Onu iki yıl sonra okuyacak kişi için yazın |
 | `Currency` | Yalnızca kayıt yabancı para birimindeyse |
 
@@ -71,14 +72,14 @@ Yeni bir kamyon için alınan bir raf, %10 vergi dahil 100.00 tuttu ve vergisi i
 | Hesap | Vergi Kodu | Borç | Alacak |
 |---|---|--:|--:|
 | Duran Varlıklar, maliyeti → kamyon | | 100.00 | |
-| Taşıt giderleri | %10 | | 100.00 |
+| Motorlu taşıt giderleri | %10 | | 100.00 |
 
 `For tax purposes, this is` → `purchase or purchase adjustment`. Kamyonun maliyeti 100.00 artar. Gider 90.91 azalır, bu da ona en başta kaydedilen tutardır. İndirilen 9.09 tutarındaki vergi ise ters çevrilir.
 :::
 
 ## Çözümlü örnekler
 
-Tutarlar örnektir. Manager’ın yerleşik hesapları dışındaki hesap adları, sizin oluşturacağınız hesaplardır.
+Tutarlar örnektir. Manager'ın yerleşik hesapları dışındaki hesap adları, sizin oluşturacağınız hesaplardır.
 
 ### Bir gideri tahakkuk ettirme
 
@@ -93,7 +94,7 @@ Kaydın tarihi 31 Aralık. Fatura Ocak ayında geldiğinde, satın alma faturas�
 
 ### Peşin ödemeyi kaydetme
 
-1 Ekim’de bir yıllık sigorta için 1,200 ödediniz ve ödemeyi “Peşin ödenmiş giderler” hesabına kaydettiniz. 31 Aralık’ta üç ayı tüketilmiş durumda.
+1 Ekim'de bir yıllık sigorta için 1,200 ödediniz ve ödemeyi “Peşin ödenmiş giderler” hesabına kaydettiniz. 31 Aralık'ta üç ayı tüketilmiş durumda.
 
 | Hesap | Borç | Alacak |
 |---|--:|--:|
@@ -182,4 +183,4 @@ Peşin ödenmiş bir gideri döneme aktarmak gibi, her ay yaptığınız bir kay
 
 ## Bir kaydı ters çevirme
 
-Manager’da “ters çevir” düğmesi yoktur. Bir tahakkuku sonraki dönemde ters çevirmek için kaydı `View` ile açın, `Clone` düğmesine tıklayın, tarihi değiştirin ve borç ile alacak tutarlarının yerini değiştirin.
+Manager'da “ters çevir” düğmesi yoktur. Bir tahakkuku sonraki dönemde ters çevirmek için kaydı `View` ile açın, `Clone` düğmesine tıklayın, tarihi değiştirin ve borç ile alacak tutarlarının yerini değiştirin.

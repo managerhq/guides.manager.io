@@ -1,6 +1,7 @@
 ---
 title: "Yatırımlar"
 description: "İşletmenin elinde tuttuğu hisse senetlerini ve diğer menkul kıymetleri kaydedin ve bunları piyasa değeriyle gösterin."
+sourceHash: "7a347889c95d"
 ---
 `Investments` sekmesi, işletmenin sahip olduğu menkul kıymetler içindir: hisse senetleri, fon katılma payları, tahviller. Manager her birinin miktarını izler ve bunları bilançoda piyasa değerleriyle gösterir.
 
@@ -17,7 +18,7 @@ Bu sekme vadeli mevduatlar veya tasarruf hesapları için değildir; bunlar [ban
 
 Bir ödeme kaydedin.
 
-1. Miktar kolonunu açın: `Column` → `Qty` seçeneğini işaretleyin.
+1. Miktar sütununu açın: `Column` → `Qty` seçeneğini işaretleyin.
 2. Satırda `Investments` hesabını, ardından yatırımı seçin.
 3. Satın alınan miktarı `Qty` alanına ve fiyatı girin.
 

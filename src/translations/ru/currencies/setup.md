@@ -1,6 +1,7 @@
 ---
 title: "Настройка валют"
 description: "Задайте базовую валюту, добавьте иностранные валюты и введите курсы валют."
+sourceHash: "679d68fe80f9"
 ---
 Настройки валют находятся в `Settings` → `Currencies`. Там три части: `Base Currency`, `Foreign Currencies` и `Exchange Rates`.
 

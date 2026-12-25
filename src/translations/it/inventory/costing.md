@@ -1,6 +1,7 @@
 ---
 title: "Valorizzazione dell'inventario"
 description: "Come Manager determina quanto è costata la merce venduta. Costo medio, costi unitari e la correzione del costo dell'inventario che occorre eseguire."
+sourceHash: "88594c6d35e8"
 ---
 Quando si vende un articolo, Manager deve sapere quanto è costato, per poter mostrare l'utile. Se lo stesso articolo è stato acquistato nel tempo a prezzi diversi, quale prezzo si applica?
 

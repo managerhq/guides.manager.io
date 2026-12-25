@@ -1,6 +1,7 @@
 ---
-title: "Surat elektronik"
+title: "Email"
 description: "Kirim faktur, laporan pelanggan, dan slip gaji langsung dari Manager. Menyiapkan server surat dan menulis templat."
+sourceHash: "ade6c2793dca"
 ---
 Setelah surat elektronik (email) disiapkan, tombol `Email` muncul pada dokumen dan laporan. Jika diklik, terbuka sebuah pesan dengan dokumen terlampir sebagai PDF, siap dikirim.
 
@@ -14,7 +15,7 @@ Pilih `Protocol`:
 
 Gunakan server surat keluar milik penyedia email Anda sendiri. Pesan dikirim dari alamat Anda sendiri.
 
-| Isian | Yang diisikan |
+| Kolom isian | Yang diisi |
 |---|---|
 | Server | Server surat keluar penyedia Anda, misalnya `smtp.gmail.com` |
 | `Port` | 465, 587, atau 25, sesuai ketentuan penyedia Anda |
@@ -22,7 +23,7 @@ Gunakan server surat keluar milik penyedia email Anda sendiri. Pesan dikirim dar
 | `Password` | Kata sandi email Anda, atau kata sandi aplikasi |
 | `Email address` | Hanya jika nama pengguna Anda bukan alamat email |
 
-Halaman bantuan penyedia email Anda mencantumkan semua ini di bagian "Pengaturan SMTP".
+Halaman bantuan penyedia email Anda mencantumkan semua ini di bagian “Pengaturan SMTP”.
 
 Opsi:
 
@@ -48,7 +49,7 @@ Gunakan `Test email settings` sebelum mengklik `Update`. Jika pengujian gagal, p
 
 1. Buka dokumen atau laporan dengan `View`.
 2. Klik `Email`.
-3. `To` terisi dari isian `Email` milik pelanggan, pemasok, atau pegawai. Untuk mengirim ke beberapa orang, pisahkan alamat-alamatnya dengan koma atau titik koma.
+3. `To` terisi dari kolom isian `Email` milik pelanggan, pemasok, atau pegawai. Untuk mengirim ke beberapa orang, pisahkan alamat-alamatnya dengan koma atau titik koma.
 4. Periksa `Subject` dan pesannya. Anda dapat mengubah keduanya khusus untuk email ini.
 5. Klik `Send`.
 
@@ -58,7 +59,7 @@ Pesan dikirim sebagai teks berformat. Ganti baris dipertahankan, dan Markdown se
 
 ### Menyertakan file pendukung
 
-File yang dilampirkan pada sebuah data dapat ikut dikirim dalam email yang sama. Lampirkan dulu file tersebut di layar tampilan dokumen: lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/). Layar email kemudian mencantumkan setiap file dengan kotak centang di sebelah PDF. Centang file yang ingin disertakan.
+File yang dilampirkan pada sebuah catatan dapat ikut dikirim dalam email yang sama. Lampirkan dulu file tersebut di layar tampilan dokumen: lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/). Layar email kemudian mencantumkan setiap file dengan kotak centang di sebelah PDF. Centang file yang ingin disertakan.
 
 ::: example
 Anda mengirim penawaran penjualan untuk pemasangan lampu melalui email. Gambar teknis dan syarat kontrak terlampir pada penawaran itu, jadi Anda mencentang keduanya, dan pelanggan menerima tiga file: penawaran, gambar teknis, dan syarat kontrak.
@@ -68,7 +69,7 @@ Anda mengirim penawaran penjualan untuk pemasangan lampu melalui email. Gambar t
 
 Agar Anda tidak perlu mengetik pesan yang sama setiap kali, tetapkan judul dan pesan default untuk setiap jenis dokumen.
 
-Buka `Settings` → `Email Settings` → `Email Templates`. Tersedia templat untuk penawaran, pesanan, dan faktur penjualan, nota kredit, surat jalan, laporan pelanggan, penawaran, pesanan, dan faktur pembelian, nota debit, penerimaan, pembayaran, dan slip gaji. Masing-masing tercantum setelah tabulasinya diaktifkan.
+Buka `Settings` → `Email Settings` → `Email Templates`. Tersedia templat untuk penawaran, pesanan, dan faktur penjualan, nota kredit, surat jalan, laporan pelanggan, penawaran, pesanan, dan faktur pembelian, nota debit, penerimaan, pembayaran, dan slip gaji. Masing-masing tercantum setelah tabnya diaktifkan.
 
 Setiap templat memiliki `Subject` dan `Message body`. Anda tetap dapat mengubah keduanya pada setiap email sebelum mengirimnya.
 
@@ -97,7 +98,7 @@ Log ini menunjukkan bahwa Manager telah menyerahkan pesan ke server surat. Log i
 
 ## Mengirim banyak sekaligus
 
-Tidak ada tombol massal "kirim email ke semua" untuk faktur. Untuk mengirim laporan pelanggan ke semua pelanggan, buka setiap laporan dan kirim satu per satu. Untuk mencetak secara massal, `Batch View` menampilkan banyak dokumen dalam satu halaman: lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
+Tidak ada tombol massal “kirim email ke semua” untuk faktur. Untuk mengirim laporan pelanggan ke semua pelanggan, buka setiap laporan dan kirim satu per satu. Untuk mencetak secara massal, `Batch View` menampilkan banyak dokumen dalam satu halaman: lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
 
 ## Jika email tidak sampai
 

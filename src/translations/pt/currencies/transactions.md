@@ -1,6 +1,7 @@
 ---
 title: "Transações em moeda estrangeira"
 description: "Faturas, recibos, pagamentos e transferências que envolvem uma moeda estrangeira, incluindo o pagamento de uma fatura estrangeira a partir de uma conta bancária em moeda base."
+sourceHash: "0b6732fe6993"
 ---
 Introduzir uma transação em moeda estrangeira é o mesmo que introduzir qualquer outra, com um ou dois campos adicionais. Os campos que aparecem dependem das moedas dos elementos envolvidos.
 
@@ -80,7 +81,7 @@ Numa [transferência entre contas](/banking/transfers/) entre contas em moedas d
 
 ## Comissões bancárias e a margem do banco
 
-A taxa do seu banco é normalmente pior do que a taxa de mercado, e ele pode cobrar uma comissão. Registe o que realmente aconteceu: o valor que efetivamente chegou à sua conta ou saiu dela. A margem do banco acaba em `Foreign exchange gains (losses)` sem nenhum trabalho adicional. Uma comissão apresentada em separado no extrato é um pagamento separado, ou uma segunda linha no mesmo pagamento, para uma conta de despesas bancárias.
+A taxa do seu banco é normalmente pior do que a taxa de mercado, e ele pode cobrar uma comissão. Registe o que realmente aconteceu: o valor que efetivamente chegou à sua conta ou saiu dela. A margem do banco acaba em `Foreign exchange gains (losses)` sem nenhum trabalho adicional. Uma comissão apresentada em separado no extrato é um pagamento separado, ou uma segunda linha no mesmo pagamento, para uma conta de despesa bancárias.
 
 ## Movimentos do diário e reembolsos de despesa
 

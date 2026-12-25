@@ -1,6 +1,7 @@
 ---
 title: "Tekrarlanan işlemler"
-description: "Yinelenen faturaları, alış faturalarını, maaş bordrolarını ve yevmiye kayıtlarını ayarlayın ve her dönem birkaç tıklamayla oluşturun."
+description: "Tekrarlanan faturaları, satın alma faturalarını, maaş bordrolarını ve yevmiye kayıtlarını ayarlayın ve her dönem birkaç tıklamayla oluşturun."
+sourceHash: "1a0ba54e5fab"
 ---
 Bazı işlemler her ay aynıdır: kira, sabit ücretli bir hizmet faturası, bir maaş, bir kredi geri ödemesi. Tekrarlanan işlem, takvimi olan bir şablondur. Vadesi geldiğinde Manager size hatırlatır ve belgeyi sizin için oluşturur.
 

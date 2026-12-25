@@ -1,6 +1,7 @@
 ---
 title: "Dare e avere"
 description: "Che cosa significano le due parole, una regola che copre tutti i casi e un quiz per fissarla nella memoria."
+sourceHash: "a68ec4320b0d"
 ---
 Dare e avere sono i due lati di ogni scrittura. Creano confusione perché il linguaggio di tutti i giorni usa parole simili in un altro senso («abbiamo accreditato il suo conto» suona come una buona notizia). In contabilità non hanno alcun significato positivo o negativo. Sono soltanto **sinistra** e **destra**.
 

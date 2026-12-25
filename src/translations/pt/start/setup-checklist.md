@@ -2,6 +2,7 @@
 title: "Configurar a sério"
 navTitle: "Lista de verificação da configuração"
 description: "Uma lista de verificação para configurar um negócio real no Manager, pela ordem que obriga a refazer menos trabalho."
+sourceHash: "f716d3b98d47"
 ---
 Percorra esta lista uma vez. A maioria dos passos demora um minuto. Cada um remete para o guia que o explica.
 

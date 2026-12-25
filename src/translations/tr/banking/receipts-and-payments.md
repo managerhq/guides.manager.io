@@ -1,6 +1,7 @@
 ---
 title: "Tahsilatlar ve ödemeler"
 description: "Giren ve çıkan parayı kaydedin. Formlardaki her alan ve sık karşılaşılan durumların adım adım örnekleri."
+sourceHash: "1afc8d0c0824"
 ---
 **Tahsilat**, bir banka veya nakit hesabına giren parayı kaydeder. **Ödeme**, böyle bir hesaptan çıkan parayı kaydeder. İkisi birlikte, küçük bir işletmenin kaydettiklerinin çoğunu kapsar.
 
@@ -26,7 +27,7 @@ Ardından satırlar gelir. Her satır, paranın hangi kısmının ne için oldu�
 | `Item` | İsteğe bağlı. Bir envanter ürünü veya stok dışı ürün. Satırın geri kalanını doldurur |
 | `Account` | Paranın ne için olduğu |
 | `Description` | İsteğe bağlı ayrıntı |
-| `Qty`, `Unit price` | Bu sütunları açarsanız görünür. Aksi halde tek bir `Amount` alanı vardır |
+| `Qty`, `Unit price` | Bu sütunları açarsanız görünür. Aksi hâlde tek bir `Amount` alanı vardır |
 | `Tax Code` | Vergi kodlarınız olduğunda görünür |
 | `Project`, `Division` | Bunları kullanıyorsanız ve hesap izin veriyorsa görünür |
 
@@ -92,7 +93,7 @@ Doğrudan bir gelir hesabına veya bir ürüne giden tahsilat `Accounts receivab
 
 ### Bir müşteri fatura ödüyor
 
-Hızlı yol: faturayı açın, `Copy to` → `New Receipt` seçeneğine tıklayın, banka hesabını seçin, `Create` düğmesine tıklayın. Bkz. [Ödeme alma](/sales/getting-paid/).
+Hızlı yol: faturayı açın, `Copy to` → `New Receipt` seçeneğine tıklayın, banka hesabını seçin, `Create` düğmesine tıklayın. Bkz. [Tahsilat yapma](/sales/getting-paid/).
 
 ### Birkaç şeyi kapsayan tek ödeme
 

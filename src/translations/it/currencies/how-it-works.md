@@ -1,6 +1,7 @@
 ---
 title: "Come funziona la gestione multivaluta"
 description: "I concetti alla base delle valute estere in Manager, con una fattura in euro su cui fare esperimenti."
+sourceHash: "e65e509fb28f"
 ---
 Chi opera sempre e soltanto in una valuta può saltare questa sezione. Chi ha un conto bancario in un'altra valuta, o clienti o fornitori che fatturano e pagano in un'altra valuta, prosegua nella lettura.
 
@@ -48,7 +49,7 @@ Cose da provare:
 - Alzare il tasso del pagamento. Gli euro si trasformano in più dollari di quelli registrati come vendite: un utile.
 - Dopo aver aggiunto il rendiconto di fine mese, alzare il tasso di fine gennaio. Il credito vale più dollari: a gennaio compare un utile, anche se non è stato pagato nulla. È un utile **non realizzato**.
 - Cambiare di nuovo il tasso del pagamento. Quando il cliente paga, l'utile è fissato da ciò che è effettivamente arrivato. È un utile **realizzato**.
-- Dopo aver aggiunto la fattura non pagata, togliere la spunta da «Il cliente paga». Il credito resta aperto e continua a essere rivalutato.
+- Dopo aver aggiunto la fattura non pagata, togliere la spunta da `The customer pays in February`. Il credito resta aperto e continua a essere rivalutato.
 
 ## Lo stesso esempio in cifre
 

@@ -1,6 +1,7 @@
 ---
 title: "Tutte le impostazioni"
 description: "Riferimento: tutto ciò che si trova nella scheda Impostazioni, nell'ordine in cui compare, con ciò che fa e la guida che lo spiega."
+sourceHash: "6cd77df801e3"
 ---
 La scheda `Settings` mostra dei riquadri in ordine alfabetico. Quelli in uso sono in alto; quelli non ancora usati compaiono attenuati sotto una linea. Alcuni compaiono solo quando è attiva una scheda da cui dipendono.
 

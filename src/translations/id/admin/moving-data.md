@@ -2,21 +2,22 @@
 title: "Memindahkan bisnis, dan di mana data Anda berada"
 navTitle: "Memindahkan bisnis"
 description: "Di mana Manager menyimpan data Anda, cara memindahkan bisnis ke komputer lain atau edisi lain, dan cara membagikannya kepada akuntan Anda."
+sourceHash: "5a6219c20207"
 ---
 ## Di mana data Anda berada
 
-Setiap bisnis adalah satu berkas berekstensi `.manager`, yang dinamai sesuai nama bisnisnya. Semua edisi memakai format yang sama.
+Setiap bisnis adalah satu file berekstensi `.manager`, yang dinamai sesuai nama bisnisnya. Semua edisi memakai format yang sama.
 
-Pada edisi desktop dan edisi server, berkas-berkas itu berada di sebuah **folder data**. Secara default, folder itu bernama `Manager.io` dan terletak di dalam folder Dokumen Anda.
+Pada edisi desktop dan edisi server, file-file itu berada di sebuah **folder data**. Secara default, folder itu bernama `Manager.io` dan terletak di dalam folder Dokumen Anda.
 
 | Di dalam folder data | Isinya |
 |---|---|
-| ``Businesses`` | Satu berkas `.manager` untuk setiap bisnis |
+| ``Businesses`` | Satu file `.manager` untuk setiap bisnis |
 | ``Blobs``, ``Packs`` | Isi lampiran |
 | ``Trash`` | Bisnis yang Anda hapus |
 | ``Users`` | Akun pengguna (edisi server) |
 
-Layar `Businesses` mencantumkan berkas `.manager` yang ditemukannya di folder ``Businesses`` setiap kali layar itu dibuka. Tidak ada bagian pembukuan Anda yang disimpan di dalam programnya sendiri.
+Layar `Businesses` mencantumkan file `.manager` yang ditemukannya di folder ``Businesses`` setiap kali layar itu dibuka. Tidak ada bagian pembukuan Anda yang disimpan di dalam programnya sendiri.
 
 Instalasi dari versi terdahulu mungkin menyimpan datanya di folder data aplikasi sistem Anda. Manager tetap memakai folder itu jika menemukan bisnis Anda di sana.
 
@@ -24,7 +25,7 @@ Instalasi dari versi terdahulu mungkin menyimpan datanya di folder data aplikasi
 
 Gunakan menu: `File` → `Change Data Folder...`. Pilih foldernya dan mulai ulang Manager. `File` → `Reset Data Folder` mengembalikannya ke folder default.
 
-Mengubah folder tidak memindahkan berkas Anda. Salin sendiri isi folder lama ke folder baru, saat Manager tertutup.
+Mengubah folder tidak memindahkan file Anda. Salin sendiri isi folder lama ke folder baru, saat Manager tertutup.
 
 Alasan untuk mengubahnya: menaruh data Anda di drive lain, atau di dalam folder yang disinkronkan oleh layanan penyimpanan cloud.
 
@@ -34,9 +35,9 @@ Menyinkronkan folder data memberi Anda salinan di tempat lain. Itu tidak menjadi
 
 ## Memindahkan bisnis ke komputer lain
 
-1. Di komputer lama: buka bisnis, klik `Backup`, centang `Attachments` jika Anda menggunakannya, lalu simpan berkasnya.
-2. Bawa berkas itu ke komputer baru.
-3. Di komputer baru: pasang Manager, lalu klik `Add Business` → `Import Business`, dan pilih berkasnya.
+1. Di komputer lama: buka bisnis, klik `Backup`, centang `Attachments` jika Anda menggunakannya, lalu simpan filenya.
+2. Bawa file itu ke komputer baru.
+3. Di komputer baru: pasang Manager, lalu klik `Add Business` → `Import Business`, dan pilih filenya.
 
 Cara ini berlaku antara Windows, macOS, dan Linux.
 
@@ -52,7 +53,7 @@ Dua langkah yang sama memindahkan bisnis antara edisi desktop, server, dan cloud
 | Dari → ke | Catatan |
 |---|---|
 | Desktop → Cloud atau Server | Setelah itu, tambahkan pengguna untuk tim Anda. Berhentilah memakai salinan desktop, atau hapus salinan itu, agar tidak ada yang memasukkan data di tempat yang salah |
-| Cloud atau Server → Desktop | Akun pengguna bukan bagian dari berkas bisnis, dan edisi desktop tidak mengenal login |
+| Cloud atau Server → Desktop | Akun pengguna bukan bagian dari file bisnis, dan edisi desktop tidak mengenal login |
 | Server → Cloud, atau satu server → server lain | Akun pengguna tidak ikut berpindah: buat lagi. Izin yang ditetapkan untuk setiap nama pengguna tersimpan di dalam bisnis, sehingga berlaku kembali begitu pengguna dengan nama pengguna yang sama diberi bisnis itu |
 
 ## Bekerja dengan akuntan Anda
@@ -77,13 +78,13 @@ Di bawah `Extensions` juga ada alat untuk menyalin penyiapan, tanpa transaksi, d
 
 ## Mengubah nama bisnis
 
-Buka bisnis itu dan klik `Rename` di samping namanya. Berkas di disk ikut berganti nama.
+Buka bisnis itu dan klik `Rename` di samping namanya. File di disk ikut berganti nama.
 
 Ini hanya mengubah nama dalam daftar `Businesses`. Nama yang tercetak pada faktur dan laporan adalah `Business Name` di bawah `Settings` → `Business Details`, dan di sanalah Anda mengubahnya. Kedua perubahan itu tidak menyentuh data akuntansi Anda maupun cadangan yang telah Anda buat sebelumnya.
 
-## Berkas yang tidak mau terbuka
+## File yang tidak mau terbuka
 
-| Pesan | Artinya | Yang harus dilakukan |
+| Pesan | Arti | Yang harus dilakukan |
 |---|---|---|
-| Diperlukan versi yang lebih baru | Berkas terakhir disimpan oleh Manager yang lebih baru daripada yang sedang Anda jalankan | Perbarui Manager |
-| Basis data rusak | Berkas rusak, biasanya karena masalah disk atau sinkronisasi yang terputus | Pulihkan cadangan terakhir Anda. Pesan itu juga menjelaskan prosedur pemulihan bagi pengguna teknis |
+| Diperlukan versi yang lebih baru | File terakhir disimpan oleh Manager yang lebih baru daripada yang sedang Anda jalankan | Perbarui Manager |
+| Basis data rusak | File rusak, biasanya karena masalah disk atau sinkronisasi yang terputus | Pulihkan cadangan terakhir Anda. Pesan itu juga menjelaskan prosedur pemulihan bagi pengguna teknis |

@@ -1,6 +1,7 @@
 ---
 title: "Noções básicas de inventário"
 description: "O que é um item de inventário, como criá-lo e o que acontece quando o compra e o vende."
+sourceHash: "8b1343ea0c40"
 ---
 Um item de inventário é algo físico que compra ou fabrica, guarda e vende. O Manager acompanha duas coisas a seu respeito: **quantas unidades** tem e **quanto lhe custaram**.
 

@@ -1,6 +1,7 @@
 ---
 title: "Temas e rodapés"
 description: "Altere o aspeto das faturas e de outros documentos e acrescente ao fim texto como dados bancários e condições."
+sourceHash: "6bffc3093548"
 ---
 Três coisas controlam o aspeto de um documento impresso:
 
@@ -56,11 +57,11 @@ Para incluir uma imagem, como uma assinatura ou um código QR de pagamento, ela 
 
 ## Títulos
 
-Cada tipo de documento tem uma caixa de seleção `Custom title`. Marque-a para substituir o título predefinido: “Fatura fiscal” em vez de “Fatura”, “Pro forma” para um orçamento.
+Cada tipo de documento tem uma caixa de seleção `Custom title`. Marque-a para substituir o título predefinido: “Fatura fiscal” em vez de “Factura”, “Pro forma” para um orçamento.
 
 ## Temas
 
-Um tema substitui o layout padrão dos documentos pelo seu próprio design.
+Um tema substitui o layout predefinido dos documentos pelo seu próprio design.
 
 ### Obter um tema pronto
 

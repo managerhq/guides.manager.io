@@ -2,6 +2,7 @@
 title: "Vergi raporları ve verginin ödenmesi"
 description: "Vergi beyannameniz için rakamları alın, kontrol edin ve vergi dairesine yapılan ödemeyi kaydedin."
 navTitle: "Vergi raporları"
+sourceHash: "b35b156167b0"
 ---
 Her vergi döneminin sonunda iki şeye ihtiyacınız vardır: beyannameye yazılacak rakamlar ve ödemenin ya da iadenin kaydı.
 
@@ -32,7 +33,7 @@ Raporlar kaydedilir. Sonraki dönemde geçen dönemin raporunu açın, `Clone` d
 
 ## Beyanname vermeden önce kontrol edin
 
-1. **`Suspense` hesabını temizleyin** ve içe aktarılan tüm banka işlemlerini sınıflandırın. Sınıflandırılmamış hiçbir şeyin vergi kodu yoktur.
+1. **`Suspense` hesabını temizleyin** ve içe aktarılan tüm banka işlemlerini kategorize edin. Kategorilenmemiş hiçbir şeyin vergi kodu yoktur.
 2. **`Tax Audit` raporunu açın** ve her kodun işlemlerini gözden geçirin. Satış türünde kod taşıyan alışlara ve büyük ya da alışılmadık tutarlara bakın.
 3. **Eksik kodları arayın.** `Summary` ekranında bir gelir hesabının bakiyesine tıklayın ve vergi taşıması gereken her satırın taşıdığını kontrol edin.
 4. **Mutabakat yapın.** `Tax Reconciliation` raporunda `Tax payable` hesabının kapanış bakiyesi, ödemek üzere olduğunuz tutar ile önceki dönemlerden ödenmemiş kalan tutarların toplamı olmalıdır.

@@ -1,10 +1,11 @@
 ---
 title: "Tüm raporlar"
 description: "Raporlar sekmesindeki gruplarıyla tüm yerleşik raporlar; her birinin ne gösterdiği ve ne zaman kullanılacağı."
+sourceHash: "c36742b912e4"
 ---
 `Reports` sekmesi raporları başlıklar altında gruplar. Bir rapor yalnızca ait olduğu özellik kullanımdayken görünür: stok raporları `Inventory Items` sekmesini açtığınızda, vergi raporları ise bir vergi kodunuz olduğunda ortaya çıkar.
 
-Bir raporun nasıl oluşturulacağı, çoğaltılacağı ve paylaşılacağı için bkz. [Finansal tablolar](/reports/financial-statements/).
+Bir raporun nasıl oluşturulacağı, klonlanacağı ve paylaşılacağı için bkz. [Finansal tablolar](/reports/financial-statements/).
 
 ## Finansal Tablolar
 
@@ -109,8 +110,8 @@ Bkz. [Stokun temelleri](/inventory/basics/).
 |---|---|
 | `Employee Summary` | Personel başına bordro toplamları |
 | `Employee Statements (Transactions)` | Tek bir personelin maaş bordroları ve ödemeleri |
-| `Payslip Summary` | Bordro kalemi başına toplamlar |
-| `Payslip Totals per Item and Employee` | Kalem başına toplamlar, personele göre dökümlü |
+| `Payslip Summary` | Maaş bordrosu öğesi başına toplamlar |
+| `Payslip Totals per Item and Employee` | Öğe başına toplamlar, personele göre dökümlü |
 
 ## Diğer
 

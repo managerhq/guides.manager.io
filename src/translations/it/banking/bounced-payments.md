@@ -2,6 +2,7 @@
 title: "Pagamenti insoluti e stornati"
 navTitle: "Pagamenti insoluti"
 description: "Che cosa fare quando l'assegno di un cliente torna insoluto o la banca si riprende un versamento già registrato."
+sourceHash: "15e4fd83a520"
 ---
 È stato registrato un incasso da un cliente. Poi l'assegno torna insoluto, oppure la banca storna il versamento. Il cliente è ancora debitore, e la contabilità deve dirlo.
 

@@ -2,6 +2,7 @@
 title: "Fare pratica in un'azienda di prova"
 navTitle: "Fare pratica in un'azienda di prova"
 description: "Creare una seconda azienda in cui sperimentare, così che gli errori non costino nulla. Che cosa provare e come esercitarsi su una copia della contabilità reale."
+sourceHash: "08933ee0bd37"
 ---
 Il modo più sicuro per imparare Manager, o per provare una funzione mai usata prima, è farlo in un'azienda che non conta. In ogni edizione si possono tenere quante aziende si vuole, e ognuna è un file separato. Ciò che si fa in una non ha alcun effetto sulle altre.
 

@@ -1,6 +1,7 @@
 ---
 title: "Immobilizzazioni e ammortamento"
 description: "Registrare attrezzature, veicoli e fabbricati, ripartirne il costo sugli anni di utilizzo e gestirne la vendita o la rottamazione."
+sourceHash: "60f9b8881bfa"
 ---
 Un'immobilizzazione è un bene che l'azienda acquista per usarlo per diversi anni: un veicolo, un macchinario, un computer, dei mobili, un fabbricato. Il suo costo non è un costo dell'anno in cui lo si acquista. Viene ripartito sulla sua vita utile. La parte imputata a ogni anno si chiama **ammortamento**.
 

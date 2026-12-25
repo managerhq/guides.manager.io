@@ -1,6 +1,7 @@
 ---
 title: "Sekmelerinizi seçin"
 description: "Yeni bir işletmede dört sekme bulunur. Diğerlerini ihtiyaç duydukça açın. Yaygın işletme türleri için hangilerini seçmelisiniz."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager çok şey yapabilir, ama çoğu işletmenin bunların yalnızca bir kısmına ihtiyacı vardır. Bu yüzden yeni bir işletmede, her zaman yerinde duran dört sekme görünür:
 
@@ -28,7 +29,7 @@ Bir sekmeyi kapatmak hiçbir şeyi silmez. İçinde kayıt bulunan bir sekme, i�
 | Serbest çalışan veya danışman | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Customers`, `Sales Invoices`. Bkz. [Tek kişilik hizmet işletmesi](/start/service-business/) |
 | Peşin satış yapan bir dükkân | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Inventory Items`, `Suppliers`, `Purchase Invoices` |
 | Ticaret veya toptan satış işletmesi | Yukarıdakilere ek olarak `Customers`, `Sales Invoices`, `Sales Orders`, `Purchase Orders`, `Delivery Notes`, `Goods Receipts` |
-| Çalışanı olan bir işletme | `Employees` ve `Payslips` sekmelerini ekleyin |
+| Personeli olan bir işletme | `Employees` ve `Payslips` sekmelerini ekleyin |
 | Ekipmanı veya taşıtı olan bir işletme | `Fixed Assets` ve `Depreciation Entries` sekmelerini ekleyin |
 | Bir ortaklık veya işletmeye para koyup çeken tek sahip | `Capital Accounts` sekmesini ekleyin |
 
@@ -94,4 +95,4 @@ Daha az sekme, programın geri kalanının da daha sade olması demektir. Bir se
 | `Reports` | Bütün raporlar | Her zaman açık |
 | `Settings` | Kurulum | Her zaman açık |
 
-Her sekme kendi kılavuzunda anlatılır. Bağlantılar için bkz. [Bütün sekmeler](/reference/tabs/).
+Her sekme kendi kılavuzunda anlatılır. Bağlantılar için bkz. [Tüm sekmeler](/reference/tabs/).

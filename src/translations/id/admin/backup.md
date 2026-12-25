@@ -1,8 +1,9 @@
 ---
 title: "Mencadangkan dan memulihkan"
 description: "Buat salinan bisnis yang dapat Anda pulihkan setelah terjadi kesalahan, komputer rusak, atau pencurian. Seberapa sering, di mana menyimpannya, dan cara mendapatkannya kembali."
+sourceHash: "2274e2bbb696"
 ---
-Cadangan adalah salinan satu bisnis dalam satu berkas. Dengan cadangan, Anda dapat memperoleh kembali pembukuan Anda setelah disk rusak, laptop dicuri, atau kesalahan yang tidak dapat dibatalkan. Tanpa cadangan, Anda bisa kehilangan semuanya.
+Cadangan adalah salinan satu bisnis dalam satu file. Dengan cadangan, Anda dapat memperoleh kembali pembukuan Anda setelah disk rusak, laptop dicuri, atau kesalahan yang tidak dapat dibatalkan. Tanpa cadangan, Anda bisa kehilangan semuanya.
 
 Pada edisi desktop dan edisi server, **cadangan adalah tanggung jawab Anda**. Tidak ada yang membuatkannya untuk Anda.
 
@@ -14,15 +15,15 @@ Pada edisi desktop dan edisi server, **cadangan adalah tanggung jawab Anda**. Ti
 
 | Opsi | Fungsinya |
 |---|---|
-| `Timestamp` | Menambahkan tanggal hari ini ke nama berkas, misalnya `Northwind (2026-03-31).manager`. Centang opsi ini agar cadangan tidak saling menimpa |
-| `Attachments` | Menyertakan berkas yang Anda lampirkan pada catatan. Cadangan kemudian berupa berkas `.tar` yang berisi bisnis beserta lampirannya |
+| `Timestamp` | Menambahkan tanggal hari ini ke nama file, misalnya `Northwind (2026-03-31).manager`. Centang opsi ini agar cadangan tidak saling menimpa |
+| `Attachments` | Menyertakan file yang Anda lampirkan pada catatan. Cadangan kemudian berupa file `.tar` yang berisi bisnis beserta lampirannya |
 
-4. Simpan berkasnya.
+4. Simpan filenya.
 
 Satu cadangan memuat satu bisnis. Jika Anda mengelola beberapa bisnis, cadangkan masing-masing.
 
 ::: warning Lampiran terpisah
-Berkas `.manager` memuat seluruh data akuntansi Anda: transaksi, pengaturan, riwayat, dan log email terkirim. Berkas itu **tidak** memuat berkas lampiran seperti tagihan hasil pindaian. Jika Anda menggunakan lampiran, centang `Attachments`, karena jika tidak, lampiran tidak ikut dalam cadangan Anda.
+File `.manager` memuat seluruh data akuntansi Anda: transaksi, pengaturan, riwayat, dan log email terkirim. File itu **tidak** memuat file lampiran seperti tagihan hasil pindaian. Jika Anda menggunakan lampiran, centang `Attachments`, karena jika tidak, lampiran tidak ikut dalam cadangan Anda.
 :::
 
 ## Di mana menyimpan cadangan
@@ -54,12 +55,12 @@ Memulihkan berarti mengimpor cadangan sebagai sebuah bisnis.
 
 1. Buka layar `Businesses`.
 2. Klik `Add Business` → `Import Business`.
-3. Pilih berkas cadangan: berkas `.manager`, atau berkas `.tar` jika cadangan itu menyertakan lampiran.
+3. Pilih file cadangan: file `.manager`, atau file `.tar` jika cadangan itu menyertakan lampiran.
 4. Klik `Import Business`.
 
 Impor **tidak pernah menimpa** bisnis yang sudah ada. Jika sudah ada bisnis dengan nama yang sama, bisnis yang diimpor ditambahkan dengan angka di belakang namanya, misalnya “Northwind(1)”. Periksa bahwa itulah yang Anda inginkan, lalu hapus yang lama dan ubah nama yang baru.
 
-Bisnis yang diimpor diberi nama sesuai nama berkasnya. Karena itu, cadangan yang dibuat dengan `Timestamp` masuk dengan tanggal pada namanya, misalnya “Northwind (2026-03-31)”, sehingga Anda tahu salinan mana yang sedang Anda lihat. Untuk membuang tanggalnya, ubah nama berkas sebelum Anda mengimpornya, atau gunakan `Rename` setelahnya. Nama yang tercetak pada dokumen Anda tidak terpengaruh: nama itu adalah `Business Name` di bawah `Settings` → `Business Details`.
+Bisnis yang diimpor diberi nama sesuai nama filenya. Karena itu, cadangan yang dibuat dengan `Timestamp` masuk dengan tanggal pada namanya, misalnya “Northwind (2026-03-31)”, sehingga Anda tahu salinan mana yang sedang Anda lihat. Untuk membuang tanggalnya, ubah nama file sebelum Anda mengimpornya, atau gunakan `Rename` setelahnya. Nama yang tercetak pada dokumen Anda tidak terpengaruh: nama itu adalah `Business Name` di bawah `Settings` → `Business Details`.
 
 Buka bisnis yang diimpor dan lihat `Summary` sebelum Anda mengandalkannya. Lalu pastikan hanya satu salinan yang dipakai. Dua bisnis dengan nama yang hampir sama mengundang pencatatan di tempat yang salah.
 

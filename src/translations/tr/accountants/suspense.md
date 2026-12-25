@@ -1,8 +1,9 @@
 ---
 title: "Geçici Hesap"
 description: "Geçici Hesap nedir, hangi durumlar ona tutar düşürür ve nasıl temizlenir?"
+sourceHash: "a7119c5a9774"
 ---
-`Suspense`, Manager’ın bir tutarın nereye ait olduğunu bilmediğinde onu koyduğu yerdir. Defterlerin dengesi bozulmadan yarım kalmış işi kaydetmenizi sağlar.
+`Suspense`, Manager'ın bir tutarın nereye ait olduğunu bilmediğinde onu koyduğu yerdir. Defterlerin dengesi bozulmadan yarım kalmış işi kaydetmenizi sağlar.
 
 `Summary` sekmesinde, `Equity` başlığı altında ve yalnızca bakiyesi olduğunda görünür. **Tamamlanmış bir defter setinde Geçici Hesap satırı bulunmaz.**
 
@@ -13,7 +14,7 @@ description: "Geçici Hesap nedir, hangi durumlar ona tutar düşürür ve nası
 | Neden | Nasıl düzeltilir |
 |---|---|
 | Bir tahsilat, ödeme ya da fatura satırında ne `Account` ne de `Item` seçilmiş | Belgeyi açın ve hesabı seçin |
-| İçe aktarılmış, henüz kategorilenmemiş banka işlemleri | Kategorileyin: bkz. [Banka ekstrelerini içe aktarma](/banking/import-bank-statements/) |
+| İçe aktarılmış, henüz kategorilenmemiş banka işlemleri | Kategorize edin: bkz. [Banka ekstrelerini içe aktarma](/banking/import-bank-statements/) |
 | Bir satır kontrol hesabı kullanıyor ama alt hesap eksik, örneğin müşterisi olmayan `Accounts receivable` ya da varlığı olmayan `Fixed assets, at cost` | Müşteriyi, satıcıyı, varlığı, personeli ya da diğer alt hesabı seçin |
 | Borç ve alacak toplamları farklı olan bir yevmiye kaydı | Kaydı düzeltin |
 | `Fixed total` işaretli olan ve satırlarının toplamı genel toplamı tutmayan bir tahsilat ya da ödeme | Satırları ya da toplamı düzeltin |

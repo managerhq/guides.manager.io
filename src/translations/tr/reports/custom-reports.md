@@ -2,6 +2,7 @@
 title: "Özel raporlar ve gelişmiş sorgular"
 navTitle: "Özel raporlar"
 description: "Sütunları, filtreleri, sıralamayı ve gruplamayı seçerek büyük defterden kendi raporunuzu ya da herhangi bir listenin kendi görünümünüzü oluşturun."
+sourceHash: "1ab2f21e90d6"
 ---
 Yerleşik raporlardan hiçbiri sorunuza yanıt vermediğinde, Manager'da kendi raporunuzu tasarlamanızı sağlayan iki araç vardır. İkisi de aynı dört yapı taşını kullanır:
 
@@ -55,7 +56,7 @@ Her değer için tek bir satır elde etmek üzere bir sütuna göre gruplayın. 
 
 Özel alanlar sütun, koşul ve grup olarak kullanılabilir. Onları eklemenin başlıca nedeni de budur: bkz. [Özel alanlar](/customize/custom-fields/).
 
-Sonucu bir hesap tablosuna aktarmak için `Copy to clipboard` düğmesini kullanın.
+Sonucu bir elektronik tabloya aktarmak için `Copy to clipboard` düğmesini kullanın.
 
 ## Özel raporlar
 

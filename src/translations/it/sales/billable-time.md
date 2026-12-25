@@ -2,6 +2,7 @@
 title: "Tempo fatturabile e spese fatturabili"
 navTitle: "Tempo e spese fatturabili"
 description: "Registrare man mano le ore lavorate e i costi sostenuti per conto di un cliente, e fatturarli in seguito in un solo passaggio."
+sourceHash: "ae06c467bf8b"
 ---
 Chi lavora a tariffa oraria, o sostiene costi per un cliente e poi glieli riaddebita, ha bisogno di un posto in cui raccogliere quegli importi fino alla fatturazione. Manager ne ha uno per ciascun caso.
 

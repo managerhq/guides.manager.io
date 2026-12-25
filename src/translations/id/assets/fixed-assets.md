@@ -1,8 +1,9 @@
 ---
 title: "Aset tetap dan penyusutan"
 description: "Catat peralatan, kendaraan, dan bangunan, sebarkan harga perolehannya selama tahun-tahun pemakaian, dan tangani penjualan atau pembuangannya."
+sourceHash: "60f9b8881bfa"
 ---
-Aset tetap adalah sesuatu yang dibeli usaha untuk dipakai selama beberapa tahun: kendaraan, mesin, komputer, perabot, bangunan. Harga perolehannya bukan beban pada tahun pembelian. Harga itu disebarkan selama masa manfaatnya. Bagian yang dibebankan setiap tahun disebut **penyusutan**.
+Aset tetap adalah sesuatu yang dibeli bisnis untuk dipakai selama beberapa tahun: kendaraan, mesin, komputer, perabot, bangunan. Harga perolehannya bukan beban pada tahun pembelian. Harga itu disebarkan selama masa manfaatnya. Bagian yang dibebankan setiap tahun disebut **penyusutan**.
 
 ::: owner
 Anda membeli mobil van seharga 20,000 dan memperkirakan akan memakainya selama lima tahun. Jika seluruh 20,000 itu membebani laba tahun ini, tahun ini akan tampak sangat buruk dan empat tahun berikutnya tampak terlalu bagus, padahal van itu bekerja sama kerasnya setiap tahun. Penyusutan membebankan satu bagian ke tiap tahun.
@@ -22,10 +23,10 @@ Anda membeli mobil van seharga 20,000 dan memperkirakan akan memakainya selama l
 
 Aktifkan `Fixed Assets` melalui `Customize`. Klik `New Fixed Asset`.
 
-| Kolom | Yang diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Item code` | Opsional: nomor aset |
-| `Item name` | Misalnya "Van pengiriman, ABC-123" |
+| `Item name` | Misalnya “Van pengiriman, ABC-123” |
 | `Description` | Opsional: nomor seri, lokasi |
 | `Depreciation rate` | Persen per tahun. Dipakai oleh kertas kerja penyusutan |
 | `Division` | Jika Anda menggunakan divisi |
@@ -39,7 +40,7 @@ Tidak ada kolom harga perolehan. Harga perolehan berasal dari transaksi pembelia
 Pada pembayaran atau faktur pembelian untuk aset tersebut:
 
 1. Pada baris, pilih akun `Fixed assets, at cost`.
-2. Pilih asetnya di kolom `Fixed asset` yang muncul.
+2. Pilih asetnya di kolom isian `Fixed asset` yang muncul.
 3. Masukkan jumlahnya.
 
 | Akun | Debit | Kredit |
@@ -47,16 +48,16 @@ Pada pembayaran atau faktur pembelian untuk aset tersebut:
 | Aset tetap, dalam biaya (Van pengiriman) | 20,000.00 | |
 | Kas & Setara Kas | | 20,000.00 |
 
-`Acquisition cost` aset itu sekarang tampil di tabulasi `Fixed Assets`.
+`Acquisition cost` aset itu sekarang tampil di tab `Fixed Assets`.
 
-Membuat aset tidak mencatat apa pun di akun Anda. Sampai Anda memasukkan pembeliannya, aset itu berada di tabulasi `Fixed Assets` tanpa harga perolehan. Dokumen mana yang Anda gunakan bergantung pada cara Anda membayar:
+Membuat aset tidak mencatat apa pun di akun Anda. Sampai Anda memasukkan pembeliannya, aset itu berada di tab `Fixed Assets` tanpa harga perolehan. Dokumen mana yang Anda gunakan bergantung pada cara Anda membayar:
 
 | Cara Anda membelinya | Catat |
 |---|---|
 | Dibayar langsung dari rekening bank atau kas | Pembayaran |
 | Secara kredit dari pemasok | [Faktur pembelian](/purchases/purchase-invoices/) |
 | Seseorang membayar dari kantong sendiri | [Klaim pengeluaran](/purchases/expense-claims/) |
-| Dengan pinjaman yang dibayarkan langsung kepada penjual | [Penjurnalan](/accountants/journal-entries/): debit `Fixed assets, at cost` → aset, kredit akun pinjaman |
+| Dengan pinjaman yang dibayarkan langsung kepada penjual | [Entri jurnal](/accountants/journal-entries/): debit `Fixed assets, at cost` → aset, kredit akun pinjaman |
 
 ::: note Angsuran pinjaman bukan bagian dari aset
 Jika sebuah aset dibiayai dengan pinjaman, buat dahulu akun kewajiban untuk pinjaman itu. Angsuran masuk ke akun pinjaman tersebut, dan bunganya ke akun beban. Keduanya tidak mengubah harga perolehan, penyusutan, atau nilai buku aset.
@@ -72,7 +73,7 @@ Manager tidak menyusutkan secara otomatis. Anda yang memasukkan penyusutan, bias
 
 Aktifkan `Depreciation Entries`. Klik `New Depreciation Entry`.
 
-| Kolom | Yang diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Date` | Hari terakhir periode |
 | `Reference`, `Description` | Opsional |
@@ -83,7 +84,7 @@ Aktifkan `Depreciation Entries`. Klik `New Depreciation Entry`.
 | Penyusutan Aset Tetap | 4,000.00 | |
 | Akumulasi Penyusutan Aset Tetap (Van pengiriman) | | 4,000.00 |
 
-Manager menjumlahkan apa yang Anda masukkan. Di tabulasi `Fixed Assets`, klik angka `Depreciation` suatu aset untuk melihat setiap entri yang dibuat untuknya.
+Manager menjumlahkan apa yang Anda masukkan. Di tab `Fixed Assets`, klik angka `Depreciation` suatu aset untuk melihat setiap entri yang dibuat untuknya.
 
 ::: example Garis lurus, bulanan
 Sebuah mesin pengemas berharga 10,500 dan diperkirakan bertahan 10 tahun, yaitu 120 bulan. Setiap bulan Anda memasukkan 10,500 ÷ 120 = 87.50.
@@ -115,7 +116,7 @@ Dua hal yang perlu diketahui:
 
 Jika Anda memakai garis lurus, atau metode apa pun yang ditetapkan aturan pajak Anda, hitung sendiri jumlahnya dan ketikkan ke entri penyusutan. Kertas kerja itu hanyalah kemudahan, bukan keharusan.
 
-## Membaca tabulasi Aset Tetap
+## Membaca tab Aset Tetap
 
 | Kolom | Arti |
 |---|---|
@@ -132,11 +133,11 @@ Saat sebuah aset dijual, dibuang, hilang, atau dihibahkan, keluarkan aset itu da
 
 Lakukan dalam urutan ini:
 
-1. **Bebankan penyusutan** sampai tanggal penghapusan, jika begitu kebijakan Anda.
-2. **Jika Anda menjualnya, catat penjualannya terlebih dahulu.** Masukkan penerimaan (atau faktur penjualan, jika pembeli membayar belakangan) bertanggal pada atau sebelum tanggal penghapusan. Pada baris, pilih akun `Fixed assets, at cost` lalu asetnya, dan masukkan harga jualnya. Ini mengurangi nilai tercatat aset itu dalam pembukuan Anda.
-3. **Tandai sebagai dihapus.** Sunting asetnya, centang `Disposed fixed asset`, masukkan `Date of disposal`, dan klik `Update`.
+1. **Bebankan penyusutan** sampai tanggal pelepasan, jika begitu kebijakan Anda.
+2. **Jika Anda menjualnya, catat penjualannya terlebih dahulu.** Masukkan penerimaan (atau faktur penjualan, jika pembeli membayar belakangan) bertanggal pada atau sebelum tanggal pelepasan. Pada baris, pilih akun `Fixed assets, at cost` lalu asetnya, dan masukkan harga jualnya. Ini mengurangi nilai tercatat aset itu dalam pembukuan Anda.
+3. **Tandai sebagai dilepas.** Sunting asetnya, centang `Disposed fixed asset`, masukkan `Date of disposal`, dan klik `Update`.
 
-Pada tanggal penghapusan, Manager mengeluarkan apa pun yang tersisa untuk aset itu di `Fixed assets, at cost` dan di `Fixed assets, accumulated depreciation`, lalu memasukkan selisihnya ke akun beban `Fixed assets - loss on disposal`. Untuk memakai akun lain, pilih akun itu di kolom `Account` yang muncul di sebelah tanggal.
+Pada tanggal pelepasan, Manager mengeluarkan apa pun yang tersisa untuk aset itu di `Fixed assets, at cost` dan di `Fixed assets, accumulated depreciation`, lalu memasukkan selisihnya ke akun beban `Fixed assets - loss on disposal`. Untuk memakai akun lain, pilih akun itu di kolom isian `Account` yang muncul di sebelah tanggal.
 
 Karena harga jual sudah dikurangkan dari aset, jumlah yang sampai ke `Fixed assets - loss on disposal` adalah nilai buku dikurangi harga jual: kerugian Anda atas penjualan itu. Jika Anda menjual di atas nilai buku, jumlahnya menjadi beban negatif, yang berarti keuntungan. Jika Anda membuang aset itu dan tidak mendapat apa-apa, jumlahnya adalah seluruh nilai buku.
 
@@ -150,7 +151,7 @@ Penerimaannya:
 | Kas & Setara Kas | 9,500.00 | |
 | Aset tetap, dalam biaya (Van pengiriman) | | 9,500.00 |
 
-Penghapusannya, yang dibuat oleh Manager:
+Pelepasannya, yang dibuat oleh Manager:
 
 | Akun | Debit | Kredit |
 |---|--:|--:|
@@ -162,18 +163,18 @@ Kredit sebesar 1,500 di akun beban: keuntungan atas penjualan sebesar 1,500.
 :::
 
 ::: warning Catat penjualannya sebelum mencentang kotak itu
-Aset yang sudah dihapus tidak dapat lagi dipilih pada transaksi baru, dan hanya jumlah yang bertanggal pada atau sebelum tanggal penghapusan yang ikut dalam penghapusan. Jika aset itu sudah telanjur Anda hapus, Anda dapat menghilangkan centang pada kotak itu, memasukkan penjualannya, lalu mencentangnya lagi. Atau catat penerimaannya langsung ke `Fixed assets - loss on disposal`. Angka labanya sama saja dengan kedua cara itu.
+Aset yang sudah dilepas tidak dapat lagi dipilih pada transaksi baru, dan hanya jumlah yang bertanggal pada atau sebelum tanggal pelepasan yang ikut dalam pelepasan. Jika aset itu sudah telanjur Anda tandai dilepas, Anda dapat menghilangkan centang pada kotak itu, memasukkan penjualannya, lalu mencentangnya lagi. Atau catat penerimaannya langsung ke `Fixed assets - loss on disposal`. Angka labanya sama saja dengan kedua cara itu.
 :::
 
-`Reports` → `Fixed Asset Summary` menampilkan seluruh ceritanya untuk suatu periode. Untuk tiap aset, pembelian muncul di bawah `Acquisition cost`, penjualan yang dicatat seperti di atas muncul di bawah `Consideration received`, dan jumlah yang dikeluarkan saat penghapusan muncul di bawah `Profit (loss)`. Penjualan yang dicatat langsung ke `Fixed assets - loss on disposal` tidak muncul di laporan ini, karena tidak dicatat ke asetnya.
+`Reports` → `Fixed Asset Summary` menampilkan seluruh ceritanya untuk suatu periode. Untuk tiap aset, pembelian muncul di bawah `Acquisition cost`, penjualan yang dicatat seperti di atas muncul di bawah `Consideration received`, dan jumlah yang dikeluarkan saat pelepasan muncul di bawah `Profit (loss)`. Penjualan yang dicatat langsung ke `Fixed assets - loss on disposal` tidak muncul di laporan ini, karena tidak dicatat ke asetnya.
 
-Aset yang sudah dihapus tetap berada di tabulasi `Fixed Assets` dengan status `Disposed`, dan riwayatnya tetap tersimpan.
+Aset yang sudah dilepas tetap berada di tab `Fixed Assets` dengan status `Disposed`, dan riwayatnya tetap tersimpan.
 
 ## Membebankan seluruh harga perolehan pada tahun pertama
 
 Sebagian aturan pajak mengizinkan Anda mengurangkan seluruh harga perolehan aset pada tahun pembeliannya. Tetap buat asetnya dan catat pembeliannya seperti di atas. Lalu masukkan entri penyusutan sebesar seluruh harga perolehan. Aset itu tetap ada dalam daftar Anda dengan nilai buku nol, dan memang itulah yang Anda inginkan: Anda masih memilikinya, dan jika nanti Anda menjualnya, harga jualnya menjadi keuntungan.
 
-Jika aturan semacam itu mengharuskan aset tetap dipakai selama sejumlah tahun, pantau dengan [kolom kustom](/customize/custom-fields/) pada aset tetap, misalnya tanggal aset mulai dipakai, metode yang digunakan, dan tanggal berakhirnya jangka waktu itu. Bila ditampilkan sebagai kolom, kolom kustom itu mengubah tabulasi `Fixed Assets` menjadi daftar yang dapat Anda periksa sebelum menghapus aset apa pun.
+Jika aturan semacam itu mengharuskan aset tetap dipakai selama sejumlah tahun, pantau dengan [kolom kustom](/customize/custom-fields/) pada aset tetap, misalnya tanggal aset mulai dipakai, metode yang digunakan, dan tanggal berakhirnya jangka waktu itu. Bila ditampilkan sebagai kolom, kolom kustom itu mengubah tab `Fixed Assets` menjadi daftar yang dapat Anda periksa sebelum melepas aset apa pun.
 
 ## Barang bernilai kecil
 

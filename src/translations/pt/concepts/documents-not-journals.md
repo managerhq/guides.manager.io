@@ -2,6 +2,7 @@
 title: "Como o Manager faz a contabilidade por si"
 navTitle: "Como o Manager faz a contabilidade"
 description: "Regista o que aconteceu como um recibo, um pagamento ou uma fatura. O Manager converte-o em partidas dobradas. Veja como as duas coisas se ligam."
+sourceHash: "1e9c951303ec"
 ---
 Os sistemas de contabilidade mais antigos, e a maioria dos manuais, partem do diário: escreve-se um lançamento e depois transporta-se para o razão. O Manager funciona ao contrário. Regista **o que aconteceu**, usando o tipo de documento que um negócio já tem, e o Manager deduz o lançamento.
 

@@ -1,6 +1,7 @@
 ---
 title: "Utenti e permessi"
 description: "Nelle edizioni server e cloud, assegnare a ogni persona un accesso personale e decidere che cosa può vedere e fare."
+sourceHash: "51271923cc98"
 ---
 L'edizione desktop ha un solo utente, che può fare tutto, e nessun accesso con credenziali. Lì la scheda `Users` si limita a spiegare che l'accesso multiutente richiede l'edizione server o cloud.
 

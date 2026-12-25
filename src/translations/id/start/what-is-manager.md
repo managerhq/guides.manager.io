@@ -1,8 +1,9 @@
 ---
 title: "Apa itu Manager?"
 description: "Apa yang dikerjakan Manager, tiga edisi yang tersedia, dan edisi mana yang sebaiknya Anda pilih."
+sourceHash: "f8ae63982c3d"
 ---
-Manager adalah perangkat lunak akuntansi untuk usaha kecil. Anda menggunakannya untuk mengirim faktur, mencatat pengeluaran, memantau siapa yang berutang kepada Anda dan kepada siapa Anda berutang, mengelola stok dan penggajian, serta menghasilkan laporan yang diminta akuntan dan kantor pajak Anda.
+Manager adalah perangkat lunak akuntansi untuk usaha kecil. Anda menggunakannya untuk mengirim faktur, mencatat pengeluaran, memantau siapa yang berutang kepada Anda dan kepada siapa Anda berutang, mengelola stok dan penggajian, serta menghasilkan laporan yang diminta akuntan dan otoritas pajak Anda.
 
 Di balik layar, Manager adalah sistem akuntansi berpasangan yang lengkap. Di permukaan, Anda bekerja dengan dokumen bisnis biasa: penerimaan, pembayaran, faktur, slip gaji. Manager mengubah setiap dokumen menjadi entri akuntansi untuk Anda.
 
@@ -11,18 +12,18 @@ Di balik layar, Manager adalah sistem akuntansi berpasangan yang lengkap. Di per
 - **Bank dan kas**: mencatat uang masuk dan keluar, mengimpor rekening koran, melakukan rekonsiliasi.
 - **Penjualan**: penawaran, pesanan, faktur, nota kredit, surat jalan, laporan pelanggan.
 - **Pembelian**: pesanan pembelian, faktur pemasok, nota debit, klaim pengeluaran.
-- **Persediaan**: kuantitas yang tersedia, yang sedang dipesan dan yang sudah dipesan pelanggan, perhitungan harga pokok, beberapa lokasi, paket rakitan, produksi.
+- **Persediaan**: kuantitas yang tersedia, yang sedang dipesan dan yang sudah dipesan pelanggan, penetapan biaya persediaan, beberapa lokasi, paket rakitan, produksi.
 - **Penggajian**: pegawai dan slip gaji.
 - **Aset dan pemilik**: aset tetap dan penyusutan, investasi, akun modal pemilik.
-- **Pajak**: kode pajak untuk pajak penjualan, PPN atau GST, laporan pajak, pemotongan pajak.
+- **Pajak**: kode pajak untuk pajak penjualan, PPN atau GST, laporan pajak, potongan pajak penghasilan.
 - **Multi mata uang**: rekening bank, pelanggan dan pemasok dalam mata uang asing.
 - **Laporan**: laba rugi, neraca, arus kas, umur piutang dan masih banyak lagi.
 
-Anda tidak melihat semuanya sekaligus. Bisnis baru dimulai dengan empat tabulasi. Anda hanya mengaktifkan tabulasi yang Anda perlukan. Lihat [Memilih tabulasi](/start/tabs/).
+Anda tidak melihat semuanya sekaligus. Bisnis baru dimulai dengan empat tab. Anda hanya mengaktifkan tab yang Anda perlukan. Lihat [Memilih tab](/start/tabs/).
 
 ## Tiga edisi, satu program
 
-Ketiga edisi memiliki fitur yang sama dan memakai format berkas yang sama. Bedanya terletak pada tempat program dijalankan dan berapa banyak orang yang dapat memakainya.
+Ketiga edisi memiliki fitur yang sama dan memakai format file yang sama. Bedanya terletak pada tempat program dijalankan dan berapa banyak orang yang dapat memakainya.
 
 | | Desktop | Server | Cloud |
 |---|---|---|---|
@@ -45,7 +46,7 @@ Anda tidak terikat pada satu edisi. Sebuah bisnis dapat dipindahkan dari edisi m
 
 ## Yang bukan merupakan fungsi Manager
 
-- Manager tidak terhubung ke bank Anda. Anda mencatat transaksi sendiri atau mengimpor berkas rekening koran yang Anda unduh dari bank.
+- Manager tidak terhubung ke bank Anda. Anda mencatat transaksi sendiri atau mengimpor file rekening koran yang Anda unduh dari bank.
 - Manager tidak menyampaikan SPT untuk Anda. Manager menghasilkan angka-angkanya.
 - Manager tidak menentukan kebijakan akuntansi Anda. Manager menyediakan alatnya, dan bila aturan berbeda antarnegara, pilihannya diserahkan kepada Anda dan akuntan Anda.
 

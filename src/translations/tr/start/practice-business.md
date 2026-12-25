@@ -2,6 +2,7 @@
 title: "Bir deneme işletmesinde alıştırma yapın"
 navTitle: "Deneme işletmesinde alıştırma"
 description: "Hataların hiçbir bedeli olmasın diye, deneme yapacağınız ikinci bir işletme oluşturun. Neleri denemelisiniz ve gerçek defterlerinizin bir kopyası üzerinde nasıl alıştırma yaparsınız."
+sourceHash: "08933ee0bd37"
 ---
 Manager'ı öğrenmenin veya daha önce kullanmadığınız bir özelliği denemenin en güvenli yolu, önemi olmayan bir işletmede çalışmaktır. Her sürümde dilediğiniz kadar işletme tutabilirsiniz ve her biri ayrı bir dosyadır. Birinde yaptığınız hiçbir şey diğerini etkilemez.
 
@@ -9,7 +10,7 @@ Manager'ı öğrenmenin veya daha önce kullanmadığınız bir özelliği denem
 
 **Boş bir deneme işletmesi.** `Businesses` ekranında önce `Add Business`, sonra `Create New Business` düğmesine tıklayın ve işletmeye gerçeğiyle karıştıramayacağınız bir ad verin, örneğin “Deneme”. Her yeni işletme gibi boş başlar.
 
-**Gerçek işletmenizin bir kopyası.** Bir değişikliğin kendi rakamlarınızı nasıl etkileyeceğini görmek istediğinizde daha iyidir. Gerçek işletmenin bir [yedeğini](/admin/backup/) alın, içe aktarın ve kopyanın adını hemen değiştirin: bkz. [Bir işletmeyi kopyalama](/admin/moving-data/#copy-a-business).
+**Gerçek işletmenizin bir kopyası.** Bir değişikliğin kendi rakamlarınızı nasıl etkileyeceğini görmek istediğinizde daha iyidir. Gerçek işletmenin bir [yedeğini](/admin/backup/) alın, içe aktarın ve kopyanın adını hemen değiştirin: bkz. [İşletmeyi kopyalama](/admin/moving-data/#copy-a-business).
 
 ::: warning Hangisinde olduğunuzu bilin
 Ekranın sol üstündeki ad, üzerinde çalıştığınız işletmedir. Herhangi bir şey girmeden önce ona bakın; özellikle deneme işletmesi bir kopyaysa ve gerçeğiyle aynı görünüyorsa.
@@ -34,4 +35,4 @@ Ekranın sol üstündeki ad, üzerinde çalıştığınız işletmedir. Herhangi
 
 ## Bitirdiğinizde
 
-Deneme işletmesini `Businesses` ekranındaki `Remove Business` ile kaldırın veya bir sonraki sefer için saklayın. Bkz. [Bir işletmeyi kaldırma](/admin/backup/#removing-a-business).
+Deneme işletmesini `Businesses` ekranındaki `Remove Business` ile kaldırın veya bir sonraki sefer için saklayın. Bkz. [İşletmeyi kaldırma](/admin/backup/#removing-a-business).

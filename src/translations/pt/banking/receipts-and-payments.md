@@ -1,6 +1,7 @@
 ---
 title: "Recibos e pagamentos"
 description: "Registe o dinheiro que entra e o que sai. Todos os campos dos formulários, com os casos mais comuns explicados passo a passo."
+sourceHash: "1afc8d0c0824"
 ---
 Um **recibo** regista dinheiro que chega a uma conta bancária ou de caixa. Um **pagamento** regista dinheiro que sai de uma. Em conjunto, cobrem a maior parte do que uma pequena empresa regista.
 

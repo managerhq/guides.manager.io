@@ -1,6 +1,7 @@
 ---
 title: "Le prime transazioni"
 description: "Un percorso guidato di mezz'ora. Aggiungere un conto bancario, registrare un pagamento e un incasso, fatturare a un cliente, incassare e leggere il risultato nella scheda Sommario."
+sourceHash: "a1d2e2c4a81c"
 ---
 Questo percorso guidato accompagna un'azienda nuova e vuota attraverso le transazioni che la maggior parte delle aziende compie ogni settimana. Volendo si può usare un'azienda di prova: crearne una chiamata «Esercitazione» dalla schermata `Businesses` e rimuoverla alla fine. Vedere [Fare pratica in un'azienda di prova](/start/practice-business/).
 

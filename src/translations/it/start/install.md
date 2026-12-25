@@ -2,6 +2,7 @@
 title: "Installare Manager e creare un'azienda"
 navTitle: "Installare e creare un'azienda"
 description: "Scaricare l'edizione desktop, installarla, creare la prima azienda e inserirne i dati."
+sourceHash: "33e4dbfb909d"
 ---
 Questa guida usa l'edizione desktop gratuita. Chi usa l'edizione cloud o server può passare direttamente a [Creare un'azienda](#create-a-business): da lì in poi è tutto uguale.
 

@@ -1,6 +1,7 @@
 ---
 title: "Contas incorporadas"
 description: "Referência: todas as contas que o Manager cria por si próprio, onde ficam, o que as faz aparecer e para que servem."
+sourceHash: "1efad2ad0ded"
 ---
 O Manager acrescenta contas ao seu [plano de contas](/accountants/chart-of-accounts/) à medida que começa a utilizar as funcionalidades. Pode mudar-lhes o nome, atribuir-lhes um código e movê-las para outro grupo. Não pode eliminá-las enquanto a funcionalidade que precisa delas estiver em uso. Desaparecem quando deixa de estar.
 
@@ -59,7 +60,7 @@ O Manager acrescenta contas ao seu [plano de contas](/accountants/chart-of-accou
 | Conta | Aparece quando | Contém |
 |---|---|---|
 | `Inventory - cost` | Adiciona um item de inventário | O custo dos itens de inventário vendidos |
-| Eliminações de inventário | Regista uma eliminação de inventário | O custo das mercadorias eliminadas |
+| Eliminações de Inventario | Regista uma eliminação de inventário | O custo das mercadorias eliminadas |
 | `Billable expenses - cost` | Ativa as despesas faturáveis | O custo das despesas refaturadas |
 | `Fixed assets - depreciation` | Adiciona um ativo fixo | A depreciação do período |
 | `Fixed assets - loss on disposal` | Aliena um ativo fixo | O valor registado dos ativos alienados, menos o produto da venda |

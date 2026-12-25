@@ -1,6 +1,7 @@
 ---
 title: "Contas bancárias e de caixa"
 description: "Adicione as suas contas bancárias, caixas e cartões de crédito e compreenda os saldos que o Manager apresenta para cada um."
+sourceHash: "cf1b30d7cb99"
 ---
 Uma conta bancária ou de caixa no Manager é qualquer lugar onde a empresa guarda dinheiro: uma conta corrente, uma conta poupança, a caixa de uma loja, um fundo fixo de caixa, um serviço de pagamentos como o PayPal ou um cartão de crédito. O Manager trata todos da mesma forma.
 

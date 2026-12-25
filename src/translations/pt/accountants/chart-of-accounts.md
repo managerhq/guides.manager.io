@@ -1,6 +1,7 @@
 ---
 title: "Plano de contas"
 description: "Como construir a sua lista de contas. Grupos, subtotais, as contas que o Manager adiciona sozinho e como a estrutura determina os seus relatórios."
+sourceHash: "ec0c81c82ef0"
 ---
 O plano de contas é a lista das contas pelas quais as suas transações são distribuídas. No Manager é também a estrutura do separador `Summary`, do balanço e da demonstração de resultados: a ordem definida aqui é a ordem em que são apresentados.
 
@@ -13,7 +14,7 @@ O ecrã tem dois painéis.
 | Painel | Contém | Botões |
 |---|---|---|
 | `Balance Sheet` | Três títulos fixos: `Assets`, `Liabilities`, `Equity` | `New Group`, `New Account` |
-| `Profit and Loss Statement` | Os seus grupos e contas de receitas e de despesas | `New Group`, `New Account`, `New Total` |
+| `Profit and Loss Statement` | Os seus grupos e contas de receita e de despesas | `New Group`, `New Account`, `New Total` |
 
 Cada linha tem um botão `Edit` e setas para a mover para cima ou para baixo.
 
@@ -34,7 +35,7 @@ O plano de contas decide o que os seus relatórios lhe podem dizer; por isso, de
 Crie um segundo negócio, construa nele o plano de contas e introduza um punhado de transações típicas. Veja o separador `Summary` e os relatórios. Deitar fora um negócio de teste é mais fácil do que reorganizar uma contabilidade real.
 :::
 
-## Adicionar uma conta de receitas ou de despesas
+## Adicionar uma conta de receita ou de despesas
 
 1. No lado `Profit and Loss Statement`, clique em `New Account`.
 2. Preencha o formulário e clique em `Create`.

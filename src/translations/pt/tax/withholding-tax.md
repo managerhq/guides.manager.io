@@ -1,6 +1,7 @@
 ---
 title: "Retenção na fonte"
 description: "Quando os clientes têm de reter parte do que lhe devem e entregá-la ao Estado, ou quando tem de fazer o mesmo aos fornecedores."
+sourceHash: "342a3184fd9f"
 ---
 Em alguns países, quem paga uma fatura tem de reter uma percentagem e entregá-la à autoridade tributária em nome do fornecedor. O fornecedor recebe menos dinheiro e obtém um certificado para deduzir o imposto como crédito.
 
@@ -37,7 +38,7 @@ Fatura de 1,000. O cliente tem de reter 10%.
 | Conta | Débito | Crédito |
 |---|--:|--:|
 | Contas a receber (cliente) | 900.00 | |
-| Retenção na fonte a receber (cliente) | 100.00 | |
+| Retenção na fonte a Receber (cliente) | 100.00 | |
 | Vendas | | 1,000.00 |
 
 O cliente paga-lhe 900 e a fatura fica totalmente paga.
@@ -58,7 +59,7 @@ Ou então ative o separador `Withholding Tax Receipts` com `Customize` e clique 
 | Conta | Débito | Crédito |
 |---|--:|--:|
 | Retenção Imposto | 100.00 | |
-| Retenção na fonte a receber (cliente) | | 100.00 |
+| Retenção na fonte a Receber (cliente) | | 100.00 |
 
 `Withholding tax` é um ativo: imposto já pago em seu nome, que pode abater ao seu próprio imposto a pagar. A conta aparece depois de registar o seu primeiro recibo de imposto retido na fonte.
 

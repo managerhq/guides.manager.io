@@ -1,8 +1,9 @@
 ---
 title: "Faktur penjualan"
 description: "Buat faktur, pahami setiap opsi pada formulirnya, dan baca status faktur."
+sourceHash: "16e51014e493"
 ---
-Faktur penjualan memberi tahu pelanggan berapa utangnya kepada Anda dan kapan harus dibayar. Dalam pembukuan Anda, faktur melakukan dua hal pada tanggal terbitnya: mencatat pemasukan, dan mencatat bahwa pelanggan berutang kepada Anda.
+Faktur penjualan memberi tahu pelanggan berapa utangnya kepada Anda dan kapan harus dibayar. Dalam pembukuan Anda, faktur melakukan dua hal pada tanggal terbitnya: mencatat pendapatan, dan mencatat bahwa pelanggan berutang kepada Anda.
 
 Aktifkan `Customers` dan `Sales Invoices` melalui `Customize`.
 
@@ -12,23 +13,23 @@ Buka `Sales Invoices` dan klik `New Sales Invoice`.
 
 ### Bagian atas formulir
 
-| Kolom isian | Yang diisikan |
+| Kolom isian | Yang diisi |
 |---|---|
-| `Issue date` | Tanggal faktur. Pemasukan dihitung sejak tanggal ini |
+| `Issue date` | Tanggal faktur. Pendapatan dihitung sejak tanggal ini |
 | `Due date` | `Immediate`, `Net` sekian hari setelah tanggal terbit, atau `By` tanggal tertentu |
 | `Reference` | Nomor faktur. Centang `Automatic reference` dan Manager memakai nomor berikutnya setelah nomor tertinggi yang sudah dipakai. Hanya angka pada referensi yang ada yang dibaca, jadi hindari awalan seperti INV- pada penomoran otomatis: lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/#reference-numbers) |
 | `Customer` | Pihak yang Anda buatkan faktur. Syarat pembayaran dan alamat penagihannya terisi |
 | `Sales Quote`, `Sales Order` | Tautan opsional ke penawaran atau pesanan asal faktur ini. Ditampilkan setelah Anda memilih pelanggan |
-| `Billing address` | Dari data pelanggan. Anda dapat mengubahnya untuk faktur ini |
+| `Billing address` | Dari catatan pelanggan. Anda dapat mengubahnya untuk faktur ini |
 | `Exchange rate` | Hanya untuk pelanggan dengan mata uang asing |
 | `Description` | Judul opsional untuk seluruh faktur |
 
 ### Baris-barisnya
 
-| Kolom | Yang diisikan |
+| Kolom | Yang diisi |
 |---|---|
-| `Item` | Persediaan barang, item bukan persediaan, atau perakitan persediaan. Memilih salah satunya mengisikan deskripsi, harga, akun, dan kode pajak |
-| `Account` | Akun pemasukan untuk baris itu. Terisi jika Anda memilih item |
+| `Item` | Item persediaan, item bukan persediaan, atau kit persediaan. Memilih salah satunya mengisikan deskripsi, harga, akun, dan kode pajak |
+| `Account` | Akun pendapatan untuk baris itu. Terisi jika Anda memilih item |
 | `Description` | Apa yang Anda tagihkan |
 | `Qty` | Kuantitas |
 | `Unit price` | Harga per satuan |
@@ -38,7 +39,7 @@ Buka `Sales Invoices` dan klik `New Sales Invoice`.
 
 Total baris = `Qty` × `Unit price` − `Discount`. Klik `Add line` untuk menambah baris.
 
-Diskon yang dimasukkan di kolom `Discount` tidak dibukukan ke akun tersendiri. Diskon itu memperkecil nilai baris, sehingga pemasukan yang dicatat lebih sedikit, persis seolah-olah Anda mengetik harga yang lebih rendah. Jika Anda ingin melihat diskon yang diberikan sebagai angka tersendiri dalam pembukuan, tambahkan baris terpisah: pilih akun seperti "Diskon yang diberikan", jelaskan diskonnya, dan masukkan sebagai `Unit price` negatif.
+Diskon yang dimasukkan di kolom `Discount` tidak dibukukan ke akun tersendiri. Diskon itu memperkecil nilai baris, sehingga pendapatan yang dicatat lebih sedikit, persis seolah-olah Anda mengetik harga yang lebih rendah. Jika Anda ingin melihat diskon yang diberikan sebagai angka tersendiri dalam pembukuan, tambahkan baris terpisah: pilih akun seperti “Diskon yang diberikan”, jelaskan diskonnya, dan masukkan sebagai `Unit price` negatif.
 
 Anda tidak wajib memakai item. Untuk usaha sederhana, ketik deskripsi, pilih akun penjualan Anda, dan masukkan harga. Item menghemat pengetikan ketika Anda berulang kali menjual hal yang sama: lihat [Item bukan persediaan](#non-inventory-items) di bawah.
 
@@ -51,15 +52,15 @@ Di bawah baris-baris terdapat daftar kotak centang. Masing-masing mengaktifkan s
 | `Column` → `Line number`, `Description`, `Discount` | Menampilkan kolom-kolom tersebut |
 | `Amounts are tax inclusive` | Harga yang Anda ketik sudah termasuk pajak. Jika tidak dicentang, pajak ditambahkan di atasnya |
 | `Rounding` | Membulatkan total faktur. Selisihnya masuk ke `Rounding expense` |
-| `Withholding tax` | Untuk pelanggan yang wajib memotong pajak saat membayar Anda. Lihat [Pemotongan pajak](/tax/withholding-tax/) |
+| `Withholding tax` | Untuk pelanggan yang wajib memotong pajak saat membayar Anda. Lihat [Potongan pajak penghasilan](/tax/withholding-tax/) |
 | `Early payment discount` | Menawarkan diskon jika dibayar dalam sekian hari |
 | `Late payment fees` | Mengenakan persentase bulanan jika terlambat dibayar. Lihat [Denda keterlambatan dan diskon pembayaran awal](/sales/late-fees-and-discounts/) |
 | `Total amount in base currency` | Untuk faktur bermata uang asing, mencetak juga totalnya dalam mata uang Anda sendiri |
-| `Custom title` | Mengganti kata "Faktur" di bagian atas, misalnya dengan "Faktur Pajak" |
+| `Custom title` | Mengganti kata “Faktur” di bagian atas, misalnya dengan “Faktur Pajak” |
 | `Custom theme` | Memakai tata letak yang berbeda. Lihat [Tema dan catatan kaki](/customize/themes-and-footers/) |
 | `Hide` → `Due date`, `Balance due` | Tidak mencantumkannya pada faktur cetak |
 | `Show item images`, `Show tax amount column` | Menambahkannya pada faktur cetak |
-| `Also acts as delivery note` | Untuk faktur berisi persediaan barang: barang keluar dari stok Anda dengan faktur ini. Lihat [Kuantitas yang dipantau Manager](/inventory/quantities/) |
+| `Also acts as delivery note` | Untuk faktur berisi item persediaan: barang keluar dari stok Anda dengan faktur ini. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/) |
 | `Footers` | Teks di bagian bawah, misalnya rincian rekening bank |
 | `Closed invoice` | Pada faktur yang sudah ada. Menyembunyikan faktur dari daftar tempat Anda memilih faktur |
 
@@ -78,7 +79,7 @@ Anda jarang perlu mengetik faktur dari awal.
 | Faktur sebelumnya untuk hal yang sama | Buka faktur itu dan klik `Clone` |
 | Penawaran, pesanan, atau surat jalan | Buka dokumennya, `Copy to` → `New Sales Invoice`. Lihat [Penawaran dan pesanan](/sales/quotes-and-orders/) |
 | Faktur pembelian untuk barang yang Anda jual kembali | Buka faktur itu, `Copy to` → `New Sales Invoice`. Baris-barisnya tersalin dengan harga jual Anda. Pilih pelanggannya |
-| Waktu dan beban yang dapat ditagihkan | Dari kolom `Uninvoiced` pada tabulasi `Customers`. Lihat [Waktu dan beban yang dapat ditagihkan](/sales/billable-time/) |
+| Waktu dan beban yang dapat ditagihkan | Dari kolom `Uninvoiced` pada tab `Customers`. Lihat [Waktu dan beban yang dapat ditagihkan](/sales/billable-time/) |
 
 ::: tip Memperbarui harga lama
 Faktur hasil duplikasi atau salinan membawa harga dari dokumen asalnya. Jika sejak itu Anda sudah mengubah harga suatu item, kosongkan kolom isian `Item` pada barisnya dan pilih lagi item yang sama. Manager mengisikan harga item yang berlaku saat ini, beserta deskripsi, kuantitas, dan kode pajak yang biasa, jadi periksa semuanya sesudahnya. Cara ini berlaku pada setiap formulir yang memuat item.
@@ -102,7 +103,7 @@ Faktur sebesar 1,000 ditambah pajak 10%:
 | Penjualan | | 1,000.00 |
 | Utang Pajak | | 100.00 |
 
-Jika baris-barisnya memuat persediaan barang, biaya barang tersebut berpindah dari `Inventory on hand` ke `Inventory - cost` pada tanggal yang sama. Lihat [Penentuan biaya persediaan](/inventory/costing/).
+Jika baris-barisnya memuat item persediaan, biaya barang tersebut berpindah dari `Inventory on hand` ke `Inventory - cost` pada tanggal yang sama. Lihat [Penetapan biaya persediaan](/inventory/costing/).
 
 ## Status
 
@@ -129,9 +130,9 @@ Jika faktur itu bertanggal dalam periode yang dikunci, lihat [Tanggal penguncian
 
 ## Item bukan persediaan
 
-Jika Anda berulang kali menagihkan jasa yang sama, buat jasa itu satu kali di `Settings` → `Non-inventory Items`. Masing-masing mempunyai nama, deskripsi default, harga jual, akun pemasukan, dan kode pajak. Memilih item itu pada sebuah baris mengisikan semuanya.
+Jika Anda berulang kali menagihkan jasa yang sama, buat jasa itu satu kali di `Settings` → `Non-inventory Items`. Masing-masing mempunyai nama, deskripsi default, harga jual, akun pendapatan, dan kode pajak. Memilih item itu pada sebuah baris mengisikan semuanya.
 
-Item bukan persediaan tidak mempunyai kuantitas stok dan tidak mempunyai biaya. Untuk barang yang Anda simpan sebagai stok, gunakan [persediaan barang](/inventory/basics/).
+Item bukan persediaan tidak mempunyai kuantitas stok dan tidak mempunyai biaya. Untuk barang yang Anda simpan sebagai stok, gunakan [item persediaan](/inventory/basics/).
 
 ## Faktur yang berulang
 
@@ -148,4 +149,4 @@ Untuk pelanggan yang Anda tagih dengan jumlah yang sama setiap bulan, siapkan fa
 
 Ketiga laporan total itu hanya menghitung faktur penjualan. Penjualan yang dicatat sebagai penerimaan tanpa faktur tidak termasuk di dalamnya, sehingga totalnya bisa lebih rendah daripada akun penjualan Anda.
 
-`Sales Invoice Totals by Custom Field` dapat mengelompokkan menurut kolom kustom pada faktur, pada baris faktur, pada pelanggan, pada persediaan barang, atau pada item bukan persediaan. Itu menjawab sebagian besar pertanyaan: penjualan per tenaga penjual (kolom pada faktur), per negara (kolom pada pelanggan), per merek (kolom pada item). Penjualan yang kolomnya kosong tidak dimasukkan ke laporan. Lihat [Kolom kustom](/customize/custom-fields/).
+`Sales Invoice Totals by Custom Field` dapat mengelompokkan menurut kolom kustom pada faktur, pada baris faktur, pada pelanggan, pada item persediaan, atau pada item bukan persediaan. Itu menjawab sebagian besar pertanyaan: penjualan per tenaga penjual (kolom pada faktur), per negara (kolom pada pelanggan), per merek (kolom pada item). Penjualan yang kolomnya kosong tidak dimasukkan ke laporan. Lihat [Kolom kustom](/customize/custom-fields/).

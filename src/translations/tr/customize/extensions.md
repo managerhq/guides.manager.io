@@ -1,6 +1,7 @@
 ---
 title: "Uzantılar"
 description: "Ülkenizin vergilerini ayarlayan, hesap planı oluşturan, belge temaları sağlayan ve daha fazlasını yapan eklentiler."
+sourceHash: "388f8d754fd8"
 ---
 Uzantılar, Manager'a herkes için yerleşik olarak gelmeyen şeyler ekler: ülkeye özgü vergi ayarları ve beyannameleri, hazır hesap planları, belge tasarımları ve belirli işler için araçlar.
 

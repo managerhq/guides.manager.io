@@ -1,6 +1,7 @@
 ---
 title: "Taxas de atraso e descontos de pagamento antecipado"
 description: "Cobre os clientes que pagam com atraso e recompense os que pagam cedo."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Taxas de pagamento atrasado
 

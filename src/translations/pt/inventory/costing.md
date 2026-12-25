@@ -1,6 +1,7 @@
 ---
 title: "Custeio do inventário"
 description: "Como o Manager determina quanto lhe custaram as mercadorias que vendeu. Custo médio, custos unitários e a Correção de Custo de Inventário que tem de executar."
+sourceHash: "88594c6d35e8"
 ---
 Quando vende um item, o Manager precisa de saber quanto esse item lhe custou, para poder mostrar o lucro. Se comprou o mesmo item a preços diferentes ao longo do tempo, que preço se aplica?
 

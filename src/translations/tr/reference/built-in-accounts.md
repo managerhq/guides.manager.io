@@ -1,6 +1,7 @@
 ---
 title: "Yerleşik hesaplar"
 description: "Başvuru: Manager'ın kendiliğinden oluşturduğu her hesap, nerede yer aldığı, neyin sonucunda ortaya çıktığı ve ne işe yaradığı."
+sourceHash: "1efad2ad0ded"
 ---
 Siz özellikleri kullanmaya başladıkça Manager [hesap planınıza](/accountants/chart-of-accounts/) hesaplar ekler. Bu hesapları yeniden adlandırabilir, onlara kod verebilir ve onları başka bir gruba taşıyabilirsiniz. Onlara ihtiyaç duyan özellik kullanımda olduğu sürece silemezsiniz. Özellik artık kullanılmadığında kendiliğinden kaybolurlar.
 
@@ -59,7 +60,7 @@ Siz özellikleri kullanmaya başladıkça Manager [hesap planınıza](/accountan
 | Hesap | Ne zaman ortaya çıkar | Ne tutar |
 |---|---|---|
 | `Inventory - cost` | Bir envanter ürünü eklediğinizde | Satılan envanter ürünlerinin maliyeti |
-| Stoktan düşümler | Bir stoktan düşüm kaydettiğinizde | Stoktan düşülen malların maliyeti |
+| Stoktan Düşümler | Bir stoktan düşüm kaydettiğinizde | Stoktan düşülen malların maliyeti |
 | `Billable expenses - cost` | Faturalandırılabilir giderleri etkinleştirdiğinizde | Müşteriye yansıtılan giderlerin maliyeti |
 | `Fixed assets - depreciation` | Bir duran varlık eklediğinizde | Dönemin amortismanı |
 | `Fixed assets - loss on disposal` | Bir duran varlığı elden çıkardığınızda | Elden çıkarılan varlıkların defter değeri eksi satış geliri |

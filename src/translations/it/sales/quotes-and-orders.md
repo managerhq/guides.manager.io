@@ -2,6 +2,7 @@
 title: "Preventivi e ordini di vendita"
 navTitle: "Preventivi e ordini"
 description: "Inviare un preventivo, trasformarlo in un ordine e poi in una fattura. A che cosa serve ciascun documento e che cosa significa il suo stato."
+sourceHash: "a3e31f9e1ec4"
 ---
 Preventivi e ordini vengono prima della fattura. Nessuno dei due incide sulla contabilità: registrano intenzioni, non vendite.
 

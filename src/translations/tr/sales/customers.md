@@ -1,6 +1,7 @@
 ---
 title: "Müşteriler"
 description: "Vadeli satış yaptığınız kişi ve işletmeleri ekleyin, her birinin borcunu okuyun ve hesap ekstresi gönderin."
+sourceHash: "66e975dfe4be"
 ---
 Manager'da müşteri, fatura gönderdiğiniz ve daha sonra ödeme yapan kişidir. Hemen ödeme yapan biri için müşteri kaydına ihtiyacınız yoktur: bir [tahsilat](/banking/receipts-and-payments/) kaydedin ve adını yazın.
 
@@ -102,7 +103,7 @@ Kullanıcı adı veya parola yoktur. Portal, uzun ve rastgele bir tanımlayıcı
 
 ### Müşteri ne görür
 
-- Adının, fatura adresinin, sevk adresinin ve e-posta adresinin sizdeki kayıtlı haliyle yer aldığı bir `Summary` sayfası.
+- Adının, fatura adresinin, sevk adresinin ve e-posta adresinin sizdeki kayıtlı hâliyle yer aldığı bir `Summary` sayfası.
 - İşaretlediğiniz her belge türü için bir liste. Fatura listesi, her faturanın toplamını, ödenecek bakiyesini ve ödenip ödenmediğini gösterir.
 - Her belge açılabilir ve yazdırılabilir.
 

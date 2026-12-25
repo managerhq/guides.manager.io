@@ -1,6 +1,7 @@
 ---
 title: "Edizione server"
 description: "Eseguire Manager su un proprio computer perché tutto il gruppo di lavoro possa usarlo dal browser. Installazione, opzioni e manutenzione."
+sourceHash: "6dc7d03bb100"
 ---
 L'edizione server è Manager sotto forma di sito web privato su un computer che si controlla direttamente. Tutti i membri del gruppo di lavoro lo aprono in un browser web e lavorano nelle stesse aziende nello stesso momento.
 

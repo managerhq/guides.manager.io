@@ -1,6 +1,7 @@
 ---
 title: "Transaksi valuta asing"
 description: "Faktur, penerimaan, pembayaran, dan transfer yang melibatkan mata uang asing, termasuk membayar faktur valuta asing dari rekening bank bermata uang dasar."
+sourceHash: "0b6732fe6993"
 ---
 Memasukkan transaksi valuta asing sama saja dengan memasukkan transaksi lain, dengan tambahan satu atau dua kolom isian. Kolom isian mana yang muncul bergantung pada mata uang pihak-pihak yang terlibat.
 

@@ -1,6 +1,7 @@
 ---
 title: "Dasar-dasar persediaan"
 description: "Apa itu item persediaan, cara membuatnya, dan apa yang terjadi saat Anda membeli dan menjualnya."
+sourceHash: "8b1343ea0c40"
 ---
 Item persediaan adalah barang fisik yang Anda beli atau buat, simpan, lalu jual. Manager mencatat dua hal tentang barang itu: **berapa banyak** yang Anda miliki, dan **berapa biaya perolehannya**.
 
@@ -8,7 +9,7 @@ Gunakan item persediaan jika Anda perlu mengetahui kuantitas atau laba setiap pr
 
 ## Intinya dalam satu paragraf
 
-Membeli stok bukanlah beban. Pembelian menukar uang dengan barang, dan barang itu tercatat di neraca Anda pada akun `Inventory on hand`. Saat Anda menjual sebuah item, dua hal terjadi: harga jualnya menjadi pemasukan (`Inventory - sales`), dan biaya item itu berpindah dari `Inventory on hand` ke beban (`Inventory - cost`). Selisihnya adalah laba kotor Anda atas penjualan tersebut.
+Membeli stok bukanlah beban. Pembelian menukar uang dengan barang, dan barang itu tercatat di neraca Anda pada akun `Inventory on hand`. Saat Anda menjual sebuah item, dua hal terjadi: harga jualnya menjadi pendapatan (`Inventory - sales`), dan biaya item itu berpindah dari `Inventory on hand` ke beban (`Inventory - cost`). Selisihnya adalah laba kotor Anda atas penjualan tersebut.
 
 ## Membuat item
 
@@ -16,7 +17,7 @@ Aktifkan `Inventory Items` melalui `Customize`. Buka tab itu dan klik `New Inven
 
 | Kolom isian | Fungsinya |
 |---|---|
-| `Item code` | Opsional. Kode stok atau SKU. Ditampilkan sebagai "kode - nama". Jangan gunakan nomor seri: setiap unit akan menjadi item tersendiri |
+| `Item code` | Opsional. Kode stok atau SKU. Ditampilkan sebagai “kode - nama”. Jangan gunakan nomor seri: setiap unit akan menjadi item tersendiri |
 | `Item name` | Nama item pada dokumen |
 | `Unit Name` | Opsional: buah, dus, kg, meter. Dicetak setelah kuantitas. Satu item hanya memiliki satu satuan, jadi beli, jual, dan hitunglah dalam satuan itu |
 | `Valuation method` | Label yang mencatat metode yang Anda gunakan. Lihat [Penetapan biaya persediaan](/inventory/costing/) untuk cara Manager menghitung biaya |
@@ -41,7 +42,7 @@ Saat Anda menambahkan item pertama, empat akun muncul di bagan akun Anda:
 | Akun | Jenis | Isinya |
 |---|---|---|
 | `Inventory on hand` | Aset | Biaya perolehan stok yang Anda miliki |
-| `Inventory - sales` | Pemasukan | Penjualan item persediaan |
+| `Inventory - sales` | Pendapatan | Penjualan item persediaan |
 | `Inventory - cost` | Beban | Biaya perolehan item yang sudah Anda jual |
 | `Negative inventory clearing` | Aset | Biasanya kosong. Lihat [Masalah persediaan](/inventory/troubleshooting/) |
 
@@ -96,7 +97,7 @@ Gunakan harga dan kode pajak yang sama untuk item yang dikembalikan seperti pada
 Seorang pelanggan yang membayar tunai 195 untuk sebuah lampu mengembalikannya dan sebagai gantinya mengambil satu set lampu rakitan seharga 87. Masukkan penerimaan dengan dua baris: set lampu rakitan, kuantitas 1, harga 87, dan lampu, kuantitas −1, harga 195. Totalnya −108, yaitu jumlah yang Anda kembalikan. Lampu bertambah satu dan set lampu rakitan berkurang satu.
 :::
 
-Gunakan penerimaan untuk pelanggan dan pembayaran untuk pemasok, jangan sebaliknya. Penerimaan memperlakukan baris-barisnya sebagai penjualan, sehingga item yang dikembalikan membalik pemasukan dan biaya pokok penjualan. Pembayaran memperlakukan baris-barisnya sebagai pembelian, sehingga item yang dikembalikan keluar dari `Inventory on hand` sebesar harga yang Anda masukkan.
+Gunakan penerimaan untuk pelanggan dan pembayaran untuk pemasok, jangan sebaliknya. Penerimaan memperlakukan baris-barisnya sebagai penjualan, sehingga item yang dikembalikan membalik pendapatan dan biaya pokok penjualan. Pembayaran memperlakukan baris-barisnya sebagai pembelian, sehingga item yang dikembalikan keluar dari `Inventory on hand` sebesar harga yang Anda masukkan.
 
 ## Membaca tab Persediaan Barang
 

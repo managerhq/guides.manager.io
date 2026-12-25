@@ -1,6 +1,7 @@
 ---
 title: "Все настройки"
 description: "Справочник: всё, что есть на вкладке «Настройки», в том порядке, в каком оно показано, с описанием назначения и ссылкой на руководство."
+sourceHash: "6cd77df801e3"
 ---
 На вкладке `Settings` показаны плитки в алфавитном порядке. Те, что используются, находятся вверху; те, которыми вы ещё не пользовались, показаны приглушённо под чертой. Некоторые появляются, только когда включена вкладка, от которой они зависят.
 
@@ -8,7 +9,7 @@ description: "Справочник: всё, что есть на вкладке 
 |---|---|---|---|
 | `Access Tokens` | Секретные ключи, позволяющие другим программам использовать API | | [API](/admin/api/) |
 | `Bank Rules` | Правила, которые распределяют импортированные банковские операции по счетам | `Receipts` или `Payments` | [Банковские правила](/banking/bank-rules/) |
-| `Billable Expenses` | Включает учёт затрат, перевыставляемых покупателям | `Customers` | [Оплачиваемое время и возмещаемые расходы](/sales/billable-time/) |
+| `Billable Expenses` | Включает учёт затрат, перевыставляемых покупателям | `Customers` | [Учёт времени и возмещаемые расходы](/sales/billable-time/) |
 | `Business Details` | Название, адрес и логотип, которые печатаются на документах | | [Установка и создание организации](/start/install/) |
 | `Capital subaccounts` | Категории внутри каждого счёта движения капитала, например изъятия | `Capital Accounts` | [Счета движения капитала](/assets/capital-accounts/) |
 | `Cash Flow Statement Groups` | Группы для отчёта о движении денежных средств | `Bank and Cash Accounts` | [Финансовая отчётность](/reports/financial-statements/) |
@@ -24,8 +25,8 @@ description: "Справочник: всё, что есть на вкладке 
 | `Expense Claim Payers` | Люди, кроме сотрудников и владельцев, которые оплачивают расходы из личных средств | `Expense Claims` | [Авансовые отчёты](/purchases/expense-claims/) |
 | `Footers` | Текстовые блоки для нижней части документов | | [Темы и нижние колонтитулы](/customize/themes-and-footers/) |
 | `Forecasts` | Прогнозируемые доходы и расходы с интервалом повторения и темпом роста для отчёта `Forecast Profit & Loss Statement` | | [Финансовая отчётность](/reports/financial-statements/#budgets-and-forecasts) |
-| `Inventory Kits` | Наборы товаров, продаваемые одной строкой | `Inventory Items` | [Комплекты и производство](/inventory/kits-and-production/) |
-| `Inventory Locations` | Места хранения запасов | | [Склады, перемещения и списания](/inventory/locations-and-write-offs/) |
+| `Inventory Kits` | Комплекты товаров, продаваемые одной строкой | `Inventory Items` | [Комплекты и производственные ордера](/inventory/kits-and-production/) |
+| `Inventory Locations` | Склады | | [Склады, перемещения и списания](/inventory/locations-and-write-offs/) |
 | `Inventory Unit Costs` | Датированные значения себестоимости единицы, по которым рассчитывается себестоимость продаж; `Inventory Cost Correction` | `Inventory Items` | [Себестоимость товаров](/inventory/costing/) |
 | `Investment Market Prices` | Датированные цены, по которым оцениваются инвестиции | | [Инвестиции](/assets/investments/) |
 | `Lock Date` | Защищает завершённые периоды от изменений | | [Дата блокировки](/accountants/lock-date/) |
@@ -34,7 +35,7 @@ description: "Справочник: всё, что есть на вкладке 
 | `Payslip Items` | Начисления, вычеты и взносы | `Payslips` | [Расчётные листки](/payroll/payslips/) |
 | `Recurring Transactions` | Шаблоны повторяющихся документов | | [Повторяющиеся транзакции](/customize/recurring-transactions/) |
 | `Starting Balances` | Начальные остатки при переходе с другой системы | | [Начальные остатки](/accountants/starting-balances/) |
-| `Tax Codes` | Налоговые ставки, применяемые к строкам | | [Коды налогов](/tax/tax-codes/) |
+| `Tax Codes` | Налоговые ставки, применяемые к строкам | | [Коды налога](/tax/tax-codes/) |
 | `Themes` | Макеты печатных документов | | [Темы и нижние колонтитулы](/customize/themes-and-footers/) |
 | `User Permissions` | Что может делать в этой организации каждый пользователь с ограниченными правами | Серверная или облачная версия | [Пользователи и права доступа](/admin/users-and-permissions/) |
 | `Web Services` | Получение обменных курсов | | [Настройка валют](/currencies/setup/) |

@@ -1,6 +1,7 @@
 ---
 title: "Lokasi, pemindahan, dan penghapusan"
 description: "Catat stok di lebih dari satu tempat, pindahkan antartempat, dan catat stok yang hilang, rusak, atau terpakai."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Lokasi persediaan
 
@@ -42,7 +43,7 @@ Pemindahan menggeser stok dari satu lokasi ke lokasi lain. Pemindahan tidak meng
 
 Aktifkan `Inventory Transfers` melalui `Customize`. Klik `New Inventory Transfer`.
 
-| Kolom isian | Yang perlu diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Date` | Kapan barang dipindahkan |
 | `Reference` | Opsional |
@@ -60,11 +61,11 @@ Penghapusan mengeluarkan stok yang sudah tidak ada karena alasan selain penjuala
 
 - barang rusak, kedaluwarsa, atau dicuri,
 - kekurangan yang ditemukan saat penghitungan stok,
-- barang yang dipakai sendiri oleh usaha, atau dibagikan sebagai sampel.
+- barang yang dipakai sendiri oleh bisnis, atau dibagikan sebagai sampel.
 
 Aktifkan `Inventory Write-offs`. Klik `New Write-off`.
 
-| Kolom isian | Yang perlu diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Date` | Kapan kehilangan terjadi atau ditemukan |
 | `Reference` | Opsional |
@@ -97,7 +98,7 @@ Menghapuskan 3 unit dengan biaya satuan 6.00:
 
 ## Stok yang ditemukan: mencatat kelebihan
 
-Kadang-kadang stok Anda lebih banyak daripada yang tertulis di catatan: penghitungan menemukan unit berlebih, pemasok mengirim lebih banyak daripada yang difakturkannya, atau barang yang sudah Anda hapuskan muncul kembali. Tidak ada tab untuk mencatat kelebihan. Gunakan penjurnalan.
+Kadang-kadang stok Anda lebih banyak daripada yang tertulis di catatan: penghitungan menemukan unit berlebih, pemasok mengirim lebih banyak daripada yang difakturkannya, atau barang yang sudah Anda hapuskan muncul kembali. Tidak ada tab untuk mencatat kelebihan. Gunakan entri jurnal.
 
 1. `Journal Entries` → `New Journal Entry`.
 2. Centang `Column` → `Item` dan `Column` → `Qty`.
@@ -119,7 +120,7 @@ Mencatat kelebihan 2 lampu dengan biaya rata-rata 196.06:
 | Persediaan Barang (Lampu meja, Kuantitas 2) | 392.12 | |
 | Penghapusan Persediaan | | 392.12 |
 
-Satu penjurnalan dapat mencatat kelebihan beberapa item: tambahkan satu baris debit untuk setiap item dan satu baris kredit untuk totalnya.
+Satu entri jurnal dapat mencatat kelebihan beberapa item: tambahkan satu baris debit untuk setiap item dan satu baris kredit untuk totalnya.
 
 ## Penghitungan stok
 

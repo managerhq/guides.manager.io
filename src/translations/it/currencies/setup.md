@@ -1,6 +1,7 @@
 ---
 title: "Configurare le valute"
 description: "Come impostare la valuta di riferimento, aggiungere le valute estere e inserire i tassi di cambio."
+sourceHash: "679d68fe80f9"
 ---
 Le impostazioni delle valute si trovano in `Settings` → `Currencies`. Ci sono tre parti: `Base Currency`, `Foreign Currencies` ed `Exchange Rates`.
 

@@ -1,6 +1,7 @@
 ---
 title: "Incassare i pagamenti"
 description: "Registrare il pagamento di un cliente a fronte di una fattura. Pagamenti parziali, un pagamento per più fatture, acconti, e come Manager abbina i pagamenti da solo."
+sourceHash: "1d26f8855b38"
 ---
 Quando un cliente paga una fattura, si registra un incasso. L'incasso va su `Accounts receivable`, non su un conto di vendita: la vendita è già stata conteggiata all'emissione della fattura. Registrarla di nuovo come vendita significherebbe contarla due volte.
 

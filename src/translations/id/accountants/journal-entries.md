@@ -1,14 +1,15 @@
 ---
-title: "Penjurnalan"
-description: "Kapan menggunakan penjurnalan, kapan tidak, cara mengisi formulirnya, dan penyesuaian yang umum disertai contoh."
+title: "Entri jurnal"
+description: "Kapan menggunakan entri jurnal, kapan tidak, cara mengisi formulirnya, dan penyesuaian yang umum disertai contoh."
+sourceHash: "f523927e0799"
 ---
-Penjurnalan adalah satu-satunya tempat di Manager di mana Anda mengetikkan sendiri debit dan kredit. Penjurnalan digunakan untuk penyesuaian yang tidak tercakup oleh dokumen lain mana pun.
+Entri jurnal (di Manager: “Penjurnalan”) adalah satu-satunya tempat di Manager di mana Anda mengetikkan sendiri debit dan kredit. Entri jurnal digunakan untuk penyesuaian yang tidak tercakup oleh dokumen lain mana pun.
 
 ## Kapan menggunakannya, dan kapan tidak
 
-Gunakan tabulasi yang memang dibuat untuk keperluannya setiap kali tabulasi itu ada. Tabulasi tersebut memberi Anda penomoran, status, laporan untuk pelanggan dan pemasok, serta laporan lain yang tidak diberikan oleh penjurnalan.
+Gunakan tab yang memang dibuat untuk keperluannya setiap kali tab itu ada. Tab tersebut memberi Anda penomoran, status, laporan untuk pelanggan dan pemasok, serta laporan lain yang tidak diberikan oleh entri jurnal.
 
-| Jangan gunakan penjurnalan untuk | Gunakan ini |
+| Jangan gunakan entri jurnal untuk | Gunakan ini |
 |---|---|
 | Uang yang diterima atau dibayarkan | `Receipts`, `Payments` |
 | Memindahkan uang antarakun Anda | `Inter Account Transfers` |
@@ -18,7 +19,7 @@ Gunakan tabulasi yang memang dibuat untuk keperluannya setiap kali tabulasi itu 
 | Kehilangan stok | `Inventory Write-offs` |
 | Saldo awal | `Settings` → `Starting Balances` |
 
-Gunakan penjurnalan untuk:
+Gunakan entri jurnal untuk:
 
 - Akrual dan pembayaran di muka pada akhir periode
 - Memperbaiki jumlah yang tercatat di akun yang salah, ketika Anda tidak dapat menyunting dokumen aslinya
@@ -32,16 +33,16 @@ Gunakan penjurnalan untuk:
 
 Buka `Journal Entries` dan klik `New Journal Entry`.
 
-| Kolom isian | Apa yang diisikan |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Date` | Tanggal berlakunya penyesuaian |
-| `Reference` | Sebuah nomor. Centang `Automatic reference` agar Manager menomori penjurnalan untuk Anda |
-| `Narration` | Alasan penjurnalan ini dibuat. Tulislah untuk orang yang akan membacanya dua tahun lagi |
-| `Currency` | Hanya jika penjurnalan ini dalam mata uang asing |
+| `Reference` | Sebuah nomor. Centang `Automatic reference` agar Manager menomori entri jurnal untuk Anda |
+| `Narration` | Alasan entri jurnal ini dibuat. Tulislah untuk orang yang akan membacanya dua tahun lagi |
+| `Currency` | Hanya jika entri jurnal ini dalam mata uang asing |
 
 Setiap baris memiliki:
 
-| Kolom | Apa yang diisikan |
+| Kolom | Yang diisi |
 |---|---|
 | `Account` | Akunnya. Akun pengontrol meminta pelanggan, pemasok, pegawai, aset, dan sebagainya |
 | `Description` | Rincian opsional untuk baris itu |
@@ -49,19 +50,19 @@ Setiap baris memiliki:
 | `Tax Code` | Hanya jika baris itu harus muncul di laporan pajak. Lihat [Baris dengan kode pajak](#lines-with-a-tax-code) |
 | `Project`, `Division` | Jika Anda menggunakannya dan akunnya mengizinkan |
 
-Klik `Add line` untuk menambah baris. Sebuah penjurnalan memerlukan sedikitnya dua baris.
+Klik `Add line` untuk menambah baris. Sebuah entri jurnal memerlukan sedikitnya dua baris.
 
-**Jumlah debit harus sama dengan jumlah kredit.** Selama Anda bekerja, Manager menampilkan selisihnya sebagai `Out of balance`. Di daftar, kolom `Status` menampilkan `Balanced` atau `Unbalanced`. Setiap selisih pada penjurnalan yang tidak seimbang dicatat ke `Suspense` agar pembukuan secara keseluruhan tetap seimbang.
+**Jumlah debit harus sama dengan jumlah kredit.** Selama Anda bekerja, Manager menampilkan selisihnya sebagai `Out of balance`. Di daftar, kolom `Status` menampilkan `Balanced` atau `Unbalanced`. Setiap selisih pada entri jurnal yang tidak seimbang dicatat ke `Suspense` agar pembukuan secara keseluruhan tetap seimbang.
 
 Opsi di bawah baris-baris:
 
-- `Column` → `Item`, `Description`, `Qty`: kolom tambahan, untuk penjurnalan yang menggerakkan persediaan barang, seperti [mencatat stok yang Anda temukan](/inventory/locations-and-write-offs/#stock-you-find-writing-on).
+- `Column` → `Item`, `Description`, `Qty`: kolom tambahan, untuk entri jurnal yang menggerakkan item persediaan, seperti [mencatat stok yang Anda temukan](/inventory/locations-and-write-offs/#stock-you-find-writing-on).
 - `For tax purposes, this is`: apakah baris dengan kode pajak terhitung sebagai penjualan atau pembelian di laporan pajak.
-- `Cash transaction for cash flow statement purposes`: centang jika penjurnalan ini mewakili pergerakan kas.
+- `Cash transaction for cash flow statement purposes`: centang jika entri jurnal ini mewakili pergerakan kas.
 
 ### Baris dengan kode pajak
 
-Pada penjurnalan, jumlah yang diberi kode pajak selalu merupakan jumlah **termasuk** pajak. Manager memecahnya: bagian netonya masuk ke akun di baris itu dan bagian pajaknya masuk ke akun pajak, di sisi yang sama. Baris tanpa kode pajak dicatat seutuhnya.
+Pada entri jurnal, jumlah yang diberi kode pajak selalu merupakan jumlah **termasuk** pajak. Manager memecahnya: bagian netonya masuk ke akun di baris itu dan bagian pajaknya masuk ke akun pajak, di sisi yang sama. Baris tanpa kode pajak dicatat seutuhnya.
 
 Ketika ada baris yang memiliki kode pajak, `For tax purposes, this is` muncul. Pilih `sale or sale adjustment` atau `purchase or purchase adjustment` agar pajaknya jatuh di sisi yang benar pada laporan pajak Anda.
 
@@ -109,11 +110,11 @@ Seorang pelanggan tidak akan pernah membayar faktur 1042 senilai 950.
 | Piutang tak tertagih | 950.00 | |
 | Piutang → pelanggan → faktur 1042 | | 950.00 |
 
-Faktur itu kemudian tampil sebagai lunas. Pemasukannya tetap berada di tempat pertama kali dicatat, sehingga angka penjualan Anda tetap menunjukkan penjualan itu, dan beban di “Piutang tak tertagih” mengimbanginya.
+Faktur itu kemudian tampil sebagai lunas. Pendapatannya tetap berada di tempat pertama kali dicatat, sehingga angka penjualan Anda tetap menunjukkan penjualan itu, dan beban di “Piutang tak tertagih” mengimbanginya.
 
 Penghapusan piutang adalah untuk uang yang tidak dapat Anda tagih. Barang yang dikembalikan, potongan harga, dan pengembalian dana garansi merupakan [nota kredit](/sales/credit-notes/), bukan piutang tak tertagih.
 
-**Jika fakturnya memuat pajak**, penjurnalannya bergantung pada aturan pajak Anda. Tanyakan kepada akuntan Anda mana yang berlaku. Ambil contoh faktur senilai 350.00 ditambah pajak 10%, seluruhnya 385.00.
+**Jika fakturnya memuat pajak**, entri jurnalnya bergantung pada aturan pajak Anda. Tanyakan kepada akuntan Anda mana yang berlaku. Ambil contoh faktur senilai 350.00 ditambah pajak 10%, seluruhnya 385.00.
 
 *Pajaknya tetap terutang meskipun Anda tidak pernah dibayar.* Hapus seluruh 385.00 tanpa kode pajak. Pajak sebesar 35.00 menjadi bagian dari kerugian Anda.
 
@@ -129,7 +130,7 @@ Penghapusan piutang adalah untuk uang yang tidak dapat Anda tagih. Barang yang d
 | Piutang tak tertagih | 10% | 385.00 | |
 | Piutang → pelanggan → faktur | | | 385.00 |
 
-**Jika ternyata pelanggan itu akhirnya membayar**, jangan hapus penjurnalan penghapusannya. Buat penjurnalan kebalikannya pada hari Anda mengetahuinya: debit `Accounts receivable` untuk pelanggan dan faktur itu, kredit “Piutang tak tertagih”, dengan kode pajak yang sama jika sebelumnya Anda memakainya. Faktur itu kembali belum lunas dan Anda mencatat penerimaannya ke faktur itu seperti biasa.
+**Jika ternyata pelanggan itu akhirnya membayar**, jangan hapus entri jurnal penghapusannya. Buat entri jurnal kebalikannya pada hari Anda mengetahuinya: debit `Accounts receivable` untuk pelanggan dan faktur itu, kredit “Piutang tak tertagih”, dengan kode pajak yang sama jika sebelumnya Anda memakainya. Faktur itu kembali belum lunas dan Anda mencatat penerimaannya ke faktur itu seperti biasa.
 
 ### Mengompensasikan utang pelanggan kepada Anda dengan utang Anda kepada mereka
 
@@ -144,7 +145,7 @@ Jumlahnya adalah yang lebih kecil di antara kedua saldo. Faktur pembelian tampil
 
 Jika menyangkut beberapa faktur, biarkan `Invoice` pada `Automatic` di kedua baris. Manager menerapkan jumlah itu lebih dahulu ke faktur dengan tanggal jatuh tempo paling awal.
 
-Penjurnalan adalah catatan internal tanpa sesuatu pun yang dikirimkan kepada pihak lain, jadi sepakati kompensasi itu dengan mereka secara tertulis. Jika Anda lebih suka saling bertukar dokumen, terbitkan [nota kredit](/sales/credit-notes/) untuk mereka sebagai pelanggan dan masukkan [nota debit](/purchases/debit-notes/) untuk mereka sebagai pemasok, masing-masing sebesar jumlah yang dikompensasikan.
+Entri jurnal adalah catatan internal tanpa sesuatu pun yang dikirimkan kepada pihak lain, jadi sepakati kompensasi itu dengan mereka secara tertulis. Jika Anda lebih suka saling bertukar dokumen, terbitkan [nota kredit](/sales/credit-notes/) untuk mereka sebagai pelanggan dan masukkan [nota debit](/purchases/debit-notes/) untuk mereka sebagai pemasok, masing-masing sebesar jumlah yang dikompensasikan.
 
 ### Menambahkan bunga ke pinjaman
 
@@ -176,10 +177,10 @@ Lihat [Akun modal](/assets/capital-accounts/).
 
 Membayarnya di kemudian hari adalah pembayaran ke “Utang dividen”.
 
-## Penjurnalan berulang
+## Entri jurnal berulang
 
-Untuk penjurnalan yang Anda buat setiap bulan, seperti membebankan pembayaran di muka, siapkan penjurnalan berulang di `Settings` → `Recurring Transactions`. Lihat [Transaksi berulang](/customize/recurring-transactions/).
+Untuk entri jurnal yang Anda buat setiap bulan, seperti membebankan pembayaran di muka, siapkan entri jurnal berulang di `Settings` → `Recurring Transactions`. Lihat [Transaksi berulang](/customize/recurring-transactions/).
 
-## Membalik penjurnalan
+## Membalik entri jurnal
 
-Manager tidak memiliki tombol “balik”. Untuk membalik akrual pada periode berikutnya, buka penjurnalannya dengan `View`, klik `Clone`, ubah tanggalnya, dan tukar jumlah debit dan kreditnya.
+Manager tidak memiliki tombol “balik”. Untuk membalik akrual pada periode berikutnya, buka entri jurnalnya dengan `View`, klik `Clone`, ubah tanggalnya, dan tukar jumlah debit dan kreditnya.

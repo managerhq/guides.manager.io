@@ -2,6 +2,7 @@
 title: "Configurare un'attività di servizi individuale"
 navTitle: "Un'attività di servizi individuale"
 description: "Una configurazione per liberi professionisti, consulenti, artigiani e altri lavoratori autonomi che vendono il proprio tempo. Quali schede attivare, quali conti creare e che cosa tralasciare."
+sourceHash: "dbb04d141310"
 ---
 Questa configurazione è adatta a chi lavora in proprio e vende servizi: un commercialista, un avvocato, un consulente, un idraulico, un falegname, un tecnico riparatore, un grafico, uno sviluppatore. Non si tiene merce in magazzino, non si hanno dipendenti, di solito si paga al momento dell'acquisto e non ci sono soci.
 

@@ -1,6 +1,7 @@
 ---
 title: "Saldi iniziali"
 description: "Come portare in Manager un'azienda già esistente. Scegliere una data di inizio e inserire ciò che si possedeva e si doveva in quel giorno."
+sourceHash: "54928ee58f72"
 ---
 Un'azienda appena nata non ha nulla da riportare: questa guida si può saltare. Un'azienda che esiste già ha saldi bancari, fatture non pagate, merci in magazzino, attrezzature e debiti nel giorno in cui inizia a usare Manager. Questi sono i suoi saldi iniziali.
 

@@ -1,6 +1,7 @@
 ---
 title: "Tanggal penguncian"
 description: "Mencegah transaksi di periode yang sudah selesai ditambah, diubah, atau dihapus."
+sourceHash: "39a4e0c0ca23"
 ---
 Karena Manager menyusun laporan dari dokumen-dokumen Anda, mengubah dokumen lama berarti mengubah laporan lama. Hal itu membantu selama periodenya masih terbuka dan berbahaya setelah periodenya dilaporkan. Tanggal penguncian melindungi periode yang sudah selesai.
 

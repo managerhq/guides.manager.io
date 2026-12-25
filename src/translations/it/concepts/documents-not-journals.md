@@ -2,6 +2,7 @@
 title: "Come Manager tiene la contabilità al posto dell'utente"
 navTitle: "Come Manager tiene la contabilità"
 description: "Si registra ciò che è accaduto come incasso, pagamento o fattura. Manager lo trasforma in partita doppia. Ecco come le due cose si collegano."
+sourceHash: "1e9c951303ec"
 ---
 I sistemi contabili più vecchi, e la maggior parte dei manuali, partono dal libro giornale: si scrive una scrittura e poi la si riporta nel libro mastro. Manager funziona al contrario. Si registra **ciò che è accaduto**, usando il tipo di documento che un'azienda ha già, e Manager ne ricava la scrittura.
 

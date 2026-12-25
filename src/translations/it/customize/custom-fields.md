@@ -1,6 +1,7 @@
 ---
 title: "Campi personalizzati"
 description: "Aggiungere ai moduli campi propri: un numero d'ordine sulle fatture, un identificativo fiscale sui clienti, un numero di serie sulle righe."
+sourceHash: "5227818c96b7"
 ---
 I moduli di Manager contengono i campi di cui ha bisogno ogni azienda. I campi personalizzati permettono di aggiungere quelli che servono solo alla propria.
 

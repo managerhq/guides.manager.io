@@ -2,6 +2,7 @@
 title: "As quantidades que o Manager acompanha"
 navTitle: "Tipos de quantidade"
 description: "Quantidade existente, Quantidade em estoque, Qtde a entregar, Qtde a receber, Qty reservada e as restantes. O que cada uma significa, o que a altera e um simulador para experimentar."
+sourceHash: "7a78d14c9cc2"
 ---
 A maioria dos sistemas de inventário guarda um número por item: quantos existem. O Manager guarda vários, porque a pergunta “quantos temos?” tem mais de uma resposta honesta.
 

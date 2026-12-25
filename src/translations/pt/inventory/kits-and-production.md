@@ -1,6 +1,7 @@
 ---
 title: "Kits e ordens de produção"
 description: "Venda vários itens como um único conjunto e transforme materiais em produtos acabados."
+sourceHash: "874ed90b192b"
 ---
 Há duas funcionalidades para itens compostos por outros itens. Diferem num ponto: um **kit** nunca está, ele próprio, em inventário, enquanto uma **ordem de produção** cria um novo item que está.
 

@@ -1,6 +1,7 @@
 ---
 title: "Recibos de vencimento"
 description: "Configure os itens de recibo de vencimento, crie um recibo de vencimento, pague ao trabalhador e entregue o que deduziu. Com um exemplo prático."
+sourceHash: "594e5123bd7a"
 ---
 Um recibo de vencimento indica o que um trabalhador ganhou num período de pagamento, o que lhe foi descontado e o que recebe. Na sua contabilidade, regista o custo salarial e o que deve ao trabalhador, à autoridade tributária e a outras entidades.
 

@@ -2,6 +2,7 @@
 title: "Tempo faturável e despesas faturáveis"
 navTitle: "Tempo e despesas faturáveis"
 description: "Anote as horas trabalhadas e os custos pagos por conta de um cliente à medida que acontecem e fature tudo mais tarde, de uma só vez."
+sourceHash: "ae06c467bf8b"
 ---
 Se cobra por hora, ou se paga custos por um cliente para depois lhos cobrar, precisa de um lugar onde juntar esses valores até à faturação. O Manager tem um para cada caso.
 
@@ -72,7 +73,7 @@ Quando é faturado, esse lançamento é estornado na data da fatura e a linha da
 | Conta | Débito | Crédito |
 |---|--:|--:|
 | Contas a receber | 300.00 | |
-| Tempo faturável - faturado (receita) | | 300.00 |
+| Tempo faturável - facturado (receita) | | 300.00 |
 | Tempo faturável - movimento (receita) | 300.00 | |
 | Tempo faturável (ativo) | | 300.00 |
 
@@ -128,7 +129,7 @@ Pagou 350 por materiais para um cliente e fatura-os a 400. `Billable expenses - 
 
 | Quando | O que fazer |
 |---|---|
-| Antes de faturar | Edite o pagamento ou a fatura de compra e mude a conta da linha de `Billable expenses` para uma conta de despesas normal. Passa a ser uma despesa sua |
+| Antes de faturar | Edite o pagamento ou a fatura de compra e mude a conta da linha de `Billable expenses` para uma conta de despesa normal. Passa a ser uma despesa sua |
 | Ao faturar | Baixe o preço ou indique um valor em `Discount` na linha da fatura. Um desconto de 100% oferece o custo ao cliente |
 | Depois de faturar | Uma [nota de crédito](/sales/credit-notes/) com uma linha para `Billable expenses - invoiced`. Isto reduz o que o cliente deve e deixa o custo como estava. Não é possível escolher a própria conta `Billable expenses` numa nota de crédito |
 

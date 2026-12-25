@@ -1,6 +1,7 @@
 ---
 title: "Çoklu para birimi nasıl çalışır"
 description: "Manager'da yabancı para birimlerinin ardındaki fikirler ve üzerinde deneme yapabileceğiniz euro cinsinden bir fatura."
+sourceHash: "e65e509fb28f"
 ---
 Yalnızca tek bir para birimiyle çalışıyorsanız bu bölümü atlayın. Başka bir para biriminde banka hesabınız veya başka bir para biriminde fatura kesen ve ödeme yapan müşterileriniz ya da satıcılarınız varsa okumaya devam edin.
 
@@ -46,9 +47,9 @@ Deneyebilecekleriniz:
 
 - Kurları eşitleyin. Kazanç veya zarar olmaz.
 - Ödeme kurunu yükseltin. Eurolar, satış olarak kaydettiğinizden daha fazla dolara dönüşür: kazanç.
-- Ay sonu raporu eklenmişken ocak sonu kurunu yükseltin. Alacak daha fazla dolar eder: hiçbir şey ödenmemiş olduğu halde ocakta bir kazanç ortaya çıkar. Bu **gerçekleşmemiş** bir kazançtır.
+- Ay sonu raporu eklenmişken ocak sonu kurunu yükseltin. Alacak daha fazla dolar eder: hiçbir şey ödenmemiş olduğu hâlde ocakta bir kazanç ortaya çıkar. Bu **gerçekleşmemiş** bir kazançtır.
 - Ödeme kurunu yeniden değiştirin. Müşteri ödediğinde kazanç, gerçekte gelen tutarla sabitlenir. Bu **gerçekleşmiş** bir kazançtır.
-- Ödenmemiş fatura eklenmişken “Müşteri ödüyor” işaretini kaldırın. Alacak açık kalır ve yeniden değerlenmeye devam eder.
+- Ödenmemiş fatura eklenmişken `The customer pays in February` işaretini kaldırın. Alacak açık kalır ve yeniden değerlenmeye devam eder.
 
 ## Aynı örnek rakamlarla
 

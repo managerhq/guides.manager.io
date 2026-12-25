@@ -1,6 +1,7 @@
 ---
 title: "Regras bancárias"
 description: "Ensine o Manager a categorizar por si as transações bancárias importadas, com base nas palavras das suas descrições."
+sourceHash: "aab639849be3"
 ---
 Uma regra bancária diz: “quando uma transação importada tiver este aspeto, categorize-a desta forma”. Depois de alguns meses a criar regras, a maior parte de cada importação categoriza-se sozinha.
 

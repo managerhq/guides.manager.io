@@ -1,6 +1,7 @@
 ---
 title: "Contas especiais"
 description: "Um espaço flexível para empréstimos, cauções, retenções e tudo o mais para que precise de muitos saldos separados."
+sourceHash: "d98f10bb54f2"
 ---
 Por vezes precisa de muitas contas do mesmo tipo, cada uma com o seu próprio saldo, que não são clientes, fornecedores, trabalhadores nem contas bancárias. Criar no plano de contas uma conta separada para cada uma encheria o seu balanço de linhas. As contas especiais resolvem este problema.
 

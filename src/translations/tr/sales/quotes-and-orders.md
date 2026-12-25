@@ -2,13 +2,14 @@
 title: "Satış teklifleri ve satış siparişleri"
 navTitle: "Teklifler ve siparişler"
 description: "Bir teklif gönderin, onu siparişe, sonra da faturaya dönüştürün. Her belgenin ne işe yaradığı ve durumunun ne anlama geldiği."
+sourceHash: "a3e31f9e1ec4"
 ---
 Teklifler ve siparişler faturadan önce gelir. Hiçbiri hesaplarınızı etkilemez: satışları değil, niyetleri kaydederler.
 
 | Belge | Ne söyler | Hesapları etkiler mi | Stok miktarlarını etkiler mi |
 |---|---|---|---|
 | Satış teklifi | “Bu iş şu kadara mal olur” | Hayır | Hayır |
-| Satış siparişi | “Müşteri satın almayı kabul etti” | Hayır | Stoğu rezerve eder |
+| Satış siparişi | “Müşteri satın almayı kabul etti” | Hayır | Stoku rezerve eder |
 | Satış faturası | “Müşteri bize borçlu” | Evet | Evet |
 | Sevk irsaliyesi | “Mallar teslim edildi” | Hayır | Evet |
 
@@ -42,7 +43,7 @@ Düz bir fiyat teklifinin ötesindeki kullanımlar:
 - **Henüz müşteri olmayan biri için teklif.** `Customer` alanını boş bırakın, adı ve adresi `Billing address` alanına yazın. Bunlar her zamanki yerde yazdırılır. Teklif işe dönüşürse müşteriyi o zaman oluşturun. Oluşturana kadar, teklifi bir siparişe veya faturaya kopyaladığınızda ad aktarılmaz.
 - **Seçenekler arasından seçim.** Her seçeneği kendi satırında listeleyin ve `Hide total amount` kutusunu işaretleyin; böylece teklif, müşterinin yalnızca birini seçeceği alternatifleri toplamaz.
 - **Proforma fatura, teklif mektubu veya fiyat listesi.** `Custom title` kutusunu işaretleyin ve belgenin taşıması gereken adı yazın.
-- **Yinelenen bir sipariş için güncel fiyatlar.** Önceki faturayı açın ve `Copy to` → `New Sales Quote`.
+- **Tekrarlanan bir sipariş için güncel fiyatlar.** Önceki faturayı açın ve `Copy to` → `New Sales Quote`.
 
 ### Teklifin durumu
 
@@ -80,7 +81,7 @@ Gerçekleşmeyecek bir siparişte `Cancelled` kutusunu işaretleyin.
 
 ### Siparişler ve stok
 
-Envanter ürünleri için verilen bir satış siparişi onları rezerve eder. Ürünün `Qty reserved` değeri artar, `Qty available` değeri azalır; böylece raftaki stoğun zaten söz verilmiş olduğunu görebilirsiniz. Siparişe karşılık fatura kestiğinizde veya teslimat yaptığınızda rezervasyon kalkar. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
+Envanter ürünleri için verilen bir satış siparişi onları rezerve eder. Ürünün `Qty reserved` değeri artar, `Qty available` değeri azalır; böylece raftaki stokun zaten söz verilmiş olduğunu görebilirsiniz. Siparişe karşılık fatura kestiğinizde veya teslimat yaptığınızda rezervasyon kalkar. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
 
 ### Siparişin bir kısmını faturalama
 

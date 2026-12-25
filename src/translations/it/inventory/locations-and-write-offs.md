@@ -1,6 +1,7 @@
 ---
 title: "Posizioni, trasferimenti e svalutazioni"
 description: "Tenere traccia della merce in più luoghi, spostarla dall'uno all'altro e registrare la merce persa, danneggiata o consumata."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Posizioni dell'inventario
 

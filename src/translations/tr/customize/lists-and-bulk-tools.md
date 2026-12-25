@@ -1,6 +1,7 @@
 ---
-title: "Listeler ve toplu araçlar"
+title: "Listeler ve toplu işlem araçları"
 description: "Sütunları seçin, yeni kayıtlar için varsayılanları belirleyin, elektronik tabloya aktarın ve birçok kaydı bir kerede oluşturun, değiştirin veya silin."
+sourceHash: "38eaa623057d"
 ---
 Her listenin sağ alt köşesindeki dört küçük düğme çok iş görür: `Edit columns`, `Form Defaults`, `Batch Operations` ve `Copy to clipboard`.
 
@@ -38,13 +39,13 @@ Bir müşteri 2015'in başında satın aldığı bir şeyi soruyor. `Sales Invoi
 
 Listeyi bir sütuna göre sıralamak için o sütunun başlığına tıklayın. Sırayı tersine çevirmek için yeniden tıklayın.
 
-Sıralama ve arama birlikte çalışır: önce sıralayıp sonra arayın ya da tersini yapın, ikisi de geçerli kalır. `Copy to clipboard` düğmesi ve toplu işlemler, listeyi sizin daralttığınız haliyle kullanır.
+Sıralama ve arama birlikte çalışır: önce sıralayıp sonra arayın ya da tersini yapın, ikisi de geçerli kalır. `Copy to clipboard` düğmesi ve toplu işlemler, listeyi sizin daralttığınız hâliyle kullanır.
 
 ## Kayıtlar arasında gezinme
 
 Bir listeden bir kaydı `View` ile açtığınızda, görüntüleme ekranının sağ üst köşesindeki oklar listeye geri dönmeden sizi o listenin ilk, önceki, sonraki ve son kaydına götürür. Okların arasında nerede olduğunuzu görürsünüz, örneğin 5 / 51.
 
-Oklar, arama ve sıralama düzeniniz dahil, listeyi bıraktığınız haliyle izler. `Sales Invoices` sekmesinde bir müşteriyi arayın, ilk faturayı açın ve yalnızca o müşterinin faturaları arasında gezinin.
+Oklar, arama ve sıralama düzeniniz dahil, listeyi bıraktığınız hâliyle izler. `Sales Invoices` sekmesinde bir müşteriyi arayın, ilk faturayı açın ve yalnızca o müşterinin faturaları arasında gezinin.
 
 Daha hassas filtreler için [gelişmiş sorgu](/reports/custom-reports/) kullanın.
 
@@ -86,7 +87,7 @@ Bir diziyi belirli bir numaradan başlatmak için o numarayı ilk belgeye yazın
 
 ## Panoya kopyala
 
-`Copy to clipboard` düğmesi listeyi, sütunlarınız, aramanız ve sıralamanızla birlikte gösterildiği haliyle kopyalar; böylece bir elektronik tabloya yapıştırabilirsiniz. Manager'dan dışa aktarma bu şekilde yapılır. Her listede ve her raporda çalışır.
+`Copy to clipboard` düğmesi listeyi, sütunlarınız, aramanız ve sıralamanızla birlikte gösterildiği hâliyle kopyalar; böylece bir elektronik tabloya yapıştırabilirsiniz. Manager'dan dışa aktarma bu şekilde yapılır. Her listede ve her raporda çalışır.
 
 ## Toplu İşlemler
 
@@ -120,7 +121,7 @@ Müşterileri, satıcıları, envanter ürünlerini, açılış faturalarını v
 
 - Bir sütun, faturadaki müşteri gibi başka bir kayda başvuruyorsa o kaydın **adını veya kodunu** yazabilirsiniz.
 - Bir sütunun ne beklediğinden emin değil misiniz? Her şeyi doldurarak elle bir kayıt oluşturun, sonra `Batch Update` işlemini açıp o kaydı dışarı kopyalayın. O satır sizin örneğinizdir.
-- Başlık satırını Manager'ın verdiği haliyle aynen koruyun.
+- Başlık satırını Manager'ın verdiği hâliyle aynen koruyun.
 - Önce üç satırla deneyin.
 - Tarihler ve sayılar `Settings` → `Date & Number Format` altında ayarlanan biçimde olmalıdır.
 

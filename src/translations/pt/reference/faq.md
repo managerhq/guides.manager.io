@@ -2,6 +2,7 @@
 title: "Perguntas e problemas frequentes"
 navTitle: "Perguntas frequentes"
 description: "Respostas curtas às perguntas mais frequentes, cada uma com uma ligação para o guia completo."
+sourceHash: "2faf14128f93"
 ---
 ## Primeiros passos
 
@@ -45,7 +46,7 @@ description: "Respostas curtas às perguntas mais frequentes, cada uma com uma l
 
 ## Vendas e compras
 
-**Uma fatura continua a aparecer como não paga depois de eu ter registado o pagamento.** O recibo foi provavelmente registado numa conta de receitas. Deve ir para `Accounts receivable` → o cliente. Consulte [Receber dos clientes](/sales/getting-paid/).
+**Uma fatura continua a aparecer como não paga depois de eu ter registado o pagamento.** O recibo foi provavelmente registado numa conta de receita. Deve ir para `Accounts receivable` → o cliente. Consulte [Receber dos clientes](/sales/getting-paid/).
 
 **Um cliente pagou adiantado.** Registe o recibo em `Accounts receivable` → o cliente. É aplicado à fatura seguinte desse cliente. Consulte [Receber dos clientes](/sales/getting-paid/).
 
@@ -87,13 +88,13 @@ description: "Respostas curtas às perguntas mais frequentes, cada uma com uma l
 
 **Parte de uma despesa é pessoal.** Divida-a em duas linhas: a parte da empresa com o código de imposto, a parte pessoal sem código, lançada ao proprietário. Consulte [Imposto nas transações](/tax/tax-on-transactions/).
 
-**Compro no estrangeiro e tenho de ser eu a liquidar o imposto.** Utilize um código de imposto com `Reverse charged` assinalado. Consulte [Códigos de imposto](/tax/tax-codes/).
+**Compro no estrangeiro e tenho de ser eu a liquidar o imposto.** Utilize um código de imposto com `Reverse charged` marcado. Consulte [Códigos de imposto](/tax/tax-codes/).
 
 **Um cliente pagou menos porque reteve imposto.** Registe a retenção na fatura de venda, não no recibo. Consulte [Retenção na fonte](/tax/withholding-tax/).
 
 ## Salários
 
-**A Conta de compensação de funcionário não para de crescer.** Os pagamentos de salários estão provavelmente a ir para uma conta de despesas. Devem ir para `Employee clearing account` → o trabalhador. Consulte [Recibos de vencimento](/payroll/payslips/).
+**A Conta de compensação de funcionário não para de crescer.** Os pagamentos de salários estão provavelmente a ir para uma conta de despesa. Devem ir para `Employee clearing account` → o trabalhador. Consulte [Recibos de vencimento](/payroll/payslips/).
 
 **O Manager calcula os impostos sobre os salários?** Não. Os valores são introduzidos por si. Consulte [Recibos de vencimento](/payroll/payslips/).
 

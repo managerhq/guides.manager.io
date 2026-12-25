@@ -2,6 +2,7 @@
 title: "Pertanyaan dan masalah umum"
 navTitle: "Pertanyaan umum"
 description: "Jawaban singkat atas pertanyaan yang paling sering diajukan, masing-masing dengan tautan ke panduan lengkapnya."
+sourceHash: "2faf14128f93"
 ---
 ## Memulai
 
@@ -11,23 +12,23 @@ description: "Jawaban singkat atas pertanyaan yang paling sering diajukan, masin
 
 **Di mana tombol Simpan?** Tidak ada tombol simpan untuk bisnis. Setiap formulir tersimpan ketika Anda mengeklik `Create` atau `Update`.
 
-**Saya hanya melihat empat tabulasi.** Klik `Customize` di bawah daftar tabulasi lalu centang yang Anda perlukan. Lihat [Memilih tabulasi](/start/tabs/).
+**Saya hanya melihat empat tab.** Klik `Customize` di bawah daftar tab lalu centang yang Anda perlukan. Lihat [Memilih tab](/start/tabs/).
 
-**Saya tidak menemukan isian yang disebut dalam panduan.** Isian muncul ketika dapat dipakai. `Tax Code` memerlukan adanya kode pajak; `Currency` memerlukan valuta asing; `Division` memerlukan divisi; `Control account` memerlukan akun pengontrol kustom. Isian lainnya tersembunyi di balik kotak centang pada formulir.
+**Saya tidak menemukan kolom isian yang disebut dalam panduan.** Kolom isian muncul ketika dapat dipakai. `Tax Code` memerlukan adanya kode pajak; `Currency` memerlukan valuta asing; `Division` memerlukan divisi; `Control account` memerlukan akun pengontrol kustom. Kolom isian lainnya tersembunyi di balik kotak centang pada formulir.
 
-**Bisakah dua orang memakai edisi desktop sekaligus?** Tidak. Gunakan edisi server atau cloud. Lihat [Pengguna dan izin akses](/admin/users-and-permissions/).
+**Bisakah dua orang memakai edisi desktop sekaligus?** Tidak. Gunakan edisi server atau cloud. Lihat [Pengguna dan izin](/admin/users-and-permissions/).
 
-## Tabulasi Ringkasan
+## Tab Ringkasan
 
 **Ada akun bernama Akun Sementara.** Ada sesuatu yang belum lengkap. Klik saldonya dan perbaiki setiap transaksi. Lihat [Akun Sementara](/accountants/suspense/).
 
-**Laba terlihat terlalu tinggi.** Periksa secara berurutan: periode Ringkasan mencakup lebih dari satu tahun ([Tabulasi Ringkasan](/reports/summary/)); pinjaman atau uang pemilik dicatat sebagai pemasukan ([Bukan pemasukan, bukan beban](/concepts/not-income-not-expense/)); pembayaran pelanggan dicatat sebagai penjualan padahal fakturnya sudah ada ([Menerima pembayaran](/sales/getting-paid/)); persediaan barang tanpa biaya satuan ([Penetapan biaya persediaan](/inventory/costing/)).
+**Laba terlihat terlalu tinggi.** Periksa secara berurutan: periode Ringkasan mencakup lebih dari satu tahun ([Tab Ringkasan](/reports/summary/)); pinjaman atau uang pemilik dicatat sebagai pendapatan ([Bukan pendapatan, bukan beban](/concepts/not-income-not-expense/)); pembayaran pelanggan dicatat sebagai penjualan padahal fakturnya sudah ada ([Menerima pembayaran](/sales/getting-paid/)); item persediaan tanpa biaya satuan ([Penetapan biaya persediaan](/inventory/costing/)).
 
 **Laba terlihat terlalu rendah.** Peralatan atau stok dicatat sebagai beban; pembayaran kepada pemasok dicatat sebagai beban padahal faktur pembeliannya sudah ada; pembayaran gaji dicatat sebagai beban padahal slip gajinya sudah ada.
 
 **Saldo bank saya benar, tetapi laba tidak sama dengan uang saya di bank.** Keduanya memang hal yang berbeda. Lihat [Laba bukan kas](/concepts/profit-vs-cash/).
 
-**Bagaimana cara memulai tahun buku baru?** Ubah tanggal `From` di tabulasi `Summary`. Tidak ada hal lain yang perlu dilakukan. Lihat [Akhir tahun](/accountants/year-end/).
+**Bagaimana cara memulai tahun buku baru?** Ubah tanggal `From` di tab `Summary`. Tidak ada hal lain yang perlu dilakukan. Lihat [Akhir tahun](/accountants/year-end/).
 
 **Laba ditahan berubah setiap hari.** Akun itu mencakup laba sampai hari ini. Memang begitulah cara kerja Manager. Lihat [Akhir tahun](/accountants/year-end/).
 
@@ -41,11 +42,11 @@ description: "Jawaban singkat atas pertanyaan yang paling sering diajukan, masin
 
 **Bagaimana cara mencatat kartu kredit?** Sebagai akun bank pada akun pengontrol kewajiban. Lihat [Akun bank dan kas](/banking/bank-accounts/).
 
-**Bagaimana cara mencatat pinjaman?** Uang yang diterima masuk ke akun kewajiban, bukan ke pemasukan. Lihat [Akun spesial](/assets/special-accounts/).
+**Bagaimana cara mencatat pinjaman?** Uang yang diterima masuk ke akun kewajiban, bukan ke pendapatan. Lihat [Akun spesial](/assets/special-accounts/).
 
 ## Penjualan dan pembelian
 
-**Faktur masih tampil belum dibayar setelah saya mencatat pembayarannya.** Penerimaannya kemungkinan dicatat ke akun pemasukan. Seharusnya ke `Accounts receivable` → pelanggan tersebut. Lihat [Menerima pembayaran](/sales/getting-paid/).
+**Faktur masih tampil belum dibayar setelah saya mencatat pembayarannya.** Penerimaannya kemungkinan dicatat ke akun pendapatan. Seharusnya ke `Accounts receivable` → pelanggan tersebut. Lihat [Menerima pembayaran](/sales/getting-paid/).
 
 **Pelanggan membayar di muka.** Catat penerimaan ke `Accounts receivable` → pelanggan tersebut. Jumlah itu akan diperhitungkan dengan faktur berikutnya. Lihat [Menerima pembayaran](/sales/getting-paid/).
 
@@ -53,7 +54,7 @@ description: "Jawaban singkat atas pertanyaan yang paling sering diajukan, masin
 
 **Bagaimana cara mendapatkan nomor faktur otomatis?** Centang `Automatic reference`, dan atur di `Form Defaults` agar selalu aktif. Lihat [Faktur penjualan](/sales/sales-invoices/).
 
-**Nomor faktur otomatis melompat ke angka yang sangat besar.** Ada faktur sebelumnya yang referensinya memuat huruf atau tanda baca, misalnya "INV2018-45". Manager hanya membaca angkanya, sehingga referensi itu dihitung sebagai 201845. Ubah referensi tersebut menjadi angka biasa. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
+**Nomor faktur otomatis melompat ke angka yang sangat besar.** Ada faktur sebelumnya yang referensinya memuat huruf atau tanda baca, misalnya “INV2018-45”. Manager hanya membaca angkanya, sehingga referensi itu dihitung sebagai 201845. Ubah referensi tersebut menjadi angka biasa. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
 
 **Bagaimana cara mencantumkan data rekening bank saya di faktur?** Dengan catatan kaki. Lihat [Tema dan catatan kaki](/customize/themes-and-footers/).
 
@@ -63,7 +64,7 @@ description: "Jawaban singkat atas pertanyaan yang paling sering diajukan, masin
 
 **Bisakah saya memasukkan nama pelanggan ke dalam templat email?** Tidak. Satu-satunya variabel pengganti adalah `{{reference}}`, yaitu nomor dokumen. Lihat [Email](/customize/email/).
 
-**Bagaimana cara menghapuskan piutang tak tertagih?** Lihat [Penjurnalan](/accountants/journal-entries/).
+**Bagaimana cara menghapuskan piutang tak tertagih?** Lihat [Entri jurnal](/accountants/journal-entries/).
 
 **Bagaimana cara mencatat diskon?** Pada faktur, aktifkan kolom diskon. Jika faktur sudah diterbitkan, terbitkan nota kredit.
 
@@ -99,13 +100,13 @@ description: "Jawaban singkat atas pertanyaan yang paling sering diajukan, masin
 
 ## Mata uang
 
-**Saldo valuta asing menampilkan laba atau rugi yang sangat besar.** Kursnya belum diisi atau terbalik. Lihat [Laba dan rugi selisih kurs](/currencies/gains-and-losses/).
+**Saldo valuta asing menampilkan laba atau rugi yang sangat besar.** Kursnya belum diisi atau terbalik. Lihat [Keuntungan dan kerugian selisih kurs](/currencies/gains-and-losses/).
 
-**Bagaimana cara membuat faktur dalam mata uang lain?** Atur `Currency` pada pelanggan. Lihat [Menyiapkan mata uang](/currencies/setup/).
+**Bagaimana cara membuat faktur dalam mata uang lain?** Atur `Currency` pada pelanggan. Lihat [Mengatur mata uang](/currencies/setup/).
 
 ## Data
 
-**Bagaimana cara mencadangkan data?** `Backup`, di kanan atas bisnis. Lihat [Pencadangan dan pemulihan](/admin/backup/).
+**Bagaimana cara mencadangkan data?** `Backup`, di kanan atas bisnis. Lihat [Mencadangkan dan memulihkan](/admin/backup/).
 
 **Saya tidak sengaja menghapus sesuatu.** Lihat di `History`. Lihat [Riwayat dan pembaruan](/admin/history-and-updates/).
 
@@ -115,7 +116,7 @@ description: "Jawaban singkat atas pertanyaan yang paling sering diajukan, masin
 
 **Bisakah saya mengekspor ke spreadsheet?** Bisa: `Copy to clipboard` pada daftar atau laporan apa pun.
 
-**Bisakah saya mengetik hitungan di isian jumlah?** Bisa. Ketik `1200/12` atau `(40+25)*2` dan Manager memakai hasilnya. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
+**Bisakah saya mengetik hitungan di kolom isian jumlah?** Bisa. Ketik `1200/12` atau `(40+25)*2` dan Manager memakai hasilnya. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
 
 **Pencarian tidak menemukan apa pun, padahal saya tahu catatannya ada.** Pencarian hanya melihat kolom yang ditampilkan. Tambahkan kolomnya dengan `Edit columns`. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
 

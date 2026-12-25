@@ -1,6 +1,7 @@
 ---
 title: "Todos os relatórios"
 description: "Todos os relatórios incorporados, agrupados como no separador Relatórios, com o que cada um mostra e quando utilizá-lo."
+sourceHash: "c36742b912e4"
 ---
 O separador `Reports` agrupa os relatórios por títulos. Um relatório só aparece quando a funcionalidade a que pertence está em uso: os relatórios de inventário aparecem quando tem o separador `Inventory Items`, os relatórios de impostos quando tem um código de imposto.
 
@@ -41,7 +42,7 @@ Consulte [Orçamentos e previsões](/reports/financial-statements/#budgets-and-f
 | `General Ledger Summary` | O saldo de abertura, os débitos, os créditos e o saldo final de cada conta |
 | `General Ledger Transactions` | Todos os lançamentos, opcionalmente de uma só conta |
 
-## Códigos de imposto
+## Códigos de Impostos
 
 | Relatório | Mostra |
 |---|---|
@@ -73,7 +74,7 @@ Consulte [Relatórios de impostos](/tax/tax-reports/).
 | `Supplier Statements (Unpaid Invoices)` | As faturas em aberto de um fornecedor |
 | `Supplier Statements (Transactions)` | A atividade de um fornecedor |
 
-## Faturas de Venda
+## Facturas de Venda
 
 | Relatório | Mostra |
 |---|---|
@@ -122,7 +123,7 @@ Consulte [Noções básicas de inventário](/inventory/basics/).
 | Divisões | `Division Exception Report` | As transações sem divisão |
 | Investimentos | `Realized investment gains (losses)` | Os ganhos obtidos na venda de investimentos |
 | Moedas | `Realized Currency Gains and Losses` | Os ganhos cambiais obtidos em saldos liquidados |
-| Relatórios Personalizados | `Custom Reports` | Os relatórios concebidos por si |
+| Relatórios Personializados | `Custom Reports` | Os relatórios concebidos por si |
 
 ## Que relatório responde à minha pergunta?
 

@@ -50,7 +50,7 @@ Things to try:
 - Raise the payment rate. The euros turn into more dollars than you recorded as sales: a gain.
 - With the month-end report added, raise the end-of-January rate. The debt is worth more dollars: a gain appears in January, although nothing has been paid. That is an **unrealized** gain.
 - Change the payment rate again. Once the customer pays, the gain is fixed by what actually arrived. That is a **realized** gain.
-- With the unpaid invoice added, untick "The customer pays". The debt stays open and keeps being revalued.
+- With the unpaid invoice added, untick `The customer pays in February`. The debt stays open and keeps being revalued.
 
 ## The same example in figures
 

@@ -1,6 +1,7 @@
 ---
 title: "Satıcılara ödeme yapma"
 description: "Satıcı faturalarının ödenmesini, kısmi ödemeleri, peşin ödemeleri ve mahsup işlemlerini kaydedin."
+sourceHash: "f6985db32757"
 ---
 Bir satıcının faturasını ödediğinizde `Accounts payable` hesabına bir ödeme kaydedersiniz. Gider, satın alma faturasını girdiğinizde zaten sayılmıştır; bu yüzden ödeme yeniden bir gider hesabına gitmemelidir.
 
@@ -28,7 +29,7 @@ Yeni bir ödemede:
 
 ## Tek ödemede birden fazla fatura
 
-Her fatura için bir satır ekleyin veya `Invoice` alanı `Automatic` olan tek bir satır kullanın. Otomatik eşleştirme müşterilerde olduğu gibi çalışır: para, satıcının ödenmemiş faturalarına vade tarihi sırasıyla gider. Kural ve deneyebileceğiniz bir örnek için bkz. [Ödeme alma](/sales/getting-paid/).
+Her fatura için bir satır ekleyin veya `Invoice` alanı `Automatic` olan tek bir satır kullanın. Otomatik eşleştirme müşterilerde olduğu gibi çalışır: para, satıcının ödenmemiş faturalarına vade tarihi sırasıyla gider. Kural ve deneyebileceğiniz bir örnek için bkz. [Tahsilat yapma](/sales/getting-paid/).
 
 Bir satıcıya olan borcunuzun tamamını, her fatura tek tek belirtilerek ödemek için: `Reports` → `Supplier Statements (Unpaid Invoices)` raporunu açın, satıcının ekstresini görüntüleyin ve `Copy to` → `New Payment` seçeneğine tıklayın. Ödemede her ödenmemiş fatura için bir satır bulunur. Ödemeyeceğiniz satırları silin, `Paid from` alanında hesabı seçin ve `Create` düğmesine tıklayın.
 
@@ -99,8 +100,8 @@ Aynı taraf hem müşteri hem satıcıysa ve iki bakiyeyi birbirine mahsup etmek
 
 ## Ödemeleri planlama
 
-`Reports` → `Aged Payables` raporu ödenmemiş faturaları yaşlarına göre gösterir. `Purchase Invoices` sekmesinde `Due date` veya `Days overdue` kolonuna göre sıralayın.
+`Reports` → `Aged Payables` raporu ödenmemiş faturaları yaşlarına göre gösterir. `Purchase Invoices` sekmesinde `Due date` veya `Days overdue` sütununa göre sıralayın.
 
 ## Banka içe aktarımıyla gelen ödemeler
 
-İnternet bankacılığından ödeme yapıp ekstreyi içe aktarırsanız ödeme kategorize edilmemiş olarak gelir. Ödemeyi `Accounts payable` → satıcı olarak kategorize edin. Düzenli ödeme yaptığınız satıcılar için bunu bir [banka kuralı](/banking/bank-rules/) yapabilir.
+İnternet bankacılığından ödeme yapıp ekstreyi içe aktarırsanız ödeme kategorilenmemiş olarak gelir. Ödemeyi `Accounts payable` → satıcı olarak kategorize edin. Düzenli ödeme yaptığınız satıcılar için bunu bir [banka kuralı](/banking/bank-rules/) yapabilir.

@@ -1,6 +1,7 @@
 ---
 title: "Note di credito e rimborsi"
 description: "Ridurre quanto deve un cliente per resi, errori o sconti, e restituire denaro."
+sourceHash: "d6652e82c708"
 ---
 Una nota di credito è l'opposto di una fattura. Riduce quanto deve il cliente e riduce i ricavi dello stesso importo. Si usa quando:
 

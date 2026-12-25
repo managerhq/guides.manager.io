@@ -1,6 +1,7 @@
 ---
 title: "Conti predefiniti"
 description: "Riferimento: ogni conto che Manager crea da sé, dove si trova, che cosa lo fa comparire e a che cosa serve."
+sourceHash: "1efad2ad0ded"
 ---
 Manager aggiunge conti al [piano dei conti](/accountants/chart-of-accounts/) man mano che si iniziano a usare le varie funzioni. Si possono rinominare, dotare di un codice e spostare in un altro gruppo. Non si possono eliminare finché la funzione che li richiede è in uso. Scompaiono quando non lo è più.
 

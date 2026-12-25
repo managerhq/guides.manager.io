@@ -1,6 +1,7 @@
 ---
 title: "Clienti"
 description: "Aggiungere le persone e le aziende a cui si vende a credito, leggere quanto deve ciascuna e inviare gli estratti conto."
+sourceHash: "66e975dfe4be"
 ---
 In Manager un cliente è qualcuno a cui si inviano fatture e che paga in un secondo momento. Per chi paga subito non serve un'anagrafica cliente: basta registrare un [incasso](/banking/receipts-and-payments/) e digitarne il nome.
 

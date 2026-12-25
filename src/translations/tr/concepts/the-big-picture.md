@@ -2,6 +2,7 @@
 title: "On dakikada muhasebe"
 navTitle: "On dakikada muhasebe"
 description: "Defter tutmanın bütün mantığı, bu konuyu hiç öğrenmemiş olanlar için tek sayfada. Kendiniz işletebileceğiniz küçük bir fırınla birlikte."
+sourceHash: "d15c51860822"
 ---
 Manager'ı kullanmak için muhasebeci olmanız gerekmez. Ama ekrandaki sayıların ne anlama geldiğini kabaca bilmeniz gerekir, çünkü Manager onları size ilk günden gösterir. Bu sayfa size o genel resmi verir.
 

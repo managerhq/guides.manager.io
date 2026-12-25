@@ -1,0 +1,112 @@
+{
+  "skip": "跳到正文",
+  "search": "搜索指南",
+  "noResults": "没有指南提到“{query}”。请换一个更短的词试试，或到论坛提问。",
+  "forum": "论坛",
+  "download": "下载",
+  "language": "语言",
+  "operatedBy": "{name} 由 {legalName} 运营",
+  "forAi": "供 AI 智能体使用",
+  "privacy": "隐私政策",
+  "guides": "指南",
+  "allGuides": "全部指南",
+  "previous": "上一篇",
+  "next": "下一篇",
+  "onThisPage": "本页内容",
+  "feedback": "有不清楚或不正确的地方？请到论坛提问。",
+  "interactive": "可互动",
+  "interactiveTitle": "含有互动示例",
+  "translated": "本页由英文自动翻译而成。",
+  "suggest": "提出更正建议",
+  "labelHint": "按钮、标签页和字段的名称按 Manager 在本语言下的显示方式给出。把鼠标指针悬停在名称上，可以看到对应的英文。",
+  "inEnglish": "英文",
+  "home": {
+    "description": "学习 Manager.io 会计软件，从第一张发票到年终报表。通俗易懂的指南，配有互动示例，面向企业主和会计师。",
+    "title": "一步一步，清清楚楚地学会 Manager",
+    "intro": "用 Manager.io 记账所需的一切：从安装软件、发出第一张发票，到库存、外币和年终处理。许多指南配有示例，您可以改动其中的数字，看看账户如何随之变化。",
+    "card1Label": "初次使用 Manager",
+    "card1Title": "从这里开始",
+    "card1Text": "安装软件，创建企业，大约半小时内记下一笔销售和一笔费用。",
+    "card2Label": "我经营一家企业",
+    "card2Title": "会计基础",
+    "card2Text": "无需会计背景。动手摆弄这些数字，弄懂它们的含义。",
+    "card3Label": "我是会计师",
+    "card3Title": "写给会计师的 Manager 指南",
+    "card3Text": "您熟悉借方和贷方。来看看 Manager 的总账、控制账户和年终处理是如何运作的。"
+  },
+  "notFound": {
+    "title": "未找到页面",
+    "text": "抱歉，找不到您要查看的页面。"
+  },
+  "boxes": {
+    "note": "注意",
+    "tip": "提示",
+    "warning": "当心",
+    "example": "示例",
+    "accountant": "写给会计师",
+    "owner": "通俗地说",
+    "manager": "在 Manager 中"
+  },
+  "sections": {
+    "start": {
+      "title": "从这里开始",
+      "description": "安装 Manager，创建企业，熟悉界面布局。"
+    },
+    "concepts": {
+      "title": "会计基础",
+      "description": "写给企业主：数字的含义以及复式记账的原理，配有可以动手尝试的示例。"
+    },
+    "accountants": {
+      "title": "写给会计师",
+      "description": "Manager 的总账、控制账户、期初余额和年终处理与您熟悉的系统有何不同。"
+    },
+    "banking": {
+      "title": "银行和现金",
+      "description": "银行账户、收据、付款、对账单导入、银行规则和银行对账。"
+    },
+    "sales": {
+      "title": "销售",
+      "description": "客户、报价、订单、发票、贷记单据和收取货款。"
+    },
+    "purchases": {
+      "title": "采购",
+      "description": "供应商、采购订单、购货发票、借记单据和费用报销。"
+    },
+    "inventory": {
+      "title": "库存",
+      "description": "物品、Manager 跟踪的数量、成本核算、库存地址、套件和生产。"
+    },
+    "payroll": {
+      "title": "员工和工资",
+      "description": "员工、工资单和工资条项目。"
+    },
+    "assets": {
+      "title": "资产和所有者",
+      "description": "固定资产、折旧、无形资产、投资、资本账户和特殊账目。"
+    },
+    "tax": {
+      "title": "税务",
+      "description": "税务代码、发票上的税、税务报表和预扣税。"
+    },
+    "currencies": {
+      "title": "多币种",
+      "description": "外币、汇率和汇兑损益。"
+    },
+    "reports": {
+      "title": "报表",
+      "description": "“汇总”、财务报表和每一种内置报表。"
+    },
+    "customize": {
+      "title": "自定义",
+      "description": "自定义字段、主题、页脚、电子邮件、定期交易和批量工具。"
+    },
+    "admin": {
+      "title": "数据、用户和版本",
+      "description": "备份、数据迁移、用户、权限、服务器版和 API。"
+    },
+    "reference": {
+      "title": "参考",
+      "description": "术语表、每种交易的过账内容、每个标签页和每项设置。"
+    }
+  }
+}

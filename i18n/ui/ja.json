@@ -1,0 +1,112 @@
+{
+  "skip": "本文へスキップ",
+  "search": "ガイドを検索",
+  "noResults": "「{query}」を含むガイドは見つかりませんでした。もっと短い語で試すか、フォーラムで質問してください。",
+  "forum": "フォーラム",
+  "download": "ダウンロード",
+  "language": "言語",
+  "operatedBy": "{name} は {legalName} が運営しています",
+  "forAi": "AIエージェント向け",
+  "privacy": "プライバシーポリシー",
+  "guides": "ガイド",
+  "allGuides": "すべてのガイド",
+  "previous": "前へ",
+  "next": "次へ",
+  "onThisPage": "このページの内容",
+  "feedback": "分かりにくい点や誤りがありましたか？フォーラムで質問してください。",
+  "interactive": "インタラクティブ",
+  "interactiveTitle": "操作できる例があります",
+  "translated": "このページは英語から自動翻訳されました。",
+  "suggest": "修正を提案する",
+  "labelHint": "ボタン、タブ、フィールドの名前は、この言語のManagerに表示されるとおりに示しています。カーソルを合わせると英語の名前が表示されます。",
+  "inEnglish": "英語では",
+  "home": {
+    "description": "会計ソフトManager.ioの使い方を、最初の請求書から年度末のレポートまで学べます。事業主と会計の専門家のための、操作できる例が付いた分かりやすいガイドです。",
+    "title": "Managerを、一歩ずつ確実に学ぶ",
+    "intro": "Manager.ioで帳簿をつけるために必要なことがすべて揃っています。インストールと最初の請求書の送付から、在庫、外貨、年度末の処理まで。多くのガイドには、数字を変えると勘定がどう動くかを確かめられる例があります。",
+    "card1Label": "Managerが初めての方",
+    "card1Title": "はじめに",
+    "card1Text": "インストールしてビジネスを作成し、売上と経費を1件ずつ記録するまで、およそ30分です。",
+    "card2Label": "事業を営んでいる方",
+    "card2Title": "会計の基礎",
+    "card2Text": "会計の知識は必要ありません。数字を実際に動かしながら、その意味を学べます。",
+    "card3Label": "会計の専門家の方",
+    "card3Title": "会計士のためのManager",
+    "card3Text": "借方と貸方はご存じのはずです。Managerの元帳、管理勘定、年度末の処理の仕組みをご覧ください。"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "text": "申し訳ありません。お探しのページは見つかりませんでした。"
+  },
+  "boxes": {
+    "note": "注",
+    "tip": "ヒント",
+    "warning": "注意",
+    "example": "例",
+    "accountant": "会計士向け",
+    "owner": "やさしく言うと",
+    "manager": "Managerでは"
+  },
+  "sections": {
+    "start": {
+      "title": "はじめに",
+      "description": "Managerをインストールし、ビジネスを作成して、画面の見方を覚えます。"
+    },
+    "concepts": {
+      "title": "会計の基礎",
+      "description": "事業主向け：数字の意味と複式簿記の仕組みを、操作できる例で学びます。"
+    },
+    "accountants": {
+      "title": "会計士向け",
+      "description": "Managerの元帳、管理勘定、開始残高、年度末の処理が、これまでお使いのシステムとどう違うか。"
+    },
+    "banking": {
+      "title": "銀行と現金",
+      "description": "銀行口座、入金、支払い、銀行取引明細書のインポート、銀行ルール、銀行調整。"
+    },
+    "sales": {
+      "title": "売上",
+      "description": "顧客、見積もり、注文、請求書、クレジットノート、代金の受け取り。"
+    },
+    "purchases": {
+      "title": "購入",
+      "description": "供給業者、購入注文、購入請求書、借方通知書、経費精算。"
+    },
+    "inventory": {
+      "title": "在庫",
+      "description": "品目、Managerが追跡する数量、原価計算、在庫の場所、キット、生産。"
+    },
+    "payroll": {
+      "title": "従業員と給与",
+      "description": "従業員、給与明細書、給与明細の項目。"
+    },
+    "assets": {
+      "title": "資産と所有者",
+      "description": "固定資産、減価償却、無形資産、投資、資本勘定、特別なアカウント。"
+    },
+    "tax": {
+      "title": "税金",
+      "description": "税コード、請求書の税金、税務レポート、源泉徴収税。"
+    },
+    "currencies": {
+      "title": "複数通貨",
+      "description": "外国通貨、為替レート、為替差損益。"
+    },
+    "reports": {
+      "title": "レポート",
+      "description": "要約、財務諸表、すべての組み込みレポート。"
+    },
+    "customize": {
+      "title": "カスタマイズ",
+      "description": "カスタムフィールド、テーマ、フッター、メール、定期的な取引、一括ツール。"
+    },
+    "admin": {
+      "title": "データ、ユーザー、エディション",
+      "description": "バックアップ、データの移動、ユーザー、権限、サーバー版、API。"
+    },
+    "reference": {
+      "title": "リファレンス",
+      "description": "用語集、各取引で転記される内容、すべてのタブとすべての設定。"
+    }
+  }
+}

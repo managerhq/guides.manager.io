@@ -1,6 +1,7 @@
 ---
 title: "Fazer e restaurar cópias de segurança"
 description: "Faça uma cópia de um negócio que possa restaurar depois de um erro, de uma avaria do computador ou de um roubo. Com que frequência, onde guardá-la e como recuperá-la."
+sourceHash: "2274e2bbb696"
 ---
 Uma cópia de segurança é uma cópia de um negócio num único ficheiro. Com ela, pode recuperar a sua contabilidade depois de uma falha de disco, do roubo de um computador portátil ou de um erro que não consegue desfazer. Sem ela, pode perder tudo.
 

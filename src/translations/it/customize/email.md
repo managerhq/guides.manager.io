@@ -1,6 +1,7 @@
 ---
 title: "Email"
 description: "Inviare fatture, estratti conto e buste paga direttamente da Manager. Configurazione del server di posta e scrittura dei modelli."
+sourceHash: "ade6c2793dca"
 ---
 Una volta configurata la posta elettronica, su documenti e rendiconti compare il pulsante `Email`. Facendo clic su di esso si apre un messaggio con il documento allegato in formato PDF, pronto per l'invio.
 

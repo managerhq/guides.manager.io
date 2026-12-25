@@ -1,6 +1,7 @@
 ---
 title: "Setler ve üretim siparişleri"
 description: "Birkaç ürünü tek bir paket olarak satın ve malzemeleri mamule dönüştürün."
+sourceHash: "874ed90b192b"
 ---
 Başka ürünlerden oluşan ürünler için iki özellik vardır. Aralarında tek bir fark bulunur: **set** hiçbir zaman kendi başına stokta durmaz, **üretim siparişi** ise stokta duran yeni bir ürün ortaya çıkarır.
 
@@ -99,7 +100,7 @@ Biten ürünün maliyeti malzemelerinin birim maliyetlerine bağlıdır; biten �
 Parçalar stoktan çıkar. Maliyetleri ve işçilik, biten ürünün değerine eklenir. Ürünün miktarı aynı kalır, dolayısıyla ortalama maliyeti yükselir.
 
 ::: example
-Bir otomobil satıcısı satılık her arabayı bir envanter ürünü olarak, yedek parçaları da envanter ürünü olarak tutuyor. Kullanılmış bir arabayı satmadan önce atölye stoktan iki yeni lastik takıyor ve 80 tutarında işçilik harcıyor. Üretim siparişinde araba, miktarı 0 olan biten ürün olarak yer alır; malzeme listesinde iki lastik ve 80 tutarında eklenen maliyet bulunur. Lastikler stoktan çıkar ve arabanın maliyeti, lastiklerin maliyeti artı 80 kadar yükselir. Araba satıldığında bu maliyetin tamamı satışların maliyeti olur.
+Bir otomobil satıcısı satılık her arabayı bir envanter ürünü olarak, yedek parçaları da envanter ürünü olarak tutuyor. Kullanılmış bir arabayı satmadan önce atölye stoktan iki yeni lastik takıyor ve 80 tutarında işçilik harcıyor. Üretim siparişinde araba, miktarı 0 olan biten ürün olarak yer alır; ürün reçetesinde iki lastik ve 80 tutarında eklenen maliyet bulunur. Lastikler stoktan çıkar ve arabanın maliyeti, lastiklerin maliyeti artı 80 kadar yükselir. Araba satıldığında bu maliyetin tamamı satışların maliyeti olur.
 :::
 
 ### Bilinmesi gerekenler

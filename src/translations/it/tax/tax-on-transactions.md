@@ -1,6 +1,7 @@
 ---
 title: "Imposte sulle transazioni"
 description: "Applicare un codice di tassazione a una riga, importi comprensivi e al netto dell'imposta, e dove la casella di controllo cambia da un documento all'altro."
+sourceHash: "faf4d62d41a2"
 ---
 Quando esiste almeno un [codice di tassazione](/tax/tax-codes/), sulle righe delle transazioni compare la colonna `Tax Code`. Scegliendo un codice su una riga, Manager calcola l'imposta per quella riga.
 

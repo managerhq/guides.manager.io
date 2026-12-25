@@ -1,6 +1,7 @@
 ---
 title: "Penerimaan dan pembayaran"
 description: "Catat uang yang masuk dan keluar. Setiap kolom isian pada formulir, beserta pembahasan kasus-kasus yang umum."
+sourceHash: "1afc8d0c0824"
 ---
 **Penerimaan** mencatat uang yang masuk ke akun bank atau kas. **Pembayaran** mencatat uang yang keluar dari akun tersebut. Keduanya mencakup sebagian besar hal yang dicatat oleh usaha kecil.
 
@@ -23,7 +24,7 @@ Berikutnya baris-barisnya. Setiap baris menyatakan untuk apa sebagian dari uang 
 
 | Kolom | Yang diisi |
 |---|---|
-| `Item` | Opsional. Barang persediaan atau barang nonpersediaan. Mengisi sisa baris secara otomatis |
+| `Item` | Opsional. Item persediaan atau item bukan persediaan. Mengisi sisa baris secara otomatis |
 | `Account` | Untuk apa uang itu |
 | `Description` | Rincian opsional |
 | `Qty`, `Unit price` | Muncul jika Anda mengaktifkan kolom-kolom itu. Jika tidak, hanya ada satu kolom `Amount` |
@@ -36,11 +37,11 @@ Pada **pembayaran**, `Paid by` menjadi `Payee` dan `Received in` menjadi `Paid f
 
 ## Memilih akun
 
-Akun menjawab pertanyaan "untuk apa uang ini?".
+Akun menjawab pertanyaan “untuk apa uang ini?”.
 
 | Situasi | Akun yang dipilih |
 |---|---|
-| Penjualan tunai | Akun pendapatan penjualan Anda, atau pilih barang persediaannya |
+| Penjualan tunai | Akun pendapatan penjualan Anda, atau pilih item persediaannya |
 | Pelanggan membayar faktur | `Accounts receivable`, lalu pelanggannya, lalu fakturnya |
 | Membayar faktur pemasok | `Accounts payable`, lalu pemasoknya, lalu fakturnya |
 | Membayar tagihan yang tidak pernah Anda masukkan sebagai faktur | Akun bebannya: sewa, listrik, bahan bakar |
@@ -117,11 +118,11 @@ Cek pelanggan dikembalikan tanpa dibayar, atau bank menarik kembali suatu setora
 
 Daftar `Receipts` dan `Payments` menampilkan tanggal, kapan transaksi kliring, referensi, siapa yang membayar atau dibayar, rekening bank, keterangan, akun yang dipakai, dan jumlahnya. Gunakan `Search` untuk mencari transaksi berdasarkan jumlah, nama, atau referensi.
 
-Transfer antar akun tidak ada di daftar ini. Transfer memiliki tabulasinya sendiri. Ketiga jenis transaksi itu muncul bersama saat Anda mengeklik saldo suatu akun di tabulasi `Bank and Cash Accounts`.
+Transfer antar akun tidak ada di daftar ini. Transfer memiliki tabnya sendiri. Ketiga jenis transaksi itu muncul bersama saat Anda mengeklik saldo suatu akun di tab `Bank and Cash Accounts`.
 
 ## Memindahkan banyak baris ke akun lain
 
-`Find & recode`, di bagian bawah tabulasi `Receipts` dan `Payments`, mengubah akun atau kode pajak pada banyak baris sekaligus.
+`Find & recode`, di bagian bawah tab `Receipts` dan `Payments`, mengubah akun atau kode pajak pada banyak baris sekaligus.
 
 1. Klik `Find & recode`. Manager menampilkan daftar baris penerimaan (atau baris pembayaran), satu baris daftar untuk setiap baris transaksi, sehingga satu baris dari transaksi yang dipecah dapat diubah tanpa mengubah baris lainnya.
 2. Ketik di kotak pencarian untuk mempersempit daftar. Pencarian mencakup tanggal, rekening bank, keterangan, akun, dan kode pajak.
@@ -132,7 +133,7 @@ Transfer antar akun tidak ada di daftar ini. Transfer memiliki tabulasinya sendi
 Baris yang memiliki barang tidak ditampilkan, karena barang itulah yang menentukan akunnya.
 
 ::: example Memecah satu akun pendapatan menjadi tiga
-Seorang pengusaha katering mencatat setiap penjualan ke satu akun "Penjualan". Kini ia ingin melihat pernikahan dan acara pribadi secara terpisah. Ia mengganti nama "Penjualan" menjadi "Katering perusahaan", menambahkan dua akun pendapatan, mencari penerimaan pernikahan di `Find & recode`, mencentangnya, lalu memindahkannya ke "Pernikahan". Kemudian ia melakukan hal yang sama untuk acara pribadi.
+Seorang pengusaha katering mencatat setiap penjualan ke satu akun “Penjualan”. Kini ia ingin melihat pernikahan dan acara pribadi secara terpisah. Ia mengganti nama “Penjualan” menjadi “Katering perusahaan”, menambahkan dua akun pendapatan, mencari penerimaan pernikahan di `Find & recode`, mencentangnya, lalu memindahkannya ke “Pernikahan”. Kemudian ia melakukan hal yang sama untuk acara pribadi.
 :::
 
 Ini juga cara perbaikan yang cepat ketika sebuah [aturan bank](/banking/bank-rules/) mengirim baris hasil impor ke akun yang salah, atau ketika akuntan Anda memutuskan pada akhir tahun bahwa sekelompok pembayaran seharusnya masuk ke akun beban yang lain.

@@ -2,6 +2,7 @@
 title: "Configurar um negócio de serviços de uma só pessoa"
 navTitle: "Um negócio de serviços de uma só pessoa"
 description: "Uma configuração para freelancers, consultores, profissionais de ofícios e outros trabalhadores independentes que vendem o seu tempo. Que separadores ativar, que contas criar e o que deixar de fora."
+sourceHash: "dbb04d141310"
 ---
 Esta configuração é adequada para quem trabalha por conta própria e vende serviços: um contabilista, um advogado, um consultor, um canalizador, um carpinteiro, um técnico de reparações, um designer, um programador. Não tem mercadorias em inventário, não tem trabalhadores, normalmente paga as coisas no momento em que as compra e não tem sócios.
 
@@ -47,7 +48,7 @@ Vá a `Settings` → `Chart of Accounts` e crie as contas de receita e de despes
 | Tipo | Exemplos |
 |---|---|
 | Receita | “Honorários”, ou “Trabalho à hora” e “Trabalho a preço fixo” se quiser vê-los em separado. “Outras receitas” para algum caso pontual |
-| Despesas | “Aluguer”, “Telefone e Internet”, “Deslocações”, “Ferramentas e equipamento”, “Seguros”, “Honorários profissionais”, “Despesas bancárias” |
+| Despesas | “Aluguer”, “Telefone e Internet”, “Deslocações”, “Ferramentas e equipamento”, “Seguros”, “Honorários profissionais”, “Despesas Bancárias” |
 
 ::: tip Faça corresponder à sua declaração de impostos
 Veja as categorias de despesas da declaração de impostos que entrega como trabalhador independente e dê às suas contas de despesa os mesmos nomes. No fim do ano, os valores encaixam diretamente.

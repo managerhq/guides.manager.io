@@ -2,12 +2,13 @@
 title: "Akhir tahun dan laba ditahan"
 description: "Manager tidak memiliki jurnal penutup. Cara kerja laba ditahan, apa yang perlu dilakukan pada akhir tahun buku, dan sebuah daftar periksa."
 navTitle: "Akhir tahun"
+sourceHash: "44fa56712d7b"
 ---
-Di banyak sistem akuntansi, Anda “menutup tahun”: sebuah proses memindahkan laba tahun itu ke laba ditahan dan mengembalikan akun pemasukan dan beban ke nol. Manager tidak memiliki proses seperti itu, karena tidak memerlukannya.
+Di banyak sistem akuntansi, Anda “menutup tahun”: sebuah proses memindahkan laba tahun itu ke laba ditahan dan mengembalikan akun pendapatan dan beban ke nol. Manager tidak memiliki proses seperti itu, karena tidak memerlukannya.
 
 ## Cara kerjanya
 
-Setiap jumlah yang diposting ke akun pemasukan atau beban, pada saat yang sama, juga terhitung dalam `Retained earnings` di neraca.
+Setiap jumlah yang diposting ke akun pendapatan atau beban, pada saat yang sama, juga terhitung dalam `Retained earnings` di neraca.
 
 Jadi:
 
@@ -18,13 +19,13 @@ Jadi:
 Bayangkan sebuah mobil. Odometer menunjukkan setiap kilometer yang pernah ditempuh: itulah laba ditahan. Trip meter menunjukkan kilometer sejak terakhir kali Anda memilih untuk mulai menghitung: itulah laporan laba rugi. Memulai tahun baru sama dengan menekan tombol trip meter. Odometernya tidak berubah sama sekali.
 :::
 
-Di tabulasi `Summary`, `Net profit (loss)` di sebelah kanan sudah termasuk di dalam `Retained earnings` di sebelah kiri.
+Di tab `Summary`, `Net profit (loss)` di sebelah kanan sudah termasuk di dalam `Retained earnings` di sebelah kiri.
 
 ## Arti “berganti tahun” di Manager
 
 Hanya satu hal: ubah tanggal yang Anda lihat.
 
-1. Di tabulasi `Summary`, klik `Edit`.
+1. Di tab `Summary`, klik `Edit`.
 2. Centang `Show balances for specified period`.
 3. Atur `From` ke hari pertama tahun buku yang baru.
 4. Klik `Update`.
@@ -41,11 +42,11 @@ Apa yang terjadi dengan laba bergantung pada bentuk usahanya. Tidak ada satu pun
 
 | Bentuk usaha | Yang biasanya terjadi | Caranya |
 |---|---|---|
-| Usaha perseorangan | Laba menjadi milik pemilik. Banyak yang membiarkannya di `Retained earnings`; sebagian memindahkannya ke akun modal pemilik | Penjurnalan: debit `Retained earnings`, kredit `Capital Accounts` → pemilik |
-| Persekutuan | Laba dibagi di antara para sekutu sesuai perjanjian | Penjurnalan: debit `Retained earnings`, kredit akun modal setiap sekutu |
-| Perseroan | Laba tetap berada di `Retained earnings` sampai dividen diumumkan | Penjurnalan: debit `Retained earnings`, kredit akun “Utang dividen” |
+| Usaha perseorangan | Laba menjadi milik pemilik. Banyak yang membiarkannya di `Retained earnings`; sebagian memindahkannya ke akun modal pemilik | Entri jurnal: debit `Retained earnings`, kredit `Capital Accounts` → pemilik |
+| Persekutuan | Laba dibagi di antara para sekutu sesuai perjanjian | Entri jurnal: debit `Retained earnings`, kredit akun modal setiap sekutu |
+| Perseroan | Laba tetap berada di `Retained earnings` sampai dividen diumumkan | Entri jurnal: debit `Retained earnings`, kredit akun “Utang dividen” |
 
-Contoh penerapannya ada di [Penjurnalan](/accountants/journal-entries/).
+Contoh penerapannya ada di [Entri jurnal](/accountants/journal-entries/).
 
 ## Pengaturan yang lebih sederhana untuk usaha perseorangan
 
@@ -53,9 +54,9 @@ Jika Anda satu-satunya pemilik, seluruh laba adalah milik Anda, begitu pula semu
 
 1. Buka `Settings` → `Chart of Accounts`, klik `Edit` di samping `Retained earnings`, dan ganti namanya, misalnya menjadi “Ekuitas pemilik”.
 2. Ketika Anda memasukkan uang ke dalam bisnis, catat penerimaannya ke akun itu. Ketika Anda mengambil uang, catat pembayarannya ke akun itu.
-3. Beri baris-baris itu deskripsi yang konsisten, seperti “Prive” dan “Setoran modal”.
+3. Beri baris-baris itu deskripsi yang konsisten, seperti “Pengambilan dana” dan “Setoran modal”.
 
-Neraca kemudian hanya memiliki satu baris ekuitas. Untuk melihat berapa banyak yang sudah Anda ambil tahun ini, buat `Statement of Changes in Equity` untuk tahun itu: mutasi pada akun itu dijumlahkan menurut deskripsi, sehingga semua baris yang berdeskripsi “Prive” tampil sebagai satu angka di samping laba tahun itu.
+Neraca kemudian hanya memiliki satu baris ekuitas. Untuk melihat berapa banyak yang sudah Anda ambil tahun ini, buat `Statement of Changes in Equity` untuk tahun itu: mutasi pada akun itu dijumlahkan menurut deskripsi, sehingga semua baris yang berdeskripsi “Pengambilan dana” tampil sebagai satu angka di samping laba tahun itu.
 
 Cara ini hanya cocok untuk bisnis dengan satu pemilik. Jika ada sekutu atau pemegang saham, Anda perlu mengetahui bagian setiap orang, dan untuk itulah [akun modal](/assets/capital-accounts/) disediakan.
 
@@ -67,12 +68,12 @@ Cara ini hanya cocok untuk bisnis dengan satu pemilik. Jika ada sekutu atau peme
 | Kosongkan `Suspense` dan transaksi bank yang belum dikategorikan | [Akun Sementara](/accountants/suspense/) |
 | Tinjau `Aged Receivables`. Hapus piutang yang tidak akan dibayar | [Pelanggan](/sales/customers/) |
 | Tinjau `Aged Payables`. Periksa apakah ada faktur pemasok yang belum dimasukkan | [Pemasok](/purchases/suppliers/) |
-| Hitung stok. Hapus kekurangannya. Jalankan `Inventory Cost Correction` | [Penghitungan biaya persediaan](/inventory/costing/) |
+| Hitung stok. Hapus kekurangannya. Jalankan `Inventory Cost Correction` | [Penetapan biaya persediaan](/inventory/costing/) |
 | Masukkan penyusutan tahun itu | [Aset tetap dan penyusutan](/assets/fixed-assets/) |
-| Masukkan akrual dan pembayaran di muka | [Penjurnalan](/accountants/journal-entries/) |
-| Masukkan kurs untuk tanggal akhir tahun, jika Anda memiliki mata uang asing | [Menyiapkan mata uang](/currencies/setup/) |
+| Masukkan akrual dan pembayaran di muka | [Entri jurnal](/accountants/journal-entries/) |
+| Masukkan kurs untuk tanggal akhir tahun, jika Anda memiliki mata uang asing | [Mengatur mata uang](/currencies/setup/) |
 | Cocokkan `Tax payable` dengan SPT Anda | [Laporan pajak](/tax/tax-reports/) |
 | Buat laporan laba rugi, neraca, dan neraca saldo | [Laporan keuangan](/reports/financial-statements/) |
-| Buat cadangan dan simpan | [Pencadangan dan pemulihan](/admin/backup/) |
+| Buat cadangan dan simpan | [Mencadangkan dan memulihkan](/admin/backup/) |
 | Atur tanggal penguncian ke tanggal akhir tahun | [Tanggal penguncian](/accountants/lock-date/) |
 | Pindahkan periode `Summary` ke tahun yang baru | Di atas |

@@ -2,6 +2,7 @@
 title: "Contabilidade em dez minutos"
 navTitle: "Contabilidade em dez minutos"
 description: "Toda a ideia da contabilidade numa só página, para quem nunca a estudou. Com uma pequena padaria que pode gerir por si."
+sourceHash: "d15c51860822"
 ---
 Não precisa de ser contabilista para usar o Manager. Precisa, sim, de uma noção geral do que significam os números no ecrã, porque o Manager os mostra desde o primeiro dia. Esta página dá-lhe essa noção.
 

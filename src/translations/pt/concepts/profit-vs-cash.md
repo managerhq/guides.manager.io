@@ -1,6 +1,7 @@
 ---
 title: "Lucro não é dinheiro em caixa"
 description: "Porque é que um negócio lucrativo pode ficar sem dinheiro, o que significam o regime de competência e o regime de caixa, e como o Manager lhe permite ver ambos."
+sourceHash: "eaab2c916b02"
 ---
 Quem começa um negócio olha muitas vezes para o saldo bancário para avaliar como o negócio está a correr. É o número errado para isso. Um negócio pode ser lucrativo e ter falta de dinheiro, ou estar a perder dinheiro com um saldo bancário saudável.
 

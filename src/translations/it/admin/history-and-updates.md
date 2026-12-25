@@ -2,6 +2,7 @@
 title: "Cronologia, aggiornamenti e manutenzione"
 navTitle: "Cronologia e aggiornamenti"
 description: "Vedere chi ha modificato che cosa e quando, tenere Manager aggiornato e capire i numeri di versione."
+sourceHash: "0a3f02673854"
 ---
 ## Cronologia
 

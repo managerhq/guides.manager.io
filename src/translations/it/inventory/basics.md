@@ -1,6 +1,7 @@
 ---
 title: "Nozioni di base sull'inventario"
 description: "Che cos'è un articolo di inventario, come si crea e che cosa succede quando lo si acquista e lo si vende."
+sourceHash: "8b1343ea0c40"
 ---
 Un articolo di inventario è un bene fisico che si acquista o si produce, si tiene in magazzino e si vende. Manager ne registra due aspetti: **quante unità** si possiedono e **quanto sono costate**.
 

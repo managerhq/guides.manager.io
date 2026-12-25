@@ -1,6 +1,7 @@
 ---
 title: "Borç ve alacak"
 description: "Bu iki sözcüğün anlamı, her durumu kapsayan tek bir kural ve konuyu pekiştirecek bir test."
+sourceHash: "a68ec4320b0d"
 ---
 Borç ve alacak, her kaydın iki tarafıdır. İnsanlar bunları kafa karıştırıcı bulur, çünkü gündelik dil bu sözcükleri farklı kullanır (“hesabınıza alacak kaydettik” kulağa iyi haber gibi gelir). Defter tutmada iyi ya da kötü bir anlam taşımazlar. Yalnızca **sol** ve **sağ** demektirler.
 
@@ -76,7 +77,7 @@ Gündelik işler için hayır. Kira için bir ödeme kaydettiğinizde Manager ba
 
 - **Yevmiye kayıtları**; burada borçları ve alacakları kendiniz yazarsınız. Bkz. [Yevmiye kayıtları](/accountants/journal-entries/).
 - Bazı hesapların **başlangıç bakiyeleri**; burada Manager bakiyenin borç mu alacak mı olduğunu sorar. Varlıklar borç bakiyesi verir. Yükümlülükler ve öz kaynak alacak bakiyesi verir.
-- **Defteri kebiri okumak.** `Summary` sekmesinde herhangi bir rakama tıkladığınızda Manager, arkasındaki işlemleri `Debit` ve `Credit` sütunlarıyla listeler.
+- **Büyük defteri okumak.** `Summary` sekmesinde herhangi bir rakama tıkladığınızda Manager, arkasındaki işlemleri `Debit` ve `Credit` sütunlarıyla listeler.
 
 ::: tip Hızlı bir kontrol
 Bir tutarın hangi tarafa ait olduğundan emin değilseniz banka hesabına ne olduğunu sorun, çünkü o kolaydır: giren para borç, çıkan para alacaktır. Diğer hesap karşı tarafı alır.

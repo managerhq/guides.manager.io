@@ -1,6 +1,7 @@
 ---
 title: "Importare gli estratti conto"
 description: "Come scaricare dalla banca il file dell'estratto conto, importarlo e trasformarne le righe in incassi e pagamenti categorizzati."
+sourceHash: "620e975c6a2b"
 ---
 Invece di digitare ogni incasso e ogni pagamento, è possibile scaricare un file dalla banca e lasciare che sia Manager a crearli. Resta poi da indicare a Manager a che cosa si riferiva ciascuno.
 

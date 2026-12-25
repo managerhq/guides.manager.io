@@ -2,6 +2,7 @@
 title: "Ciò che non è né un ricavo né un costo"
 navTitle: "Né ricavo né costo"
 description: "Prestiti, denaro del titolare, attrezzature, merci, imposte riscosse e trasferimenti tra conti. Dove va collocata ogni voce e come registrarla in Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 La maggior parte degli errori nella contabilità di una piccola azienda nasce dal mettere nel conto economico qualcosa che appartiene allo stato patrimoniale. Il denaro che entra sembra un ricavo. Il denaro che esce sembra un costo. Spesso non è né l'uno né l'altro.
 

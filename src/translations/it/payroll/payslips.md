@@ -1,6 +1,7 @@
 ---
 title: "Buste paga"
 description: "Configurare gli elementi della busta paga, creare una busta paga, pagare il dipendente e versare quanto è stato trattenuto. Con un esempio pratico."
+sourceHash: "594e5123bd7a"
 ---
 Una busta paga indica quanto un dipendente ha guadagnato in un periodo di paga, quanto è stato trattenuto e quanto riceve. Nella contabilità registra il costo del lavoro e quanto si deve al dipendente, all'autorità fiscale e ad altri soggetti.
 

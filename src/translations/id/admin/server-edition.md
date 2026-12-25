@@ -1,6 +1,7 @@
 ---
 title: "Edisi server"
 description: "Jalankan Manager di komputer Anda sendiri agar seluruh tim dapat memakainya dari peramban masing-masing. Pemasangan, opsi, dan perawatan."
+sourceHash: "6dc7d03bb100"
 ---
 Edisi server adalah Manager dalam bentuk situs web pribadi di komputer yang Anda kendalikan. Setiap anggota tim membukanya di peramban web dan bekerja di bisnis yang sama pada waktu yang sama.
 
@@ -73,7 +74,7 @@ Cadangkan **seluruh folder data** secara teratur: bisnis, lampiran, dan pengguna
 
 1. Cadangkan folder data.
 2. Hentikan server.
-3. Ganti berkas program dengan versi baru. Dengan Docker, tarik image baru dan buat ulang kontainernya.
+3. Ganti file program dengan versi baru. Dengan Docker, tarik image baru dan buat ulang kontainernya.
 4. Jalankan server.
 
 Folder data Anda terpisah dari program dan tidak tersentuh. Bisnis dimutakhirkan saat pertama kali dibuka. Setelah itu Anda tidak dapat kembali ke versi yang lebih lama, dan itulah sebabnya Anda mencadangkan terlebih dahulu.
@@ -81,7 +82,7 @@ Folder data Anda terpisah dari program dan tidak tersentuh. Bisnis dimutakhirkan
 ## Lupa kata sandi administrator
 
 1. Hentikan server.
-2. Di folder data, buka folder ``Users`` dan hapus berkas bernama `administrator`.
+2. Di folder data, buka folder ``Users`` dan hapus file bernama `administrator`.
 3. Jalankan server. Anda diminta membuat kata sandi administrator yang baru.
 
 Server menampilkan prosedur ini setiap kali mulai berjalan.

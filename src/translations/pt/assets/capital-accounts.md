@@ -1,6 +1,7 @@
 ---
 title: "Contas de capital"
 description: "Acompanhe o que cada proprietário colocou na empresa, o que retirou e o que ganhou."
+sourceHash: "7187821dab87"
 ---
 Uma conta de capital regista a participação de um proprietário na empresa. Use-a para empresários individuais, sócios e membros de empresas semelhantes geridas pelos próprios donos.
 

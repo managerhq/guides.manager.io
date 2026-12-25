@@ -1,8 +1,9 @@
 ---
 title: "Sözlük"
 description: "Muhasebe sözcükleri ve Manager'a özgü terimler, her biri bir iki cümleyle açıklanmış olarak."
+sourceHash: "d3977723109e"
 ---
-`Bu biçimde` yazılan terimler, Manager'da ekranda gördüğünüz adlardır.
+`this style` örneğindeki gibi bu yazı biçimiyle gösterilen terimler, Manager'da ekranda gördüğünüz adlardır.
 
 ## A
 
@@ -76,7 +77,7 @@ description: "Muhasebe sözcükleri ve Manager'a özgü terimler, her biri bir i
 
 **Çift taraflı kayıt.** Her olayı, borçlar alacaklara eşit olacak şekilde en az iki hesaba kaydetmek.
 
-**Sahibin çektikleri.** Bir sahibin işletmeden kendisi için aldığı para veya mallar.
+**Çekişler.** Bir sahibin işletmeden kendisi için aldığı para veya mallar.
 
 **Ayrıntıya inme.** Bir toplamın nelerden oluştuğunu görmek için ona tıklamak.
 
@@ -186,7 +187,7 @@ Hepsi [Manager'ın izlediği miktarlar](/inventory/quantities/) kılavuzunda aç
 
 **`Retained earnings`.** İşletmenin elde ettiği ve bünyesinde tuttuğu tüm kâr. Manager'da her zaman cari dönemin kârını da içerir. Bkz. [Yıl sonu](/accountants/year-end/).
 
-**Ters ücretlendirme.** Bir satın almadaki verginin alıcı tarafından, aynı anda hem borçlanılan hem de indirilebilen vergi olarak beyan edildiği kural. Bkz. [Vergi kodları](/tax/tax-codes/).
+**Ters yükümlülük.** Bir satın almadaki verginin alıcı tarafından, aynı anda hem borçlanılan hem de indirilebilen vergi olarak beyan edildiği kural. Bkz. [Vergi kodları](/tax/tax-codes/).
 
 ## S
 
@@ -208,7 +209,7 @@ Hepsi [Manager'ın izlediği miktarlar](/inventory/quantities/) kılavuzunda aç
 
 **Tema.** Yazdırılan belgeler için bir sayfa düzeni.
 
-**Geçici bilanço (mizan).** Her hesabın borç veya alacak bakiyesiyle birlikte listesi.
+**Mizan.** Manager'da adı “Geçici Bilanço”dur. Her hesabın borç veya alacak bakiyesiyle birlikte listesi.
 
 ## U
 

@@ -1,6 +1,7 @@
 ---
 title: "Tutte le schede"
 description: "Riferimento: tutte le schede nell'ordine in cui compaiono, a che cosa serve ciascuna, che cosa richiede e la guida che la spiega."
+sourceHash: "befda6fa3c38"
 ---
 Le schede si attivano e si disattivano con `Customize`, sotto l'elenco delle schede. Quattro sono sempre attive. Una scheda che contiene registrazioni resta visibile anche se la spunta viene tolta. Vedere [Scegliere le schede](/start/tabs/).
 

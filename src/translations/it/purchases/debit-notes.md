@@ -1,6 +1,7 @@
 ---
 title: "Note di addebito"
 description: "Registrare una riduzione di quanto si deve a un fornitore per resi, importi addebitati in eccesso e abbuoni."
+sourceHash: "c7f8e7cf32bd"
 ---
 Una nota di addebito è, dal lato degli acquisti, il corrispettivo di una nota di credito. Riduce quanto si deve a un fornitore e riduce il costo o le scorte che erano stati registrati.
 

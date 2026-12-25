@@ -1,6 +1,7 @@
 ---
 title: "Apa yang diposting setiap transaksi"
 description: "Referensi: debit dan kredit yang diturunkan Manager dari setiap jenis dokumen, termasuk pengaruh pajak, persediaan, dan valuta asing."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager menyimpan dokumen dan menurunkan buku besar dari dokumen itu. Halaman ini memuat apa yang diposting oleh setiap dokumen. Gunakan untuk memperkirakan pengaruh sebuah dokumen, untuk menjelaskan suatu angka, atau ketika menulis perangkat lunak yang membuat dokumen melalui [API](/admin/api/).
 
@@ -8,7 +9,7 @@ Ketentuan:
 
 - **Dr** adalah debit, **Cr** adalah kredit.
 - Posting bertanggal sama dengan tanggal dokumen, kecuali dinyatakan lain.
-- "Akun baris" berarti akun yang dipilih pada baris tersebut, atau akun yang ditentukan oleh item pada baris itu.
+- “Akun baris” berarti akun yang dipilih pada baris tersebut, atau akun yang ditentukan oleh item pada baris itu.
 - Akun pengontrol selalu diposting bersama subakunnya: pelanggan, pemasok, pegawai, aset, dan seterusnya.
 - Jumlah dikonversi ke mata uang dasar dengan kurs dokumen.
 
@@ -16,7 +17,7 @@ Ketentuan:
 
 Dokumen berikut mencatat niat atau perpindahan fisik. Dokumen ini tidak pernah memengaruhi saldo akun.
 
-| Dokumen | Pengaruh |
+| Dokumen | Efek |
 |---|---|
 | Penawaran penjualan, penawaran pembelian | Tidak ada |
 | Pesanan penjualan | `Qty reserved` |
@@ -39,7 +40,7 @@ Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
 
 Pengaruh tambahan:
 
-- Baris yang memuat persediaan barang adalah penjualan tunai: baris itu juga memposting pasangan biaya pokok penjualan yang ditunjukkan pada bagian Faktur penjualan, serta mengurangi `Qty on hand` dan `Qty owned`.
+- Baris yang memuat item persediaan adalah penjualan tunai: baris itu juga memposting pasangan biaya pokok penjualan yang ditunjukkan pada bagian Faktur penjualan, serta mengurangi `Qty on hand` dan `Qty owned`.
 - Baris tanpa akun diposting ke `Suspense`.
 - Dengan `Fixed total`, selisih antara total dan baris-barisnya diposting ke `Suspense`.
 
@@ -51,7 +52,7 @@ Pengaruh tambahan:
 | Dr | Akun kode pajak, sebesar pajak setiap baris |
 | Cr | Akun bank atau kas, sebesar total |
 
-Baris yang memuat persediaan barang mendebit `Inventory on hand` serta menambah `Qty on hand` dan `Qty owned`.
+Baris yang memuat item persediaan mendebit `Inventory on hand` serta menambah `Qty on hand` dan `Qty owned`.
 
 ### Transfer antar akun
 
@@ -73,10 +74,10 @@ Tidak memposting apa pun. Rekonsiliasi membandingkan saldo rekening koran dengan
 | | Akun |
 |---|---|
 | Dr | `Accounts receivable` (pelanggan, faktur ini), sebesar total |
-| Cr | Akun baris, sebesar jumlah neto setiap baris. Untuk persediaan barang: `Inventory - sales`, atau akun pemasukan kustom barang itu |
+| Cr | Akun baris, sebesar jumlah neto setiap baris. Untuk item persediaan: `Inventory - sales`, atau akun pendapatan kustom barang itu |
 | Cr | Akun kode pajak, sebesar pajak |
 
-Untuk setiap baris yang memuat persediaan barang, sebagai tambahan:
+Untuk setiap baris yang memuat item persediaan, sebagai tambahan:
 
 | | Akun | Jumlah |
 |---|---|---|
@@ -102,7 +103,7 @@ Kebalikan dari faktur penjualan.
 | Dr | Akun kode pajak, pajak |
 | Cr | `Accounts receivable` (pelanggan; faktur yang dipilih, atau dicocokkan otomatis) |
 
-Untuk persediaan barang: Dr `Inventory on hand`, Cr `Inventory - cost`, dengan biaya satuan pada tanggal nota kredit.
+Untuk item persediaan: Dr `Inventory on hand`, Cr `Inventory - cost`, dengan biaya satuan pada tanggal nota kredit.
 
 ### Denda keterlambatan pembayaran
 
@@ -133,7 +134,7 @@ Untuk persediaan barang: Dr `Inventory on hand`, Cr `Inventory - cost`, dengan b
 
 | | Akun |
 |---|---|
-| Dr | Akun baris, jumlah neto. Untuk persediaan barang: `Inventory on hand` |
+| Dr | Akun baris, jumlah neto. Untuk item persediaan: `Inventory on hand` |
 | Dr | Akun kode pajak, pajak |
 | Cr | `Accounts payable` (pemasok, faktur ini), sebesar total |
 
@@ -165,8 +166,8 @@ Kebalikan dari faktur pembelian: Dr `Accounts payable`; Cr akun baris atau `Inve
 | | Akun | Jumlah |
 |---|---|---|
 | Dr | Akun beban setiap komponen pendapatan | Pendapatan |
-| Cr | Akun setiap komponen pengurangan | Pengurangan |
-| Cr | `Employee clearing account` (pegawai) | Penghasilan neto = pendapatan − pengurangan |
+| Cr | Akun setiap komponen potongan | Potongan |
+| Cr | `Employee clearing account` (pegawai) | Penghasilan neto = pendapatan − potongan |
 | Dr | Akun beban setiap komponen kontribusi | Kontribusi |
 | Cr | Akun kewajiban setiap komponen kontribusi | Kontribusi |
 
@@ -186,17 +187,17 @@ Kebalikan dari faktur pembelian: Dr `Accounts payable`; Cr akun baris atau `Inve
 | Dr | `Intangible assets - amortization` |
 | Cr | `Intangible assets, accumulated amortization` (aset) |
 
-### Penghapusan aset tetap atau aset tak berwujud
+### Pelepasan aset tetap atau aset tak berwujud
 
-Bukan dokumen: penghapusan terjadi karena kotak centang penghapusan pada aset dicentang. Pada tanggal penghapusan:
+Bukan dokumen: pelepasan terjadi karena kotak centang pelepasan pada aset dicentang. Pada tanggal pelepasan:
 
 | | Akun | Jumlah |
 |---|---|---|
 | Dr | Akumulasi penyusutan (aset) | Akumulasi penyusutan |
 | Dr | `Fixed assets - loss on disposal`, atau akun yang dipilih | Nilai buku |
-| Cr | `Fixed assets, at cost` (aset) | Biaya perolehan |
+| Cr | `Fixed assets, at cost` (aset) | Harga perolehan |
 
-Hasil penjualan yang dicatat terhadap biaya perolehan aset itu, dengan tanggal pada atau sebelum tanggal penghapusan, mengurangi jumlah yang masuk ke kerugian penghapusan. Lihat [Aset tetap](/assets/fixed-assets/).
+Hasil penjualan yang dicatat terhadap harga perolehan aset itu, dengan tanggal pada atau sebelum tanggal pelepasan, mengurangi jumlah yang masuk ke kerugian pelepasan. Lihat [Aset tetap](/assets/fixed-assets/).
 
 ## Persediaan
 
@@ -217,9 +218,9 @@ Hasil penjualan yang dicatat terhadap biaya perolehan aset itu, dengan tanggal p
 
 ### Biaya satuan
 
-Setiap "biaya satuan" di atas adalah entri barang itu di `Settings` → `Inventory Unit Costs` dengan tanggal paling akhir yang jatuh pada atau sebelum tanggal transaksi. Jika tidak ada entri, biayanya nol. Lihat [Penetapan biaya persediaan](/inventory/costing/).
+Setiap “biaya satuan” di atas adalah entri barang itu di `Settings` → `Inventory Unit Costs` dengan tanggal paling akhir yang jatuh pada atau sebelum tanggal transaksi. Jika tidak ada entri, biayanya nol. Lihat [Penetapan biaya persediaan](/inventory/costing/).
 
-## Penjurnalan
+## Entri jurnal
 
 Persis debit dan kredit yang dimasukkan, ditambah baris pajak jika kode pajak dipakai. Selisih yang membuat jurnal tidak seimbang diposting ke `Suspense`.
 
@@ -241,12 +242,12 @@ Setiap saldo awal diposting ke akunnya sendiri dan sisi lawannya diambil dari `R
 
 Ayat-ayat ini tidak disimpan dan tidak terikat pada dokumen. Semuanya dihitung setiap kali sebuah laporan dijalankan.
 
-| Ayat | Apa yang dilakukannya | Lihat |
+| Ayat | Fungsinya | Lihat |
 |---|---|---|
-| Laba ke ekuitas | Setiap posting ke akun pemasukan atau beban juga diperhitungkan dalam `Retained earnings` di neraca | [Akhir tahun](/accountants/year-end/) |
-| Revaluasi valuta asing | Menyajikan kembali setiap saldo valuta asing dengan kurs terakhir pada atau sebelum tanggal laporan; selisihnya ke `Foreign exchange gains (losses)` | [Laba dan rugi selisih kurs](/currencies/gains-and-losses/) |
+| Laba ke ekuitas | Setiap posting ke akun pendapatan atau beban juga diperhitungkan dalam `Retained earnings` di neraca | [Akhir tahun](/accountants/year-end/) |
+| Revaluasi valuta asing | Menyajikan kembali setiap saldo valuta asing dengan kurs terakhir pada atau sebelum tanggal laporan; selisihnya ke `Foreign exchange gains (losses)` | [Keuntungan dan kerugian selisih kurs](/currencies/gains-and-losses/) |
 | Revaluasi investasi | Menyajikan kembali setiap investasi sebesar kuantitas × harga pasar terakhir; selisihnya ke `Investment gains (losses)` | [Investasi](/assets/investments/) |
 | Persediaan negatif | Memindahkan nilai barang yang kuantitas dimilikinya nol atau negatif dari `Inventory on hand` ke `Negative inventory clearing` | [Masalah persediaan](/inventory/troubleshooting/) |
 | Pencocokan faktur otomatis | Memperhitungkan penerimaan, pembayaran, dan kredit yang tidak menyebut faktur dengan faktur-faktur menurut urutan tanggal jatuh tempo | [Menerima pembayaran](/sales/getting-paid/) |
-| Basis kas | Ketika laporan memakai `Cash basis`: mengeluarkan bagian yang belum dibayar dari pemasukan, beban, dan pajak setiap faktur | [Laba bukan kas](/concepts/profit-vs-cash/) |
+| Basis kas | Ketika laporan memakai `Cash basis`: mengeluarkan bagian yang belum dibayar dari pendapatan, beban, dan pajak setiap faktur | [Laba bukan kas](/concepts/profit-vs-cash/) |
 | Pinjaman antardivisi | Menyeimbangkan setiap divisi ketika sebuah transaksi melibatkan lebih dari satu divisi | [Divisi dan proyek](/accountants/divisions-and-projects/) |

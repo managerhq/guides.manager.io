@@ -2,6 +2,7 @@
 title: "Riwayat, pembaruan, dan pemeliharaan"
 navTitle: "Riwayat dan pembaruan"
 description: "Lihat siapa mengubah apa dan kapan, jaga agar Manager tetap mutakhir, dan pahami nomor versi."
+sourceHash: "0a3f02673854"
 ---
 ## Riwayat
 
@@ -9,7 +10,7 @@ Manager mencatat setiap perubahan yang dibuat dalam sebuah bisnis: setiap catata
 
 Buka bisnis dan klik `History` di kanan atas. Anda memerlukan akses penuh ke bisnis tersebut.
 
-| Kolom | Menunjukkan |
+| Kolom | Menampilkan |
 |---|---|
 | `Timestamp` | Kapan |
 | `User` | Siapa. Pada edisi desktop hanya ada satu pengguna |
@@ -36,14 +37,14 @@ Kegunaannya:
 - Catatan saling merujuk. Membatalkan pembuatan aset tetap, misalnya, memengaruhi faktur pembelian yang membelinya. Jika ada catatan lain yang bergantung pada catatan yang Anda kembalikan, buat [cadangan](/admin/backup/) terlebih dahulu.
 :::
 
-Riwayat adalah bagian dari berkas bisnis, sehingga ikut terbawa dalam cadangan.
+Riwayat adalah bagian dari file bisnis, sehingga ikut terbawa dalam cadangan.
 
 ## Email dan lampiran
 
 Di samping `History`:
 
 - `Emails` mencantumkan setiap email yang dikirim dari bisnis, beserta statusnya.
-- `Attachments` mencantumkan setiap berkas yang dilampirkan pada catatan mana pun, begitu ada setidaknya satu lampiran.
+- `Attachments` mencantumkan setiap file yang dilampirkan pada catatan mana pun, begitu ada setidaknya satu lampiran.
 
 ## Memperbarui Manager
 
@@ -84,7 +85,7 @@ Jika suatu saat Anda harus kembali ke versi yang lebih lama, satu-satunya cara a
 
 ### Apa yang diterjemahkan dan tidak diterjemahkan saat bahasa diganti
 
-Manager menerjemahkan kata-katanya sendiri: nama tabulasi, label kolom, tombol, judul laporan, dan nama akun bawaan. Manager tidak menerjemahkan apa pun yang Anda ketik: akun dan kelompok yang Anda buat, nama barang, deskripsi, nama kolom kustom, catatan kaki.
+Manager menerjemahkan kata-katanya sendiri: nama tab, label kolom, tombol, judul laporan, dan nama akun bawaan. Manager tidak menerjemahkan apa pun yang Anda ketik: akun dan kelompok yang Anda buat, nama barang, deskripsi, nama kolom kustom, catatan kaki.
 
 Label bawaan pada dokumen cetak mengikuti bahasa yang sedang Anda gunakan saat itu. Untuk menghasilkan faktur berbahasa Prancis bagi satu pelanggan, beralihlah ke bahasa Prancis, buka fakturnya, cetak atau kirim lewat email, lalu beralih kembali.
 
@@ -98,7 +99,7 @@ Dengan bahasa Arab, Dhivehi, Ibrani, Kurdi, Pashto, Persia, atau Urdu, seluruh l
 
 ## Mengosongkan kembali ruang disk
 
-Di layar `Businesses`, setiap bisnis menampilkan ukuran berkasnya. Klik ukuran itu untuk membuka `Vacuum`, yang membangun ulang berkas dan membebaskan ruang yang ditinggalkan catatan yang dihapus. Ini jarang diperlukan.
+Di layar `Businesses`, setiap bisnis menampilkan ukuran filenya. Klik ukuran itu untuk membuka `Vacuum`, yang membangun ulang file dan membebaskan ruang yang ditinggalkan catatan yang dihapus. Ini jarang diperlukan.
 
 ## Tanggal penguncian
 

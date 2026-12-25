@@ -1,6 +1,7 @@
 ---
 title: "Satın alma faturaları"
 description: "Satıcıların size gönderdiği faturaları girin; böylece gider doğru tarihte sayılır ve ne kadar borcunuz olduğunu bilirsiniz."
+sourceHash: "27d4f869ecb0"
 ---
 Satın alma faturası, bir satıcıdan gelen ve daha sonra ödeyeceğiniz faturadır. Onu siz düzenlemezsiniz: satıcı düzenler. Defterlerinizin gideri ve borcu göstermesi için faturayı Manager'a girersiniz.
 
@@ -21,13 +22,13 @@ Satın alma faturası, bir satıcıdan gelen ve daha sonra ödeyeceğiniz fatura
 
 Satırlar:
 
-| Kolon | Ne girilir |
+| Sütun | Ne girilir |
 |---|---|
 | `Item` | Kullanıyorsanız bir envanter ürünü veya stok dışı ürün. Stok dışı ürünler satın almalarda da işe yarar: düzenli olarak aldığınız bir şey için `Settings` → `Non-inventory Items` altında bir ürüne satın alma hesabı ve fiyat tanımlayın; ürünü seçtiğinizde satır kendiliğinden dolar |
 | `Account` | Satın almanın ne olduğu: bir gider hesabı veya `Fixed assets, at cost` gibi bir varlık hesabı |
 | `Description` | İsteğe bağlı ayrıntı |
 | `Qty`, `Unit price` | Miktar ve birim fiyat |
-| `Discount` | İndirim kolonu açıksa |
+| `Discount` | İndirim sütunu açıksa |
 | `Tax Code` | Geri alabiliyorsanız satırdaki vergi |
 | `Project`, `Division` | Kullanıyorsanız |
 
@@ -74,7 +75,7 @@ Bir satırda envanter ürünü varsa tutar gider yerine `Inventory on hand` hesa
 | Cari bir gider: kira, elektrik, telefon, onarım | Gider hesabı |
 | Stok olarak izlediğiniz, yeniden satış amaçlı mallar | Satırda envanter ürününü seçin |
 | Ekipman, taşıt, mobilya | `Fixed assets, at cost`, ardından varlık. Varlığı önce `Fixed Assets` sekmesinde oluşturun |
-| Bir müşteriye yansıtacağınız bir şey | `Billable expenses`, ardından müşteri. Bkz. [Faturalandırılabilir süre ve giderler](/sales/billable-time/) |
+| Bir müşteriye yansıtacağınız bir şey | `Billable expenses`, ardından müşteri. Bkz. [Faturalanabilir süre ve giderler](/sales/billable-time/) |
 | Yıllık sigorta gibi gelecek ayları kapsayan bir gider | Bir “Peşin ödenmiş giderler” varlık hesabı; her ay bir [yevmiye kaydıyla](/accountants/journal-entries/) gidere aktarılır |
 
 ## Durumlar
@@ -117,7 +118,7 @@ Manager indirimi ve vergiyi satır satır hesaplar ve her satırı yuvarlar. Baz
 Faturanız satıcınınkiyle aynı olmalıdır; yoksa satıcının ekstresi ile sizin `Accounts payable` hesabınız hiçbir zaman tutmaz. Bu durumda yüzde indirimi kullanmayın. Bunun yerine:
 
 - indirimli fiyatları `Unit price` alanına yazın ve eksik kuruşu bunlardan birine ekleyin veya
-- `Discount` kolonunu `Exact amount` olarak değiştirin ve toplamı satıcının rakamını veren indirimler girin.
+- `Discount` sütununu `Exact amount` olarak değiştirin ve toplamı satıcının rakamını veren indirimler girin.
 
 Kuruşun hangi satıra eklendiği önemli değildir.
 
@@ -129,4 +130,4 @@ Kira, abonelik ve kiralama ödemeleri `Settings` → `Recurring Transactions` al
 
 ## Çok sayıda faturayı hızlıca girme
 
-`Purchase Invoices` sekmesindeki `Batch Create` düğmesi, bir hesap tablosundan satırlar yapıştırmanıza olanak tanır. Bkz. [Listeler ve toplu araçlar](/customize/lists-and-bulk-tools/).
+`Purchase Invoices` sekmesindeki `Batch Create` düğmesi, bir elektronik tablodan satırlar yapıştırmanıza olanak tanır. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).

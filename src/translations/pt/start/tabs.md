@@ -1,6 +1,7 @@
 ---
 title: "Escolher os separadores"
 description: "Um negócio novo tem quatro separadores. Ative os outros à medida que precisar deles. Quais escolher para os tipos de negócio mais comuns."
+sourceHash: "6e2cf40a48ff"
 ---
 O Manager faz muita coisa, e a maioria dos negócios só precisa de uma parte. Por isso, um negócio novo mostra quatro separadores que estão sempre presentes:
 
@@ -17,7 +18,7 @@ Tudo o resto é ativado com `Customize`.
 2. Marque os separadores que pretende.
 3. Clique em `Update`.
 
-Alguns separadores só aparecem na lista depois de assinalar aquele de que dependem. `Receipts` e `Payments` precisam de `Bank and Cash Accounts`. `Sales Invoices` precisa de `Customers`. `Credit Notes` precisa de `Sales Invoices`.
+Alguns separadores só aparecem na lista depois de marcar aquele de que dependem. `Receipts` e `Payments` precisam de `Bank and Cash Accounts`. `Sales Invoices` precisa de `Customers`. `Credit Notes` precisa de `Sales Invoices`.
 
 Desativar um separador nunca elimina nada. Um separador que contém registos continua visível mesmo que retire a marca.
 

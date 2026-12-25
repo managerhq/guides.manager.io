@@ -1,6 +1,7 @@
 ---
 title: "Stokun temelleri"
 description: "Envanter ürünü nedir, nasıl oluşturulur ve onu alıp sattığınızda neler olur."
+sourceHash: "8b1343ea0c40"
 ---
 Envanter ürünü, satın aldığınız veya ürettiğiniz, elinizde tuttuğunuz ve sattığınız fiziksel bir şeydir. Manager onunla ilgili iki şeyi izler: elinizde **kaç adet** olduğunu ve bunların size **kaça mal olduğunu**.
 

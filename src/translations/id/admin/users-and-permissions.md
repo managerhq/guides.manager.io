@@ -1,8 +1,9 @@
 ---
 title: "Pengguna dan izin"
 description: "Pada edisi server dan edisi cloud, beri setiap orang login sendiri dan tentukan apa yang dapat mereka lihat dan lakukan."
+sourceHash: "51271923cc98"
 ---
-Edisi desktop memiliki satu pengguna, yang dapat melakukan segalanya, dan tidak ada login. Tabulasi `Users` di sana hanya memberi tahu Anda bahwa akses multi-pengguna memerlukan edisi server atau edisi cloud.
+Edisi desktop memiliki satu pengguna, yang dapat melakukan segalanya, dan tidak ada login. Tab `Users` di sana hanya memberi tahu Anda bahwa akses multi-pengguna memerlukan edisi server atau edisi cloud.
 
 Pada **edisi server dan edisi cloud**, setiap orang memiliki nama pengguna dan kata sandi sendiri, dan Anda menentukan apa yang boleh dilihat masing-masing.
 
@@ -26,7 +27,7 @@ Jika Anda mengelola pembukuan beberapa klien yang tidak saling berhubungan pada 
 1. Klik `Users` pada bilah atas.
 2. Klik `New User`.
 
-| Kolom | Yang diisikan |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Name` | Nama orang tersebut |
 | `Email address` | Diperlukan untuk pengaturan ulang kata sandi melalui email |
@@ -53,14 +54,14 @@ Pilih `Access type`:
 | `Full access` | Segala sesuatu dalam bisnis itu, termasuk `Backup`, `History`, `Rename`, dan `Customize` |
 | `Custom access` | Hanya yang Anda centang |
 
-Dengan `Custom access`, Anda mencentang **tabulasi**, **laporan**, dan **pengaturan** satu per satu. Untuk setiap tabulasi Anda memilih tingkatnya:
+Dengan `Custom access`, Anda mencentang **tab**, **laporan**, dan **pengaturan** satu per satu. Untuk setiap tab Anda memilih tingkatnya:
 
 | Tingkat | Pengguna dapat |
 |---|---|
 | `View` | Melihat |
 | `View, Create` | Melihat dan menambah |
 | `View, Create, Update` | Melihat, menambah, dan mengubah |
-| `View, Create, Update, Delete` | Segala sesuatu pada tabulasi itu |
+| `View, Create, Update, Delete` | Segala sesuatu pada tab itu |
 
 Jika Anda memberikan akses ke `Bank and Cash Accounts`, Anda juga dapat membatasi pengguna pada akun tertentu saja.
 
@@ -81,13 +82,13 @@ Pengguna dengan `Custom access` tidak dapat membuka `User Permissions`. Jika pen
 | Manajer produksi | `Inventory Items`: Tampilkan. `Production Orders`: Tampilkan, Buat |
 | Petugas penagihan yang mengejar pembayaran | `Customers` dan `Sales Invoices`: Tampilkan. `Receipts`: Tampilkan, Buat. `Credit Notes` dan `Late Payment Fees`: Tampilkan, Buat, Perbarui. Laporan umur piutang. Tanpa `Summary` |
 | Orang yang mengurus data kepegawaian | Hanya `Employees` |
-| Staf pembukuan | Sebagian besar tabulasi dengan Tampilkan, Buat, Perbarui, Hapus. Laporan. Tanpa `Settings` → `Lock Date` |
+| Staf pembukuan | Sebagian besar tab dengan Tampilkan, Buat, Perbarui, Hapus. Laporan. Tanpa `Settings` → `Lock Date` |
 | Akuntan Anda | `Full access` |
 | Pemilik yang hanya ingin melihat | `Summary` dan laporan: Tampilkan |
 
-`View, Create` tanpa `Update` cocok untuk catatan yang tidak boleh diubah setelah dimasukkan, seperti penerimaan: orang itu dapat menambahkannya, tetapi harus meminta orang lain untuk mengoreksinya. Tabulasi yang sensitif, seperti `Capital Accounts` dan `Payslips`, dapat diserahkan kepada para pemilik saja.
+`View, Create` tanpa `Update` cocok untuk catatan yang tidak boleh diubah setelah dimasukkan, seperti penerimaan: orang itu dapat menambahkannya, tetapi harus meminta orang lain untuk mengoreksinya. Tab yang sensitif, seperti `Capital Accounts` dan `Payslips`, dapat diserahkan kepada para pemilik saja.
 
-Orang yang tidak memiliki akses ke suatu tabulasi tidak melihat tabulasi itu. Orang yang tidak memiliki akses ke `Summary` dan laporan tidak dapat melihat laba Anda.
+Orang yang tidak memiliki akses ke suatu tab tidak melihat tab itu. Orang yang tidak memiliki akses ke `Summary` dan laporan tidak dapat melihat laba Anda.
 
 ## Memeriksa apa yang dilihat pengguna
 
@@ -119,7 +120,7 @@ Hapus penggunanya di layar `Users`, atau ubah kata sandinya. Apa yang telah mere
 
 ## Logo Anda di layar masuk
 
-Di layar `Users`, tombol gambar di samping `New User` memungkinkan Anda mengunggah logo yang ditampilkan di halaman masuk. Berkasnya harus berupa PNG yang lebih kecil dari 1 MB.
+Di layar `Users`, tombol gambar di samping `New User` memungkinkan Anda mengunggah logo yang ditampilkan di halaman masuk. Filenya harus berupa PNG yang lebih kecil dari 1 MB.
 
 Hanya ada satu logo masuk untuk seluruh instalasi. Setiap pengguna dari setiap bisnis melihatnya, sehingga kantor akuntan yang meng-hosting kliennya dapat menampilkan logonya sendiri di sana. Logo ini tidak ada hubungannya dengan logo yang tercetak pada dokumen sebuah bisnis, yang diatur di bawah `Settings` → `Business Details`.
 

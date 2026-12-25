@@ -2,6 +2,7 @@
 title: "Manager'ın izlediği miktarlar"
 navTitle: "Miktar türleri"
 description: "Eldeki Miktar, Alınmış Miktar, Teslim Edilecek Miktar, Alınacak Miktar, Rezerve edilen miktar ve diğerleri. Her biri ne anlama gelir, onu ne değiştirir ve denemeniz için bir simülatör."
+sourceHash: "7a78d14c9cc2"
 ---
 Stok sistemlerinin çoğu ürün başına tek bir sayı tutar: kaç adet olduğunu. Manager birkaç sayı tutar, çünkü “elimizde kaç tane var?” sorusunun birden fazla dürüst yanıtı vardır.
 

@@ -1,6 +1,7 @@
 ---
 title: "Slip gaji"
 description: "Siapkan komponen slip gaji, buat slip gaji, bayar pegawai, dan setorkan apa yang Anda potong. Dilengkapi contoh lengkap."
+sourceHash: "594e5123bd7a"
 ---
 Slip gaji menyatakan berapa penghasilan seorang pegawai dalam satu periode penggajian, berapa yang dipotong, dan berapa yang ia terima. Dalam pembukuan Anda, slip gaji mencatat beban gaji serta jumlah yang Anda utang kepada pegawai, otoritas pajak, dan pihak lain.
 
@@ -16,21 +17,21 @@ Komponen slip gaji adalah unsur penyusunnya: jenis-jenis pendapatan, potongan, d
 
 | Jenis | Apa itu | Contoh | Yang Anda pilih |
 |---|---|---|---|
-| Pendapatan | Yang diperoleh pegawai | Gaji, upah per jam, lembur, bonus, komisi | Akun beban, misalnya "Gaji" |
-| Potongan | Diambil dari gaji pegawai | Pajak penghasilan yang dipotong, iuran pensiun pegawai, cicilan pinjaman | Biasanya akun kewajiban, misalnya "Utang pajak gaji" |
+| Pendapatan | Yang diperoleh pegawai | Gaji, upah per jam, lembur, bonus, komisi | Akun beban, misalnya “Gaji” |
+| Potongan | Diambil dari gaji pegawai | Pajak penghasilan yang dipotong, iuran pensiun pegawai, cicilan pinjaman | Biasanya akun kewajiban, misalnya “Utang pajak gaji” |
 | Kontribusi | Dibayar oleh Anda di luar gaji pegawai | Iuran pensiun pemberi kerja, jaminan sosial pemberi kerja | Akun beban dan akun kewajiban |
 
 Buat dulu akun-akunnya di [bagan akun](/accountants/chart-of-accounts/) Anda. Yang lazim:
 
-- Beban: "Gaji dan Upah", "Iuran pensiun pemberi kerja"
-- Kewajiban: "Utang pajak gaji", "Utang iuran pensiun"
+- Beban: “Gaji dan Upah”, “Iuran pensiun pemberi kerja”
+- Kewajiban: “Utang pajak gaji”, “Utang iuran pensiun”
 
 Komponen tanpa akun mengirim jumlahnya ke `Suspense`.
 
 Beberapa hal yang membantu saat Anda menentukan komponen dan akun:
 
-- **Komponen adalah yang dilihat pegawai. Akun adalah yang Anda lihat.** Beberapa komponen dapat memakai satu akun yang sama. "Upah reguler", "Upah cuti", dan "Lembur" semuanya dapat masuk ke "Gaji dan Upah", atau masing-masing ke akunnya sendiri jika Anda ingin memisahkannya di laporan laba rugi. Periksa apakah otoritas pajak Anda meminta jenis bayaran tertentu dilaporkan secara terpisah.
-- **Pilih akun sebuah potongan dengan bertanya siapa yang menerima uangnya.** Pajak masuk ke otoritas pajak dan iuran serikat ke serikat pekerja, jadi keduanya memakai akun kewajiban. Potongan yang disimpan oleh usaha itu sendiri, seperti cicilan pinjaman pegawai, masuk ke akun aset yang menampung pinjaman tersebut. Lihat [Uang muka dan pinjaman kepada pegawai](/payroll/employees/#advances-and-loans-to-staff).
+- **Komponen adalah yang dilihat pegawai. Akun adalah yang Anda lihat.** Beberapa komponen dapat memakai satu akun yang sama. “Upah reguler”, “Upah cuti”, dan “Lembur” semuanya dapat masuk ke “Gaji dan Upah”, atau masing-masing ke akunnya sendiri jika Anda ingin memisahkannya di laporan laba rugi. Periksa apakah otoritas pajak Anda meminta jenis bayaran tertentu dilaporkan secara terpisah.
+- **Pilih akun sebuah potongan dengan bertanya siapa yang menerima uangnya.** Pajak masuk ke otoritas pajak dan iuran serikat ke serikat pekerja, jadi keduanya memakai akun kewajiban. Potongan yang disimpan oleh bisnis itu sendiri, seperti cicilan pinjaman pegawai, masuk ke akun aset yang menampung pinjaman tersebut. Lihat [Uang muka dan pinjaman kepada pegawai](/payroll/employees/#advances-and-loans-to-staff).
 - **Kontribusi adalah biaya sekaligus utang.** Anda membayarnya di luar gaji pegawai, jadi kontribusi adalah beban. Anda belum menyetorkannya, jadi kontribusi juga merupakan kewajiban. Itulah sebabnya komponen kontribusi memiliki dua akun. Iuran pensiun pemberi kerja dan iuran pensiun pegawai dapat memakai satu akun kewajiban yang sama, karena keduanya masuk ke dana yang sama.
 - **Komponen lama.** Centang `Inactive` pada komponen yang tidak lagi Anda gunakan. Komponen itu tetap ada pada slip gaji yang lalu.
 
@@ -38,12 +39,12 @@ Beberapa hal yang membantu saat Anda menentukan komponen dan akun:
 
 Aktifkan `Payslips` melalui `Customize`. Klik `New Payslip`.
 
-| Kolom isian | Yang perlu diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Date` | Tanggal gajian, atau hari terakhir periode penggajian |
 | `Reference` | Opsional |
 | `Employee` | Untuk siapa slip gaji itu |
-| `Description` | Misalnya "Gaji bulan Maret" |
+| `Description` | Misalnya “Gaji bulan Maret” |
 | Baris `Earnings` | `Item`, `Description` yang opsional, `Units` dan tarif (misalnya jam × tarif per jam; untuk gaji bulanan, 1 × jumlahnya) |
 | Baris `Deductions` | `Item`, `Amount` |
 | Baris `Contributions` | `Item`, `Amount` |
@@ -86,7 +87,7 @@ Ada tiga cara untuk memulai pembayaran. Semuanya berakhir pada pembukuan yang sa
 | Situasi | Lakukan ini |
 |---|---|
 | Satu slip gaji untuk satu pegawai | Buka slip gaji itu dan klik `Copy to` → `New Payment`. Barisnya sudah terisi dengan `Employee clearing account`, pegawainya, dan penghasilan neto. Pilih rekening bank di `Paid from` |
-| Semua pegawai sekaligus, pada hari gajian | Pada tab `Employees`, buka `Amount to pay` dan klik `New Payment`. Pembayaran itu memiliki satu baris untuk setiap pegawai yang masih harus Anda bayar, beserta jumlah yang terutang. Di `Payee`, isikan misalnya "Penggajian" |
+| Semua pegawai sekaligus, pada hari gajian | Pada tab `Employees`, buka `Amount to pay` dan klik `New Payment`. Pembayaran itu memiliki satu baris untuk setiap pegawai yang masih harus Anda bayar, beserta jumlah yang terutang. Di `Payee`, isikan misalnya “Penggajian” |
 | Secara manual | `Payments` → `New Payment`. `Paid from`: rekening bank Anda. Baris: `Account` `Employee clearing account`, lalu pegawainya. Jumlah: yang Anda bayarkan |
 
 Jika Anda berutang kepada seorang pegawai untuk lebih dari satu slip gaji, atau juga untuk klaim pengeluaran, bayar seluruh saldonya dalam satu baris. Klik saldo pada tab `Employees` untuk melihat rinciannya.
@@ -101,12 +102,12 @@ Mencatat pembayaran tidak mengirim uang apa pun. Lakukan juga transfer banknya, 
 Saldo Maria kembali nol.
 
 ::: warning Jangan catat upah yang dibayarkan sebagai beban
-Bebannya sudah dicatat oleh slip gaji. Jika pembayarannya juga masuk ke "Gaji", beban gaji Anda menjadi dua kali lipat dan `Employee clearing account` terus membesar. Pembayaran kepada pegawai masuk ke `Employee clearing account`.
+Bebannya sudah dicatat oleh slip gaji. Jika pembayarannya juga masuk ke “Gaji”, beban gaji Anda menjadi dua kali lipat dan `Employee clearing account` terus membesar. Pembayaran kepada pegawai masuk ke `Employee clearing account`.
 :::
 
 ## 5. Menyetorkan potongan
 
-Saat Anda membayar otoritas pajak, catat pembayaran ke "Utang pajak gaji". Saat Anda membayar dana pensiun, catat pembayaran ke "Utang iuran pensiun". Akun-akun itu semestinya kembali nol setelah setiap pembayaran.
+Saat Anda membayar otoritas pajak, catat pembayaran ke “Utang pajak gaji”. Saat Anda membayar dana pensiun, catat pembayaran ke “Utang iuran pensiun”. Akun-akun itu semestinya kembali nol setelah setiap pembayaran.
 
 ## Slip gaji yang berulang
 

@@ -1,12 +1,13 @@
 ---
 title: "Pajak pada transaksi"
 description: "Memasang kode pajak pada baris, jumlah termasuk pajak dan belum termasuk pajak, serta perbedaan kotak centangnya di tiap dokumen."
+sourceHash: "faf4d62d41a2"
 ---
 Begitu Anda memiliki setidaknya satu [kode pajak](/tax/tax-codes/), kolom `Tax Code` muncul pada baris-baris transaksi Anda. Pilih sebuah kode pada baris dan Manager menghitung pajak untuk baris itu.
 
 ## Termasuk atau belum termasuk pajak
 
-Harga dapat dinyatakan **sebelum** pajak ("100 ditambah pajak") atau **termasuk** pajak ("110 termasuk pajak"). Anda memberi tahu Manager jenis angka mana yang Anda ketik.
+Harga dapat dinyatakan **sebelum** pajak (“100 ditambah pajak”) atau **termasuk** pajak (“110 termasuk pajak”). Anda memberi tahu Manager jenis angka mana yang Anda ketik.
 
 <div data-widget="tax"></div>
 
@@ -29,14 +30,14 @@ Hal ini sering mengecoh.
 | Penawaran, pesanan, dan faktur pembelian; nota debit | **Belum termasuk** pajak | `Amounts are tax inclusive` |
 | Klaim pengeluaran | **Belum termasuk** pajak | `Amounts are tax inclusive` |
 | Penerimaan dan pembayaran | **Termasuk** pajak | `Amounts are tax exclusive` |
-| Penjurnalan | **Termasuk** pajak, selalu | – |
+| Entri jurnal | **Termasuk** pajak, selalu | – |
 
 Alasannya: faktur biasanya disusun dari harga sebelum pajak. Penerimaan atau pembayaran berangkat dari jumlah yang benar-benar berpindah di bank, yang sudah termasuk pajak.
 
-Jika Anda selalu bekerja dengan satu cara, atur kotak centang itu di `Form Defaults` untuk tabulasi tersebut.
+Jika Anda selalu bekerja dengan satu cara, atur kotak centang itu di `Form Defaults` untuk tab tersebut.
 
 ::: warning Harga item tidak dikonversi
-Harga jual atau harga beli yang tersimpan pada persediaan barang atau item bukan persediaan diisikan apa adanya. Mencentang atau menghapus centang kotak itu tidak menghitungnya ulang. Putuskan apakah harga item Anda sudah termasuk pajak, lalu atur kotak centangnya agar sesuai.
+Harga jual atau harga beli yang tersimpan pada item persediaan atau item bukan persediaan diisikan apa adanya. Mencentang atau menghapus centang kotak itu tidak menghitungnya ulang. Putuskan apakah harga item Anda sudah termasuk pajak, lalu atur kotak centangnya agar sesuai.
 :::
 
 ## Yang dibukukan
@@ -92,9 +93,9 @@ Hanya 5 dari pajak 10 yang dikreditkan, dan laporan pajak menunjukkan pembelian 
 
 Pemecahan yang sama berlaku pada faktur pembelian atau klaim pengeluaran. Tanyakan kepada akuntan Anda berapa bagian yang diperbolehkan.
 
-## Pajak pada penjurnalan
+## Pajak pada entri jurnal
 
-Jika sebuah baris penjurnalan harus muncul dalam laporan pajak, beri baris itu kode pajak. Jumlahnya diperlakukan sudah termasuk pajak, dan Manager memisahkan pajaknya. Gunakan `For tax purposes, this is` untuk menyatakan apakah baris itu dihitung sebagai penjualan atau pembelian.
+Jika sebuah baris entri jurnal harus muncul dalam laporan pajak, beri baris itu kode pajak. Jumlahnya diperlakukan sudah termasuk pajak, dan Manager memisahkan pajaknya. Gunakan `For tax purposes, this is` untuk menyatakan apakah baris itu dihitung sebagai penjualan atau pembelian.
 
 ## Tarif campuran dalam satu dokumen
 

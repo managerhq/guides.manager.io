@@ -1,8 +1,9 @@
 ---
 title: "Aturan bank"
 description: "Ajari Manager mengategorikan transaksi bank hasil impor untuk Anda, dengan mencocokkan kata-kata di dalam keterangannya."
+sourceHash: "aab639849be3"
 ---
-Aturan bank berbunyi: "jika transaksi hasil impor tampak seperti ini, kategorikan seperti itu". Setelah beberapa bulan menyusun aturan, sebagian besar isi setiap impor akan terkategori dengan sendirinya.
+Aturan bank berbunyi: “jika transaksi hasil impor tampak seperti ini, kategorikan seperti itu”. Setelah beberapa bulan menyusun aturan, sebagian besar isi setiap impor akan terkategori dengan sendirinya.
 
 Aturan hanya berlaku untuk transaksi hasil impor yang belum terkategori. Aturan tidak pernah mengubah transaksi yang Anda masukkan sendiri atau yang sudah Anda kategorikan.
 
@@ -50,7 +51,7 @@ Untuk memecah transaksi, tambahkan lebih dari satu baris. Setiap baris diisi den
 
 - Keterangan memuat: `TELCO MOBILE`
 - Baris 1: akun `Telephone`, `Percentage` 70
-- Baris 2: akun `Capital Accounts` → pemilik → prive, `Percentage` 30
+- Baris 2: akun `Capital Accounts` → pemilik → pengambilan dana, `Percentage` 30
 
 **Pelanggan tetap yang membayar lewat transfer**
 
@@ -80,5 +81,5 @@ Transaksi yang Anda kategorikan sendiri dengan `Edit` langsung keluar dari dafta
 - **Gunakan syarat jumlah untuk membedakan** dua hal dari penerima yang sama, misalnya langganan bulanan dan langganan tahunan.
 - **Cantumkan nama di dalam aturan.** Transaksi hasil impor datang tanpa pelanggan atau pemasok. Aturan adalah cara termudah untuk mengisi `Paid by` atau `Payee`.
 - **Jangan buat aturan untuk transaksi sekali saja.** Transaksi yang tidak akan terulang lebih cepat dikategorikan dengan `Edit` daripada dengan aturan yang tidak akan pernah Anda pakai dua kali.
-- **Periksa saran sebelum menerapkannya.** Aturan yang cocok dengan `SHELL` juga akan cocok dengan "SHELLEY CONSULTING".
+- **Periksa saran sebelum menerapkannya.** Aturan yang cocok dengan `SHELL` juga akan cocok dengan “SHELLEY CONSULTING”.
 - **Rapikan.** Tandai aturan untuk pemasok yang tidak lagi Anda pakai sebagai nonaktif.

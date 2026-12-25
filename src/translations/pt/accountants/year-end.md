@@ -2,12 +2,13 @@
 title: "Fim de exercício e lucros acumulados"
 navTitle: "Fim de exercício"
 description: "O Manager não tem lançamento de encerramento. Como funcionam os lucros acumulados, o que fazer no final de um exercício e uma lista de verificação."
+sourceHash: "44fa56712d7b"
 ---
-Em muitos sistemas de contabilidade “encerra-se o exercício”: um processo passa o lucro do ano para os lucros acumulados e repõe a zero as contas de receitas e de despesas. O Manager não tem esse processo, porque não precisa dele.
+Em muitos sistemas de contabilidade “encerra-se o exercício”: um processo passa o lucro do ano para os lucros acumulados e repõe a zero as contas de receita e de despesas. O Manager não tem esse processo, porque não precisa dele.
 
 ## Como funciona
 
-Cada valor lançado numa conta de receitas ou de despesas é também contado, no mesmo instante, na conta `Retained earnings` do balanço.
+Cada valor lançado numa conta de receita ou de despesas é também contado, no mesmo instante, na conta `Retained earnings` do balanço.
 
 Assim:
 

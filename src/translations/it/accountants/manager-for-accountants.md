@@ -1,6 +1,7 @@
 ---
 title: "Manager per commercialisti e contabili"
 description: "Che cosa cambia in Manager per chi conosce già la partita doppia. Il libro mastro, i conti di controllo, la fine dell'esercizio e gli aspetti che possono sorprendere."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Per chi ha già usato altri programmi di contabilità, gran parte di Manager risulterà familiare. Alcune scelte di progettazione sono però abbastanza diverse da meritare di essere conosciute prima di iniziare. Questa pagina le elenca e rimanda agli approfondimenti.
 

@@ -1,6 +1,7 @@
 ---
 title: "Dipendenti"
 description: "Aggiungere le persone che si retribuiscono e capire il saldo che Manager tiene per ciascuna."
+sourceHash: "8b2e4ff1237c"
 ---
 La scheda `Employees` contiene le persone a libro paga. Per ciascuna Manager tiene un saldo progressivo: quanto l'azienda le deve, o quanto essa deve all'azienda.
 

@@ -1,6 +1,7 @@
 ---
 title: "Mengatur mata uang"
 description: "Tetapkan mata uang dasar, tambahkan mata uang asing, dan masukkan kurs."
+sourceHash: "679d68fe80f9"
 ---
 Pengaturan mata uang ada di `Settings` → `Currencies`. Ada tiga bagian: `Base Currency`, `Foreign Currencies`, dan `Exchange Rates`.
 
@@ -72,7 +73,7 @@ Setiap dokumen menyimpan kurs yang dipakai saat dokumen itu disimpan. Daftar `Ex
 
 ## Menandai siapa dan apa yang bermata uang asing
 
-Pada masing-masing data berikut, pilih mata uangnya di kolom isian `Currency`:
+Pada masing-masing catatan berikut, pilih mata uangnya di kolom isian `Currency`:
 
 - [Akun bank dan kas](/banking/bank-accounts/)
 - [Pelanggan](/sales/customers/)
@@ -83,10 +84,10 @@ Pada masing-masing data berikut, pilih mata uangnya di kolom isian `Currency`:
 Kosongkan untuk mata uang dasar.
 
 ::: warning Pilih mata uang sebelum transaksi pertama
-Tetapkan mata uang pelanggan, pemasok, atau rekening bank saat Anda membuatnya. Mengubahnya di kemudian hari membuat setiap jumlah yang sudah ada pada data itu ditafsirkan ulang sebagai jumlah dalam mata uang yang baru.
+Tetapkan mata uang pelanggan, pemasok, atau rekening bank saat Anda membuatnya. Mengubahnya di kemudian hari membuat setiap jumlah yang sudah ada pada catatan itu ditafsirkan ulang sebagai jumlah dalam mata uang yang baru.
 :::
 
-Pelanggan yang ditagih dalam dua mata uang memerlukan dua data pelanggan, satu untuk setiap mata uang.
+Pelanggan yang ditagih dalam dua mata uang memerlukan dua catatan pelanggan, satu untuk setiap mata uang.
 
 ## Saldo awal
 

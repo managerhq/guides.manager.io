@@ -1,6 +1,7 @@
 ---
 title: "Data di chiusura"
 description: "Impedire che le transazioni di un periodo concluso vengano aggiunte, modificate o eliminate."
+sourceHash: "39a4e0c0ca23"
 ---
 Poiché Manager elabora i rendiconti a partire dai documenti, modificare un vecchio documento modifica i vecchi rendiconti. È utile finché un periodo è aperto e pericoloso una volta che i suoi dati sono stati comunicati. La data di chiusura protegge i periodi conclusi.
 

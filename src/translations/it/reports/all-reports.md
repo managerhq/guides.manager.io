@@ -1,6 +1,7 @@
 ---
 title: "Tutti i rendiconti"
 description: "Ogni rendiconto predefinito, raggruppato come nella scheda Rendiconti, con ciò che mostra e quando usarlo."
+sourceHash: "c36742b912e4"
 ---
 La scheda `Reports` raggruppa i rendiconti sotto intestazioni. Un rendiconto compare solo quando la funzione a cui appartiene è in uso: i rendiconti di inventario compaiono quando è attiva la scheda `Inventory Items`, quelli fiscali quando esiste un codice di tassazione.
 

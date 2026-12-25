@@ -1,6 +1,7 @@
 ---
 title: "Backup e ripristino"
 description: "Creare una copia di un'azienda da ripristinare dopo un errore, un guasto del computer o un furto. Con quale frequenza, dove conservarla e come recuperarla."
+sourceHash: "2274e2bbb696"
 ---
 Un backup è una copia di una sola azienda in un unico file. Permette di recuperare la contabilità dopo un guasto del disco, il furto di un portatile o un errore che non si può annullare. Senza backup si rischia di perdere tutto.
 

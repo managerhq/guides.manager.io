@@ -1,6 +1,7 @@
 ---
 title: "Conti capitale"
 description: "Tenere traccia di quanto ciascun titolare ha versato nell'azienda, ha prelevato e ha guadagnato."
+sourceHash: "7187821dab87"
 ---
 Un conto capitale registra la quota di un titolare nell'azienda. Si usa per imprenditori individuali, soci e membri di aziende simili gestite dai titolari.
 

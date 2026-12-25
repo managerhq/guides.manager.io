@@ -1,8 +1,9 @@
 ---
 title: "Hesap planı"
-description: "Hesap listenizi nasıl kurarsınız? Gruplar, ara toplamlar, Manager’ın kendiliğinden eklediği hesaplar ve düzenin raporlarınızı nasıl belirlediği."
+description: "Hesap listenizi nasıl kurarsınız? Gruplar, ara toplamlar, Manager'ın kendiliğinden eklediği hesaplar ve düzenin raporlarınızı nasıl belirlediği."
+sourceHash: "ec0c81c82ef0"
 ---
-Hesap planı, işlemlerinizin dağıtıldığı hesapların listesidir. Manager’da aynı zamanda `Summary` sekmenizin, bilançonuzun ve kâr ve zarar tablonuzun düzenidir: burada belirlediğiniz sıra, oralarda gösterilen sıradır.
+Hesap planı, işlemlerinizin dağıtıldığı hesapların listesidir. Manager'da aynı zamanda `Summary` sekmenizin, bilançonuzun ve kâr ve zarar tablonuzun düzenidir: burada belirlediğiniz sıra, oralarda gösterilen sıradır.
 
 Açmak için `Settings` → `Chart of Accounts` yolunu izleyin.
 
@@ -68,15 +69,15 @@ Gruplar, hesapları ara toplamı olan bir başlık altında toplar. Bir grup olu
 | **Faaliyet kârı** | Toplam |
 | Diğer gelirler | Gelir grubu |
 | Finansman giderleri | Gider grubu |
-| **Net kâr (zarar)** | Her zaman bulunan son toplam. Adını değiştirebilirsiniz |
+| **Net Kar (zarar)** | Her zaman bulunan son toplam. Adını değiştirebilirsiniz |
 
 ## Bilanço hesabı ekleme
 
-`Balance Sheet` tarafında `New Account` düğmesine tıklayın. Alanlar aynıdır. Kendi bilanço hesaplarınızı, Manager’da özel bir özelliği bulunmayan şeyler için kullanın: örneğin bir kredi, peşin ödenmiş giderler, tahakkuk etmiş giderler ya da verilen bir depozito.
+`Balance Sheet` tarafında `New Account` düğmesine tıklayın. Alanlar aynıdır. Kendi bilanço hesaplarınızı, Manager'da özel bir özelliği bulunmayan şeyler için kullanın: örneğin bir kredi, peşin ödenmiş giderler, tahakkuk etmiş giderler ya da verilen bir depozito.
 
 “Dönen varlıklar” ve “Duran varlıklar” gibi başlıklar oluşturmak için `New Group` düğmesini kullanın. Gruplar başka grupların içinde yer alabilir.
 
-Bir bilanço hesabı oluşturmadan önce, Manager’da bunun için zaten bir özellik bulunup bulunmadığına bakın:
+Bir bilanço hesabı oluşturmadan önce, Manager'da bunun için zaten bir özellik bulunup bulunmadığına bakın:
 
 | Bunun için | Düz bir hesap yerine bunu kullanın |
 |---|---|
@@ -95,7 +96,7 @@ Bunların her biri banka hesabı, müşteri, varlık ya da kişi başına ayrı 
 Bu adla düz bir hesap oluşturursanız Manager satış faturalarını müşterilere bağlayamaz, alacakları yaşlandıramaz ve bir avansı ya da fazla ödemeyi faturaya mahsup edemez. Aynı şey elle açılmış bir “Borçlar hesabı” için de geçerlidir. Bir müşteri ya da satıcı ekleyin, gerçek hesap kendiliğinden ortaya çıkar.
 :::
 
-## Manager’ın sizin için eklediği hesaplar
+## Manager'ın sizin için eklediği hesaplar
 
 Bir özelliği kullanmaya başladığınızda, o özelliğin gerek duyduğu hesaplar hesap planında belirir. Bunların adını değiştirebilir, onlara kod verebilir ve onları başka bir gruba taşıyabilirsiniz. Özellik kullanımdayken onları silemezsiniz. Adı değiştirilmiş yerleşik bir hesap, bu ekranda yeni adının yanında özgün adını üstü çizili olarak göstermeye devam eder. Böylece hesabın ne olduğunu her zaman anlayabilirsiniz. Örnekler:
 
@@ -126,7 +127,7 @@ Hesapları ve grupları taşımak için her satırdaki okları kullanın. Burada
 
 - Bir hesabın **adını değiştirmek ya da onu taşımak** her zaman güvenlidir. Önceki dönemlere ait raporlar yeni adı ve yeni yeri kullanır, çünkü büyük defter her seferinde baştan hesaplanır.
 - İki hesabı **birleştirmek**: birleştirme düğmesi yoktur. İşlemleri bir hesaptan diğerine taşımak için işlemlerin bulunduğu sekmelerde `Batch Recode` işlevini ya da ara ve yeniden kodla yöntemini kullanın, sonra boş kalan hesabı silin. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
-- Bir hesabı **silmek** yalnızca hiçbir şey onu kullanmıyorsa mümkündür. Aksi halde onu `Inactive` olarak işaretleyin.
+- Bir hesabı **silmek** yalnızca hiçbir şey onu kullanmıyorsa mümkündür. Aksi hâlde onu `Inactive` olarak işaretleyin.
 
 ## Hazır hesap planları
 

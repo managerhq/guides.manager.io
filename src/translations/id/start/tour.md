@@ -1,8 +1,9 @@
 ---
 title: "Mengenal tampilan Manager"
-description: "Bagian-bagian layar, dan tombol-tombol yang cara kerjanya sama di setiap tabulasi."
+description: "Bagian-bagian layar, dan tombol-tombol yang cara kerjanya sama di setiap tab."
+sourceHash: "026399421cb0"
 ---
-Tampilan Manager sama di setiap layar. Begitu Anda memahami cara kerja satu tabulasi, Anda memahami semuanya.
+Tampilan Manager sama di setiap layar. Begitu Anda memahami cara kerja satu tab, Anda memahami semuanya.
 
 ## Layar Bisnis
 
@@ -25,23 +26,23 @@ Bilah atas juga memuat pemilih bahasa dan sakelar mode gelap. Di edisi server da
 |---|---|
 | Kiri atas | Nama bisnis, dengan `Rename` |
 | Kanan atas | `Backup`, `History`, `Emails`, serta `Attachments` setelah Anda memiliki lampiran |
-| Sisi kiri | Tabulasi. Angka di samping sebuah tabulasi menunjukkan jumlah catatan di dalamnya |
-| Di bawah tabulasi | `Customize`, untuk mengaktifkan dan menonaktifkan tabulasi |
-| Sisi kanan | Tabulasi yang sedang Anda kerjakan |
+| Sisi kiri | Tab. Angka di samping sebuah tab menunjukkan jumlah catatan di dalamnya |
+| Di bawah tab | `Customize`, untuk mengaktifkan dan menonaktifkan tab |
+| Sisi kanan | Tab yang sedang Anda kerjakan |
 | Bagian bawah setiap layar | Versi Manager yang Anda jalankan, berwarna abu-abu |
 
-Ada dua ikon kecil pada baris di atas tabulasi yang sedang Anda kerjakan:
+Ada dua ikon kecil pada baris di atas tab yang sedang Anda kerjakan:
 
 | Ikon | Fungsinya |
 |---|---|
-| Tiga garis | Menciutkan tabulasi di sebelah kiri menjadi ikon, agar ruang di layar kecil lebih lega. Arahkan penunjuk ke sebuah ikon untuk melihat nama tabulasinya. Klik lagi garis-garis itu untuk memunculkan kembali namanya |
+| Tiga garis | Menciutkan tab di sebelah kiri menjadi ikon, agar ruang di layar kecil lebih lega. Arahkan penunjuk ke sebuah ikon untuk melihat nama tabnya. Klik lagi garis-garis itu untuk memunculkan kembali namanya |
 | Topeng | Memburamkan angka di `Summary` dan di daftar, untuk saat orang lain dapat melihat layar Anda: pelanggan di depan kasir, tamu di meja Anda. Sebuah banner bertuliskan `Obscure mode is on. Financial figures are concealed.` Arahkan penunjuk ke sebuah angka untuk membaca angka itu saja. Formulir, tampilan dokumen dan laporan tidak diburamkan |
 
 Kedua pilihan ini diingat oleh peramban Anda, bukan disimpan di dalam bisnis.
 
-## Tabulasi adalah sebuah daftar
+## Tab adalah sebuah daftar
 
-Klik sebuah tabulasi, misalnya `Customers`, dan Anda mendapatkan sebuah daftar. Semua daftar bekerja dengan cara yang sama.
+Klik sebuah tab, misalnya `Customers`, dan Anda mendapatkan sebuah daftar. Semua daftar bekerja dengan cara yang sama.
 
 | Kontrol | Letak | Fungsinya |
 |---|---|---|
@@ -54,7 +55,7 @@ Klik sebuah tabulasi, misalnya `Customers`, dan Anda mendapatkan sebuah daftar. 
 | `Edit columns` | Kanan bawah | Memilih kolom mana yang ditampilkan daftar dan urutannya |
 | `Form Defaults` | Kanan bawah | Menetapkan nilai awal untuk catatan baru |
 | `Batch Operations` | Kanan bawah | Membuat, mengubah atau menghapus banyak catatan sekaligus |
-| `Copy to clipboard` | Kanan bawah | Menyalin daftar agar dapat Anda tempel ke lembar kerja |
+| `Copy to clipboard` | Kanan bawah | Menyalin daftar agar dapat Anda tempel ke spreadsheet |
 
 Empat yang terakhir dibahas dalam [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
 
@@ -86,20 +87,20 @@ Klik `View` pada sebuah baris untuk melihat dokumen seperti yang akan dilihat pe
 | `Clone` | Memulai dokumen baru yang sejenis dengan isi yang sama |
 | `Copy to` | Memulai dokumen jenis lain dari dokumen ini. Misalnya, penawaran penjualan menjadi pesanan penjualan, lalu faktur penjualan |
 | `Print` | Mencetaknya |
-| `PDF` | Mengunduhnya sebagai berkas PDF |
+| `PDF` | Mengunduhnya sebagai file PDF |
 | `Email` | Mengirimkannya lewat email sebagai PDF. Tampil setelah Anda mengatur [email](/customize/email/) |
 
 Manager menjaga dokumen tetap sesederhana data yang Anda masukkan. Kolom yang tidak dipakai oleh satu baris pun akan dihilangkan: faktur yang baris-barisnya tidak memiliki `Qty` dicetak tanpa kolom kuantitas dan harga satuan.
 
-Anda dapat melampirkan berkas, misalnya hasil pindai tagihan pemasok, ke catatan apa pun dari layar tampilannya. Tombol kecil `History` di bagian bawah tampilan memuat daftar setiap perubahan yang dilakukan pada catatan itu. Lihat [Riwayat](/admin/history-and-updates/).
+Anda dapat melampirkan file, misalnya hasil pindai tagihan pemasok, ke catatan apa pun dari layar tampilannya. Tombol kecil `History` di bagian bawah tampilan memuat daftar setiap perubahan yang dilakukan pada catatan itu. Lihat [Riwayat](/admin/history-and-updates/).
 
 ## Angka biru adalah tautan
 
-Hampir semua total di Manager dapat diklik. Di tabulasi `Summary`, klik sebuah saldo untuk melihat transaksi di dalamnya. Di tabulasi `Customers`, klik angka `Accounts receivable` seorang pelanggan untuk melihat faktur dan pembayarannya. Cara ini disebut menelusuri rincian (drill down), dan inilah cara tercepat untuk menjawab "dari mana asal angka ini?".
+Hampir semua total di Manager dapat diklik. Di tab `Summary`, klik sebuah saldo untuk melihat transaksi di dalamnya. Di tab `Customers`, klik angka `Accounts receivable` seorang pelanggan untuk melihat faktur dan pembayarannya. Cara ini disebut menelusuri rincian (drill down), dan inilah cara tercepat untuk menjawab “dari mana asal angka ini?”.
 
 ## Pengaturan
 
-Tabulasi `Settings` berisi sekumpulan ubin yang diurutkan menurut abjad. Ubin yang sudah Anda pakai berada di atas. Ubin yang belum Anda pakai tampil redup, di bawah sebuah garis. Sebagian ubin baru muncul setelah Anda mengaktifkan tabulasi yang terkait: `Inventory Kits`, misalnya, memerlukan tabulasi `Inventory Items`. Daftar lengkapnya ada di [Semua pengaturan](/reference/settings/).
+Tab `Settings` berisi sekumpulan ubin yang diurutkan menurut abjad. Ubin yang sudah Anda pakai berada di atas. Ubin yang belum Anda pakai tampil redup, di bawah sebuah garis. Sebagian ubin baru muncul setelah Anda mengaktifkan tab yang terkait: `Inventory Kits`, misalnya, memerlukan tab `Inventory Items`. Daftar lengkapnya ada di [Semua pengaturan](/reference/settings/).
 
 ## Mencari bantuan
 

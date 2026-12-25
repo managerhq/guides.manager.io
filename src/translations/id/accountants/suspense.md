@@ -1,10 +1,11 @@
 ---
 title: "Akun Sementara"
 description: "Apa itu Akun Sementara, hal-hal yang membuat suatu jumlah masuk ke sana, dan cara mengosongkannya."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` adalah tempat Manager menaruh suatu jumlah ketika Manager tidak tahu ke mana jumlah itu seharusnya dicatat. Dengan begitu, Anda dapat menyimpan pekerjaan yang belum selesai tanpa membuat pembukuan menjadi tidak seimbang.
 
-Akun ini muncul di tabulasi `Summary`, di bawah `Equity`, hanya ketika memiliki saldo. **Pembukuan yang sudah selesai tidak memiliki baris Akun Sementara.**
+Akun ini muncul di tab `Summary`, di bawah `Equity`, hanya ketika memiliki saldo. **Pembukuan yang sudah selesai tidak memiliki baris Akun Sementara.**
 
 Anda tidak dapat membuat, mengganti nama, memindahkan, atau menghapus `Suspense`, dan akun ini tidak tercantum di bagan akun. Setiap kali sebuah formulir menampilkan `Suspense` berwarna abu-abu di kolom isian akun yang kosong, ke situlah jumlahnya akan masuk sampai Anda memilih sesuatu.
 
@@ -15,7 +16,7 @@ Anda tidak dapat membuat, mengganti nama, memindahkan, atau menghapus `Suspense`
 | Sebuah baris pada penerimaan, pembayaran, atau faktur tidak memiliki `Account` maupun `Item` | Buka dokumennya dan pilih akunnya |
 | Transaksi bank hasil impor yang belum dikategorikan | Kategorikan: lihat [Mengimpor rekening koran](/banking/import-bank-statements/) |
 | Sebuah baris menggunakan akun pengontrol tetapi subakunnya belum diisi, misalnya `Accounts receivable` tanpa pelanggan atau `Fixed assets, at cost` tanpa aset | Pilih pelanggan, pemasok, aset, pegawai, atau subakun lainnya |
-| Penjurnalan yang jumlah debit dan kreditnya berbeda | Perbaiki penjurnalannya |
+| Entri jurnal yang jumlah debit dan kreditnya berbeda | Perbaiki entri jurnalnya |
 | Penerimaan atau pembayaran dengan `Fixed total` dicentang, sementara jumlah baris-barisnya tidak sama dengan totalnya | Perbaiki baris-barisnya atau totalnya |
 | Penerimaan atau pembayaran tanpa rekening bank yang dipilih | Pilih rekeningnya |
 | Item bukan persediaan yang akunnya belum diatur | Atur akunnya pada item tersebut di `Settings` → `Non-inventory Items` |
@@ -24,14 +25,14 @@ Anda tidak dapat membuat, mengganti nama, memindahkan, atau menghapus `Suspense`
 
 ## Mengosongkannya
 
-1. Di tabulasi `Summary`, klik saldo `Suspense`.
+1. Di tab `Summary`, klik saldo `Suspense`.
 2. Manager menampilkan daftar semua transaksi yang membentuk saldo itu.
 3. Buka setiap transaksi dengan `Edit` dan lengkapi.
 
 Setelah transaksi terakhir diperbaiki, baris itu menghilang.
 
-::: warning Jangan mengosongkan Akun Sementara dengan penjurnalan
-Penjurnalan yang memindahkan saldo itu ke tempat lain memang menghilangkan barisnya, tetapi membiarkan setiap transaksi yang bermasalah tetap seperti semula. Akibatnya, neraca dan laporan laba rugi sama-sama salah, dan masalahnya jauh lebih sulit ditemukan. Perbaikilah transaksinya sendiri.
+::: warning Jangan mengosongkan Akun Sementara dengan entri jurnal
+Entri jurnal yang memindahkan saldo itu ke tempat lain memang menghilangkan barisnya, tetapi membiarkan setiap transaksi yang bermasalah tetap seperti semula. Akibatnya, neraca dan laporan laba rugi sama-sama salah, dan masalahnya jauh lebih sulit ditemukan. Perbaikilah transaksinya sendiri.
 :::
 
 ::: tip Banyak sekaligus

@@ -1,7 +1,7 @@
 ---
 title: "Cómo funciona la multimoneda"
 description: "Las ideas en las que se basan las monedas extranjeras en Manager, con una factura en euros con la que puede experimentar."
-sourceHash: "efb9b375152b"
+sourceHash: "e65e509fb28f"
 ---
 Si usted solo opera en una moneda, sáltese esta sección. Si tiene una cuenta bancaria en otra moneda, o clientes o proveedores que facturan y pagan en otra moneda, siga leyendo.
 
@@ -49,7 +49,7 @@ Cosas que puede probar:
 - Suba el tipo de cambio del pago. Los euros se convierten en más dólares de los que registró como ventas: una ganancia.
 - Con el informe de fin de mes añadido, suba el tipo de cambio de finales de enero. La deuda vale más dólares: aparece una ganancia en enero, aunque no se ha pagado nada. Es una ganancia **no realizada**.
 - Cambie otra vez el tipo de cambio del pago. Una vez que el cliente paga, la ganancia queda fijada por lo que realmente llegó. Es una ganancia **realizada**.
-- Con la factura sin pagar añadida, desmarque «El cliente paga». La deuda sigue abierta y se sigue revaluando.
+- Con la factura sin pagar añadida, desmarque `The customer pays in February`. La deuda sigue abierta y se sigue revaluando.
 
 ## El mismo ejemplo en cifras
 

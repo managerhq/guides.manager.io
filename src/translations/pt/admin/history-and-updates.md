@@ -2,6 +2,7 @@
 title: "Histórico, atualizações e manutenção"
 navTitle: "Histórico e atualizações"
 description: "Veja quem alterou o quê e quando, mantenha o Manager atualizado e entenda os números de versão."
+sourceHash: "0a3f02673854"
 ---
 ## Histórico
 

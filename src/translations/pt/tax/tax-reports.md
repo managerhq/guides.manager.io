@@ -2,6 +2,7 @@
 title: "Relatórios de impostos e pagamento do imposto"
 navTitle: "Relatórios de impostos"
 description: "Obtenha os valores para a sua declaração de impostos, verifique-os e registe o pagamento à autoridade tributária."
+sourceHash: "b35b156167b0"
 ---
 No fim de cada período de imposto são precisas duas coisas: os valores a colocar na declaração e um registo do pagamento ou do reembolso.
 
@@ -34,7 +35,7 @@ Os relatórios ficam guardados. No período seguinte, abra o relatório do perí
 
 1. **Deixe a conta `Suspense` com saldo zero** e categorize todas as transações bancárias importadas. O que não está categorizado não tem código de imposto.
 2. **Abra `Tax Audit`** e percorra as transações de cada código. Procure compras com um código próprio de vendas e valores elevados ou fora do habitual.
-3. **Procure códigos em falta.** Clique no saldo de uma conta de receitas em `Summary` e verifique se todas as linhas que devem ter imposto o têm.
+3. **Procure códigos em falta.** Clique no saldo de uma conta de receita em `Summary` e verifique se todas as linhas que devem ter imposto o têm.
 4. **Reconcilie.** Em `Tax Reconciliation`, o saldo final de `Tax payable` deve ser o valor que está prestes a pagar, mais o que tiver ficado por pagar de períodos anteriores.
 
 ## Registar o pagamento
@@ -56,9 +57,9 @@ Depois do pagamento, `Tax payable` deve mostrar apenas o imposto gerado desde o 
 
 ## Arredondamentos e ajustes
 
-As declarações são muitas vezes arredondadas para unidades inteiras. Se pagar 1,850 e a contabilidade indicar 1,850.37, os 0.37 ficam em `Tax payable`. Elimine-os com um pequeno movimento do diário para uma conta de despesas ou de receitas.
+As declarações são muitas vezes arredondadas para unidades inteiras. Se pagar 1,850 e a contabilidade indicar 1,850.37, os 0.37 ficam em `Tax payable`. Elimine-os com um pequeno movimento do diário para uma conta de despesa ou de receitas.
 
-As multas e os juros cobrados pela autoridade tributária não são imposto: registe-os numa conta de despesas, não em `Tax payable`.
+As multas e os juros cobrados pela autoridade tributária não são imposto: registe-os numa conta de despesa, não em `Tax payable`.
 
 ## Bloquear o período
 

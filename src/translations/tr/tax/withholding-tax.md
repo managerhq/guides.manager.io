@@ -1,6 +1,7 @@
 ---
 title: "Stopaj vergisi"
 description: "Müşterilerin size borçlu olduklarının bir kısmını kesip devlete ödemesi gerektiğinde ya da sizin aynısını satıcılara yapmanız gerektiğinde."
+sourceHash: "342a3184fd9f"
 ---
 Bazı ülkelerde faturayı ödeyen taraf, tutarın belirli bir yüzdesini kesmek ve satıcı adına vergi dairesine ödemek zorundadır. Satıcı daha az nakit alır ve vergiyi mahsup edebilmek için bir belge alır.
 

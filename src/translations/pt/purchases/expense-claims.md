@@ -1,6 +1,7 @@
 ---
 title: "Reembolsos de despesa"
 description: "Registe custos da empresa que alguém pagou com o seu próprio dinheiro e devolva esse dinheiro a quem pagou."
+sourceHash: "c3de8b983313"
 ---
 Um trabalhador compra papel para a impressora com o seu próprio cartão. O proprietário paga um almoço de negócios com dinheiro da sua carteira. A empresa não pagou, por isso não há nenhum pagamento a registar, mas há uma despesa, e a empresa passa a dever a essa pessoa.
 

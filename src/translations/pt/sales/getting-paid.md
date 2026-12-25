@@ -1,6 +1,7 @@
 ---
 title: "Receber dos clientes"
 description: "Lance o pagamento de um cliente numa fatura. Pagamentos parciais, um pagamento para várias faturas, adiantamentos, e como o Manager associa os pagamentos por si só."
+sourceHash: "1d26f8855b38"
 ---
 Quando um cliente paga uma fatura, lança-se um recibo. O recibo vai para `Accounts receivable`, não para uma conta de vendas: a venda já foi contada quando a fatura foi emitida. Lançá-la de novo como venda seria contá-la duas vezes.
 
@@ -147,7 +148,7 @@ Uma fatura `Overpaid` não significa que o total do cliente esteja errado. O val
 | O cliente reteve imposto no pagamento | [Retenção na fonte](/tax/withholding-tax/) |
 | Deve dinheiro à mesma entidade como fornecedor e combinam compensar os valores | Um movimento do diário: débito em `Accounts payable` → fornecedor, crédito em `Accounts receivable` → cliente |
 | A dívida nunca será paga | Dê-a como perdida: consulte [Movimentos do diário](/accountants/journal-entries/) |
-| O banco descontou uma comissão do pagamento | Duas linhas no recibo: `Accounts receivable` pelo valor total da fatura, e uma linha negativa para uma conta de despesas bancárias pela comissão |
+| O banco descontou uma comissão do pagamento | Duas linhas no recibo: `Accounts receivable` pelo valor total da fatura, e uma linha negativa para uma conta de despesa bancárias pela comissão |
 
 ## Pagamentos que chegam numa importação bancária
 

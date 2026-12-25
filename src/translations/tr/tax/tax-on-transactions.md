@@ -1,6 +1,7 @@
 ---
 title: "İşlemlerde vergi"
 description: "Satıra vergi kodu koyma, vergi dahil ve vergi hariç tutarlar ve onay kutusunun belgeler arasında nerede farklılaştığı."
+sourceHash: "faf4d62d41a2"
 ---
 En az bir [vergi kodunuz](/tax/tax-codes/) olduğunda, işlemlerinizin satırlarında bir `Tax Code` sütunu görünür. Satırda bir kod seçin; Manager o satırın vergisini hesaplar.
 

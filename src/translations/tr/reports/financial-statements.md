@@ -1,6 +1,7 @@
 ---
 title: "Finansal tablolar"
 description: "Karşılaştırmalı sütunlarla kâr ve zarar tablosu, bilanço, nakit akış tablosu ve öz kaynak değişim tablosu oluşturun."
+sourceHash: "3a6493047119"
 ---
 Finansal tablolar; sahiplere, bankalara ve vergi dairelerine verdiğiniz raporlardır. `Reports` sekmesinde `Financial Statements` başlığı altında yer alırlar.
 
@@ -19,7 +20,7 @@ Manager'ın kaydettiği şey raporun tanımıdır: tarihleri, başlığı, sütu
 - Kaydedilmiş bir raporu silmek hiçbir şey kaybettirmez. İşlemlere dokunulmadığı için raporu yeniden oluşturup aynı rakamları elde edebilirsiniz.
 - Bir raporu yılın ilk gününde tüm yıl için ayarlayabilirsiniz. Her açtığınızda, yılın o güne kadarki kısmını gösterir.
 
-Bir rapordaki her rakama tıklayarak ardındaki işlemleri görebilirsiniz. Bir raporu `Print` ile yazdırabilir, `PDF` hâline getirebilir, `Email` ile gönderebilir ya da bir hesap tablosuna yapıştırmak üzere `Copy to clipboard` ile kopyalayabilirsiniz.
+Bir rapordaki her rakama tıklayarak ardındaki işlemleri görebilirsiniz. Bir raporu `Print` ile yazdırabilir, `PDF` hâline getirebilir, `Email` ile gönderebilir ya da bir elektronik tabloya yapıştırmak üzere `Copy to clipboard` ile kopyalayabilirsiniz.
 
 ## Çoğu raporun ortak seçenekleri
 
@@ -47,7 +48,7 @@ Sütun eklemek için `Add comparative column` düğmesine tıklayın. Kullanım 
 | Şubeden şubeye | Aynı tarihlerle, her [bölüm](/accountants/divisions-and-projects/) için bir sütun |
 | Dönem ve kümülatif | Ay için bir sütun, yılbaşından bugüne kadar olan dönem için bir sütun |
 
-## Kâr ve Zarar Tablosu
+## Kar ve Zarar Tablosu
 
 Bir dönemin gelirleri eksi giderleri. Her sütunda `From` ve `To` tarihleri, isteğe bağlı bir ad ve isteğe bağlı bir bölüm bulunur.
 
@@ -83,19 +84,19 @@ Banka bakiyesinin bir dönem boyunca neden değiştiğini üç bölümde açıkl
 
 | Bölüm | Tipik içerik |
 |---|---|
-| İşletme faaliyetleri | Müşterilerden gelen para, satıcılara ve personele giden para, vergi |
-| Yatırım faaliyetleri | Ekipman ve yatırım alım satımı |
-| Finansman faaliyetleri | Alınan ve geri ödenen krediler, sahiplerin koydukları ve çektikleri |
+| İşletme Faaliyetleri | Müşterilerden gelen para, satıcılara ve personele giden para, vergi |
+| Yatırım Faaliyetleri | Ekipman ve yatırım alım satımı |
+| Finansman Faaliyetleri | Alınan ve geri ödenen krediler, sahiplerin koydukları ve çektikleri |
 
 İki biçimi vardır: tahsil edilen ve ödenen nakdi listeleyen `Direct method` ile kârdan başlayıp nakit olmayan kalemler için düzeltme yapan `Indirect method`.
 
 Bir hesabın hareketlerinin hangi bölüme düşeceği, hesabın kendisinde `Cash Flow Statement` alanında belirlenir. Tablonun grupları `Settings` → `Cash Flow Statement Groups` altında oluşturulur.
 
-## Öz Kaynak Değişim Tablosu
+## Özkaynak Değişim Tablosu
 
 Bir dönem boyunca her öz kaynak hesabı için: dönem başı bakiyesi, hareketler, dönem sonu bakiyesi. `Retained earnings` hesabı için dönemin kârını veya zararını ayrı bir satır olarak gösterir. Yılın kârını önceki yılların kârından ayrı olarak burada görürsünüz.
 
-## Geçici bilanço (mizan) ve büyük defter
+## Mizan ve büyük defter
 
 `General Ledger` başlığı altında:
 
@@ -109,7 +110,7 @@ Bir muhasebecinin veya denetçinin isteyeceği raporlar bunlardır.
 
 ## Elinizde hazır bulunan rakamlardan tablo hazırlama
 
-Bazen Manager'a hiç girilmemiş bir dönem için tabloya ihtiyaç duyarsınız: bir banka geçen yılın kâr ve zarar tablosunu ister ya da önceki yılları karşılaştırmalı sütun olarak görmek istersiniz. Toplamları, örneğin bir hesap tablosundan biliyorsanız, her işlemi tek tek girmeniz gerekmez.
+Bazen Manager'a hiç girilmemiş bir dönem için tabloya ihtiyaç duyarsınız: bir banka geçen yılın kâr ve zarar tablosunu ister ya da önceki yılları karşılaştırmalı sütun olarak görmek istersiniz. Toplamları, örneğin bir elektronik tablodan biliyorsanız, her işlemi tek tek girmeniz gerekmez.
 
 1. Tarihi dönemin son günü olan tek bir yevmiye kaydı oluşturun.
 2. Her gelir hesabını dönem toplamı kadar alacaklandırın, her gider hesabını da dönem toplamı kadar borçlandırın.
@@ -131,7 +132,7 @@ Bütçe, gerçekte olanlarla karşılaştırdığınız, tek bir döneme ait bir
 3. Bütçelediğiniz her gelir ve gider hesabı için, döneme ait `Amount` değeriyle birlikte bir satır ekleyin. Gelirleri pozitif, giderleri negatif sayı olarak girin.
 4. İsterseniz `Exclude zero balances` ve `Round decimals` kutularını işaretleyin. `Create` düğmesine tıklayın.
 
-Rapor, o dönemin gerçekleşen ve bütçelenen rakamlarını yan yana gösterir. Bir rapor tek bir bütçe içerir. Her ay için ayrı bütçe istiyorsanız ilkini oluşturun, ardından izleyen her ay için `Clone` ile çoğaltıp tarihleri ve tutarları değiştirin.
+Rapor, o dönemin gerçekleşen ve bütçelenen rakamlarını yan yana gösterir. Bir rapor tek bir bütçe içerir. Her ay için ayrı bütçe istiyorsanız ilkini oluşturun, ardından izleyen her ay için `Clone` ile klonlayıp tarihleri ve tutarları değiştirin.
 
 Önce [hesap planınızı](/accountants/chart-of-accounts/) oluşturun: yalnızca var olan hesaplar için bütçe yapabilirsiniz.
 
@@ -159,4 +160,4 @@ Bir tahminden memnun kaldığınızda, gerçekleşen sonuçları ona göre izlem
 
 ## Tabloları paylaşma
 
-Raporlara anlaşılır başlıklar verin ve dönemi belirtin. Her ay aynı rapor setini gönderiyorsanız, her türden bir kayıtlı rapor tutun ve her ay onu çoğaltın.
+Raporlara anlaşılır başlıklar verin ve dönemi belirtin. Her ay aynı rapor setini gönderiyorsanız, her türden bir kayıtlı rapor tutun ve her ay onu klonlayın.

@@ -1,16 +1,17 @@
 ---
 title: "Başlangıç bakiyeleri"
-description: "Var olan bir işletme Manager’a nasıl taşınır? Bir başlangıç tarihi seçme ve o gün sahip olduklarınızı ve borçlarınızı girme."
+description: "Var olan bir işletme Manager'a nasıl taşınır? Bir başlangıç tarihi seçme ve o gün sahip olduklarınızı ve borçlarınızı girme."
+sourceHash: "54928ee58f72"
 ---
-Yepyeni bir işletmenin taşıyacağı bir şey yoktur: bu kılavuzu atlayın. Zaten var olan bir işletmenin ise Manager’ı kullanmaya başladığı gün banka bakiyeleri, ödenmemiş faturaları, stoku, ekipmanı ve borçları vardır. Bunlar onun başlangıç bakiyeleridir.
+Yepyeni bir işletmenin taşıyacağı bir şey yoktur: bu kılavuzu atlayın. Zaten var olan bir işletmenin ise Manager'ı kullanmaya başladığı gün banka bakiyeleri, ödenmemiş faturaları, stoku, ekipmanı ve borçları vardır. Bunlar onun başlangıç bakiyeleridir.
 
 ## Bir başlangıç tarihi seçin
 
-Her işlemin Manager’a girileceği ilk günü seçin. En kolayı bir mali yılın ilk günüdür, çünkü rakamları geçen yılın kapanış bilançosundan alabilirsiniz. Herhangi bir ayın ilk günü de olur.
+Her işlemin Manager'a girileceği ilk günü seçin. En kolayı bir mali yılın ilk günüdür, çünkü rakamları geçen yılın kapanış bilançosundan alabilirsiniz. Herhangi bir ayın ilk günü de olur.
 
 Başlangıç bakiyeleriniz, **bir önceki günün sonundaki** bakiyelerdir.
 
-Manager’da başlangıç tarihi için bir alan yoktur. Başlangıç bakiyeleri, tarihli her işlemden önceye yerleştirilir. Başlangıç tarihinize, ondan önceki bir tarihle olağan işlem girmeyerek uyarsınız.
+Manager'da başlangıç tarihi için bir alan yoktur. Başlangıç bakiyeleri, tarihli her işlemden önceye yerleştirilir. Başlangıç tarihinize, ondan önceki bir tarihle olağan işlem girmeyerek uyarsınız.
 
 ## Başlangıç bakiyeleri nereye girilir
 
@@ -47,7 +48,7 @@ Kontrol etmek için `Bank and Cash Accounts` sekmesine bakın. `Cleared balance`
 
 ## Müşteriler ve satıcılar
 
-Bir müşteri için tek bir “açılış bakiyesi” yoktur. Ödemelerin eşleştirilebilmesi, ekstrelerin ve yaşlandırma raporlarının doğru olması için Manager’ın hangi faturaların ödenmemiş olduğunu bilmesi gerekir.
+Bir müşteri için tek bir “başlangıç bakiyesi” yoktur. Ödemelerin eşleştirilebilmesi, ekstrelerin ve yaşlandırma raporlarının doğru olması için Manager'ın hangi faturaların ödenmemiş olduğunu bilmesi gerekir.
 
 1. Başlangıçta ödenmemiş olan her faturayı, **özgün** düzenleme tarihi, vade tarihi ve numarasıyla `Sales Invoices` sekmesinde oluşturun.
 2. Bir fatura kısmen ödenmişse `Settings` → `Starting Balances` → `Sales Invoices` yolunu izleyin, `New Starting Balance` düğmesine tıklayın, faturayı seçin ve o güne kadar tahsil edilen tutarı `Partial payment` alanına girin.
@@ -106,6 +107,6 @@ Her şeyi girdiğinizde `Retained earnings`, başlangıçtaki varlıklar eksi y�
 
 ## Eski sisteminiz bir mizan dışa aktarabiliyorsa
 
-Onu kontrol listeniz olarak kullanın. Üzerindeki her bilanço satırı, yukarıdaki kısımlardan biri aracılığıyla Manager’a girmiş olmalıdır. Yıl sonu mizanındaki kâr ve zarar satırları zaten dağıtılmamış kârların içindedir ve girilmez.
+Onu kontrol listeniz olarak kullanın. Üzerindeki her bilanço satırı, yukarıdaki kısımlardan biri aracılığıyla Manager'a girmiş olmalıdır. Yıl sonu mizanındaki kâr ve zarar satırları zaten dağıtılmamış kârların içindedir ve girilmez.
 
-Yılın ortasında başlıyorsanız ve bu yılın o güne kadarki gelir ve giderlerini Manager’da görmek istiyorsanız, ya yıl başından bu yana olan işlemleri girin, ya da başlangıç tarihinizden bir önceki günün tarihiyle, her gelir ve gider hesabının yıl başından o güne kadarki toplamlarını içeren ve `Retained earnings` hesabıyla dengelenen tek bir yevmiye kaydı yapın.
+Yılın ortasında başlıyorsanız ve bu yılın o güne kadarki gelir ve giderlerini Manager'da görmek istiyorsanız, ya yıl başından bu yana olan işlemleri girin, ya da başlangıç tarihinizden bir önceki günün tarihiyle, her gelir ve gider hesabının yıl başından o güne kadarki toplamlarını içeren ve `Retained earnings` hesabıyla dengelenen tek bir yevmiye kaydı yapın.

@@ -1,6 +1,7 @@
 ---
 title: "Demonstrações financeiras"
 description: "Crie uma demonstração de resultados, um balanço, uma demonstração de fluxos de caixa e uma demonstração das alterações no capital próprio, com colunas comparativas."
+sourceHash: "3a6493047119"
 ---
 As demonstrações financeiras são os relatórios que entrega aos proprietários, aos bancos e às autoridades tributárias. Estão no separador `Reports`, em `Financial Statements`.
 
@@ -112,7 +113,7 @@ Em `General Ledger`:
 Por vezes precisa de uma demonstração de um período que nunca foi introduzido no Manager: um banco pede a demonstração de resultados do ano passado, ou pretende ter os anos anteriores como colunas comparativas. Se souber os totais, por exemplo a partir de uma folha de cálculo, não tem de introduzir todas as transações.
 
 1. Crie um movimento do diário com a data do último dia do período.
-2. Credite cada conta de receitas pelo seu total do período e debite cada conta de despesas pelo seu total.
+2. Credite cada conta de receita pelo seu total do período e debite cada conta de despesa pelo seu total.
 3. Equilibre o movimento com `Retained earnings`: um débito, se o período deu lucro.
 4. Crie o relatório `Profit and Loss Statement` para esse período. Repita para cada período anterior e acrescente-os como colunas comparativas.
 
@@ -128,7 +129,7 @@ Um orçamento é um plano para um período, que compara com o que realmente acon
 
 1. Clique em `Profit and Loss Statement (Actual vs Budget)` e, depois, em `New Report`.
 2. Introduza `From` e `To`, escolha uma opção em `Accounting method` e, se o orçamento for de uma só divisão, uma `Division`.
-3. Acrescente uma linha para cada conta de receitas e de despesas que está a orçamentar, com o respetivo `Amount` para o período. Introduza as receitas como números positivos e as despesas como números negativos.
+3. Acrescente uma linha para cada conta de receita e de despesas que está a orçamentar, com o respetivo `Amount` para o período. Introduza as receitas como números positivos e as despesas como números negativos.
 4. Opcionalmente, marque `Exclude zero balances` e `Round decimals`. Clique em `Create`.
 
 O relatório mostra os valores reais e os orçamentados lado a lado para esse período. Um relatório contém um só orçamento. Para ter um orçamento por mês, crie o primeiro e, depois, utilize `Clone` para cada mês seguinte e altere as datas e os valores.

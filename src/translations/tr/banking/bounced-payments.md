@@ -2,6 +2,7 @@
 title: "Karşılıksız çıkan ve geri alınan ödemeler"
 navTitle: "Karşılıksız ödemeler"
 description: "Bir müşterinin çeki ödenmeden iade edildiğinde veya banka, önceden kaydettiğiniz bir para yatırma işlemini geri aldığında ne yapmalısınız."
+sourceHash: "15e4fd83a520"
 ---
 Bir müşteriden tahsilat kaydettiniz. Sonra çek ödenmeden iade edildi veya banka para yatırma işlemini geri aldı. Müşterinin size borcu sürüyor ve defterleriniz bunu göstermelidir.
 
@@ -49,9 +50,9 @@ Banka yatırılan parayı kaydedip sonra geri aldıysa, ekstrenizde iki satır g
 | Alacaklar hesabı (müşteri) | 550.00 | |
 | Nakit & Nakit Benzerleri (banka hesabı) | | 550.00 |
 
-Fatura yeniden ödenmemiş duruma gelir ve vade tarihi geçmişse gecikmiş olarak görünür.
+Fatura yeniden ödenmemiş duruma gelir ve vade tarihi geçmişse vadesi geçmiş olarak görünür.
 
-Banka ekstrelerini içe aktarıyorsanız, geri alma işlemi kategorize edilmemiş bir ödeme olarak kendiliğinden gelir. Onu da aynı şekilde kategorize edin.
+Banka ekstrelerini içe aktarıyorsanız, geri alma işlemi kategorilenmemiş bir ödeme olarak kendiliğinden gelir. Onu da aynı şekilde kategorize edin.
 
 ### Fatura yoksa
 

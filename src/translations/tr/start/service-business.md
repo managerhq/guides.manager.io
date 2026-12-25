@@ -2,8 +2,9 @@
 title: "Tek kişilik bir hizmet işletmesi kurun"
 navTitle: "Tek kişilik hizmet işletmesi"
 description: "Serbest çalışanlar, danışmanlar, zanaatkârlar ve zamanını satan diğer kendi hesabına çalışanlar için bir kurulum. Hangi sekmeleri açmalı, hangi hesapları oluşturmalı ve neleri dışarıda bırakmalısınız."
+sourceHash: "dbb04d141310"
 ---
-Kendi hesabınıza çalışıyor ve hizmet satıyorsanız bu kurulum size uygundur: muhasebeci, avukat, danışman, tesisatçı, marangoz, tamirci, tasarımcı, yazılımcı. Stok tutmazsınız, çalışanınız yoktur, aldıklarınızın parasını çoğunlukla alırken ödersiniz ve ortağınız yoktur.
+Kendi hesabınıza çalışıyor ve hizmet satıyorsanız bu kurulum size uygundur: muhasebeci, avukat, danışman, tesisatçı, marangoz, tamirci, tasarımcı, yazılımcı. Stok tutmazsınız, personeliniz yoktur, aldıklarınızın parasını çoğunlukla alırken ödersiniz ve ortağınız yoktur.
 
 Teklif vermek, fatura kesmek, her iş için süreyi ve maliyetleri kaydetmek, gerekiyorsa vergi uygulamak ve ne kazandığınızı görmek istersiniz. Aşağıdakilerin tamamı yaklaşık yarım saat sürer.
 
@@ -27,7 +28,7 @@ Teklif vermek, fatura kesmek, her iş için süreyi ve maliyetleri kaydetmek, ge
 | Sekme veya ayar | Şu durumda ekleyin |
 |---|---|
 | `Sales Quotes` | Müşteriler siz işe başlamadan önce bir fiyat teklifi, keşif bedeli veya öneri bekliyor |
-| `Billable Time` | Saat başına ücret alıyorsunuz. Bkz. [Faturalanabilir süre ve faturalanabilir giderler](/sales/billable-time/) |
+| `Billable Time` | Saat başına ücret alıyorsunuz. Bkz. [Faturalanabilir süre ve faturalandırılabilir giderler](/sales/billable-time/) |
 | `Settings` → `Billable Expenses` | Bir müşteri adına malzeme veya başka masraflar için ödeme yapıyor ve bunları müşteriye yansıtıyorsunuz |
 | `Expense Claims` | İşletme giderlerini sık sık kişisel paranızla ödüyorsunuz. Bkz. [Gider talepleri](/purchases/expense-claims/) |
 | `Inter Account Transfers` | Birden fazla banka veya nakit hesabınız var ve aralarında para aktarıyorsunuz |
@@ -76,7 +77,7 @@ Hizmetleriniz için satış vergisi, KDV veya GST uygulamanız gerekiyorsa vergi
 | Bir müşteri fiyat sorar | Bir satış teklifi. Kabul ettiğinde faturayı oluşturmak için `Copy to` düğmesini kullanın |
 | Saat hesabıyla çalışırsınız | Çalıştıkça faturalanabilir süre. Müşteriye fatura keserken faturalayın |
 | Bir işi bitirirsiniz | Bir satış faturası |
-| Müşteri öder | Faturaya karşılık bir tahsilat. Bkz. [Ödeme alma](/sales/getting-paid/) |
+| Müşteri öder | Faturaya karşılık bir tahsilat. Bkz. [Tahsilat yapma](/sales/getting-paid/) |
 | İşletme için işletme hesabından bir şey satın alırsınız | Gider hesabına bir ödeme |
 | İşletme için kendi paranızla bir şey satın alırsınız | `Paid by` alanında kendinizin seçili olduğu bir gider talebi |
 | Tek bir müşterinin işi için malzeme satın alırsınız | Müşteri seçilerek `Billable expenses` hesabına bir ödeme |

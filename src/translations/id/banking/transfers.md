@@ -1,6 +1,7 @@
 ---
 title: "Transfer antar akun"
 description: "Pindahkan uang di antara akun bank dan kas Anda sendiri tanpa membuatnya tampak seperti pendapatan atau beban."
+sourceHash: "5e8de1d3eefe"
 ---
 Memindahkan uang dari satu akun Anda ke akun Anda yang lain tidak membuat bisnis lebih kaya atau lebih miskin. Perpindahan itu tidak boleh muncul sebagai pendapatan di satu akun dan beban di akun lainnya. Manager memiliki dokumen untuk itu: transfer antar akun.
 
@@ -14,7 +15,7 @@ Transfer yang umum:
 
 ## Mencatat transfer
 
-Aktifkan `Inter Account Transfers` melalui `Customize`. Buka tabulasi itu lalu klik `New Inter Account Transfer`.
+Aktifkan `Inter Account Transfers` melalui `Customize`. Buka tab itu lalu klik `New Inter Account Transfer`.
 
 | Kolom isian | Yang diisi |
 |---|---|
@@ -29,7 +30,7 @@ Jika salah satu akun dapat memiliki transaksi tertunda, setiap sisi memiliki kol
 
 Klik `Create`. Satu akun turun dan akun lainnya naik sebesar jumlah yang sama.
 
-Transfer tidak muncul di tabulasi `Receipts` atau `Payments`. Anda melihatnya di tabulasi `Inter Account Transfers` dan di daftar transaksi masing-masing dari kedua akun itu.
+Transfer tidak muncul di tab `Receipts` atau `Payments`. Anda melihatnya di tab `Inter Account Transfers` dan di daftar transaksi masing-masing dari kedua akun itu.
 
 Mencatat transfer tidak memindahkan uang apa pun. Anda tetap harus melakukan transfernya di bank, atau membawa uang tunainya.
 
@@ -55,7 +56,7 @@ Keduanya saling menghapus. `Inter Account Transfers` adalah akun perantara: uang
 Jika Anda hanya mengimpor rekening koran untuk salah satu dari kedua akun itu, catat transfernya sendiri sebagai transfer antar akun dan lewati baris hasil impornya. Kalau tidak, akun yang lain tidak akan pernah menerima sisinya.
 
 ::: warning Ada saldo di Transfer Antar Akun
-Jika `Inter Account Transfers` menampilkan saldo di tabulasi `Summary`, satu sisi dari suatu transfer belum ada: sebuah pembayaran dikategorikan ke sana tetapi penerimaan pasangannya tidak, atau jumlahnya berbeda. Klik saldonya untuk melihat transaksi-transaksinya dan menemukan yang tidak berpasangan.
+Jika `Inter Account Transfers` menampilkan saldo di tab `Summary`, satu sisi dari suatu transfer belum ada: sebuah pembayaran dikategorikan ke sana tetapi penerimaan pasangannya tidak, atau jumlahnya berbeda. Klik saldonya untuk melihat transaksi-transaksinya dan menemukan yang tidak berpasangan.
 :::
 
 Sebuah [aturan bank](/banking/bank-rules/) dapat melakukannya untuk Anda. Misalnya: keterangan memuat `TRANSFER TO SAVINGS`, akun `Inter Account Transfers`.

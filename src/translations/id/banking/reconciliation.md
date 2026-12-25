@@ -1,6 +1,7 @@
 ---
 title: "Rekonsiliasi bank"
 description: "Buktikan bahwa catatan Anda sesuai dengan rekening koran, dan temukan selisihnya jika tidak sesuai."
+sourceHash: "27eb22e19144"
 ---
 Merekonsiliasi berarti memeriksa bahwa saldo di Manager sama dengan saldo di rekening koran Anda pada tanggal yang sama. Rekonsiliasi menangkap transaksi yang terlewat, duplikat, jumlah yang salah, dan transaksi di akun yang salah. Lakukan untuk setiap akun, setiap kali rekening koran datang.
 
@@ -13,13 +14,13 @@ Manager menanganinya dengan tanggal kliring pada setiap transaksi (lihat [Akun b
 - **Saldo bersih pada suatu tanggal** = semua yang sudah diproses bank sampai tanggal itu. Inilah angka yang harus sama dengan rekening koran.
 - Transaksi **tertunda** sudah ada di pembukuan Anda tetapi belum ada di rekening koran.
 
-Berlatihlah dengan contoh di bawah. Contoh ini dimulai dengan satu kesalahan di pembukuan. Setelah Anda memperbaikinya, gunakan tombol "+ Tambah" di bagian atas untuk mencoba jumlah yang salah ketik, lalu cek yang belum diproses bank.
+Berlatihlah dengan contoh di bawah. Contoh ini dimulai dengan satu kesalahan di pembukuan. Setelah Anda memperbaikinya, gunakan tombol “+ Tambah” di bagian atas untuk mencoba jumlah yang salah ketik, lalu cek yang belum diproses bank.
 
 <div data-widget="reconciliation"></div>
 
 ## Merekonsiliasi akun
 
-Aktifkan tabulasi `Bank Reconciliations` melalui `Customize`.
+Aktifkan tab `Bank Reconciliations` melalui `Customize`.
 
 1. Buka `Bank Reconciliations` lalu klik `New Bank Reconciliation`.
 2. Masukkan:
@@ -91,4 +92,4 @@ Sedikitnya sebulan sekali, untuk setiap rekening bank dan kartu kredit. Jika And
 
 ## Setelah merekonsiliasi
 
-Tabulasi `Bank and Cash Accounts` menampilkan tanggalnya di `Last Bank Reconciliation`. Ketika satu periode penuh sudah direkonsiliasi dan diperiksa, pertimbangkan untuk menetapkan [tanggal penguncian](/accountants/lock-date/).
+Tab `Bank and Cash Accounts` menampilkan tanggalnya di `Last Bank Reconciliation`. Ketika satu periode penuh sudah direkonsiliasi dan diperiksa, pertimbangkan untuk menetapkan [tanggal penguncian](/accountants/lock-date/).

@@ -1,6 +1,7 @@
 ---
 title: "Conti di controllo"
 description: "Le righe dello stato patrimoniale che totalizzano clienti, fornitori, conti bancari e altri partitari, e come suddividerle."
+sourceHash: "9ddcd3f29660"
 ---
 Un conto di controllo è una riga dello stato patrimoniale che rappresenta molti saldi individuali.
 

@@ -1,6 +1,7 @@
 ---
 title: "Özel alanlar"
 description: "Formlara kendi alanlarınızı ekleyin: faturalarda sipariş numarası, müşterilerde vergi numarası, satırlarda seri numarası."
+sourceHash: "5227818c96b7"
 ---
 Manager'ın formlarında her işletmenin ihtiyaç duyduğu alanlar bulunur. Özel alanlar, yalnızca sizin işletmenizin ihtiyaç duyduğu alanları eklemenizi sağlar.
 
@@ -57,7 +58,7 @@ Satış teklifleri, siparişler, faturalar, alacak dekontları, sevk irsaliyeler
 | Belgelerde yazdırmak | `Show custom field on printed documents` seçeneği veya alanı bir [altbilgiye ya da temaya](/customize/themes-and-footers/) koymak |
 | Varsayılan bir değer vermek | Sekmedeki `Form Defaults` düğmesi |
 | Satışları ona göre raporlamak | `Reports` → `Sales Invoice Totals by Custom Field` |
-| Birçok kayıtta bir kerede doldurmak | `Batch Update`: bkz. [Listeler ve toplu araçlar](/customize/lists-and-bulk-tools/) |
+| Birçok kayıtta bir kerede doldurmak | `Batch Update`: bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/) |
 
 ## Müşterilerdeki özel alanlar belgelerine aktarılır
 

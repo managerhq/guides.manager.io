@@ -1,6 +1,7 @@
 ---
 title: "Faturas de venda"
 description: "Crie uma fatura, compreenda todas as opções do formulário e interprete os estados das faturas."
+sourceHash: "16e51014e493"
 ---
 Uma fatura de venda diz a um cliente quanto lhe deve e até quando. Na sua contabilidade faz duas coisas na data de emissão: lança a receita e lança o que o cliente lhe fica a dever.
 
@@ -55,7 +56,7 @@ Por baixo das linhas há uma lista de caixas de seleção. Cada uma ativa uma fu
 | `Early payment discount` | Oferece um desconto se a fatura for paga dentro de um certo número de dias |
 | `Late payment fees` | Cobra uma percentagem mensal se for paga com atraso. Consulte [Taxas de atraso e descontos de pagamento antecipado](/sales/late-fees-and-discounts/) |
 | `Total amount in base currency` | Para faturas em moeda estrangeira, imprime também o total na sua moeda |
-| `Custom title` | Substitui a palavra “Fatura” no topo, por exemplo por “Fatura fiscal” |
+| `Custom title` | Substitui a palavra “Factura” no topo, por exemplo por “Fatura fiscal” |
 | `Custom theme` | Usa outro modelo de apresentação. Consulte [Temas e rodapés](/customize/themes-and-footers/) |
 | `Hide` → `Due date`, `Balance due` | Deixa esses campos fora da fatura impressa |
 | `Show item images`, `Show tax amount column` | Acrescenta-os à fatura impressa |
@@ -66,7 +67,7 @@ Por baixo das linhas há uma lista de caixas de seleção. Cada uma ativa uma fu
 Clique em `Create`. Vê a fatura pronta.
 
 ::: tip Defina uma só vez
-Se marca as mesmas opções em todas as faturas, defina-as como padrão. Na lista `Sales Invoices` clique em `Form Defaults`, preencha o formulário tal como uma nova fatura deve começar e clique em `Update`. A numeração automática, as condições de pagamento e os rodapés são os casos habituais. Consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/).
+Se marca as mesmas opções em todas as faturas, defina-as como predefinição. Na lista `Sales Invoices` clique em `Form Defaults`, preencha o formulário tal como uma nova fatura deve começar e clique em `Update`. A numeração automática, as condições de pagamento e os rodapés são os casos habituais. Consulte [Listas e ferramentas em lote](/customize/lists-and-bulk-tools/).
 :::
 
 ## Partir de um documento existente

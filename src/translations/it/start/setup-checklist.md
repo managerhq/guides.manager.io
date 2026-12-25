@@ -2,6 +2,7 @@
 title: "Configurare l'azienda reale"
 navTitle: "Lista di controllo per la configurazione"
 description: "Una lista di controllo per configurare un'azienda reale in Manager, nell'ordine che riduce al minimo le correzioni successive."
+sourceHash: "f716d3b98d47"
 ---
 Questa lista va percorsa una volta sola. La maggior parte dei passaggi richiede un minuto. Ognuno rimanda alla guida che lo spiega.
 

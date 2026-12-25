@@ -1,6 +1,7 @@
 ---
 title: "Todas as configurações"
 description: "Referência: tudo o que existe no separador Configurações, pela ordem apresentada, com o que faz e o guia que o explica."
+sourceHash: "6cd77df801e3"
 ---
 O separador `Settings` mostra mosaicos por ordem alfabética. Os que estão em uso ficam no topo; os que ainda não utilizou aparecem esbatidos por baixo de uma linha. Alguns só aparecem quando um separador de que dependem está ativado.
 

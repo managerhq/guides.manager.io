@@ -1,6 +1,7 @@
 ---
 title: "Piano dei conti"
 description: "Come costruire l'elenco dei conti. Gruppi, subtotali, i conti che Manager aggiunge da sé e come la struttura determina i rendiconti."
+sourceHash: "ec0c81c82ef0"
 ---
 Il piano dei conti è l'elenco dei conti in cui vengono classificate le transazioni. In Manager è anche la struttura della scheda `Summary`, dello stato patrimoniale e del conto economico: l'ordine impostato qui è l'ordine in cui vengono mostrati.
 

@@ -1,6 +1,7 @@
 ---
 title: "Data de bloqueio"
 description: "Impeça que transações de um período concluído sejam adicionadas, alteradas ou eliminadas."
+sourceHash: "39a4e0c0ca23"
 ---
 Como o Manager calcula os relatórios a partir dos seus documentos, alterar um documento antigo altera relatórios antigos. Isso é útil enquanto um período está aberto e perigoso depois de ele ter sido reportado. A data de bloqueio protege os períodos concluídos.
 

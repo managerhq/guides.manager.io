@@ -1,6 +1,7 @@
 ---
 title: "Programı tanıyın"
 description: "Ekranın bölümleri ve her sekmede aynı şekilde çalışan düğmeler."
+sourceHash: "026399421cb0"
 ---
 Manager her ekranda aynı görünür. Bir sekmenin nasıl çalıştığını öğrendiğinizde hepsini öğrenmiş olursunuz.
 
@@ -28,7 +29,7 @@ Bu ilk ekrandır. İşletmelerinizi listeler. Birini açmak için adına tıklay
 | Sol taraf | Sekmeler. Bir sekmenin yanındaki sayı, içindeki kayıt sayısıdır |
 | Sekmelerin altı | Sekmeleri açıp kapatan `Customize` |
 | Sağ taraf | Üzerinde çalıştığınız sekme |
-| Her ekranın altı | Çalıştırdığınız Manager sürümü, gri renkte |
+| Her ekranın altı | Çalıştırdığınız Manager versiyonu, gri renkte |
 
 Üzerinde çalıştığınız sekmenin üstündeki satırda iki küçük simge durur:
 
@@ -54,9 +55,9 @@ Her iki tercih de işletmede saklanmaz, tarayıcınız tarafından hatırlanır.
 | `Edit columns` | Sağ altta | Listenin hangi sütunları hangi sırayla göstereceğini seçin |
 | `Form Defaults` | Sağ altta | Yeni kayıtların başlangıçta alacağı değerleri belirleyin |
 | `Batch Operations` | Sağ altta | Birçok kaydı tek seferde oluşturun, değiştirin veya silin |
-| `Copy to clipboard` | Sağ altta | Listeyi bir hesap tablosuna yapıştırabilmek için kopyalayın |
+| `Copy to clipboard` | Sağ altta | Listeyi bir elektronik tabloya yapıştırabilmek için kopyalayın |
 
-Son dördü [Listeler ve toplu araçlar](/customize/lists-and-bulk-tools/) kılavuzunda anlatılır.
+Son dördü [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/) kılavuzunda anlatılır.
 
 ## Form bir kayıt oluşturur veya değiştirir
 
@@ -99,7 +100,7 @@ Manager'daki hemen her toplam tıklanabilir. `Summary` sekmesinde bir bakiyeye t
 
 ## Ayarlar
 
-`Settings` sekmesi, alfabetik sırayla dizilmiş kutucuklardan oluşur. Zaten kullandıklarınız en üsttedir. Henüz kullanmadıklarınız bir çizginin altında, soluk renkte durur. Bazı kutucuklar ancak ait oldukları sekmeyi açtıktan sonra görünür: örneğin `Inventory Kits` için `Inventory Items` sekmesi gerekir. Listenin tamamı [Bütün ayarlar](/reference/settings/) kılavuzundadır.
+`Settings` sekmesi, alfabetik sırayla dizilmiş kutucuklardan oluşur. Zaten kullandıklarınız en üsttedir. Henüz kullanmadıklarınız bir çizginin altında, soluk renkte durur. Bazı kutucuklar ancak ait oldukları sekmeyi açtıktan sonra görünür: örneğin `Inventory Kits` için `Inventory Items` sekmesi gerekir. Listenin tamamı [Tüm ayarlar](/reference/settings/) kılavuzundadır.
 
 ## Yardım alma
 

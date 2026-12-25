@@ -2,8 +2,9 @@
 title: "Kuantitas yang dicatat Manager"
 navTitle: "Jenis kuantitas"
 description: "Kuantitas yang tersedia, yang dimiliki, yang akan dikirim, yang akan diterima, yang sudah dipesan, dan lainnya. Arti masing-masing, apa yang mengubahnya, dan simulator untuk mencobanya."
+sourceHash: "7a78d14c9cc2"
 ---
-Kebanyakan sistem stok menyimpan satu angka per item: berapa banyak yang ada. Manager menyimpan beberapa angka, karena pertanyaan "berapa banyak yang kita punya?" memiliki lebih dari satu jawaban yang jujur.
+Kebanyakan sistem stok menyimpan satu angka per item: berapa banyak yang ada. Manager menyimpan beberapa angka, karena pertanyaan “berapa banyak yang kita punya?” memiliki lebih dari satu jawaban yang jujur.
 
 Misalkan kemarin Anda menerbitkan faktur kepada pelanggan untuk 10 kursi, dan kursi-kursi itu masih ada di gudang Anda menunggu kurir. Berapa kursi yang Anda punya? Sepuluh kursi ada di sana. Tidak satu pun milik Anda. Manager menampilkan kedua fakta itu.
 
@@ -42,7 +43,7 @@ Catat dokumen untuk satu item dan perhatikan angka-angkanya.
 
 Contoh ini dimulai dengan empat dokumen dan empat kuantitas yang paling penting. Klik faktur pembelian, penerimaan barang, faktur penjualan, dan surat jalan, lalu cobalah dengan urutan yang tidak biasa: kirim sebelum membuat faktur, atau buat faktur sebelum barang datang.
 
-Setelah itu jelas, gunakan tombol "+ Tambah" di bagian atas contoh untuk memunculkan faktur yang memindahkan stok dalam satu langkah, lalu pesanan, lalu pemesanan ulang.
+Setelah itu jelas, gunakan tombol “+ Tambah” di bagian atas contoh untuk memunculkan faktur yang memindahkan stok dalam satu langkah, lalu pesanan, lalu pemesanan ulang.
 
 <div data-widget="inventory-qty"></div>
 
@@ -70,7 +71,7 @@ Setelah itu jelas, gunakan tombol "+ Tambah" di bagian atas contoh untuk memuncu
 | Pemindahan persediaan | – | −q di satu lokasi, +q di lokasi lain | – | – | – | – |
 | Pesanan produksi | Barang jadi +, bahan − | Sama | – | – | – | – |
 
-Penjualan tunai dan pembelian tunai langsung memindahkan barang: tidak ada tahap "akan dikirim" ketika pelanggan pulang membawa barangnya.
+Penjualan tunai dan pembelian tunai langsung memindahkan barang: tidak ada tahap “akan dikirim” ketika pelanggan pulang membawa barangnya.
 
 ### Cara pesanan dilepaskan
 
@@ -88,7 +89,7 @@ Pada faktur pembelian: `Also acts as goods receipt`.
 | Faktur penjualan | Barang langsung keluar dari `Qty on hand` | Barang tetap tersedia dan muncul di `Qty to deliver` sampai Anda memasukkan surat jalan |
 | Faktur pembelian | Barang langsung ditambahkan ke `Qty on hand` | Barang muncul di `Qty to receive` sampai Anda memasukkan penerimaan barang |
 
-Ini adalah pilihan pada setiap dokumen, bukan pengaturan untuk usaha atau item. Manager tidak melihat apakah tab `Delivery Notes` atau `Goods Receipts` diaktifkan.
+Ini adalah pilihan pada setiap dokumen, bukan pengaturan untuk bisnis atau item. Manager tidak melihat apakah tab `Delivery Notes` atau `Goods Receipts` diaktifkan.
 
 ::: warning Kesalahan persediaan yang paling umum
 Jika Anda tidak pernah mencentang kotak itu dan tidak pernah memasukkan surat jalan atau penerimaan barang, `Qty on hand` tidak beranjak dari angka awalnya, sedangkan `Qty to deliver` dan `Qty to receive` terus membesar tanpa batas. `Qty owned` tetap benar.

@@ -1,6 +1,7 @@
 ---
 title: "Códigos de imposto"
 description: "Configure o imposto sobre vendas, o IVA ou o GST. Taxas, impostos compostos, cobrança reversa e a conta em que o imposto se acumula."
+sourceHash: "c373a0837853"
 ---
 Se cobra imposto sobre vendas, IVA ou GST, ou se pode recuperar o imposto sobre aquilo que compra, é com códigos de imposto que informa o Manager disso. Um código de imposto é uma taxa com nome que se coloca numa linha de uma transação. O Manager calcula então o imposto e mantém um total corrente do que deve à autoridade tributária.
 
@@ -96,7 +97,7 @@ Configure isto como um código `Multiple rates` com dois componentes:
 | O imposto que o cliente vê | Por exemplo “GST” | 10 | A sua conta de imposto |
 | A parte com que fica | Deixe vazio | -3 | A mesma conta de imposto |
 
-Ao cliente são cobrados 10%. Só 7% ficam na conta de imposto. Os outros 3% são somados à conta de receitas da linha.
+Ao cliente são cobrados 10%. Só 7% ficam na conta de imposto. Os outros 3% são somados à conta de receita da linha.
 
 ::: example Uma venda de 100 com este código
 | Conta | Débito | Crédito |

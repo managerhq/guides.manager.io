@@ -1,6 +1,7 @@
 ---
 title: "Fatture d'acquisto"
 description: "Inserire le fatture inviate dai fornitori, in modo che il costo sia rilevato alla data giusta e si sappia quanto si deve."
+sourceHash: "27d4f869ecb0"
 ---
 Una fattura d'acquisto è una fattura di un fornitore che verrà pagata in seguito. Non la crea l'azienda: la crea il fornitore. La si inserisce in Manager perché la contabilità mostri il costo e il debito.
 

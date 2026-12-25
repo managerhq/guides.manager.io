@@ -1,6 +1,7 @@
 ---
 title: "Maaş bordroları"
 description: "Maaş bordrosu öğelerini ayarlayın, bir maaş bordrosu oluşturun, personele ödeme yapın ve kestiğiniz tutarları ilgili kurumlara ödeyin. Uygulamalı bir örnekle."
+sourceHash: "594e5123bd7a"
 ---
 Maaş bordrosu, bir personelin bir ücret döneminde ne kazandığını, ondan ne kesildiğini ve eline ne geçtiğini belirtir. Defterlerinizde ücret maliyetini ve personele, vergi dairesine ve diğerlerine olan borcunuzu kaydeder.
 

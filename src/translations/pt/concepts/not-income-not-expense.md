@@ -2,6 +2,7 @@
 title: "O que não é receita nem despesa"
 navTitle: "Nem receita, nem despesa"
 description: "Empréstimos, dinheiro do proprietário, equipamento, inventário, imposto que cobra e transferências entre contas. Onde pertence cada um e como registá-lo no Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 A maioria dos erros na contabilidade de um pequeno negócio resulta de colocar na demonstração de resultados algo que pertence ao balanço. O dinheiro que entra parece receita. O dinheiro que sai parece despesa. Muitas vezes não é nem uma coisa nem outra.
 

@@ -1,6 +1,7 @@
 ---
 title: "Sermaye hesapları"
 description: "Her işletme sahibinin işletmeye ne koyduğunu, ne çektiğini ve ne kazandığını izleyin."
+sourceHash: "7187821dab87"
 ---
 Sermaye hesabı, bir işletme sahibinin işletmedeki payını kaydeder. Şahıs işletmesi sahipleri, ortaklar ve sahipleri tarafından yönetilen benzer işletmelerin üyeleri için kullanın.
 

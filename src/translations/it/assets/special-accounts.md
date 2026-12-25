@@ -1,6 +1,7 @@
 ---
 title: "Conti speciali"
 description: "Uno strumento flessibile per finanziamenti, depositi, ritenute a garanzia e qualsiasi altra cosa per cui servono molti saldi separati."
+sourceHash: "d98f10bb54f2"
 ---
 A volte servono molti conti dello stesso tipo, ciascuno con il proprio saldo, che non sono né clienti, né fornitori, né dipendenti, né conti bancari. Creare per ognuno un conto separato nel piano dei conti appesantirebbe lo stato patrimoniale. I conti speciali risolvono il problema.
 

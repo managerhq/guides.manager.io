@@ -1,6 +1,7 @@
 ---
 title: "Elenchi e strumenti per operazioni in blocco"
 description: "Scegliere le colonne, impostare i valori predefiniti dei nuovi record, esportare in un foglio di calcolo e creare, modificare o eliminare molti record in una volta."
+sourceHash: "38eaa623057d"
 ---
 Quattro piccoli pulsanti in basso a destra in ogni elenco svolgono molto lavoro: `Edit columns`, `Form Defaults`, `Batch Operations` e `Copy to clipboard`.
 

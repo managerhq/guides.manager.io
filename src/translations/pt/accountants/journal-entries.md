@@ -1,6 +1,7 @@
 ---
 title: "Movimentos do diário"
 description: "Quando utilizar um movimento do diário, quando não o fazer, como preencher o formulário e ajustamentos comuns com exemplos práticos."
+sourceHash: "f523927e0799"
 ---
 Um movimento do diário é o único lugar do Manager onde os débitos e os créditos são escritos por si. Serve para ajustamentos que nenhum outro documento cobre.
 

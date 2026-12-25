@@ -18,7 +18,7 @@
   "interactiveTitle": "Memiliki contoh interaktif",
   "translated": "Halaman ini diterjemahkan secara otomatis dari bahasa Inggris.",
   "suggest": "Usulkan koreksi",
-  "labelHint": "Nama tombol, tabulasi, dan kolom ditampilkan sebagaimana tertulis di Manager dalam bahasa ini. Arahkan kursor ke salah satunya untuk melihatnya dalam bahasa Inggris.",
+  "labelHint": "Nama tombol, tab, dan kolom ditampilkan sebagaimana tertulis di Manager dalam bahasa ini. Arahkan kursor ke salah satunya untuk melihatnya dalam bahasa Inggris.",
   "inEnglish": "dalam bahasa Inggris",
   "home": {
     "description": "Pelajari perangkat lunak akuntansi Manager.io dari faktur pertama hingga laporan akhir tahun. Panduan dengan bahasa yang mudah dipahami, dilengkapi contoh interaktif, untuk pemilik bisnis dan akuntan.",
@@ -74,7 +74,7 @@
     },
     "inventory": {
       "title": "Persediaan",
-      "description": "Barang, kuantitas yang dilacak Manager, perhitungan biaya, lokasi, perakitan, dan produksi."
+      "description": "Item, kuantitas yang dicatat Manager, penetapan biaya, lokasi, kit, dan produksi."
     },
     "payroll": {
       "title": "Pegawai dan penggajian",
@@ -86,7 +86,7 @@
     },
     "tax": {
       "title": "Pajak",
-      "description": "Kode pajak, pajak pada faktur, laporan pajak, dan pemotongan pajak."
+      "description": "Kode pajak, pajak pada faktur, laporan pajak, dan potongan pajak penghasilan."
     },
     "currencies": {
       "title": "Multi-mata uang",
@@ -106,7 +106,7 @@
     },
     "reference": {
       "title": "Referensi",
-      "description": "Glosarium, apa yang diposting setiap transaksi, setiap tabulasi, dan setiap pengaturan."
+      "description": "Glosarium, apa yang diposting setiap transaksi, setiap tab, dan setiap pengaturan."
     }
   }
 }

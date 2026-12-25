@@ -1,6 +1,7 @@
 ---
 title: "Imposto nas transações"
 description: "Como colocar um código de imposto numa linha, valores com e sem imposto incluído e em que difere a caixa de seleção de um documento para outro."
+sourceHash: "faf4d62d41a2"
 ---
 Assim que tiver pelo menos um [código de imposto](/tax/tax-codes/), aparece uma coluna `Tax Code` nas linhas das suas transações. Escolha um código numa linha e o Manager calcula o imposto dessa linha.
 

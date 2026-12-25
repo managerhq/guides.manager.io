@@ -1,6 +1,7 @@
 ---
 title: "Her işlem hangi kayıtları oluşturur"
 description: "Başvuru: vergi, stok ve yabancı para etkileri dahil, Manager'ın her belge türünden türettiği borç ve alacak kayıtları."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager belgeleri saklar ve büyük defteri onlardan türetir. Bu sayfa, her belgenin hangi kayıtları oluşturduğunu listeler. Bir belgenin etkisini öngörmek, bir rakamı açıklamak veya [API](/admin/api/) üzerinden belge oluşturan bir yazılım yazarken bu sayfadan yararlanın.
 
@@ -164,11 +165,11 @@ Satın alma faturasının tersi: B `Accounts payable`; A satırın hesabı veya 
 
 | | Hesap | Tutar |
 |---|---|---|
-| B | Her kazanç kaleminin gider hesabı | Kazançlar |
-| A | Her kesinti kaleminin hesabı | Kesintiler |
+| B | Her kazanç öğesinin gider hesabı | Kazançlar |
+| A | Her kesinti öğesinin hesabı | Kesintiler |
 | A | `Employee clearing account` (personel) | Net ödeme = kazançlar − kesintiler |
-| B | Her katkı kaleminin gider hesabı | Katkılar |
-| A | Her katkı kaleminin yükümlülük hesabı | Katkılar |
+| B | Her katkı öğesinin gider hesabı | Katkılar |
+| A | Her katkı öğesinin yükümlülük hesabı | Katkılar |
 
 ## Varlıklar
 
@@ -244,7 +245,7 @@ Bunlar saklanmaz ve bir belgeye bağlı değildir. Bir rapor her çalıştığı
 | Kayıt | Ne yapar | Bkz. |
 |---|---|---|
 | Kârın öz kaynağa aktarılması | Bir gelir veya gider hesabına yapılan her kayıt, bilançodaki `Retained earnings` hesabında da sayılır | [Yıl sonu](/accountants/year-end/) |
-| Yabancı para değerlemesi | Yabancı para cinsinden her bakiyeyi, rapor tarihi veya öncesindeki en son kurla yeniden değerler; fark `Foreign exchange gains (losses)` hesabına gider | [Kur kazançları ve zararları](/currencies/gains-and-losses/) |
+| Yabancı para değerlemesi | Yabancı para cinsinden her bakiyeyi, rapor tarihi veya öncesindeki en son kurla yeniden değerler; fark `Foreign exchange gains (losses)` hesabına gider | [Kur farkı kazançları ve zararları](/currencies/gains-and-losses/) |
 | Yatırım değerlemesi | Her yatırımı miktar × en son piyasa fiyatı üzerinden yeniden değerler; fark `Investment gains (losses)` hesabına gider | [Yatırımlar](/assets/investments/) |
 | Negatif stok | Sahip olunan miktarı sıfır veya negatif olan ürünlerin değerini `Inventory on hand` hesabından `Negative inventory clearing` hesabına taşır | [Stok sorunları](/inventory/troubleshooting/) |
 | Otomatik fatura eşleştirme | Fatura belirtmeyen tahsilatları, ödemeleri ve alacakları vade tarihi sırasıyla faturalara uygular | [Tahsilat yapma](/sales/getting-paid/) |

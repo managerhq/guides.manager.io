@@ -1,6 +1,7 @@
 ---
 title: "Hesaplar arası transferler"
 description: "Kendi banka ve nakit hesaplarınız arasında, gelir veya gider gibi görünmesine yol açmadan para aktarın."
+sourceHash: "5e8de1d3eefe"
 ---
 Hesaplarınızın birinden diğerine para aktarmak işletmeyi ne zenginleştirir ne de yoksullaştırır. Bu hareket bir hesapta gelir, diğerinde gider olarak görünmemelidir. Manager'da bunun için bir belge vardır: hesaplar arası transfer.
 

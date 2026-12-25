@@ -1,6 +1,7 @@
 ---
 title: "Regole bancarie"
 description: "Come insegnare a Manager a categorizzare da solo le transazioni bancarie importate, in base alle parole contenute nella loro descrizione."
+sourceHash: "aab639849be3"
 ---
 Una regola bancaria dice: «quando una transazione importata ha questo aspetto, categorizzala così». Dopo qualche mese passato a creare regole, la maggior parte di ogni importazione si categorizza da sola.
 

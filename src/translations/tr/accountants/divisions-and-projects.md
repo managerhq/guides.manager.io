@@ -1,8 +1,9 @@
 ---
 title: "Bölümler ve projeler"
 description: "İşletmenin bir parçasının kârını görmenin iki yolu. Şubeler gibi kalıcı parçalar için bölümler, başı ve sonu olan işler için projeler."
+sourceHash: "bb71ad9292a0"
 ---
-Tek bir defter seti yine de “Sydney şubesi nasıl gidiyor?” ya da “Smith tadilatından para kazandık mı?” sorularını yanıtlayabilir. Manager’da bunun için iki araç vardır.
+Tek bir defter seti yine de “Sydney şubesi nasıl gidiyor?” ya da “Smith tadilatından para kazandık mı?” sorularını yanıtlayabilir. Manager'da bunun için iki araç vardır.
 
 | | Bölümler | Projeler |
 |---|---|---|
@@ -31,7 +32,7 @@ Bir bölüm oluşturulduktan sonra, iki tür yerde bir `Division` alanı belirir
 
 - banka ve nakit hesapları
 - müşteriler ve satıcılar
-- personeller
+- personel
 - maddi ve maddi olmayan duran varlıklar
 - envanter ürünleri
 - sermaye hesapları ve özel hesaplar

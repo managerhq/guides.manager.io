@@ -1,10 +1,11 @@
 ---
 title: "Pelanggan"
 description: "Tambahkan orang dan badan usaha yang membeli dari Anda secara kredit, baca berapa utang masing-masing, dan kirimkan laporan pelanggan."
+sourceHash: "66e975dfe4be"
 ---
-Pelanggan di Manager adalah pihak yang Anda kirimi faktur dan yang membayar belakangan. Anda tidak perlu membuat data pelanggan untuk orang yang membayar di tempat: catat sebuah [penerimaan](/banking/receipts-and-payments/) dan ketik namanya.
+Pelanggan di Manager adalah pihak yang Anda kirimi faktur dan yang membayar belakangan. Anda tidak perlu membuat catatan pelanggan untuk orang yang membayar di tempat: catat sebuah [penerimaan](/banking/receipts-and-payments/) dan ketik namanya.
 
-Aktifkan tabulasi `Customers` melalui `Customize`.
+Aktifkan tab `Customers` melalui `Customize`.
 
 ## Menambah pelanggan
 
@@ -17,7 +18,7 @@ Buka `Customers`, klik `New Customer`, isi formulirnya, lalu klik `Create`.
 | `Credit limit` | Jumlah tertinggi piutang yang bersedia Anda tanggung. Manager menampilkan sisa kredit yang masih tersedia. Manager tidak mencegah Anda membuat faktur yang melampauinya |
 | `Currency` | Ditampilkan jika Anda memakai mata uang asing. Setiap penawaran, pesanan, faktur, dan nota kredit untuk pelanggan ini lalu memakai mata uang tersebut |
 | `Billing address` | Diisikan secara otomatis pada penawaran, pesanan, faktur, dan nota kredit |
-| `Delivery address` | Diisikan pada surat jalan. Ditampilkan jika Anda memakai tabulasi `Delivery Notes` |
+| `Delivery address` | Diisikan pada surat jalan. Ditampilkan jika Anda memakai tab `Delivery Notes` |
 | `Email` | Dipakai saat Anda mengirim dokumen kepada pelanggan lewat email |
 | `Division` | Ditampilkan jika Anda memakai divisi |
 | `Control account` | Ditampilkan jika Anda membuat akun pengontrol kustom untuk pelanggan |
@@ -77,7 +78,7 @@ Klik laporannya, lalu `New Report`, pilih pelanggan dan tanggalnya, lalu `Create
 Laporan pelanggan tidak berpengaruh pada pembukuan Anda. Pada laporan transaksi, faktur adalah debit (utang pelanggan bertambah) dan pembayaran adalah kredit (utang pelanggan berkurang).
 
 ::: note Penjualan tunai tidak muncul di laporan pelanggan
-Laporan pelanggan menampilkan apa yang melewati saldo `Accounts receivable` pelanggan. Penjualan yang hanya dicatat sebagai penerimaan ke akun pemasukan tidak pernah menyentuh saldo itu, sehingga tidak muncul, meskipun Anda memilih pelanggan tersebut di `Paid by`.
+Laporan pelanggan menampilkan apa yang melewati saldo `Accounts receivable` pelanggan. Penjualan yang hanya dicatat sebagai penerimaan ke akun pendapatan tidak pernah menyentuh saldo itu, sehingga tidak muncul, meskipun Anda memilih pelanggan tersebut di `Paid by`.
 :::
 
 ## Siapa yang berutang kepada Anda, dan seberapa terlambat
@@ -120,4 +121,4 @@ Siapa pun yang memperoleh alamat itu melihat dokumen yang sama, lengkap dengan h
 
 ## Pemasok yang juga pelanggan
 
-Buat datanya satu kali di masing-masing tabulasi. Dari layar `View` pelanggan, `Copy to` → `New Supplier` menyalin rinciannya ke sana. Kedua saldonya dicatat terpisah. Untuk mengompensasikan yang satu dengan yang lain, lihat [Membayar pemasok](/purchases/paying-suppliers/).
+Buat catatannya satu kali di masing-masing tab. Dari layar `View` pelanggan, `Copy to` → `New Supplier` menyalin rinciannya ke sana. Kedua saldonya dicatat terpisah. Untuk mengompensasikan yang satu dengan yang lain, lihat [Membayar pemasok](/purchases/paying-suppliers/).

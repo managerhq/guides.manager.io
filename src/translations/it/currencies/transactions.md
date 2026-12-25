@@ -1,6 +1,7 @@
 ---
 title: "Transazioni in valuta estera"
 description: "Fatture, incassi, pagamenti e trasferimenti che coinvolgono una valuta estera, compreso il pagamento di una fattura estera da un conto bancario nella valuta di riferimento."
+sourceHash: "0b6732fe6993"
 ---
 Inserire una transazione in valuta estera è come inserirne una qualsiasi, con uno o due campi in più. Quali campi compaiono dipende dalle valute degli elementi coinvolti.
 

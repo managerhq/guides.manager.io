@@ -1,6 +1,7 @@
 ---
 title: "Clientes"
 description: "Adicione as pessoas e empresas a quem vende a crédito, veja quanto cada uma deve e envie extratos."
+sourceHash: "66e975dfe4be"
 ---
 No Manager, um cliente é alguém a quem envia faturas e que paga mais tarde. Não precisa de criar um cliente para quem paga no ato: lance um [recibo](/banking/receipts-and-payments/) e escreva o nome da pessoa.
 

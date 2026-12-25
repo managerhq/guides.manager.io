@@ -1,6 +1,7 @@
 ---
 title: "Saldos iniciais"
 description: "Como trazer uma empresa já existente para o Manager. Escolher uma data de início e introduzir o que tinha e o que devia nesse dia."
+sourceHash: "54928ee58f72"
 ---
 Uma empresa acabada de criar não tem nada a trazer: ignore este guia. Uma empresa que já existe tem saldos bancários, faturas por pagar, mercadorias, equipamento e dívidas no dia em que começa a utilizar o Manager. Esses são os seus saldos iniciais.
 
@@ -31,7 +32,7 @@ Vá a `Settings` → `Starting Balances`. O ecrã apresenta uma secção para ca
 | `Balance Sheet Accounts` | Para as contas criadas por si: `Debit` ou `Credit`, e o valor |
 | `Exchange Rates` | A taxa de cada moeda estrangeira no início |
 
-As contas de receitas e de despesas não têm saldos iniciais. Começam do zero.
+As contas de receita e de despesas não têm saldos iniciais. Começam do zero.
 
 ::: tip Débito ou crédito?
 Os ativos são débitos. Os passivos e o capital próprio são créditos. Assim, um empréstimo que deve é um crédito. Os salários que deve a um trabalhador são um crédito. O dinheiro que um trabalhador lhe deve é um débito.
@@ -108,4 +109,4 @@ Se a conta `Retained earnings` diferir do sistema antigo, falta alguma coisa, al
 
 Utilize-o como lista de verificação. Cada linha de balanço que nele consta tem de chegar ao Manager através de uma das secções acima. As linhas de resultados de um balancete de fim de exercício já estão dentro dos lucros acumulados e não são introduzidas.
 
-Se começar a meio de um ano e pretender ter no Manager as receitas e as despesas deste ano até à data, introduza as transações desde o início do ano ou lance um único movimento do diário, com a data do dia anterior à sua data de início, com os totais acumulados no ano de cada conta de receitas e de despesas, tendo como contrapartida a conta `Retained earnings`.
+Se começar a meio de um ano e pretender ter no Manager as receitas e as despesas deste ano até à data, introduza as transações desde o início do ano ou lance um único movimento do diário, com a data do dia anterior à sua data de início, com os totais acumulados no ano de cada conta de receita e de despesas, tendo como contrapartida a conta `Retained earnings`.

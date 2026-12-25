@@ -1,8 +1,9 @@
 ---
 title: "Muhasebeciler için Manager"
-description: "Çift taraflı kaydı zaten biliyorsanız Manager’da neler farklıdır? Büyük defter, kontrol hesapları, yıl sonu ve sizi şaşırtacak şeyler."
+description: "Çift taraflı kaydı zaten biliyorsanız Manager'da neler farklıdır? Büyük defter, kontrol hesapları, yıl sonu ve sizi şaşırtacak şeyler."
+sourceHash: "4dc3ee6ed1d7"
 ---
-Başka muhasebe programları kullandıysanız Manager’ın büyük bölümü size tanıdık gelecektir. Birkaç tasarım kararı ise, başlamadan önce bilmeye değecek kadar farklıdır. Bu sayfa onları sıralar ve ayrıntılara bağlantı verir.
+Başka muhasebe programları kullandıysanız Manager'ın büyük bölümü size tanıdık gelecektir. Birkaç tasarım kararı ise, başlamadan önce bilmeye değecek kadar farklıdır. Bu sayfa onları sıralar ve ayrıntılara bağlantı verir.
 
 ## Büyük defter saklanmaz, türetilir
 
@@ -23,7 +24,7 @@ Kâr ve zarar tablosu yalnızca iki tarih arasındaki gelir ve gider hesapların
 
 ## Yardımcı defterler kendiliğinden kontrol hesabıdır
 
-Müşteriler, satıcılar, banka hesapları, personeller, envanter ürünleri, duran varlıklar, yatırımlar, sermaye hesapları ve özel hesaplar yardımcı defterlerdir. Her biri, ilk kayıt eklendiğinde Manager’ın oluşturduğu bir kontrol hesabında toplanır: `Accounts receivable`, `Accounts payable`, `Cash & cash equivalents`, `Employee clearing account`, `Inventory on hand` ve benzerleri.
+Müşteriler, satıcılar, banka hesapları, personel, envanter ürünleri, duran varlıklar, yatırımlar, sermaye hesapları ve özel hesaplar yardımcı defterlerdir. Her biri, ilk kayıt eklendiğinde Manager'ın oluşturduğu bir kontrol hesabında toplanır: `Accounts receivable`, `Accounts payable`, `Cash & cash equivalents`, `Employee clearing account`, `Inventory on hand` ve benzerleri.
 
 - Alt hesabı belirtmeden bir kontrol hesabına kayıt yapamazsınız. `Accounts receivable` seçilen bir satır müşteriyi sorar. Alt hesap eksikse tutar `Suspense` satırına gider.
 - Yardımcı defter her zaman kontrol hesabını tutar, çünkü ikisi aynı veridir.
@@ -49,13 +50,13 @@ Bir müşteri için fatura seçilmeden `Accounts receivable` satırına kaydedil
 
 ## Yabancı para, kayıtla değil raporlarda yeniden değerlenir
 
-Yabancı para cinsinden bakiyeler (banka hesapları, müşteriler, satıcılar, personeller, özel hesaplar), bir rapor her çalıştırıldığında rapor tarihindeki ya da ondan önceki en son döviz kuruyla yeniden hesaplanır. Fark `Foreign exchange gains (losses)` hesabına gider. Hiçbir zaman yeniden değerleme yevmiye kaydı yapmazsınız. Gerçekleşmiş ve gerçekleşmemiş tutarlar kâr ve zarar tablosunda ayrılmaz. Gerçekleşmiş kısmı ayrı bir rapor verir. Bkz. [Kur farkı kazançları ve zararları](/currencies/gains-and-losses/).
+Yabancı para cinsinden bakiyeler (banka hesapları, müşteriler, satıcılar, personel, özel hesaplar), bir rapor her çalıştırıldığında rapor tarihindeki ya da ondan önceki en son döviz kuruyla yeniden hesaplanır. Fark `Foreign exchange gains (losses)` hesabına gider. Hiçbir zaman yeniden değerleme yevmiye kaydı yapmazsınız. Gerçekleşmiş ve gerçekleşmemiş tutarlar kâr ve zarar tablosunda ayrılmaz. Gerçekleşmiş kısmı ayrı bir rapor verir. Bkz. [Kur farkı kazançları ve zararları](/currencies/gains-and-losses/).
 
 ## Stok: sürekli envanter, sizin çalıştırdığınız bir maliyetlendirme adımıyla
 
 Stok, sürekli envanter yöntemiyle izlenir. Alışlar `Inventory on hand` hesabını borçlandırır. Satışlar, tarihli bir birim maliyeti kullanarak satışların maliyetini fatura tarihinde kaydeder. Bu birim maliyetler kendiliğinden güncel tutulmaz: `Inventory Cost Correction` işlevini siz çalıştırırsınız. Bu işlev işlem geçmişinden hareketli ağırlıklı ortalamayı hesaplar ve birim maliyetleri günceller. Siz bunu yapana kadar, birim maliyeti olmayan bir ürünün satışları sıfır maliyet kaydeder. Bkz. [Stok maliyetlendirme](/inventory/costing/).
 
-Miktarlar iki boyutta, mülkiyet ve fiziksel konum olarak izlenir. Böylece faturalanmış ama teslim edilmemiş mallar görülebilir. Bkz. [Manager’ın izlediği miktarlar](/inventory/quantities/).
+Miktarlar iki boyutta, mülkiyet ve fiziksel konum olarak izlenir. Böylece faturalanmış ama teslim edilmemiş mallar görülebilir. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
 
 ## Amortisman planlanmaz, girilir
 
@@ -63,12 +64,12 @@ Otomatik amortisman çalıştırması yoktur. Bir çalışma tablosu raporu, tut
 
 ## Başlangıç bakiyelerinin tarihi yoktur
 
-Açılış bakiyeleri `Settings` → `Starting Balances` altında girilir. Tarihli her işlemden önce yer alırlar ve her birinin karşılığı `Retained earnings` hesabıdır. Bu yüzden denkleştirilmesi gereken bir açılış yevmiye kaydı yoktur. Alacaklar ve borçlar, ödenmemiş faturalar olarak tek tek alınır. Bkz. [Başlangıç bakiyeleri](/accountants/starting-balances/).
+Başlangıç bakiyeleri `Settings` → `Starting Balances` altında girilir. Tarihli her işlemden önce yer alırlar ve her birinin karşılığı `Retained earnings` hesabıdır. Bu yüzden denkleştirilmesi gereken bir açılış yevmiye kaydı yoktur. Alacaklar ve borçlar, ödenmemiş faturalar olarak tek tek alınır. Bkz. [Başlangıç bakiyeleri](/accountants/starting-balances/).
 
 ## Müşterilerle çalışma
 
 - Masaüstü sürümünü kullanan bir müşteri size bir yedek dosyası gönderebilir. Siz onu içe aktarır, çalışır ve bir yedeği geri gönderirsiniz. Aynı anda yalnızca biriniz veri girmelidir.
-- Sunucu ya da bulut sürümünde müşteri sizi kullanıcı olarak ekler. Bkz. [Kullanıcılar ve yetkiler](/admin/users-and-permissions/).
+- Sunucu ya da bulut sürümünde müşteri sizi kullanıcı olarak ekler. Bkz. [Kullanıcılar ve izinler](/admin/users-and-permissions/).
 - Toplu değişiklikler, bir listeyi bir elektronik tabloya kopyalayıp düzenleyerek ve geri yapıştırarak yapılır. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
 
 ## Hızlı başvuru
@@ -78,6 +79,6 @@ Açılış bakiyeleri `Settings` → `Starting Balances` altında girilir. Tarih
 | Mizanı görmek | `Reports` → `Trial Balance` |
 | Tek bir hesabın defterini görmek | `Summary` sekmesinde bakiyesine tıklayın ya da `Reports` → `General Ledger Transactions` |
 | Bir düzeltme kaydetmek | `Journal Entries` |
-| Bir belgenin neyi kaydettiğini görmek | [Her işlem neyi kaydeder](/reference/postings/) |
+| Bir belgenin neyi kaydettiğini görmek | [Her işlem hangi kayıtları oluşturur](/reference/postings/) |
 | Bir dönemi kilitlemek | `Settings` → `Lock Date` |
 | Kimin neyi değiştirdiğini görmek | `History`, işletmenin içinde sağ üstte |

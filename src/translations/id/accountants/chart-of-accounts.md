@@ -1,8 +1,9 @@
 ---
 title: "Bagan akun"
 description: "Cara menyusun daftar akun Anda. Kelompok, subtotal, akun yang ditambahkan Manager dengan sendirinya, dan bagaimana susunannya menentukan laporan Anda."
+sourceHash: "ec0c81c82ef0"
 ---
-Bagan akun adalah daftar akun tempat transaksi Anda dikelompokkan. Di Manager, bagan akun juga menjadi susunan tabulasi `Summary`, neraca, dan laporan laba rugi Anda: urutan yang Anda atur di sini adalah urutan tampilnya di sana.
+Bagan akun adalah daftar akun tempat transaksi Anda dikelompokkan. Di Manager, bagan akun juga menjadi susunan tab `Summary`, neraca, dan laporan laba rugi Anda: urutan yang Anda atur di sini adalah urutan tampilnya di sana.
 
 Buka bagan akun melalui `Settings` → `Chart of Accounts`.
 
@@ -13,7 +14,7 @@ Layar ini terdiri atas dua panel.
 | Panel | Isi | Tombol |
 |---|---|---|
 | `Balance Sheet` | Tiga judul tetap: `Assets`, `Liabilities`, `Equity` | `New Group`, `New Account` |
-| `Profit and Loss Statement` | Kelompok serta akun pemasukan dan beban Anda | `New Group`, `New Account`, `New Total` |
+| `Profit and Loss Statement` | Kelompok serta akun pendapatan dan beban Anda | `New Group`, `New Account`, `New Total` |
 
 Setiap baris memiliki tombol `Edit` dan panah untuk memindahkannya ke atas atau ke bawah.
 
@@ -34,7 +35,7 @@ Bagan akun menentukan apa saja yang dapat ditunjukkan laporan Anda, jadi luangka
 Buat bisnis kedua, susun bagan akunnya di sana, dan masukkan beberapa transaksi yang umum terjadi. Lihat `Summary` dan laporan-laporannya. Membuang bisnis percobaan lebih mudah daripada menata ulang pembukuan yang sesungguhnya.
 :::
 
-## Menambah akun pemasukan atau beban
+## Menambah akun pendapatan atau beban
 
 1. Di sisi `Profit and Loss Statement`, klik `New Account`.
 2. Isi formulirnya, lalu klik `Create`.
@@ -61,12 +62,12 @@ Kelompok mengumpulkan akun-akun di bawah satu judul dengan subtotal. Saat membua
 
 | Baris | Jenis |
 |---|---|
-| Penjualan | Kelompok pemasukan |
-| Harga pokok penjualan | Kelompok beban |
+| Penjualan | Kelompok pendapatan |
+| Biaya pokok penjualan | Kelompok beban |
 | **Laba kotor** | Jumlah |
 | Beban usaha | Kelompok beban |
 | **Laba usaha** | Jumlah |
-| Pemasukan lain-lain | Kelompok pemasukan |
+| Pendapatan lain-lain | Kelompok pendapatan |
 | Beban keuangan | Kelompok beban |
 | **Laba (rugi) bersih** | Jumlah akhir, selalu ada. Namanya dapat Anda ganti |
 
@@ -80,12 +81,12 @@ Sebelum membuat akun neraca, periksa dulu apakah Manager sudah memiliki fitur un
 
 | Untuk | Gunakan ini, bukan akun biasa |
 |---|---|
-| Rekening bank, kas, kartu kredit | Tabulasi `Bank and Cash Accounts` |
+| Rekening bank, kas, kartu kredit | Tab `Bank and Cash Accounts` |
 | Uang yang harus dibayar pelanggan kepada Anda | `Customers` dan `Sales Invoices` |
 | Uang yang harus Anda bayar kepada pemasok | `Suppliers` dan `Purchase Invoices` |
 | Peralatan dan kendaraan | `Fixed Assets` |
 | Stok barang | `Inventory Items` |
-| Setoran dan penarikan pemilik | `Capital Accounts` |
+| Setoran dan pengambilan dana pemilik | `Capital Accounts` |
 | Banyak pinjaman atau uang jaminan yang sejenis | `Special Accounts` |
 | Gaji yang masih harus dibayar kepada pegawai | `Employees` dan `Payslips` |
 
@@ -105,7 +106,7 @@ Ketika Anda mulai menggunakan sebuah fitur, akun-akun yang dibutuhkannya muncul 
 | `Cash & cash equivalents` | Anda menambahkan rekening bank atau akun kas |
 | `Accounts receivable` | Anda menambahkan pelanggan |
 | `Accounts payable` | Anda menambahkan pemasok |
-| `Inventory on hand`, `Inventory - sales`, `Inventory - cost` | Anda menambahkan persediaan barang |
+| `Inventory on hand`, `Inventory - sales`, `Inventory - cost` | Anda menambahkan item persediaan |
 | `Tax payable` | Anda menambahkan kode pajak yang memiliki tarif |
 | `Employee clearing account` | Anda menambahkan pegawai |
 | `Fixed assets, at cost`, `Fixed assets, accumulated depreciation`, `Fixed assets - depreciation` | Anda menambahkan aset tetap |
@@ -115,7 +116,7 @@ Ketika Anda mulai menggunakan sebuah fitur, akun-akun yang dibutuhkannya muncul 
 Daftar lengkapnya ada di [Akun bawaan](/reference/built-in-accounts/).
 
 ::: tip Atur akun bawaan lebih awal
-Akun bawaan baru muncul setelah fiturnya memiliki satu data. Untuk menempatkan, mengganti nama, dan memberinya kode sebelum Anda mulai, tambahkan satu data sekarang: sebuah rekening bank, seorang pelanggan, sebuah aset tetap. Akunnya akan muncul dan dapat Anda atur.
+Akun bawaan baru muncul setelah fiturnya memiliki satu catatan. Untuk menempatkan, mengganti nama, dan memberinya kode sebelum Anda mulai, tambahkan satu catatan sekarang: sebuah rekening bank, seorang pelanggan, sebuah aset tetap. Akunnya akan muncul dan dapat Anda atur.
 :::
 
 ## Mengatur urutan
@@ -125,7 +126,7 @@ Gunakan panah di setiap baris untuk memindahkan akun dan kelompok. Urutan di sin
 ## Mengubah bagan akun di kemudian hari
 
 - **Mengganti nama atau memindahkan** akun aman dilakukan kapan saja. Laporan untuk periode sebelumnya memakai nama dan tempat yang baru, karena buku besar dihitung ulang setiap kali.
-- **Menggabungkan** dua akun: tidak ada tombol untuk menggabungkan. Gunakan `Batch Recode` di tabulasi yang berisi transaksi, atau fitur cari dan kodekan ulang, untuk memindahkan transaksi dari satu akun ke akun lainnya, lalu hapus akun yang sudah kosong. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
+- **Menggabungkan** dua akun: tidak ada tombol untuk menggabungkan. Gunakan `Batch Recode` di tab yang berisi transaksi, atau fitur cari dan kodekan ulang, untuk memindahkan transaksi dari satu akun ke akun lainnya, lalu hapus akun yang sudah kosong. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
 - **Menghapus** akun hanya dapat dilakukan jika tidak ada yang menggunakannya. Jika masih digunakan, tandai akun itu sebagai `Inactive`.
 
 ## Bagan akun siap pakai

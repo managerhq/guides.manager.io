@@ -1,8 +1,9 @@
 ---
 title: "Sunucu sürümü"
 description: "Manager'ı kendi bilgisayarınızda çalıştırın; böylece tüm ekibiniz onu tarayıcılarından kullanabilsin. Kurulum, seçenekler ve bakım."
+sourceHash: "6dc7d03bb100"
 ---
-Sunucu sürümü, Manager'ın sizin denetiminizdeki bir bilgisayarda özel bir web sitesi olarak çalışan hâlidir. Ekibinizdeki herkes onu bir web tarayıcısında açar ve aynı şirketlerde aynı anda çalışır.
+Sunucu sürümü, Manager'ın sizin denetiminizdeki bir bilgisayarda özel bir web sitesi olarak çalışan hâlidir. Ekibinizdeki herkes onu bir web tarayıcısında açar ve aynı işletmelerde aynı anda çalışır.
 
 Kendiniz bir sunucu işletmek istemiyorsanız, [bulut sürümü](https://www.manager.cloud) aynı şeyin sizin için barındırılan hâlidir.
 
@@ -63,11 +64,11 @@ Ayrıca her kullanıcı için çok faktörlü kimlik doğrulamayı açın.
 
 ## Veriler nerede
 
-Sunucunun başlarken ekrana yazdığı veri klasöründe. Varsayılan olarak bu, sunucuyu çalıştıran hesabın Belgeler klasörünün içindeki `Manager.io` klasörüdür. İçinde neler olduğunu öğrenmek için bkz. [Şirketi taşıma](/admin/moving-data/).
+Sunucunun başlarken ekrana yazdığı veri klasöründe. Varsayılan olarak bu, sunucuyu çalıştıran hesabın Belgeler klasörünün içindeki `Manager.io` klasörüdür. İçinde neler olduğunu öğrenmek için bkz. [İşletmeyi taşıma](/admin/moving-data/).
 
 ## Yedekleme
 
-**Veri klasörünün tamamını** düzenli olarak yedekleyin: şirketler, ek dosyalar ve kullanıcılar. Onu başka bir makineye veya bulut depolamaya kopyalayın. Şirketler tek tek, tarayıcıdan `Backup` düğmesiyle de yedeklenebilir. Bkz. [Yedekleme ve geri yükleme](/admin/backup/).
+**Veri klasörünün tamamını** düzenli olarak yedekleyin: işletmeler, ek dosyalar ve kullanıcılar. Onu başka bir makineye veya bulut depolamaya kopyalayın. İşletmeler tek tek, tarayıcıdan `Backup` düğmesiyle de yedeklenebilir. Bkz. [Yedekleme ve geri yükleme](/admin/backup/).
 
 ## Güncelleme
 
@@ -76,7 +77,7 @@ Sunucunun başlarken ekrana yazdığı veri klasöründe. Varsayılan olarak bu,
 3. Program dosyalarını yeni versiyonla değiştirin. Docker kullanıyorsanız yeni imajı çekin ve kapsayıcıyı yeniden oluşturun.
 4. Sunucuyu başlatın.
 
-Veri klasörünüz programdan ayrıdır ve ona dokunulmaz. Şirketler ilk açıldıklarında yükseltilir. Sonrasında eski bir versiyona dönemezsiniz; önce yedek almanızın nedeni budur.
+Veri klasörünüz programdan ayrıdır ve ona dokunulmaz. İşletmeler ilk açıldıklarında yükseltilir. Sonrasında eski bir versiyona dönemezsiniz; önce yedek almanızın nedeni budur.
 
 ## Unutulan yönetici parolası
 
@@ -88,4 +89,4 @@ Sunucu bu yöntemi her başladığında ekrana yazar.
 
 ## Masaüstünden sunucuya geçiş
 
-Her şirket için: masaüstünde `Backup` düğmesine, ardından sunucuda `Add Business` → `Import Business` seçeneğine tıklayın. Bkz. [Şirketi taşıma](/admin/moving-data/).
+Her işletme için: masaüstünde `Backup` düğmesine, ardından sunucuda `Add Business` → `Import Business` seçeneğine tıklayın. Bkz. [İşletmeyi taşıma](/admin/moving-data/).

@@ -1,6 +1,7 @@
 ---
 title: "Transações recorrentes"
 description: "Configure faturas de venda e de compra, recibos de vencimento e movimentos do diário que se repetem e crie-os em cada período com poucos cliques."
+sourceHash: "1a0ba54e5fab"
 ---
 Algumas transações são iguais todos os meses: o aluguer, uma fatura de honorários fixos, um salário, a prestação de um empréstimo. Uma transação recorrente é um modelo com um calendário. Quando chega a data de uma delas, o Manager avisa e cria o documento por si.
 

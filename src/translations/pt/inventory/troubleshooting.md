@@ -2,6 +2,7 @@
 title: "Problemas de inventário e como resolvê-los"
 navTitle: "Problemas de inventário"
 description: "Quantidades negativas, custo de vendas a zero, um saldo em Limpeza de inventário negativo e quantidades que nunca diminuem."
+sourceHash: "2d39c5898243"
 ---
 A maioria dos problemas de inventário tem uma de três causas: documentos introduzidos pela ordem errada, a caixa de seleção “também serve como”, ou custos unitários desatualizados. Esta página enumera os sintomas e a solução para cada um.
 

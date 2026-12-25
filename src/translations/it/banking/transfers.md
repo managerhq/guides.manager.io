@@ -1,6 +1,7 @@
 ---
 title: "Trasferimenti tra conti"
 description: "Come spostare denaro tra i propri conti bancari e in contanti senza che sembri un ricavo o un costo."
+sourceHash: "5e8de1d3eefe"
 ---
 Spostare denaro da un conto dell'azienda a un altro non rende l'azienda né più ricca né più povera. Non deve comparire come ricavo in un conto e come costo nell'altro. Manager ha un documento apposito: il trasferimento tra conti.
 

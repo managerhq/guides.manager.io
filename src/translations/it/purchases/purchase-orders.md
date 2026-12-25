@@ -2,6 +2,7 @@
 title: "Preventivi d'acquisto, ordini e ricevute di beni"
 description: "Chiedere i prezzi ai fornitori, emettere ordini e registrare l'arrivo della merce separatamente dalla fattura."
 navTitle: "Ordini e ricevute di beni"
+sourceHash: "a1ae255f2e3c"
 ---
 Questi tre documenti ruotano attorno alla fattura d'acquisto. Nessuno di essi incide sui conti.
 

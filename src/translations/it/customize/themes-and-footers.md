@@ -1,6 +1,7 @@
 ---
 title: "Temi e piè di pagina"
 description: "Cambiare l'aspetto delle fatture e degli altri documenti e aggiungere in fondo un testo, come le coordinate bancarie e le condizioni."
+sourceHash: "6bffc3093548"
 ---
 Tre elementi determinano l'aspetto di un documento stampato:
 

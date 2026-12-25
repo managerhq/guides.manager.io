@@ -2,6 +2,7 @@
 title: "Le quantità che Manager tiene sotto controllo"
 navTitle: "Tipi di quantità"
 description: "Quantità disponibile, posseduta, da consegnare, da ricevere, riservata e tutte le altre. Che cosa significa ciascuna, che cosa la modifica e un simulatore per fare delle prove."
+sourceHash: "7a78d14c9cc2"
 ---
 La maggior parte dei sistemi di magazzino conserva un solo numero per articolo: quanti ce ne sono. Manager ne conserva diversi, perché la domanda «quanti ne abbiamo?» ha più di una risposta corretta.
 

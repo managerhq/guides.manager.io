@@ -1,6 +1,7 @@
 ---
 title: "Débitos e créditos"
 description: "O que significam as duas palavras, uma regra que cobre todos os casos e um questionário para a fixar."
+sourceHash: "a68ec4320b0d"
 ---
 Débito e crédito são os dois lados de qualquer lançamento. As pessoas acham-nos confusos porque a linguagem corrente usa estas palavras de outra maneira (“creditámos a sua conta” soa a boa notícia). Na contabilidade não têm nenhum sentido de bom ou de mau. São apenas **esquerda** e **direita**.
 

@@ -1,6 +1,7 @@
 ---
 title: "Contas de controlo"
 description: "As linhas do balanço que totalizam os seus clientes, fornecedores, contas bancárias e outros razões auxiliares, e como dividi-las."
+sourceHash: "9ddcd3f29660"
 ---
 Uma conta de controlo é uma linha do balanço que representa muitos saldos individuais.
 

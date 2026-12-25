@@ -26,13 +26,13 @@
     "intro": "Defterlerinizi Manager.io'da tutmak için gereken her şey: kurulumdan ve ilk faturanızı göndermekten envantere, yabancı para birimlerine ve yıl sonuna kadar. Birçok kılavuzda, değiştirip hesapların nasıl tepki verdiğini izleyebileceğiniz örnekler vardır.",
     "card1Label": "Manager'da yeniyim",
     "card1Title": "Buradan başlayın",
-    "card1Text": "Kurun, bir şirket oluşturun ve yaklaşık yarım saatte bir satış ile bir gider kaydedin.",
+    "card1Text": "Kurun, bir işletme oluşturun ve yaklaşık yarım saatte bir satış ile bir gider kaydedin.",
     "card2Label": "Bir işletme yönetiyorum",
     "card2Title": "Muhasebenin temelleri",
     "card2Text": "Muhasebe bilgisi gerekmez. Rakamların ne anlama geldiğini onlarla oynayarak öğrenin.",
     "card3Label": "Muhasebeciyim",
     "card3Title": "Muhasebeciler için Manager",
-    "card3Text": "Borç ve alacak kayıtlarını biliyorsunuz. Manager'da defteri kebirin, kontrol hesaplarının ve yıl sonunun nasıl işlediğini görün."
+    "card3Text": "Borç ve alacak kayıtlarını biliyorsunuz. Manager'da büyük defterin, kontrol hesaplarının ve yıl sonunun nasıl işlediğini görün."
   },
   "notFound": {
     "title": "Sayfa bulunamadı",
@@ -50,7 +50,7 @@
   "sections": {
     "start": {
       "title": "Buradan başlayın",
-      "description": "Manager'ı kurun, bir şirket oluşturun ve ekranı tanıyın."
+      "description": "Manager'ı kurun, bir işletme oluşturun ve ekranı tanıyın."
     },
     "concepts": {
       "title": "Muhasebenin temelleri",
@@ -58,11 +58,11 @@
     },
     "accountants": {
       "title": "Muhasebeciler için",
-      "description": "Manager'ın defteri kebiri, kontrol hesapları, başlangıç bakiyeleri ve yıl sonu, bildiğiniz sistemlerden nasıl ayrılır."
+      "description": "Manager'ın büyük defteri, kontrol hesapları, başlangıç bakiyeleri ve yıl sonu, bildiğiniz sistemlerden nasıl ayrılır."
     },
     "banking": {
       "title": "Banka ve nakit",
-      "description": "Banka hesapları, tahsilatlar, ödemeler, ekstre içeri aktarma, banka kuralları ve banka mutabakatı."
+      "description": "Banka hesapları, tahsilatlar, ödemeler, ekstre içe aktarma, banka kuralları ve banka mutabakatı."
     },
     "sales": {
       "title": "Satışlar",
@@ -73,12 +73,12 @@
       "description": "Satıcılar, satın alma siparişleri, satın alma faturaları, borç dekontları ve gider talepleri."
     },
     "inventory": {
-      "title": "Envanter",
+      "title": "Stok",
       "description": "Ürünler, Manager'ın izlediği miktarlar, maliyetlendirme, konumlar, setler ve üretim."
     },
     "payroll": {
       "title": "Personel ve bordro",
-      "description": "Personeller, maaş bordroları ve maaş bordrosu öğeleri."
+      "description": "Personel, maaş bordroları ve maaş bordrosu öğeleri."
     },
     "assets": {
       "title": "Varlıklar ve ortaklar",

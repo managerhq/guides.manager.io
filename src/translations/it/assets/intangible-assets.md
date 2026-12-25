@@ -2,6 +2,7 @@
 title: "Immobilizzazioni immateriali e ammortamento"
 description: "Software, licenze, brevetti e avviamento. La stessa idea delle immobilizzazioni materiali, per ciò che non si può toccare."
 navTitle: "Immobilizzazioni immateriali"
+sourceHash: "d767ff305c8a"
 ---
 Un'immobilizzazione immateriale è qualcosa di valore che non ha forma fisica e dura più di un anno: software acquistato, una licenza, un brevetto, un marchio, un diritto di affiliazione in franchising, l'avviamento derivante dall'acquisto di un'azienda.
 

@@ -1,6 +1,7 @@
 ---
 title: "Riconciliazione bancaria"
 description: "Come dimostrare che le registrazioni concordano con l'estratto conto e trovare la differenza quando non concordano."
+sourceHash: "27eb22e19144"
 ---
 Riconciliare significa verificare che il saldo in Manager concordi con il saldo dell'estratto conto alla stessa data. Così emergono transazioni mancanti, duplicati, importi sbagliati e transazioni registrate nel conto sbagliato. Va fatto per ogni conto, ogni volta che arriva un estratto conto.
 

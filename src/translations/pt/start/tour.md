@@ -1,6 +1,7 @@
 ---
 title: "Orientar-se no programa"
 description: "As partes do ecrã e os botões que funcionam da mesma forma em todos os separadores."
+sourceHash: "026399421cb0"
 ---
 O Manager tem o mesmo aspeto em todos os ecrãs. Depois de saber como funciona um separador, sabe como funcionam todos.
 

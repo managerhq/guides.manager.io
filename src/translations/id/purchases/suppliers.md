@@ -1,16 +1,17 @@
 ---
 title: "Pemasok"
 description: "Tambahkan pihak tempat Anda membeli secara kredit dan pantau berapa utang Anda kepada masing-masing."
+sourceHash: "a8b1b4b19487"
 ---
 Pemasok di Manager adalah pihak yang mengirimi Anda faktur yang Anda bayar belakangan. Anda tidak memerlukan catatan pemasok untuk hal-hal yang Anda bayar di tempat: catat [pembayaran](/banking/receipts-and-payments/) dan ketik namanya.
 
-Aktifkan tabulasi `Suppliers` melalui `Customize`.
+Aktifkan tab `Suppliers` melalui `Customize`.
 
 ## Menambahkan pemasok
 
 Buka `Suppliers`, klik `New Supplier`, isi formulirnya, dan klik `Create`.
 
-| Kolom | Fungsinya |
+| Kolom isian | Fungsinya |
 |---|---|
 | `Name` | Nama pemasok |
 | `Code` | Opsional. Anda dapat mengetiknya sebagai pengganti nama |
@@ -34,7 +35,7 @@ Pemasok yang memiliki transaksi tidak dapat dihapus, karena transaksinya akan ke
 | `Status` | `Paid` jika saldonya nol, `Unpaid` jika Anda berutang kepada mereka, `Overpaid` jika mereka berutang kepada Anda |
 | `Available credit` | `Credit limit` dikurangi `Accounts payable` |
 | `Qty to receive` | Barang yang sudah difakturkan pemasok tetapi belum tiba |
-| `Withholding tax payable` | Pajak yang Anda potong dari pembayaran kepada pemasok dan masih harus Anda setorkan ke kantor pajak |
+| `Withholding tax payable` | Pajak yang Anda potong dari pembayaran kepada pemasok dan masih harus Anda setorkan ke otoritas pajak |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Jumlah masing-masing dokumen. Klik untuk melihatnya |
 
 Total kolom `Accounts payable` adalah baris `Accounts payable` di neraca Anda.

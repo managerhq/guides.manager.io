@@ -2,6 +2,7 @@
 title: "Manager'ı kurun ve bir işletme oluşturun"
 navTitle: "Kurulum ve işletme oluşturma"
 description: "Masaüstü sürümünü indirin, kurun, ilk işletmenizi oluşturun ve bilgilerini girin."
+sourceHash: "33e4dbfb909d"
 ---
 Bu kılavuzda ücretsiz masaüstü sürümü kullanılmaktadır. Bulut veya sunucu sürümünü kullanıyorsanız [Bir işletme oluşturun](#create-a-business) bölümüne geçin: oradan sonrası her sürümde aynıdır.
 

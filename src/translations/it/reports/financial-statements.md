@@ -1,6 +1,7 @@
 ---
 title: "Prospetti di bilancio"
 description: "Come creare conto economico, stato patrimoniale, stato dei flussi di cassa e prospetto delle variazioni del patrimonio netto, con colonne comparative."
+sourceHash: "3a6493047119"
 ---
 I prospetti di bilancio sono i rendiconti da consegnare a titolari, banche e autorità fiscali. Si trovano nella scheda `Reports`, sotto `Financial Statements`.
 

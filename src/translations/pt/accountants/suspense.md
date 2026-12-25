@@ -1,6 +1,7 @@
 ---
 title: "A conta Indefinido"
 description: "O que é a conta Indefinido, o que faz com que nela entrem valores e como a saldar."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` é a conta onde o Manager coloca um valor quando não sabe a que conta ele pertence. Permite guardar trabalho por concluir sem que os livros fiquem desequilibrados.
 

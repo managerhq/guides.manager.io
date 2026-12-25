@@ -2,6 +2,7 @@
 title: "Pagamentos devolvidos e estornados"
 navTitle: "Pagamentos devolvidos"
 description: "O que fazer quando o cheque de um cliente é devolvido por falta de pagamento ou o banco retira um depósito que já tinha registado."
+sourceHash: "15e4fd83a520"
 ---
 Registou um recibo de um cliente. Depois, o cheque é devolvido por falta de pagamento, ou o banco estorna o depósito. O cliente continua a dever-lhe, e a sua contabilidade tem de o refletir.
 
@@ -61,6 +62,6 @@ Quando o cliente pagar devidamente, registe um recibo em `Accounts receivable` e
 
 ## A comissão do banco
 
-Uma comissão que o banco lhe cobra pelo cheque devolvido é um pagamento separado: em `Payee`, o banco; na conta, a sua conta de despesas bancárias.
+Uma comissão que o banco lhe cobra pelo cheque devolvido é um pagamento separado: em `Payee`, o banco; na conta, a sua conta de despesa bancárias.
 
 Se repercutir a comissão no cliente, emita uma fatura de venda separada para ela. Não a some ao estorno.

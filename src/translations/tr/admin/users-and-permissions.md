@@ -1,6 +1,7 @@
 ---
 title: "Kullanıcılar ve izinler"
 description: "Sunucu ve bulut sürümlerinde her kişiye kendi oturum açma bilgilerini verin ve neleri görüp yapabileceğine karar verin."
+sourceHash: "51271923cc98"
 ---
 Masaüstü sürümünde her şeyi yapabilen tek bir kullanıcı vardır ve oturum açma yoktur. Oradaki `Users` sekmesi yalnızca, çok kullanıcılı erişim için sunucu veya bulut sürümünün gerektiğini bildirir.
 
@@ -10,15 +11,15 @@ Masaüstü sürümünde her şeyi yapabilen tek bir kullanıcı vardır ve oturu
 
 | Rol | Neler yapabilir |
 |---|---|
-| `Administrator` | Her şirketi görür. Şirket ekler ve kaldırır. Kullanıcı ekler, değiştirir ve siler |
-| `Restricted user` | Yalnızca atadığınız şirketleri ve her birinin içinde yalnızca izin verdiklerinizi görür |
+| `Administrator` | Her işletmeyi görür. İşletme ekler ve kaldırır. Kullanıcı ekler, değiştirir ve siler |
+| `Restricted user` | Yalnızca atadığınız işletmeleri ve her birinin içinde yalnızca izin verdiklerinizi görür |
 
 Yönetici sayısını az tutun.
 
 Kullanıcı adı “administrator” olan kullanıcı yerleşiktir. Her zaman vardır ve her zaman yöneticidir. Kendi eklediğiniz diğer yöneticiler de aynı yetkilere sahiptir.
 
-::: warning Yöneticiler her şirketi görür
-Birbiriyle ilgisi olmayan birkaç müşterinin defterlerini tek bir sunucuda veya bulut hesabında tutuyorsanız, bir müşterinin çalışanlarını yönetici yapmayın: diğer müşterilerinizi görürler. Bir şirketten sorumlu kişiyi `Restricted user` rolüyle tanımlayın, yalnızca o şirketi atayın ve şirket için `Full access` verin.
+::: warning Yöneticiler her işletmeyi görür
+Birbiriyle ilgisi olmayan birkaç müşterinin defterlerini tek bir sunucuda veya bulut hesabında tutuyorsanız, bir müşterinin personelini yönetici yapmayın: diğer müşterilerinizi görürler. Bir işletmeden sorumlu kişiyi `Restricted user` rolüyle tanımlayın, yalnızca o işletmeyi atayın ve işletme için `Full access` verin.
 :::
 
 ## Kullanıcı ekleme
@@ -33,24 +34,24 @@ Birbiriyle ilgisi olmayan birkaç müşterinin defterlerini tek bir sunucuda vey
 | `Username` | Oturum açarken yazdıkları ad. Küçük harflerle saklanır |
 | `Password` | İlk parolaları. Sonradan değiştirebilirler |
 | `Role` | `Administrator` veya `Restricted user` |
-| `Businesses` | Kısıtlı kullanıcı için: hangi şirketleri açabileceği |
+| `Businesses` | Kısıtlı kullanıcı için: hangi işletmeleri açabileceği |
 | `Enforce multi-factor authentication` | Oturum açarken bir kimlik doğrulama uygulamasından kod girilmesini zorunlu kılar |
 
 3. `Create` düğmesine tıklayın.
 
-Kendisine bir şirket atanmış kısıtlı kullanıcı o şirketi açabilir, ama siz izinlerini belirleyene kadar içinde hiçbir şey görmez.
+Kendisine bir işletme atanmış kısıtlı kullanıcı o işletmeyi açabilir, ama siz izinlerini belirleyene kadar içinde hiçbir şey görmez.
 
 Bir kullanıcının tek bir kişi olması gerekmez. Görevleri paylaşan bir ekip aynı oturum açma bilgilerini paylaşabilir, ancak o zaman `History` listesi bir değişikliği içlerinden hangisinin yaptığını size söyleyemez.
 
 ## İzinleri belirleme
 
-`Users` ekranında, kullanıcının adının altındaki bir şirkete tıklayın. Ya da şirketin içinde `Settings` → `User Permissions` bölümüne gidin.
+`Users` ekranında, kullanıcının adının altındaki bir işletmeye tıklayın. Ya da işletmenin içinde `Settings` → `User Permissions` bölümüne gidin.
 
 `Access type` alanını seçin:
 
 | Erişim türü | Ne sağlar |
 |---|---|
-| `Full access` | `Backup`, `History`, `Rename` ve `Customize` dahil, o şirketteki her şeyi |
+| `Full access` | `Backup`, `History`, `Rename` ve `Customize` dahil, o işletmedeki her şeyi |
 | `Custom access` | Yalnızca işaretlediklerinizi |
 
 `Custom access` seçeneğinde tek tek **sekmeleri**, tek tek **raporları** ve tek tek **ayarları** işaretlersiniz. Her sekme için bir düzey seçersiniz:
@@ -66,9 +67,9 @@ Bir kullanıcının tek bir kişi olması gerekmez. Görevleri paylaşan bir eki
 
 ### İzinleri kim belirleyebilir
 
-Yöneticiler ve şirket için `Full access` yetkisi olan her kısıtlı kullanıcı. Böyle bir kullanıcı şirketi, diğer kullanıcılarının izinleri de dahil, bütünüyle yönetir; bunu `Settings` → `User Permissions` altında yapar: `New User Permissions` düğmesine tıklayın ve `Username` alanına kişinin kullanıcı adını tam olarak yazın. Yapamadıkları şey, kullanıcı oluşturmak veya kullanıcılara şirket atamaktır. Bunu yalnızca bir yönetici yapabilir.
+Yöneticiler ve işletme için `Full access` yetkisi olan her kısıtlı kullanıcı. Böyle bir kullanıcı işletmeyi, diğer kullanıcılarının izinleri de dahil, bütünüyle yönetir; bunu `Settings` → `User Permissions` altında yapar: `New User Permissions` düğmesine tıklayın ve `Username` alanına kişinin kullanıcı adını tam olarak yazın. Yapamadıkları şey, kullanıcı oluşturmak veya kullanıcılara işletme atamaktır. Bunu yalnızca bir yönetici yapabilir.
 
-İzinler şirketin içinde, kullanıcı adına bağlı olarak saklanır. Kullanıcıya şirket verilmeden önce de bunları hazırlayabilirsiniz. Bir yönetici şirketi atadığında yürürlüğe girerler.
+İzinler işletmenin içinde, kullanıcı adına bağlı olarak saklanır. Kullanıcıya işletme verilmeden önce de bunları hazırlayabilirsiniz. Bir yönetici işletmeyi atadığında yürürlüğe girerler.
 
 `Custom access` yetkisi olan bir kullanıcı `User Permissions` ekranını açamaz. Tam erişimli bir kullanıcı kendi erişimini `Custom access` olarak değiştirirse onu geri değiştiremez. Bunu bir yöneticinin yapması gerekir.
 
@@ -115,13 +116,13 @@ Bunu en azından yöneticiler için açın.
 
 ## Kim ne yaptı
 
-Her şirketin sağ üstündeki `History` düğmesi, her oluşturma, değiştirme ve silme işlemini kullanıcının adı ve saatiyle birlikte kaydeder. Bkz. [Geçmiş, güncellemeler ve bakım](/admin/history-and-updates/).
+Her işletmenin sağ üstündeki `History` düğmesi, her oluşturma, değiştirme ve silme işlemini kullanıcının adı ve saatiyle birlikte kaydeder. Bkz. [Geçmiş, güncellemeler ve bakım](/admin/history-and-updates/).
 
 ## Oturum açma ekranında logonuz
 
 `Users` ekranında, `New User` düğmesinin yanındaki resim düğmesi, oturum açma sayfasında gösterilecek bir logo yüklemenizi sağlar. Dosya 1 MB'tan küçük bir PNG olmalıdır.
 
-Tüm kurulum için tek bir oturum açma logosu vardır. Onu her şirketin her kullanıcısı görür; bu sayede müşterilerini barındıran bir muhasebe bürosu orada kendi logosunu gösterebilir. Bir şirketin belgelerine yazdırılan logoyla hiçbir ilgisi yoktur; o logo `Settings` → `Business Details` altında belirlenir.
+Tüm kurulum için tek bir oturum açma logosu vardır. Onu her işletmenin her kullanıcısı görür; bu sayede müşterilerini barındıran bir muhasebe bürosu orada kendi logosunu gösterebilir. Bir işletmenin belgelerine yazdırılan logoyla hiçbir ilgisi yoktur; o logo `Settings` → `Business Details` altında belirlenir.
 
 ## Kendi faturalarına bakan müşteriler
 

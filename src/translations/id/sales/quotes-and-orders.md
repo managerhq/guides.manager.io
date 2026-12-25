@@ -2,15 +2,16 @@
 title: "Penawaran penjualan dan pesanan penjualan"
 navTitle: "Penawaran dan pesanan"
 description: "Kirim penawaran, ubah menjadi pesanan lalu menjadi faktur. Kegunaan setiap dokumen dan arti statusnya."
+sourceHash: "a3e31f9e1ec4"
 ---
 Penawaran dan pesanan mendahului faktur. Keduanya tidak memengaruhi pembukuan Anda: yang dicatat adalah niat, bukan penjualan.
 
-| Dokumen | Menyatakan | Memengaruhi pembukuan | Memengaruhi kuantitas stok |
+| Dokumen | Menyatakan | Memengaruhi akun | Memengaruhi kuantitas stok |
 |---|---|---|---|
-| Penawaran penjualan | "Sekian biayanya" | Tidak | Tidak |
-| Pesanan penjualan | "Pelanggan sudah setuju membeli" | Tidak | Mencadangkan stok |
-| Faktur penjualan | "Pelanggan berutang kepada kita" | Ya | Ya |
-| Surat jalan | "Barang sudah diserahkan" | Tidak | Ya |
+| Penawaran penjualan | “Sekian biayanya” | Tidak | Tidak |
+| Pesanan penjualan | “Pelanggan sudah setuju membeli” | Tidak | Mencadangkan stok |
+| Faktur penjualan | “Pelanggan berutang kepada kita” | Ya | Ya |
+| Surat jalan | “Barang sudah diserahkan” | Tidak | Ya |
 
 Pakai hanya yang Anda perlukan. Banyak usaha langsung membuat faktur.
 
@@ -72,7 +73,7 @@ Pesanan penjualan mencatat bahwa pelanggan sudah berkomitmen. Dokumen ini paling
 | `Order Amount` | Nilai pesanan |
 | `Invoice Amount` | Total faktur yang ditautkan ke pesanan itu |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced`, atau `Invoiced` |
-| `Delivery Status` | Untuk pesanan berisi persediaan barang: `Pending` sampai semuanya sudah difakturkan atau dikirim, lalu `Delivered` |
+| `Delivery Status` | Untuk pesanan berisi item persediaan: `Pending` sampai semuanya sudah difakturkan atau dikirim, lalu `Delivered` |
 
 Sebuah pesanan selesai ketika statusnya `Invoiced` dan `Delivered`. Status pesanan tidak mengatakan apa pun tentang pembayaran: pembayaran dipantau pada faktur.
 
@@ -80,7 +81,7 @@ Centang `Cancelled` pada pesanan yang tidak jadi dilanjutkan.
 
 ### Pesanan dan stok
 
-Pesanan penjualan untuk persediaan barang mencadangkan barang tersebut. `Qty reserved` item itu bertambah dan `Qty available` berkurang, sehingga Anda dapat melihat bahwa stok di rak sudah dijanjikan. Ketika Anda membuat faktur atau mengirim barang atas pesanan itu, pencadangannya dilepas. Lihat [Kuantitas yang dipantau Manager](/inventory/quantities/).
+Pesanan penjualan untuk item persediaan mencadangkan barang tersebut. `Qty reserved` item itu bertambah dan `Qty available` berkurang, sehingga Anda dapat melihat bahwa stok di rak sudah dijanjikan. Ketika Anda membuat faktur atau mengirim barang atas pesanan itu, pencadangannya dilepas. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
 
 ### Membuat faktur untuk sebagian pesanan
 
@@ -94,6 +95,6 @@ Salin pesanan menjadi surat jalan untuk barang yang Anda kirim sekarang. Nanti s
 
 ## Kiat
 
-- Beri penawaran, pesanan, dan faktur urutan nomornya masing-masing. Aktifkan `Automatic reference` di `Form Defaults` pada setiap tabulasi.
+- Beri penawaran, pesanan, dan faktur urutan nomornya masing-masing. Aktifkan `Automatic reference` di `Form Defaults` pada setiap tab.
 - Penawaran yang ingin Anda revisi: gunakan `Clone`, ubah salinannya, lalu centang `Cancelled` pada yang asli.
 - Penawaran dan pesanan dapat dibuat berulang. Lihat [Transaksi berulang](/customize/recurring-transactions/).

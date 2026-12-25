@@ -1,6 +1,7 @@
 ---
 title: "Duran varlıklar ve amortisman"
 description: "Ekipmanı, taşıtları ve binaları kaydedin, maliyetlerini kullandığınız yıllara yayın ve satılmaları veya hurdaya ayrılmaları durumunda yapılacakları öğrenin."
+sourceHash: "60f9b8881bfa"
 ---
 Duran varlık, işletmenin birkaç yıl kullanmak üzere satın aldığı bir şeydir: taşıt, makine, bilgisayar, mobilya, bina. Maliyeti, satın aldığınız yılın gideri değildir. Yararlı ömrüne yayılır. Her yıl gidere yazılan kısma **amortisman** denir.
 
@@ -16,7 +17,7 @@ Duran varlık, işletmenin birkaç yıl kullanmak üzere satın aldığı bir ş
 | `Fixed assets, accumulated depreciation` | Varlık (negatif) | Bugüne kadar ayrılan tüm amortisman |
 | `Fixed assets - depreciation` | Gider | Dönemde ayrılan amortisman |
 
-**Kayıt değeri** = maliyet − birikmiş amortisman. Varlığın bilançoda gösterildiği değerdir.
+**Defter değeri** = maliyet − birikmiş amortisman. Varlığın bilançoda gösterildiği değerdir.
 
 ## 1. Varlığı oluşturun
 
@@ -59,7 +60,7 @@ Varlığı oluşturmak hesaplarınıza hiçbir şey kaydetmez. Siz satın almay�
 | Satıcıya doğrudan ödenen bir krediyle aldınız | [Yevmiye kaydı](/accountants/journal-entries/): `Fixed assets, at cost` → varlık hesabını borçlandırın, kredi hesabını alacaklandırın |
 
 ::: note Kredi geri ödemeleri varlığın parçası değildir
-Bir varlığın parası krediyle ödeniyorsa önce kredi için bir yükümlülük hesabı oluşturun. Geri ödemeler bu kredi hesabına, faiz ise bir gider hesabına gider. Bunlar varlığın maliyetini, amortismanını veya kayıt değerini değiştirmez.
+Bir varlığın parası krediyle ödeniyorsa önce kredi için bir yükümlülük hesabı oluşturun. Geri ödemeler bu kredi hesabına, faiz ise bir gider hesabına gider. Bunlar varlığın maliyetini, amortismanını veya defter değerini değiştirmez.
 :::
 
 Yeni bir motor gibi varlığı iyileştiren sonraki maliyetler de aynı şekilde eklenir. Onarım ve bakım ise olağan giderlerdir.
@@ -97,11 +98,11 @@ Bir paketleme makinesi 10,500 tutuyor ve 10 yıl, yani 120 ay dayanması bekleni
 2. Rapor her varlık için hesapladığı amortismanı, dönem için daha önce girdiğiniz amortismanı ve aradaki farkı gösterir.
 3. Raporda `New Depreciation Entry` düğmesine tıklayın. Manager, farkları içeren ve dönemin son günü tarihli bir amortisman girişi doldurur. Rakamları kontrol edin, gerekenleri değiştirin ve `Create` düğmesine tıklayın.
 
-Çalışma sayfası **azalan bakiyeler** yöntemini kullanır: her dönemde varlığın `Depreciation rate` değerini, gün sayısıyla orantılı olarak dönem başındaki kayıt değerine uygular. Dönem içinde satın alınan varlıklar için amortisman satın aldığınız günden itibaren ayrılır.
+Çalışma sayfası **azalan bakiyeler** yöntemini kullanır: her dönemde varlığın `Depreciation rate` değerini, gün sayısıyla orantılı olarak dönem başındaki defter değerine uygular. Dönem içinde satın alınan varlıklar için amortisman satın aldığınız günden itibaren ayrılır.
 
 Bilinmesi gereken iki şey:
 
-- **Tarih sırasıyla çalışın.** Çalışma sayfası her varlığın dönemin ilk günündeki kayıt değerinden yola çıkar. Daha önceki bir dönemin amortismanı henüz girilmemişse bu kayıt değeri olması gerekenden yüksektir, sonuç da öyle olur. Önce önceki dönemleri girin.
+- **Tarih sırasıyla çalışın.** Çalışma sayfası her varlığın dönemin ilk günündeki defter değerinden yola çıkar. Daha önceki bir dönemin amortismanı henüz girilmemişse bu defter değeri olması gerekenden yüksektir, sonuç da öyle olur. Önce önceki dönemleri girin.
 - **Oran 365 gün içindir.** Bir günlük amortisman, yıllık oran ÷ 365'tir; bu yüzden artık yıl, normal bir yıla göre çok az daha yüksek çıkar.
 
 ### İki yöntemin karşılaştırması
@@ -109,7 +110,7 @@ Bilinmesi gereken iki şey:
 | Yöntem | Her yılın amortismanı | Seyir |
 |---|---|---|
 | Doğrusal | Maliyet × oran | Her yıl aynı, sıfıra kadar |
-| Azalan bakiyeler | Kayıt değeri × oran | Başta daha büyük, sonra daha küçük, hiçbir zaman tam sıfır değil |
+| Azalan bakiyeler | Defter değeri × oran | Başta daha büyük, sonra daha küçük, hiçbir zaman tam sıfır değil |
 
 <div data-widget="depreciation"></div>
 
@@ -117,14 +118,14 @@ Doğrusal yöntemi veya vergi kurallarınızın öngördüğü herhangi bir yön
 
 ## Duran Varlıklar sekmesini okuma
 
-| Kolon | Anlamı |
+| Sütun | Anlamı |
 |---|---|
 | `Acquisition cost` | Ödediğiniz tutarın toplamı |
 | `Depreciation` | Birikmiş amortisman |
 | `Book value` | Maliyet eksi amortisman |
 | `Status` | `Active` veya `Disposed` |
 
-`Reports` → `Fixed Asset Summary` raporu bir dönem için maliyeti, amortismanı ve kayıt değerini gösterir: bir duran varlık defteri.
+`Reports` → `Fixed Asset Summary` raporu bir dönem için maliyeti, amortismanı ve defter değerini gösterir: bir duran varlık defteri.
 
 ## 4. Varlığı satın veya hurdaya ayırın
 
@@ -138,10 +139,10 @@ Bir varlık satıldığında, hurdaya ayrıldığında, kaybolduğunda veya baş
 
 Manager, elden çıkarma tarihinde varlık için `Fixed assets, at cost` ve `Fixed assets, accumulated depreciation` hesaplarında kalan tutarları siler ve aradaki farkı `Fixed assets - loss on disposal` gider hesabına yazar. Başka bir hesap kullanmak için, tarihin yanında beliren `Account` alanında o hesabı seçin.
 
-Satış fiyatı varlıktan zaten düşüldüğü için `Fixed assets - loss on disposal` hesabına ulaşan tutar, kayıt değeri eksi satış fiyatıdır: satıştaki zararınız. Kayıt değerinden yükseğe sattıysanız bu negatif bir giderdir, yani kazançtır. Varlığı hurdaya ayırdıysanız ve karşılığında hiçbir şey almadıysanız kayıt değerinin tamamıdır.
+Satış fiyatı varlıktan zaten düşüldüğü için `Fixed assets - loss on disposal` hesabına ulaşan tutar, defter değeri eksi satış fiyatıdır: satıştaki zararınız. Defter değerinden yükseğe sattıysanız bu negatif bir giderdir, yani kazançtır. Varlığı hurdaya ayırdıysanız ve karşılığında hiçbir şey almadıysanız defter değerinin tamamıdır.
 
 ::: example
-Kamyonetin maliyeti 20,000, birikmiş amortismanı 12,000'dir; yani kayıt değeri 8,000'dir. Onu 9,500'e satarsınız.
+Kamyonetin maliyeti 20,000, birikmiş amortismanı 12,000'dir; yani defter değeri 8,000'dir. Onu 9,500'e satarsınız.
 
 Tahsilat:
 
@@ -171,9 +172,9 @@ Elden çıkarılmış bir varlık `Fixed Assets` sekmesinde `Disposed` durumuyla
 
 ## Maliyetin tamamını ilk yılda gidere yazma
 
-Bazı vergi kuralları, bir varlığın maliyetinin tamamını satın aldığınız yılda indirmenize izin verir. Yine de varlığı oluşturun ve satın almayı yukarıdaki gibi kaydedin. Ardından maliyetin tamamı için bir amortisman girişi yapın. Varlık, sıfır kayıt değeriyle defterinizde kalır; istediğiniz de budur: varlık hâlâ sizindir ve onu ileride satarsanız satış fiyatı kazançtır.
+Bazı vergi kuralları, bir varlığın maliyetinin tamamını satın aldığınız yılda indirmenize izin verir. Yine de varlığı oluşturun ve satın almayı yukarıdaki gibi kaydedin. Ardından maliyetin tamamı için bir amortisman girişi yapın. Varlık, sıfır defter değeriyle defterinizde kalır; istediğiniz de budur: varlık hâlâ sizindir ve onu ileride satarsanız satış fiyatı kazançtır.
 
-Bu tür kurallar varlığın belirli sayıda yıl boyunca kullanımda kalmasını gerektiriyorsa bunu duran varlıklardaki [özel alanlarla](/customize/custom-fields/) izleyin; örneğin kullanıma alındığı tarih, uygulanan yöntem ve sürenin bittiği tarih. Kolon olarak gösterildiklerinde `Fixed Assets` sekmesini, herhangi bir şeyi elden çıkarmadan önce bakabileceğiniz bir deftere dönüştürürler.
+Bu tür kurallar varlığın belirli sayıda yıl boyunca kullanımda kalmasını gerektiriyorsa bunu duran varlıklardaki [özel alanlarla](/customize/custom-fields/) izleyin; örneğin kullanıma alındığı tarih, uygulanan yöntem ve sürenin bittiği tarih. Sütun olarak gösterildiklerinde `Fixed Assets` sekmesini, herhangi bir şeyi elden çıkarmadan önce bakabileceğiniz bir deftere dönüştürürler.
 
 ## Düşük değerli kalemler
 

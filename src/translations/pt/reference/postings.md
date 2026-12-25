@@ -1,6 +1,7 @@
 ---
 title: "O que cada transação lança"
 description: "Referência: os débitos e créditos que o Manager deriva de cada tipo de documento, incluindo os efeitos de impostos, inventário e moeda estrangeira."
+sourceHash: "be4b4cc8dec2"
 ---
 O Manager guarda documentos e deriva deles o razão geral. Esta página indica o que cada documento lança. Utilize-a para prever o efeito de um documento, para explicar um valor ou ao escrever software que cria documentos através da [API](/admin/api/).
 
@@ -73,14 +74,14 @@ Não lança nada. Compara o saldo de um extrato com as transações compensadas.
 | | Conta |
 |---|---|
 | Dr | `Accounts receivable` (cliente, esta fatura), pelo total |
-| Cr | A conta da linha, pelo valor líquido de cada linha. Para um item de inventário: `Inventory - sales`, ou a conta de receitas personalizada do item |
+| Cr | A conta da linha, pelo valor líquido de cada linha. Para um item de inventário: `Inventory - sales`, ou a conta de receita personalizada do item |
 | Cr | A conta do código de imposto, pelo imposto |
 
 Para cada linha com um item de inventário, adicionalmente:
 
 | | Conta | Valor |
 |---|---|---|
-| Dr | `Inventory - cost`, ou a conta de despesas personalizada do item | Quantidade × o custo unitário do item na data da fatura |
+| Dr | `Inventory - cost`, ou a conta de despesa personalizada do item | Quantidade × o custo unitário do item na data da fatura |
 | Cr | `Inventory on hand` | O mesmo |
 
 Opções:
@@ -90,7 +91,7 @@ Opções:
 | `Rounding` | A diferença de arredondamento em `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (cliente), Cr `Accounts receivable`, pelo valor retido |
 
-Quantidades: `Qty owned` diminui. `Qty to deliver` aumenta, ou `Qty on hand` diminui se `Also acts as delivery note` estiver assinalado.
+Quantidades: `Qty owned` diminui. `Qty to deliver` aumenta, ou `Qty on hand` diminui se `Also acts as delivery note` estiver marcado.
 
 ### Nota de crédito
 
@@ -144,7 +145,7 @@ Opções:
 | `Freight-in` | O valor do frete é acrescentado às linhas de inventário na proporção do respetivo valor |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (fornecedor) |
 
-Quantidades: `Qty owned` aumenta. `Qty to receive` aumenta, ou `Qty on hand` aumenta se `Also acts as goods receipt` estiver assinalado.
+Quantidades: `Qty owned` aumenta. `Qty to receive` aumenta, ou `Qty on hand` aumenta se `Also acts as goods receipt` estiver marcado.
 
 ### Nota de débito
 
@@ -164,10 +165,10 @@ O inverso de uma fatura de compra: Dr `Accounts payable`; Cr a conta da linha ou
 
 | | Conta | Valor |
 |---|---|---|
-| Dr | A conta de despesas de cada item de ganhos | Ganhos |
+| Dr | A conta de despesa de cada item de ganhos | Ganhos |
 | Cr | A conta de cada item de dedução | Deduções |
 | Cr | `Employee clearing account` (trabalhador) | Salário líquido = ganhos − deduções |
-| Dr | A conta de despesas de cada item de contribuição | Contribuições |
+| Dr | A conta de despesa de cada item de contribuição | Contribuições |
 | Cr | A conta do passivo de cada item de contribuição | Contribuições |
 
 ## Ativos
@@ -176,7 +177,7 @@ O inverso de uma fatura de compra: Dr `Accounts payable`; Cr a conta da linha ou
 
 | | Conta |
 |---|---|
-| Dr | `Fixed assets - depreciation`, ou a conta de despesas personalizada do ativo |
+| Dr | `Fixed assets - depreciation`, ou a conta de despesa personalizada do ativo |
 | Cr | `Fixed assets, accumulated depreciation` (ativo) |
 
 ### Entrada de amortização
@@ -188,7 +189,7 @@ O inverso de uma fatura de compra: Dr `Accounts payable`; Cr a conta da linha ou
 
 ### Alienação de um ativo fixo ou intangível
 
-Não é um documento: resulta de assinalar a caixa de seleção de alienação no ativo. Na data de alienação:
+Não é um documento: resulta de marcar a caixa de seleção de alienação no ativo. Na data de alienação:
 
 | | Conta | Valor |
 |---|---|---|
@@ -204,7 +205,7 @@ O produto da venda registado no ativo ao custo, com data igual ou anterior à da
 
 | | Conta | Valor |
 |---|---|---|
-| Dr | A conta de eliminação escolhida (predefinição: a conta de despesas de eliminações de inventário) | Quantidade × custo unitário nessa data |
+| Dr | A conta de eliminação escolhida (predefinição: a conta de despesa de eliminações de inventário) | Quantidade × custo unitário nessa data |
 | Cr | `Inventory on hand` | O mesmo |
 
 ### Ordem de produção
@@ -243,7 +244,7 @@ Não são guardados nem estão ligados a um documento. São calculados sempre qu
 
 | Lançamento | O que faz | Consulte |
 |---|---|---|
-| Lucro para o capital próprio | Cada lançamento numa conta de receitas ou de despesas é também contado em `Retained earnings` no balanço | [Fim de exercício](/accountants/year-end/) |
+| Lucro para o capital próprio | Cada lançamento numa conta de receita ou de despesas é também contado em `Retained earnings` no balanço | [Fim de exercício](/accountants/year-end/) |
 | Reavaliação de moeda estrangeira | Atualiza cada saldo em moeda estrangeira à taxa mais recente igual ou anterior à data do relatório; a diferença vai para `Foreign exchange gains (losses)` | [Ganhos e perdas cambiais](/currencies/gains-and-losses/) |
 | Reavaliação de investimentos | Atualiza cada investimento para quantidade × preço de mercado mais recente; a diferença vai para `Investment gains (losses)` | [Investimentos](/assets/investments/) |
 | Inventário negativo | Passa o valor dos itens cuja quantidade que lhe pertence é zero ou negativa de `Inventory on hand` para `Negative inventory clearing` | [Problemas de inventário](/inventory/troubleshooting/) |

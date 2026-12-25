@@ -1,6 +1,7 @@
 ---
 title: "Konumlar, transferler ve stoktan düşümler"
 description: "Stoku birden fazla yerde izleyin, yerler arasında taşıyın ve kaybolan, hasar gören veya kullanılan stoku kaydedin."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Stok konumları
 
@@ -131,4 +132,4 @@ Stokunuzu düzenli olarak sayın: en azından yıl sonunda.
 4. Sayımın **yüksek** çıktığı her ürün için önce nedenini bulun. Genellikle bir alış veya mal makbuzu girilmemiştir ya da bir satış iki kez girilmiştir. Bunu düzeltin. Bir neden bulamazsanız fazlayı stoka ekleyin. Bkz. [Bulduğunuz stok: stoka ekleme](#stock-you-find-writing-on).
 5. `Inventory Cost Correction` işlemini çalıştırın.
 
-Aynı anda çok sayıda stoktan düşüm satırı girmek için `Batch Create` özelliğini kullanın. Bkz. [Listeler ve toplu araçlar](/customize/lists-and-bulk-tools/).
+Aynı anda çok sayıda stoktan düşüm satırı girmek için `Batch Create` özelliğini kullanın. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).

@@ -1,8 +1,9 @@
 ---
 title: "Debit dan kredit"
 description: "Arti kedua kata itu, satu aturan yang mencakup semua kasus, dan kuis agar mudah diingat."
+sourceHash: "a68ec4320b0d"
 ---
-Debit dan kredit adalah dua sisi dari setiap entri. Orang sering bingung karena dalam bahasa sehari-hari kedua kata itu dipakai secara berbeda ("kami telah mengkredit rekening Anda" terdengar seperti kabar baik). Dalam pembukuan keduanya tidak bermakna baik atau buruk. Keduanya hanyalah **kiri** dan **kanan**.
+Debit dan kredit adalah dua sisi dari setiap entri. Orang sering bingung karena dalam bahasa sehari-hari kedua kata itu dipakai secara berbeda (“kami telah mengkredit rekening Anda” terdengar seperti kabar baik). Dalam pembukuan keduanya tidak bermakna baik atau buruk. Keduanya hanyalah **kiri** dan **kanan**.
 
 ## Aturannya
 
@@ -36,7 +37,7 @@ Pindahkan beban ke sisi lain:
 
 **Aset + Beban = Kewajiban + Ekuitas + Pendapatan**
 
-Jenis akun di sebelah kiri bertambah dengan debit, yang berarti "kiri". Jenis akun di sebelah kanan bertambah dengan kredit, yang berarti "kanan". Karena setiap entri mempunyai debit dan kredit yang sama besar, kedua sisi tetap sama setelah setiap transaksi.
+Jenis akun di sebelah kiri bertambah dengan debit, yang berarti “kiri”. Jenis akun di sebelah kanan bertambah dengan kredit, yang berarti “kanan”. Karena setiap entri mempunyai debit dan kredit yang sama besar, kedua sisi tetap sama setelah setiap transaksi.
 
 ## Membaca sebuah entri
 
@@ -47,7 +48,7 @@ Berikut penjualan kredit sebesar 1,200 dalam bentuk entri:
 | Piutang | 1,200.00 | |
 | Penjualan | | 1,200.00 |
 
-Bacalah begini: "Utang pelanggan kepada kita bertambah 1,200 (aset naik, jadi debit). Kita menghasilkan 1,200 (pendapatan naik, jadi kredit)."
+Bacalah begini: “Utang pelanggan kepada kita bertambah 1,200 (aset naik, jadi debit). Kita menghasilkan 1,200 (pendapatan naik, jadi kredit).”
 
 Dan saat pelanggan membayar:
 
@@ -56,7 +57,7 @@ Dan saat pelanggan membayar:
 | Kas & Setara Kas | 1,200.00 | |
 | Piutang | | 1,200.00 |
 
-"Saldo bank naik (debit pada aset). Pelanggan tidak lagi berutang kepada kita (kredit pada aset untuk menurunkannya)."
+“Saldo bank naik (debit pada aset). Pelanggan tidak lagi berutang kepada kita (kredit pada aset untuk menurunkannya).”
 
 ## Mengapa rekening koran Anda tampak terbalik
 
@@ -74,9 +75,9 @@ Untuk pekerjaan sehari-hari, tidak. Saat Anda mencatat pembayaran sewa, Manager 
 
 Anda memerlukannya di tiga tempat:
 
-- **Penjurnalan**, tempat Anda mengetik debit dan kredit sendiri. Lihat [Penjurnalan](/accountants/journal-entries/).
+- **Entri jurnal**, tempat Anda mengetik debit dan kredit sendiri. Lihat [Entri jurnal](/accountants/journal-entries/).
 - **Saldo awal** untuk beberapa akun, saat Manager menanyakan apakah saldonya debit atau kredit. Aset bersaldo debit. Kewajiban dan ekuitas bersaldo kredit.
-- **Membaca buku besar.** Klik angka mana pun di tabulasi `Summary` dan Manager menampilkan daftar transaksi di baliknya dengan kolom `Debit` dan `Credit`.
+- **Membaca buku besar.** Klik angka mana pun di tab `Summary` dan Manager menampilkan daftar transaksi di baliknya dengan kolom `Debit` dan `Credit`.
 
 ::: tip Pemeriksaan cepat
 Jika Anda ragu di sisi mana suatu jumlah harus diletakkan, tanyakan apa yang terjadi pada akun bank, karena yang itu mudah: uang masuk adalah debit, uang keluar adalah kredit. Akun yang satunya mengambil sisi sebaliknya.

@@ -1,6 +1,7 @@
 ---
 title: "Yabancı para birimi işlemleri"
 description: "Yabancı para birimi içeren faturalar, tahsilatlar, ödemeler ve transferler; ana para birimindeki bir banka hesabından yabancı bir faturanın ödenmesi dahil."
+sourceHash: "0b6732fe6993"
 ---
 Yabancı para birimli bir işlemi girmek, bir iki ek alan dışında başka herhangi bir işlemi girmekle aynıdır. Hangi alanların görüneceği, işlemde yer alanların para birimlerine bağlıdır.
 

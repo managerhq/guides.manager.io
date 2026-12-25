@@ -2,8 +2,9 @@
 title: "API ve erişim tokenleri"
 navTitle: "API"
 description: "Başka yazılımların Manager verilerinizi okumasına ve yazmasına izin verin. API neler yapabilir, erişim tokeni nasıl alınır ve başvuru belgeleri nerededir."
+sourceHash: "c3dd9efe36f1"
 ---
-Manager'ın bir programlama arayüzü, yani bir API'si vardır. Bu arayüz, başka yazılımların verilerinizle çalışmasını sağlar: fatura oluşturan bir çevrimiçi mağaza, işlemleri içeri aktaran bir betik, bakiyeleri okuyan bir raporlama aracı.
+Manager'ın bir programlama arayüzü, yani bir API'si vardır. Bu arayüz, başka yazılımların verilerinizle çalışmasını sağlar: fatura oluşturan bir çevrimiçi mağaza, işlemleri içe aktaran bir betik, bakiyeleri okuyan bir raporlama aracı.
 
 API'ye yalnızca siz veya sizin için çalışan bir geliştirici Manager'ı başka bir şeye bağlıyorsa ihtiyacınız olur. En çok, başka yazılımların ağ üzerinden ulaşabildiği sunucu ve bulut sürümlerinde işe yarar.
 
@@ -22,7 +23,7 @@ Ekranlarla aynı kurallara uyar. Kapanış tarihine ve kullanıcı izinlerine sa
 
 Bir program kendini bir erişim tokeni ile tanıtır: kullanıcı adı ve parolanın yerini tutan gizli bir anahtar.
 
-1. Şirketi açın ve `Settings` → `Access Tokens` bölümüne gidin.
+1. İşletmeyi açın ve `Settings` → `Access Tokens` bölümüne gidin.
 2. `New Access Token` düğmesine tıklayın ve tokene ne işe yaradığını anlatan bir ad verin, örneğin “İnternet mağazası”.
 3. Tokeni açın. Ekran, isteklerin gönderileceği adresi ve gizli anahtarı gösterir. Gizli anahtar yalnızca bir kez görüntülenir: hemen kopyalayın ve güvenli bir yerde saklayın.
 
@@ -55,11 +56,11 @@ Kullandığınız versiyonun tam yolları ve alan adları için başvuru belgele
 
 ## Geliştiriciler için ipuçları
 
-- **Bir kopya üzerinde geliştirin.** Bir yedeği ikinci bir şirket olarak içeri aktarın ve geliştirme sırasında programınızı ona yönlendirin.
+- **Bir kopya üzerinde geliştirin.** Bir yedeği ikinci bir işletme olarak içe aktarın ve geliştirme sırasında programınızı ona yönlendirin.
 - **Önce gerçek bir kayda bakın.** Ekranda bir kayıt oluşturun, API üzerinden okuyun ve sonucu, göndereceğiniz verinin şablonu olarak kullanın.
 - **Adlar ve kodlar.** Müşterileri, ürünleri ve hesapları bulmak için kendinize ait sabit bir tanımlayıcıya ihtiyacınız varsa onlara bir `Code` verin.
 - **Defter kaydı göndermeyin.** Belge oluşturun: bir satış faturası, bir tahsilat. Manager muhasebe kayıtlarını, elle girilen belgelerde olduğu gibi, bu belgelerden türetir. Bkz. [Her işlem hangi kayıtları oluşturur](/reference/postings/).
-- **Kod yazmadan toplu içeri aktarma.** İş bir defalık bir içeri aktarmaysa, bir elektronik tablodan `Batch Create` işlevini kullanmak yeterli olabilir: bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
+- **Kod yazmadan toplu içe aktarma.** İş bir defalık bir içe aktarmaysa, bir elektronik tablodan `Batch Create` işlevini kullanmak yeterli olabilir: bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
 
 ## Uzantılar da aynı API'yi kullanır
 

@@ -1,6 +1,7 @@
 ---
 title: "Notas de entrega"
 description: "Lance a saída de mercadorias das suas instalações separadamente da faturação."
+sourceHash: "59d324a9d52e"
 ---
 Uma nota de entrega lista as mercadorias entregues a um cliente. Tem quantidades e não tem preços. Acompanha as mercadorias, e o cliente assina-a.
 

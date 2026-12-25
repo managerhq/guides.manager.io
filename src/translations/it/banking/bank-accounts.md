@@ -1,6 +1,7 @@
 ---
 title: "Conti bancari e in contanti"
 description: "Come aggiungere conti bancari, casse e carte di credito e capire i saldi che Manager mostra per ciascuno."
+sourceHash: "cf1b30d7cb99"
 ---
 In Manager un conto bancario o in contanti è qualsiasi luogo in cui l'azienda tiene denaro: un conto corrente, un conto di risparmio, una cassa, la piccola cassa, un servizio di pagamento come PayPal o una carta di credito. Manager li tratta tutti allo stesso modo.
 

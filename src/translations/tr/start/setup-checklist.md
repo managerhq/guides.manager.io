@@ -2,6 +2,7 @@
 title: "Gerçek kurulum"
 navTitle: "Kurulum kontrol listesi"
 description: "Gerçek bir işletmeyi Manager'da, en az yeniden işe yol açan sırayla kurmak için bir kontrol listesi."
+sourceHash: "f716d3b98d47"
 ---
 Bu listeyi baştan sona bir kez uygulayın. Adımların çoğu bir dakika sürer. Her biri, onu açıklayan kılavuza bağlantı verir.
 
@@ -24,8 +25,8 @@ Bu listeyi baştan sona bir kez uygulayın. Adımların çoğu bir dakika sürer
 | Banka ve nakit hesaplarını ekleyin | `Bank and Cash Accounts` | [Banka ve nakit hesapları](/banking/bank-accounts/) |
 | Sahipleri ekleyin | `Capital Accounts` | [Sermaye hesapları](/assets/capital-accounts/) |
 | Müşterileri ve satıcıları ekleyin | `Customers`, `Suppliers` | [Müşteriler](/sales/customers/), [Satıcılar](/purchases/suppliers/) |
-| Stok tutuyorsanız envanter ürünlerini ekleyin | `Inventory Items` | [Stok temelleri](/inventory/basics/) |
-| Çalışanınız varsa personelleri ve maaş bordrosu öğelerini ekleyin | `Employees`, `Settings` → `Payslip Items` | [Personeller](/payroll/employees/) |
+| Stok tutuyorsanız envanter ürünlerini ekleyin | `Inventory Items` | [Stokun temelleri](/inventory/basics/) |
+| Personeliniz varsa personeli ve maaş bordrosu öğelerini ekleyin | `Employees`, `Settings` → `Payslip Items` | [Personel](/payroll/employees/) |
 | Duran varlıkları ekleyin | `Fixed Assets` | [Duran varlıklar](/assets/fixed-assets/) |
 
 ## Açılış durumunuzu aktarın
@@ -49,7 +50,7 @@ Ayrıntılı talimatlar [Başlangıç bakiyeleri](/accountants/starting-balances
 
 | Adım | Nerede | Kılavuz |
 |---|---|---|
-| Otomatik fatura numaralarını ve varsayılan ödeme koşullarını açın | `Sales Invoices` sekmesindeki `Form Defaults` | [Listeler ve toplu araçlar](/customize/lists-and-bulk-tools/) |
+| Otomatik fatura numaralarını ve varsayılan ödeme koşullarını açın | `Sales Invoices` sekmesindeki `Form Defaults` | [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/) |
 | Faturalara ödeme talimatları ekleyin | `Settings` → `Footers` | [Temalar ve altbilgiler](/customize/themes-and-footers/) |
 | E-postayı ayarlayın | `Settings` → `Email Settings` | [E-posta](/customize/email/) |
 

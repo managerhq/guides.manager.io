@@ -1,6 +1,7 @@
 ---
 title: "Glossário"
 description: "Termos de contabilidade e termos próprios do Manager, explicados numa ou duas frases cada."
+sourceHash: "d3977723109e"
 ---
 Os termos escritos assim, `this style`, são nomes que vê no ecrã do Manager.
 

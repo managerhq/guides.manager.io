@@ -2,6 +2,7 @@
 title: "Aset tak berwujud dan amortisasi"
 navTitle: "Aset tak berwujud"
 description: "Perangkat lunak, lisensi, paten, dan goodwill. Gagasannya sama dengan aset tetap, untuk hal-hal yang tidak dapat disentuh."
+sourceHash: "d767ff305c8a"
 ---
 Aset tak berwujud adalah sesuatu yang bernilai, tidak memiliki bentuk fisik, dan bertahan lebih dari setahun: perangkat lunak yang dibeli, lisensi, paten, merek dagang, biaya waralaba, goodwill dari pembelian sebuah usaha.
 
@@ -9,8 +10,8 @@ Seperti aset tetap, harga perolehannya disebarkan selama masa manfaatnya. Untuk 
 
 | Aset tetap | Aset tak berwujud |
 |---|---|
-| Tabulasi `Fixed Assets` | Tabulasi `Intangible Assets` |
-| Tabulasi `Depreciation Entries` | Tabulasi `Amortization Entries` |
+| Tab `Fixed Assets` | Tab `Intangible Assets` |
+| Tab `Depreciation Entries` | Tab `Amortization Entries` |
 | `Fixed assets, at cost` | `Intangible assets, at cost` |
 | `Fixed assets, accumulated depreciation` | `Intangible assets, accumulated amortization` |
 | `Fixed assets - depreciation` | `Intangible assets - amortization` |
@@ -32,7 +33,7 @@ Untuk rincian tiap langkah, baca [Aset tetap dan penyusutan](/assets/fixed-asset
 Jika Anda sudah memiliki aset itu sebelum mulai memakai Manager, masukkan harga perolehan dan amortisasinya sampai saat itu di `Settings` → `Starting Balances` → `Intangible Assets`.
 
 ::: note Aset yang tidak berasal dari pembelian
-Tidak semua aset tak berwujud dibeli dalam satu transaksi. Sebagian dari harga sebuah usaha yang Anda beli mungkin berupa goodwill atau daftar pelanggan. Biaya pengembangan yang semula Anda catat sebagai beban mungkin kelak harus disajikan sebagai aset, misalnya paten. Dalam kasus seperti itu, [penjurnalan](/accountants/journal-entries/) memindahkan jumlahnya: debit `Intangible assets, at cost` → aset, kredit akun tempat biaya itu berada sekarang. Standar akuntansi Anda menentukan kapan hal ini diperbolehkan.
+Tidak semua aset tak berwujud dibeli dalam satu transaksi. Sebagian dari harga sebuah usaha yang Anda beli mungkin berupa goodwill atau daftar pelanggan. Biaya pengembangan yang semula Anda catat sebagai beban mungkin kelak harus disajikan sebagai aset, misalnya paten. Dalam kasus seperti itu, [entri jurnal](/accountants/journal-entries/) memindahkan jumlahnya: debit `Intangible assets, at cost` → aset, kredit akun tempat biaya itu berada sekarang. Standar akuntansi Anda menentukan kapan hal ini diperbolehkan.
 :::
 
 ## Apa saja yang termasuk

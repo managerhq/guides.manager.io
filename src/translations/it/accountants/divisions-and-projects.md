@@ -1,6 +1,7 @@
 ---
 title: "Divisioni e progetti"
 description: "Due modi per vedere l'utile di una parte dell'azienda. Le divisioni per le parti permanenti, come le filiali; i progetti per i lavori che hanno un inizio e una fine."
+sourceHash: "bb71ad9292a0"
 ---
 Un'unica contabilità può comunque rispondere a domande come «come sta andando la filiale di Sydney?» oppure «abbiamo guadagnato con la ristrutturazione Smith?». Manager offre due strumenti per questo.
 

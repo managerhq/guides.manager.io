@@ -1,6 +1,7 @@
 ---
 title: "E-mail"
 description: "Envie faturas, extratos e recibos de vencimento diretamente do Manager. Como configurar o servidor de e-mail e escrever modelos."
+sourceHash: "ade6c2793dca"
 ---
 Depois de configurar o e-mail, aparece um botão `Email` nos documentos e relatórios. Ao clicar nele, abre-se uma mensagem com o documento anexado em PDF, pronta a ser enviada.
 

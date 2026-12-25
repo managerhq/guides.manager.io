@@ -1,6 +1,7 @@
 ---
 title: "As suas primeiras transações"
 description: "Um percurso de meia hora. Adicione uma conta bancária, registe um pagamento e um recibo, fature a um cliente, receba o pagamento e leia o resultado no separador Resumo."
+sourceHash: "a1d2e2c4a81c"
 ---
 Este percurso leva um negócio novo e vazio pelas operações que a maioria dos negócios faz todas as semanas. Se preferir, use um negócio de teste: crie um chamado “Prática” no ecrã `Businesses` e remova-o no fim. Consulte [Praticar num negócio de teste](/start/practice-business/).
 

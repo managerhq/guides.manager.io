@@ -1,6 +1,7 @@
 ---
 title: "Özel hesaplar"
 description: "Krediler, depozitolar, teminat kesintileri ve çok sayıda ayrı bakiyeye ihtiyaç duyduğunuz diğer her şey için esnek bir yer."
+sourceHash: "d98f10bb54f2"
 ---
 Bazen aynı türden, her birinin kendi bakiyesi olan ve müşteri, satıcı, personel ya da banka hesabı olmayan çok sayıda hesaba ihtiyacınız olur. Her biri için hesap planında ayrı bir hesap oluşturmak bilançonuzu kalabalıklaştırır. Özel hesaplar bu sorunu çözer.
 
@@ -76,4 +77,4 @@ Geri ödenmiş bir kredi gibi, bir özel hesabın işi bittiğinde hesabı düze
 | Aynı türden çok sayıda bakiye | Özel hesaplar |
 | Her işletme sahibi için bir bakiye | [Sermaye hesapları](/assets/capital-accounts/) |
 | Mal ve hizmetler için her müşteriye bir bakiye | [Müşteriler](/sales/customers/) |
-| Bir müşteriden bir faturaya karşılık alınan ön ödeme | Müşterinin kendi hesabı: bkz. [Ödeme alma](/sales/getting-paid/) |
+| Bir müşteriden bir faturaya karşılık alınan ön ödeme | Müşterinin kendi hesabı: bkz. [Tahsilat yapma](/sales/getting-paid/) |

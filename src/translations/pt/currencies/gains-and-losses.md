@@ -1,6 +1,7 @@
 ---
 title: "Ganhos e perdas cambiais"
 description: "De onde vem o valor de Ganhos de taxa de câmbio (prejuízos), a diferença entre realizado e não realizado, e como o verificar."
+sourceHash: "4ab156596423"
 ---
 Se tem saldos em moeda estrangeira, a sua demonstração de resultados tem uma linha chamada `Foreign exchange gains (losses)`. Nunca faz lançamentos nela. Esta página explica como o Manager chega a esse valor.
 

@@ -2,6 +2,7 @@
 title: "Ativos intangíveis e amortização"
 description: "Software, licenças, patentes e goodwill. A mesma ideia dos ativos fixos, para coisas em que não se pode tocar."
 navTitle: "Ativos intangíveis"
+sourceHash: "d767ff305c8a"
 ---
 Um ativo intangível é algo de valor que não tem forma física e dura mais de um ano: software comprado, uma licença, uma patente, uma marca registada, uma taxa de franquia, o goodwill da compra de uma empresa.
 

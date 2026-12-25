@@ -1,6 +1,7 @@
 ---
 title: "Banka ekstrelerini içe aktarma"
 description: "Bankanızdan bir ekstre dosyası indirin, içe aktarın ve satırları kategorize edilmiş tahsilatlara ve ödemelere dönüştürün."
+sourceHash: "620e975c6a2b"
 ---
 Her tahsilatı ve ödemeyi elle yazmak yerine bankanızdan bir dosya indirip bunları Manager'a oluşturtabilirsiniz. Ardından Manager'a her birinin ne için olduğunu söylersiniz.
 
@@ -28,7 +29,7 @@ CSV dosyası düz bir tablodur ve her banka kendi dosyasını farklı düzenler.
 - Başlığı örneğin ``Amount`` olan bir tutar sütunu. Ya da ``Debit`` ve ``Credit`` adlı iki sütun.
 - İsteğe bağlı olarak ``Description``, ``Payee`` ve ``Reference``.
 
-Bankanızın dosyasındaki başlıklar farklıysa dosyayı bir hesap tablosu programında açın, başlıkları yeniden adlandırın ve yeniden CSV olarak kaydedin.
+Bankanızın dosyasındaki başlıklar farklıysa dosyayı bir elektronik tablo programında açın, başlıkları yeniden adlandırın ve yeniden CSV olarak kaydedin.
 
 Bir CSV dosyası 03/04'ün 3 Nisan mı yoksa 4 Mart mı olduğunu söylemez. Manager bunu dosyadaki tüm tarihlerden çıkarır. Yalnızca bir ayın ilk on iki gününü kapsayan bir dosya ona hiçbir ipucu vermez; bu nedenle böyle bir dosyayı içe aktardıktan sonra tarihleri kontrol edin. CSV'yi yalnızca bankanız diğer biçimlerden hiçbirini sunmuyorsa kullanın.
 
@@ -42,7 +43,7 @@ Bir CSV dosyası 03/04'ün 3 Nisan mı yoksa 4 Mart mı olduğunu söylemez. Man
 
 Bir hesabın içinden de başlayabilirsiniz: hesabın `Cleared balance` tutarına, ardından `Import bank statement` düğmesine tıklayın. Bu durumda hesap zaten seçilidir.
 
-Giren para tahsilat olur. Çıkan para ödeme olur. Her biri hesapsız oluşturulur, yani **kategorize edilmemiştir**.
+Giren para tahsilat olur. Çıkan para ödeme olur. Her biri hesapsız oluşturulur, yani **kategorilenmemiştir**.
 
 Her biri ekstredeki tarihi, açıklamayı ve referansı taşır ve kendi tarihinde bankadan geçmiş sayılır. Kimin ödediği veya kime ödendiği boş bırakılır, çünkü ekstre bir adın müşteri mi, satıcı mı, yoksa ikisi de değil mi olduğunu söylemez. `Paid by` veya `Payee` alanını bir banka kuralıyla ya da işlemi düzenleyerek doldurun.
 
@@ -60,7 +61,7 @@ Tarihi [kapanış tarihinde](/accountants/lock-date/) veya ondan önce olan sat�
 
 İçe aktarmanın ardından `Bank and Cash Accounts` sekmesi, `Uncategorized Receipts` ve `Uncategorized Payments` sütunlarında sayılar gösterir. Siz bunları ele alana kadar tutarları `Suspense` içinde durur.
 
-Bir sayıya tıklayın. Manager o hesabın kategorize edilmemiş işlemlerini listeler.
+Bir sayıya tıklayın. Manager o hesabın kategorilenmemiş işlemlerini listeler.
 
 Her satır için üç olasılık vardır:
 

@@ -1,6 +1,7 @@
 ---
 title: "Ativos fixos e depreciação"
 description: "Registe equipamento, veículos e edifícios, reparta o custo pelos anos em que os utiliza e trate da venda ou do envio para a sucata."
+sourceHash: "60f9b8881bfa"
 ---
 Um ativo fixo é algo que a empresa compra para usar durante vários anos: um veículo, uma máquina, um computador, mobiliário, um edifício. O custo não é uma despesa do ano em que o compra. É repartido pela vida útil do ativo. A parte imputada a cada ano chama-se **depreciação**.
 
@@ -27,7 +28,7 @@ Ative `Fixed Assets` em `Customize`. Clique em `New Fixed Asset`.
 | `Item code` | Opcional: um número de ativo |
 | `Item name` | Por exemplo “Carrinha de entregas, ABC-123” |
 | `Description` | Opcional: número de série, localização |
-| `Depreciation rate` | Percentagem por ano. É usada pela folha de cálculo de cálculo de depreciação |
+| `Depreciation rate` | Percentagem por ano. É usada pela folha de cálculo de depreciação |
 | `Division` | Se usa divisões |
 | Contas de controlo | Se criou contas personalizadas, para o custo e para a depreciação acumulada |
 | `Custom depreciation expense account` | Para imputar a depreciação deste ativo a outra conta de despesa |

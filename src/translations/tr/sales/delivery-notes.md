@@ -1,6 +1,7 @@
 ---
 title: "Sevk irsaliyeleri"
 description: "İşyerinizden çıkan malları, faturalamadan ayrı olarak kaydedin."
+sourceHash: "59d324a9d52e"
 ---
 Sevk irsaliyesi, müşteriye teslim edilen malları listeler. Üzerinde miktarlar bulunur, fiyat bulunmaz. Mallarla birlikte gider ve müşteri onu imzalar.
 

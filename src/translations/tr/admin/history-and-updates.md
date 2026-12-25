@@ -2,12 +2,13 @@
 title: "Geçmiş, güncellemeler ve bakım"
 navTitle: "Geçmiş ve güncellemeler"
 description: "Kimin neyi ne zaman değiştirdiğini görün, Manager'ı güncel tutun ve versiyon numaralarını anlayın."
+sourceHash: "0a3f02673854"
 ---
 ## Geçmiş
 
-Manager, bir şirkette yapılan her değişikliği kaydeder: oluşturulan, değiştirilen veya silinen her kaydı.
+Manager, bir işletmede yapılan her değişikliği kaydeder: oluşturulan, değiştirilen veya silinen her kaydı.
 
-Şirketi açın ve sağ üstteki `History` düğmesine tıklayın. Bunun için şirkete tam erişiminiz olmalıdır.
+İşletmeyi açın ve sağ üstteki `History` düğmesine tıklayın. Bunun için işletmeye tam erişiminiz olmalıdır.
 
 | Sütun | Ne gösterir |
 |---|---|
@@ -36,13 +37,13 @@ Kullanım alanları:
 - Kayıtlar birbirine başvurur. Örneğin bir duran varlığın oluşturulmasını geri almak, o varlığın satın alındığı satın alma faturasını etkiler. Geri aldığınız kayda başka kayıtlar bağlıysa önce bir [yedek](/admin/backup/) alın.
 :::
 
-Geçmiş, şirket dosyasının bir parçasıdır; dolayısıyla yedeklerle birlikte taşınır.
+Geçmiş, işletme dosyasının bir parçasıdır; dolayısıyla yedeklerle birlikte taşınır.
 
 ## E-postalar ve ek dosyalar
 
 `History` düğmesinin yanında:
 
-- `Emails`, şirketten gönderilen her e-postayı durumuyla birlikte listeler.
+- `Emails`, işletmeden gönderilen her e-postayı durumuyla birlikte listeler.
 - `Attachments`, en az bir tane olduğunda, herhangi bir kayda eklenmiş her dosyayı listeler.
 
 ## Manager'ı güncelleme
@@ -57,11 +58,11 @@ Kullandığınız versiyon her ekranın altında gri renkte gösterilir. Masaüs
 
 ### Masaüstü sürümü
 
-1. Her şirketin bir [yedeğini](/admin/backup/) alın.
+1. Her işletmenin bir [yedeğini](/admin/backup/) alın.
 2. Güncel versiyonu [www.manager.io/download](https://www.manager.io/download/) adresinden indirin.
 3. Eskisinin üzerine kurun. Önce hiçbir şeyi kaldırmayın. macOS'te yeni Manager'ı Uygulamalar klasörüne sürükleyin ve eski kopyanın yerini almasına izin verin.
 
-Kurulum verilerinize dokunmaz. Her şirket, ilk açtığınızda otomatik olarak güncel duruma getirilir.
+Kurulum verilerinize dokunmaz. Her işletme, ilk açtığınızda otomatik olarak güncel duruma getirilir.
 
 ### Sunucu sürümü
 
@@ -72,7 +73,7 @@ Bkz. [Sunucu sürümü](/admin/server-edition/).
 Her zaman en son versiyonu çalıştırır. Yapmanız gereken bir şey yoktur.
 
 ::: warning Geri dönemezsiniz
-Daha yeni bir versiyon bir şirketi bir kez açtıktan sonra, eski bir versiyon onu açamaz. Bu, iki bilgisayar söz konusu olduğunda önem kazanır: muhasebeciniz güncelleme yapıp şirketinizi size geri gönderirse, içeri aktarabilmek için sizin de güncellemeniz gerekir. Bulut sürümü her zaman en son versiyondadır; bu yüzden buluttan alınmış bir yedeği içeri aktarmadan önce masaüstü sürümünüzü güncelleyin.
+Daha yeni bir versiyon bir işletmeyi bir kez açtıktan sonra, eski bir versiyon onu açamaz. Bu, iki bilgisayar söz konusu olduğunda önem kazanır: muhasebeciniz güncelleme yapıp işletmenizi size geri gönderirse, içe aktarabilmek için sizin de güncellemeniz gerekir. Bulut sürümü her zaman en son versiyondadır; bu yüzden buluttan alınmış bir yedeği içe aktarmadan önce masaüstü sürümünüzü güncelleyin.
 
 Eski bir versiyona dönmek zorunda kalırsanız, tek yol güncellemeden önce alınmış bir yedeği geri yüklemektir.
 :::
@@ -98,7 +99,7 @@ Arapça, Divehi dili, İbranice, Kürtçe, Peştuca, Farsça veya Urduca seçild
 
 ## Disk alanını geri kazanma
 
-`Businesses` ekranında her şirketin yanında dosyasının boyutu gösterilir. Boyuta tıklayarak `Vacuum` işlevine ulaşırsınız; bu işlev dosyayı yeniden oluşturur ve silinen kayıtlardan geriye kalan alanı boşaltır. Buna nadiren ihtiyaç duyulur.
+`Businesses` ekranında her işletmenin yanında dosyasının boyutu gösterilir. Boyuta tıklayarak `Vacuum` işlevine ulaşırsınız; bu işlev dosyayı yeniden oluşturur ve silinen kayıtlardan geriye kalan alanı boşaltır. Buna nadiren ihtiyaç duyulur.
 
 ## Kapanış tarihi
 

@@ -1,6 +1,7 @@
 ---
 title: "Fatture di vendita"
 description: "Creare una fattura, capire ogni opzione del modulo e leggere gli stati delle fatture."
+sourceHash: "16e51014e493"
 ---
 Una fattura di vendita dice a un cliente quanto deve ed entro quando. In contabilità fa due cose alla data di emissione: registra il ricavo e registra il credito verso il cliente.
 

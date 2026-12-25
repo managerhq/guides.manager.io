@@ -1,6 +1,7 @@
 ---
 title: "Alacak dekontları ve para iadeleri"
 description: "İadeler, hatalar veya indirimler nedeniyle müşterinin borcunu azaltın ve parasını geri verin."
+sourceHash: "d6652e82c708"
 ---
 Alacak dekontu, faturanın tersidir. Müşterinin size olan borcunu azaltır ve gelirinizi aynı tutarda düşürür. Şu durumlarda kullanın:
 
@@ -25,12 +26,12 @@ Ya da `Credit Notes` sekmesinde `New Credit Note` düğmesine tıklayın.
 | `Sales Invoice` | İlgili olduğu fatura. Manager'ın tutarı müşterinin en eski faturalarına mahsup etmesi için `Automatic` olarak bırakın |
 | Satırlar | Neyin iade edildiği: faturadakiyle aynı ürün veya hesap, miktar ve fiyat |
 | `Amounts are tax inclusive` | Faturadaki gibi |
-| `Also acts as delivery note` | İade edilen envanter ürünleri için: mallar bu alacak dekontuyla stoğa geri girer |
+| `Also acts as delivery note` | İade edilen envanter ürünleri için: mallar bu alacak dekontuyla stoka geri girer |
 
 Miktarları ve tutarları pozitif sayı olarak girin. Alacak dekontu zaten “eksi” anlamına gelir.
 
 ::: tip Hiçbir şey geri gelmeden yapılan fiyat indirimi
-Bir envanter ürününde indirim yapıyorsanız ve mallar müşteride kalıyorsa, o satırda `Qty` alanını boş bırakın ve indirim tutarını `Unit price` alanına girin. Miktar olmadığında alacak dekontu geliri azaltır, stoğa dokunmaz.
+Bir envanter ürününde indirim yapıyorsanız ve mallar müşteride kalıyorsa, o satırda `Qty` alanını boş bırakın ve indirim tutarını `Unit price` alanına girin. Miktar olmadığında alacak dekontu geliri azaltır, stoka dokunmaz.
 :::
 
 Sevk irsaliyesi kullanıyorsanız ve `Also acts as delivery note` kutusunu işaretlemiyorsanız, geri gelen malları `Qty` alanı negatif olan bir [sevk irsaliyesi](/sales/delivery-notes/) ile kaydedin.
@@ -62,7 +63,7 @@ Müşterinin hesabında alacağı varsa ve bunu bir sonraki alışverişe saklam
 Müşterinin bakiyesi sıfıra döner. Tutarı pozitif sayı olarak girin. İade tek bir faturaya aitse onu `Invoice` alanında seçin; değilse `Automatic` olarak bırakın.
 
 ::: warning Ödeme yalnızca parayı hareket ettirir
-`Accounts receivable` hesabına yapılan bir iade ödemesi gelirinizi ve verginizi azaltmaz, malları da stoğa geri almaz. Bunu alacak dekontu yapar. Müşteriye bir iade veya fazla faturalama nedeniyle para iadesi borcunuz varsa, önce alacak dekontunu düzenleyin, sonra onun oluşturduğu alacağı ödeyin.
+`Accounts receivable` hesabına yapılan bir iade ödemesi gelirinizi ve verginizi azaltmaz, malları da stoka geri almaz. Bunu alacak dekontu yapar. Müşteriye bir iade veya fazla faturalama nedeniyle para iadesi borcunuz varsa, önce alacak dekontunu düzenleyin, sonra onun oluşturduğu alacağı ödeyin.
 :::
 
 ## Peşin satışın iadesi
@@ -89,4 +90,4 @@ Peşin alıcı aynı zamanda müşteri olarak kayıtlıysa ve parasını geri al
 | Fatura gönderildi ve tümüyle yanlış | Tutarın tamamı için alacak dekontu, ardından doğru yeni bir fatura |
 | Faturasız bir peşin satış iade ediliyor | Negatif bir tahsilat. Bkz. [Peşin satışın iadesi](#refunding-a-cash-sale) |
 | Müşteri yanlışlıkla fazla ödedi | Alacak dekontu gerekmez. Fazla ödeme zaten müşterinin alacağıdır. Bir ödeme ile iade edin veya bir sonraki faturaya bırakın |
-| Müşteri hiçbir zaman ödemeyecek | Vergi kurallarınız vergiyi geri almanıza izin veriyorsa alacak dekontu; aksi halde şüpheli alacak için bir [yevmiye kaydı](/accountants/journal-entries/) |
+| Müşteri hiçbir zaman ödemeyecek | Vergi kurallarınız vergiyi geri almanıza izin veriyorsa alacak dekontu; aksi hâlde değersiz alacak için bir [yevmiye kaydı](/accountants/journal-entries/) |

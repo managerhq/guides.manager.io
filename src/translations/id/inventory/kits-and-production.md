@@ -1,6 +1,7 @@
 ---
 title: "Kit dan pesanan produksi"
 description: "Jual beberapa item sebagai satu paket, dan ubah bahan menjadi barang jadi."
+sourceHash: "874ed90b192b"
 ---
 Ada dua fitur untuk item yang terdiri atas item-item lain. Perbedaannya hanya satu: **kit** itu sendiri tidak pernah ada dalam stok, sedangkan **pesanan produksi** menghasilkan item baru yang ada dalam stok.
 
@@ -17,7 +18,7 @@ Ada dua fitur untuk item yang terdiri atas item-item lain. Perbedaannya hanya sa
 
 Buka `Settings` → `Inventory Kits`, lalu klik `New Inventory Kit`.
 
-| Kolom isian | Yang perlu diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Item code`, `Item name` | Tampilan kit pada dokumen |
 | `Unit Name` | Opsional |
@@ -32,9 +33,9 @@ Pilih kit di kolom `Item` pada faktur, pesanan, atau penawaran penjualan. Pelang
 Di balik layar, kuantitas setiap komponen berkurang sebesar kuantitasnya per kit dikalikan jumlah kit yang terjual, dan biaya setiap komponen masuk ke biaya pokok penjualan.
 
 ::: example
-"Kit perdana kopi" berisi 1 penggiling dan 2 kantong biji kopi, dan dijual seharga 90. Anda menjual 3 kit.
+“Kit perdana kopi” berisi 1 penggiling dan 2 kantong biji kopi, dan dijual seharga 90. Anda menjual 3 kit.
 
-- Pemasukan: 270.
+- Pendapatan: 270.
 - Stok: penggiling berkurang 3, kantong biji kopi berkurang 6.
 - Biaya pokok penjualan: 3 × biaya satuan penggiling + 6 × biaya satuan biji kopi.
 :::
@@ -43,7 +44,7 @@ Tidak ada langkah perakitan dan tidak ada yang perlu dihitung untuk kit itu send
 
 ## Pesanan produksi
 
-Pesanan produksi menyatakan: "pada tanggal ini kami memakai bahan-bahan ini dan membuat item itu sebanyak sekian".
+Pesanan produksi menyatakan: “pada tanggal ini kami memakai bahan-bahan ini dan membuat item itu sebanyak sekian”.
 
 ### Penyiapan
 
@@ -54,7 +55,7 @@ Pesanan produksi menyatakan: "pada tanggal ini kami memakai bahan-bahan ini dan 
 
 Klik `New Production Order`.
 
-| Kolom isian | Yang perlu diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Date` | Kapan produksi selesai |
 | `Reference` | Opsional |
@@ -104,7 +105,7 @@ Sebuah dealer mobil mencatat setiap mobil yang dijual sebagai item persediaan, b
 
 ### Yang perlu diketahui
 
-- Produksi dicatat dalam satu langkah. Tidak ada tahap "barang dalam proses" tersendiri: masukkan pesanan produksi saat barang sudah jadi.
+- Produksi dicatat dalam satu langkah. Tidak ada tahap “barang dalam proses” tersendiri: masukkan pesanan produksi saat barang sudah jadi.
 - Jika bahan yang benar-benar dipakai berbeda dari resepnya, masukkan apa yang benar-benar dipakai.
 - Untuk mengemas ulang, misalnya membagi karung 25 kg menjadi kantong 1 kg, gunakan pesanan produksi: bahannya 1 karung dan barang jadinya 25 kantong.
 

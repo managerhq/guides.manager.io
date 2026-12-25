@@ -1,6 +1,7 @@
 ---
 title: "Kontrol hesapları"
 description: "Müşterilerinizi, satıcılarınızı, banka hesaplarınızı ve diğer yardımcı defterleri toplayan bilanço satırları ve bunların nasıl bölüneceği."
+sourceHash: "9ddcd3f29660"
 ---
 Kontrol hesabı, bilançoda çok sayıda ayrı bakiyeyi temsil eden tek bir satırdır.
 
@@ -8,7 +9,7 @@ Kontrol hesabı, bilançoda çok sayıda ayrı bakiyeyi temsil eden tek bir sat�
 Bilançonuzdaki `Accounts receivable` satırı, müşterilerin size toplam 12,400 borcu olduğunu söyler. Kimin borçlu olduğunu söylemez. Bunu `Customers` sekmesi söyler: her müşterinin kendi bakiyesi vardır ve bu bakiyelerin toplamı 12,400 eder. Bilançodaki satır kontrol hesabıdır. Onun arkasındaki müşteri listesine yardımcı defter denir.
 :::
 
-## Manager’ın oluşturduğu kontrol hesapları
+## Manager'ın oluşturduğu kontrol hesapları
 
 | Yardımcı defter (sekme) | Varsayılan kontrol hesabı | Yeri |
 |---|---|---|

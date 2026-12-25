@@ -1,6 +1,7 @@
 ---
 title: "Gider talepleri"
 description: "Birinin kendi parasıyla ödediği işletme giderlerini kaydedin ve parasını geri ödeyin."
+sourceHash: "c3de8b983313"
 ---
 Bir personel kendi kartıyla yazıcı kâğıdı alır. İşletme sahibi bir iş yemeğinin parasını cüzdanındaki nakitle öder. Ödemeyi işletme yapmadığı için kaydedilecek bir ödeme yoktur; ama ortada bir gider vardır ve işletme artık o kişiye borçludur.
 
@@ -38,7 +39,7 @@ Bir kişi bunların birden fazlasında tanımlanabilir. Örneğin bir ortak, gü
 
 Kaydettikten sonra fişin fotoğrafını ekleyin.
 
-Gider bir müşteriye yansıtılacaksa hesap olarak `Billable expenses` hesabını, ardından müşteriyi seçin. Bkz. [Faturalandırılabilir süre ve giderler](/sales/billable-time/).
+Gider bir müşteriye yansıtılacaksa hesap olarak `Billable expenses` hesabını, ardından müşteriyi seçin. Bkz. [Faturalanabilir süre ve giderler](/sales/billable-time/).
 
 ## Ne yapar
 

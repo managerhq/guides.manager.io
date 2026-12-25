@@ -1,6 +1,7 @@
 ---
 title: "Note spese"
 description: "Registrare i costi aziendali che qualcuno ha pagato con il proprio denaro e rimborsarli."
+sourceHash: "c3de8b983313"
 ---
 Un dipendente compra la carta per la stampante con la propria carta. Il titolare paga un pranzo di lavoro in contanti, di tasca propria. L'azienda non ha pagato, quindi non c'è alcun pagamento da registrare, ma c'è un costo, e ora l'azienda è in debito con quella persona.
 

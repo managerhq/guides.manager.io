@@ -1,6 +1,7 @@
 ---
 title: "Para birimlerini ayarlama"
 description: "Ana para birimini belirleyin, yabancı para birimlerini ekleyin ve döviz kurlarını girin."
+sourceHash: "679d68fe80f9"
 ---
 Para birimi ayarları `Settings` → `Currencies` altındadır. Üç bölüm vardır: `Base Currency`, `Foreign Currencies` ve `Exchange Rates`.
 

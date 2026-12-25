@@ -1,6 +1,7 @@
 ---
 title: "Che cosa registra ogni transazione"
 description: "Riferimento: il dare e l'avere che Manager ricava da ogni tipo di documento, compresi gli effetti su imposte, inventario e valuta estera."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager memorizza i documenti e da questi ricava il libro mastro. Questa pagina elenca che cosa registra ogni documento. Serve per prevedere l'effetto di un documento, per spiegare una cifra o quando si scrive software che crea documenti tramite l'[API](/admin/api/).
 

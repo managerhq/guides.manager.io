@@ -2,6 +2,7 @@
 title: "Pembayaran yang ditolak dan dibatalkan"
 description: "Yang perlu dilakukan ketika cek pelanggan dikembalikan tanpa dibayar atau bank menarik kembali setoran yang sudah Anda catat."
 navTitle: "Pembayaran yang ditolak"
+sourceHash: "15e4fd83a520"
 ---
 Anda sudah mencatat penerimaan dari pelanggan. Lalu ceknya dikembalikan tanpa dibayar, atau bank membatalkan setorannya. Pelanggan masih berutang kepada Anda, dan pembukuan Anda harus menunjukkan hal itu.
 
@@ -42,7 +43,7 @@ Pertahankan penerimaan aslinya. Catat pembayaran untuk uang yang keluar:
 | `Payee` | `Customer`, lalu pilih pelanggannya |
 | `Account` | `Accounts receivable`, lalu pelanggannya, lalu faktur yang sama dengan yang dilunasi penerimaan itu |
 | Jumlah | Jumlah cek |
-| `Description` | Misalnya "Cek 1234 dikembalikan tanpa dibayar" |
+| `Description` | Misalnya “Cek 1234 dikembalikan tanpa dibayar” |
 
 | Akun | Debit | Kredit |
 |---|--:|--:|
@@ -55,7 +56,7 @@ Jika Anda mengimpor rekening koran, pembatalan itu datang dengan sendirinya seba
 
 ### Jika tidak ada faktur
 
-Untuk penjualan tunai, tidak ada faktur yang dapat dibuka kembali dan mungkin juga tidak ada data pelanggan. Buat pelanggannya, lalu catat pembayaran ke `Accounts receivable` dan pelanggan itu, tanpa faktur. Penjualan dan pergerakan persediaannya tetap seperti semula, dan pelanggan itu kini berutang uang tersebut kepada Anda.
+Untuk penjualan tunai, tidak ada faktur yang dapat dibuka kembali dan mungkin juga tidak ada catatan pelanggan. Buat pelanggannya, lalu catat pembayaran ke `Accounts receivable` dan pelanggan itu, tanpa faktur. Penjualan dan pergerakan persediaannya tetap seperti semula, dan pelanggan itu kini berutang uang tersebut kepada Anda.
 
 Ketika pelanggan membayar dengan benar, catat penerimaan ke `Accounts receivable` dan pelanggan itu. Jika ia tidak pernah membayar, hapus bukukan saldonya sebagai piutang tak tertagih: lihat [Entri jurnal](/accountants/journal-entries/#write-off-a-bad-debt).
 

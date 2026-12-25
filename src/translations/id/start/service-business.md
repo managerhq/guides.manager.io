@@ -1,9 +1,10 @@
 ---
 title: "Menyiapkan usaha jasa perorangan"
 navTitle: "Usaha jasa perorangan"
-description: "Penyiapan untuk pekerja lepas, konsultan, tukang dan pekerja mandiri lain yang menjual waktunya. Tabulasi mana yang diaktifkan, akun mana yang dibuat, dan apa yang tidak perlu dipakai."
+description: "Penyiapan untuk pekerja lepas, konsultan, tukang dan pekerja mandiri lain yang menjual waktunya. Tab mana yang diaktifkan, akun mana yang dibuat, dan apa yang tidak perlu dipakai."
+sourceHash: "dbb04d141310"
 ---
-Penyiapan ini cocok jika Anda bekerja untuk diri sendiri dan menjual jasa: akuntan, pengacara, konsultan, tukang ledeng, tukang kayu, teknisi servis, desainer, pengembang perangkat lunak. Anda tidak menyimpan stok, tidak mempunyai karyawan, biasanya membayar langsung saat membeli, dan tidak mempunyai sekutu.
+Penyiapan ini cocok jika Anda bekerja untuk diri sendiri dan menjual jasa: akuntan, pengacara, konsultan, tukang ledeng, tukang kayu, teknisi servis, desainer, pengembang perangkat lunak. Anda tidak menyimpan stok, tidak mempunyai pegawai, biasanya membayar langsung saat membeli, dan tidak mempunyai sekutu.
 
 Anda ingin membuat penawaran dan faktur, mencatat waktu dan biaya untuk tiap pekerjaan, memungut pajak bila wajib, dan melihat berapa penghasilan Anda. Semua langkah di bawah ini memakan waktu sekitar setengah jam.
 
@@ -11,11 +12,11 @@ Anda ingin membuat penawaran dan faktur, mencatat waktu dan biaya untuk tiap pek
 
 Buat bisnisnya lalu isi detail dan logo Anda: lihat [Memasang dan membuat bisnis](/start/install/).
 
-## 2. Mengaktifkan tabulasi
+## 2. Mengaktifkan tab
 
 Klik `Customize` dan centang yang berikut ini.
 
-| Tabulasi | Alasannya |
+| Tab | Alasannya |
 |---|---|
 | `Bank and Cash Accounts` | Setiap bisnis memerlukan setidaknya satu tempat uang berada, walaupun itu kantong Anda sendiri |
 | `Receipts`, `Payments` | Uang masuk dan uang keluar |
@@ -24,7 +25,7 @@ Klik `Customize` dan centang yang berikut ini.
 
 Tambahkan yang berikut ini hanya jika berlaku bagi Anda.
 
-| Tabulasi atau pengaturan | Tambahkan jika |
+| Tab atau pengaturan | Tambahkan jika |
 |---|---|
 | `Sales Quotes` | Klien mengharapkan penawaran, perkiraan biaya atau proposal sebelum Anda mulai bekerja |
 | `Billable Time` | Anda mengenakan tarif per jam. Lihat [Waktu dan beban yang dapat ditagihkan](/sales/billable-time/) |
@@ -34,7 +35,7 @@ Tambahkan yang berikut ini hanya jika berlaku bagi Anda.
 | `Fixed Assets` | Anda memiliki peralatan, perkakas atau kendaraan yang Anda susutkan. Lihat [Aset tetap](/assets/fixed-assets/) |
 | `Suppliers`, `Purchase Invoices` | Anda membeli secara kredit dan membayar faktur pemasok belakangan |
 
-Jika Anda ragu tentang sebuah tabulasi, biarkan nonaktif. Anda dapat menambahkannya pada hari Anda memerlukannya.
+Jika Anda ragu tentang sebuah tab, biarkan nonaktif. Anda dapat menambahkannya pada hari Anda memerlukannya.
 
 ## 3. Menambahkan rekening bank
 
@@ -46,14 +47,14 @@ Buka `Settings` → `Chart of Accounts` dan buat akun pendapatan dan beban yang 
 
 | Jenis | Contoh |
 |---|---|
-| Pendapatan | "Pendapatan jasa", atau "Pekerjaan per jam" dan "Pekerjaan harga tetap" jika Anda ingin melihatnya terpisah. "Pendapatan lain-lain" untuk hal yang sesekali terjadi |
-| Beban | "Sewa", "Telepon dan internet", "Perjalanan", "Perkakas dan peralatan", "Asuransi", "Jasa profesional", "Biaya administrasi bank" |
+| Pendapatan | “Pendapatan jasa”, atau “Pekerjaan per jam” dan “Pekerjaan harga tetap” jika Anda ingin melihatnya terpisah. “Pendapatan lain-lain” untuk hal yang sesekali terjadi |
+| Beban | “Sewa”, “Telepon dan internet”, “Perjalanan”, “Perkakas dan peralatan”, “Asuransi”, “Jasa profesional”, “Biaya administrasi bank” |
 
 ::: tip Samakan dengan SPT Anda
 Lihat kategori biaya pada SPT yang Anda sampaikan sebagai pekerja mandiri, dan namai akun beban Anda sesuai kategori itu. Pada akhir tahun angka-angkanya tinggal dipindahkan.
 :::
 
-Akun yang diperlukan tabulasi ditambahkan oleh Manager saat Anda pertama kali memakai tabulasi itu: `Accounts receivable` bersama faktur pertama Anda, `Billable time` bersama catatan waktu pertama Anda. Anda dapat mengubah namanya, tetapi tidak dapat menghapusnya selama masih dipakai. Bagi pemilik tunggal, `Retained earnings` berarti laba yang Anda biarkan di dalam bisnis, itu saja. Anda boleh mengubah namanya menjadi misalnya "Ekuitas pemilik". Lihat [Bagan akun](/accountants/chart-of-accounts/).
+Akun yang diperlukan tab ditambahkan oleh Manager saat Anda pertama kali memakai tab itu: `Accounts receivable` bersama faktur pertama Anda, `Billable time` bersama catatan waktu pertama Anda. Anda dapat mengubah namanya, tetapi tidak dapat menghapusnya selama masih dipakai. Bagi pemilik tunggal, `Retained earnings` berarti laba yang Anda biarkan di dalam bisnis, itu saja. Anda boleh mengubah namanya menjadi misalnya “Ekuitas pemilik”. Lihat [Bagan akun](/accountants/chart-of-accounts/).
 
 ## 5. Menambahkan diri Anda sebagai pemilik
 
@@ -65,7 +66,7 @@ Jika Anda wajib memungut pajak penjualan, PPN atau GST atas jasa Anda, buat kode
 
 ## 7. Merapikan tampilan faktur
 
-- Atur nomor faktur otomatis dan syarat pembayaran yang biasa Anda pakai dengan `Form Defaults` di tabulasi `Sales Invoices`.
+- Atur nomor faktur otomatis dan syarat pembayaran yang biasa Anda pakai dengan `Form Defaults` di tab `Sales Invoices`.
 - Cantumkan data rekening bank dan petunjuk pembayaran Anda di catatan kaki: lihat [Tema dan catatan kaki](/customize/themes-and-footers/).
 - Atur [email](/customize/email/) agar Anda dapat mengirim faktur dari Manager.
 

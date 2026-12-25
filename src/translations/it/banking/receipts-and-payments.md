@@ -1,6 +1,7 @@
 ---
 title: "Incassi e pagamenti"
 description: "Come registrare il denaro in entrata e in uscita. Tutti i campi dei moduli, con i casi più comuni svolti passo per passo."
+sourceHash: "1afc8d0c0824"
 ---
 Un **incasso** registra il denaro che entra in un conto bancario o in contanti. Un **pagamento** registra il denaro che ne esce. Insieme coprono la maggior parte di ciò che una piccola azienda registra.
 

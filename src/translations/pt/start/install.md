@@ -2,6 +2,7 @@
 title: "Instalar o Manager e criar um negócio"
 navTitle: "Instalar e criar um negócio"
 description: "Descarregue a edição para desktop, instale-a, crie o seu primeiro negócio e introduza os respetivos dados."
+sourceHash: "33e4dbfb909d"
 ---
 Este guia usa a edição gratuita para desktop. Se usa a edição na nuvem ou a edição de servidor, avance para [Criar um negócio](#create-a-business): a partir daí é tudo igual.
 

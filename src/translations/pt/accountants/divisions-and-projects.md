@@ -1,6 +1,7 @@
 ---
 title: "Divisões e projetos"
 description: "Duas formas de ver o lucro de uma parte da empresa. Divisões para partes permanentes, como filiais, e projetos para trabalhos com princípio e fim."
+sourceHash: "bb71ad9292a0"
 ---
 Um único conjunto de livros consegue, ainda assim, responder a “como está a filial de Sydney?” ou “tivemos lucro com a renovação dos Smith?”. O Manager tem duas ferramentas para isso.
 
@@ -25,7 +26,7 @@ Quando uma divisão encerrar, edite-a e marque a opção `Inactive`. Deixa de se
 
 Assim que existe uma divisão, aparece um campo `Division` em dois tipos de lugar.
 
-**Nas linhas das transações**, quando a conta da linha é uma conta de receitas ou de despesas, uma conta do balanço criada por si ou a conta `Retained earnings`. Escolhe a divisão para essa linha.
+**Nas linhas das transações**, quando a conta da linha é uma conta de receita ou de despesas, uma conta do balanço criada por si ou a conta `Retained earnings`. Escolhe a divisão para essa linha.
 
 **Nos registos**, para aquilo que pertence por inteiro a uma divisão. Define a divisão uma vez no registo e todas as transações dele a seguem:
 
@@ -55,7 +56,7 @@ Nos relatórios `Profit and Loss Statement`, `Balance Sheet` e `Trial Balance`, 
 
 A coluna de uma divisão contém apenas o que está classificado com essa divisão. As receitas e as despesas não classificadas aparecem só na coluna da empresa inteira, pelo que a soma das colunas das divisões pode não coincidir com ela.
 
-O relatório em `Reports` → `Division Exception Report` encontra o que se esqueceu de classificar. Para um período, enumera as contas de receitas e de despesas que têm valores sem divisão. Clique num valor para ver as transações e abra cada uma com o botão `Edit` para adicionar a divisão. O relatório só consegue dizer-lhe que falta uma divisão, não que a divisão escolhida é a correta.
+O relatório em `Reports` → `Division Exception Report` encontra o que se esqueceu de classificar. Para um período, enumera as contas de receita e de despesas que têm valores sem divisão. Clique num valor para ver as transações e abra cada uma com o botão `Edit` para adicionar a divisão. O relatório só consegue dizer-lhe que falta uma divisão, não que a divisão escolhida é a correta.
 
 ## Projetos
 

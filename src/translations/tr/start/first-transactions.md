@@ -1,6 +1,7 @@
 ---
 title: "İlk işlemleriniz"
 description: "Yarım saatlik bir uygulama. Bir banka hesabı ekleyin, bir ödeme ve bir tahsilat kaydedin, bir müşteriye fatura kesin, ödemesini alın ve sonucu Özet sekmesinde okuyun."
+sourceHash: "a1d2e2c4a81c"
 ---
 Bu uygulama, yeni ve boş bir işletmede çoğu işletmenin her hafta yaptığı işleri adım adım gösterir. İsterseniz bir deneme işletmesi kullanın: `Businesses` ekranından “Alıştırma” adlı bir işletme oluşturun ve sonra kaldırın. Bkz. [Bir deneme işletmesinde alıştırma yapın](/start/practice-business/).
 

@@ -2,6 +2,7 @@
 title: "La contabilità in dieci minuti"
 navTitle: "La contabilità in dieci minuti"
 description: "L'intera idea della tenuta dei conti in una pagina, per chi non l'ha mai studiata. Con un piccolo panificio da gestire in prima persona."
+sourceHash: "d15c51860822"
 ---
 Per usare Manager non occorre essere contabili. Occorre però avere un'idea di massima di che cosa significano i numeri sullo schermo, perché Manager li mostra fin dal primo giorno. Questa pagina fornisce quell'idea.
 

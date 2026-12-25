@@ -1,10 +1,11 @@
 ---
 title: "Akun bank dan kas"
 description: "Tambahkan rekening bank, laci kas, dan kartu kredit Anda, serta pahami saldo yang ditampilkan Manager untuk masing-masing akun."
+sourceHash: "cf1b30d7cb99"
 ---
 Akun bank atau kas di Manager adalah tempat mana pun bisnis menyimpan uang: rekening giro, rekening tabungan, laci kas, kas kecil, layanan pembayaran seperti PayPal, atau kartu kredit. Manager memperlakukan semuanya dengan cara yang sama.
 
-Aktifkan tabulasi `Bank and Cash Accounts` melalui `Customize` jika Anda belum melakukannya.
+Aktifkan tab `Bank and Cash Accounts` melalui `Customize` jika Anda belum melakukannya.
 
 ## Menambahkan akun
 
@@ -13,7 +14,7 @@ Aktifkan tabulasi `Bank and Cash Accounts` melalui `Customize` jika Anda belum m
 
 | Kolom isian | Yang diisi |
 |---|---|
-| `Name` | Sebutan Anda untuk akun itu, misalnya "Rekening bisnis ANZ" atau "Kas toko" |
+| `Name` | Sebutan Anda untuk akun itu, misalnya “Rekening bisnis ANZ” atau “Kas toko” |
 | `Code` | Kode singkat, opsional |
 | `Currency` | Hanya muncul jika Anda memiliki mata uang asing. Kosongkan untuk mata uang dasar Anda |
 | `Division` | Hanya muncul jika Anda menggunakan divisi |
@@ -33,9 +34,9 @@ Saat Anda menambahkan akun pertama, dua akun dibuat di bagan akun Anda: `Cash & 
 
 ## Uang masuk, uang keluar
 
-Tiga tabulasi mencatat pergerakan uang di akun bank atau kas:
+Tiga tab mencatat pergerakan uang di akun bank atau kas:
 
-| Tabulasi | Yang dicatat |
+| Tab | Yang dicatat |
 |---|---|
 | `Receipts` | Uang yang diterima |
 | `Payments` | Uang yang dibayarkan |
@@ -73,13 +74,13 @@ Untuk laci kas, biarkan `Can have pending transactions` tidak dicentang. Uang tu
 
 ### Ketika transaksi tertunda sudah kliring
 
-Di tabulasi `Bank and Cash Accounts`, klik angka di bawah `Pending deposits` atau `Pending withdrawals` untuk akun tersebut. Manager menampilkan daftar transaksi yang masih menunggu. Klik `Edit` pada transaksi yang sudah sampai di bank, lalu masukkan tanggal dari rekening koran.
+Di tab `Bank and Cash Accounts`, klik angka di bawah `Pending deposits` atau `Pending withdrawals` untuk akun tersebut. Manager menampilkan daftar transaksi yang masih menunggu. Klik `Edit` pada transaksi yang sudah sampai di bank, lalu masukkan tanggal dari rekening koran.
 
 ## Akun kas
 
-Buat satu akun kas untuk setiap tempat Anda menyimpan uang tunai: "Kas toko", "Kas kecil". Catat penjualan tunai sebagai penerimaan ke laci kas, dan penyetoran hasil penjualan ke bank sebagai transfer antar akun dari laci kas ke rekening bank.
+Buat satu akun kas untuk setiap tempat Anda menyimpan uang tunai: “Kas toko”, “Kas kecil”. Catat penjualan tunai sebagai penerimaan ke laci kas, dan penyetoran hasil penjualan ke bank sebagai transfer antar akun dari laci kas ke rekening bank.
 
-Hitung uang tunai secara teratur dan bandingkan dengan saldo di Manager. Jika berbeda, catat pembayaran (kas kurang) atau penerimaan (kas lebih) ke akun seperti "Selisih kas".
+Hitung uang tunai secara teratur dan bandingkan dengan saldo di Manager. Jika berbeda, catat pembayaran (kas kurang) atau penerimaan (kas lebih) ke akun seperti “Selisih kas”.
 
 ## Kartu kredit
 
@@ -96,9 +97,9 @@ Anda dapat menampilkan kartu di neraca dengan dua cara. Keduanya benar.
 | Tempat kartu ditampilkan | Caranya | Cocok untuk |
 |---|---|---|
 | Di dalam `Cash & cash equivalents`, sebagai pengurang | Tidak perlu melakukan apa pun. Ini bawaannya | Melihat sekilas berapa uang yang tersisa setelah kartu dilunasi |
-| Sebagai kewajiban | Buat akun pengontrol khusus untuk rekening bank di bawah kewajiban, misalnya dengan nama "Kartu kredit", lalu pilih akun itu di `Control account` pada kartu. Lihat [Akun pengontrol](/accountants/control-accounts/) | Melihat secara terpisah apa yang Anda miliki dan apa yang Anda utang. Lebih baik jika Anda tidak melunasi kartu setiap bulan |
+| Sebagai kewajiban | Buat akun pengontrol khusus untuk rekening bank di bawah kewajiban, misalnya dengan nama “Kartu kredit”, lalu pilih akun itu di `Control account` pada kartu. Lihat [Akun pengontrol](/accountants/control-accounts/) | Melihat secara terpisah apa yang Anda miliki dan apa yang Anda utang. Lebih baik jika Anda tidak melunasi kartu setiap bulan |
 
-Di tabulasi `Bank and Cash Accounts`, saldo kartu tetap negatif dengan cara mana pun. Di bawah kewajiban pada tabulasi `Summary`, saldo yang sama ditampilkan sebagai jumlah terutang yang positif.
+Di tab `Bank and Cash Accounts`, saldo kartu tetap negatif dengan cara mana pun. Di bawah kewajiban pada tab `Summary`, saldo yang sama ditampilkan sebagai jumlah terutang yang positif.
 
 ## Mengimpor rekening koran alih-alih mengetik
 

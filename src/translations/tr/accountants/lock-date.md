@@ -1,6 +1,7 @@
 ---
 title: "Kapanış tarihi"
 description: "Tamamlanmış bir döneme işlem eklenmesini, o dönemdeki işlemlerin değiştirilmesini ya da silinmesini engelleyin."
+sourceHash: "39a4e0c0ca23"
 ---
 Manager raporlarını belgelerinizden hesapladığı için, eski bir belgeyi değiştirmek eski raporları da değiştirir. Bu, dönem açıkken yararlı, dönem raporlandıktan sonra ise tehlikelidir. Kapanış tarihi, tamamlanmış dönemleri kilitleyerek korur.
 
@@ -49,7 +50,7 @@ Kilitli bir dönemde bir şeyi düzeltmek zorundaysanız:
 
 Kilit devre dışıyken asma kilit, onu yeniden devreye almanızı hatırlatmak için açık olarak gösterilir.
 
-Kapanış tarihi bir güvenlik engeli değil, kazalara karşı bir önlemdir: `Lock Date` ayarını açabilen herkes onu değiştirebilir. Sunucu ve bulut sürümlerinde bu yetkiyi yalnızca sahip olması gereken kişilere verin. Bkz. [Kullanıcılar ve yetkiler](/admin/users-and-permissions/).
+Kapanış tarihi bir güvenlik engeli değil, kazalara karşı bir önlemdir: `Lock Date` ayarını açabilen herkes onu değiştirebilir. Sunucu ve bulut sürümlerinde bu yetkiyi yalnızca sahip olması gereken kişilere verin. Bkz. [Kullanıcılar ve izinler](/admin/users-and-permissions/).
 
 ::: warning Kilidi açmadan önce düşünün
 Döneme ait rakamlar bir vergi dairesine, bir bankaya ya da ortaklara gitmişse, yapılacak bir değişiklik defterlerin artık raporlananla örtüşmemesi demektir. Düzeltmeyi cari dönemde yapmak ve nedenini not etmek çoğu zaman daha iyidir.

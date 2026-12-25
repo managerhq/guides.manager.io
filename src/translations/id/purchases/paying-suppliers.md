@@ -1,6 +1,7 @@
 ---
 title: "Membayar pemasok"
 description: "Catat pembayaran faktur pemasok, pembayaran sebagian, pembayaran di muka, dan saling hapus saldo."
+sourceHash: "f6985db32757"
 ---
 Saat membayar faktur pemasok, Anda mencatat pembayaran ke `Accounts payable`. Bebannya sudah dihitung ketika Anda memasukkan faktur pembelian, jadi pembayaran itu tidak boleh masuk ke akun beban lagi.
 
@@ -46,7 +47,7 @@ Sebagian pemasok meminta uang muka sebelum mengirim barang.
 
 Pada uang muka:
 
-- Jangan memilih `Item`, meskipun uang muka itu untuk barang persediaan. Belum ada yang dibeli. Barangnya dicatat oleh faktur pembelian.
+- Jangan memilih `Item`, meskipun uang muka itu untuk item persediaan. Belum ada yang dibeli. Barangnya dicatat oleh faktur pembelian.
 - Biarkan `Tax Code` kosong, kecuali aturan pajak Anda menganggap uang muka itu sendiri terkena pajak. Tanyakan kepada akuntan Anda jika ragu.
 
 Perlakuan yang sama cocok untuk uang muka hotel, pembayaran di muka kepada penyedia listrik atau air, atau uang jaminan sewa yang dibayarkan kepada pemilik properti, selama pemasok nantinya akan mengirimkan faktur kepada Anda. Uang muka hanya terpakai oleh faktur pembelian. Pembayaran biasa ke akun beban membiarkannya tetap mengendap.
@@ -59,7 +60,7 @@ Tagihan sebesar 300.00 ditambah pajak 10% menjadi 330.00. Anda membayar 313.50. 
 
 **Dengan nota debit.** Masukkan [nota debit](/purchases/debit-notes/) untuk pemasok, dengan faktur tersebut dipilih di `Purchase Invoice`:
 
-- Baris: akun beban yang sama dengan di faktur, atau akun tersendiri seperti "Diskon yang diterima" jika Anda ingin melihat berapa banyak yang Anda hemat. `Unit price` 16.50, `Tax Code` yang sama, dan `Amounts are tax inclusive` dicentang.
+- Baris: akun beban yang sama dengan di faktur, atau akun tersendiri seperti “Diskon yang diterima” jika Anda ingin melihat berapa banyak yang Anda hemat. `Unit price` 16.50, `Tax Code` yang sama, dan `Amounts are tax inclusive` dicentang.
 
 Saldo faktur turun menjadi 313.50. Bayar sejumlah itu.
 
@@ -90,7 +91,7 @@ Jika pemasok mengurangi utang Anda, masukkan [nota debit](/purchases/debit-notes
 
 ## Saling hapus dengan saldo pelanggan
 
-Jika pihak yang sama adalah pelanggan sekaligus pemasok dan Anda berdua sepakat untuk saling menghapuskan kedua saldo, gunakan penjurnalan:
+Jika pihak yang sama adalah pelanggan sekaligus pemasok dan Anda berdua sepakat untuk saling menghapuskan kedua saldo, gunakan entri jurnal:
 
 | Akun | Debit | Kredit |
 |---|--:|--:|
@@ -99,7 +100,7 @@ Jika pihak yang sama adalah pelanggan sekaligus pemasok dan Anda berdua sepakat 
 
 ## Merencanakan pembayaran
 
-`Reports` → `Aged Payables` menampilkan faktur yang belum dibayar menurut umurnya. Di tabulasi `Purchase Invoices`, urutkan menurut `Due date` atau `Days overdue`.
+`Reports` → `Aged Payables` menampilkan faktur yang belum dibayar menurut umurnya. Di tab `Purchase Invoices`, urutkan menurut `Due date` atau `Days overdue`.
 
 ## Pembayaran yang masuk melalui impor bank
 

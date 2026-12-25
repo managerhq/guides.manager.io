@@ -1,6 +1,7 @@
 ---
 title: "Utilizadores e permissões"
 description: "Nas edições de servidor e na nuvem, dê a cada pessoa o seu próprio acesso e decida o que ela pode ver e fazer."
+sourceHash: "51271923cc98"
 ---
 A edição para desktop tem um único utilizador, que pode fazer tudo, e não tem início de sessão. Nela, o separador `Users` apenas informa que o acesso de vários utilizadores exige a edição de servidor ou na nuvem.
 

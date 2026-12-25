@@ -1,6 +1,7 @@
 ---
 title: "Localizações, transferências e eliminações"
 description: "Acompanhe o inventário em mais de um local, mova-o entre locais e registe o inventário perdido, danificado ou consumido."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Localizações de inventário
 

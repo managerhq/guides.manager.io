@@ -1,6 +1,7 @@
 ---
 title: "Banka ve nakit hesapları"
 description: "Banka hesaplarınızı, kasalarınızı ve kredi kartlarınızı ekleyin; Manager'ın her biri için gösterdiği bakiyelerin ne anlama geldiğini öğrenin."
+sourceHash: "cf1b30d7cb99"
 ---
 Manager'da banka veya nakit hesabı, işletmenin para tuttuğu herhangi bir yerdir: vadesiz hesap, tasarruf hesabı, kasa, küçük kasa, PayPal gibi bir ödeme hizmeti veya kredi kartı. Manager bunların hepsini aynı şekilde ele alır.
 

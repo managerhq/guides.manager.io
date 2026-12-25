@@ -1,6 +1,7 @@
 ---
 title: "Tema dan catatan kaki"
 description: "Ubah tampilan faktur dan dokumen lain, serta tambahkan teks seperti rincian bank dan syarat di bagian bawah."
+sourceHash: "6bffc3093548"
 ---
 Tiga hal mengatur tampilan dokumen yang dicetak:
 
@@ -45,10 +46,10 @@ Gunakan catatan kaki untuk teks yang sama pada setiap dokumen, seperti rincian b
 
 ### Menggunakan catatan kaki
 
-Pada dokumen, pilih catatan kaki itu di isian `Footers`. Anda dapat memilih lebih dari satu: semuanya dicetak berurutan.
+Pada dokumen, pilih catatan kaki itu di kolom isian `Footers`. Anda dapat memilih lebih dari satu: semuanya dicetak berurutan.
 
 
-Agar catatan kaki ada pada setiap dokumen baru dari jenis itu, tetapkan di `Form Defaults` pada tabulasinya: buka `Sales Invoices`, klik `Form Defaults`, pilih catatan kakinya, klik `Update`.
+Agar catatan kaki ada pada setiap dokumen baru dari jenis itu, tetapkan di `Form Defaults` pada tabnya: buka `Sales Invoices`, klik `Form Defaults`, pilih catatan kakinya, klik `Update`.
 
 ### Gambar dalam catatan kaki
 
@@ -56,7 +57,7 @@ Untuk menyertakan gambar, seperti tanda tangan atau kode QR pembayaran, gambar i
 
 ## Judul
 
-Setiap jenis dokumen memiliki kotak centang `Custom title`. Centang untuk mengganti judul default: "Faktur Pajak" sebagai pengganti "Faktur", "Pro forma" untuk penawaran.
+Setiap jenis dokumen memiliki kotak centang `Custom title`. Centang untuk mengganti judul default: “Faktur Pajak” sebagai pengganti “Faktur”, “Pro forma” untuk penawaran.
 
 ## Tema
 
@@ -79,7 +80,7 @@ Tema dari versi lama, yang ditulis dalam bahasa templat Liquid (dikenali dari ta
 ### Menerapkan tema
 
 - Pada satu dokumen: centang `Custom theme` dan pilih temanya.
-- Pada setiap dokumen baru dari suatu jenis: tetapkan di `Form Defaults` pada tabulasi itu.
+- Pada setiap dokumen baru dari suatu jenis: tetapkan di `Form Defaults` pada tab itu.
 
 Tema tidak memiliki pratinjau sendiri. Biarkan sebuah dokumen yang memakai tema itu terbuka di tab kedua peramban dan muat ulang setelah setiap perubahan.
 

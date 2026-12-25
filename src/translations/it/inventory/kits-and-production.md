@@ -1,6 +1,7 @@
 ---
 title: "Kit e ordini di produzione"
 description: "Vendere più articoli come un unico pacchetto e trasformare i materiali in prodotti finiti."
+sourceHash: "874ed90b192b"
 ---
 Due funzioni gestiscono gli articoli composti da altri articoli. Differiscono in un punto: un **kit** non è mai in magazzino come tale, mentre un **ordine di produzione** crea un nuovo articolo che lo è.
 

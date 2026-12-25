@@ -2,6 +2,7 @@
 title: "Relatórios personalizados e consultas avançadas"
 navTitle: "Relatórios personalizados"
 description: "Construa o seu próprio relatório a partir do razão geral, ou a sua própria vista de qualquer lista, escolhendo colunas, filtros, ordenação e agrupamento."
+sourceHash: "1ab2f21e90d6"
 ---
 Quando nenhum relatório incorporado responde à sua pergunta, o Manager tem duas ferramentas que lhe permitem conceber o seu. Ambas utilizam os mesmos quatro blocos:
 
@@ -69,7 +70,7 @@ Um relatório personalizado consulta o razão geral: todos os débitos e crédit
 4. Construa a consulta com `Select` e, opcionalmente, com condições, ordenação e agrupamento.
 5. Clique em `Create`.
 
-Cada linha de `Select` torna-se uma coluna. Se o nome do campo for longo, escreva um título mais curto em `Alias`. Com `Group by` assinalado, pode também assinalar `Groups to collapse`, que mostra cada grupo como uma única linha de total.
+Cada linha de `Select` torna-se uma coluna. Se o nome do campo for longo, escreva um título mais curto em `Alias`. Com `Group by` marcado, pode também marcar `Groups to collapse`, que mostra cada grupo como uma única linha de total.
 
 ### O que pode perguntar
 

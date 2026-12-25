@@ -1,6 +1,7 @@
 ---
 title: "Vergi kodları"
 description: "Satış vergisini, KDV'yi veya GST'yi ayarlayın. Oranlar, bileşik vergiler, ters yükümlülük ve verginin toplandığı hesap."
+sourceHash: "c373a0837853"
 ---
 Satış vergisi, KDV veya GST tahsil ediyorsanız ya da satın aldıklarınızın vergisini indirim konusu yapabiliyorsanız, bunu Manager'a vergi kodlarıyla bildirirsiniz. Vergi kodu, bir işlemin satırına koyduğunuz, adı olan bir orandır. Manager bundan sonra vergiyi hesaplar ve vergi dairesine ne kadar borçlu olduğunuzun güncel toplamını tutar.
 

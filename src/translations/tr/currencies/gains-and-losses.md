@@ -1,6 +1,7 @@
 ---
 title: "Kur farkı kazançları ve zararları"
-description: "Döviz Kazançları (Kayıpları) hesabındaki rakam nereden gelir, gerçekleşmiş ve gerçekleşmemiş kazanç arasındaki fark nedir ve rakam nasıl kontrol edilir."
+description: "Döviz Kazançları ( Kayıpları ) hesabındaki rakam nereden gelir, gerçekleşmiş ve gerçekleşmemiş kazanç arasındaki fark nedir ve rakam nasıl kontrol edilir."
+sourceHash: "4ab156596423"
 ---
 Yabancı para bakiyeleriniz varsa, kâr ve zarar tablonuzda `Foreign exchange gains (losses)` adlı bir satır bulunur. Bu hesaba hiçbir zaman siz kayıt yapmazsınız. Bu sayfa Manager'ın bu rakama nasıl ulaştığını açıklar.
 
@@ -51,7 +52,7 @@ Dönem sonu raporlarını hazırlamadan önce dönem sonu tarihi için kuru giri
 
 Hiç kur yoksa Manager başlangıç döviz kuruna başvurur; o da yoksa 1 kullanır.
 
-## Ben hiçbir şeyi değiştirmediğim halde rakam neden değişiyor
+## Ben hiçbir şeyi değiştirmediğim hâlde rakam neden değişiyor
 
 Çünkü her seferinde yeniden hesaplanır. Yeni bir döviz kuru eklemek, tarihi o kurun tarihinde veya sonrasında olan her raporun kapanış kurunu değiştirir. Bu bilinçli bir tercihtir: bakiyeler bu sayede güncel değerinde kalır.
 

@@ -1,7 +1,7 @@
 ---
 title: "Comment fonctionne le multidevise"
 description: "Les principes des devises étrangères dans Manager, avec une facture en euros sur laquelle vous pouvez faire des essais."
-sourceHash: "efb9b375152b"
+sourceHash: "e65e509fb28f"
 ---
 Si vous ne travaillez jamais que dans une seule devise, passez cette section. Si vous avez un compte bancaire dans une autre devise, ou des clients ou des fournisseurs qui facturent et paient dans une autre devise, poursuivez votre lecture.
 
@@ -49,7 +49,7 @@ Utilisez ensuite le bouton « + Ajouter » en haut de l'exemple pour ajouter e
 - Augmentez le taux du paiement. Les euros se transforment en plus de dollars que vous n'en avez enregistré en ventes : un gain.
 - Une fois le rapport de fin de mois ajouté, augmentez le taux de fin janvier. La créance vaut plus de dollars : un gain apparaît en janvier, alors que rien n'a été payé. C'est un gain **latent**.
 - Modifiez de nouveau le taux du paiement. Une fois que le client a payé, le gain est fixé par ce qui est réellement arrivé. C'est un gain **réalisé**.
-- Une fois la facture impayée ajoutée, décochez « Le client paie ». La créance reste ouverte et continue d'être réévaluée.
+- Une fois la facture impayée ajoutée, décochez `The customer pays in February`. La créance reste ouverte et continue d'être réévaluée.
 
 ## Le même exemple en chiffres
 

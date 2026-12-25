@@ -2,15 +2,16 @@
 title: "Penawaran pembelian, pesanan pembelian, dan penerimaan barang"
 navTitle: "Pesanan dan penerimaan barang"
 description: "Minta harga dari pemasok, buat pesanan, dan catat kedatangan barang secara terpisah dari faktur."
+sourceHash: "a1ae255f2e3c"
 ---
 Ketiga dokumen ini mengelilingi faktur pembelian. Tidak satu pun memengaruhi akun Anda.
 
-| Dokumen | Isinya | Memengaruhi akun | Memengaruhi kuantitas persediaan |
+| Dokumen | Menyatakan | Memengaruhi akun | Memengaruhi kuantitas stok |
 |---|---|---|---|
-| Penawaran pembelian | "Berapa harganya?" atau "Inilah yang ditawarkan pemasok" | Tidak | Tidak |
-| Pesanan pembelian | "Kami memesan ini" | Tidak | `Qty on order` |
-| Faktur pembelian | "Kami berutang kepada pemasok" | Ya | Ya |
-| Penerimaan barang | "Barang sudah tiba" | Tidak | Ya |
+| Penawaran pembelian | “Berapa harganya?” atau “Inilah yang ditawarkan pemasok” | Tidak | Tidak |
+| Pesanan pembelian | “Kami memesan ini” | Tidak | `Qty on order` |
+| Faktur pembelian | “Kami berutang kepada pemasok” | Ya | Ya |
+| Penerimaan barang | “Barang sudah tiba” | Tidak | Ya |
 
 Gunakan hanya yang Anda perlukan. Usaha yang membeli langsung di toko tidak memerlukan satu pun.
 
@@ -54,7 +55,7 @@ Aktifkan `Purchase Orders`. Klik `New Purchase Order`, masukkan pemasok dan bari
 
 Pesanan pembelian untuk item persediaan menambah `Qty on order` item tersebut. Dengan begitu Anda tahu ada barang yang sedang dalam perjalanan sebelum keliru memesan ulang.
 
-Baris pesanan pembelian dapat diberi `Project`. Tabulasi [Proyek](/accountants/divisions-and-projects/) menampilkan pesanan pembelian yang belum difakturkan sebagai biaya yang sudah menjadi komitmen.
+Baris pesanan pembelian dapat diberi `Project`. Tab [Proyek](/accountants/divisions-and-projects/) menampilkan pesanan pembelian yang belum difakturkan sebagai biaya yang sudah menjadi komitmen.
 
 Centang `Cancelled` pada pesanan yang tidak akan dipenuhi.
 
@@ -81,7 +82,7 @@ Jika Anda tidak ingin memakai penerimaan barang, centang `Also acts as goods rec
 
 Aktifkan `Goods Receipts`. Salin dari pesanan pembelian atau faktur pembelian, atau klik `New Goods Receipt`.
 
-| Kolom | Yang diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Date` | Kapan barang tiba |
 | `Reference` | Nomor Anda sendiri, atau nomor surat jalan dari pemasok |
@@ -90,7 +91,7 @@ Aktifkan `Goods Receipts`. Salin dari pesanan pembelian atau faktur pembelian, a
 | Tautan pesanan dan faktur | Pesanan pembelian dan faktur pembelian |
 | Baris | `Item`, `Qty` |
 
-Dokumen ini menambah `Qty on hand` dan mengurangi `Qty to receive`. Lihat [Kuantitas yang dipantau Manager](/inventory/quantities/).
+Dokumen ini menambah `Qty on hand` dan mengurangi `Qty to receive`. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
 
 ## Pengiriman yang kurang
 

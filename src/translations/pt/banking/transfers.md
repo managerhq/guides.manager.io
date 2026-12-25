@@ -1,6 +1,7 @@
 ---
 title: "Transferências entre contas"
 description: "Mova dinheiro entre as suas próprias contas bancárias e de caixa sem que pareça uma receita ou uma despesa."
+sourceHash: "5e8de1d3eefe"
 ---
 Mover dinheiro de uma das suas contas para outra não torna a empresa mais rica nem mais pobre. Não pode aparecer como receita numa conta e como despesa na outra. O Manager tem um documento para isso: a transferência entre contas.
 

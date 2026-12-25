@@ -2,6 +2,7 @@
 title: "Spostare un'azienda e dove si trovano i dati"
 navTitle: "Spostare un'azienda"
 description: "Dove Manager conserva i dati, come spostare un'azienda su un altro computer o in un'altra edizione e come condividerla con il commercialista."
+sourceHash: "5a6219c20207"
 ---
 ## Dove si trovano i dati
 

@@ -1,6 +1,7 @@
 ---
 title: "Manager nedir?"
 description: "Manager'ın ne işe yaradığı, sunulduğu üç sürüm ve hangisini seçmeniz gerektiği."
+sourceHash: "f8ae63982c3d"
 ---
 Manager, küçük işletmeler için bir muhasebe yazılımıdır. Onunla fatura gönderir, harcamalarınızı kaydeder, kimin size borçlu olduğunu ve sizin kime borçlu olduğunuzu izler, stoklarınızı ve bordrolarınızı yönetir, muhasebecinizin ve vergi dairesinin istediği raporları hazırlarsınız.
 
@@ -12,7 +13,7 @@ Temelinde eksiksiz bir çift taraflı kayıt muhasebe sistemi vardır. Yüzeyde 
 - **Satışlar**: teklifler, siparişler, faturalar, alacak dekontları, sevk irsaliyeleri, müşteri ekstreleri.
 - **Satın almalar**: satın alma siparişleri, satıcı faturaları, borç dekontları, gider talepleri.
 - **Stok**: eldeki, siparişteki ve ayrılmış miktarlar, maliyetlendirme, birden çok konum, setler, üretim.
-- **Bordro**: personeller ve maaş bordroları.
+- **Bordro**: personel ve maaş bordroları.
 - **Varlıklar ve sahipler**: duran varlıklar ve amortisman, yatırımlar, sahiplerin sermaye hesapları.
 - **Vergi**: satış vergisi, KDV veya GST için vergi kodları, vergi raporları, stopaj vergisi.
 - **Çoklu para birimi**: yabancı para birimli banka hesapları, müşteriler ve satıcılar.
@@ -41,7 +42,7 @@ Güncel Bulut fiyatları için [manager.cloud](https://www.manager.cloud) adresi
 - **Birkaç kişinin erişmesi gerekiyor veya defterlerinize her yerden ulaşmak istiyorsunuz ve bir sunucu işletmek istemiyorsunuz:** Bulut.
 - **Birkaç kişinin erişmesi gerekiyor ve verilerin kendi donanımınızda durmasını istiyorsunuz:** Sunucu. Bkz. [Sunucu sürümü](/admin/server-edition/).
 
-Seçiminize bağlı kalmak zorunda değilsiniz. Bir işletme, bir sürümde yedeği alınıp diğerinde içe aktarılarak herhangi bir sürümden herhangi bir başka sürüme taşınabilir. Bkz. [Bir işletmeyi taşıma](/admin/moving-data/).
+Seçiminize bağlı kalmak zorunda değilsiniz. Bir işletme, bir sürümde yedeği alınıp diğerinde içe aktarılarak herhangi bir sürümden herhangi bir başka sürüme taşınabilir. Bkz. [İşletmeyi taşıma](/admin/moving-data/).
 
 ## Manager ne değildir
 

@@ -1,6 +1,7 @@
 ---
 title: "Scritture contabili"
 description: "Quando usare una scrittura contabile e quando no, come compilare il modulo e le rettifiche più comuni con esempi svolti."
+sourceHash: "f523927e0799"
 ---
 La scrittura contabile è l'unico punto di Manager in cui dare e avere si inseriscono a mano. Serve per le rettifiche che nessun altro documento copre.
 

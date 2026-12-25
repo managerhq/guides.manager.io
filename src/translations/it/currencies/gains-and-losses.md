@@ -1,6 +1,7 @@
 ---
 title: "Utili e perdite su cambi"
 description: "Da dove viene la cifra in Utile (perdita) su cambi, la differenza tra realizzato e non realizzato e come verificarla."
+sourceHash: "4ab156596423"
 ---
 Se si detengono saldi in valuta estera, il conto economico ha una riga chiamata `Foreign exchange gains (losses)`. Non vi si registra mai nulla direttamente. Questa pagina spiega come Manager arriva a quella cifra.
 

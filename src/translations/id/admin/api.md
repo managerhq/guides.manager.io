@@ -2,6 +2,7 @@
 title: "API dan token akses"
 navTitle: "API"
 description: "Izinkan perangkat lunak lain membaca dan menulis data Manager Anda. Apa yang dapat dilakukan API, cara mendapatkan token akses, dan di mana referensinya."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager memiliki antarmuka pemrograman, yaitu API, yang memungkinkan perangkat lunak lain bekerja dengan data Anda: toko online yang membuat faktur, skrip yang mengimpor transaksi, alat pelaporan yang membaca saldo.
 
@@ -11,7 +12,7 @@ Anda memerlukan API hanya jika Anda, atau pengembang yang bekerja untuk Anda, me
 
 Hampir semua yang dapat dilakukan melalui formulir:
 
-- **Membaca** daftar dan catatan tunggal: pelanggan, faktur, penerimaan, persediaan barang, pengaturan.
+- **Membaca** daftar dan catatan tunggal: pelanggan, faktur, penerimaan, item persediaan, pengaturan.
 - **Membuat, memperbarui, dan menghapus** catatan tersebut.
 - **Membaca laporan** dan tampilan.
 - **Mengunggah lampiran.**
@@ -67,4 +68,4 @@ Jika Anda mengirim permintaan lebih cepat daripada yang mau diterima server, ser
 
 ## Panduan ini tersedia bagi agen AI
 
-Setiap panduan di situs ini juga dipublikasikan sebagai Markdown polos, dengan indeks di [/llms.txt](/llms.txt) dan seluruh isinya dalam satu berkas di [/llms-full.txt](/llms-full.txt). Asisten AI yang membantu Anda menggunakan Manager, atau yang menulis integrasi, dapat membacanya.
+Setiap panduan di situs ini juga dipublikasikan sebagai Markdown polos, dengan indeks di [/llms.txt](/llms.txt) dan seluruh isinya dalam satu file di [/llms-full.txt](/llms-full.txt). Asisten AI yang membantu Anda menggunakan Manager, atau yang menulis integrasi, dapat membacanya.

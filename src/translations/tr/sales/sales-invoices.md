@@ -1,6 +1,7 @@
 ---
 title: "Satış faturaları"
 description: "Fatura oluşturun, formdaki her seçeneği anlayın ve fatura durumlarını okuyun."
+sourceHash: "16e51014e493"
 ---
 Satış faturası, müşteriye size ne kadar ve ne zamana kadar borçlu olduğunu bildirir. Defterlerinizde düzenleme tarihinde iki şey yapar: geliri kaydeder ve müşterinin size borçlu olduğunu kaydeder.
 
@@ -59,7 +60,7 @@ Satırların altında bir onay kutuları listesi vardır. Her biri bu fatura iç
 | `Custom theme` | Farklı bir düzen kullanır. Bkz. [Temalar ve altbilgiler](/customize/themes-and-footers/) |
 | `Hide` → `Due date`, `Balance due` | Bunları yazdırılan faturada göstermez |
 | `Show item images`, `Show tax amount column` | Bunları yazdırılan faturaya ekler |
-| `Also acts as delivery note` | Envanter ürünü içeren faturalar için: mallar bu faturayla stoğunuzdan çıkar. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/) |
+| `Also acts as delivery note` | Envanter ürünü içeren faturalar için: mallar bu faturayla stokunuzdan çıkar. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/) |
 | `Footers` | En alttaki metin, örneğin banka bilgileri |
 | `Closed invoice` | Mevcut faturalarda bulunur. Faturayı, fatura seçtiğiniz listelerde gizler |
 
@@ -135,7 +136,7 @@ Stok dışı ürünün stok miktarı ve maliyeti yoktur. Stokta tuttuğunuz mall
 
 ## Tekrarlanan faturalar
 
-Her ay aynı tutarı faturaladığınız bir müşteri için `Settings` → `Recurring Transactions` altında yinelenen bir satış faturası tanımlayın veya mevcut bir faturayı açıp `Copy to` → `New Recurring Sales Invoice` seçeneğini kullanın. Bkz. [Tekrarlanan işlemler](/customize/recurring-transactions/).
+Her ay aynı tutarı faturaladığınız bir müşteri için `Settings` → `Recurring Transactions` altında tekrarlanan bir satış faturası tanımlayın veya mevcut bir faturayı açıp `Copy to` → `New Recurring Sales Invoice` seçeneğini kullanın. Bkz. [Tekrarlanan işlemler](/customize/recurring-transactions/).
 
 ## Yararlı raporlar
 

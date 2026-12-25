@@ -1,8 +1,9 @@
 ---
 title: "Semua laporan"
-description: "Setiap laporan bawaan, dikelompokkan seperti di tabulasi Laporan, beserta apa yang ditampilkannya dan kapan memakainya."
+description: "Setiap laporan bawaan, dikelompokkan seperti di tab Laporan, beserta apa yang ditampilkannya dan kapan memakainya."
+sourceHash: "c36742b912e4"
 ---
-Tabulasi `Reports` mengelompokkan laporan di bawah beberapa judul. Sebuah laporan hanya muncul jika fitur yang terkait dengannya dipakai: laporan persediaan muncul setelah Anda memiliki tabulasi `Inventory Items`, laporan pajak setelah Anda memiliki kode pajak.
+Tab `Reports` mengelompokkan laporan di bawah beberapa judul. Sebuah laporan hanya muncul jika fitur yang terkait dengannya dipakai: laporan persediaan muncul setelah Anda memiliki tab `Inventory Items`, laporan pajak setelah Anda memiliki kode pajak.
 
 Untuk cara membuat, menduplikasi, dan membagikan laporan, lihat [Laporan keuangan](/reports/financial-statements/).
 
@@ -10,7 +11,7 @@ Untuk cara membuat, menduplikasi, dan membagikan laporan, lihat [Laporan keuanga
 
 | Laporan | Menampilkan |
 |---|---|
-| `Profit and Loss Statement` | Pemasukan, beban, dan laba bersih untuk suatu periode |
+| `Profit and Loss Statement` | Pendapatan, beban, dan laba bersih untuk suatu periode |
 | `Profit and Loss Statement by Group` | Rincian satu kelompok laba rugi |
 | `Balance Sheet` | Aset, kewajiban, dan ekuitas pada suatu tanggal |
 | `Balance Sheet by Group` | Rincian satu kelompok neraca |
@@ -98,9 +99,9 @@ Lihat [Dasar-dasar persediaan](/inventory/basics/).
 
 | Laporan | Menampilkan |
 |---|---|
-| `Fixed Asset Summary` | Biaya perolehan, penyusutan, dan nilai buku per aset |
+| `Fixed Asset Summary` | Harga perolehan, penyusutan, dan nilai buku per aset |
 | `Depreciation Calculation Worksheet` | Penyusutan hasil perhitungan untuk suatu periode, dan yang masih harus dicatat |
-| `Intangible Asset Summary` | Biaya perolehan, amortisasi, dan nilai buku |
+| `Intangible Asset Summary` | Harga perolehan, amortisasi, dan nilai buku |
 | `Amortization Calculation Worksheet` | Amortisasi hasil perhitungan untuk suatu periode |
 
 ## Pegawai dan Slip Gaji
@@ -121,7 +122,7 @@ Lihat [Dasar-dasar persediaan](/inventory/basics/).
 | Waktu yang Dapat Ditagihkan | `Billable Time Summary` | Waktu per pelanggan dan status |
 | Divisi | `Division Exception Report` | Transaksi tanpa divisi |
 | Investasi | `Realized investment gains (losses)` | Laba dari penjualan investasi |
-| Mata Uang | `Realized Currency Gains and Losses` | Laba selisih kurs atas saldo yang sudah dilunasi |
+| Mata Uang | `Realized Currency Gains and Losses` | Keuntungan selisih kurs atas saldo yang sudah dilunasi |
 | Laporan Kustom | `Custom Reports` | Laporan yang Anda rancang sendiri |
 
 ## Laporan mana yang menjawab pertanyaan saya?

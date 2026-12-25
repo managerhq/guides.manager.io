@@ -1,16 +1,17 @@
 ---
 title: "Akun pengontrol"
 description: "Baris-baris neraca yang menjumlahkan pelanggan, pemasok, rekening bank, dan buku besar pembantu lainnya, serta cara memecahnya."
+sourceHash: "9ddcd3f29660"
 ---
 Akun pengontrol adalah satu baris di neraca yang mewakili banyak saldo perorangan.
 
 ::: owner
-`Accounts receivable` di neraca Anda menyatakan bahwa pelanggan berutang kepada Anda sebesar 12,400 secara keseluruhan. Baris itu tidak menyebutkan siapa saja. Tabulasi `Customers` yang menyebutkannya: setiap pelanggan memiliki saldonya sendiri, dan jika dijumlahkan, saldo-saldo itu menjadi 12,400. Baris di neraca itulah akun pengontrol. Daftar pelanggan di baliknya disebut buku besar pembantu.
+`Accounts receivable` di neraca Anda menyatakan bahwa pelanggan berutang kepada Anda sebesar 12,400 secara keseluruhan. Baris itu tidak menyebutkan siapa saja. Tab `Customers` yang menyebutkannya: setiap pelanggan memiliki saldonya sendiri, dan jika dijumlahkan, saldo-saldo itu menjadi 12,400. Baris di neraca itulah akun pengontrol. Daftar pelanggan di baliknya disebut buku besar pembantu.
 :::
 
 ## Akun pengontrol yang dibuat Manager
 
-| Buku besar pembantu (tabulasi) | Akun pengontrol bawaan | Letaknya |
+| Buku besar pembantu (tab) | Akun pengontrol bawaan | Letaknya |
 |---|---|---|
 | `Bank and Cash Accounts` | `Cash & cash equivalents` | Aset |
 | `Customers` | `Accounts receivable` | Aset |
@@ -23,7 +24,7 @@ Akun pengontrol adalah satu baris di neraca yang mewakili banyak saldo peroranga
 | `Capital Accounts` | `Capital Accounts` | Ekuitas |
 | `Special Accounts` | `Special Accounts` | Aset |
 
-Masing-masing muncul ketika Anda menambahkan data pertama di tabulasinya.
+Masing-masing muncul ketika Anda menambahkan catatan pertama di tabnya.
 
 ## Menggunakan akun pengontrol dalam transaksi
 
@@ -58,17 +59,17 @@ Secara bawaan, Anda mendapat satu baris untuk setiap buku besar pembantu. Kadang
 3. Klik `New Control Account`.
 4. Isi `Name`, secara opsional `Code`, dan pilih `Group` di neraca tempat akun itu berada. Klik `Create`.
 
-## Menetapkan data ke akun pengontrol
+## Menetapkan catatan ke akun pengontrol
 
-Setelah setidaknya satu akun pengontrol kustom dibuat untuk sebuah buku besar pembantu, formulir setiap data di buku besar pembantu itu memiliki kolom isian `Control account`.
+Setelah setidaknya satu akun pengontrol kustom dibuat untuk sebuah buku besar pembantu, formulir setiap catatan di buku besar pembantu itu memiliki kolom isian `Control account`.
 
-1. Buka datanya dengan `Edit`: rekening bank, pelanggan, aset tetap, dan sebagainya.
+1. Buka catatannya dengan `Edit`: rekening bank, pelanggan, aset tetap, dan sebagainya.
 2. Pilih akun pengontrolnya di `Control account`.
 3. Klik `Update`.
 
-Jika kolom isian itu dibiarkan kosong, data tersebut tetap berada di akun pengontrol bawaan. Aset tetap memiliki dua kolom isian, satu untuk harga perolehan dan satu untuk akumulasi penyusutan.
+Jika kolom isian itu dibiarkan kosong, catatan tersebut tetap berada di akun pengontrol bawaan. Aset tetap memiliki dua kolom isian, satu untuk harga perolehan dan satu untuk akumulasi penyusutan.
 
-Semua transaksi data tersebut, baik yang lalu maupun yang akan datang, langsung berpindah ke akun pengontrol yang baru. Jika tidak ada lagi data yang menggunakan akun pengontrol bawaan, akun itu menghilang dari bagan akun. Akun itu tetap menjadi bawaan: data baru dengan kolom isian `Control account` yang kosong akan memunculkannya kembali.
+Semua transaksi catatan tersebut, baik yang lalu maupun yang akan datang, langsung berpindah ke akun pengontrol yang baru. Jika tidak ada lagi catatan yang menggunakan akun pengontrol bawaan, akun itu menghilang dari bagan akun. Akun itu tetap menjadi bawaan: catatan baru dengan kolom isian `Control account` yang kosong akan memunculkannya kembali.
 
 ::: example Aset tetap per kategori
 Sebuah bisnis ingin tanah dan bangunan, kendaraan bermotor, serta perabot tampil di baris yang terpisah, masing-masing dengan akumulasi penyusutannya sendiri.
@@ -76,7 +77,7 @@ Sebuah bisnis ingin tanah dan bangunan, kendaraan bermotor, serta perabot tampil
 1. Di `Settings` → `Control Accounts`, buat tiga akun pengontrol untuk harga perolehan aset tetap: “Tanah dan bangunan”, “Kendaraan bermotor”, dan “Perabot”.
 2. Buat tiga lagi untuk akumulasi penyusutan: “Tanah dan bangunan, akumulasi penyusutan”, dan yang serupa untuk dua lainnya.
 3. Taruh keenamnya di kelompok neraca yang sama, sehingga setiap baris harga perolehan berdampingan dengan baris penyusutannya.
-4. Sunting setiap aset di tabulasi `Fixed Assets` dan pilih kedua akun pengontrolnya.
+4. Sunting setiap aset di tab `Fixed Assets` dan pilih kedua akun pengontrolnya.
 :::
 
 ::: example Kartu kredit

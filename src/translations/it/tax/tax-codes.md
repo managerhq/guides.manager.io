@@ -1,6 +1,7 @@
 ---
 title: "Codici di tassazione"
 description: "Configurare l'imposta sulle vendite, l'IVA o la GST. Aliquote, imposte composte, inversione contabile e il conto in cui si accumula l'imposta."
+sourceHash: "c373a0837853"
 ---
 Se si addebita un'imposta sulle vendite, l'IVA o la GST, o si può detrarre l'imposta sugli acquisti, lo si comunica a Manager con i codici di tassazione. Un codice di tassazione è un'aliquota con un nome, che si applica a una riga di una transazione. Sulle righe, Manager chiama questo campo «Aliquota Fiscale». Manager calcola quindi l'imposta e tiene aggiornato il totale dovuto all'autorità fiscale.
 

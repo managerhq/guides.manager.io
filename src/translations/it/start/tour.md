@@ -1,6 +1,7 @@
 ---
 title: "Orientarsi nel programma"
 description: "Le parti della schermata e i pulsanti che funzionano allo stesso modo in ogni scheda."
+sourceHash: "026399421cb0"
 ---
 Manager ha lo stesso aspetto in ogni schermata. Capito come funziona una scheda, si conoscono tutte.
 

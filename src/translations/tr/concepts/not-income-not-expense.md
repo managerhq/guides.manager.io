@@ -2,6 +2,7 @@
 title: "Gelir veya gider olmayan şeyler"
 navTitle: "Ne gelir ne gider"
 description: "Krediler, sahibin parası, ekipman, stok, tahsil ettiğiniz vergi ve hesaplar arası transferler. Her birinin yeri neresidir ve Manager'da nasıl kaydedilir."
+sourceHash: "e14ef41f7fbe"
 ---
 Küçük bir işletmenin defterlerindeki hataların çoğu, bilançoya ait bir şeyin kâr ve zarar tablosuna konmasından kaynaklanır. Giren para gelir gibi görünür. Çıkan para gider gibi görünür. Çoğu zaman ikisi de değildir.
 
@@ -22,7 +23,7 @@ Küçük bir işletmenin defterlerindeki hataların çoğu, bilançoya ait bir �
 | Ne için ödediniz | Aslında nedir | Ödemeyi şuraya kaydedin |
 |---|---|---|
 | Ekipman, bir taşıt, bir bilgisayar | Yıllarca kullanılacak bir varlık | Varlık seçilerek `Fixed assets, at cost`. Zaman içinde yavaş yavaş gidere dönüşür. Bkz. [Duran varlıklar ve amortisman](/assets/fixed-assets/). |
-| Yeniden satacağınız mallar | Satılana kadar bir varlık | Satırdaki envanter ürünü. Bkz. [Stok temelleri](/inventory/basics/). |
+| Yeniden satacağınız mallar | Satılana kadar bir varlık | Satırdaki envanter ürünü. Bkz. [Stokun temelleri](/inventory/basics/). |
 | Daha önce girdiğiniz bir satıcı faturası | Gideri zaten saydınız | Satıcı ve fatura seçilerek `Accounts payable` |
 | Bir kredi geri ödemesi | Borcun azalması. Yalnızca faiz kısmı giderdir | Anapara için kredi hesabı, faiz için bir faiz gideri hesabı |
 | Sahibin kendisi için çektiği para | Öz kaynağın azalması | Sahibin sermaye hesabı |

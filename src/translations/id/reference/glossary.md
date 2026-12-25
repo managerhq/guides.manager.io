@@ -1,12 +1,13 @@
 ---
 title: "Glosarium"
 description: "Istilah akuntansi dan istilah khas Manager, masing-masing dijelaskan dalam satu atau dua kalimat."
+sourceHash: "d3977723109e"
 ---
 Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar Manager.
 
 ## A
 
-**Akun.** Kategori bernama tempat jumlah-jumlah dikelompokkan, misalnya "Sewa" atau `Accounts receivable`. Lihat [Akuntansi dalam sepuluh menit](/concepts/the-big-picture/).
+**Akun.** Kategori bernama tempat jumlah-jumlah dikelompokkan, misalnya “Sewa” atau `Accounts receivable`. Lihat [Akuntansi dalam sepuluh menit](/concepts/the-big-picture/).
 
 **Persamaan akuntansi.** Aset = Kewajiban + Ekuitas. Selalu benar.
 
@@ -14,7 +15,7 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 **`Accounts receivable`.** Total yang harus dibayar pelanggan kepada Anda atas faktur yang belum dibayar. Termasuk aset.
 
-**Basis akrual.** Mengakui pemasukan ketika dihasilkan dan beban ketika terjadi, kapan pun uangnya berpindah. Begitulah Manager menyelenggarakan pembukuan. Lihat [Laba bukan kas](/concepts/profit-vs-cash/).
+**Basis akrual.** Mengakui pendapatan ketika dihasilkan dan beban ketika terjadi, kapan pun uangnya berpindah. Begitulah Manager menyelenggarakan pembukuan. Lihat [Laba bukan kas](/concepts/profit-vs-cash/).
 
 **Akumulasi penyusutan.** Seluruh penyusutan yang sudah dibebankan atas suatu aset sampai saat ini.
 
@@ -36,15 +37,15 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 **Mata uang dasar.** Mata uang yang dipakai pembukuan dan laporan Anda.
 
-**Daftar kebutuhan material.** Daftar komponen dalam sebuah perakitan persediaan, atau daftar bahan yang dipakai dalam pesanan produksi.
+**Daftar kebutuhan material.** Daftar komponen dalam sebuah kit persediaan, atau daftar bahan yang dipakai dalam pesanan produksi.
 
-**Nilai buku.** Biaya perolehan aset dikurangi akumulasi penyusutannya.
+**Nilai buku.** Harga perolehan aset dikurangi akumulasi penyusutannya.
 
 ## C
 
 **Akun modal.** Catatan bagian seorang pemilik dalam bisnis. Lihat [Akun modal](/assets/capital-accounts/).
 
-**Basis kas.** Mengakui pemasukan dan beban ketika uangnya berpindah. Salah satu pilihan pelaporan di Manager.
+**Basis kas.** Mengakui pendapatan dan beban ketika uangnya berpindah. Salah satu pilihan pelaporan di Manager.
 
 **Bagan akun.** Daftar lengkap akun beserta kelompoknya. Lihat [Bagan akun](/accountants/chart-of-accounts/).
 
@@ -54,23 +55,23 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 **Akun pengontrol.** Satu baris neraca yang menjumlahkan banyak saldo perorangan, misalnya semua pelanggan. Lihat [Akun pengontrol](/accountants/control-accounts/).
 
-**Harga pokok penjualan (biaya pokok penjualan).** Biaya yang Anda keluarkan untuk barang yang Anda jual. Di Manager: `Inventory - cost`.
+**Biaya pokok penjualan (harga pokok penjualan).** Biaya yang Anda keluarkan untuk barang yang Anda jual. Di Manager: `Inventory - cost`.
 
-**Kredit.** Sisi kanan suatu ayat jurnal. Menambah kewajiban, ekuitas, dan pemasukan; mengurangi aset dan beban. Lihat [Debit dan kredit](/concepts/debits-and-credits/).
+**Kredit.** Sisi kanan suatu entri jurnal. Menambah kewajiban, ekuitas, dan pendapatan; mengurangi aset dan beban. Lihat [Debit dan kredit](/concepts/debits-and-credits/).
 
 **Nota kredit.** Dokumen yang mengurangi jumlah yang harus dibayar pelanggan kepada Anda.
 
-**Kolom kustom.** Isian yang Anda tambahkan sendiri ke sebuah formulir. Lihat [Kolom kustom](/customize/custom-fields/).
+**Kolom kustom.** Kolom isian yang Anda tambahkan sendiri ke sebuah formulir. Lihat [Kolom kustom](/customize/custom-fields/).
 
 ## D
 
-**Debit.** Sisi kiri suatu ayat jurnal. Menambah aset dan beban; mengurangi kewajiban, ekuitas, dan pemasukan.
+**Debit.** Sisi kiri suatu entri jurnal. Menambah aset dan beban; mengurangi kewajiban, ekuitas, dan pendapatan.
 
 **Nota debit.** Dokumen yang mengurangi jumlah yang harus Anda bayar kepada pemasok.
 
 **Surat jalan.** Dokumen yang mencatat barang yang diserahkan kepada pelanggan. Mengubah kuantitas, bukan akun.
 
-**Penyusutan.** Bagian dari biaya perolehan aset tetap yang dibebankan dalam suatu periode.
+**Penyusutan.** Bagian dari harga perolehan aset tetap yang dibebankan dalam suatu periode.
 
 **Divisi.** Bagian tetap dari bisnis yang dilaporkan secara terpisah. Lihat [Divisi dan proyek](/accountants/divisions-and-projects/).
 
@@ -88,7 +89,7 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 **Kurs.** Nilai satu satuan valuta asing dalam mata uang dasar.
 
-**Beban.** Biaya yang terpakai untuk menghasilkan pemasukan.
+**Beban.** Biaya yang terpakai untuk menghasilkan pendapatan.
 
 **Klaim pengeluaran.** Catatan biaya usaha yang dibayar seseorang dengan uang pribadinya.
 
@@ -98,13 +99,13 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 **Skema tarif tetap.** Skema pajak di mana Anda memungut tarif standar, menyetor persentase yang lebih rendah ke otoritas pajak, dan tidak mengkreditkan pajak atas pembelian. Lihat [Kode pajak](/tax/tax-codes/).
 
-**Berkas.** Tempat melampirkan file yang tidak terkait dengan satu transaksi tertentu.
+**Folder.** Tempat melampirkan file yang tidak terkait dengan satu transaksi tertentu.
 
 **Catatan kaki.** Teks di bagian bawah dokumen cetak.
 
-**Laba atau rugi selisih kurs.** Perubahan nilai suatu saldo valuta asing dalam mata uang dasar akibat perubahan kurs.
+**Keuntungan atau kerugian selisih kurs.** Perubahan nilai suatu saldo valuta asing dalam mata uang dasar akibat perubahan kurs.
 
-**`Form Defaults`.** Nilai yang sudah terisi sejak awal untuk catatan baru di suatu tabulasi.
+**`Form Defaults`.** Nilai yang sudah terisi sejak awal untuk catatan baru di suatu tab.
 
 ## G
 
@@ -116,19 +117,19 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 ## I
 
-**Pemasukan.** Apa yang dihasilkan bisnis.
+**Pendapatan.** Apa yang dihasilkan bisnis.
 
 **Aset tak berwujud.** Aset berumur panjang tanpa wujud fisik, misalnya perangkat lunak atau lisensi.
 
-**`Inter Account Transfers`.** Akun perantara untuk transfer antarakun milik Anda sendiri yang dicatat sebagai pembayaran dan penerimaan terpisah. Juga nama tabulasi untuk mencatat transfer secara langsung.
+**`Inter Account Transfers`.** Akun perantara untuk transfer antar akun milik Anda sendiri yang dicatat sebagai pembayaran dan penerimaan terpisah. Juga nama tab untuk mencatat transfer secara langsung.
 
-**Persediaan barang.** Barang yang Anda stok, dengan kuantitas dan biaya yang dipantau.
+**Item persediaan.** Barang yang Anda stok, dengan kuantitas dan biaya yang dipantau.
 
-**Perakitan persediaan.** Paket beberapa persediaan barang yang dijual sebagai satu baris.
+**Kit persediaan.** Paket beberapa item persediaan yang dijual sebagai satu baris.
 
 ## J
 
-**Penjurnalan.** Dokumen tempat Anda memasukkan debit dan kredit secara langsung. Lihat [Penjurnalan](/accountants/journal-entries/).
+**Entri jurnal (di Manager: “Penjurnalan”).** Dokumen tempat Anda memasukkan debit dan kredit secara langsung. Lihat [Entri jurnal](/accountants/journal-entries/).
 
 ## L
 
@@ -138,9 +139,9 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 ## N
 
-**Penghasilan neto.** Pendapatan dikurangi pengurangan: jumlah yang diterima pegawai.
+**Penghasilan neto.** Pendapatan dikurangi potongan: jumlah yang diterima pegawai.
 
-**Laba bersih.** Pemasukan dikurangi semua beban.
+**Laba bersih.** Pendapatan dikurangi semua beban.
 
 **Item bukan persediaan.** Item baris yang dapat dipakai berulang, untuk jasa atau biaya, tanpa pemantauan kuantitas.
 
@@ -148,13 +149,13 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 **Pembayaran.** Catatan uang yang keluar dari akun bank atau kas.
 
-**Slip gaji.** Rincian pendapatan, pengurangan, dan penghasilan neto seorang pegawai untuk suatu periode.
+**Slip gaji.** Rincian pendapatan, potongan, dan penghasilan neto seorang pegawai untuk suatu periode.
 
 **Tertunda.** Sudah dicatat dalam pembukuan Anda tetapi belum diproses oleh bank.
 
-**Laporan laba rugi.** Laporan pemasukan dan beban selama suatu periode. Disebut juga laporan pendapatan.
+**Laporan laba rugi.** Laporan pendapatan dan beban selama suatu periode. Disebut juga laporan pendapatan.
 
-**Proyek.** Pekerjaan yang punya awal dan akhir, yang pemasukan dan biayanya ingin Anda lihat.
+**Proyek.** Pekerjaan yang punya awal dan akhir, yang pendapatan dan biayanya ingin Anda lihat.
 
 **Faktur pembelian.** Tagihan dari pemasok, untuk dibayar kemudian.
 
@@ -214,7 +215,7 @@ Semuanya dijelaskan dalam [Kuantitas yang dicatat Manager](/inventory/quantities
 
 **Tak terkategori.** Transaksi bank hasil impor yang belum diberi akun.
 
-**Biaya satuan.** Biaya satu unit persediaan barang pada suatu tanggal, yang dipakai untuk menghitung biaya pokok penjualan.
+**Biaya satuan.** Biaya satu unit item persediaan pada suatu tanggal, yang dipakai untuk menghitung biaya pokok penjualan.
 
 **Laba belum terealisasi.** Laba atas saldo yang masih terbuka dan masih dapat berubah.
 

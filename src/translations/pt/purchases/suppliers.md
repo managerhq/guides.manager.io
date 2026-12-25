@@ -1,6 +1,7 @@
 ---
 title: "Fornecedores"
 description: "Adicione as empresas a quem compra a crédito e acompanhe o que deve a cada uma."
+sourceHash: "a8b1b4b19487"
 ---
 No Manager, um fornecedor é alguém que lhe envia faturas que paga mais tarde. Não precisa de um registo de fornecedor para aquilo que paga no momento: registe um [pagamento](/banking/receipts-and-payments/) e escreva o nome.
 

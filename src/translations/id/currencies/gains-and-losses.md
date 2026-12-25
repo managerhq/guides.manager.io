@@ -1,6 +1,7 @@
 ---
 title: "Keuntungan dan kerugian selisih kurs"
 description: "Dari mana angka di Laba (Rugi) perbedaan kurs berasal, terealisasi versus belum terealisasi, dan cara memeriksanya."
+sourceHash: "4ab156596423"
 ---
 Jika Anda memiliki saldo valuta asing, laporan laba rugi Anda memiliki baris bernama `Foreign exchange gains (losses)`. Anda tidak pernah membukukan apa pun ke akun itu. Halaman ini menjelaskan bagaimana Manager memperoleh angkanya.
 
@@ -72,8 +73,8 @@ Saldo valuta asing nol dengan saldo mata uang dasar yang tidak nol adalah hal ya
 | Keuntungan atau kerugian yang sangat besar | Tidak ada kurs untuk mata uang itu (sehingga dipakai 1), kurs dimasukkan terbalik, atau dokumen disimpan dengan kurs yang salah |
 | Faktur yang sudah dibayar penuh masih menampilkan saldo kecil | Penerimaannya tidak memiliki jumlah mata uang, sehingga kurs dari tabel yang dipakai. Sunting penerimaan itu dan masukkan jumlah valuta asingnya |
 | Saldo rekening bank valuta asing di Manager berbeda dari saldo di bank | Bandingkan dalam mata uang **asing**. Nilai dalam mata uang dasar tidak akan pernah cocok dengan apa pun yang ditampilkan bank |
-| Keuntungan muncul pada akun yang menurut Anda bermata uang dasar | Kolom isian `Currency`-nya terisi. Periksa datanya |
+| Keuntungan muncul pada akun yang menurut Anda bermata uang dasar | Kolom isian `Currency`-nya terisi. Periksa catatannya |
 
 ## Apakah saya perlu membukukan jurnal revaluasi?
 
-Tidak. Dan jangan membukukannya "untuk berjaga-jaga": Manager tetap akan menerapkan revaluasinya sendiri dan keuntungan itu akan terhitung dua kali.
+Tidak. Dan jangan membukukannya “untuk berjaga-jaga”: Manager tetap akan menerapkan revaluasinya sendiri dan keuntungan itu akan terhitung dua kali.

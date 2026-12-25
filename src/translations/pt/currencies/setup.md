@@ -1,6 +1,7 @@
 ---
 title: "Configurar moedas"
 description: "Defina a moeda base, adicione moedas estrangeiras e introduza taxas de câmbio."
+sourceHash: "679d68fe80f9"
 ---
 As configurações de moeda estão em `Settings` → `Currencies`. Há três partes: `Base Currency`, `Foreign Currencies` e `Exchange Rates`.
 

@@ -1,6 +1,7 @@
 ---
 title: "Geç ödeme ücretleri ve erken ödeme indirimleri"
 description: "Geç ödeyen müşterilerden ücret alın, erken ödeyenleri ödüllendirin."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Geç ödeme ücretleri
 

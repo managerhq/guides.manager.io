@@ -1,6 +1,7 @@
 ---
 title: "Investimentos"
 description: "Registe ações e outros valores mobiliários detidos pela empresa e mostre-os pelo valor de mercado."
+sourceHash: "7a347889c95d"
 ---
 O separador `Investments` destina-se aos valores mobiliários que a empresa detém: ações, unidades de participação em fundos, títulos de dívida. O Manager acompanha a quantidade de cada um e mostra-os no balanço pelo seu valor de mercado.
 

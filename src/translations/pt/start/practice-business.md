@@ -2,6 +2,7 @@
 title: "Praticar num negócio de teste"
 navTitle: "Praticar num negócio de teste"
 description: "Crie um segundo negócio para fazer experiências, de modo que os erros não custem nada. O que experimentar e como praticar numa cópia dos seus registos reais."
+sourceHash: "08933ee0bd37"
 ---
 A forma mais segura de aprender a usar o Manager, ou de experimentar uma funcionalidade que ainda não usou, é num negócio que não tenha importância. Pode manter quantos negócios quiser em qualquer edição, e cada um é um ficheiro separado. Nada do que fizer num afeta outro.
 

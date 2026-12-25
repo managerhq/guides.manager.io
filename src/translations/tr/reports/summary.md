@@ -1,6 +1,7 @@
 ---
 title: "Özet sekmesi"
 description: "Her işletmenin ilk ekranı nasıl okunur, kapsadığı dönem nasıl ayarlanır ve sorunları bulmak için nasıl kullanılır."
+sourceHash: "8e867a6b164a"
 ---
 `Summary`, her işletmenin ilk sekmesidir. İki temel finansal tablonuzu yan yana ve her zaman güncel olarak gösterir:
 
@@ -18,7 +19,7 @@ Beş rakamla başlayın.
 
 | Bakacağınız yer | Size ne söyler |
 |---|---|
-| `Net profit (loss)` | İşletmenin dönemde para kazanıp kazanmadığını |
+| `Net profit (loss)` | İşletmenin dönemde kâr mı yoksa zarar mı ettiğini |
 | `Cash & cash equivalents` | Ne kadar paranız olduğunu |
 | `Accounts receivable` | Müşterilerin size ne kadar borcu olduğunu |
 | `Accounts payable` | Satıcılara ne kadar borcunuz olduğunu |
@@ -78,4 +79,4 @@ Bir çalışma ekranıdır. Yazdırmak, e-postayla göndermek veya bir bankaya v
 
 ## Rakamları gizleme
 
-Çalışma alanının üst tarafındaki iki küçük simge, biri omzunuzun üzerinden bakarken veya ekranınızı paylaşırken işe yarar: biri sekme listesini daraltır, diğeri finansal rakamları gizler.
+Çalışma alanının üst tarafındaki iki küçük simge, birisi omzunuzun üzerinden bakarken veya ekranınızı paylaşırken işe yarar: biri sekme listesini daraltır, diğeri finansal rakamları gizler.

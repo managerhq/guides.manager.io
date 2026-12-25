@@ -1,6 +1,7 @@
 ---
 title: "O separador Resumo"
 description: "Como ler o primeiro ecrã de cada negócio, definir o período que abrange e utilizá-lo para encontrar problemas."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` é o primeiro separador de cada negócio. Mostra as suas duas principais demonstrações financeiras lado a lado, sempre atualizadas:
 
@@ -36,7 +37,7 @@ Se estas palavras forem novas para si, leia [Contabilidade em dez minutos](/conc
 Clique em qualquer saldo para ver de que é composto.
 
 - `Accounts receivable` → a lista de clientes com saldo → as faturas e os pagamentos de um cliente → o documento.
-- Uma conta de despesas → todas as transações nela lançadas.
+- Uma conta de despesa → todas as transações nela lançadas.
 - `Retained earnings` → os lançamentos de receitas e despesas que lhe dão origem.
 
 O botão `Transactions` lista todos os lançamentos da empresa.

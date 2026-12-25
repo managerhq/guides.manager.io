@@ -2,6 +2,7 @@
 title: "Fine dell'esercizio e utili non distribuiti"
 navTitle: "Fine dell'esercizio"
 description: "Manager non ha scritture di chiusura. Come funzionano gli utili non distribuiti, che cosa fare alla fine di un esercizio e una lista di controllo."
+sourceHash: "44fa56712d7b"
 ---
 In molti sistemi contabili si «chiude l'esercizio»: una procedura trasferisce l'utile dell'anno negli utili non distribuiti e azzera i conti di ricavo e di costo. Manager non ha una procedura del genere, perché non ne ha bisogno.
 

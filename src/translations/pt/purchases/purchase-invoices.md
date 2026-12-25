@@ -1,6 +1,7 @@
 ---
 title: "Faturas de compra"
 description: "Introduza as faturas que os fornecedores lhe enviam, para que a despesa conte na data certa e saiba quanto deve."
+sourceHash: "27d4f869ecb0"
 ---
 Uma fatura de compra é uma conta de um fornecedor que vai pagar mais tarde. Não é criada por si: quem a cria é o fornecedor. É introduzida no Manager para que a sua contabilidade mostre a despesa e a dívida.
 

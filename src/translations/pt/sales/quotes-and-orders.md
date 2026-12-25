@@ -2,6 +2,7 @@
 title: "Orçamentos de vendas e encomendas de vendas"
 navTitle: "Orçamentos e encomendas"
 description: "Envie um orçamento, transforme-o numa encomenda e depois numa fatura. Para que serve cada documento e o que significa o seu estado."
+sourceHash: "a3e31f9e1ec4"
 ---
 Os orçamentos e as encomendas vêm antes da fatura. Nenhum deles afeta as suas contas: indicam intenções, não vendas.
 

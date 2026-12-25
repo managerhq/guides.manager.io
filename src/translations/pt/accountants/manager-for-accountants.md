@@ -1,6 +1,7 @@
 ---
 title: "Manager para contabilistas"
 description: "O que o Manager tem de diferente para quem já conhece as partidas dobradas. O razão, as contas de controlo, o fim de exercício e o que mais o vai surpreender."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Se já utilizou outros programas de contabilidade, a maior parte do Manager vai parecer-lhe familiar. Algumas decisões de conceção são diferentes o suficiente para valer a pena conhecê-las antes de começar. Esta página enumera-as e remete para os detalhes.
 
@@ -19,7 +20,7 @@ Consequências:
 
 As contas de resultados nunca são encerradas contra o capital próprio. Cada lançamento numa conta de resultados é, no mesmo instante, contado na conta `Retained earnings` do balanço. Um balanço em qualquer data mostra, portanto, os lucros acumulados incluindo o resultado até essa data, e está sempre equilibrado.
 
-Uma demonstração de resultados limita-se a somar as contas de receitas e de despesas entre duas datas. Um novo exercício começa do zero porque são escolhidas novas datas. Consulte [Fim de exercício](/accountants/year-end/).
+Uma demonstração de resultados limita-se a somar as contas de receita e de despesas entre duas datas. Um novo exercício começa do zero porque são escolhidas novas datas. Consulte [Fim de exercício](/accountants/year-end/).
 
 ## Os razões auxiliares são contas de controlo, automaticamente
 

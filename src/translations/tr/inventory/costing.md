@@ -1,6 +1,7 @@
 ---
 title: "Stok maliyetlendirme"
 description: "Manager, sattığınız malların size kaça mal olduğunu nasıl hesaplar. Ortalama maliyet, birim maliyetler ve çalıştırmanız gereken Envanter Maliyet Düzeltmesi."
+sourceHash: "88594c6d35e8"
 ---
 Bir ürünü sattığınızda Manager'ın, kârı gösterebilmek için o ürünün size kaça mal olduğunu bilmesi gerekir. Aynı ürünü zaman içinde farklı fiyatlardan aldıysanız hangi fiyat geçerlidir?
 
@@ -91,7 +92,7 @@ Siz işlemi çalıştırana kadar ürünün birim maliyeti yoktur ve son iki sat
 | Satın alma faturasındaki `Freight-in` | Nakliye, gümrük vergisi ve benzeri maliyetleri o faturadaki envanter ürünlerine, her satırın değeriyle orantılı olarak paylaştırıp ekler |
 | Ürünü içeren ve `Qty` alanı boş olan bir alış satırı | Miktarı değiştirmeden tutarı ürünün değerine ekler. Bkz. [Başkasının faturaladığı nakliye](#freight-billed-by-someone-else) |
 | Borç dekontu | İade edilen tutarı çıkarır |
-| Üretim siparişi | Biten ürünün maliyeti, kullanılan malzemeler ile eklediğiniz diğer maliyetlerin toplamıdır. Bkz. [Setler ve üretim](/inventory/kits-and-production/) |
+| Üretim siparişi | Biten ürünün maliyeti, kullanılan malzemeler ile eklediğiniz diğer maliyetlerin toplamıdır. Bkz. [Setler ve üretim siparişleri](/inventory/kits-and-production/) |
 | Başlangıç bakiyesi | Sahip olunan miktar × girdiğiniz ortalama maliyet |
 
 Geri alabileceğiniz vergi maliyetin parçası değildir.

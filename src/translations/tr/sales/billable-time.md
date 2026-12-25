@@ -2,6 +2,7 @@
 title: "Faturalanabilir süre ve faturalandırılabilir giderler"
 navTitle: "Faturalanabilir süre ve giderler"
 description: "Çalıştığınız saatleri ve müşteri adına ödediğiniz masrafları oluştukça kaydedin, sonra tek adımda faturalayın."
+sourceHash: "ae06c467bf8b"
 ---
 Saat başına ücret alıyorsanız veya bir müşteri adına masraf ödeyip bunu ona yansıtıyorsanız, fatura kesene kadar bu tutarları toplayacağınız bir yere ihtiyacınız vardır. Manager'da her ikisi için de ayrı bir yer bulunur.
 
@@ -26,7 +27,7 @@ Saat başına ücret alıyorsanız veya bir müşteri adına masraf ödeyip bunu
 
 Faturalanabilir süre, ücreti alınacak işin kaydıdır. Bir mesai saati sistemi değildir: başlangıç ve bitiş saati içermez, ücret bordrolarına da veri aktarmaz.
 
-İşi kimin yaptığını veya ne tür bir iş olduğunu kaydetmek için faturalanabilir süreye [özel alanlar](/customize/custom-fields/) ekleyin; örneğin bir çalışanın adı veya hizmet türlerinden oluşan bir liste. Bu alanlar sekmede sütun olarak gösterilebilir; böylece onlara göre arama ve sıralama yapabilirsiniz.
+İşi kimin yaptığını veya ne tür bir iş olduğunu kaydetmek için faturalanabilir süreye [özel alanlar](/customize/custom-fields/) ekleyin; örneğin bir personelin adı veya hizmet türlerinden oluşan bir liste. Bu alanlar sekmede sütun olarak gösterilebilir; böylece onlara göre arama ve sıralama yapabilirsiniz.
 
 ### Faturalama
 
@@ -114,7 +115,7 @@ Gider, `Customers` sekmesindeki aynı `Uninvoiced` sütununda, faturalanabilir s
 Faturalamada fatura satırı `Billable expenses - invoiced` hesabına (gelir) alacak yazar ve asıl masraf, `Billable expenses` varlık hesabından `Billable expenses - cost` hesabına (gider) aktarılır. Böylece kâr ve zarar tablosu yansıtılan tutarı ve maliyetini ayrı satırlarda gösterir.
 :::
 
-Listede bir borç dekontundan gelen negatif bir tutar varsa, onu ilgili olduğu masrafla birlikte işaretleyin. Aksi halde müşteriye masrafın tamamını faturalar, satıcının verdiği indirimi ise kendinize bırakmış olursunuz.
+Listede bir borç dekontundan gelen negatif bir tutar varsa, onu ilgili olduğu masrafla birlikte işaretleyin. Aksi hâlde müşteriye masrafın tamamını faturalar, satıcının verdiği indirimi ise kendinize bırakmış olursunuz.
 
 ### Fiyatı artırma ve düşürme
 

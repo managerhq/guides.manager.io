@@ -1,6 +1,7 @@
 ---
 title: "Trabalhadores"
 description: "Adicione as pessoas a quem paga e compreenda o saldo que o Manager mantém para cada uma."
+sourceHash: "8b2e4ff1237c"
 ---
 O separador `Employees` contém as pessoas da sua folha de salários. Para cada uma, o Manager mantém um saldo corrente: o que a empresa lhe deve, ou o que ela deve à empresa.
 

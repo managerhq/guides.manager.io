@@ -1,6 +1,7 @@
 ---
 title: "Scegliere le schede"
 description: "Una nuova azienda ha quattro schede. Le altre si attivano man mano che servono. Quali scegliere per i tipi di attività più comuni."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager sa fare molte cose, e alla maggior parte delle aziende ne serve solo una parte. Per questo una nuova azienda mostra quattro schede, che sono sempre presenti:
 

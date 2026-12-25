@@ -2,8 +2,9 @@
 title: "Masalah persediaan dan cara mengatasinya"
 navTitle: "Masalah persediaan"
 description: "Kuantitas negatif, biaya pokok penjualan nol, saldo di Penyelesaian persediaan negatif, dan kuantitas yang tidak pernah berkurang."
+sourceHash: "2d39c5898243"
 ---
-Sebagian besar masalah persediaan berasal dari salah satu dari tiga penyebab: dokumen dimasukkan dengan urutan yang salah, kotak centang "buat juga sebagai", atau biaya satuan yang tidak mutakhir. Halaman ini memuat gejala-gejalanya dan cara mengatasi masing-masing.
+Sebagian besar masalah persediaan berasal dari salah satu dari tiga penyebab: dokumen dimasukkan dengan urutan yang salah, kotak centang “buat juga sebagai”, atau biaya satuan yang tidak mutakhir. Halaman ini memuat gejala-gejalanya dan cara mengatasi masing-masing.
 
 ## Kuantitas yang tersedia tidak pernah berkurang (atau tidak pernah bertambah)
 

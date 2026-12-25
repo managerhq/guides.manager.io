@@ -1,10 +1,11 @@
 ---
 title: "Nota debit"
 description: "Catat pengurangan utang Anda kepada pemasok karena retur, kelebihan tagihan, dan potongan harga."
+sourceHash: "c7f8e7cf32bd"
 ---
 Nota debit adalah kembaran nota kredit di sisi pembelian. Nota debit mengurangi utang Anda kepada pemasok dan mengurangi beban atau persediaan yang sudah Anda catat.
 
-Pemasok biasanya menyebut dokumen yang mereka kirimkan kepada Anda sebagai "nota kredit", karena dari sisi mereka memang demikian. Di Manager, Anda memasukkannya sebagai nota debit.
+Pemasok biasanya menyebut dokumen yang mereka kirimkan kepada Anda sebagai “nota kredit”, karena dari sisi mereka memang demikian. Di Manager, Anda memasukkannya sebagai nota debit.
 
 Gunakan nota debit ketika:
 
@@ -20,7 +21,7 @@ Dari faktur pembelian: `Copy to` → `New Debit Note`. Hapus baris yang tidak te
 
 Atau klik `New Debit Note`.
 
-| Kolom | Yang diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Issue date` | Tanggal pada nota kredit dari pemasok |
 | `Reference` | Nomor dokumen dari pemasok |

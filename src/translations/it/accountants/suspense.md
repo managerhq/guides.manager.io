@@ -1,6 +1,7 @@
 ---
 title: "Il conto Sospeso"
 description: "Che cos'è il conto Sospeso, che cosa vi fa confluire degli importi e come azzerarlo."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` è il conto in cui Manager mette un importo quando non sa dove collocarlo. Permette di salvare un lavoro non finito senza che la contabilità smetta di quadrare.
 

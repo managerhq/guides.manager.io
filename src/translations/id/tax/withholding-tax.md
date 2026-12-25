@@ -1,6 +1,7 @@
 ---
 title: "Potongan pajak penghasilan"
 description: "Ketika pelanggan harus menahan sebagian dari utangnya kepada Anda dan menyetorkannya kepada pemerintah, atau Anda harus melakukan hal yang sama terhadap pemasok."
+sourceHash: "342a3184fd9f"
 ---
 Di beberapa negara, pihak yang membayar faktur harus memotong suatu persentase dan menyetorkannya kepada otoritas pajak atas nama pemasok. Pemasok menerima uang lebih sedikit dan memperoleh bukti potong untuk mengklaim pajak itu sebagai kredit.
 
@@ -43,7 +44,7 @@ Faktur senilai 1,000. Pelanggan harus memotong 10%.
 Pelanggan membayar Anda 900 dan faktur itu lunas.
 :::
 
-Tabulasi `Customers` memiliki kolom `Withholding tax receivable` yang menunjukkan jumlah yang telah dipotong setiap pelanggan dan belum ada bukti potongnya.
+Tab `Customers` memiliki kolom `Withholding tax receivable` yang menunjukkan jumlah yang telah dipotong setiap pelanggan dan belum ada bukti potongnya.
 
 [Nota kredit](/sales/credit-notes/) memiliki kotak centang `Withholding tax` yang sama. Gunakan saat Anda mengkreditkan faktur yang pajaknya dipotong, agar jumlah yang dipotong ikut berkurang.
 
@@ -51,9 +52,9 @@ Tabulasi `Customers` memiliki kolom `Withholding tax receivable` yang menunjukka
 
 Pelanggan memberi Anda bukti potong yang membuktikan bahwa mereka telah menyetorkan 100 itu kepada otoritas pajak.
 
-Cara tercepat adalah dari tabulasi `Customers`: klik angka pelanggan itu di kolom `Withholding tax receivable`, lalu `New Receipt`. Pelanggannya sudah terisi. Isikan `Date`, `Amount`, dan `Description`, misalnya nomor bukti potong.
+Cara tercepat adalah dari tab `Customers`: klik angka pelanggan itu di kolom `Withholding tax receivable`, lalu `New Receipt`. Pelanggannya sudah terisi. Isikan `Date`, `Amount`, dan `Description`, misalnya nomor bukti potong.
 
-Atau aktifkan tabulasi `Withholding Tax Receipts` dengan `Customize` dan klik `New Withholding Tax Receipt`. Tabulasi itu mencantumkan semua bukti potong yang telah Anda catat.
+Atau aktifkan tab `Withholding Tax Receipts` dengan `Customize` dan klik `New Withholding Tax Receipt`. Tab itu mencantumkan semua bukti potong yang telah Anda catat.
 
 | Akun | Debit | Kredit |
 |---|--:|--:|
@@ -64,7 +65,7 @@ Atau aktifkan tabulasi `Withholding Tax Receipts` dengan `Customize` dan klik `N
 
 ### Ketika Anda memakai kredit itu dalam SPT
 
-Pengkreditan dilakukan dalam SPT, bukan di Manager. Setelah itu, hapus jumlah yang Anda kreditkan dengan [penjurnalan](/accountants/journal-entries/) yang mengkredit `Withholding tax`. Akun yang didebit bergantung pada pajak siapa yang dibayarnya:
+Pengkreditan dilakukan dalam SPT, bukan di Manager. Setelah itu, hapus jumlah yang Anda kreditkan dengan [entri jurnal](/accountants/journal-entries/) yang mengkredit `Withholding tax`. Akun yang didebit bergantung pada pajak siapa yang dibayarnya:
 
 | Pajak itu adalah | Debit |
 |---|---|
@@ -96,11 +97,11 @@ Faktur pemasok senilai 2,000. Anda harus memotong 5%.
 Anda membayar pemasok 1,900.
 :::
 
-Tabulasi `Suppliers` memiliki kolom `Withholding tax payable`.
+Tab `Suppliers` memiliki kolom `Withholding tax payable`.
 
 ### Menyetorkannya kepada otoritas pajak
 
-Pada tabulasi `Suppliers`, klik angka pemasok itu di kolom `Withholding tax payable`, lalu `New Payment`. Pembayaran terbuka dengan satu baris untuk `Withholding tax payable`, dengan pemasok dan jumlah terutang sudah terisi. Pilih rekening bank lalu simpan.
+Pada tab `Suppliers`, klik angka pemasok itu di kolom `Withholding tax payable`, lalu `New Payment`. Pembayaran terbuka dengan satu baris untuk `Withholding tax payable`, dengan pemasok dan jumlah terutang sudah terisi. Pilih rekening bank lalu simpan.
 
 Anda juga dapat memulai dari `Payments`: pada baris, pilih akun `Withholding tax payable`, lalu pemasoknya.
 

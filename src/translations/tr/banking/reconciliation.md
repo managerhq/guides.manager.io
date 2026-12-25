@@ -1,6 +1,7 @@
 ---
 title: "Banka mutabakatı"
 description: "Kayıtlarınızın banka ekstresiyle uyuştuğunu kanıtlayın, uyuşmadığında da farkı bulun."
+sourceHash: "27eb22e19144"
 ---
 Mutabakat, Manager'daki bakiyenin aynı tarihte banka ekstrenizdeki bakiyeyle uyuştuğunu kontrol etmek demektir. Eksik işlemleri, mükerrer kayıtları, yanlış tutarları ve yanlış hesaba girilmiş işlemleri yakalar. Bunu her hesap için, her ekstre geldiğinde yapın.
 
@@ -64,7 +65,7 @@ Listeyi ekstreyle karşılaştırın.
 | Aynı işlem iki kez | Birini silin |
 | Farklı bir tutar | Manager'daki tutarı düzeltin |
 | Tutar doğru, hesap yanlış | İşlemi düzenleyin ve doğru banka hesabını seçin |
-| Ekstre aksini söylediği halde ekstre tarihinden sonraki veya önceki bir bankadan geçiş tarihi | Bankadan geçiş tarihini düzeltin |
+| Ekstre aksini söylediği hâlde ekstre tarihinden sonraki veya önceki bir bankadan geçiş tarihi | Bankadan geçiş tarihini düzeltin |
 
 İşe yarar püf noktaları:
 

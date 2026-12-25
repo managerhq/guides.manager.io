@@ -2,8 +2,9 @@
 title: "Manager defterlerinizi sizin yerinize nasıl tutar"
 navTitle: "Manager defterleri nasıl tutar"
 description: "Olanı bir tahsilat, ödeme veya fatura olarak kaydedersiniz. Manager bunu çift taraflı kayda dönüştürür. İkisinin birbirine nasıl bağlandığı burada anlatılır."
+sourceHash: "1e9c951303ec"
 ---
-Eski muhasebe sistemleri ve ders kitaplarının çoğu yevmiye defterinden başlar: bir kayıt yazar, sonra onu defteri kebire işlersiniz. Manager tam tersi yönde çalışır. Bir işletmenin zaten elinde bulunan belge türünü kullanarak **ne olduğunu** kaydedersiniz, kaydı ise Manager türetir.
+Eski muhasebe sistemleri ve ders kitaplarının çoğu yevmiye defterinden başlar: bir kayıt yazar, sonra onu büyük deftere işlersiniz. Manager tam tersi yönde çalışır. Bir işletmenin zaten elinde bulunan belge türünü kullanarak **ne olduğunu** kaydedersiniz, kaydı ise Manager türetir.
 
 ## Siz belgeleri kaydedersiniz
 
@@ -51,9 +52,9 @@ Belgelerde yalnızca “hangi banka hesabı”, “hangi müşteri” ve “hang
 
 Listenin tamamı [Her işlem hangi kayıtları oluşturur](/reference/postings/) kılavuzundadır.
 
-## Defteri kebir her zaman günceldir
+## Büyük defter her zaman günceldir
 
-Manager defteri kebir kayıtlarını saklamaz. Bir rakam gösterdiği her seferde bunları belgelerinizden yeniden hesaplar. Bundan üç yararlı sonuç çıkar:
+Manager büyük defter kayıtlarını saklamaz. Bir rakam gösterdiği her seferde bunları belgelerinizden yeniden hesaplar. Bundan üç yararlı sonuç çıkar:
 
 - **“Deftere işleme” adımı yoktur.** Bir belge, kaydettiğiniz anda raporları etkiler.
 - **Düzenlemek her şeyi düzeltir.** Eski bir faturadaki tutarı, tarihi veya hesabı değiştirirseniz bütün raporlar değişikliği yansıtır. Ters kayıt atıp yeniden girecek bir şey yoktur.

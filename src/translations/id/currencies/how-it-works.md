@@ -1,6 +1,7 @@
 ---
 title: "Cara kerja multi-mata uang"
 description: "Gagasan di balik valuta asing di Manager, dengan faktur dalam euro yang dapat Anda coba-coba."
+sourceHash: "e65e509fb28f"
 ---
 Jika Anda hanya bertransaksi dalam satu mata uang, lewati bagian ini. Jika Anda memiliki rekening bank dalam mata uang lain, atau pelanggan atau pemasok yang menagih dan membayar dalam mata uang lain, lanjutkan membaca.
 
@@ -38,7 +39,7 @@ Manager melakukan revaluasi itu dengan sendirinya, setiap kali laporan dibuka. A
 
 Pembukuan Anda dalam dolar AS. Anda menagih seorang pelanggan 1,000 euro. Contoh ini dimulai dengan dua kurs: pada hari Anda menerbitkan faktur dan pada hari Anda dibayar. Geserlah keduanya.
 
-Kemudian gunakan tombol "+ Tambah" di bagian atas contoh untuk menambahkan laporan akhir bulan di antaranya, dan setelah itu faktur yang tetap belum dibayar.
+Kemudian gunakan tombol “+ Tambah” di bagian atas contoh untuk menambahkan laporan akhir bulan di antaranya, dan setelah itu faktur yang tetap belum dibayar.
 
 <div data-widget="currency"></div>
 
@@ -48,11 +49,11 @@ Hal-hal yang dapat dicoba:
 - Naikkan kurs pembayaran. Euro itu berubah menjadi lebih banyak dolar daripada yang Anda catat sebagai penjualan: keuntungan.
 - Dengan laporan akhir bulan ditambahkan, naikkan kurs akhir Januari. Piutang itu bernilai lebih banyak dolar: keuntungan muncul di bulan Januari, padahal belum ada yang dibayar. Itulah keuntungan yang **belum terealisasi**.
 - Ubah lagi kurs pembayaran. Begitu pelanggan membayar, keuntungan ditetapkan oleh jumlah yang benar-benar masuk. Itulah keuntungan yang **terealisasi**.
-- Dengan faktur yang belum dibayar ditambahkan, hapus centang "Pelanggan membayar". Piutang itu tetap terbuka dan terus direvaluasi.
+- Dengan faktur yang belum dibayar ditambahkan, hapus centang `The customer pays in February`. Piutang itu tetap terbuka dan terus direvaluasi.
 
 ## Contoh yang sama dalam angka
 
-| Tanggal | Peristiwa | Kurs (1 EUR =) | Di pembukuan |
+| Tanggal | Kejadian | Kurs (1 EUR =) | Di pembukuan |
 |---|---|--:|---|
 | 10 Jan | Faktur 1,000 EUR | 1.10 USD | Piutang dan penjualan sebesar 1,100 USD |
 | 31 Jan | Akhir bulan | 1.12 USD | Piutang ditampilkan sebesar 1,120 USD. Keuntungan Januari: 20 |

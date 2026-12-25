@@ -1,6 +1,7 @@
 ---
 title: "Kâr nakit değildir"
 description: "Kârlı bir işletmenin parası neden tükenebilir, tahakkuk esası ve nakit esası ne demektir ve Manager ikisini de görmenizi nasıl sağlar."
+sourceHash: "eaab2c916b02"
 ---
 İşe yeni başlayan işletme sahipleri, işletmenin gidişatını değerlendirmek için çoğu zaman banka bakiyesine bakar. Bu iş için yanlış sayıdır. Bir işletme kârlı olup nakit sıkıntısı çekebilir ya da banka bakiyesi sağlıklıyken zarar ediyor olabilir.
 

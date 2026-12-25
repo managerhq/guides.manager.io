@@ -1,6 +1,7 @@
 ---
 title: "Estensioni"
 description: "Componenti aggiuntivi che configurano le imposte del proprio Paese, costruiscono un piano dei conti, forniscono temi per i documenti e altro ancora."
+sourceHash: "388f8d754fd8"
 ---
 Le estensioni aggiungono a Manager funzioni che non sono incluse per tutti: configurazioni e dichiarazioni fiscali specifiche per Paese, piani dei conti già pronti, modelli grafici per i documenti e strumenti per compiti particolari.
 

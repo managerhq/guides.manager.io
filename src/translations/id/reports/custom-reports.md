@@ -2,6 +2,7 @@
 title: "Laporan kustom dan pencarian lanjutan"
 navTitle: "Laporan kustom"
 description: "Susun laporan Anda sendiri dari buku besar, atau tampilan Anda sendiri atas daftar apa pun, dengan memilih kolom, filter, pengurutan, dan pengelompokan."
+sourceHash: "1ab2f21e90d6"
 ---
 Ketika tidak ada laporan bawaan yang menjawab pertanyaan Anda, Manager menyediakan dua alat untuk merancang sendiri. Keduanya memakai empat unsur penyusun yang sama:
 
@@ -16,9 +17,9 @@ Ketika tidak ada laporan bawaan yang menjawab pertanyaan Anda, Manager menyediak
 
 | | Laporan kustom | Pencarian lanjutan |
 |---|---|---|
-| Bekerja pada | Transaksi buku besar: setiap posting di bisnis | Baris-baris satu tabulasi, misalnya faktur penjualan atau pelanggan |
+| Bekerja pada | Transaksi buku besar: setiap posting di bisnis | Baris-baris satu tab, misalnya faktur penjualan atau pelanggan |
 | Letaknya | `Reports` → `Custom Reports` | Menu tarik-turun di samping `Search` pada daftar apa pun |
-| Cocok untuk | "Beban per pemasok", "penjualan per proyek dan bulan" | "Faktur belum dibayar di atas 1,000", "pelanggan di satu kota" |
+| Cocok untuk | “Beban per pemasok”, “penjualan per proyek dan bulan” | “Faktur belum dibayar di atas 1,000”, “pelanggan di satu kota” |
 
 ## Pencarian lanjutan
 
@@ -26,14 +27,14 @@ Pencarian lanjutan adalah tampilan sebuah daftar yang disimpan.
 
 ### Membuatnya
 
-1. Buka tabulasinya, misalnya `Sales Invoices`.
+1. Buka tabnya, misalnya `Sales Invoices`.
 2. Buka menu tarik-turun di samping kotak `Search` lalu klik `New Advanced Query`.
 3. Beri nama pada `Name`.
 4. Di `Select`, pilih kolom-kolomnya.
 5. Bila perlu, tambahkan syarat, pengurutan, dan pengelompokan.
 6. Klik `Create`.
 
-Pencarian itu disimpan untuk tabulasi tersebut. Pilih dari menu tarik-turun yang sama setiap kali Anda memerlukannya.
+Pencarian itu disimpan untuk tab tersebut. Pilih dari menu tarik-turun yang sama setiap kali Anda memerlukannya.
 
 ### Syarat
 
@@ -45,7 +46,7 @@ Kelompokkan menurut sebuah kolom untuk mendapatkan satu baris per nilai. Kolom a
 
 ### Contoh
 
-| Tabulasi | Pencarian | Penyiapan |
+| Tab | Pencarian | Penyiapan |
 |---|---|---|
 | `Sales Invoices` | Lewat jatuh tempo per pelanggan | Syarat: `Status` adalah `Overdue`. Kelompokkan menurut `Customer`. Pilih `Customer`, `Balance due` |
 | `Sales Invoices` | Faktur bulan ini | Syarat: `Issue date` berada dalam bulan ini. Urutkan menurut `Issue date` |
@@ -73,7 +74,7 @@ Setiap baris `Select` menjadi satu kolom. Ketik judul kolom yang lebih pendek di
 
 ### Apa saja yang dapat Anda tanyakan
 
-Setiap posting buku besar mengetahui tanggalnya, akunnya, jumlahnya, dokumen asalnya, dan bila relevan juga pelanggan, pemasok, persediaan barang, proyek, divisi, dan kode pajaknya. Jadi Anda dapat menanyakan hal-hal seperti:
+Setiap posting buku besar mengetahui tanggalnya, akunnya, jumlahnya, dokumen asalnya, dan bila relevan juga pelanggan, pemasok, item persediaan, proyek, divisi, dan kode pajaknya. Jadi Anda dapat menanyakan hal-hal seperti:
 
 | Pertanyaan | Kelompokkan menurut | Syarat |
 |---|---|---|
@@ -85,8 +86,8 @@ Mulailah dengan pilihan yang sedikit dan periode yang pendek, lihat hasilnya, la
 
 Dua hal yang sering menjebak:
 
-- **Baris adalah posting, bukan dokumen.** Satu faktur penjualan untuk persediaan barang memposting ke piutang, penjualan, pajak, persediaan, dan biaya pokok penjualan, sehingga tanpa syarat faktur itu muncul beberapa kali. Tambahkan syarat `Where` pada akun untuk menyisakan posting yang Anda inginkan.
-- **Syarat digabungkan dengan "dan".** Sebuah posting harus memenuhi semuanya. Tidak ada "atau": untuk mendapatkan "ini atau itu", kecualikan semua yang lain.
+- **Baris adalah posting, bukan dokumen.** Satu faktur penjualan untuk item persediaan memposting ke piutang, penjualan, pajak, persediaan, dan biaya pokok penjualan, sehingga tanpa syarat faktur itu muncul beberapa kali. Tambahkan syarat `Where` pada akun untuk menyisakan posting yang Anda inginkan.
+- **Syarat digabungkan dengan “dan”.** Sebuah posting harus memenuhi semuanya. Tidak ada “atau”: untuk mendapatkan “ini atau itu”, kecualikan semua yang lain.
 
 Untuk membuat variasi sebuah laporan, buka laporan itu dengan `View`, klik `Clone`, lalu ubah salinannya.
 

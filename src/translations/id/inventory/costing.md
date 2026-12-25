@@ -1,6 +1,7 @@
 ---
 title: "Penetapan biaya persediaan"
 description: "Cara Manager menghitung biaya perolehan barang yang Anda jual. Biaya rata-rata, biaya satuan, dan Koreksi Biaya Persediaan yang perlu Anda jalankan."
+sourceHash: "88594c6d35e8"
 ---
 Saat Anda menjual sebuah item, Manager perlu mengetahui berapa biaya perolehan item itu agar dapat menampilkan labanya. Jika Anda membeli item yang sama dengan harga yang berbeda-beda dari waktu ke waktu, harga mana yang berlaku?
 
@@ -91,7 +92,7 @@ Sebelum Anda menjalankannya, item itu tidak memiliki biaya satuan dan dua baris 
 | `Freight-in` pada faktur pembelian | Menambahkan ongkos kirim, bea masuk, dan biaya sejenis ke item persediaan pada faktur itu, dibagi secara proporsional menurut nilai setiap baris |
 | Baris pembelian yang memuat item dengan `Qty` kosong | Menambahkan jumlahnya ke nilai item tanpa mengubah kuantitas. Lihat [Ongkos kirim yang ditagih pihak lain](#freight-billed-by-someone-else) |
 | Nota debit | Mengeluarkan jumlah yang diretur |
-| Pesanan produksi | Biaya barang jadi adalah bahan yang dipakai ditambah biaya lain yang Anda tambahkan. Lihat [Kit dan produksi](/inventory/kits-and-production/) |
+| Pesanan produksi | Biaya barang jadi adalah bahan yang dipakai ditambah biaya lain yang Anda tambahkan. Lihat [Kit dan pesanan produksi](/inventory/kits-and-production/) |
 | Saldo awal | Kuantitas yang dimiliki × biaya rata-rata yang Anda masukkan |
 
 Pajak yang dapat Anda klaim kembali bukan bagian dari biaya.
@@ -110,7 +111,7 @@ Sebuah faktur pembelian memiliki dua baris: item A senilai 600 dan item B senila
 Tambahkan sendiri biaya tersebut ke item. Pada faktur pembelian atau pembayaran untuk ongkos kirim itu:
 
 1. Tambahkan satu baris dan pilih item persediaan yang menanggung biaya tersebut.
-2. Hapus isi kolom `Qty` sehingga kosong.
+2. Hapus isi kolom isian `Qty` sehingga kosong.
 3. Masukkan biayanya sebagai jumlah dan jelaskan biaya apa itu di deskripsi.
 
 Jumlah itu ditambahkan ke nilai item di `Inventory on hand`. Kuantitasnya tidak berubah, sehingga biaya rata-rata item naik. Tambahkan satu baris untuk setiap item yang ikut menanggung biaya tersebut.
@@ -125,7 +126,7 @@ Kedua dokumen boleh memiliki tanggal yang berbeda. Biaya tambahan itu diperhitun
 
 ## Kapan biaya diakui
 
-Biaya pokok penjualan dicatat pada **tanggal faktur** (atau tanggal penerimaan, untuk penjualan tunai), bukan pada tanggal pengiriman. Pemasukan dan biayanya jatuh pada periode yang sama.
+Biaya pokok penjualan dicatat pada **tanggal faktur** (atau tanggal penerimaan, untuk penjualan tunai), bukan pada tanggal pengiriman. Pendapatan dan biayanya jatuh pada periode yang sama.
 
 ## Saldo awal juga memerlukan biaya satuan
 

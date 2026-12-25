@@ -1,6 +1,7 @@
 ---
 title: "La scheda Sommario"
 description: "Come leggere la prima schermata di ogni azienda, impostare il periodo che copre e usarla per individuare i problemi."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` è la prima scheda di ogni azienda. Mostra affiancati i due prospetti di bilancio principali, sempre aggiornati:
 

@@ -1,7 +1,7 @@
 ---
 title: "So funktionieren mehrere Währungen"
 description: "Die Grundgedanken hinter Fremdwährungen in Manager, mit einer Rechnung in Euro, an der Sie experimentieren können."
-sourceHash: "efb9b375152b"
+sourceHash: "e65e509fb28f"
 ---
 Wenn Sie immer nur mit einer Währung zu tun haben, überspringen Sie diesen Abschnitt. Wenn Sie ein Bankkonto in einer anderen Währung haben oder Kunden oder Lieferanten, die in einer anderen Währung Rechnungen stellen und zahlen, lesen Sie weiter.
 
@@ -49,7 +49,7 @@ Zum Ausprobieren:
 - Erhöhen Sie den Kurs bei Zahlung. Aus den Euro werden mehr Dollar, als Sie als Verkäufe erfasst haben: ein Gewinn.
 - Erhöhen Sie bei hinzugefügtem Monatsendbericht den Kurs von Ende Januar. Die Forderung ist mehr Dollar wert: Im Januar erscheint ein Gewinn, obwohl nichts bezahlt wurde. Das ist ein **unrealisierter** Gewinn.
 - Ändern Sie den Kurs bei Zahlung noch einmal. Sobald der Kunde zahlt, steht der Gewinn durch das fest, was tatsächlich angekommen ist. Das ist ein **realisierter** Gewinn.
-- Entfernen Sie bei hinzugefügter unbezahlter Rechnung das Häkchen bei „Der Kunde zahlt“. Die Forderung bleibt offen und wird weiterhin neu bewertet.
+- Entfernen Sie bei hinzugefügter unbezahlter Rechnung das Häkchen bei `The customer pays in February`. Die Forderung bleibt offen und wird weiterhin neu bewertet.
 
 ## Dasselbe Beispiel in Zahlen
 

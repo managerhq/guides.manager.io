@@ -1,6 +1,7 @@
 ---
 title: "Fornitori"
 description: "Aggiungere le aziende da cui si acquista a credito e tenere traccia di quanto si deve a ciascuna."
+sourceHash: "a8b1b4b19487"
 ---
 In Manager un fornitore è qualcuno che invia fatture da pagare in seguito. Non serve un'anagrafica fornitore per ciò che si paga sul momento: registrare un [pagamento](/banking/receipts-and-payments/) e digitare il nome.
 

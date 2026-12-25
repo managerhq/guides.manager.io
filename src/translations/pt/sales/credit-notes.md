@@ -1,6 +1,7 @@
 ---
 title: "Notas de crédito e reembolsos"
 description: "Reduza o que um cliente deve por devoluções, erros ou descontos, e devolva dinheiro."
+sourceHash: "d6652e82c708"
 ---
 Uma nota de crédito é o contrário de uma fatura. Reduz o que o cliente lhe deve e reduz a sua receita no mesmo valor. Use uma quando:
 

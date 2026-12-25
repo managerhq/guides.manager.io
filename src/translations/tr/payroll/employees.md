@@ -1,6 +1,7 @@
 ---
 title: "Personel"
 description: "Ücret ödediğiniz kişileri ekleyin ve Manager'ın her biri için tuttuğu bakiyeyi anlayın."
+sourceHash: "8b2e4ff1237c"
 ---
 `Employees` sekmesi, bordronuzdaki kişileri içerir. Manager her biri için yürüyen bir bakiye tutar: işletmenin onlara olan borcu veya onların işletmeye olan borcu.
 

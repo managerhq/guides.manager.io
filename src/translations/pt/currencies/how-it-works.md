@@ -1,6 +1,7 @@
 ---
 title: "Como funciona a multimoeda"
 description: "As ideias por trás das moedas estrangeiras no Manager, com uma fatura em euros com que pode fazer experiências."
+sourceHash: "e65e509fb28f"
 ---
 Se só trabalha com uma moeda, salte esta secção. Se tem uma conta bancária noutra moeda, ou clientes ou fornecedores que faturam e pagam noutra moeda, continue a ler.
 
@@ -48,7 +49,7 @@ O que experimentar:
 - Aumente a taxa do pagamento. Os euros transformam-se em mais dólares do que os que registou como vendas: um ganho.
 - Com o relatório de fim de mês adicionado, aumente a taxa do fim de janeiro. A dívida vale mais dólares: aparece um ganho em janeiro, embora nada tenha sido pago. É um ganho **não realizado**.
 - Altere de novo a taxa do pagamento. Quando o cliente paga, o ganho fica fixado pelo que realmente chegou. É um ganho **realizado**.
-- Com a fatura por pagar adicionada, desmarque “O cliente paga”. A dívida continua em aberto e continua a ser reavaliada.
+- Com a fatura por pagar adicionada, desmarque `The customer pays in February`. A dívida continua em aberto e continua a ser reavaliada.
 
 ## O mesmo exemplo em números
 

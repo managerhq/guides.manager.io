@@ -2,12 +2,13 @@
 title: "Laporan pajak dan pembayaran pajak"
 description: "Dapatkan angka untuk SPT Anda, periksa, dan catat pembayarannya kepada otoritas pajak."
 navTitle: "Laporan pajak"
+sourceHash: "b35b156167b0"
 ---
 Pada akhir setiap masa pajak Anda memerlukan dua hal: angka untuk diisikan ke SPT, dan catatan atas pembayaran atau pengembaliannya.
 
 ## Laporannya
 
-Laporan-laporan ini ada di tabulasi `Reports` di bawah judul `Tax Codes`, setelah Anda memiliki kode pajak.
+Laporan-laporan ini ada di tab `Reports` di bawah judul `Tax Codes`, setelah Anda memiliki kode pajak.
 
 | Laporan | Menampilkan | Gunakan untuk |
 |---|---|---|
@@ -56,7 +57,7 @@ Setelah pembayaran, `Tax payable` seharusnya hanya menunjukkan pajak yang timbul
 
 ## Pembulatan dan penyesuaian
 
-SPT sering dibulatkan ke satuan utuh. Jika Anda membayar 1,850 dan pembukuan menunjukkan 1,850.37, selisih 0.37 tetap berada di `Tax payable`. Bersihkan dengan penjurnalan kecil ke akun beban atau akun pendapatan.
+SPT sering dibulatkan ke satuan utuh. Jika Anda membayar 1,850 dan pembukuan menunjukkan 1,850.37, selisih 0.37 tetap berada di `Tax payable`. Bersihkan dengan entri jurnal kecil ke akun beban atau akun pendapatan.
 
 Denda dan bunga yang dikenakan otoritas pajak bukanlah pajak: catat ke akun beban, bukan ke `Tax payable`.
 

@@ -1,9 +1,10 @@
 ---
 title: "Yıl sonu ve dağıtılmamış kârlar"
 navTitle: "Yıl sonu"
-description: "Manager’da kapanış kaydı yoktur. Dağıtılmamış kârlar nasıl çalışır, bir mali yılın sonunda ne yapılır ve bir kontrol listesi."
+description: "Manager'da kapanış kaydı yoktur. Dağıtılmamış kârlar nasıl çalışır, bir mali yılın sonunda ne yapılır ve bir kontrol listesi."
+sourceHash: "44fa56712d7b"
 ---
-Birçok muhasebe sisteminde “yıl kapatılır”: bir işlem yılın kârını dağıtılmamış kârlara aktarır ve gelir ile gider hesaplarını sıfırlar. Manager’da böyle bir işlem yoktur, çünkü buna gerek duymaz.
+Birçok muhasebe sisteminde “yıl kapatılır”: bir işlem yılın kârını dağıtılmamış kârlara aktarır ve gelir ile gider hesaplarını sıfırlar. Manager'da böyle bir işlem yoktur, çünkü buna gerek duymaz.
 
 ## Nasıl çalışır
 
@@ -20,7 +21,7 @@ Bir araba düşünün. Kilometre sayacı bugüne kadar gidilen her kilometreyi g
 
 `Summary` sekmesinde sağdaki `Net profit (loss)` tutarı, soldaki `Retained earnings` tutarının zaten içindedir.
 
-## Manager’da “yılı devretmek” ne demektir
+## Manager'da “yılı devretmek” ne demektir
 
 Tek bir şey: baktığınız tarihleri değiştirmek.
 

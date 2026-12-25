@@ -2,6 +2,7 @@
 title: "Rendiconti personalizzati e query avanzate"
 navTitle: "Rendiconti personalizzati"
 description: "Come costruire un rendiconto su misura a partire dal libro mastro, o una vista su misura di qualsiasi elenco, scegliendo colonne, filtri, ordinamento e raggruppamento."
+sourceHash: "1ab2f21e90d6"
 ---
 Quando nessun rendiconto predefinito risponde alla domanda, Manager offre due strumenti per progettarne uno su misura. Entrambi usano gli stessi quattro elementi:
 

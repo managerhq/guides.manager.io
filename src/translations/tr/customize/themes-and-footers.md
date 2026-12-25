@@ -1,6 +1,7 @@
 ---
 title: "Temalar ve altbilgiler"
 description: "Faturaların ve diğer belgelerin görünümünü değiştirin ve alt kısma banka bilgileri ve koşullar gibi metinler ekleyin."
+sourceHash: "6bffc3093548"
 ---
 Yazdırılan bir belgenin görünümünü üç şey belirler:
 

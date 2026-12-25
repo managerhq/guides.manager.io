@@ -1,28 +1,29 @@
 ---
 title: "Transaksi pertama Anda"
-description: "Panduan langkah demi langkah selama setengah jam. Tambahkan rekening bank, catat pembayaran dan penerimaan, buat faktur untuk pelanggan, terima pembayarannya, lalu baca hasilnya di tabulasi Ringkasan."
+description: "Panduan langkah demi langkah selama setengah jam. Tambahkan rekening bank, catat pembayaran dan penerimaan, buat faktur untuk pelanggan, terima pembayarannya, lalu baca hasilnya di tab Ringkasan."
+sourceHash: "a1d2e2c4a81c"
 ---
-Panduan ini membawa sebuah bisnis baru yang masih kosong melewati hal-hal yang dikerjakan kebanyakan bisnis setiap minggu. Jika mau, pakailah bisnis percobaan: buat bisnis bernama "Latihan" dari layar `Businesses` dan hapus setelah selesai. Lihat [Berlatih di bisnis percobaan](/start/practice-business/).
+Panduan ini membawa sebuah bisnis baru yang masih kosong melewati hal-hal yang dikerjakan kebanyakan bisnis setiap minggu. Jika mau, pakailah bisnis percobaan: buat bisnis bernama “Latihan” dari layar `Businesses` dan hapus setelah selesai. Lihat [Berlatih di bisnis percobaan](/start/practice-business/).
 
-## 1. Mengaktifkan tabulasi
+## 1. Mengaktifkan tab
 
 Klik `Customize` dan centang `Bank and Cash Accounts`, `Receipts`, `Payments`, `Customers` dan `Sales Invoices`. Klik `Update`.
 
 ## 2. Menambahkan rekening bank
 
 1. Buka `Bank and Cash Accounts` dan klik `New Bank or Cash Account`.
-2. Di `Name`, ketik sebutan Anda untuk rekening itu, misalnya "Rekening giro usaha".
+2. Di `Name`, ketik sebutan Anda untuk rekening itu, misalnya “Rekening giro usaha”.
 3. Klik `Create`.
 
 Akun ini dimulai dari nol. Jika rekening Anda yang sebenarnya sudah berisi uang, Anda memberitahukannya kepada Manager di `Settings` → `Starting Balances`. Lihat [Saldo awal](/accountants/starting-balances/). Untuk panduan ini, biarkan nol.
 
-Sekarang lihat tabulasi `Summary`. Sebuah baris baru muncul di bawah `Assets`: `Cash & cash equivalents`. Manager menambahkan akun itu untuk Anda.
+Sekarang lihat tab `Summary`. Sebuah baris baru muncul di bawah `Assets`: `Cash & cash equivalents`. Manager menambahkan akun itu untuk Anda.
 
 ## 3. Mencatat uang yang disetor pemilik
 
 Anda tidak dapat membelanjakan uang dari rekening yang kosong, jadi catat dulu uang dari pemilik.
 
-1. Aktifkan tabulasi `Capital Accounts` dengan `Customize`, buka tabulasi itu, klik `New Capital Account`, isi nama pemilik dan klik `Create`.
+1. Aktifkan tab `Capital Accounts` dengan `Customize`, buka tab itu, klik `New Capital Account`, isi nama pemilik dan klik `Create`.
 2. Buka `Receipts` dan klik `New Receipt`.
 3. Isi `Date`. Pilih rekening bank Anda di `Received in`.
 4. Pada baris pertama, pilih `Capital Accounts` di `Account`, lalu pilih pemiliknya.
@@ -36,7 +37,7 @@ Manager tidak menyediakan daftar akun pendapatan dan beban yang sudah jadi. Anda
 
 1. Buka `Settings` → `Chart of Accounts`.
 2. Di sisi `Profit and Loss Statement`, klik `New Account`.
-3. Beri nama "Biaya Sewa" dan klik `Create`. Lakukan hal yang sama untuk "Penjualan" dan "Perlengkapan kantor".
+3. Beri nama “Biaya Sewa” dan klik `Create`. Lakukan hal yang sama untuk “Penjualan” dan “Perlengkapan kantor”.
 
 Sekarang bayar sewanya:
 
@@ -73,7 +74,7 @@ Status faktur sekarang `Paid in full`. Di `Summary`, `Accounts receivable` kemba
 
 ## 7. Membaca hasilnya
 
-Tabulasi `Summary` Anda seharusnya menampilkan:
+Tab `Summary` Anda seharusnya menampilkan:
 
 | Neraca | | Laba rugi | |
 |---|--:|---|--:|

@@ -2,12 +2,13 @@
 title: "Sık sorulan sorular ve sorunlar"
 navTitle: "Sık sorulan sorular"
 description: "En çok sorulan sorulara kısa yanıtlar; her birinde ayrıntılı kılavuzun bağlantısı var."
+sourceHash: "2faf14128f93"
 ---
 ## Başlarken
 
 **Masaüstü sürümü gerçekten ücretsiz mi?** Evet. Tüm özellikleri içerir; süre sınırı ve kayıt zorunluluğu yoktur. Bkz. [Manager nedir?](/start/what-is-manager/).
 
-**Verilerim nerede?** Her işletme için ayrı bir dosyada, Belgeler klasörünüzdeki `Manager.io` klasöründe. Bkz. [Bir işletmeyi taşıma](/admin/moving-data/).
+**Verilerim nerede?** Her işletme için ayrı bir dosyada, Belgeler klasörünüzdeki `Manager.io` klasöründe. Bkz. [İşletmeyi taşıma](/admin/moving-data/).
 
 **Kaydet düğmesi nerede?** İşletme için böyle bir düğme yok. Her form, `Create` veya `Update` düğmesine tıkladığınızda kaydedilir.
 
@@ -49,7 +50,7 @@ description: "En çok sorulan sorulara kısa yanıtlar; her birinde ayrıntılı
 
 **Bir müşteri peşin ödedi.** Tahsilatı `Accounts receivable` → müşteri seçerek kaydedin. Tutar, müşterinin bir sonraki faturasına uygulanır. Bkz. [Tahsilat yapma](/sales/getting-paid/).
 
-**Müşteriye nasıl para iadesi yaparım?** Faturalı bir satış için: bir alacak dekontu, ardından `Accounts receivable` hesabına bir ödeme. Tahsilat olarak kaydedilmiş peşin bir satış için: negatif bir tahsilat. Bkz. [Alacak dekontları ve iadeler](/sales/credit-notes/).
+**Müşteriye nasıl para iadesi yaparım?** Faturalı bir satış için: bir alacak dekontu, ardından `Accounts receivable` hesabına bir ödeme. Tahsilat olarak kaydedilmiş peşin bir satış için: negatif bir tahsilat. Bkz. [Alacak dekontları ve para iadeleri](/sales/credit-notes/).
 
 **Fatura numaralarının otomatik verilmesini nasıl sağlarım?** `Automatic reference` kutusunu işaretleyin ve her zaman açık olması için bunu `Form Defaults` altında ayarlayın. Bkz. [Satış faturaları](/sales/sales-invoices/).
 
@@ -99,7 +100,7 @@ description: "En çok sorulan sorulara kısa yanıtlar; her birinde ayrıntılı
 
 ## Para birimi
 
-**Yabancı para cinsinden bir bakiye çok büyük bir kazanç veya zarar gösteriyor.** Bir döviz kuru eksik ya da ters girilmiş. Bkz. [Kur kazançları ve zararları](/currencies/gains-and-losses/).
+**Yabancı para cinsinden bir bakiye çok büyük bir kazanç veya zarar gösteriyor.** Bir döviz kuru eksik ya da ters girilmiş. Bkz. [Kur farkı kazançları ve zararları](/currencies/gains-and-losses/).
 
 **Başka bir para biriminde nasıl fatura keserim?** Müşterinin `Currency` alanını ayarlayın. Bkz. [Para birimlerini ayarlama](/currencies/setup/).
 
@@ -109,18 +110,18 @@ description: "En çok sorulan sorulara kısa yanıtlar; her birinde ayrıntılı
 
 **Bir şeyi yanlışlıkla sildim.** `History` ekranına bakın. Bkz. [Geçmiş ve güncellemeler](/admin/history-and-updates/).
 
-**Defterlerimi muhasebecime nasıl gönderirim?** Bir yedek dosyasıyla ya da muhasebecinizi kullanıcı olarak ekleyerek. Bkz. [Bir işletmeyi taşıma](/admin/moving-data/).
+**Defterlerimi muhasebecime nasıl gönderirim?** Bir yedek dosyasıyla ya da muhasebecinizi kullanıcı olarak ekleyerek. Bkz. [İşletmeyi taşıma](/admin/moving-data/).
 
-**Bir hesap tablosundan veri aktarabilir miyim?** Evet, `Batch Create` ile. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
+**Bir elektronik tablodan veri aktarabilir miyim?** Evet, `Batch Create` ile. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
 
-**Hesap tablosuna dışa aktarabilir miyim?** Evet: herhangi bir listede veya raporda `Copy to clipboard` ile.
+**Elektronik tabloya dışa aktarabilir miyim?** Evet: herhangi bir listede veya raporda `Copy to clipboard` ile.
 
 **Tutar alanına bir hesaplama yazabilir miyim?** Evet. `1200/12` veya `(40+25)*2` yazın, Manager sonucu kullanır. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
 
 **Arama hiçbir şey bulmuyor, ama kaydın orada olduğunu biliyorum.** Arama yalnızca gösterilen sütunlara bakar. Sütunu `Edit columns` ile ekleyin. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
 
 
-**Manager daha yeni bir sürümün gerektiğini söylüyor.** Dosya daha yeni bir sürümle kaydedilmiş. Güncelleyin. Bkz. [Geçmiş ve güncellemeler](/admin/history-and-updates/).
+**Manager daha yeni bir versiyonun gerektiğini söylüyor.** Dosya daha yeni bir versiyonla kaydedilmiş. Güncelleyin. Bkz. [Geçmiş ve güncellemeler](/admin/history-and-updates/).
 
 ## Hâlâ çözemediniz mi?
 

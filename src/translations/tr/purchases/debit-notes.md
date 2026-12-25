@@ -1,6 +1,7 @@
 ---
 title: "Borç dekontları"
 description: "İadeler, fazla faturalanan tutarlar ve sonradan verilen indirimler için satıcıya olan borcunuzdaki azalmayı kaydedin."
+sourceHash: "c7f8e7cf32bd"
 ---
 Borç dekontu, alacak dekontunun satın alma tarafındaki karşılığıdır. Satıcıya olan borcunuzu ve kaydettiğiniz gideri veya stoku azaltır.
 

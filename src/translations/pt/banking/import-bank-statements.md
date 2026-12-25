@@ -1,6 +1,7 @@
 ---
 title: "Importar extratos bancários"
 description: "Descarregue do seu banco um ficheiro de extrato, importe-o e transforme as linhas em recibos e pagamentos categorizados."
+sourceHash: "620e975c6a2b"
 ---
 Em vez de digitar cada recibo e cada pagamento, pode descarregar um ficheiro do seu banco e deixar que o Manager os crie. Depois, indica ao Manager a que se referia cada um.
 

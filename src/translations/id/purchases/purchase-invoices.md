@@ -1,6 +1,7 @@
 ---
 title: "Faktur pembelian"
 description: "Masukkan tagihan yang dikirim pemasok agar beban tercatat pada tanggal yang tepat dan Anda tahu berapa utang Anda."
+sourceHash: "27d4f869ecb0"
 ---
 Faktur pembelian adalah tagihan dari pemasok yang akan Anda bayar nanti. Bukan Anda yang membuatnya, melainkan pemasok. Anda memasukkannya ke Manager agar pembukuan Anda menunjukkan beban dan utangnya.
 
@@ -10,7 +11,7 @@ Aktifkan `Suppliers` dan `Purchase Invoices` melalui `Customize`.
 
 Buka `Purchase Invoices` dan klik `New Purchase Invoice`.
 
-| Kolom | Yang diisi |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Issue date` | Tanggal yang tercetak pada faktur pemasok |
 | `Due date` | `Immediate`, `Net` dengan jumlah hari, atau `By` dengan tanggal |
@@ -36,9 +37,9 @@ Opsi di bawah baris:
 | Opsi | Fungsinya |
 |---|---|
 | `Amounts are tax inclusive` | Harga yang Anda ketik sudah termasuk pajak |
-| `Freight-in` | Menambahkan ongkos kirim dan biaya sejenis ke harga perolehan item persediaan pada faktur. Lihat [Penentuan harga pokok persediaan](/inventory/costing/). Jika ongkos kirim ditagih oleh pihak selain pemasok barang, lihat [Ongkos kirim yang ditagih pihak lain](/inventory/costing/#freight-billed-by-someone-else) |
+| `Freight-in` | Menambahkan ongkos kirim dan biaya sejenis ke harga perolehan item persediaan pada faktur. Lihat [Penetapan biaya persediaan](/inventory/costing/). Jika ongkos kirim ditagih oleh pihak selain pemasok barang, lihat [Ongkos kirim yang ditagih pihak lain](/inventory/costing/#freight-billed-by-someone-else) |
 | `Withholding tax` | Jika Anda wajib memotong pajak saat membayar pemasok ini |
-| `Also acts as goods receipt` | Untuk item persediaan: barang tiba bersama faktur ini. Lihat [Kuantitas yang dipantau Manager](/inventory/quantities/) |
+| `Also acts as goods receipt` | Untuk item persediaan: barang tiba bersama faktur ini. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/) |
 | `Closed invoice` | Menyembunyikan faktur dari daftar tempat Anda memilih faktur |
 
 Klik `Create`.
@@ -63,7 +64,7 @@ Tagihan perbaikan sebesar 500 ditambah pajak 10%:
 | Utang Pajak | 50.00 | |
 | Utang (pemasok) | | 550.00 |
 
-Pajak yang Anda bayar mengurangi utang Anda kepada kantor pajak. Itulah sebabnya pajak itu didebit ke `Tax payable`.
+Pajak yang Anda bayar mengurangi utang Anda kepada otoritas pajak. Itulah sebabnya pajak itu didebit ke `Tax payable`.
 
 Jika suatu baris berisi item persediaan, jumlahnya masuk ke `Inventory on hand`, bukan ke akun beban. Jumlah itu menjadi beban saat barangnya terjual.
 
@@ -73,9 +74,9 @@ Jika suatu baris berisi item persediaan, jumlahnya masuk ke `Inventory on hand`,
 |---|---|
 | Biaya rutin: sewa, listrik, telepon, perbaikan | Akun beban |
 | Barang untuk dijual kembali yang Anda pantau sebagai persediaan | Pilih item persediaan pada baris |
-| Peralatan, kendaraan, perabot | `Fixed assets, at cost`, lalu asetnya. Buat asetnya terlebih dahulu di tabulasi `Fixed Assets` |
+| Peralatan, kendaraan, perabot | `Fixed assets, at cost`, lalu asetnya. Buat asetnya terlebih dahulu di tab `Fixed Assets` |
 | Sesuatu yang akan Anda tagihkan lagi kepada pelanggan | `Billable expenses`, lalu pelanggannya. Lihat [Waktu dan beban yang dapat ditagihkan](/sales/billable-time/) |
-| Biaya untuk bulan-bulan mendatang, seperti asuransi tahunan | Akun aset "Beban dibayar di muka", yang dibebankan bulan demi bulan dengan [penjurnalan](/accountants/journal-entries/) |
+| Biaya untuk bulan-bulan mendatang, seperti asuransi tahunan | Akun aset “Beban dibayar di muka”, yang dibebankan bulan demi bulan dengan [entri jurnal](/accountants/journal-entries/) |
 
 ## Status
 
@@ -99,7 +100,7 @@ Pembayaran dibahas di [Membayar pemasok](/purchases/paying-suppliers/).
 | Jumlah pembayaran salah ketik | Sunting pembayarannya |
 | Pembayaran diperhitungkan ke faktur yang salah | Sunting pembayarannya dan pilih faktur yang benar |
 | Anda memang membayar terlalu banyak | Sunting pembayarannya dan pecah menjadi dua baris: satu untuk total faktur dengan faktur itu dipilih, satu lagi untuk kelebihannya dengan `Invoice` dibiarkan pada `Automatic`. Kelebihan itu dialokasikan ke faktur lain dari pemasok tersebut yang belum dibayar, mulai dari tanggal jatuh tempo paling lama, atau menunggu sebagai kredit untuk faktur berikutnya |
-| Nota debit datang setelah faktur dibayar | Minta pengembalian dana dan catat penerimaannya ke faktur itu, atau sunting nota debit dan kosongkan kolom `Purchase Invoice` agar kreditnya disimpan untuk faktur berikutnya |
+| Nota debit datang setelah faktur dibayar | Minta pengembalian dana dan catat penerimaannya ke faktur itu, atau sunting nota debit dan kosongkan kolom isian `Purchase Invoice` agar kreditnya disimpan untuk faktur berikutnya |
 
 Beri tahu pemasok mana yang Anda inginkan: pengembalian dana, atau kredit yang tetap disimpan di akun Anda.
 
@@ -129,4 +130,4 @@ Sewa, langganan, dan sewa guna usaha dapat diatur sebagai faktur pembelian berul
 
 ## Memasukkan banyak tagihan dengan cepat
 
-`Batch Create` di tabulasi `Purchase Invoices` memungkinkan Anda menempelkan baris-baris dari spreadsheet. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).
+`Batch Create` di tab `Purchase Invoices` memungkinkan Anda menempelkan baris-baris dari spreadsheet. Lihat [Daftar dan alat massal](/customize/lists-and-bulk-tools/).

@@ -1,8 +1,9 @@
 ---
 title: "Pegawai"
 description: "Tambahkan orang-orang yang Anda gaji, dan pahami saldo yang dicatat Manager untuk masing-masing."
+sourceHash: "8b2e4ff1237c"
 ---
-Tab `Employees` memuat orang-orang dalam daftar gaji Anda. Untuk setiap orang, Manager mencatat saldo berjalan: berapa utang usaha kepada mereka, atau berapa utang mereka kepada usaha.
+Tab `Employees` memuat orang-orang dalam daftar gaji Anda. Untuk setiap orang, Manager mencatat saldo berjalan: berapa utang bisnis kepada mereka, atau berapa utang mereka kepada usaha.
 
 Aktifkan `Employees` melalui `Customize`.
 
@@ -66,16 +67,16 @@ Tombol `Amount to pay` menampilkan daftar semua pegawai yang masih harus Anda ba
 
 Untuk memberikan uang muka, catat pembayaran ke `Employee clearing account` → pegawainya. Statusnya menjadi `Paid in advance`. Slip gaji berikutnya menguranginya.
 
-Untuk pinjaman berjangka lebih panjang yang dicicil selama berbulan-bulan, Anda mungkin lebih suka memakai akun pengontrol kustom tersendiri untuk pegawai, yang diberi nama misalnya "Pinjaman pegawai", agar pinjaman tidak bercampur dengan upah yang terutang. Lihat [Akun pengontrol](/accountants/control-accounts/).
+Untuk pinjaman berjangka lebih panjang yang dicicil selama berbulan-bulan, Anda mungkin lebih suka memakai akun pengontrol kustom tersendiri untuk pegawai, yang diberi nama misalnya “Pinjaman pegawai”, agar pinjaman tidak bercampur dengan upah yang terutang. Lihat [Akun pengontrol](/accountants/control-accounts/).
 
 Cara lainnya adalah memisahkan pinjaman dari saldo pegawai dan mengambil cicilannya dari gaji pegawai:
 
-1. Buat akun aset di bagan akun, misalnya "Pinjaman pegawai".
+1. Buat akun aset di bagan akun, misalnya “Pinjaman pegawai”.
 2. Saat Anda menyerahkan pinjaman, catat pembayaran ke akun itu.
-3. Buat [komponen slip gaji](/payroll/payslips/) berjenis potongan, misalnya "Cicilan pinjaman", dengan "Pinjaman pegawai" sebagai akunnya.
+3. Buat [komponen slip gaji](/payroll/payslips/) berjenis potongan, misalnya “Cicilan pinjaman”, dengan “Pinjaman pegawai” sebagai akunnya.
 4. Tambahkan potongan itu ke setiap slip gaji sampai pinjaman lunas.
 
-Setiap slip gaji lalu mengurangi pinjaman dan penghasilan neto pegawai sebesar jumlah yang sama. Akun biasa hanya menyimpan satu total untuk semua pegawai, sehingga cara ini cocok untuk usaha yang hanya perlu memantau beberapa pinjaman.
+Setiap slip gaji lalu mengurangi pinjaman dan penghasilan neto pegawai sebesar jumlah yang sama. Akun biasa hanya menyimpan satu total untuk semua pegawai, sehingga cara ini cocok untuk bisnis yang hanya perlu memantau beberapa pinjaman.
 
 ## Laporan
 

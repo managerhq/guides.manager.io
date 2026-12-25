@@ -1,6 +1,7 @@
 ---
 title: "Documenti di trasporto"
 description: "Registrare l'uscita della merce separatamente dalla sua fatturazione."
+sourceHash: "59d324a9d52e"
 ---
 Un documento di trasporto elenca la merce consegnata a un cliente. Riporta le quantità e non i prezzi. Accompagna la merce, e il cliente lo firma.
 

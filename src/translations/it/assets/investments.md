@@ -1,6 +1,7 @@
 ---
 title: "Investimenti"
 description: "Registrare le azioni e gli altri titoli detenuti dall'azienda e mostrarli al valore di mercato."
+sourceHash: "7a347889c95d"
 ---
 La scheda `Investments` è destinata ai titoli posseduti dall'azienda: azioni, quote di fondi, obbligazioni. Manager tiene traccia della quantità di ciascuno e li mostra nello stato patrimoniale al valore di mercato.
 

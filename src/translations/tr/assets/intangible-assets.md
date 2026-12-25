@@ -2,6 +2,7 @@
 title: "Maddi olmayan duran varlıklar ve itfa"
 navTitle: "Maddi olmayan duran varlıklar"
 description: "Yazılım, lisanslar, patentler ve şerefiye. Duran varlıklarla aynı mantık, ama elle tutulamayan şeyler için."
+sourceHash: "d767ff305c8a"
 ---
 Maddi olmayan duran varlık, fiziksel bir biçimi olmayan ve bir yıldan uzun süre dayanan değerli bir şeydir: satın alınmış yazılım, lisans, patent, marka, franchise bedeli, bir işletmeyi satın alırken doğan şerefiye.
 

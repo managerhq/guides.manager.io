@@ -1,6 +1,7 @@
 ---
 title: "Pagar a fornecedores"
 description: "Registe o pagamento de faturas de fornecedores, pagamentos parciais, pagamentos adiantados e compensações de saldos."
+sourceHash: "f6985db32757"
 ---
 Quando paga a fatura de um fornecedor, regista um pagamento em `Accounts payable`. A despesa foi contabilizada quando introduziu a fatura de compra, por isso o pagamento não pode ir outra vez para uma conta de despesa.
 

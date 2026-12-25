@@ -1,6 +1,7 @@
 ---
 title: "O que é o Manager?"
 description: "O que o Manager faz, as três edições em que existe e qual escolher."
+sourceHash: "f8ae63982c3d"
 ---
 O Manager é um programa de contabilidade para pequenos negócios. Serve para enviar faturas, registar o que gasta, acompanhar quem lhe deve e a quem deve, gerir o inventário e os salários, e produzir os relatórios que o seu contabilista e a autoridade tributária pedem.
 

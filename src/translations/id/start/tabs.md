@@ -1,8 +1,9 @@
 ---
-title: "Memilih tabulasi"
-description: "Bisnis baru mempunyai empat tabulasi. Aktifkan yang lain saat Anda memerlukannya. Tabulasi mana yang dipilih untuk jenis-jenis usaha yang umum."
+title: "Memilih tab"
+description: "Bisnis baru mempunyai empat tab. Aktifkan yang lain saat Anda memerlukannya. Tab mana yang dipilih untuk jenis-jenis usaha yang umum."
+sourceHash: "6e2cf40a48ff"
 ---
-Manager mampu melakukan banyak hal, dan kebanyakan bisnis hanya memerlukan sebagian. Karena itu bisnis baru menampilkan empat tabulasi yang selalu ada:
+Manager mampu melakukan banyak hal, dan kebanyakan bisnis hanya memerlukan sebagian. Karena itu bisnis baru menampilkan empat tab yang selalu ada:
 
 - `Summary`: posisi keuangan dan laba Anda dalam sekali pandang.
 - `Journal Entries`: untuk penyesuaian akuntansi.
@@ -11,34 +12,34 @@ Manager mampu melakukan banyak hal, dan kebanyakan bisnis hanya memerlukan sebag
 
 Selebihnya diaktifkan dengan `Customize`.
 
-## Mengaktifkan dan menonaktifkan tabulasi
+## Mengaktifkan dan menonaktifkan tab
 
-1. Klik `Customize` di bawah deretan tabulasi di sebelah kiri.
-2. Centang tabulasi yang Anda inginkan.
+1. Klik `Customize` di bawah deretan tab di sebelah kiri.
+2. Centang tab yang Anda inginkan.
 3. Klik `Update`.
 
-Sebagian tabulasi baru muncul di daftar setelah Anda mencentang tabulasi yang menjadi syaratnya. `Receipts` dan `Payments` memerlukan `Bank and Cash Accounts`. `Sales Invoices` memerlukan `Customers`. `Credit Notes` memerlukan `Sales Invoices`.
+Sebagian tab baru muncul di daftar setelah Anda mencentang tab yang menjadi syaratnya. `Receipts` dan `Payments` memerlukan `Bank and Cash Accounts`. `Sales Invoices` memerlukan `Customers`. `Credit Notes` memerlukan `Sales Invoices`.
 
-Menonaktifkan tabulasi tidak pernah menghapus apa pun. Tabulasi yang berisi catatan tetap terlihat walaupun centangnya Anda hapus.
+Menonaktifkan tab tidak pernah menghapus apa pun. Tab yang berisi catatan tetap terlihat walaupun centangnya Anda hapus.
 
 ## Saran menurut jenis usaha
 
-| Anda adalah | Mulailah dengan tabulasi ini |
+| Anda adalah | Mulailah dengan tab ini |
 |---|---|
 | Pekerja lepas atau konsultan | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Customers`, `Sales Invoices`. Lihat [Usaha jasa perorangan](/start/service-business/) |
 | Toko yang menjual secara tunai | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Inventory Items`, `Suppliers`, `Purchase Invoices` |
 | Usaha dagang atau grosir | Yang di atas ditambah `Customers`, `Sales Invoices`, `Sales Orders`, `Purchase Orders`, `Delivery Notes`, `Goods Receipts` |
-| Bisnis yang mempunyai karyawan | Tambahkan `Employees` dan `Payslips` |
+| Bisnis yang mempunyai pegawai | Tambahkan `Employees` dan `Payslips` |
 | Bisnis yang mempunyai peralatan atau kendaraan | Tambahkan `Fixed Assets` dan `Depreciation Entries` |
 | Persekutuan, atau pemilik tunggal yang menyetor dan menarik uang | Tambahkan `Capital Accounts` |
 
-Mulailah dari yang sedikit. Anda dapat menambahkan tabulasi kapan saja, dan catatan sebelumnya tidak terpengaruh.
+Mulailah dari yang sedikit. Anda dapat menambahkan tab kapan saja, dan catatan sebelumnya tidak terpengaruh.
 
-Makin sedikit tabulasi, makin sederhana pula program di bagian lainnya. Akun, laporan, pengaturan dan kolom formulir yang terkait dengan sebuah tabulasi baru muncul setelah tabulasi itu aktif.
+Makin sedikit tab, makin sederhana pula program di bagian lainnya. Akun, laporan, pengaturan dan kolom formulir yang terkait dengan sebuah tab baru muncul setelah tab itu aktif.
 
-## Tabulasi yang mungkin tidak Anda perlukan
+## Tab yang mungkin tidak Anda perlukan
 
-| Tabulasi | Anda tidak memerlukannya jika |
+| Tab | Anda tidak memerlukannya jika |
 |---|---|
 | `Customers`, `Sales Invoices` | Semua orang membayar Anda di tempat. Catat penerimaan dan ketik nama pembelinya |
 | `Suppliers`, `Purchase Invoices` | Anda membayar semuanya saat membeli, walaupun penjual memberi Anda faktur. Catat pembayaran |
@@ -49,9 +50,9 @@ Makin sedikit tabulasi, makin sederhana pula program di bagian lainnya. Akun, la
 | `Employees`, `Payslips` | Penggajian Anda dikerjakan pihak lain dan Anda hanya mencatat totalnya |
 | `Capital Accounts` | Bisnis berbentuk perseroan dengan pemegang saham. Lihat [Akun modal](/assets/capital-accounts/) |
 
-## Semua tabulasi
+## Semua tab
 
-| Tabulasi | Kegunaannya | Memerlukan |
+| Tab | Kegunaannya | Memerlukan |
 |---|---|---|
 | `Summary` | Neraca dan laba rugi dalam satu layar | Selalu aktif |
 | `Bank and Cash Accounts` | Rekening bank, kas, dan kartu kredit Anda | |
@@ -94,4 +95,4 @@ Makin sedikit tabulasi, makin sederhana pula program di bagian lainnya. Akun, la
 | `Reports` | Semua laporan | Selalu aktif |
 | `Settings` | Pengaturan | Selalu aktif |
 
-Setiap tabulasi dijelaskan dalam panduannya sendiri. Lihat [Semua tabulasi](/reference/tabs/) untuk tautannya.
+Setiap tab dijelaskan dalam panduannya sendiri. Lihat [Semua tab](/reference/tabs/) untuk tautannya.

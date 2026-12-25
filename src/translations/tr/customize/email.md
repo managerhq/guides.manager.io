@@ -1,6 +1,7 @@
 ---
 title: "E-posta"
 description: "Faturaları, ekstreleri ve maaş bordrolarını doğrudan Manager'dan gönderin. Posta sunucusunun ayarlanması ve şablonların yazılması."
+sourceHash: "ade6c2793dca"
 ---
 E-posta ayarlandıktan sonra belgelerde ve raporlarda bir `Email` düğmesi görünür. Bu düğmeye tıkladığınızda, belgenin PDF olarak eklendiği, gönderilmeye hazır bir ileti açılır.
 
@@ -58,7 +59,7 @@ Belge PDF olarak eklenir. İletinin yanında PDF'in bir önizlemesi gösterilir;
 
 ### Destekleyici dosyaları birlikte gönderme
 
-Kayda eklenmiş dosyalar aynı e-postayla gönderilebilir. Önce bunları belgenin görüntüleme ekranında ekleyin: bkz. [Listeler ve toplu araçlar](/customize/lists-and-bulk-tools/). E-posta ekranı daha sonra her dosyayı PDF'in yanında bir onay kutusuyla listeler. Eklemek istediklerinizi işaretleyin.
+Kayda eklenmiş dosyalar aynı e-postayla gönderilebilir. Önce bunları belgenin görüntüleme ekranında ekleyin: bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/). E-posta ekranı daha sonra her dosyayı PDF'in yanında bir onay kutusuyla listeler. Eklemek istediklerinizi işaretleyin.
 
 ::: example
 Bir aydınlatma tesisatı için satış teklifini e-postayla gönderiyorsunuz. Çizim ve sözleşme koşulları teklife eklenmiş olduğundan ikisini de işaretlersiniz ve müşteri üç dosya alır: teklif, çizim ve koşullar.
@@ -91,13 +92,13 @@ Finansal rapor gibi şablonu olmayan her şey, konu olarak kendi başlığıyla 
 
 ## Gönderilen e-postaların günlüğü
 
-Gönderilen her ileti kaydedilir. Neyin, kime ve ne zaman gönderildiğini görmek için işletmenin sağ üst köşesindeki `Emails` bağlantısını açın. E-postayı birden çok kullanıcı gönderiyorsa, bir açılır liste kayıtları kullanıcıya göre filtreler. `View` düğmesi iletiyi gönderildiği haliyle gösterir. Gönderilmiş e-postalar düzenlenemez.
+Gönderilen her ileti kaydedilir. Neyin, kime ve ne zaman gönderildiğini görmek için işletmenin sağ üst köşesindeki `Emails` bağlantısını açın. E-postayı birden çok kullanıcı gönderiyorsa, bir açılır liste kayıtları kullanıcıya göre filtreler. `View` düğmesi iletiyi gönderildiği hâliyle gösterir. Gönderilmiş e-postalar düzenlenemez.
 
 Günlük, Manager'ın iletiyi posta sunucusuna teslim ettiğini gösterir. Alıcının iletiyi açıp açmadığını söylemez.
 
 ## Bir kerede çok sayıda gönderme
 
-Faturalar için toplu bir “hepsine e-posta gönder” düğmesi yoktur. Tüm müşterilere ekstre göndermek için her ekstreyi açıp gönderin. Toplu yazdırma için `Batch View` birçok belgeyi tek sayfada gösterir: bkz. [Listeler ve toplu araçlar](/customize/lists-and-bulk-tools/).
+Faturalar için toplu bir “hepsine e-posta gönder” düğmesi yoktur. Tüm müşterilere ekstre göndermek için her ekstreyi açıp gönderin. Toplu yazdırma için `Batch View` birçok belgeyi tek sayfada gösterir: bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
 
 ## E-postalar ulaşmıyorsa
 

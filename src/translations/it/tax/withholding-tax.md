@@ -1,6 +1,7 @@
 ---
 title: "Ritenuta d'acconto"
 description: "Quando i clienti devono trattenere una parte di quanto devono e versarla allo Stato, o quando occorre fare lo stesso con i fornitori."
+sourceHash: "342a3184fd9f"
 ---
 In alcuni Paesi chi paga una fattura deve trattenerne una percentuale e versarla all'autorità fiscale per conto del fornitore. Il fornitore incassa meno denaro e riceve una certificazione per far valere l'imposta come credito.
 

@@ -1,6 +1,7 @@
 ---
 title: "Reconciliação bancária"
 description: "Comprove que os seus registos coincidem com o extrato bancário e encontre a diferença quando não coincidem."
+sourceHash: "27eb22e19144"
 ---
 Reconciliar significa verificar que o saldo no Manager coincide com o saldo do seu extrato bancário na mesma data. Permite detetar transações em falta, duplicados, valores errados e transações na conta errada. Faça-o para todas as contas, sempre que chegar um extrato.
 
@@ -35,7 +36,7 @@ O Manager compara o saldo do extrato com o total de todas as transações da con
 | `Reconciled` | Os dois coincidem. Está concluído |
 | `Not reconciled` | São diferentes. A coluna `Discrepancy` mostra em quanto |
 
-Não é preciso assinalar as linhas uma a uma. Se os totais coincidirem na data do extrato, a conta está reconciliada.
+Não é preciso marcar as linhas uma a uma. Se os totais coincidirem na data do extrato, a conta está reconciliada.
 
 Clique em `View` numa reconciliação para ver o cálculo, que pode imprimir para os seus ficheiros:
 

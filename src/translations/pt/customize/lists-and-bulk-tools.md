@@ -1,6 +1,7 @@
 ---
 title: "Listas e ferramentas em lote"
 description: "Escolha colunas, defina valores predefinidos para novos registos, exporte para uma folha de cálculo e crie, altere ou elimine muitos registos de uma só vez."
+sourceHash: "38eaa623057d"
 ---
 Quatro pequenos botões no canto inferior direito de cada lista fazem muito trabalho: `Edit columns`, `Form Defaults`, `Batch Operations` e `Copy to clipboard`.
 
@@ -48,7 +49,7 @@ As setas seguem a lista tal como estava quando saiu dela, incluindo a pesquisa e
 
 Para filtros mais precisos, use uma [consulta avançada](/reports/custom-reports/).
 
-## Padrões de formulário
+## Padrões de Formulário
 
 `Form Defaults` define com o que começa um novo registo nesse separador. Clique nele, preencha o formulário como um novo registo deve ficar e clique em `Update`. `Reset` limpa os valores predefinidos.
 
@@ -104,7 +105,7 @@ A lista suspensa `Batch Operations` oferece:
 As operações em lote alteram muita coisa de uma vez e não há como desfazer tudo num só passo. Faça uma [cópia de segurança](/admin/backup/) antes de um lote grande.
 :::
 
-### Criação em série
+### Criação em Série
 
 Use-a para importar clientes, fornecedores, itens de inventário, faturas de abertura ou qualquer outra coisa que tenha numa folha de cálculo.
 
@@ -124,7 +125,7 @@ Dicas:
 - Experimente primeiro com três linhas.
 - As datas e os números devem estar no formato definido em `Settings` → `Date & Number Format`.
 
-### Atualização em série
+### Atualização em Série
 
 O mesmo percurso de ida e volta, partindo de dados existentes.
 
@@ -141,7 +142,7 @@ Usos típicos: novos preços de venda para todos os itens; uma conta de controlo
 
 Define um campo com um mesmo valor em todos os registos que selecionar. Uso típico: mover transações de uma conta para outra ao fundir duas contas.
 
-### Eliminar em série
+### Eliminar em Série
 
 Marque os registos e confirme. Os registos protegidos pela [data de bloqueio](/accountants/lock-date/) e os registos de que outros dependem não podem ser eliminados.
 
@@ -164,7 +165,7 @@ No ecrã de visualização de um documento:
 
 Nenhum dos dois guarda nada até clicar em `Create`, por isso pode alterar primeiro o novo documento.
 
-Uma duplicação copia tudo, exceto a referência. A referência começa vazia, ou como `Automatic reference` se for esse o seu padrão de formulário, pelo que um documento duplicado nunca repete o número do original. Verifique a data antes de guardar.
+Uma duplicação copia tudo, exceto a referência. A referência começa vazia, ou como `Automatic reference` se for esse o seu valor predefinido de formulário, pelo que um documento duplicado nunca repete o número do original. Verifique a data antes de guardar.
 
 `Copy to` mostra apenas os tipos de documento cujo separador está ativado. Quando os itens são copiados de um documento de venda para um documento de compra, ou ao contrário, verifique os preços e as contas no novo documento.
 

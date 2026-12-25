@@ -1,6 +1,7 @@
 ---
 title: "Interessi di mora e sconti per pagamento anticipato"
 description: "Addebitare un importo ai clienti che pagano in ritardo e premiare quelli che pagano in anticipo."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Interessi di mora
 

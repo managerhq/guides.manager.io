@@ -2,6 +2,7 @@
 title: "Stok sorunları ve çözümleri"
 navTitle: "Stok sorunları"
 description: "Negatif miktarlar, sıfır görünen satışların maliyeti, Negatif Stok Kapatma İşlemi hesabındaki bakiye ve hiç azalmayan miktarlar."
+sourceHash: "2d39c5898243"
 ---
 Stok sorunlarının çoğu üç nedenden birinden kaynaklanır: yanlış sırayla girilen belgeler, “ayrıca … olarak da işlev görür” onay kutusu veya güncel olmayan birim maliyetler. Bu sayfa belirtileri ve her birinin çözümünü listeler.
 
@@ -14,7 +15,7 @@ Stok sorunlarının çoğu üç nedenden birinden kaynaklanır: yanlış sırayl
 **Çözüm.**
 
 1. Bundan sonrası için, `Sales Invoices` ve `Purchase Invoices` sekmelerindeki `Form Defaults` ekranında kutuyu işaretleyin.
-2. Mevcut faturalar için, bu sekmelerdeki `Batch Update` özelliğini kullanarak kutuyu hepsinde aynı anda işaretleyin. Bkz. [Listeler ve toplu araçlar](/customize/lists-and-bulk-tools/).
+2. Mevcut faturalar için, bu sekmelerdeki `Batch Update` özelliğini kullanarak kutuyu hepsinde aynı anda işaretleyin. Bkz. [Listeler ve toplu işlem araçları](/customize/lists-and-bulk-tools/).
 
 Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
 

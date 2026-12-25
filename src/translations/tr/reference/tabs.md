@@ -1,6 +1,7 @@
 ---
 title: "Tüm sekmeler"
 description: "Başvuru: göründükleri sırayla tüm sekmeler; her birinin ne işe yaradığı, neye ihtiyaç duyduğu ve onu açıklayan kılavuz."
+sourceHash: "befda6fa3c38"
 ---
 Sekmeler, sekme listesinin altındaki `Customize` bağlantısıyla açılıp kapatılır. Dördü her zaman açıktır. İçinde kayıt bulunan bir sekme, işareti kaldırılsa bile görünür kalır. Bkz. [Sekmelerinizi seçin](/start/tabs/).
 
@@ -17,8 +18,8 @@ Sekmeler, sekme listesinin altındaki `Customize` bağlantısıyla açılıp kap
 | `Sales Quotes` | Müşterilere verilen teklifler | Hayır | `Customers` | [Teklifler ve siparişler](/sales/quotes-and-orders/) |
 | `Sales Orders` | Müşterilerin siparişleri | Hayır | `Customers` | [Teklifler ve siparişler](/sales/quotes-and-orders/) |
 | `Sales Invoices` | Müşterilere kesilen faturalar | Evet | `Customers` | [Satış faturaları](/sales/sales-invoices/) |
-| `Credit Notes` | Müşteri borçlarındaki azaltmalar | Evet | `Sales Invoices` | [Alacak dekontları ve iadeler](/sales/credit-notes/) |
-| `Late Payment Fees` | Vadesi geçmiş faturalar için alınan ücretler | Evet | `Sales Invoices` | [Gecikme ücretleri ve indirimler](/sales/late-fees-and-discounts/) |
+| `Credit Notes` | Müşteri borçlarındaki azaltmalar | Evet | `Sales Invoices` | [Alacak dekontları ve para iadeleri](/sales/credit-notes/) |
+| `Late Payment Fees` | Vadesi geçmiş faturalar için alınan ücretler | Evet | `Sales Invoices` | [Geç ödeme ücretleri ve erken ödeme indirimleri](/sales/late-fees-and-discounts/) |
 | `Delivery Notes` | Müşterilere teslim edilen mallar | Hayır | `Customers` | [Sevk irsaliyeleri](/sales/delivery-notes/) |
 | `Billable Time` | Faturalanacak saatler | Evet | `Sales Invoices` | [Faturalanabilir süre ve giderler](/sales/billable-time/) |
 | `Withholding Tax Receipts` | Müşterilerden gelen vergi belgeleri | Evet | `Sales Invoices` | [Stopaj vergisi](/tax/withholding-tax/) |
@@ -31,7 +32,7 @@ Sekmeler, sekme listesinin altındaki `Customize` bağlantısıyla açılıp kap
 | `Inventory Items` | Stokta tuttuğunuz mallar | – | | [Stokun temelleri](/inventory/basics/) |
 | `Inventory Transfers` | Konumlar arasında taşınan stok | Hayır | `Inventory Items` | [Konumlar, transferler ve stoktan düşümler](/inventory/locations-and-write-offs/) |
 | `Inventory Write-offs` | Kaybolan veya kullanılan stok | Evet | `Inventory Items` | [Konumlar, transferler ve stoktan düşümler](/inventory/locations-and-write-offs/) |
-| `Production Orders` | Üretilen mallar | Evet | `Inventory Items` | [Setler ve üretim](/inventory/kits-and-production/) |
+| `Production Orders` | Üretilen mallar | Evet | `Inventory Items` | [Setler ve üretim siparişleri](/inventory/kits-and-production/) |
 | `Projects` | Kârını ölçmek istediğiniz işler | – | | [Bölümler ve projeler](/accountants/divisions-and-projects/) |
 | `Employees` | Ücret ödediğiniz kişiler | – | | [Personel](/payroll/employees/) |
 | `Payslips` | Bir döneme ait ücret | Evet | `Employees` | [Maaş bordroları](/payroll/payslips/) |

@@ -1,8 +1,9 @@
 ---
 title: "Todos os separadores"
 description: "Referência: todos os separadores pela ordem em que aparecem, para que serve cada um, do que precisa e o guia que o explica."
+sourceHash: "befda6fa3c38"
 ---
-Os separadores são ativados e desativados com `Customize`, por baixo da lista de separadores. Quatro estão sempre ativos. Um separador que contém registos continua visível mesmo quando não está assinalado. Consulte [Escolher os separadores](/start/tabs/).
+Os separadores são ativados e desativados com `Customize`, por baixo da lista de separadores. Quatro estão sempre ativos. Um separador que contém registos continua visível mesmo quando não está marcado. Consulte [Escolher os separadores](/start/tabs/).
 
 | Separador | Regista | Afeta contas | Precisa de | Guia |
 |---|---|---|---|---|

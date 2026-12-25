@@ -1,6 +1,7 @@
 ---
 title: "Menerima pembayaran"
 description: "Catat pembayaran pelanggan atas sebuah faktur. Pembayaran sebagian, satu pembayaran untuk beberapa faktur, uang muka, dan cara Manager mencocokkan pembayaran dengan sendirinya."
+sourceHash: "1d26f8855b38"
 ---
 Ketika pelanggan membayar faktur, Anda mencatat sebuah penerimaan. Penerimaan itu masuk ke `Accounts receivable`, bukan ke akun penjualan: penjualannya sudah dihitung ketika Anda menerbitkan faktur. Mencatatnya lagi sebagai penjualan berarti menghitungnya dua kali.
 
@@ -52,7 +53,7 @@ Ketika uang dikreditkan ke pelanggan tanpa menyebut faktur, Manager menerapkanny
 
 Menyebut faktur pada baris mengesampingkan aturan ini untuk jumlah tersebut.
 
-Cobalah. Pelanggan di bawah ini mempunyai tiga faktur yang belum dibayar. Masukkan jumlah yang diterima dan lihat ke mana perginya. Lalu gunakan tombol "+ Tambah" di bagian atas untuk menyebut sebuah faktur pada baris penerimaan.
+Cobalah. Pelanggan di bawah ini mempunyai tiga faktur yang belum dibayar. Masukkan jumlah yang diterima dan lihat ke mana perginya. Lalu gunakan tombol “+ Tambah” di bagian atas untuk menyebut sebuah faktur pada baris penerimaan.
 
 <div data-widget="allocation"></div>
 
@@ -70,21 +71,21 @@ Pelanggan membayar sebelum Anda membuat faktur.
 2. `Status` pelanggan menjadi `Overpaid` dan saldonya negatif: Anda berutang barang kepadanya atau harus mengembalikan uangnya.
 3. Ketika Anda menerbitkan faktur, uang muka itu diterapkan ke faktur tersebut secara otomatis.
 
-Sampai saat itu uang tersebut bukan pemasukan. Uangnya ada di rekening bank Anda, tetapi Anda berutang kepada pelanggan atas uang itu.
+Sampai saat itu uang tersebut bukan pendapatan. Uangnya ada di rekening bank Anda, tetapi Anda berutang kepada pelanggan atas uang itu.
 
 Hal yang perlu diperhatikan:
 
 - **Jangan memilih `Item`** pada baris uang muka, meskipun uang muka itu untuk barang. Sebuah item akan mencatat penjualan. Penjualannya dicatat nanti, oleh faktur.
 - **Pajak.** Uang muka biasanya tidak memakai `Tax Code`, karena belum ada yang diserahkan. Sebagian otoritas pajak memang mengenakan pajak atas uang muka saat diterima. Periksa aturan yang berlaku di tempat Anda.
 - **Orang lain yang membayar uang muka.** Atur `Paid by` menjadi `Other` dan ketik nama pembayarnya. Pada baris `Accounts receivable` Anda lalu dapat memilih pelanggan mana pun.
-- **Uang muka hanya dipakai oleh faktur.** Jika nantinya Anda mencatat penjualan itu sebagai penerimaan biasa ke akun pemasukan, uang muka tetap berada di akun pelanggan tanpa tersentuh. Terbitkan faktur untuk penjualan itu, dan catat penerimaan atas faktur tersebut untuk bagian yang tidak tertutup uang muka.
+- **Uang muka hanya dipakai oleh faktur.** Jika nantinya Anda mencatat penjualan itu sebagai penerimaan biasa ke akun pendapatan, uang muka tetap berada di akun pelanggan tanpa tersentuh. Terbitkan faktur untuk penjualan itu, dan catat penerimaan atas faktur tersebut untuk bagian yang tidak tertutup uang muka.
 - **Pelanggan mempunyai faktur lama yang belum dibayar.** Uang muka yang dicatat dengan cara ini diterapkan lebih dulu ke faktur-faktur tersebut, mulai dari tanggal jatuh tempo yang paling lama, dan itu mungkin tidak sesuai dengan kesepakatan Anda. Untuk mencegahnya, simpan uang muka di luar `Accounts receivable` seperti dijelaskan berikut ini.
 
 ### Memisahkan uang muka
 
 Jika uang muka tidak boleh terserap oleh faktur lain, atau Anda ingin uang muka tampil sebagai angka tersendiri di neraca, simpan uang muka itu di sebuah [akun spesial](/assets/special-accounts/).
 
-1. Buat akun spesial untuk uang muka pelanggan itu, dalam akun pengontrol di bawah kewajiban, misalnya "Uang muka pelanggan".
+1. Buat akun spesial untuk uang muka pelanggan itu, dalam akun pengontrol di bawah kewajiban, misalnya “Uang muka pelanggan”.
 2. Catat penerimaan ke akun spesial itu, bukan ke `Accounts receivable`. Faktur-faktur pelanggan tetap belum dibayar dan akun spesial menampilkan jumlah yang Anda pegang.
 3. Ketika Anda membuat faktur untuk pekerjaan itu, tambahkan satu baris pada faktur untuk akun spesial yang sama dengan uang muka sebagai jumlah negatif. Total faktur adalah jumlah yang masih harus dibayar pelanggan, dan akun spesial kembali menjadi nol.
 
@@ -107,7 +108,7 @@ Anda membuat faktur dan `Balance due`-nya langsung lebih rendah daripada totalny
 Jika Anda tidak menduga adanya kredit, cari dari mana asalnya:
 
 1. Klik `Balance due` faktur itu. Daftarnya menampilkan penerimaan atau nota kredit mana yang diterapkan.
-2. Untuk gambaran lengkapnya, klik angka `Accounts receivable` pelanggan pada tabulasi `Customers`, atau buat laporan `Customer Statements (Transactions)` untuk pelanggan itu.
+2. Untuk gambaran lengkapnya, klik angka `Accounts receivable` pelanggan pada tab `Customers`, atau buat laporan `Customer Statements (Transactions)` untuk pelanggan itu.
 
 Penyebab yang lazim:
 
@@ -144,9 +145,9 @@ Faktur berstatus `Overpaid` tidak berarti total pelanggan itu salah. `Accounts r
 | Situasi | Cara mencatatnya |
 |---|---|
 | Pelanggan mengembalikan barang atau Anda menyetujui pengurangan | [Nota kredit](/sales/credit-notes/) |
-| Pelanggan memotong pajak dari pembayarannya | [Pemotongan pajak](/tax/withholding-tax/) |
-| Anda berutang kepada pihak yang sama sebagai pemasok dan sepakat untuk saling mengompensasikan | Penjurnalan: debit `Accounts payable` → pemasok, kredit `Accounts receivable` → pelanggan |
-| Utang itu tidak akan pernah dibayar | Hapus bukukan: lihat [Penjurnalan](/accountants/journal-entries/) |
+| Pelanggan memotong pajak dari pembayarannya | [Potongan pajak penghasilan](/tax/withholding-tax/) |
+| Anda berutang kepada pihak yang sama sebagai pemasok dan sepakat untuk saling mengompensasikan | Entri jurnal: debit `Accounts payable` → pemasok, kredit `Accounts receivable` → pelanggan |
+| Utang itu tidak akan pernah dibayar | Hapus bukukan: lihat [Entri jurnal](/accountants/journal-entries/) |
 | Bank memotong biaya dari pembayaran itu | Dua baris pada penerimaan: `Accounts receivable` sebesar jumlah faktur penuh, dan satu baris negatif ke akun beban administrasi bank sebesar biayanya |
 
 ## Pembayaran yang masuk lewat impor bank
@@ -155,6 +156,6 @@ Ketika Anda mengimpor rekening koran, pembayaran pelanggan masuk sebagai penerim
 
 ## Memeriksa siapa yang sudah membayar
 
-- Tabulasi `Sales Invoices`: urutkan menurut `Status` atau `Days overdue`.
-- Tabulasi `Customers`: kolom `Accounts receivable`.
+- Tab `Sales Invoices`: urutkan menurut `Status` atau `Days overdue`.
+- Tab `Customers`: kolom `Accounts receivable`.
 - `Reports` → `Aged Receivables`.

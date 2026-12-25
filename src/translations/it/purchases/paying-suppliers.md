@@ -1,6 +1,7 @@
 ---
 title: "Pagare i fornitori"
 description: "Registrare il pagamento delle fatture dei fornitori, i pagamenti parziali, i pagamenti anticipati e le compensazioni."
+sourceHash: "f6985db32757"
 ---
 Quando si paga la fattura di un fornitore, si registra un pagamento sul conto `Accounts payable`. Il costo è stato rilevato quando è stata inserita la fattura d'acquisto, quindi il pagamento non deve andare di nuovo su un conto di costo.
 

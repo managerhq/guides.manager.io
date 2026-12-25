@@ -1,6 +1,7 @@
 ---
 title: "L'utile non è la cassa"
 description: "Perché un'azienda in utile può restare senza denaro, che cosa significano principio di competenza e principio di cassa, e come Manager permette di vedere entrambi."
+sourceHash: "eaab2c916b02"
 ---
 Chi ha appena avviato un'azienda guarda spesso il saldo bancario per giudicare come sta andando. Per questo scopo è il numero sbagliato. Un'azienda può essere in utile e a corto di liquidità, oppure in perdita con un saldo bancario in buona salute.
 

@@ -2,6 +2,7 @@
 title: "Rendiconti fiscali e versamento delle imposte"
 description: "Ottenere i dati per la dichiarazione fiscale, verificarli e registrare il versamento all'autorità fiscale."
 navTitle: "Rendiconti fiscali"
+sourceHash: "b35b156167b0"
 ---
 Alla fine di ogni periodo d'imposta servono due cose: i dati da riportare nella dichiarazione e la registrazione del versamento o del rimborso.
 

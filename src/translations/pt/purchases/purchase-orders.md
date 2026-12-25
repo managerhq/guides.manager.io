@@ -2,6 +2,7 @@
 title: "Requisições de compra, ordens de compra e recibos de mercadorias"
 description: "Peça preços aos fornecedores, faça encomendas e registe a chegada das mercadorias separadamente da fatura."
 navTitle: "Ordens de compra e recibos de mercadorias"
+sourceHash: "a1ae255f2e3c"
 ---
 Estes três documentos giram em torno da fatura de compra. Nenhum deles afeta as suas contas.
 

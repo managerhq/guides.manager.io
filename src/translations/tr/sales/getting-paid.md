@@ -1,6 +1,7 @@
 ---
 title: "Tahsilat yapma"
 description: "Müşterinin ödemesini bir faturaya karşılık kaydedin. Kısmi ödemeler, birkaç fatura için tek ödeme, avanslar ve Manager'ın ödemeleri kendiliğinden nasıl eşleştirdiği."
+sourceHash: "1d26f8855b38"
 ---
 Müşteri bir faturayı ödediğinde bir tahsilat kaydedersiniz. Tahsilat bir satış hesabına değil, `Accounts receivable` hesabına gider: satış, faturayı düzenlediğinizde zaten hesaba katılmıştı. Onu yeniden satış olarak kaydetmek, iki kez saymak olur.
 
@@ -134,7 +135,7 @@ Bir müşterinin iki ödenmemiş faturası var: 5,000 tutarında eski bir fatura
 1. Ne için olduğunu söylemeden 150 ödüyor. Bunu eski faturaya karşılık kaydediyorsunuz; fatura artık 4,850 ödenecek tutar gösteriyor.
 2. 5,000 ödüyor ve bunun eski fatura için olduğunu söylüyor. Siz de öyle kaydediyorsunuz.
 
-Eski fatura artık 150 fazlasıyla `Overpaid` durumundadır, yeni fatura ise müşterinin hiç borcu olmadığı halde hâlâ 150 ödenecek tutar gösterir. Hata ilk tahsilattaydı. Onu düzenleyin ve `Invoice` alanını boşaltın. Manager 150'yi hâlâ ihtiyacı olan faturaya aktarır ve her ikisi de `Paid in full` gösterir.
+Eski fatura artık 150 fazlasıyla `Overpaid` durumundadır, yeni fatura ise müşterinin hiç borcu olmadığı hâlde hâlâ 150 ödenecek tutar gösterir. Hata ilk tahsilattaydı. Onu düzenleyin ve `Invoice` alanını boşaltın. Manager 150'yi hâlâ ihtiyacı olan faturaya aktarır ve her ikisi de `Paid in full` gösterir.
 :::
 
 `Overpaid` durumundaki bir fatura, müşterinin toplamının yanlış olduğu anlamına gelmez. Müşterinin `Accounts receivable` tutarı her iki durumda da aynıdır. Bu, paranın yanlış belgeye karşılık durduğu anlamına gelir. Ekstre göndermeden önce bunları düzeltin.
@@ -151,7 +152,7 @@ Eski fatura artık 150 fazlasıyla `Overpaid` durumundadır, yeni fatura ise mü
 
 ## Banka içe aktarımıyla gelen ödemeler
 
-Bir banka ekstresini içe aktardığınızda, müşterinin ödemesi kategorilenmemiş bir tahsilat olarak gelir. Onu `Accounts receivable` → müşteri olarak kategorilendirin. Düzenli ödeme yapan müşteriler için bunu bir [banka kuralı](/banking/bank-rules/) yapabilir.
+Bir banka ekstresini içe aktardığınızda, müşterinin ödemesi kategorilenmemiş bir tahsilat olarak gelir. Onu `Accounts receivable` → müşteri olarak kategorize edin. Düzenli ödeme yapan müşteriler için bunu bir [banka kuralı](/banking/bank-rules/) yapabilir.
 
 ## Kimin ödediğini kontrol etme
 

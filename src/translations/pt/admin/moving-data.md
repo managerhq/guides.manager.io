@@ -2,6 +2,7 @@
 title: "Mover um negócio e onde ficam os seus dados"
 navTitle: "Mover um negócio"
 description: "Onde o Manager guarda os seus dados, como mover um negócio para outro computador ou para outra edição e como partilhá-lo com o seu contabilista."
+sourceHash: "5a6219c20207"
 ---
 ## Onde estão os seus dados
 

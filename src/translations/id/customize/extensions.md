@@ -1,6 +1,7 @@
 ---
 title: "Ekstensi"
 description: "Pengaya yang menyiapkan pajak negara Anda, menyusun bagan akun, menyediakan tema dokumen, dan lain-lain."
+sourceHash: "388f8d754fd8"
 ---
 Ekstensi menambahkan hal-hal ke Manager yang tidak disertakan secara bawaan untuk semua orang: penyiapan pajak dan SPT khusus negara tertentu, bagan akun siap pakai, desain dokumen, dan alat untuk pekerjaan tertentu.
 
@@ -35,7 +36,7 @@ Tombol kustom menempatkan sebuah ekstensi pada layar tertentu, sehingga dapat di
 
 Buka `Settings` → `Custom Buttons` dan klik `New Custom Button`.
 
-| Isian | Yang diisikan |
+| Kolom isian | Yang diisi |
 |---|---|
 | `Name` | Label pada tombol |
 | Sumber | Alamat web eksternal yang diawali https, atau HTML halaman itu sendiri |
