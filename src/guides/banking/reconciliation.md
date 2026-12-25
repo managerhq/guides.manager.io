@@ -15,6 +15,8 @@ Manager handles this with the cleared date on each transaction (see [Bank and ca
 - **Cleared balance on a date** = everything the bank had processed by that date. This is the number that must equal the statement.
 - **Pending** transactions are in your books but not yet on a statement.
 
+Practise on the example below. It starts with one thing wrong in the books. Once you have fixed it, use the "+ Add" button at the top to try a mistyped amount, and then a cheque the bank has not processed yet.
+
 <div data-widget="reconciliation"></div>
 
 ## Reconcile an account

@@ -8,6 +8,11 @@ Kit.widget("currency", function (root) {
   var h = Kit.h, money = Kit.money;
   var frame = Kit.frame(root, "An invoice in euros, books in dollars");
 
+  // Starts with two rates (invoice and payment). The reader adds: 1 a month-end report in between, 2 an unpaid invoice.
+  var levels = Kit.levels(["the basics", "a month-end report", "an unpaid invoice"], function (level) {
+    if (level < 2) { state.paid = true; paidBox.checked = true; }
+    render();
+  });
   var state = { amount: 1000, invoiceRate: 1.10, janRate: 1.12, paid: true, payRate: 1.15 };
 
   function slider(label, key, min, max, step) {
@@ -20,9 +25,10 @@ Kit.widget("currency", function (root) {
   var sJan = slider("31 January: rate at the end of the month", "janRate", 0.9, 1.3, 0.01);
   var sPay = slider("15 February: rate the bank gives when the customer pays", "payRate", 0.9, 1.3, 0.01);
   var paidBox = h("input", { type: "checkbox", checked: state.paid, onchange: function () { state.paid = paidBox.checked; render(); } });
-  var controls = h("div.grid.gap-4.md:grid-cols-3", sInvoice.element, sJan.element,
-    h("div", sPay.element, h("label.mt-1.flex.items-center.gap-1.5.text-xs.text-slate-600", paidBox, "The customer pays in February")));
+  var paidLabel = h("label.mt-1.flex.items-center.gap-1.5.text-xs.text-slate-600", paidBox, "The customer pays in February");
+  var controls = h("div.grid.gap-4", sInvoice.element, sJan.element, h("div", sPay.element, paidLabel));
   var output = h("div.space-y-4");
+  frame.body.appendChild(levels.element);
   frame.body.appendChild(controls);
   frame.body.appendChild(output);
 
@@ -30,6 +36,10 @@ Kit.widget("currency", function (root) {
   function tone(value) { return value > 0 ? "text-emerald-700" : value < 0 ? "text-rose-600" : "text-slate-500"; }
 
   function render() {
+    var level = levels.level();
+    controls.className = "grid gap-4 " + (level >= 1 ? "md:grid-cols-3" : "md:grid-cols-2");
+    sJan.element.style.display = level >= 1 ? "" : "none";
+    paidLabel.style.display = level >= 2 ? "" : "none";
     var eur = state.amount;
     sInvoice.out.textContent = "1 EUR = " + state.invoiceRate.toFixed(2) + " USD";
     sJan.out.textContent = "1 EUR = " + state.janRate.toFixed(2) + " USD";
@@ -63,6 +73,18 @@ Kit.widget("currency", function (root) {
       return h("div.widget-panel", h("div.widget-panel-title", title), h("table", h("tbody", rows.map(function (r) {
         return h("tr", { class: r[3] ? "font-semibold" : "" }, h("td", r[0], r[4] ? h("span.block.text-xs.font-normal.text-slate-500", r[4]) : null), h("td.num", { class: r[2] || "" }, r[1]));
       }))));
+    }
+
+    if (level < 1) {
+      output.appendChild(card("The result", [
+        ["Sales recorded on 10 January", money(booked), "", false, money(eur) + " EUR × " + state.invoiceRate.toFixed(2)],
+        ["Dollars received on 15 February", money(received), "", false, money(eur) + " EUR × " + state.payRate.toFixed(2)],
+        ["Foreign exchange gain (loss)", signed(totalGain), tone(totalGain), true, "the difference between the two"],
+      ]));
+      output.appendChild(h("div.widget-say", totalGain === 0
+        ? "The rate was the same on both days, so you received exactly what you recorded. No gain, no loss."
+        : "You recorded " + money(booked) + " USD of sales, but the euros turned into " + money(received) + " USD. The " + (totalGain > 0 ? "extra " : "missing ") + money(Math.abs(totalGain)) + " is a foreign exchange " + (totalGain > 0 ? "gain" : "loss") + ". Manager works it out by itself. Next, add a month-end report to see what happens while the invoice is still unpaid."));
+      return;
     }
 
     output.appendChild(h("div.grid.gap-4.md:grid-cols-2",

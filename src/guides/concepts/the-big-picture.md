@@ -46,17 +46,33 @@ The two sides have odd names, **debit** and **credit**. For now treat them as "l
 
 ## Try it: run a bakery
 
-Click the events below in any order. Watch three things: the entry that is recorded, the two bars that always stay the same length, and the two reports.
+Click the events below in any order. Watch two things: the entry that is recorded, and the two bars that always stay the same length.
+
+The example starts small, with five events. When that makes sense, use the "+ Add" button at the top of it to bring in the two reports, then selling on credit and borrowing, then stock.
 
 <div data-widget="ledger"></div>
 
 Things worth trying:
 
-- Click `Owner puts in 10,000`, then `Borrow 5,000 from the bank`. Cash is 15,000 and profit is still zero. **Money coming in is not the same as income.**
-- Click `Buy an oven for 3,000`. Profit does not move. **Buying something that lasts is not an expense.** It swaps one asset for another.
-- Click `Buy 800 of flour on credit`, then `Invoice a café 1,200 for cakes`. Profit is now 700 although no money has arrived. **You earn income when you make the sale, not when you are paid.**
+In the simple version:
+
+- Click `Owner puts in 10,000`. Cash is 10,000 and nothing was earned. **Money coming in is not the same as income.**
+- Click `Buy an oven for 3,000`. The bars do not change length. **Buying something that lasts is not an expense.** It swaps one asset for another.
+- Click `Sell 400 of bread for cash`, then `Pay 600 rent`. Income makes the owners’ side grow, an expense makes it shrink.
+
+After adding the two reports, repeat those clicks and watch which report each event lands on.
+
+After adding credit and loans:
+
+- Click `Borrow 5,000 from the bank`. Cash goes up and profit does not. Borrowing is not income either.
+- Click `Invoice a café 1,200 for cakes`. Profit rises although no money has arrived. **You earn income when you make the sale, not when you are paid.**
 - Click `The café pays 1,200`. Cash goes up. Profit does not change.
 - Click `Owner takes out 500`. Cash goes down. Profit does not change. **Money the owner takes is not an expense.**
+
+After adding stock:
+
+- Click `Buy 800 of flour on credit`. No expense yet: the flour is an asset on your shelf.
+- Click `Invoice a café 1,200 for cakes`. This time the sale also moves 500 of ingredients from the shelf into an expense, so profit rises by 700, not 1,200.
 
 ::: manager How this looks in Manager
 You never type entries like the ones above. You fill in a receipt, a payment, a sales invoice or a purchase invoice, and Manager makes the entry. The bakery's `Cash & cash equivalents`, `Accounts receivable` and `Accounts payable` are accounts Manager creates for you. See [How Manager keeps the books for you](/concepts/documents-not-journals/).

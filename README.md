@@ -75,6 +75,11 @@ A widget registers itself with `Kit.widget("name", function (root) { ... })` and
 the helpers in `kit.js` (`Kit.h`, `Kit.frame`, `Kit.numberField`, `Kit.select`, `Kit.money`). No
 dependencies, no build step.
 
+An example should open with the bare idea and let the reader add complexity. `Kit.levels(["the basics",
+"part payments", ...], onChange)` returns `{ element, level() }`: put `element` at the top of the body and
+show only the controls and figures that belong to the current level. The text around the example should
+say what the simple version shows and what can be added.
+
 | Widget | Script | Used in |
 |---|---|---|
 | `ledger` | `ledger.js` | Accounting in ten minutes |

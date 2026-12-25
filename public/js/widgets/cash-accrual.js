@@ -15,34 +15,45 @@ Kit.widget("cash-accrual", function (root) {
   }
 
   var output = h("div.space-y-4");
+  // Starts with one invoice paid in one go. The reader adds: 1 part payments, 2 a supplier bill and rent.
+  var levels = Kit.levels(["the basics", "part payments", "a supplier bill and rent"], function (level) {
+    if (level >= 1 && state.firstShare === 0) state.firstShare = 50;
+    render();
+  });
 
   function render() {
+    var level = levels.level();
+    if (level < 1) { state.firstShare = 0; state.firstMonth = state.invoiceMonth; }
     // keep dates in order
     if (state.firstMonth < state.invoiceMonth) state.firstMonth = state.invoiceMonth;
     if (state.restMonth < state.firstMonth) state.restMonth = state.firstMonth;
     if (state.billPaid < state.billMonth) state.billPaid = state.billMonth;
 
     Kit.clear(frame.body);
+    frame.body.appendChild(levels.element);
     var share = h("input.w-full.accent-indigo-600", { type: "range", min: 0, max: 100, step: 25, value: state.firstShare, oninput: function () { state.firstShare = parseInt(share.value, 10); render(); } });
     frame.body.appendChild(h("div.grid.gap-4.md:grid-cols-2",
       h("div.space-y-3.rounded-lg.border.border-slate-200.p-3",
         h("div.font-semibold.text-slate-900", "You invoice a customer 4,000"),
-        h("div.grid.grid-cols-3.gap-2", pick("Invoiced in", "invoiceMonth"), pick("First payment", "firstMonth", state.invoiceMonth), pick("Rest paid", "restMonth", state.firstMonth)),
-        h("label.block", h("span.flex.justify-between.text-xs.font-semibold.text-slate-600", h("span", "Size of the first payment"), h("span.text-slate-900", state.firstShare + "% = " + money(4000 * state.firstShare / 100))), share)),
-      h("div.space-y-3.rounded-lg.border.border-slate-200.p-3",
+        level < 1
+          ? h("div.grid.grid-cols-2.gap-2", pick("Invoiced in", "invoiceMonth"), pick("Customer pays in", "restMonth", state.invoiceMonth))
+          : h("div.grid.grid-cols-3.gap-2", pick("Invoiced in", "invoiceMonth"), pick("First payment", "firstMonth", state.invoiceMonth), pick("Rest paid", "restMonth", state.firstMonth)),
+        level < 1 ? null : h("label.block", h("span.flex.justify-between.text-xs.font-semibold.text-slate-600", h("span", "Size of the first payment"), h("span.text-slate-900", state.firstShare + "% = " + money(4000 * state.firstShare / 100))), share)),
+      level < 2 ? null : h("div.space-y-3.rounded-lg.border.border-slate-200.p-3",
         h("div.font-semibold.text-slate-900", "A supplier bills you 1,500"),
         h("div.grid.grid-cols-2.gap-2", pick("Bill dated", "billMonth"), pick("You pay it in", "billPaid", state.billMonth)),
         h("p.text-xs.text-slate-500", "Rent of 500 is paid from the bank every month, so both methods treat it the same."))));
     frame.body.appendChild(output);
 
-    var accrual = MONTHS.map(function () { return { income: 0, expense: 500 }; });
-    var cash = MONTHS.map(function () { return { income: 0, expense: 500 }; });
+    var rent = level >= 2 ? 500 : 0, bill = level >= 2 ? 1500 : 0;
+    var accrual = MONTHS.map(function () { return { income: 0, expense: rent }; });
+    var cash = MONTHS.map(function () { return { income: 0, expense: rent }; });
     accrual[state.invoiceMonth].income += 4000;
-    accrual[state.billMonth].expense += 1500;
+    accrual[state.billMonth].expense += bill;
     var first = 4000 * state.firstShare / 100;
     cash[state.firstMonth].income += first;
     cash[state.restMonth].income += 4000 - first;
-    cash[state.billPaid].expense += 1500;
+    cash[state.billPaid].expense += bill;
 
     function table(title, data, note) {
       var total = 0;

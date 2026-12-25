@@ -5,7 +5,7 @@ window.Kit = (function () {
 
   // h("div.class-a.class-b", { onclick: fn, title: "x" }, child, child…) -> element
   function h(spec, attributes) {
-    var parts = spec.split(".");
+    var parts = spec.split(/\.(?!\d)/); // a dot before a digit belongs to a class such as p-2.5
     var element = document.createElement(parts[0] || "div");
     if (parts.length > 1) element.className = parts.slice(1).join(" ");
     var children = Array.prototype.slice.call(arguments, 1);
@@ -102,5 +102,29 @@ window.Kit = (function () {
     return { element: h("label.block", h("span.widget-label", label), input), input: input, value: function () { return input.value; } };
   }
 
-  return { h: h, clear: clear, money: money, qty: qty, round: round, frame: frame, flash: flash, widget: widget, numberField: numberField, select: select };
+  // Complexity control. Every example starts with the bare idea (level 0). names[1..] are parts the
+  // reader can add, one at a time and in order. Returns { element, level() }; onChange(level) fires on change.
+  // The element survives Kit.clear, so an example can append it again each time it redraws.
+  function levels(names, onChange) {
+    var level = 0;
+    var element = h("div.flex.flex-wrap.items-center.gap-2.rounded-lg.bg-slate-50.px-3.py-2.text-xs");
+    function set(next) { level = next; draw(); onChange(level); }
+    function draw() {
+      clear(element);
+      element.appendChild(h("span.font-semibold.text-slate-500", level === 0 ? "This is the simple version." : "Added:"));
+      names.forEach(function (name, index) {
+        if (index === 0 || index > level) return;
+        element.appendChild(h("button.rounded-full.border.border-indigo-200.bg-indigo-50.px-2.5.py-1.font-semibold.text-indigo-800", { type: "button", title: "Remove this part", onclick: function () { set(index - 1); } }, name + " ×"));
+      });
+      if (level < names.length - 1) {
+        element.appendChild(h("button.rounded-full.border.border-dashed.border-indigo-400.bg-white.px-2.5.py-1.font-semibold.text-indigo-700", { type: "button", onclick: function () { set(level + 1); } }, "+ Add " + names[level + 1]));
+      } else {
+        element.appendChild(h("span.text-slate-500", "That is the full picture."));
+      }
+    }
+    draw();
+    return { element: element, level: function () { return level; } };
+  }
+
+  return { levels: levels, h: h, clear: clear, money: money, qty: qty, round: round, frame: frame, flash: flash, widget: widget, numberField: numberField, select: select };
 })();

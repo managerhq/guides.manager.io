@@ -1,62 +1,62 @@
 // Double-entry playground: pick everyday business events and watch the journal entry,
 // the account balances and the two financial statements change.
-// Options (data attributes on the element):
-//   data-events="invest,loan,..."   limit the events offered (default: all)
-//   data-show="equation"            show only the equation bars and the journal (no statements)
+// It starts small (five events, the entry and the equation) and the reader adds the rest:
+//   level 1: the two reports   level 2: credit and loans   level 3: stock
 Kit.widget("ledger", function (root) {
   "use strict";
   var h = Kit.h, money = Kit.money;
 
   var ACCOUNTS = [
-    { id: "cash", name: "Cash & cash equivalents", type: "asset" },
-    { id: "ar", name: "Accounts receivable", type: "asset", hint: "money customers owe you" },
-    { id: "stock", name: "Inventory on hand", type: "asset", hint: "goods waiting to be sold" },
-    { id: "equipment", name: "Equipment", type: "asset" },
-    { id: "ap", name: "Accounts payable", type: "liability", hint: "money you owe suppliers" },
-    { id: "loan", name: "Bank loan", type: "liability" },
-    { id: "capital", name: "Owner's capital", type: "equity", hint: "what the owner put in, less what they took out" },
-    { id: "sales", name: "Sales", type: "income" },
-    { id: "cogs", name: "Cost of goods sold", type: "expense" },
-    { id: "rent", name: "Rent", type: "expense" },
-    { id: "wages", name: "Wages", type: "expense" },
+    { id: "cash", name: "Cash & cash equivalents", type: "asset", level: 0 },
+    { id: "ar", name: "Accounts receivable", type: "asset", level: 2, hint: "money customers owe you" },
+    { id: "stock", name: "Inventory on hand", type: "asset", level: 3, hint: "goods waiting to be sold" },
+    { id: "equipment", name: "Equipment", type: "asset", level: 0 },
+    { id: "ap", name: "Accounts payable", type: "liability", level: 3, hint: "money you owe suppliers" },
+    { id: "loan", name: "Bank loan", type: "liability", level: 2 },
+    { id: "capital", name: "Owner's capital", type: "equity", level: 0, hint: "what the owner put in, less what they took out" },
+    { id: "sales", name: "Sales", type: "income", level: 0 },
+    { id: "cogs", name: "Cost of goods sold", type: "expense", level: 3 },
+    { id: "rent", name: "Rent", type: "expense", level: 0 },
+    { id: "wages", name: "Wages", type: "expense", level: 0 },
   ];
   var byId = {};
   ACCOUNTS.forEach(function (account) { byId[account.id] = account; });
 
-  // lines: [account, debit, credit]
+  // lines: [account, debit, credit]. An event is offered from level `from` up to level `to`.
   var EVENTS = [
-    { id: "invest", label: "Owner puts in 10,000", lines: [["cash", 10000, 0], ["capital", 0, 10000]],
+    { id: "invest", from: 0, label: "Owner puts in 10,000", lines: [["cash", 10000, 0], ["capital", 0, 10000]],
       why: "The bank balance goes up, so the asset Cash & cash equivalents is debited. The money came from the owner, so the business now owes it back to them one day: Owner's capital is credited. Nothing was earned, so there is no profit." },
-    { id: "loan", label: "Borrow 5,000 from the bank", lines: [["cash", 5000, 0], ["loan", 0, 5000]],
+    { id: "loan", from: 2, label: "Borrow 5,000 from the bank", lines: [["cash", 5000, 0], ["loan", 0, 5000]],
       why: "More cash (debit an asset), and a new debt of the same size (credit a liability). Borrowing is not income." },
-    { id: "oven", label: "Buy an oven for 3,000", lines: [["equipment", 3000, 0], ["cash", 0, 3000]],
+    { id: "oven", from: 0, label: "Buy an oven for 3,000", lines: [["equipment", 3000, 0], ["cash", 0, 3000]],
       why: "One asset is swapped for another: Equipment goes up (debit), Cash & cash equivalents goes down (credit). Total assets do not change, and neither does profit. The oven will become an expense slowly, through depreciation." },
-    { id: "buystock", label: "Buy 800 of flour on credit", lines: [["stock", 800, 0], ["ap", 0, 800]],
+    { id: "buystock", from: 3, label: "Buy 800 of flour on credit", lines: [["stock", 800, 0], ["ap", 0, 800]],
       why: "The flour is on your shelf (debit Inventory on hand) but you have not paid yet, so you owe the supplier (credit Accounts payable). No expense yet: the flour becomes an expense when the cakes are sold." },
-    { id: "invoice", label: "Invoice a café 1,200 for cakes", needs: { stock: 500 }, lines: [["ar", 1200, 0], ["sales", 0, 1200], ["cogs", 500, 0], ["stock", 0, 500]],
+    { id: "invoice", from: 2, to: 2, label: "Invoice a café 1,200 for cakes", lines: [["ar", 1200, 0], ["sales", 0, 1200]],
+      why: "You earned 1,200 even though no money arrived. The café owes you (debit Accounts receivable, an asset) and that is income (credit Sales). Profit rises now, not when they pay." },
+    { id: "invoice", from: 3, label: "Invoice a café 1,200 for cakes", needs: { stock: 500 }, lines: [["ar", 1200, 0], ["sales", 0, 1200], ["cogs", 500, 0], ["stock", 0, 500]],
       why: "Two things happen. You earned 1,200 even though no money arrived: the café owes you (debit Accounts receivable) and that is income (credit Sales). And 500 of ingredients left the shelf (credit Inventory on hand) and became an expense (debit Cost of goods sold). Profit rises by 700." },
-    { id: "getpaid", label: "The café pays 1,200", needs: { ar: 1200 }, lines: [["cash", 1200, 0], ["ar", 0, 1200]],
+    { id: "getpaid", from: 2, label: "The café pays 1,200", needs: { ar: 1200 }, lines: [["cash", 1200, 0], ["ar", 0, 1200]],
       why: "Cash goes up (debit) and the customer's debt disappears (credit Accounts receivable). Profit does not move: the income was already counted when you invoiced." },
-    { id: "cashsale", label: "Sell 400 of bread for cash", needs: { stock: 150 }, lines: [["cash", 400, 0], ["sales", 0, 400], ["cogs", 150, 0], ["stock", 0, 150]],
+    { id: "cashsale", from: 0, to: 2, label: "Sell 400 of bread for cash", lines: [["cash", 400, 0], ["sales", 0, 400]],
+      why: "A sale paid on the spot. The bank balance goes up (debit Cash & cash equivalents) and you earned income (credit Sales). Profit rises by 400." },
+    { id: "cashsale", from: 3, label: "Sell 400 of bread for cash", needs: { stock: 150 }, lines: [["cash", 400, 0], ["sales", 0, 400], ["cogs", 150, 0], ["stock", 0, 150]],
       why: "A sale paid on the spot: Cash & cash equivalents is debited and Sales credited. The bread cost 150 to make, which moves from Inventory on hand to Cost of goods sold." },
-    { id: "paysupplier", label: "Pay the supplier 800", needs: { ap: 800, cash: 800 }, lines: [["ap", 800, 0], ["cash", 0, 800]],
+    { id: "paysupplier", from: 3, label: "Pay the supplier 800", needs: { ap: 800, cash: 800 }, lines: [["ap", 800, 0], ["cash", 0, 800]],
       why: "The debt is settled (debit Accounts payable) with money from the bank (credit Cash & cash equivalents). No expense here either: paying a debt is not a cost." },
-    { id: "rent", label: "Pay 600 rent", needs: { cash: 600 }, lines: [["rent", 600, 0], ["cash", 0, 600]],
+    { id: "rent", from: 0, label: "Pay 600 rent", needs: { cash: 600 }, lines: [["rent", 600, 0], ["cash", 0, 600]],
       why: "Rent is used up straight away, so it is an expense (debit Rent). Cash & cash equivalents goes down (credit). Profit falls by 600." },
-    { id: "wages", label: "Pay 900 wages", needs: { cash: 900 }, lines: [["wages", 900, 0], ["cash", 0, 900]],
+    { id: "wages", from: 0, label: "Pay 900 wages", needs: { cash: 900 }, lines: [["wages", 900, 0], ["cash", 0, 900]],
       why: "An expense (debit Wages) paid from the bank (credit Cash & cash equivalents). Profit falls by 900." },
-    { id: "repay", label: "Repay 1,000 of the loan", needs: { loan: 1000, cash: 1000 }, lines: [["loan", 1000, 0], ["cash", 0, 1000]],
+    { id: "repay", from: 2, label: "Repay 1,000 of the loan", needs: { loan: 1000, cash: 1000 }, lines: [["loan", 1000, 0], ["cash", 0, 1000]],
       why: "The debt shrinks (debit Bank loan) and so does the bank balance (credit Cash & cash equivalents). Repaying a loan is not an expense. Only the interest would be." },
-    { id: "drawings", label: "Owner takes out 500", needs: { cash: 500 }, lines: [["capital", 500, 0], ["cash", 0, 500]],
+    { id: "drawings", from: 2, label: "Owner takes out 500", needs: { cash: 500 }, lines: [["capital", 500, 0], ["cash", 0, 500]],
       why: "Money leaves the business (credit Cash & cash equivalents) and the owner's stake goes down (debit Owner's capital). It is not a wage and not an expense, so profit is untouched." },
   ];
 
-  var wanted = (root.dataset.events || "").split(",").filter(Boolean);
-  var events = wanted.length ? EVENTS.filter(function (event) { return wanted.indexOf(event.id) >= 0; }) : EVENTS;
-  var compact = root.dataset.show === "equation";
-
   var posted = []; // events in the order they were clicked
-  var frame = Kit.frame(root, root.dataset.title || "A bakery's first month");
+  var frame = Kit.frame(root, "A bakery's first month");
+  var levels = Kit.levels(["the basics", "the two reports", "credit and loans", "stock"], function () { render(); });
 
   function balances(list) {
     var totals = {};
@@ -81,6 +81,8 @@ Kit.widget("ledger", function (root) {
   }
 
   function render() {
+    var level = levels.level();
+    var events = EVENTS.filter(function (event) { return level >= event.from && (event.to === undefined || level <= event.to); });
     var totals = balances(posted);
     var before = balances(posted.slice(0, -1));
     var last = posted[posted.length - 1];
@@ -94,6 +96,8 @@ Kit.widget("ledger", function (root) {
     Kit.clear(frame.actions);
     frame.actions.appendChild(h("button.widget-btn.widget-btn-quiet", { type: "button", disabled: !posted.length, onclick: function () { posted.pop(); render(); } }, "Undo"));
     frame.actions.appendChild(h("button.widget-btn.widget-btn-quiet", { type: "button", disabled: !posted.length, onclick: function () { posted = []; render(); } }, "Start again"));
+
+    frame.body.appendChild(levels.element);
 
     // 1. Events to choose from
     frame.body.appendChild(h("div",
@@ -139,7 +143,7 @@ Kit.widget("ledger", function (root) {
         h("p.text-xs.text-slate-500", "Assets " + money(assets) + " = Liabilities " + money(liabilities) + " + Equity " + money(capital + profit) +
           (profit < 0 ? " (the owner's capital of " + money(capital) + " less a loss of " + money(-profit) + ")" : "") + ". The two bars are always the same length."))));
 
-    if (compact) return;
+    if (level < 1) return;
 
     // 4. Statements
     function line(account) {
@@ -148,7 +152,8 @@ Kit.widget("ledger", function (root) {
       return row;
     }
     function group(title, type) {
-      var accounts = ACCOUNTS.filter(function (a) { return a.type === type; });
+      var accounts = ACCOUNTS.filter(function (a) { return a.type === type && (a.level <= level || totals[a.id] !== 0); });
+      if (!accounts.length) return [];
       return [h("tr", h("td.pt-3.text-xs.font-bold.uppercase.tracking-wide.text-slate-500", { colSpan: 2 }, title))].concat(accounts.map(line));
     }
     function total(label, value, strong) {
@@ -162,7 +167,7 @@ Kit.widget("ledger", function (root) {
         h("div.widget-panel-title", "Balance sheet: where the business stands"),
         h("table", h("tbody",
           group("Assets", "asset"), total("Total assets", assets),
-          group("Liabilities", "liability"), total("Total liabilities", liabilities),
+          group("Liabilities", "liability"), level >= 2 || liabilities ? total("Total liabilities", liabilities) : null,
           h("tr", h("td.pt-3.text-xs.font-bold.uppercase.tracking-wide.text-slate-500", { colSpan: 2 }, "Equity")),
           line(byId.capital), profitRow, total("Total equity", capital + profit),
           total("Liabilities + equity", liabilities + capital + profit, true)))),

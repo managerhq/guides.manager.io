@@ -38,16 +38,19 @@ Manager does that revaluation by itself, every time a report is opened. You neve
 
 ## Try it
 
-Your books are in US dollars. You invoice a customer 1,000 euros. Move the three rates.
+Your books are in US dollars. You invoice a customer 1,000 euros. The example starts with two exchange rates: the day you invoice and the day you are paid. Move them.
+
+Then use the "+ Add" button at the top of the example to add a month-end report in between, and after that an invoice that stays unpaid.
 
 <div data-widget="currency"></div>
 
 Things to try:
 
-- Set all three rates equal. No gain or loss.
-- Raise the end-of-January rate. The debt is worth more dollars: a gain appears in January, although nothing has been paid. That is an **unrealized** gain.
-- Change the payment rate. Once the customer pays, the gain is fixed by what actually arrived. That is a **realized** gain.
-- Untick "The customer pays". The debt stays open and keeps being revalued.
+- Set the rates equal. No gain or loss.
+- Raise the payment rate. The euros turn into more dollars than you recorded as sales: a gain.
+- With the month-end report added, raise the end-of-January rate. The debt is worth more dollars: a gain appears in January, although nothing has been paid. That is an **unrealized** gain.
+- Change the payment rate again. Once the customer pays, the gain is fixed by what actually arrived. That is a **realized** gain.
+- With the unpaid invoice added, untick "The customer pays". The debt stays open and keeps being revalued.
 
 ## The same example in figures
 

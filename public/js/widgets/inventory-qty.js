@@ -6,10 +6,17 @@
 //   Qty available        = Qty on hand - Qty to deliver - Qty reserved
 //   Qty to be available  = Qty available + Qty to receive + Qty on order
 //   Qty to order         = Qty desired - Qty to be available, when positive
+// It starts with four documents and four quantities. The reader adds: 1 one-step invoices and write-offs,
+// 2 orders (reserved, available, on order), 3 reordering (desired, to order).
 Kit.widget("inventory-qty", function (root) {
   "use strict";
   var h = Kit.h, qty = Kit.qty;
-  var frame = Kit.frame(root, "One item, ten quantities");
+  var frame = Kit.frame(root, "One item: whose is it, and where is it?");
+  var levels = Kit.levels(["the basics", "one-step invoices and write-offs", "orders", "reordering"], function (level) {
+    if (level < 1) { invoiceDelivers = false; invoiceReceives = false; }
+    if (level < 3) desired = 0;
+    render();
+  });
 
   var state, log, last;
   var amount = 10, desired = 0, invoiceDelivers = false, invoiceReceives = false;
@@ -32,43 +39,43 @@ Kit.widget("inventory-qty", function (root) {
 
   // Each action changes the raw state. Invoices and deliveries are matched to open orders, oldest first.
   var ACTIONS = [
-    { group: "Buying", id: "po", label: "Purchase order", say: "You asked a supplier for goods. Nothing is yours yet and nothing has arrived, so only Qty on order moves.",
+    { group: "Buying", id: "po", level: 2, label: "Purchase order", say: "You asked a supplier for goods. Nothing is yours yet and nothing has arrived, so only Qty on order moves.",
       run: function (s, q) { s.poOrdered += q; } },
-    { group: "Buying", id: "pi", label: "Purchase invoice", say: function () { return invoiceReceives
+    { group: "Buying", id: "pi", level: 0, label: "Purchase invoice", say: function () { return invoiceReceives
         ? "The supplier's invoice makes the goods yours, and because the invoice also acts as goods receipt they are counted as on your shelf at once."
         : "The supplier's invoice makes the goods yours (Qty owned goes up), but they have not arrived: they wait in Qty to receive until a goods receipt is entered."; },
       run: function (s, q) {
         var linked = Math.min(q, Math.max(0, s.poOrdered - s.poInvoiced)); s.poInvoiced += linked;
         if (invoiceReceives) { s.onHand += q; s.poReceived += Math.min(q, Math.max(0, s.poOrdered - s.poReceived)); } else s.toReceive += q;
       } },
-    { group: "Buying", id: "gr", label: "Goods receipt", say: "Goods physically arrived. Qty on hand goes up and Qty to receive goes down. No money is involved: a goods receipt never touches the accounts.",
+    { group: "Buying", id: "gr", level: 0, label: "Goods receipt", say: "Goods physically arrived. Qty on hand goes up and Qty to receive goes down. No money is involved: a goods receipt never touches the accounts.",
       run: function (s, q) { s.onHand += q; s.toReceive -= q; s.poReceived += Math.min(q, Math.max(0, s.poOrdered - s.poReceived)); } },
-    { group: "Selling", id: "so", label: "Sales order", say: "A customer ordered goods. They are still yours and still on the shelf, but they are promised: Qty reserved goes up and Qty available goes down.",
+    { group: "Selling", id: "so", level: 2, label: "Sales order", say: "A customer ordered goods. They are still yours and still on the shelf, but they are promised: Qty reserved goes up and Qty available goes down.",
       run: function (s, q) { s.soOrdered += q; } },
-    { group: "Selling", id: "si", label: "Sales invoice", say: function () { return invoiceDelivers
+    { group: "Selling", id: "si", level: 0, label: "Sales invoice", say: function () { return invoiceDelivers
         ? "The invoice passes ownership to the customer, and because it also acts as delivery note the goods leave the shelf at the same moment."
         : "The invoice passes ownership to the customer (Qty owned goes down), but the goods are still on your shelf: you now hold stock that is not yours, shown in Qty to deliver."; },
       run: function (s, q) {
         var linked = Math.min(q, Math.max(0, s.soOrdered - s.soInvoiced)); s.soInvoiced += linked;
         if (invoiceDelivers) { s.onHand -= q; s.soDelivered += Math.min(q, Math.max(0, s.soOrdered - s.soDelivered)); } else s.toDeliver += q;
       } },
-    { group: "Selling", id: "dn", label: "Delivery note", say: "Goods physically left. Qty on hand goes down and Qty to deliver goes down. No money is involved: a delivery note never touches the accounts.",
+    { group: "Selling", id: "dn", level: 0, label: "Delivery note", say: "Goods physically left. Qty on hand goes down and Qty to deliver goes down. No money is involved: a delivery note never touches the accounts.",
       run: function (s, q) { s.onHand -= q; s.toDeliver -= q; s.soDelivered += Math.min(q, Math.max(0, s.soOrdered - s.soDelivered)); } },
-    { group: "Other", id: "wo", label: "Inventory write-off", say: "Stock was lost, damaged or used up. It leaves the shelf and it is no longer yours: Qty on hand and Qty owned both go down.",
+    { group: "Other", id: "wo", level: 1, label: "Inventory write-off", say: "Stock was lost, damaged or used up. It leaves the shelf and it is no longer yours: Qty on hand and Qty owned both go down.",
       run: function (s, q) { s.onHand -= q; } },
   ];
 
   var COLUMNS = [
-    { id: "onHand", label: "Qty on hand", note: "physically in your warehouse" },
-    { id: "toReceive", label: "Qty to receive", note: "bought, not yet arrived" },
-    { id: "toDeliver", label: "Qty to deliver", note: "sold, not yet handed over" },
-    { id: "owned", label: "Qty owned", note: "on hand + to receive − to deliver", strong: true },
-    { id: "reserved", label: "Qty reserved", note: "on sales orders, not yet invoiced or delivered" },
-    { id: "available", label: "Qty available", note: "on hand − to deliver − reserved" },
-    { id: "onOrder", label: "Qty on order", note: "on purchase orders, not yet invoiced or received" },
-    { id: "toBeAvailable", label: "Qty to be available", note: "available + to receive + on order" },
-    { id: "desired", label: "Qty desired", note: "the reorder point you set" },
-    { id: "toOrder", label: "Qty to order", note: "desired − to be available" },
+    { id: "onHand", level: 0, label: "Qty on hand", note: "physically in your warehouse" },
+    { id: "toReceive", level: 0, label: "Qty to receive", note: "bought, not yet arrived" },
+    { id: "toDeliver", level: 0, label: "Qty to deliver", note: "sold, not yet handed over" },
+    { id: "owned", level: 0, label: "Qty owned", note: "on hand + to receive − to deliver", strong: true },
+    { id: "reserved", level: 2, label: "Qty reserved", note: "on sales orders, not yet invoiced or delivered" },
+    { id: "available", level: 2, label: "Qty available", note: "on hand − to deliver − reserved" },
+    { id: "onOrder", level: 2, label: "Qty on order", note: "on purchase orders, not yet invoiced or received" },
+    { id: "toBeAvailable", level: 2, label: "Qty to be available", note: "available + to receive + on order" },
+    { id: "desired", level: 3, label: "Qty desired", note: "the reorder point you set" },
+    { id: "toOrder", level: 3, label: "Qty to order", note: "desired − to be available" },
   ];
 
   function act(action) {
@@ -82,7 +89,9 @@ Kit.widget("inventory-qty", function (root) {
 
   function render() {
     var now = figures(state);
+    var level = levels.level();
     Kit.clear(frame.body);
+    frame.body.appendChild(levels.element);
     Kit.clear(frame.actions);
     frame.actions.appendChild(h("button.widget-btn.widget-btn-quiet", { type: "button", disabled: !log.length, onclick: function () { reset(); render(); } }, "Start again"));
 
@@ -91,15 +100,17 @@ Kit.widget("inventory-qty", function (root) {
 
     frame.body.appendChild(h("div.flex.flex-wrap.items-end.gap-x-6.gap-y-3",
       h("label", h("span.widget-label", "Quantity for the next document"), qtyInput),
-      h("label", h("span.widget-label", "Reorder point (Qty desired)"), desiredInput)));
+      level >= 3 ? h("label", h("span.widget-label", "Reorder point (Qty desired)"), desiredInput) : null));
 
     ["Buying", "Selling", "Other"].forEach(function (group) {
-      var buttons = ACTIONS.filter(function (a) { return a.group === group; }).map(function (action) {
+      var buttons = ACTIONS.filter(function (a) { return a.group === group && a.level <= level; }).map(function (action) {
         return h("button.widget-btn", { type: "button", onclick: function () { act(action); } }, "+ " + action.label);
       });
+      if (!buttons.length) return;
       var option = null;
-      if (group === "Buying") option = h("label.flex.items-center.gap-1.5.text-xs.text-slate-600", h("input", { type: "checkbox", checked: invoiceReceives, onchange: function (e) { invoiceReceives = e.target.checked; } }), "Invoice also acts as goods receipt");
-      if (group === "Selling") option = h("label.flex.items-center.gap-1.5.text-xs.text-slate-600", h("input", { type: "checkbox", checked: invoiceDelivers, onchange: function (e) { invoiceDelivers = e.target.checked; } }), "Invoice also acts as delivery note");
+      if (level < 1) option = null;
+      else if (group === "Buying") option = h("label.flex.items-center.gap-1.5.text-xs.text-slate-600", h("input", { type: "checkbox", checked: invoiceReceives, onchange: function (e) { invoiceReceives = e.target.checked; } }), "Invoice also acts as goods receipt");
+      else if (group === "Selling") option = h("label.flex.items-center.gap-1.5.text-xs.text-slate-600", h("input", { type: "checkbox", checked: invoiceDelivers, onchange: function (e) { invoiceDelivers = e.target.checked; } }), "Invoice also acts as delivery note");
       frame.body.appendChild(h("div", h("div.widget-label", group), h("div.flex.flex-wrap.items-center.gap-2", buttons, option)));
     });
 
@@ -109,17 +120,20 @@ Kit.widget("inventory-qty", function (root) {
       say.appendChild(h("strong", last.label + " for " + qty(last.q) + ". "));
       say.appendChild(document.createTextNode(text));
     } else {
-      say.appendChild(document.createTextNode("Start with an empty shelf. A typical purchase is: purchase order, then purchase invoice, then goods receipt. A typical sale is: sales order, then sales invoice, then delivery note. Try them in a different order too."));
+      say.appendChild(document.createTextNode(level < 2
+        ? "Start with an empty shelf. An invoice changes who owns the goods. A goods receipt or delivery note changes where they are. Click a purchase invoice, then a goods receipt, then a sales invoice, then a delivery note, and watch which number each one moves."
+        : "A typical purchase is: purchase order, then purchase invoice, then goods receipt. A typical sale is: sales order, then sales invoice, then delivery note. Try them in a different order too."));
     }
     frame.body.appendChild(say);
 
-    var cards = h("div.grid.grid-cols-2.gap-2.sm:grid-cols-3.lg:grid-cols-5");
+    var cards = h("div.grid.grid-cols-2.gap-2", { class: level < 2 ? "sm:grid-cols-4" : "sm:grid-cols-3 lg:grid-cols-5" });
     frame.body.appendChild(cards);
 
     function renderCards() {
       var f = figures(state);
       Kit.clear(cards);
       COLUMNS.forEach(function (column) {
+        if (column.level > level) return;
         var value = f[column.id];
         var delta = last ? last.after[column.id] - last.before[column.id] : 0;
         var blank = (column.id === "toOrder" || column.id === "desired") && value === 0;
@@ -141,12 +155,12 @@ Kit.widget("inventory-qty", function (root) {
       frame.body.appendChild(h("div.widget-panel",
         h("div.widget-panel-title", "What you recorded"),
         h("div.overflow-x-auto", h("table",
-          h("thead", h("tr", h("th", "Document"), h("th.num", "Qty"), h("th.num", "On hand"), h("th.num", "To receive"), h("th.num", "To deliver"), h("th.num", "Owned"), h("th.num", "Reserved"), h("th.num", "On order"))),
+          h("thead", h("tr", h("th", "Document"), h("th.num", "Qty"), h("th.num", "On hand"), h("th.num", "To receive"), h("th.num", "To deliver"), h("th.num", "Owned"), level >= 2 ? [h("th.num", "Reserved"), h("th.num", "On order")] : null)),
           h("tbody", log.map(function (entry) {
             function d(id) { var x = entry.after[id] - entry.before[id]; return h("td.num", { class: x > 0 ? "text-emerald-700" : x < 0 ? "text-rose-600" : "text-slate-300" }, x ? (x > 0 ? "+" : "−") + qty(Math.abs(x)) : "·"); }
-            return h("tr", h("td", entry.label), h("td.num", qty(entry.q)), d("onHand"), d("toReceive"), d("toDeliver"), d("owned"), d("reserved"), d("onOrder"));
+            return h("tr", h("td", entry.label), h("td.num", qty(entry.q)), d("onHand"), d("toReceive"), d("toDeliver"), d("owned"), level >= 2 ? [d("reserved"), d("onOrder")] : null);
           })),
-          h("tfoot", h("tr.font-semibold", h("td", "Now"), h("td"), h("td.num", qty(now.onHand)), h("td.num", qty(now.toReceive)), h("td.num", qty(now.toDeliver)), h("td.num", qty(now.owned)), h("td.num", qty(now.reserved)), h("td.num", qty(now.onOrder))))))));
+          h("tfoot", h("tr.font-semibold", h("td", "Now"), h("td"), h("td.num", qty(now.onHand)), h("td.num", qty(now.toReceive)), h("td.num", qty(now.toDeliver)), h("td.num", qty(now.owned)), level >= 2 ? [h("td.num", qty(now.reserved)), h("td.num", qty(now.onOrder))] : null))))));
     }
   }
 

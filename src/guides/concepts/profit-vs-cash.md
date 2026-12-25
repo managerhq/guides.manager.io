@@ -23,7 +23,7 @@ Four things move cash without touching profit, or profit without touching cash:
 
 **Cash basis** counts income when the money arrives and expenses when the money leaves. Some tax authorities let small businesses report this way.
 
-The example below is the same business counted both ways. Move the dates and the size of the first payment.
+The example below is the same business counted both ways. It starts with one invoice: change the month it is issued and the month it is paid. Then use the "+ Add" button at the top to add part payments, and after that a supplier bill and rent.
 
 <div data-widget="cash-accrual"></div>
 

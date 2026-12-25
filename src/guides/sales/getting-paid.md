@@ -54,7 +54,7 @@ When money is credited to a customer without naming an invoice, Manager applies 
 
 Naming an invoice on the line overrides this for that amount.
 
-Try it. The customer below has three unpaid invoices. Enter an amount received and see where it goes.
+Try it. The customer below has three unpaid invoices. Enter an amount received and see where it goes. Then use the "+ Add" button at the top to name an invoice on the receipt line.
 
 <div data-widget="allocation"></div>
 

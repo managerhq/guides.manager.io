@@ -17,9 +17,17 @@ Kit.widget("allocation", function (root) {
   var targetSelect = h("select.widget-input.!w-44", { onchange: function () { target = targetSelect.value; render(); } },
     h("option", { value: "" }, "Automatic"), INVOICES.map(function (i) { return h("option", { value: i.ref }, i.ref); }));
   var output = h("div.space-y-4");
+  var targetLabel = h("label", { style: "display:none" }, h("span.widget-label", "Invoice on the receipt line"), targetSelect);
+  // Starts with automatic matching only. The reader can add naming an invoice on the receipt line.
+  var levels = Kit.levels(["the basics", "naming an invoice"], function (level) {
+    targetLabel.style.display = level >= 1 ? "" : "none";
+    if (level < 1) { target = ""; targetSelect.value = ""; }
+    render();
+  });
+  frame.body.appendChild(levels.element);
   frame.body.appendChild(h("div.flex.flex-wrap.items-end.gap-4",
     h("label", h("span.widget-label", "Amount received"), amountInput),
-    h("label", h("span.widget-label", "Invoice on the receipt line"), targetSelect),
+    targetLabel,
     h("div.flex.gap-2", [300, 700, 1350, 1500].map(function (v) {
       return h("button.widget-btn", { type: "button", onclick: function () { amount = v; amountInput.value = v; render(); } }, money(v, false, 0));
     }))));

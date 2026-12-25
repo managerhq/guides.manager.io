@@ -1,5 +1,6 @@
 // Bank reconciliation practice: the bank statement on the left, the same account in Manager on the right.
-// Three things are wrong in Manager. Fix them until the discrepancy is zero.
+// It starts with one thing wrong in Manager (a bank fee not recorded). The reader adds a mistyped amount,
+// then a cheque the bank has not processed. Fix them until the discrepancy is zero.
 // Manager's rule: discrepancy = statement balance - total of transactions cleared on or before the statement date.
 Kit.widget("reconciliation", function (root) {
   "use strict";
@@ -21,10 +22,16 @@ Kit.widget("reconciliation", function (root) {
     { date: "28 Jun", text: "Cheque 114 to a supplier", amount: -300, cleared: true },
   ];
   var rows, message;
+  var levels = Kit.levels(["the basics", "a mistyped amount", "a cheque not yet banked"], function () { reset(); render(); });
 
   function reset() {
-    rows = START.map(function (r) { return Object.assign({}, r); });
-    message = "Three things are wrong on the Manager side. Compare the two lists line by line and use the buttons to fix what you find.";
+    var level = levels.level();
+    rows = START.filter(function (r) { return level >= 2 || r.text.indexOf("Cheque") !== 0; }).map(function (r) {
+      var copy = Object.assign({}, r);
+      if (level < 1 && copy.text === "Office supplies") copy.amount = -45;
+      return copy;
+    });
+    message = ["One thing is", "Two things are", "Three things are"][level] + " wrong on the Manager side. Compare the two lists line by line and use the buttons to fix what you find.";
   }
   reset();
 
@@ -39,8 +46,10 @@ Kit.widget("reconciliation", function (root) {
     var pending = sum(rows.filter(function (r) { return !r.cleared; }));
     var discrepancy = statementBalance - cleared;
 
+    var level = levels.level();
     Kit.clear(frame.body);
     Kit.clear(frame.actions);
+    frame.body.appendChild(levels.element);
     frame.actions.appendChild(h("button.widget-btn.widget-btn-quiet", { type: "button", onclick: function () { reset(); render(); } }, "Start again"));
 
     var left = h("div.widget-panel",
@@ -61,7 +70,7 @@ Kit.widget("reconciliation", function (root) {
         var match = onStatement(r.text);
         var buttons = [];
         if (!r.fixed) {
-          buttons.push(h("button.widget-btn.!px-2.!py-0.5.!text-xs", { type: "button", onclick: function () {
+          if (level >= 2) buttons.push(h("button.widget-btn.!px-2.!py-0.5.!text-xs", { type: "button", onclick: function () {
             r.cleared = !r.cleared;
             message = r.cleared ? "“" + r.text + "” is marked as cleared again, so it counts towards the cleared balance."
               : "“" + r.text + "” is now pending. It stays in your books on " + r.date + " but is left out of the cleared balance until the bank processes it.";
@@ -71,7 +80,7 @@ Kit.widget("reconciliation", function (root) {
             message = "Amount corrected from " + money(Math.abs(r.amount)) + " to " + money(Math.abs(match.amount)) + ". Two swapped digits always give a difference that divides by 9.";
             r.amount = match.amount; render();
           } }, "Correct the amount"));
-          buttons.push(h("button.widget-btn.!px-2.!py-0.5.!text-xs", { type: "button", onclick: function () {
+          if (level >= 2) buttons.push(h("button.widget-btn.!px-2.!py-0.5.!text-xs", { type: "button", onclick: function () {
             rows.splice(index, 1);
             message = "You deleted “" + r.text + "”. Delete only transactions that never happened, such as duplicates.";
             render();
@@ -96,7 +105,8 @@ Kit.widget("reconciliation", function (root) {
       h("div.ml-auto.rounded.px-2.5.py-1.text-sm.font-bold.text-white", { class: done ? "bg-emerald-600" : "bg-rose-500" }, done ? "Reconciled" : "Not reconciled")));
 
     frame.body.appendChild(h("div.widget-say", done
-      ? "Reconciled. The books say " + money(cleared + pending) + " and the bank says " + money(statementBalance) + ". Both are right: the difference is the cheque the supplier has not banked yet."
+      ? (pending ? "Reconciled. The books say " + money(cleared + pending) + " and the bank says " + money(statementBalance) + ". Both are right: the difference is the cheque the supplier has not banked yet."
+        : "Reconciled. Everything the bank processed is in Manager with the same amount, so the cleared balance equals the statement balance." + (level < 2 ? " Add the next complication to practise something harder." : ""))
       : message));
   }
   render();

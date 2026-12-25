@@ -40,7 +40,11 @@ The one to remember:
 
 ## Try it
 
-Record documents for one item and watch the columns. Start with a purchase order, a purchase invoice and a goods receipt, then a sales order, a sales invoice and a delivery note. Then try them out of order: deliver before you invoice, or invoice before the goods arrive.
+Record documents for one item and watch the numbers.
+
+The example starts with the four documents and four quantities that matter most. Click a purchase invoice, a goods receipt, a sales invoice and a delivery note, then try them out of order: deliver before you invoice, or invoice before the goods arrive.
+
+When that is clear, use the "+ Add" button at the top of the example to bring in invoices that move stock in one step, then orders, then reordering.
 
 <div data-widget="inventory-qty"></div>
 
