@@ -1,0 +1,94 @@
+---
+title: Purchase invoices
+description: Enter the bills suppliers send you, so that the expense counts on the right date and you know what you owe.
+order: 2
+---
+A purchase invoice is a bill from a supplier that you will pay later. You do not create it: the supplier does. You enter it into Manager so that your books show the expense and the debt.
+
+Switch on `Suppliers` and `Purchase Invoices` with `Customize`.
+
+## Enter a purchase invoice
+
+Open `Purchase Invoices` and click `New Purchase Invoice`.
+
+| Field | What to enter |
+|---|---|
+| `Issue date` | The date printed on the supplier's invoice |
+| `Due date` | `Immediate`, `Net` a number of days, or `By` a date |
+| `Reference` | The supplier's invoice number |
+| `Supplier` | Who it is from |
+| `Purchase Quote`, `Purchase Order` | Optional links |
+| `Description` | Optional |
+
+The lines:
+
+| Column | What to enter |
+|---|---|
+| `Item` | An inventory item or non-inventory item, if you use them |
+| `Account` | What the purchase was: an expense account, or an asset such as `Fixed assets, at cost` |
+| `Description` | Optional detail |
+| `Qty`, `Unit price` | Quantity and price each |
+| `Discount` | If the discount column is on |
+| `Tax Code` | The tax on the line, if you can claim it back |
+| `Project`, `Division` | If you use them |
+
+Options below the lines:
+
+| Option | What it does |
+|---|---|
+| `Amounts are tax inclusive` | The prices you typed include tax |
+| `Freight-in` | Adds shipping and similar costs to the cost of the inventory items on the invoice. See [Inventory costing](/inventory/costing/) |
+| `Withholding tax` | If you must withhold tax when paying this supplier |
+| `Also acts as goods receipt` | For inventory items: the goods arrived with this invoice. See [The quantities Manager tracks](/inventory/quantities/) |
+| `Closed invoice` | Hides the invoice from lists where you choose an invoice |
+
+Click `Create`.
+
+::: tip Attach the original
+After saving, attach a scan or photo of the supplier's invoice from the view screen. You will always be able to find it, and your accountant can see it without asking.
+:::
+
+## What it does to your accounts
+
+A bill for 500 of repairs plus 10% tax:
+
+| Account | Debit | Credit |
+|---|--:|--:|
+| Repairs and maintenance | 500.00 | |
+| Tax payable | 50.00 | |
+| Accounts payable (the supplier) | | 550.00 |
+
+The tax you paid reduces what you owe the tax authority, which is why it is a debit to `Tax payable`.
+
+If a line has an inventory item, the amount goes to `Inventory on hand` instead of an expense. It becomes an expense when the goods are sold.
+
+## What to choose as the account
+
+| The bill is for | Account |
+|---|---|
+| A running cost: rent, power, phone, repairs | The expense account |
+| Goods for resale that you track as stock | Choose the inventory item on the line |
+| Equipment, vehicles, furniture | `Fixed assets, at cost`, then the asset. Create the asset first on the `Fixed Assets` tab |
+| Something you will charge on to a customer | `Billable expenses`, then the customer. See [Billable time and expenses](/sales/billable-time/) |
+| A cost covering future months, such as annual insurance | A "Prepaid expenses" asset account, released month by month with a [journal entry](/accountants/journal-entries/) |
+
+## Statuses
+
+The same as for sales invoices, from your side:
+
+| Status | Meaning |
+|---|---|
+| `Coming due` | Unpaid, not yet due |
+| `Overdue` | Unpaid, past the due date |
+| `Paid in full` | Nothing left to pay |
+| `Overpaid` | You paid more than the invoice total |
+
+Paying is covered in [Paying suppliers](/purchases/paying-suppliers/).
+
+## Bills that repeat
+
+Rent, subscriptions and leases can be set up as recurring purchase invoices under `Settings` → `Recurring Transactions`. See [Recurring transactions](/customize/recurring-transactions/).
+
+## Entering many bills quickly
+
+`Batch Create` on the `Purchase Invoices` tab lets you paste rows from a spreadsheet. See [Lists and bulk tools](/customize/lists-and-bulk-tools/).

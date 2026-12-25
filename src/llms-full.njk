@@ -1,0 +1,19 @@
+---
+permalink: /llms-full.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }}: all guides
+
+Guides that teach how to use Manager.io accounting software. Names of buttons, tabs, fields and accounts in Manager are written in `code style`, exactly as they appear on screen in English.
+{% for guide in collections.guides %}
+
+---
+
+# {{ guide.data.title }}
+
+Source: {{ site.url }}{{ guide.url }}
+{% if guide.data.description %}
+{{ guide.data.description }}
+{% endif %}
+{{ guide.rawInput | portable | safe }}
+{% endfor %}

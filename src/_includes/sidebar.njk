@@ -1,0 +1,19 @@
+{# The menu of all guides, grouped by section. The current section is open. #}
+<nav class="guide-menu text-[0.95rem] lg:text-sm" aria-label="Guides">
+    {% for item in sections %}
+    {% set pages = collections.guides | inSection(item.slug) %}
+    {% if pages.length %}
+    <details class="group border-b border-slate-100 py-1"{% if item.slug == section %} open{% endif %}>
+        <summary class="flex cursor-pointer list-none items-center justify-between rounded py-2 font-semibold text-slate-800 hover:text-indigo-700">
+            <span>{{ item.title }}</span>
+            <svg class="h-3 w-3 flex-none text-slate-400 transition-transform group-open:rotate-90" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 2 4 4-4 4"/></svg>
+        </summary>
+        <ul class="mb-3 mt-1 space-y-0.5 border-l border-slate-200">
+            {% for guide in pages %}
+            <li><a href="{{ guide.url }}"{% if guide.url == page.url %} aria-current="page"{% endif %}>{{ guide.data.navTitle or guide.data.title }}</a></li>
+            {% endfor %}
+        </ul>
+    </details>
+    {% endif %}
+    {% endfor %}
+</nav>

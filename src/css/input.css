@@ -5,3 +5,188 @@
 @view-transition {
     navigation: auto;
 }
+
+html {
+    scroll-padding-top: 5.5rem;
+}
+
+/* ---------- Guide text ---------- */
+
+.guide {
+    @apply prose-headings:font-semibold prose-headings:tracking-tight prose-h1:mb-4 prose-h1:text-4xl prose-h2:mt-12 prose-h2:border-t prose-h2:border-slate-200 prose-h2:pt-8 prose-a:font-medium prose-a:text-indigo-700 prose-a:no-underline hover:prose-a:underline hover:prose-a:underline-offset-4 prose-img:rounded-lg;
+}
+
+.guide .lead {
+    @apply mb-8 mt-0 text-xl leading-8 text-slate-600;
+}
+
+/* Names of buttons, tabs, fields and accounts are written as `code` and shown as small labels. */
+.guide :not(pre) > code {
+    @apply whitespace-nowrap rounded border border-slate-200 bg-slate-50 px-1.5 py-0.5 font-sans text-[0.875em] font-medium text-slate-800 before:content-none after:content-none;
+}
+
+.guide a > code {
+    @apply text-indigo-700;
+}
+
+.guide pre {
+    @apply rounded-lg border border-slate-200 bg-slate-50 text-slate-800;
+}
+
+.table-wrap {
+    @apply my-6 overflow-x-auto rounded-lg border border-slate-200;
+}
+
+.guide .table-wrap table {
+    @apply my-0 text-[0.9rem];
+}
+
+.guide thead {
+    @apply border-b border-slate-200 bg-slate-50;
+}
+
+.guide th {
+    @apply whitespace-nowrap px-3 py-2 text-left font-semibold text-slate-700;
+}
+
+.guide td {
+    @apply px-3 py-2 align-top;
+}
+
+.guide th[style*="right"],
+.guide td[style*="right"] {
+    @apply whitespace-nowrap tabular-nums;
+}
+
+/* Boxes written in Markdown as ::: tip ... ::: */
+.box {
+    @apply my-6 rounded-lg border-l-4 px-5 py-4;
+}
+
+.box-title {
+    @apply text-xs font-bold uppercase tracking-wide;
+}
+
+.box-body > :first-child {
+    @apply mt-1.5;
+}
+
+.box-body > :last-child {
+    @apply mb-0;
+}
+
+.box-note { @apply border-slate-400 bg-slate-50; }
+.box-note .box-title { @apply text-slate-600; }
+.box-tip { @apply border-emerald-500 bg-emerald-50; }
+.box-tip .box-title { @apply text-emerald-800; }
+.box-warning { @apply border-amber-500 bg-amber-50; }
+.box-warning .box-title { @apply text-amber-800; }
+.box-example { @apply border-sky-500 bg-sky-50; }
+.box-example .box-title { @apply text-sky-800; }
+.box-accountant { @apply border-violet-500 bg-violet-50; }
+.box-accountant .box-title { @apply text-violet-800; }
+.box-owner { @apply border-teal-500 bg-teal-50; }
+.box-owner .box-title { @apply text-teal-800; }
+.box-manager { @apply border-rose-400 bg-rose-50; }
+.box-manager .box-title { @apply text-rose-800; }
+
+/* ---------- Menu ---------- */
+
+.guide-menu summary::-webkit-details-marker {
+    display: none;
+}
+
+.guide-menu li > a {
+    @apply -ml-px block border-l border-transparent py-1 pl-3.5 text-slate-600 hover:border-slate-400 hover:text-slate-900;
+}
+
+.guide-menu li > a[aria-current="page"] {
+    @apply border-indigo-600 font-semibold text-indigo-700;
+}
+
+#toc a.active {
+    @apply border-indigo-600 text-indigo-700;
+}
+
+/* ---------- Interactive examples ---------- */
+
+.widget {
+    @apply my-8 overflow-hidden rounded-xl border border-slate-300 bg-white text-sm text-slate-700 shadow-sm;
+}
+
+.widget-head {
+    @apply flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-slate-200 bg-slate-50 px-4 py-2.5;
+}
+
+.widget-badge {
+    @apply rounded bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-amber-800;
+}
+
+.widget-title {
+    @apply font-semibold text-slate-900;
+}
+
+.widget-body {
+    @apply space-y-4 p-4;
+}
+
+.widget-btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-indigo-400 hover:bg-indigo-50 hover:text-indigo-800 disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-slate-300 disabled:hover:bg-white disabled:hover:text-slate-700;
+}
+
+.widget-btn-primary {
+    @apply border-indigo-600 bg-indigo-600 text-white hover:border-indigo-500 hover:bg-indigo-500 hover:text-white;
+}
+
+.widget-btn-quiet {
+    @apply border-transparent bg-transparent text-slate-500 shadow-none hover:border-transparent hover:bg-slate-100 hover:text-slate-800;
+}
+
+.widget-input {
+    @apply w-full rounded-md border border-slate-300 bg-white px-2.5 py-1.5 text-sm text-slate-900 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200;
+}
+
+.widget-label {
+    @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-500;
+}
+
+.widget table {
+    @apply w-full border-collapse text-sm;
+}
+
+.widget th {
+    @apply border-b border-slate-200 px-2.5 py-1.5 text-left text-xs font-semibold uppercase tracking-wide text-slate-500;
+}
+
+.widget td {
+    @apply border-b border-slate-100 px-2.5 py-1.5 align-top;
+}
+
+.widget .num {
+    @apply whitespace-nowrap text-right tabular-nums;
+}
+
+.widget-panel {
+    @apply rounded-lg border border-slate-200 bg-white;
+}
+
+.widget-panel-title {
+    @apply border-b border-slate-200 bg-slate-50 px-3 py-1.5 text-xs font-bold uppercase tracking-wide text-slate-600;
+}
+
+.widget-say {
+    @apply rounded-lg bg-indigo-50 px-3.5 py-2.5 leading-6 text-indigo-950;
+}
+
+@keyframes flash {
+    from { background-color: theme(colors.amber.200); }
+    to { background-color: transparent; }
+}
+
+.flash {
+    animation: flash 1.2s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .flash { animation: none; }
+}

@@ -1,0 +1,16 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }}
+
+> Guides that teach how to use Manager.io accounting software (desktop, server and cloud editions): setup, everyday bookkeeping, inventory, tax, multi-currency, reports, and how its double-entry ledger works.
+
+Every guide is also available as Markdown: add `index.md` to its address. All guides in one file: {{ site.url }}/llms-full.txt
+
+Names of buttons, tabs, fields and accounts in Manager are written in `code style`, exactly as they appear on screen in English.
+{% for item in sections %}{% set pages = collections.guides | inSection(item.slug) %}{% if pages.length %}
+## {{ item.title }}
+
+{% for guide in pages %}- [{{ guide.data.title }}]({{ site.url }}{{ guide.url }}index.md){% if guide.data.description %}: {{ guide.data.description }}{% endif %}
+{% endfor %}{% endif %}{% endfor %}

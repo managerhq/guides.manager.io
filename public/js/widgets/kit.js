@@ -1,0 +1,106 @@
+// Shared helpers for the interactive examples. Each example is a file in this folder that calls
+// Kit.widget("name", build): build(root) fills every <div data-widget="name"></div> on the page.
+window.Kit = (function () {
+  "use strict";
+
+  // h("div.class-a.class-b", { onclick: fn, title: "x" }, child, child…) -> element
+  function h(spec, attributes) {
+    var parts = spec.split(".");
+    var element = document.createElement(parts[0] || "div");
+    if (parts.length > 1) element.className = parts.slice(1).join(" ");
+    var children = Array.prototype.slice.call(arguments, 1);
+    if (attributes && typeof attributes === "object" && !attributes.nodeType && !Array.isArray(attributes)) {
+      children.shift();
+      Object.keys(attributes).forEach(function (key) {
+        var value = attributes[key];
+        if (value === null || value === undefined || value === false) return;
+        if (key.slice(0, 2) === "on") element.addEventListener(key.slice(2), value);
+        else if (key === "class") element.className += (element.className ? " " : "") + value;
+        else if (key === "html") element.innerHTML = value;
+        else if (key in element && key !== "list") { try { element[key] = value; } catch (e) { element.setAttribute(key, value); } }
+        else element.setAttribute(key, value);
+      });
+    }
+    append(element, children);
+    return element;
+  }
+
+  function append(element, children) {
+    children.forEach(function (child) {
+      if (child === null || child === undefined || child === false) return;
+      if (Array.isArray(child)) append(element, child);
+      else element.appendChild(child.nodeType ? child : document.createTextNode(String(child)));
+    });
+  }
+
+  function clear(element) {
+    while (element.firstChild) element.removeChild(element.firstChild);
+    return element;
+  }
+
+  // 1234.5 -> "1,234.50"; zero shows as "-" when dash is true.
+  function money(value, dash, decimals) {
+    var rounded = round(value, decimals === undefined ? 2 : decimals);
+    if (dash && rounded === 0) return "–";
+    var text = Math.abs(rounded).toLocaleString("en-US", { minimumFractionDigits: decimals === undefined ? 2 : decimals, maximumFractionDigits: decimals === undefined ? 2 : decimals });
+    return rounded < 0 ? "(" + text + ")" : text;
+  }
+
+  function qty(value) {
+    return (Math.round(value * 1000) / 1000).toLocaleString("en-US");
+  }
+
+  function round(value, decimals) {
+    var factor = Math.pow(10, decimals === undefined ? 2 : decimals);
+    return Math.round((value + Number.EPSILON * Math.sign(value)) * factor) / factor;
+  }
+
+  // The frame every example shares: a header with a title and a body.
+  function frame(root, title) {
+    clear(root);
+    root.classList.add("widget", "not-prose");
+    var actions = h("div.ml-auto.flex.flex-wrap.gap-2");
+    var body = h("div.widget-body");
+    root.appendChild(h("div.widget-head", h("span.widget-badge", "Try it"), h("span.widget-title", title), actions));
+    root.appendChild(body);
+    return { body: body, actions: actions };
+  }
+
+  function flash(element) {
+    element.classList.remove("flash");
+    void element.offsetWidth; // restart the animation
+    element.classList.add("flash");
+  }
+
+  function widget(name, build) {
+    function start() {
+      document.querySelectorAll('[data-widget="' + name + '"]').forEach(function (root) {
+        if (root.dataset.ready) return;
+        root.dataset.ready = "1";
+        try { build(root); } catch (error) {
+          root.textContent = "This interactive example could not start.";
+          if (window.console) console.error(error);
+        }
+      });
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+    else start();
+  }
+
+  // A labelled number field. Returns { element, input, value() }.
+  function numberField(label, value, options) {
+    options = options || {};
+    var input = h("input.widget-input", { type: "number", value: value, step: options.step || "any", min: options.min, max: options.max, inputMode: "decimal" });
+    var element = h("label.block", h("span.widget-label", label), input);
+    return { element: element, input: input, value: function () { var n = parseFloat(input.value); return isFinite(n) ? n : 0; } };
+  }
+
+  function select(label, options, value) {
+    var input = h("select.widget-input", options.map(function (option) {
+      return h("option", { value: option.value, selected: option.value === value }, option.label);
+    }));
+    return { element: h("label.block", h("span.widget-label", label), input), input: input, value: function () { return input.value; } };
+  }
+
+  return { h: h, clear: clear, money: money, qty: qty, round: round, frame: frame, flash: flash, widget: widget, numberField: numberField, select: select };
+})();

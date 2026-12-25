@@ -1,0 +1,15 @@
+---
+pagination:
+  data: collections.guides
+  size: 1
+  alias: guide
+permalink: "{{ guide.url }}index.md"
+eleventyExcludeFromCollections: true
+---
+# {{ guide.data.title }}
+
+Source: {{ site.url }}{{ guide.url }}
+{% if guide.data.description %}
+{{ guide.data.description }}
+{% endif %}
+{{ guide.rawInput | portable | safe }}

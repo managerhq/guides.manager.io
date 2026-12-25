@@ -1,0 +1,103 @@
+// Bank reconciliation practice: the bank statement on the left, the same account in Manager on the right.
+// Three things are wrong in Manager. Fix them until the discrepancy is zero.
+// Manager's rule: discrepancy = statement balance - total of transactions cleared on or before the statement date.
+Kit.widget("reconciliation", function (root) {
+  "use strict";
+  var h = Kit.h, money = Kit.money;
+  var frame = Kit.frame(root, "Reconcile the June statement");
+
+  var STATEMENT = [
+    { date: "1 Jun", text: "Opening balance", amount: 5000 },
+    { date: "3 Jun", text: "Rent", amount: -800 },
+    { date: "12 Jun", text: "Blue Harbour Café", amount: 1200 },
+    { date: "19 Jun", text: "Office supplies", amount: -45 },
+    { date: "30 Jun", text: "Account fee", amount: -15 },
+  ];
+  var START = [
+    { date: "1 Jun", text: "Opening balance", amount: 5000, cleared: true, fixed: true },
+    { date: "3 Jun", text: "Rent", amount: -800, cleared: true },
+    { date: "12 Jun", text: "Blue Harbour Café", amount: 1200, cleared: true },
+    { date: "19 Jun", text: "Office supplies", amount: -54, cleared: true },
+    { date: "28 Jun", text: "Cheque 114 to a supplier", amount: -300, cleared: true },
+  ];
+  var rows, message;
+
+  function reset() {
+    rows = START.map(function (r) { return Object.assign({}, r); });
+    message = "Three things are wrong on the Manager side. Compare the two lists line by line and use the buttons to fix what you find.";
+  }
+  reset();
+
+  function sum(list) { return list.reduce(function (t, r) { return t + r.amount; }, 0); }
+  function onStatement(text) { return STATEMENT.filter(function (s) { return s.text === text; })[0]; }
+  function inManager(text) { return rows.filter(function (r) { return r.text === text; })[0]; }
+  function signed(v) { return (v < 0 ? "−" : "") + money(Math.abs(v)); }
+
+  function render() {
+    var statementBalance = sum(STATEMENT);
+    var cleared = sum(rows.filter(function (r) { return r.cleared; }));
+    var pending = sum(rows.filter(function (r) { return !r.cleared; }));
+    var discrepancy = statementBalance - cleared;
+
+    Kit.clear(frame.body);
+    Kit.clear(frame.actions);
+    frame.actions.appendChild(h("button.widget-btn.widget-btn-quiet", { type: "button", onclick: function () { reset(); render(); } }, "Start again"));
+
+    var left = h("div.widget-panel",
+      h("div.widget-panel-title", "Bank statement, 30 June"),
+      h("table", h("tbody", STATEMENT.map(function (s) {
+        var missing = !inManager(s.text);
+        return h("tr", h("td.text-slate-500.whitespace-nowrap", s.date), h("td", s.text,
+          missing ? h("button.widget-btn.mt-1.block.!px-2.!py-0.5.!text-xs", { type: "button", onclick: function () {
+            rows.push({ date: s.date, text: s.text, amount: s.amount, cleared: true });
+            message = "You recorded “" + s.text + "” in Manager as a payment. Banks often add fees and interest that you only learn about from the statement.";
+            render();
+          } }, "Record in Manager") : null), h("td.num", signed(s.amount)));
+      })), h("tfoot", h("tr.font-bold", h("td", { colSpan: 2 }, "Statement balance"), h("td.num", money(statementBalance))))));
+
+    var right = h("div.widget-panel",
+      h("div.widget-panel-title", "The same account in Manager"),
+      h("table", h("tbody", rows.map(function (r, index) {
+        var match = onStatement(r.text);
+        var buttons = [];
+        if (!r.fixed) {
+          buttons.push(h("button.widget-btn.!px-2.!py-0.5.!text-xs", { type: "button", onclick: function () {
+            r.cleared = !r.cleared;
+            message = r.cleared ? "“" + r.text + "” is marked as cleared again, so it counts towards the cleared balance."
+              : "“" + r.text + "” is now pending. It stays in your books on " + r.date + " but is left out of the cleared balance until the bank processes it.";
+            render();
+          } }, r.cleared ? "Set pending" : "Set cleared"));
+          if (match && match.amount !== r.amount) buttons.push(h("button.widget-btn.!px-2.!py-0.5.!text-xs", { type: "button", onclick: function () {
+            message = "Amount corrected from " + money(Math.abs(r.amount)) + " to " + money(Math.abs(match.amount)) + ". Two swapped digits always give a difference that divides by 9.";
+            r.amount = match.amount; render();
+          } }, "Correct the amount"));
+          buttons.push(h("button.widget-btn.!px-2.!py-0.5.!text-xs", { type: "button", onclick: function () {
+            rows.splice(index, 1);
+            message = "You deleted “" + r.text + "”. Delete only transactions that never happened, such as duplicates.";
+            render();
+          } }, "Delete"));
+        }
+        return h("tr", { class: r.cleared ? "" : "text-slate-400" }, h("td.whitespace-nowrap", { class: r.cleared ? "text-slate-500" : "" }, r.date),
+          h("td", r.text, r.cleared ? null : h("span.ml-1.rounded.bg-amber-100.px-1.5.py-0.5.text-[10px].font-bold.uppercase.text-amber-800", "Pending"),
+            buttons.length ? h("div.mt-1.flex.flex-wrap.gap-1", buttons) : null),
+          h("td.num", signed(r.amount)));
+      })), h("tfoot",
+        h("tr.font-bold", h("td", { colSpan: 2 }, "Cleared balance"), h("td.num", money(cleared))),
+        pending ? h("tr.text-slate-500", h("td", { colSpan: 2 }, "Pending"), h("td.num", signed(pending))) : null,
+        h("tr.font-semibold", h("td", { colSpan: 2 }, "Actual balance (in your books)"), h("td.num", money(cleared + pending))))));
+
+    frame.body.appendChild(h("div.grid.gap-4.md:grid-cols-2", left, right));
+
+    var done = discrepancy === 0;
+    frame.body.appendChild(h("div.flex.flex-wrap.items-center.gap-x-6.gap-y-2.rounded-lg.border.p-3", { class: done ? "border-emerald-300 bg-emerald-50" : "border-rose-200 bg-rose-50" },
+      h("div", h("div.text-xs.font-semibold.text-slate-600", "Statement balance"), h("div.text-lg.font-semibold.tabular-nums", money(statementBalance))),
+      h("div", h("div.text-xs.font-semibold.text-slate-600", "Cleared balance"), h("div.text-lg.font-semibold.tabular-nums", money(cleared))),
+      h("div", h("div.text-xs.font-semibold.text-slate-600", "Discrepancy"), h("div.text-lg.font-semibold.tabular-nums", { class: done ? "text-emerald-700" : "text-rose-600" }, signed(discrepancy))),
+      h("div.ml-auto.rounded.px-2.5.py-1.text-sm.font-bold.text-white", { class: done ? "bg-emerald-600" : "bg-rose-500" }, done ? "Reconciled" : "Not reconciled")));
+
+    frame.body.appendChild(h("div.widget-say", done
+      ? "Reconciled. The books say " + money(cleared + pending) + " and the bank says " + money(statementBalance) + ". Both are right: the difference is the cheque the supplier has not banked yet."
+      : message));
+  }
+  render();
+});

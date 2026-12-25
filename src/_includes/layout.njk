@@ -4,6 +4,7 @@
       title        shown as "<title> | Manager.io Guides"
       description  meta description, plain text
       noindex      keeps the page out of search engines and out of sitemap.xml
+      widgets      interactive examples used on the page: file names in public/js/widgets/ without ".js"
 #}
 {%- set pageTitle = (title + " | " + site.name) if title else site.name %}
 {%- set pageUrl = site.url + page.url %}
@@ -30,11 +31,20 @@
     <meta name="twitter:card" content="summary">
     {%- endif %}
     <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="alternate" type="text/plain" title="All guides as plain text" href="/llms-full.txt">
     <link rel="stylesheet" href="/style.css">
+    <script src="/js/site.js" defer></script>
+    {%- if widgets %}
+    <script src="/js/widgets/kit.js" defer></script>
+    {%- for widget in widgets %}
+    <script src="/js/widgets/{{ widget }}.js" defer></script>
+    {%- endfor %}
+    {%- endif %}
 </head>
-<body class="flex min-h-screen flex-col bg-white text-slate-700">
+<body class="flex min-h-screen flex-col bg-white text-slate-700 antialiased">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-white focus:px-3 focus:py-2 focus:shadow">Skip to content</a>
     {% include "header.njk" %}
-    <main class="flex-auto">
+    <main id="main" class="flex-auto">
         {{ content | safe }}
     </main>
     {% include "footer.njk" %}

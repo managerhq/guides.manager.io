@@ -1,0 +1,69 @@
+// Accrual basis versus cash basis: move the dates of an invoice and of its payment and compare the
+// profit each method reports per month. Under cash basis Manager recognises an invoice in proportion
+// to the amount paid, so a half-paid invoice shows half of its income.
+Kit.widget("cash-accrual", function (root) {
+  "use strict";
+  var h = Kit.h, money = Kit.money;
+  var frame = Kit.frame(root, "Same business, two ways to count");
+  var MONTHS = ["January", "February", "March", "April"];
+  var state = { invoiceMonth: 0, firstMonth: 1, firstShare: 50, restMonth: 2, billMonth: 0, billPaid: 1 };
+
+  function pick(label, key, from) {
+    var select = h("select.widget-input", { onchange: function () { state[key] = parseInt(select.value, 10); render(); } },
+      MONTHS.map(function (name, i) { return i >= (from || 0) ? h("option", { value: i, selected: state[key] === i }, name) : null; }));
+    return h("label.block", h("span.widget-label", label), select);
+  }
+
+  var output = h("div.space-y-4");
+
+  function render() {
+    // keep dates in order
+    if (state.firstMonth < state.invoiceMonth) state.firstMonth = state.invoiceMonth;
+    if (state.restMonth < state.firstMonth) state.restMonth = state.firstMonth;
+    if (state.billPaid < state.billMonth) state.billPaid = state.billMonth;
+
+    Kit.clear(frame.body);
+    var share = h("input.w-full.accent-indigo-600", { type: "range", min: 0, max: 100, step: 25, value: state.firstShare, oninput: function () { state.firstShare = parseInt(share.value, 10); render(); } });
+    frame.body.appendChild(h("div.grid.gap-4.md:grid-cols-2",
+      h("div.space-y-3.rounded-lg.border.border-slate-200.p-3",
+        h("div.font-semibold.text-slate-900", "You invoice a customer 4,000"),
+        h("div.grid.grid-cols-3.gap-2", pick("Invoiced in", "invoiceMonth"), pick("First payment", "firstMonth", state.invoiceMonth), pick("Rest paid", "restMonth", state.firstMonth)),
+        h("label.block", h("span.flex.justify-between.text-xs.font-semibold.text-slate-600", h("span", "Size of the first payment"), h("span.text-slate-900", state.firstShare + "% = " + money(4000 * state.firstShare / 100))), share)),
+      h("div.space-y-3.rounded-lg.border.border-slate-200.p-3",
+        h("div.font-semibold.text-slate-900", "A supplier bills you 1,500"),
+        h("div.grid.grid-cols-2.gap-2", pick("Bill dated", "billMonth"), pick("You pay it in", "billPaid", state.billMonth)),
+        h("p.text-xs.text-slate-500", "Rent of 500 is paid from the bank every month, so both methods treat it the same."))));
+    frame.body.appendChild(output);
+
+    var accrual = MONTHS.map(function () { return { income: 0, expense: 500 }; });
+    var cash = MONTHS.map(function () { return { income: 0, expense: 500 }; });
+    accrual[state.invoiceMonth].income += 4000;
+    accrual[state.billMonth].expense += 1500;
+    var first = 4000 * state.firstShare / 100;
+    cash[state.firstMonth].income += first;
+    cash[state.restMonth].income += 4000 - first;
+    cash[state.billPaid].expense += 1500;
+
+    function table(title, data, note) {
+      var total = 0;
+      var max = 4000;
+      return h("div.widget-panel", h("div.widget-panel-title", title),
+        h("table", h("thead", h("tr", h("th", "Month"), h("th.num", "Income"), h("th.num", "Expenses"), h("th.num", "Profit"), h("th"))),
+          h("tbody", data.map(function (m, i) {
+            var profit = m.income - m.expense; total += profit;
+            return h("tr", h("td", MONTHS[i]), h("td.num", money(m.income, true)), h("td.num", money(m.expense, true)),
+              h("td.num.font-semibold", { class: profit < 0 ? "text-rose-600" : "text-slate-900" }, money(profit)),
+              h("td.w-24", h("div.flex.h-3.items-center", h("div.h-3.rounded-sm", { class: profit < 0 ? "bg-rose-400" : "bg-emerald-500", style: "width:" + Math.min(100, Math.abs(profit) / max * 100) + "%" }))));
+          })),
+          h("tfoot", h("tr.font-bold", h("td", "Four months"), h("td"), h("td"), h("td.num", money(total)), h("td")))),
+        h("p.px-3.py-2.text-xs.text-slate-500", note));
+    }
+
+    Kit.clear(output);
+    output.appendChild(h("div.grid.gap-4.md:grid-cols-2",
+      table("Accrual basis", accrual, "Income counts when you invoice. Expenses count when the bill is dated."),
+      table("Cash basis", cash, "Income and expenses count when, and as far as, money changes hands.")));
+    output.appendChild(h("div.widget-say", "Over the four months both methods reach the same total profit. They only disagree about which month it belongs to. In Manager you do not choose a method when you enter transactions: you choose it on each report, under Accounting method."));
+  }
+  render();
+});

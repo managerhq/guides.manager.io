@@ -1,0 +1,17 @@
+[
+  { "slug": "start", "title": "Start here", "icon": "flag", "description": "Install Manager, create a business and learn your way around the screen." },
+  { "slug": "concepts", "title": "Accounting basics", "icon": "scale", "description": "For business owners: what the numbers mean and how double-entry works, with examples you can play with." },
+  { "slug": "accountants", "title": "For accountants", "icon": "ledger", "description": "How Manager's ledger, control accounts, starting balances and year-end differ from the systems you know." },
+  { "slug": "banking", "title": "Bank and cash", "icon": "bank", "description": "Bank accounts, receipts, payments, statement imports, bank rules and reconciliation." },
+  { "slug": "sales", "title": "Sales", "icon": "invoice", "description": "Customers, quotes, orders, invoices, credit notes and getting paid." },
+  { "slug": "purchases", "title": "Purchases", "icon": "cart", "description": "Suppliers, purchase orders, purchase invoices, debit notes and expense claims." },
+  { "slug": "inventory", "title": "Inventory", "icon": "box", "description": "Items, the quantities Manager tracks, costing, locations, kits and production." },
+  { "slug": "payroll", "title": "Employees and payroll", "icon": "people", "description": "Employees, payslips and payslip items." },
+  { "slug": "assets", "title": "Assets and owners", "icon": "building", "description": "Fixed assets, depreciation, intangible assets, investments, capital accounts and special accounts." },
+  { "slug": "tax", "title": "Tax", "icon": "percent", "description": "Tax codes, tax on invoices, tax reports and withholding tax." },
+  { "slug": "currencies", "title": "Multi-currency", "icon": "globe", "description": "Foreign currencies, exchange rates and currency gains and losses." },
+  { "slug": "reports", "title": "Reports", "icon": "chart", "description": "The Summary, financial statements and every built-in report." },
+  { "slug": "customize", "title": "Customize", "icon": "sliders", "description": "Custom fields, themes, footers, email, recurring transactions and bulk tools." },
+  { "slug": "admin", "title": "Data, users and editions", "icon": "shield", "description": "Backups, moving data, users, permissions, the server edition and the API." },
+  { "slug": "reference", "title": "Reference", "icon": "book", "description": "Glossary, what every transaction posts, every tab and every setting." }
+]

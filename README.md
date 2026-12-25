@@ -1,39 +1,107 @@
-# Manager.io guides
+# guides.manager.io
 
-Guides for Manager.io accounting software, published at `guides.manager.io`. Static website built with [Eleventy](https://www.11ty.dev/) and Tailwind CSS, deployed to GitHub Pages. It is set up the same way as the main website (`www.manager.io`).
+Guides for [Manager.io](https://www.manager.io) accounting software. A static site built with
+[Eleventy](https://www.11ty.dev) and [Tailwind CSS](https://tailwindcss.com), deployed to GitHub Pages by
+`.github/workflows/pages.yml` on every push to `main`.
 
-## Commands
+## Develop
 
 ```
-npm install      # once
-npm start        # local preview at http://localhost:8080, rebuilds on change
-npm run build    # writes the site to _site/
+npm install
+npm start        # local server with live reload
+npm run build    # one-off build into _site/
 ```
 
-Pushing to `main` builds and deploys the site (`.github/workflows/pages.yml`).
+## Layout
 
-## Adding a guide
+| Path | Contents |
+|---|---|
+| `src/guides/<section>/<slug>.md` | One guide per file. Published at `/<section>/<slug>/` |
+| `src/_data/sections.json` | The sections, in display order, with title, icon and description |
+| `src/_data/site.json` | Site name and external links |
+| `src/_includes/` | Layouts and partials (`layout`, `guide`, `sidebar`, `header`, `footer`, `icons`) |
+| `src/index.njk`, `src/section.njk` | Home page and one index page per section |
+| `src/css/input.css` | Tailwind entry point and the styles for guide content, boxes and widgets |
+| `public/` | Copied as is. `public/js/site.js` (menu, search, table of contents), `public/js/widgets/` (interactive examples) |
+| `eleventy.config.js` | Markdown setup, collections, filters, Tailwind build step |
 
-Add a Markdown file to `src/guides/`. `src/guides/sales-invoices.md` becomes `/sales-invoices/` and is listed on the home page.
+## Write a guide
+
+Create `src/guides/<section>/<slug>.md`:
 
 ```
 ---
 title: Sales invoices
-description: One sentence shown on the home page and to search engines.
+description: One sentence. Shown in lists, search results and llms.txt.
+order: 2
+navTitle: Optional shorter title for the sidebar
+widgets: [allocation]
 ---
-The text of the guide. Start with a paragraph; use `##` for headings.
+Opening paragraph, then `##` sections.
 ```
 
-## Where things are
+- The folder is the section. `order` sorts guides inside it.
+- Quote `title` or `description` if it contains a colon followed by a space.
+- Templating is off in guides, so braces are plain text.
+- Link to other guides as `[text](/section/slug/)`.
 
-| Path | What it holds |
+### Conventions
+
+- Plain, second-person prose. One idea per sentence.
+- Anything the reader sees on screen (buttons, tabs, fields, account names) goes in backticks,
+  spelled and capitalised exactly as in the software: `` `New Sales Invoice` ``. They render as chips.
+- Postings are shown as tables with `Account`, `Debit`, `Credit` columns.
+- Every interactive example has a static table or worked example beside it that says the same thing,
+  so the page works without JavaScript and in the Markdown versions.
+
+### Boxes
+
+```
+::: tip Optional title
+Body, in Markdown.
+:::
+```
+
+Kinds: `note`, `tip`, `warning`, `example`, `owner` (for business owners), `accountant` (for readers
+who know double-entry), `manager` (how Manager differs from other software).
+
+### Interactive examples
+
+Put `<div data-widget="name"></div>` in the guide and list the script in the front matter:
+`widgets: [file-name]`. The layout then loads `public/js/widgets/kit.js` and
+`public/js/widgets/<file-name>.js`.
+
+A widget registers itself with `Kit.widget("name", function (root) { ... })` and builds its interface with
+the helpers in `kit.js` (`Kit.h`, `Kit.frame`, `Kit.numberField`, `Kit.select`, `Kit.money`). No
+dependencies, no build step.
+
+| Widget | Script | Used in |
+|---|---|---|
+| `ledger` | `ledger.js` | Accounting in ten minutes |
+| `dc-rule`, `dc-quiz` | `debit-credit.js` | Debits and credits |
+| `cash-accrual` | `cash-accrual.js` | Profit is not cash |
+| `reconciliation` | `reconciliation.js` | Bank reconciliation |
+| `allocation` | `allocation.js` | Getting paid |
+| `inventory-qty` | `inventory-qty.js` | The quantities Manager tracks |
+| `average-cost` | `average-cost.js` | Inventory costing |
+| `depreciation` | `depreciation.js` | Fixed assets |
+| `tax` | `tax.js` | Tax on transactions |
+| `currency` | `currency.js` | How multi-currency works |
+
+## Output for AI agents
+
+The build also writes machine-readable versions of the content:
+
+| URL | Contents |
 |---|---|
-| `src/guides/*.md` | The guides, one file each |
-| `src/guides/guides.11tydata.js` | Settings shared by all guides (layout and address) |
-| `src/index.njk` | Home page, which lists the guides |
-| `src/_includes/` | Layout, header, footer and the guide page |
-| `src/_data/site.json` | Site name and addresses |
-| `public/` | Files copied to the site as they are |
-| `eleventy.config.js` | Build configuration |
+| `/llms.txt` | Index of every guide with its description |
+| `/llms-full.txt` | All guides in one Markdown file |
+| `/<section>/<slug>/index.md` | Each guide as Markdown, with boxes turned into quotes and widgets removed |
+| `/search.json` | The index used by the site search |
+| `/sitemap.xml` | Sitemap |
 
-Tailwind runs after each Eleventy build and reads the generated HTML, so any class used in a page is picked up automatically.
+## Deploy
+
+Pushing to `main` builds and deploys. In the repository settings, Pages must use **GitHub Actions** as
+its source. For the custom domain, set `guides.manager.io` under Pages and point a DNS `CNAME` record for
+`guides` at `managerhq.github.io`.

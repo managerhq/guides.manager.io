@@ -1,0 +1,12 @@
+---
+permalink: /search.json
+eleventyExcludeFromCollections: true
+---
+{#- Search index read by public/js/site.js: one entry per guide. -#}
+[
+{%- for guide in collections.guides %}
+{%- set sectionTitle = "" %}
+{%- for item in sections %}{% if item.slug == guide.data.section %}{% set sectionTitle = item.title %}{% endif %}{% endfor %}
+{"url":{{ guide.url | json | safe }},"title":{{ guide.data.title | json | safe }},"section":{{ sectionTitle | json | safe }},"description":{{ (guide.data.description or "") | json | safe }},"headings":{{ guide.content | toc | json | safe }},"text":{{ guide.content | plain | json | safe }}}{% if not loop.last %},{% endif %}
+{%- endfor %}
+]
