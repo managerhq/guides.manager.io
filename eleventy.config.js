@@ -40,7 +40,12 @@ function widgetStrings(lang) {
 }
 function label(english, lang) {
   if (!lang || lang === "en") return null;
-  if (!(english in labelKeys)) return widgetStrings(lang)[english] || null;
+  if (!(english in labelKeys)) {
+    // A list of labels such as "View, Create, Update" is translated part by part.
+    const parts = english.split(", ");
+    if (parts.length > 1 && parts.every((part) => part in labelKeys)) return parts.map((part) => label(part, lang) ?? part).join(", ");
+    return widgetStrings(lang)[english] || null;
+  }
   if (!managerStrings.has(lang)) {
     const file = `i18n/manager/${lang}.json`;
     managerStrings.set(lang, fs.existsSync(file) ? json(file).strings : {});
@@ -106,8 +111,10 @@ export default function (eleventyConfig) {
     const ids = state.env.key ? headingIds(state.env.key) : [];
     const rtl = languages.find((language) => language.code === lang)?.dir === "rtl";
     let heading = 0;
-    for (const token of state.tokens) {
+    for (const [index, token] of state.tokens.entries()) {
       if (token.type === "heading_open" && (token.tag === "h2" || token.tag === "h3")) {
+        // Alphabet headings ("## A") order an English list; a translated list is not in that order, so they go.
+        if (/^[A-Z]$/.test(state.tokens[index + 1]?.content ?? "")) token.attrJoin("class", "hidden");
         const id = ids[heading++];
         if (id) token.attrSet("id", id);
         else if (!token.attrGet("id")) token.attrSet("id", `section-${heading}`);
@@ -159,7 +166,7 @@ export default function (eleventyConfig) {
   });
   // The h2 headings of a rendered guide, for "On this page".
   eleventyConfig.addFilter("toc", (html) =>
-    [...String(html ?? "").matchAll(/<h2\b[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => ({ id: m[1], text: plain(m[2]) })));
+    [...String(html ?? "").matchAll(/<h2\b(?![^>]*class="hidden")[^>]*\bid="([^"]+)"[^>]*>([\s\S]*?)<\/h2>/g)].map((m) => ({ id: m[1], text: plain(m[2]) })));
   eleventyConfig.addFilter("plain", (html) => plain(String(html ?? "")));
   eleventyConfig.addFilter("json", (value) => JSON.stringify(value).replace(/</g, "\\u003c"));
   // Markdown source of a guide without the bits that only make sense in a browser.

@@ -1,0 +1,112 @@
+{
+  "skip": "Aller au contenu",
+  "search": "Rechercher dans les guides",
+  "noResults": "Aucun guide ne mentionne «\u00a0{query}\u00a0». Essayez un mot plus court ou posez votre question sur le forum.",
+  "forum": "Forum",
+  "download": "Télécharger",
+  "language": "Langue",
+  "operatedBy": "{name} est exploité par {legalName}",
+  "forAi": "Pour les agents d'IA",
+  "privacy": "Politique de confidentialité",
+  "guides": "Guides",
+  "allGuides": "Tous les guides",
+  "previous": "Précédent",
+  "next": "Suivant",
+  "onThisPage": "Sur cette page",
+  "feedback": "Quelque chose n'est pas clair ou est inexact\u00a0? Posez votre question sur le forum.",
+  "interactive": "Interactif",
+  "interactiveTitle": "Contient un exemple interactif",
+  "translated": "Cette page a été traduite automatiquement de l'anglais.",
+  "suggest": "Proposer une correction",
+  "labelHint": "Les noms des boutons, des onglets et des champs sont affichés tels qu'ils apparaissent dans Manager dans cette langue. Survolez-en un pour le voir en anglais.",
+  "inEnglish": "en anglais",
+  "home": {
+    "description": "Apprenez à utiliser le logiciel de comptabilité Manager.io, de la première facture aux rapports de fin d'exercice. Des guides en langage clair, avec des exemples interactifs, pour les chefs d'entreprise et les comptables.",
+    "title": "Apprenez Manager, une étape claire après l'autre",
+    "intro": "Tout ce qu'il vous faut pour tenir votre comptabilité dans Manager.io\u00a0: de l'installation et de l'envoi de votre première facture jusqu'à l'inventaire, aux devises étrangères et à la clôture de l'exercice. De nombreux guides contiennent des exemples que vous pouvez modifier pour voir les comptes réagir.",
+    "card1Label": "Je découvre Manager",
+    "card1Title": "Commencer ici",
+    "card1Text": "Installez Manager, créez une entreprise, puis enregistrez une vente et une dépense en une demi-heure environ.",
+    "card2Label": "Je dirige une entreprise",
+    "card2Title": "Les bases de la comptabilité",
+    "card2Text": "Aucune connaissance comptable n'est nécessaire. Apprenez ce que signifient les chiffres en les manipulant.",
+    "card3Label": "Je suis comptable",
+    "card3Title": "Manager pour les comptables",
+    "card3Text": "Vous connaissez les débits et les crédits. Voyez comment fonctionnent le grand livre, les comptes de contrôle et la clôture de l'exercice dans Manager."
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "text": "Désolé, nous n'avons pas trouvé la page que vous cherchez."
+  },
+  "boxes": {
+    "note": "Remarque",
+    "tip": "Conseil",
+    "warning": "Attention",
+    "example": "Exemple",
+    "accountant": "Pour les comptables",
+    "owner": "En termes simples",
+    "manager": "Dans Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Commencer ici",
+      "description": "Installez Manager, créez une entreprise et apprenez à vous repérer à l'écran."
+    },
+    "concepts": {
+      "title": "Les bases de la comptabilité",
+      "description": "Pour les chefs d'entreprise\u00a0: ce que signifient les chiffres et comment fonctionne la partie double, avec des exemples à manipuler."
+    },
+    "accountants": {
+      "title": "Pour les comptables",
+      "description": "En quoi le grand livre, les comptes de contrôle, les soldes d'ouverture et la clôture de l'exercice de Manager diffèrent des systèmes que vous connaissez."
+    },
+    "banking": {
+      "title": "Banque et trésorerie",
+      "description": "Comptes bancaires, reçus, paiements, import de relevés, règles bancaires et rapprochement."
+    },
+    "sales": {
+      "title": "Ventes",
+      "description": "Clients, devis, commandes, factures, notes de crédit et encaissement."
+    },
+    "purchases": {
+      "title": "Achats",
+      "description": "Fournisseurs, bons de commande, factures d'achat, notes de débit et notes de frais."
+    },
+    "inventory": {
+      "title": "Inventaire",
+      "description": "Items, quantités suivies par Manager, calcul des coûts, emplacements, assemblages et production."
+    },
+    "payroll": {
+      "title": "Employés et paie",
+      "description": "Employés, fiches de salaire et items de fiche de salaire."
+    },
+    "assets": {
+      "title": "Actifs et propriétaires",
+      "description": "Immobilisations corporelles, amortissement, actifs incorporels, investissements, comptes de capital et comptes spéciaux."
+    },
+    "tax": {
+      "title": "Taxes",
+      "description": "Codes de taxation, taxes sur les factures, rapports de taxes et retenue à la source."
+    },
+    "currencies": {
+      "title": "Multidevise",
+      "description": "Devises étrangères, taux de change et gains et pertes de change."
+    },
+    "reports": {
+      "title": "Rapports",
+      "description": "Le Sommaire, les états financiers et tous les rapports intégrés."
+    },
+    "customize": {
+      "title": "Personnaliser",
+      "description": "Champs personnalisés, thèmes, bas de page, courriel, transactions récurrentes et outils de traitement en lot."
+    },
+    "admin": {
+      "title": "Données, utilisateurs et éditions",
+      "description": "Sauvegardes, déplacement des données, utilisateurs, permissions, édition serveur et API."
+    },
+    "reference": {
+      "title": "Référence",
+      "description": "Glossaire, ce que comptabilise chaque transaction, tous les onglets et tous les paramètres."
+    }
+  }
+}

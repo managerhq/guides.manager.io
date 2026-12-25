@@ -1,0 +1,112 @@
+{
+  "skip": "Ir para o conteúdo",
+  "search": "Pesquisar nos guias",
+  "noResults": "Nenhum guia menciona “{query}”. Tente uma palavra mais curta ou pergunte no fórum.",
+  "forum": "Fórum",
+  "download": "Download",
+  "language": "Idioma",
+  "operatedBy": "{name} é operado por {legalName}",
+  "forAi": "Para agentes de IA",
+  "privacy": "Política de Privacidade",
+  "guides": "Guias",
+  "allGuides": "Todos os guias",
+  "previous": "Anterior",
+  "next": "Seguinte",
+  "onThisPage": "Nesta página",
+  "feedback": "Algo pouco claro ou errado? Pergunte no fórum.",
+  "interactive": "Interativo",
+  "interactiveTitle": "Tem um exemplo interativo",
+  "translated": "Esta página foi traduzida automaticamente do inglês.",
+  "suggest": "Sugerir uma correção",
+  "labelHint": "Os nomes de botões, separadores e campos são mostrados tal como aparecem no Manager neste idioma. Passe o cursor sobre um deles para o ver em inglês.",
+  "inEnglish": "em inglês",
+  "home": {
+    "description": "Aprenda a usar o software de contabilidade Manager.io, da primeira factura aos relatórios de fim de exercício. Guias em linguagem simples, com exemplos interativos, para proprietários de negócios e contabilistas.",
+    "title": "Aprenda o Manager, um passo claro de cada vez",
+    "intro": "Tudo o que precisa para manter a sua contabilidade no Manager.io: da instalação e do envio da primeira factura ao inventário, às moedas estrangeiras e ao encerramento do exercício. Muitos guias têm exemplos que pode alterar para ver as contas reagirem.",
+    "card1Label": "Novo no Manager",
+    "card1Title": "Comece aqui",
+    "card1Text": "Instale o programa, crie um negócio e lance uma venda e uma despesa em cerca de meia hora.",
+    "card2Label": "Tenho um negócio",
+    "card2Title": "Noções de contabilidade",
+    "card2Text": "Não é preciso ter formação em contabilidade. Aprenda o que os números significam experimentando com eles.",
+    "card3Label": "Sou contabilista",
+    "card3Title": "O Manager para contabilistas",
+    "card3Text": "Já conhece débitos e créditos. Veja como funcionam no Manager os lançamentos, as contas de controlo e o encerramento do exercício."
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "text": "Lamentamos, mas não encontrámos a página que procura."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Dica",
+    "warning": "Atenção",
+    "example": "Exemplo",
+    "accountant": "Para contabilistas",
+    "owner": "Em palavras simples",
+    "manager": "No Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Comece aqui",
+      "description": "Instale o Manager, crie um negócio e aprenda a orientar-se na tela."
+    },
+    "concepts": {
+      "title": "Noções de contabilidade",
+      "description": "Para proprietários de negócios: o que os números significam e como funcionam as partidas dobradas, com exemplos para experimentar."
+    },
+    "accountants": {
+      "title": "Para contabilistas",
+      "description": "Em que diferem dos sistemas que já conhece os lançamentos, as contas de controlo, os saldos iniciais e o encerramento do exercício no Manager."
+    },
+    "banking": {
+      "title": "Bancos e caixa",
+      "description": "Contas bancárias, recibos, pagamentos, importação de extratos, regras bancárias e reconciliação."
+    },
+    "sales": {
+      "title": "Vendas",
+      "description": "Clientes, cotações, encomendas, facturas, notas de crédito e recebimentos."
+    },
+    "purchases": {
+      "title": "Compras",
+      "description": "Fornecedores, ordens de compra, facturas de compra, notas de débito e reembolsos de despesa."
+    },
+    "inventory": {
+      "title": "Inventário",
+      "description": "Itens, as quantidades que o Manager acompanha, custeio, localizações, kits e produção."
+    },
+    "payroll": {
+      "title": "Trabalhadores e salários",
+      "description": "Trabalhadores, recibos de vencimento e itens de recibo de vencimento."
+    },
+    "assets": {
+      "title": "Ativos e proprietários",
+      "description": "Ativos fixos, depreciação, ativos intangíveis, investimentos, contas de capital e contas especiais."
+    },
+    "tax": {
+      "title": "Impostos",
+      "description": "Códigos de impostos, impostos nas facturas, relatórios de impostos e retenção na fonte."
+    },
+    "currencies": {
+      "title": "Várias moedas",
+      "description": "Moedas estrangeiras, taxas de câmbio e ganhos e perdas cambiais."
+    },
+    "reports": {
+      "title": "Relatórios",
+      "description": "O Resumo, as demonstrações financeiras e todos os relatórios incluídos."
+    },
+    "customize": {
+      "title": "Personalizar",
+      "description": "Campos personalizados, temas, rodapés, e-mail, transações recorrentes e ferramentas em série."
+    },
+    "admin": {
+      "title": "Dados, usuários e edições",
+      "description": "Cópias de segurança, mover dados, usuários, permissões, a edição de servidor e a API."
+    },
+    "reference": {
+      "title": "Referência",
+      "description": "Glossário, o que cada transação lança, todos os separadores e todas as configurações."
+    }
+  }
+}

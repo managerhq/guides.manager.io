@@ -37,6 +37,8 @@ Do not copy `order` or `widgets`: they are taken from the English guide. `source
    (`::: example A sales invoice template`) is translated. The closing `:::` stays.
 5. **Headings, lists and tables.** Same number and level of headings, same number of list items, same number of
    table rows and columns, in the same order. Keep the `|---|--:|` alignment rows as they are.
+   A paragraph that begins with a number and a full stop ("1. Oktober …") is a list item to Markdown: reword
+   it so the line starts with a word.
 6. **Code blocks** between ``` fences stay exactly as they are.
 
 ## Rules that need judgement
@@ -60,7 +62,7 @@ Do not copy `order` or `widgets`: they are taken from the English guide. `source
   HTML tags.
 - **Quoted button texts of the interactive examples** (text in "double quotes" such as "+ Add") are translated;
   the interactive examples themselves are translated separately, with the same wording where possible.
-- **Typography:** use the quotation marks and punctuation of the language. No em dashes. Keep `→` between menu
+- **Typography:** use the quotation marks and punctuation of the language. No em dashes used as an English-style aside; where the grammar of the language itself calls for a dash (Russian «Счёт — это …»), use it. Keep `→` between menu
   steps.
 - **Right-to-left languages:** write normally; the site sets the direction and turns the `→` between menu
   steps round. Do not add direction marks. Manager mirrors its whole screen in these languages, so mirror every

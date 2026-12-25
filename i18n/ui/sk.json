@@ -1,0 +1,112 @@
+{
+  "skip": "Preskočiť na obsah",
+  "search": "Hľadať v príručkách",
+  "noResults": "Žiadna príručka nespomína „{query}“. Skúste kratšie slovo alebo sa opýtajte na fóre.",
+  "forum": "Fórum",
+  "download": "Stiahnuť",
+  "language": "Jazyk",
+  "operatedBy": "{name} prevádzkuje {legalName}",
+  "forAi": "Pre agentov AI",
+  "privacy": "Zásady ochrany osobných údajov",
+  "guides": "Príručky",
+  "allGuides": "Všetky príručky",
+  "previous": "Predchádzajúca",
+  "next": "Ďalšia",
+  "onThisPage": "Na tejto stránke",
+  "feedback": "Je niečo nejasné alebo nesprávne? Opýtajte sa na fóre.",
+  "interactive": "Interaktívne",
+  "interactiveTitle": "Obsahuje interaktívny príklad",
+  "translated": "Táto stránka bola automaticky preložená z angličtiny.",
+  "suggest": "Navrhnúť opravu",
+  "labelHint": "Názvy tlačidiel, kariet a polí sa zobrazujú tak, ako ich v tomto jazyku uvádza Manager. Keď na niektorý ukážete myšou, zobrazí sa v angličtine.",
+  "inEnglish": "po anglicky",
+  "home": {
+    "description": "Naučte sa pracovať s účtovným softvérom Manager.io od prvej faktúry až po koncoročné výkazy. Zrozumiteľné príručky s interaktívnymi príkladmi pre majiteľov firiem a účtovníkov.",
+    "title": "Naučte sa Manager, jeden jasný krok za druhým",
+    "intro": "Všetko, čo potrebujete na vedenie účtovníctva v Manager.io: od inštalácie a odoslania prvej faktúry až po sklad, cudzie meny a koniec roka. Mnohé príručky obsahujú príklady, ktoré môžete meniť a sledovať, ako na to reagujú účty.",
+    "card1Label": "Som v Manageri nový",
+    "card1Title": "Začnite tu",
+    "card1Text": "Nainštalujte Manager, vytvorte firmu a zhruba za pol hodiny zaevidujte predaj a výdavok.",
+    "card2Label": "Vediem firmu",
+    "card2Title": "Základy účtovníctva",
+    "card2Text": "Nepotrebujete žiadne účtovné vzdelanie. Zistite, čo čísla znamenajú, tak, že sa s nimi pohráte.",
+    "card3Label": "Som účtovník",
+    "card3Title": "Manager pre účtovníkov",
+    "card3Text": "Strany Má dať a Dal poznáte. Pozrite sa, ako v Manageri funguje hlavná kniha, kontrolné účty a koniec roka."
+  },
+  "notFound": {
+    "title": "Stránka sa nenašla",
+    "text": "Ľutujeme, stránku, ktorú hľadáte, sa nám nepodarilo nájsť."
+  },
+  "boxes": {
+    "note": "Poznámka",
+    "tip": "Tip",
+    "warning": "Pozor",
+    "example": "Príklad",
+    "accountant": "Pre účtovníkov",
+    "owner": "Jednoducho povedané",
+    "manager": "V Manageri"
+  },
+  "sections": {
+    "start": {
+      "title": "Začnite tu",
+      "description": "Nainštalujte Manager, vytvorte firmu a zorientujte sa na obrazovke."
+    },
+    "concepts": {
+      "title": "Základy účtovníctva",
+      "description": "Pre majiteľov firiem: čo čísla znamenajú a ako funguje podvojné účtovníctvo, s príkladmi, s ktorými sa môžete pohrať."
+    },
+    "accountants": {
+      "title": "Pre účtovníkov",
+      "description": "Čím sa hlavná kniha, kontrolné účty, počiatočné zostatky a koniec roka v Manageri líšia od systémov, ktoré poznáte."
+    },
+    "banking": {
+      "title": "Banka a hotovosť",
+      "description": "Bankové účty, príjmy, platby, importy výpisov, bankové pravidlá a bankové zmierenie."
+    },
+    "sales": {
+      "title": "Predaj",
+      "description": "Zákazníci, ponuky, objednávky, faktúry, dobropisy a inkaso platieb."
+    },
+    "purchases": {
+      "title": "Nákupy",
+      "description": "Dodávatelia, nákupné objednávky, nákupné faktúry, dobropisy od dodávateľov a nároky na výdavky."
+    },
+    "inventory": {
+      "title": "Sklad",
+      "description": "Položky, množstvá, ktoré Manager sleduje, oceňovanie, sklady, sety a výroba."
+    },
+    "payroll": {
+      "title": "Zamestnanci a mzdy",
+      "description": "Zamestnanci, výplatné pásky a položky na výplatných páskach."
+    },
+    "assets": {
+      "title": "Majetok a vlastníci",
+      "description": "Dlhodobý majetok, odpisy, nehmotný majetok, investície, kapitálové účty a špeciálne účty."
+    },
+    "tax": {
+      "title": "Daň",
+      "description": "Daňové kódy, daň na faktúrach, daňové výkazy a zrážková daň."
+    },
+    "currencies": {
+      "title": "Cudzie meny",
+      "description": "Cudzie meny, výmenné kurzy a kurzové zisky a straty."
+    },
+    "reports": {
+      "title": "Výkazy",
+      "description": "Súhrn, finančné výkazy a každý vstavaný výkaz."
+    },
+    "customize": {
+      "title": "Prispôsobiť",
+      "description": "Vlastné polia, témy, pätičky, e-mail, opakujúce sa transakcie a hromadné nástroje."
+    },
+    "admin": {
+      "title": "Údaje, používatelia a verzie",
+      "description": "Zálohy, presun údajov, používatelia, povolenia, serverová verzia a API."
+    },
+    "reference": {
+      "title": "Referencia",
+      "description": "Slovník pojmov, čo ktorá transakcia účtuje, každá karta a každé nastavenie."
+    }
+  }
+}

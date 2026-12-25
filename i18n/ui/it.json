@@ -1,0 +1,112 @@
+{
+  "skip": "Vai al contenuto",
+  "search": "Cerca nelle guide",
+  "noResults": "Nessuna guida menziona «{query}». Provare con una parola più breve oppure chiedere sul forum.",
+  "forum": "Forum",
+  "download": "Download",
+  "language": "Lingua",
+  "operatedBy": "{name} è gestito da {legalName}",
+  "forAi": "Per gli agenti IA",
+  "privacy": "Informativa sulla privacy",
+  "guides": "Guide",
+  "allGuides": "Tutte le guide",
+  "previous": "Precedente",
+  "next": "Successivo",
+  "onThisPage": "In questa pagina",
+  "feedback": "Qualcosa non è chiaro o è sbagliato? Chiedere sul forum.",
+  "interactive": "Interattivo",
+  "interactiveTitle": "Contiene un esempio interattivo",
+  "translated": "Questa pagina è stata tradotta automaticamente dall'inglese.",
+  "suggest": "Suggerisci una correzione",
+  "labelHint": "I nomi di pulsanti, schede e campi sono mostrati come appaiono in Manager in questa lingua. Passare il puntatore su uno di essi per vederlo in inglese.",
+  "inEnglish": "in inglese",
+  "home": {
+    "description": "Imparare a usare il software di contabilità Manager.io, dalla prima fattura ai rendiconti di fine esercizio. Guide in linguaggio semplice, con esempi interattivi, per titolari d'azienda e commercialisti.",
+    "title": "Imparare Manager, un passo chiaro alla volta",
+    "intro": "Tutto ciò che serve per tenere la contabilità in Manager.io: dall'installazione e dall'invio della prima fattura fino all'inventario, alle valute estere e alla chiusura d'esercizio. Molte guide hanno esempi da modificare per vedere come reagiscono i conti.",
+    "card1Label": "Per chi è nuovo di Manager",
+    "card1Title": "Per iniziare",
+    "card1Text": "Installare Manager, creare un'azienda e registrare una vendita e una spesa in circa mezz'ora.",
+    "card2Label": "Ho un'azienda",
+    "card2Title": "Basi di contabilità",
+    "card2Text": "Non servono conoscenze di contabilità. Per capire che cosa significano i numeri basta giocarci.",
+    "card3Label": "Sono un commercialista",
+    "card3Title": "Manager per i commercialisti",
+    "card3Text": "Per chi conosce già dare e avere: come funzionano in Manager il libro mastro, i conti di controllo e la chiusura d'esercizio."
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "text": "Purtroppo la pagina cercata non è stata trovata."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Suggerimento",
+    "warning": "Attenzione",
+    "example": "Esempio",
+    "accountant": "Per i commercialisti",
+    "owner": "In parole semplici",
+    "manager": "In Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Per iniziare",
+      "description": "Installare Manager, creare un'azienda e imparare a orientarsi nella schermata."
+    },
+    "concepts": {
+      "title": "Basi di contabilità",
+      "description": "Per i titolari d'azienda: che cosa significano i numeri e come funziona la partita doppia, con esempi con cui fare delle prove."
+    },
+    "accountants": {
+      "title": "Per i commercialisti",
+      "description": "In che cosa il libro mastro, i conti di controllo, i saldi iniziali e la chiusura d'esercizio di Manager differiscono dai sistemi già noti."
+    },
+    "banking": {
+      "title": "Banca e cassa",
+      "description": "Conti bancari, incassi, pagamenti, importazione degli estratti conto, regole bancarie e riconciliazione."
+    },
+    "sales": {
+      "title": "Vendite",
+      "description": "Clienti, preventivi, ordini, fatture, note di credito e incasso dei pagamenti."
+    },
+    "purchases": {
+      "title": "Acquisti",
+      "description": "Fornitori, ordini d'acquisto, fatture d'acquisto, note di addebito e rimborsi spese."
+    },
+    "inventory": {
+      "title": "Inventario",
+      "description": "Articoli, le quantità che Manager tiene sotto controllo, valorizzazione, posizioni, kit e produzione."
+    },
+    "payroll": {
+      "title": "Dipendenti e buste paga",
+      "description": "Dipendenti, buste paga e voci della busta paga."
+    },
+    "assets": {
+      "title": "Beni e titolari",
+      "description": "Immobilizzazioni, ammortamento, immobilizzazioni immateriali, investimenti, conti capitale e conti speciali."
+    },
+    "tax": {
+      "title": "Tasse",
+      "description": "Codici tassazione, imposte nelle fatture, rendiconti fiscali e ritenuta d'acconto."
+    },
+    "currencies": {
+      "title": "Multivaluta",
+      "description": "Valute estere, tassi di cambio e utili e perdite su cambi."
+    },
+    "reports": {
+      "title": "Rendiconti",
+      "description": "Il Sommario, i bilanci e tutti i rendiconti predefiniti."
+    },
+    "customize": {
+      "title": "Personalizza",
+      "description": "Campi personalizzati, temi, piè di pagina, email, transazioni ricorrenti e strumenti in blocco."
+    },
+    "admin": {
+      "title": "Dati, utenti ed edizioni",
+      "description": "Backup, spostamento dei dati, utenti, permessi, l'edizione server e l'API."
+    },
+    "reference": {
+      "title": "Riferimento",
+      "description": "Glossario, che cosa registra ogni transazione, tutte le schede e tutte le impostazioni."
+    }
+  }
+}
