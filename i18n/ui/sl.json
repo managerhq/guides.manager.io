@@ -1,0 +1,112 @@
+{
+  "skip": "Preskoči na vsebino",
+  "search": "Iščite po vodnikih",
+  "noResults": "Noben vodnik ne omenja »{query}«. Poskusite s krajšo besedo ali vprašajte na forumu.",
+  "forum": "Forum",
+  "download": "Prenos",
+  "language": "Jezik",
+  "operatedBy": "{name} upravlja {legalName}",
+  "forAi": "Za agente umetne inteligence",
+  "privacy": "Pravilnik o zasebnosti",
+  "guides": "Vodniki",
+  "allGuides": "Vsi vodniki",
+  "previous": "Nazaj",
+  "next": "Naprej",
+  "onThisPage": "Na tej strani",
+  "feedback": "Je kaj nejasno ali napačno? Vprašajte na forumu.",
+  "interactive": "Interaktivno",
+  "interactiveTitle": "Vsebuje interaktivni primer",
+  "translated": "Ta stran je bila samodejno prevedena iz angleščine.",
+  "suggest": "Predlagajte popravek",
+  "labelHint": "Imena gumbov, zavihkov in polj so prikazana tako, kot so v Managerju v tem jeziku. Postavite kazalec na ime, da ga vidite v angleščini.",
+  "inEnglish": "v angleščini",
+  "home": {
+    "description": "Spoznajte računovodski program Manager.io od prvega računa do letnih poročil. Vodniki v preprostem jeziku z interaktivnimi primeri za lastnike podjetij in računovodje.",
+    "title": "Spoznajte Manager, korak za korakom",
+    "intro": "Vse, kar potrebujete za vodenje poslovnih knjig v programu Manager.io: od namestitve in pošiljanja prvega računa do zalog, tujih valut in zaključka leta. Številni vodniki imajo primere, ki jih lahko spreminjate in opazujete, kako se konti odzivajo.",
+    "card1Label": "Manager uporabljam prvič",
+    "card1Title": "Začnite tukaj",
+    "card1Text": "Namestite program, ustvarite podjetje ter v približno pol ure evidentirajte prodajo in strošek.",
+    "card2Label": "Vodim podjetje",
+    "card2Title": "Osnove računovodstva",
+    "card2Text": "Računovodsko predznanje ni potrebno. Kaj številke pomenijo, spoznate tako, da se z njimi poigrate.",
+    "card3Label": "Sem računovodja",
+    "card3Title": "Manager za računovodje",
+    "card3Text": "Breme in dobro poznate. Oglejte si, kako v Managerju delujejo glavna knjiga, nadzorni konti in zaključek leta."
+  },
+  "notFound": {
+    "title": "Strani ni mogoče najti",
+    "text": "Žal strani, ki jo iščete, nismo našli."
+  },
+  "boxes": {
+    "note": "Opomba",
+    "tip": "Nasvet",
+    "warning": "Pozor",
+    "example": "Primer",
+    "accountant": "Za računovodje",
+    "owner": "Po domače",
+    "manager": "V Managerju"
+  },
+  "sections": {
+    "start": {
+      "title": "Začnite tukaj",
+      "description": "Namestite Manager, ustvarite podjetje in se znajdite na zaslonu."
+    },
+    "concepts": {
+      "title": "Osnove računovodstva",
+      "description": "Za lastnike podjetij: kaj številke pomenijo in kako deluje dvostavno knjigovodstvo, s primeri, s katerimi se lahko poigrate."
+    },
+    "accountants": {
+      "title": "Za računovodje",
+      "description": "V čem se Managerjeva glavna knjiga, nadzorni konti, otvoritveni saldi in zaključek leta razlikujejo od sistemov, ki jih poznate."
+    },
+    "banking": {
+      "title": "Banka in gotovina",
+      "description": "Bančni računi, prejemi, plačila, uvoz izpiskov, bančna pravila in uskladitev bančnega računa."
+    },
+    "sales": {
+      "title": "Prodaja",
+      "description": "Stranke, ponudbe, naročila, računi, dobropisi in prejemanje plačil."
+    },
+    "purchases": {
+      "title": "Nakupi",
+      "description": "Dobavitelji, naročilnice, prejeti računi, bremepisi in zahtevki za povračilo stroškov."
+    },
+    "inventory": {
+      "title": "Zaloge",
+      "description": "Artikli, količine, ki jih Manager spremlja, vrednotenje zalog, skladišča, kompleti in proizvodnja."
+    },
+    "payroll": {
+      "title": "Zaposleni in plače",
+      "description": "Zaposleni, plačilne liste in postavke na plačilni listi."
+    },
+    "assets": {
+      "title": "Sredstva in lastniki",
+      "description": "Opredmetena sredstva, amortizacija, neopredmetena sredstva, naložbe, kapitalski računi in razčlenitveni konti."
+    },
+    "tax": {
+      "title": "Davek",
+      "description": "Davčne kode, davek na računih, davčna poročila in davčni odtegljaj."
+    },
+    "currencies": {
+      "title": "Več valut",
+      "description": "Tuje valute, menjalni tečaji ter tečajni dobički in izgube."
+    },
+    "reports": {
+      "title": "Poročila",
+      "description": "Povzetek, računovodski izkazi in vsa vgrajena poročila."
+    },
+    "customize": {
+      "title": "Prilagajanje",
+      "description": "Nastavljiva polja, teme, noge, elektronska pošta, ponavljajoče se transakcije in orodja za množično obdelavo."
+    },
+    "admin": {
+      "title": "Podatki, uporabniki in izdaje",
+      "description": "Varnostne kopije, selitev podatkov, uporabniki, pravice, strežniška izdaja in API."
+    },
+    "reference": {
+      "title": "Referenca",
+      "description": "Slovar izrazov, kaj knjiži posamezna transakcija, vsi zavihki in vse nastavitve."
+    }
+  }
+}

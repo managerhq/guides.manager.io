@@ -1,0 +1,112 @@
+{
+  "skip": "Salt la conținut",
+  "search": "Căutați în ghiduri",
+  "noResults": "Niciun ghid nu menționează „{query}”. Încercați un cuvânt mai scurt sau întrebați pe forum.",
+  "forum": "Forum",
+  "download": "Descărcare",
+  "language": "Limbă",
+  "operatedBy": "{name} este administrat de {legalName}",
+  "forAi": "Pentru agenți AI",
+  "privacy": "Politica de confidențialitate",
+  "guides": "Ghiduri",
+  "allGuides": "Toate ghidurile",
+  "previous": "Înapoi",
+  "next": "Înainte",
+  "onThisPage": "Pe această pagină",
+  "feedback": "Ceva este neclar sau greșit? Întrebați pe forum.",
+  "interactive": "Interactiv",
+  "interactiveTitle": "Are un exemplu interactiv",
+  "translated": "Această pagină a fost tradusă automat din engleză.",
+  "suggest": "Propuneți o corectură",
+  "labelHint": "Numele butoanelor, taburilor și câmpurilor sunt afișate așa cum apar în Manager în această limbă. Treceți cu mouse-ul peste unul ca să îl vedeți în engleză.",
+  "inEnglish": "în engleză",
+  "home": {
+    "description": "Învățați programul de contabilitate Manager.io, de la prima factură până la rapoartele de sfârșit de an. Ghiduri pe înțelesul tuturor, cu exemple interactive, pentru proprietari de afaceri și contabili.",
+    "title": "Învățați Manager, pas cu pas, limpede",
+    "intro": "Tot ce vă trebuie ca să vă țineți contabilitatea în Manager.io: de la instalare și trimiterea primei facturi până la stocuri, valute străine și închiderea anului. Multe ghiduri au exemple pe care le puteți modifica, urmărind cum reacționează conturile.",
+    "card1Label": "Sunt nou în Manager",
+    "card1Title": "Începeți aici",
+    "card1Text": "Instalați programul, creați o companie și înregistrați o vânzare și o cheltuială în aproximativ o jumătate de oră.",
+    "card2Label": "Conduc o afacere",
+    "card2Title": "Bazele contabilității",
+    "card2Text": "Nu aveți nevoie de pregătire contabilă. Aflați ce înseamnă cifrele jucându-vă cu ele.",
+    "card3Label": "Sunt contabil",
+    "card3Title": "Manager pentru contabili",
+    "card3Text": "Cunoașteți debitul și creditul. Vedeți cum funcționează în Manager cartea mare, conturile de control și închiderea anului."
+  },
+  "notFound": {
+    "title": "Pagina nu a fost găsită",
+    "text": "Ne pare rău, nu am găsit pagina pe care o căutați."
+  },
+  "boxes": {
+    "note": "Notă",
+    "tip": "Sfat",
+    "warning": "Atenție",
+    "example": "Exemplu",
+    "accountant": "Pentru contabili",
+    "owner": "Pe înțelesul tuturor",
+    "manager": "În Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Începeți aici",
+      "description": "Instalați Manager, creați o companie și învățați să vă orientați pe ecran."
+    },
+    "concepts": {
+      "title": "Bazele contabilității",
+      "description": "Pentru proprietarii de afaceri: ce înseamnă cifrele și cum funcționează partida dublă, cu exemple cu care vă puteți juca."
+    },
+    "accountants": {
+      "title": "Pentru contabili",
+      "description": "Prin ce diferă cartea mare, conturile de control, soldurile inițiale și închiderea anului din Manager față de sistemele pe care le cunoașteți."
+    },
+    "banking": {
+      "title": "Bancă și numerar",
+      "description": "Conturi bancare, chitanțe, plăți, importul extraselor, reguli bancare și reconciliere."
+    },
+    "sales": {
+      "title": "Vânzări",
+      "description": "Clienți, oferte de preț, comenzi, facturi, note de credit și încasarea banilor."
+    },
+    "purchases": {
+      "title": "Achiziții",
+      "description": "Furnizori, comenzi de achiziție, facturi de achiziții, note de debit și deconturi de cheltuieli."
+    },
+    "inventory": {
+      "title": "Stocuri",
+      "description": "Articole, cantitățile pe care le urmărește Manager, calculul costului, locații, pachete și producție."
+    },
+    "payroll": {
+      "title": "Angajați și salarii",
+      "description": "Angajați, fluturași de salariu și elementele fluturașului de salariu."
+    },
+    "assets": {
+      "title": "Active și proprietari",
+      "description": "Mijloace fixe, amortizare, active intangibile, investiții, conturi de capital și conturi speciale."
+    },
+    "tax": {
+      "title": "Taxe",
+      "description": "Coduri de taxă, taxe pe facturi, rapoarte de taxe și impozit cu reținere la sursă."
+    },
+    "currencies": {
+      "title": "Mai multe valute",
+      "description": "Valute străine, cursuri de schimb și câștiguri și pierderi valutare."
+    },
+    "reports": {
+      "title": "Rapoarte",
+      "description": "Tabul „Total”, situațiile financiare și toate rapoartele predefinite."
+    },
+    "customize": {
+      "title": "Personalizare",
+      "description": "Câmpuri personalizate, teme, subsoluri, e-mail, tranzacții recurente și operațiuni în lot."
+    },
+    "admin": {
+      "title": "Date, utilizatori și ediții",
+      "description": "Copii de siguranță, mutarea datelor, utilizatori, permisiuni, ediția server și API-ul."
+    },
+    "reference": {
+      "title": "Referință",
+      "description": "Glosar, ce înregistrează fiecare tranzacție, fiecare tab și fiecare setare."
+    }
+  }
+}

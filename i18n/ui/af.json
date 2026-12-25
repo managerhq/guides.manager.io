@@ -1,0 +1,112 @@
+{
+  "skip": "Slaan oor na inhoud",
+  "search": "Soek in die gidse",
+  "noResults": "Geen gids noem “{query}” nie. Probeer 'n korter woord, of vra op die forum.",
+  "forum": "Forum",
+  "download": "Laai af",
+  "language": "Taal",
+  "operatedBy": "{name} word bedryf deur {legalName}",
+  "forAi": "Vir KI-agente",
+  "privacy": "Privaatheidsbeleid",
+  "guides": "Gidse",
+  "allGuides": "Alle gidse",
+  "previous": "Vorige",
+  "next": "Volgende",
+  "onThisPage": "Op hierdie bladsy",
+  "feedback": "Is iets onduidelik of verkeerd? Vra op die forum.",
+  "interactive": "Interaktief",
+  "interactiveTitle": "Het 'n interaktiewe voorbeeld",
+  "translated": "Hierdie bladsy is outomaties uit Engels vertaal.",
+  "suggest": "Stel 'n regstelling voor",
+  "labelHint": "Name van knoppies, oortjies en velde word gewys soos hulle in Manager in hierdie taal verskyn. Hou die muis oor een om dit in Engels te sien.",
+  "inEnglish": "in Engels",
+  "home": {
+    "description": "Leer die rekeningkundige sagteware Manager.io ken, van die eerste faktuur tot die jaareindverslae. Gidse in gewone taal, met interaktiewe voorbeelde, vir sake-eienaars en rekenmeesters.",
+    "title": "Leer Manager ken, een duidelike stap op 'n slag",
+    "intro": "Alles wat jy nodig het om jou boeke in Manager.io te hou: van die installasie en jou eerste faktuur tot voorraad, buitelandse geldeenhede en die jaareinde. Baie gidse het voorbeelde wat jy kan verander om te sien hoe die rekeninge reageer.",
+    "card1Label": "Nuut by Manager",
+    "card1Title": "Begin hier",
+    "card1Text": "Installeer dit, skep 'n besigheid, en teken binne sowat 'n halfuur 'n verkoop en 'n uitgawe aan.",
+    "card2Label": "Ek bedryf 'n besigheid",
+    "card2Title": "Grondbeginsels van rekeningkunde",
+    "card2Text": "Geen rekeningkundige agtergrond is nodig nie. Leer wat die syfers beteken deur daarmee te speel.",
+    "card3Label": "Ek is 'n rekenmeester",
+    "card3Title": "Manager vir rekenmeesters",
+    "card3Text": "Jy ken debiete en krediete. Sien hoe Manager se grootboek, kontrolerekeninge en jaareinde werk."
+  },
+  "notFound": {
+    "title": "Bladsy nie gevind nie",
+    "text": "Jammer, ons kon nie die bladsy kry waarna jy soek nie."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Wenk",
+    "warning": "Pas op",
+    "example": "Voorbeeld",
+    "accountant": "Vir rekenmeesters",
+    "owner": "In gewone taal",
+    "manager": "In Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Begin hier",
+      "description": "Installeer Manager, skep 'n besigheid en leer jou pad op die skerm ken."
+    },
+    "concepts": {
+      "title": "Grondbeginsels van rekeningkunde",
+      "description": "Vir sake-eienaars: wat die syfers beteken en hoe dubbelinskrywing werk, met voorbeelde waarmee jy kan speel."
+    },
+    "accountants": {
+      "title": "Vir rekenmeesters",
+      "description": "Hoe Manager se grootboek, kontrolerekeninge, beginsaldo's en jaareinde verskil van die stelsels wat jy ken."
+    },
+    "banking": {
+      "title": "Bank en kontant",
+      "description": "Bankrekeninge, kwitansies, betalings, invoer van bankstate, bankreëls en rekonsiliasie."
+    },
+    "sales": {
+      "title": "Verkope",
+      "description": "Kliënte, kwotasies, bestellings, fakture, kredietnotas en hoe om betaal te word."
+    },
+    "purchases": {
+      "title": "Aankope",
+      "description": "Verskaffers, aankoopsbestellings, aankoopsfakture, debietnotas en uitgawe-eise."
+    },
+    "inventory": {
+      "title": "Voorraad",
+      "description": "Items, die hoeveelhede wat Manager byhou, kosteberekening, liggings, stelle en produksie."
+    },
+    "payroll": {
+      "title": "Werknemers en betaalstaat",
+      "description": "Werknemers, betaalstrokies en betaalstrokie-items."
+    },
+    "assets": {
+      "title": "Bates en eienaars",
+      "description": "Vaste bates, waardevermindering, ontasbare bates, beleggings, kapitaalrekeninge en spesiale rekeninge."
+    },
+    "tax": {
+      "title": "Belasting",
+      "description": "Belastingkodes, belasting op fakture, belastingverslae en terughoudingsbelasting."
+    },
+    "currencies": {
+      "title": "Veelvuldige geldeenhede",
+      "description": "Buitelandse geldeenhede, wisselkoerse en valutawinste en -verliese."
+    },
+    "reports": {
+      "title": "Verslae",
+      "description": "Die Opsomming, finansiële state en elke ingeboude verslag."
+    },
+    "customize": {
+      "title": "Aanpassing",
+      "description": "Pasgemaakte velde, temas, voetskrifte, e-pos, herhalende transaksies en grootmaatnutsgoed."
+    },
+    "admin": {
+      "title": "Data, gebruikers en edisies",
+      "description": "Rugsteune, die skuif van data, gebruikers, toestemmings, die bediener-edisie en die API."
+    },
+    "reference": {
+      "title": "Naslaan",
+      "description": "Woordelys, wat elke transaksie boek, elke oortjie en elke verstelling."
+    }
+  }
+}

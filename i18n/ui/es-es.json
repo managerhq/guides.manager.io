@@ -1,0 +1,112 @@
+{
+  "skip": "Ir al contenido",
+  "search": "Buscar en las guías",
+  "noResults": "Ninguna guía menciona «{query}». Prueba con una palabra más corta o pregunta en el foro.",
+  "forum": "Foro",
+  "download": "Descargar",
+  "language": "Idioma",
+  "operatedBy": "{name} está gestionado por {legalName}",
+  "forAi": "Para agentes de IA",
+  "privacy": "Política de privacidad",
+  "guides": "Guías",
+  "allGuides": "Todas las guías",
+  "previous": "Anterior",
+  "next": "Siguiente",
+  "onThisPage": "En esta página",
+  "feedback": "¿Algo no está claro o es incorrecto? Pregunta en el foro.",
+  "interactive": "Interactivo",
+  "interactiveTitle": "Tiene un ejemplo interactivo",
+  "translated": "Esta página se ha traducido automáticamente del inglés.",
+  "suggest": "Sugerir una corrección",
+  "labelHint": "Los nombres de los botones, las pestañas y los campos se muestran tal como aparecen en Manager en este idioma. Pasa el cursor por encima de uno para verlo en inglés.",
+  "inEnglish": "en inglés",
+  "home": {
+    "description": "Aprende a usar el programa de contabilidad Manager.io, desde la primera factura hasta los informes de cierre de ejercicio. Guías en lenguaje sencillo, con ejemplos interactivos, para empresarios y contables.",
+    "title": "Aprende Manager paso a paso y con claridad",
+    "intro": "Todo lo que necesitas para llevar tu contabilidad en Manager.io: desde instalarlo y enviar tu primera factura hasta las existencias, las monedas extranjeras y el cierre de ejercicio. Muchas guías tienen ejemplos que puedes modificar para ver cómo reaccionan las cuentas.",
+    "card1Label": "Nuevo en Manager",
+    "card1Title": "Empieza aquí",
+    "card1Text": "Instálalo, crea una empresa y registra una venta y un gasto en una media hora.",
+    "card2Label": "Dirijo una empresa",
+    "card2Title": "Fundamentos de contabilidad",
+    "card2Text": "No hacen falta conocimientos de contabilidad. Aprende lo que significan los números jugando con ellos.",
+    "card3Label": "Soy contable",
+    "card3Title": "Manager para contables",
+    "card3Text": "Ya conoces el debe y el haber. Descubre cómo funcionan en Manager el libro mayor, las cuentas de control y el cierre de ejercicio."
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "Lo sentimos, no hemos encontrado la página que buscas."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Consejo",
+    "warning": "Atención",
+    "example": "Ejemplo",
+    "accountant": "Para contables",
+    "owner": "En pocas palabras",
+    "manager": "En Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Empieza aquí",
+      "description": "Instala Manager, crea una empresa y aprende a moverte por la pantalla."
+    },
+    "concepts": {
+      "title": "Fundamentos de contabilidad",
+      "description": "Para empresarios: qué significan los números y cómo funciona la partida doble, con ejemplos con los que puedes experimentar."
+    },
+    "accountants": {
+      "title": "Para contables",
+      "description": "En qué se diferencian el libro mayor, las cuentas de control, los saldos de apertura y el cierre de ejercicio de Manager de los sistemas que conoces."
+    },
+    "banking": {
+      "title": "Bancos y efectivo",
+      "description": "Cuentas bancarias, cobros, pagos, importación de extractos, reglas bancarias y conciliación."
+    },
+    "sales": {
+      "title": "Ventas",
+      "description": "Clientes, presupuestos, pedidos, facturas, notas de crédito y cobro."
+    },
+    "purchases": {
+      "title": "Compras",
+      "description": "Proveedores, pedidos de compra, facturas de compra, notas de débito y reclamaciones de gastos."
+    },
+    "inventory": {
+      "title": "Existencias",
+      "description": "Artículos, las cantidades que controla Manager, cálculo de costes, ubicaciones, paquetes y órdenes de producción."
+    },
+    "payroll": {
+      "title": "Trabajadores y nóminas",
+      "description": "Trabajadores, recibos de nómina y conceptos de nómina."
+    },
+    "assets": {
+      "title": "Activos y propietarios",
+      "description": "Inmovilizado material, amortización, inmovilizado intangible, inversiones, cuentas de capital y cuentas especiales."
+    },
+    "tax": {
+      "title": "Impuestos",
+      "description": "Códigos de impuestos, impuestos en las facturas, informes de impuestos y retenciones."
+    },
+    "currencies": {
+      "title": "Varias monedas",
+      "description": "Monedas extranjeras, tipos de cambio y diferencias de cambio positivas y negativas."
+    },
+    "reports": {
+      "title": "Informes",
+      "description": "La pestaña Informe (el resumen), los estados financieros y todos los informes integrados."
+    },
+    "customize": {
+      "title": "Personalizar",
+      "description": "Campos personalizados, temas, pies de página, correo electrónico, transacciones recurrentes y herramientas en lote."
+    },
+    "admin": {
+      "title": "Datos, usuarios y ediciones",
+      "description": "Copias de seguridad, traslado de datos, usuarios, permisos, la edición de servidor y la API."
+    },
+    "reference": {
+      "title": "Referencia",
+      "description": "Glosario, qué contabiliza cada transacción, todas las pestañas y todos los ajustes."
+    }
+  }
+}

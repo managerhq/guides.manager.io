@@ -1,0 +1,112 @@
+{
+  "skip": "Pereiti prie turinio",
+  "search": "Ieškoti vadovuose",
+  "noResults": "Nė viename vadove neminima „{query}“. Pabandykite trumpesnį žodį arba paklauskite forume.",
+  "forum": "Forumas",
+  "download": "Atsisiųsti",
+  "language": "Kalba",
+  "operatedBy": "{name} valdo {legalName}",
+  "forAi": "DI agentams",
+  "privacy": "Privatumo politika",
+  "guides": "Vadovai",
+  "allGuides": "Visi vadovai",
+  "previous": "Ankstesnis",
+  "next": "Kitas",
+  "onThisPage": "Šiame puslapyje",
+  "feedback": "Kas nors neaišku ar neteisinga? Paklauskite forume.",
+  "interactive": "Interaktyvus",
+  "interactiveTitle": "Yra interaktyvus pavyzdys",
+  "translated": "Šis puslapis automatiškai išverstas iš anglų kalbos.",
+  "suggest": "Siūlyti pataisymą",
+  "labelHint": "Mygtukų, skirtukų ir laukų pavadinimai rodomi taip, kaip jie atrodo Manager šia kalba. Užveskite žymeklį ant pavadinimo ir pamatysite jį anglų kalba.",
+  "inEnglish": "anglų kalba",
+  "home": {
+    "description": "Išmokite dirbti su apskaitos programa Manager.io nuo pirmosios sąskaitos faktūros iki metų pabaigos ataskaitų. Aiškia kalba parašyti vadovai su interaktyviais pavyzdžiais verslo savininkams ir buhalteriams.",
+    "title": "Išmokite dirbti su Manager: aiškiai, žingsnis po žingsnio",
+    "intro": "Viskas, ko reikia apskaitai tvarkyti su Manager.io: nuo programos įdiegimo ir pirmosios sąskaitos faktūros išsiuntimo iki atsargų, užsienio valiutų ir metų pabaigos. Daugelyje vadovų yra pavyzdžių, kuriuos galite keisti ir stebėti, kaip reaguoja sąskaitos.",
+    "card1Label": "Pirmą kartą naudoju Manager",
+    "card1Title": "Pradėkite čia",
+    "card1Text": "Įdiekite programą, sukurkite įmonę ir maždaug per pusvalandį užregistruokite pardavimą ir išlaidas.",
+    "card2Label": "Turiu verslą",
+    "card2Title": "Apskaitos pagrindai",
+    "card2Text": "Apskaitos žinių nereikia. Sužinokite, ką reiškia skaičiai, juos keisdami.",
+    "card3Label": "Esu buhalteris",
+    "card3Title": "Manager buhalteriams",
+    "card3Text": "Debetą ir kreditą jau išmanote. Pažiūrėkite, kaip Manager veikia didžioji knyga, suminės sąskaitos ir metų pabaiga."
+  },
+  "notFound": {
+    "title": "Puslapis nerastas",
+    "text": "Atsiprašome, jūsų ieškomo puslapio rasti nepavyko."
+  },
+  "boxes": {
+    "note": "Pastaba",
+    "tip": "Patarimas",
+    "warning": "Atsargiai",
+    "example": "Pavyzdys",
+    "accountant": "Buhalteriams",
+    "owner": "Paprastais žodžiais",
+    "manager": "Programoje Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Pradėkite čia",
+      "description": "Įdiekite Manager, sukurkite įmonę ir susipažinkite su ekranu."
+    },
+    "concepts": {
+      "title": "Apskaitos pagrindai",
+      "description": "Verslo savininkams: ką reiškia skaičiai ir kaip veikia dvejybinis įrašas, su pavyzdžiais, kuriuos galite išbandyti patys."
+    },
+    "accountants": {
+      "title": "Buhalteriams",
+      "description": "Kuo Manager didžioji knyga, suminės sąskaitos, pradiniai likučiai ir metų pabaiga skiriasi nuo jums pažįstamų sistemų."
+    },
+    "banking": {
+      "title": "Bankas ir grynieji pinigai",
+      "description": "Banko sąskaitos, įplaukos, mokėjimai, išrašų importavimas, banko taisyklės ir suderinimas."
+    },
+    "sales": {
+      "title": "Pardavimai",
+      "description": "Klientai, pasiūlymai, užsakymai, sąskaitos faktūros, kreditinės sąskaitos ir klientų apmokėjimai."
+    },
+    "purchases": {
+      "title": "Pirkimai",
+      "description": "Tiekėjai, pirkimų užsakymai, pirkimo sąskaitos faktūros, debetiniai dokumentai ir avanso apyskaitos."
+    },
+    "inventory": {
+      "title": "Atsargos",
+      "description": "Prekės, kiekiai, kuriuos seka Manager, savikainos skaičiavimas, vietos, rinkiniai ir gamyba."
+    },
+    "payroll": {
+      "title": "Darbuotojai ir darbo užmokestis",
+      "description": "Darbuotojai, algalapiai ir algalapių įrašai."
+    },
+    "assets": {
+      "title": "Turtas ir savininkai",
+      "description": "Ilgalaikis turtas, nusidėvėjimas, nematerialusis turtas, investicijos, kapitalo sąskaitos ir specialios sąskaitos."
+    },
+    "tax": {
+      "title": "Mokesčiai",
+      "description": "Mokesčių kodai, mokestis sąskaitose faktūrose, mokesčių ataskaitos ir išskaičiuojamasis mokestis."
+    },
+    "currencies": {
+      "title": "Kelios valiutos",
+      "description": "Užsienio valiutos, valiutų kursai ir valiutų kursų pelnas bei nuostoliai."
+    },
+    "reports": {
+      "title": "Ataskaitos",
+      "description": "Skirtukas „Santrauka“, finansinės ataskaitos ir visos integruotosios ataskaitos."
+    },
+    "customize": {
+      "title": "Pritaikymas",
+      "description": "Pasirinktiniai laukai, temos, poraštės, el. paštas, pasikartojančios operacijos ir masiniai įrankiai."
+    },
+    "admin": {
+      "title": "Duomenys, naudotojai ir leidimai",
+      "description": "Atsarginės kopijos, duomenų perkėlimas, naudotojai, teisės, serverio leidimas ir API."
+    },
+    "reference": {
+      "title": "Žinynas",
+      "description": "Žodynėlis, kokius įrašus sukuria kiekviena operacija, visi skirtukai ir visi nustatymai."
+    }
+  }
+}

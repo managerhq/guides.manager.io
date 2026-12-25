@@ -1,0 +1,112 @@
+{
+  "skip": "跳至主要內容",
+  "search": "搜尋指南",
+  "noResults": "沒有任何指南提到「{query}」。請改用較短的字詞試試，或到論壇發問。",
+  "forum": "論壇",
+  "download": "下載",
+  "language": "語言",
+  "operatedBy": "{name} 由 {legalName} 營運",
+  "forAi": "供 AI 代理程式使用",
+  "privacy": "隱私權政策",
+  "guides": "指南",
+  "allGuides": "所有指南",
+  "previous": "上一篇",
+  "next": "下一篇",
+  "onThisPage": "本頁內容",
+  "feedback": "有不清楚或不正確的地方嗎？請到論壇發問。",
+  "interactive": "可互動",
+  "interactiveTitle": "附有互動範例",
+  "translated": "本頁由英文自動翻譯而成。",
+  "suggest": "建議修正",
+  "labelHint": "按鈕、標籤和欄位的名稱，依 Manager 在本語言中顯示的方式呈現。把滑鼠游標移到名稱上，即可看到英文原文。",
+  "inEnglish": "英文",
+  "home": {
+    "description": "學習 Manager.io 會計軟體，從第一張銷售帳單到年終報表。淺顯易懂的指南，附有互動範例，適合業主和會計師。",
+    "title": "一步一步，清楚學會 Manager",
+    "intro": "用 Manager.io 記帳所需的一切：從安裝軟體、寄出第一張銷售帳單，到庫存、外幣和年終作業。許多指南附有範例，您可以更改其中的數字，看看各個帳戶如何跟著變動。",
+    "card1Label": "初次使用 Manager",
+    "card1Title": "從這裡開始",
+    "card1Text": "安裝軟體、建立企業，在大約半小時內記錄一筆銷售和一筆費用。",
+    "card2Label": "我經營一家企業",
+    "card2Title": "會計基礎",
+    "card2Text": "不需要會計背景。動手玩玩這些數字，就能了解它們的意義。",
+    "card3Label": "我是會計師",
+    "card3Title": "給會計師的 Manager 指南",
+    "card3Text": "您熟悉借方和貸方。來看看 Manager 的總分類帳、統制帳戶和年終作業如何運作。"
+  },
+  "notFound": {
+    "title": "找不到頁面",
+    "text": "很抱歉，找不到您要查看的頁面。"
+  },
+  "boxes": {
+    "note": "注意",
+    "tip": "提示",
+    "warning": "小心",
+    "example": "範例",
+    "accountant": "給會計師",
+    "owner": "白話說明",
+    "manager": "在 Manager 中"
+  },
+  "sections": {
+    "start": {
+      "title": "從這裡開始",
+      "description": "安裝 Manager、建立企業，並熟悉畫面的配置。"
+    },
+    "concepts": {
+      "title": "會計基礎",
+      "description": "給業主：數字代表什麼意義、複式簿記如何運作，並附有可以動手試試的範例。"
+    },
+    "accountants": {
+      "title": "給會計師",
+      "description": "Manager 的總分類帳、統制帳戶、起始餘額和年終作業，與您熟悉的系統有何不同。"
+    },
+    "banking": {
+      "title": "銀行及現金",
+      "description": "銀行帳戶、收款、付款、匯入對帳單、銀行規則和銀行對帳。"
+    },
+    "sales": {
+      "title": "銷售",
+      "description": "客戶、報價單、訂單、銷售帳單、信用票據和收取款項。"
+    },
+    "purchases": {
+      "title": "採購",
+      "description": "供應商、採購訂單、採購帳單、折讓單和費用報銷。"
+    },
+    "inventory": {
+      "title": "庫存",
+      "description": "品項、Manager 追蹤的數量、成本計算、庫存地點、庫存組合和生產。"
+    },
+    "payroll": {
+      "title": "員工與薪資",
+      "description": "員工、薪資單和薪資項目。"
+    },
+    "assets": {
+      "title": "資產與業主",
+      "description": "固定資產、折舊、無形資產、投資、資本帳戶和特別帳戶。"
+    },
+    "tax": {
+      "title": "稅務",
+      "description": "稅項、帳單上的稅、稅務報表和預扣稅。"
+    },
+    "currencies": {
+      "title": "多幣別",
+      "description": "外幣、匯率和匯兌損益。"
+    },
+    "reports": {
+      "title": "報表",
+      "description": "「概要」、財務報表和每一份內建報表。"
+    },
+    "customize": {
+      "title": "自訂",
+      "description": "自訂欄位、主題、頁尾、電子郵件、定期交易和批次工具。"
+    },
+    "admin": {
+      "title": "資料、使用者與版本",
+      "description": "備份、搬移資料、使用者、權限、伺服器版和 API。"
+    },
+    "reference": {
+      "title": "參考資料",
+      "description": "詞彙表、每種交易的過帳內容、每個標籤和每項設定。"
+    }
+  }
+}

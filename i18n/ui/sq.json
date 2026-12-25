@@ -1,0 +1,112 @@
+{
+  "skip": "Kalo te përmbajtja",
+  "search": "Kërkoni në udhëzues",
+  "noResults": "Asnjë udhëzues nuk e përmend „{query}“. Provoni një fjalë më të shkurtër, ose pyesni në forum.",
+  "forum": "Forumi",
+  "download": "Shkarko",
+  "language": "Gjuha",
+  "operatedBy": "{name} operohet nga {legalName}",
+  "forAi": "Për agjentët e IA-së",
+  "privacy": "Politika e privatësisë",
+  "guides": "Udhëzuesit",
+  "allGuides": "Të gjithë udhëzuesit",
+  "previous": "Mbrapa",
+  "next": "Para",
+  "onThisPage": "Në këtë faqe",
+  "feedback": "Diçka e paqartë ose e gabuar? Pyesni në forum.",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Ka një shembull interaktiv",
+  "translated": "Kjo faqe është përkthyer automatikisht nga anglishtja.",
+  "suggest": "Sugjeroni një korrigjim",
+  "labelHint": "Emrat e butonave, skedave dhe fushave tregohen ashtu siç shfaqen në Manager në këtë gjuhë. Kaloni kursorin mbi njërin për ta parë në anglisht.",
+  "inEnglish": "në anglisht",
+  "home": {
+    "description": "Mësoni programin e kontabilitetit Manager.io, nga fatura e parë deri te raportet e fundvitit. Udhëzues me gjuhë të thjeshtë, me shembuj interaktivë, për pronarë biznesesh dhe kontabilistë.",
+    "title": "Mësoni Manager, hap pas hapi dhe qartë",
+    "intro": "Gjithçka që ju duhet për të mbajtur kontabilitetin në Manager.io: nga instalimi dhe dërgimi i faturës së parë deri te stoku, valutat e huaja dhe fundi i vitit. Shumë udhëzues kanë shembuj që mund t'i ndryshoni dhe të shihni si reagojnë llogaritë.",
+    "card1Label": "I ri në Manager",
+    "card1Title": "Filloni këtu",
+    "card1Text": "Instalojeni, krijoni një biznes dhe regjistroni një shitje dhe një shpenzim për rreth gjysmë ore.",
+    "card2Label": "Drejtoj një biznes",
+    "card2Title": "Bazat e kontabilitetit",
+    "card2Text": "Nuk nevojiten njohuri kontabiliteti. Mësoni çfarë kuptimi kanë shifrat duke luajtur me to.",
+    "card3Label": "Jam kontabilist",
+    "card3Title": "Manager për kontabilistët",
+    "card3Text": "Debinë dhe kredinë i njihni. Shihni si funksionojnë në Manager libri i madh, llogaritë e kontrollit dhe fundi i vitit."
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "text": "Na vjen keq, nuk e gjetëm faqen që po kërkoni."
+  },
+  "boxes": {
+    "note": "Shënim",
+    "tip": "Këshillë",
+    "warning": "Kujdes",
+    "example": "Shembull",
+    "accountant": "Për kontabilistët",
+    "owner": "Me fjalë të thjeshta",
+    "manager": "Në Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Filloni këtu",
+      "description": "Instaloni Manager, krijoni një biznes dhe mësoni të orientoheni në ekran."
+    },
+    "concepts": {
+      "title": "Bazat e kontabilitetit",
+      "description": "Për pronarët e bizneseve: çfarë kuptimi kanë shifrat dhe si funksionon regjistrimi i dyfishtë, me shembuj me të cilët mund të luani."
+    },
+    "accountants": {
+      "title": "Për kontabilistët",
+      "description": "Si ndryshojnë libri i madh, llogaritë e kontrollit, gjendjet fillestare dhe fundi i vitit në Manager nga sistemet që njihni."
+    },
+    "banking": {
+      "title": "Banka dhe arka",
+      "description": "Llogaritë bankare, arkëtimet, pagesat, importimi i pasqyrave bankare, rregullat bankare dhe barazimi bankar."
+    },
+    "sales": {
+      "title": "Shitjet",
+      "description": "Klientët, ofertat, porositë, faturat, notat e kreditimit dhe arkëtimi i tyre."
+    },
+    "purchases": {
+      "title": "Furnizimet",
+      "description": "Furnitorët, porositë e furnizimit, faturat e blerjeve, notat e debitimit dhe rimbursimi i shpenzimeve."
+    },
+    "inventory": {
+      "title": "Stoku",
+      "description": "Artikujt, sasitë që ndjek Manager, llogaritja e kostos, lokacionet, pakot dhe prodhimi."
+    },
+    "payroll": {
+      "title": "Punonjësit dhe pagat",
+      "description": "Punonjësit, listëpagesat dhe artikujt e listëpagesës."
+    },
+    "assets": {
+      "title": "Asetet dhe pronarët",
+      "description": "Asetet fikse, zhvlerësimi, asetet jomateriale, investimet, llogaritë e kapitalit dhe llogaritë e veçanta."
+    },
+    "tax": {
+      "title": "Tatimi",
+      "description": "Kodet tatimore, tatimi në fatura, raportet tatimore dhe tatimi në burim."
+    },
+    "currencies": {
+      "title": "Shumë valuta",
+      "description": "Valutat e huaja, kurset e këmbimit dhe fitimet e humbjet nga kursi i këmbimit."
+    },
+    "reports": {
+      "title": "Raportet",
+      "description": "Përmbledhja, pasqyrat financiare dhe çdo raport i integruar."
+    },
+    "customize": {
+      "title": "Modifiko",
+      "description": "Fushat e përshtatura, pamjet, fundet e faqes, emaili, transaksionet e përsëritura dhe mjetet për veprime në grup."
+    },
+    "admin": {
+      "title": "Të dhënat, përdoruesit dhe edicionet",
+      "description": "Kopjet rezervë, zhvendosja e të dhënave, përdoruesit, qasjet, edicioni server dhe API-ja."
+    },
+    "reference": {
+      "title": "Referencë",
+      "description": "Fjalorthi, çfarë regjistron çdo transaksion, çdo skedë dhe çdo konfigurim."
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "skip": "Beint í efni",
+  "search": "Leita í leiðbeiningunum",
+  "noResults": "Engar leiðbeiningar nefna „{query}“. Prófaðu styttra orð eða spurðu á spjallborðinu.",
+  "forum": "Spjallborð",
+  "download": "Niðurhal",
+  "language": "Tungumál",
+  "operatedBy": "{name} er rekið af {legalName}",
+  "forAi": "Fyrir gervigreindarfulltrúa",
+  "privacy": "Persónuverndarstefna",
+  "guides": "Leiðbeiningar",
+  "allGuides": "Allar leiðbeiningar",
+  "previous": "Fyrri",
+  "next": "Næsta",
+  "onThisPage": "Á þessari síðu",
+  "feedback": "Er eitthvað óljóst eða rangt? Spurðu á spjallborðinu.",
+  "interactive": "Gagnvirkt",
+  "interactiveTitle": "Með gagnvirku dæmi",
+  "translated": "Þessi síða var þýdd sjálfvirkt úr ensku.",
+  "suggest": "Leggja til leiðréttingu",
+  "labelHint": "Heiti hnappa, flipa og reita eru sýnd eins og þau birtast í Manager á þessu tungumáli. Haltu bendlinum yfir heiti til að sjá það á ensku.",
+  "inEnglish": "á ensku",
+  "home": {
+    "description": "Lærðu á bókhaldskerfið Manager.io, frá fyrsta reikningi til ársuppgjörs. Leiðbeiningar á mannamáli, með gagnvirkum dæmum, fyrir eigendur fyrirtækja og bókara.",
+    "title": "Lærðu á Manager, eitt skýrt skref í einu",
+    "intro": "Allt sem þú þarft til að færa bókhaldið þitt í Manager.io: frá uppsetningu og fyrsta reikningnum til birgða, erlendra gjaldmiðla og ársuppgjörs. Í mörgum leiðbeiningum eru dæmi sem þú getur breytt og séð hvernig lyklarnir bregðast við.",
+    "card1Label": "Ný(r) í Manager",
+    "card1Title": "Byrjaðu hér",
+    "card1Text": "Settu Manager upp, stofnaðu fyrirtæki og skráðu sölu og kostnað á um það bil hálftíma.",
+    "card2Label": "Ég rek fyrirtæki",
+    "card2Title": "Grunnatriði bókhalds",
+    "card2Text": "Engin bókhaldsþekking nauðsynleg. Lærðu hvað tölurnar þýða með því að prófa þig áfram með þær.",
+    "card3Label": "Ég er bókari",
+    "card3Title": "Manager fyrir bókara",
+    "card3Text": "Þú þekkir debet og kredit. Sjáðu hvernig aðalbók, safnlyklar og ársuppgjör virka í Manager."
+  },
+  "notFound": {
+    "title": "Síðan fannst ekki",
+    "text": "Því miður fundum við ekki síðuna sem þú leitar að."
+  },
+  "boxes": {
+    "note": "Athugið",
+    "tip": "Ráð",
+    "warning": "Varúð",
+    "example": "Dæmi",
+    "accountant": "Fyrir bókara",
+    "owner": "Á mannamáli",
+    "manager": "Í Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Byrjaðu hér",
+      "description": "Settu Manager upp, stofnaðu fyrirtæki og lærðu að rata um skjáinn."
+    },
+    "concepts": {
+      "title": "Grunnatriði bókhalds",
+      "description": "Fyrir eigendur fyrirtækja: hvað tölurnar þýða og hvernig tvíhliða bókhald virkar, með dæmum sem þú getur prófað þig áfram með."
+    },
+    "accountants": {
+      "title": "Fyrir bókara",
+      "description": "Hvernig aðalbók, safnlyklar, upphafsstaða og ársuppgjör í Manager eru frábrugðin þeim kerfum sem þú þekkir."
+    },
+    "banking": {
+      "title": "Banki og sjóður",
+      "description": "Bankareikningar, innborganir, greiðslur, innflutningur bankayfirlita, bókunarreglur banka og bankaafstemming."
+    },
+    "sales": {
+      "title": "Sala",
+      "description": "Viðskiptamenn, tilboð, pantanir, reikningar, kreditreikningar og innheimta."
+    },
+    "purchases": {
+      "title": "Innkaup",
+      "description": "Birgjar, innkaupapantanir, innkaupareikningar, debetreikningar og útgjaldakröfur."
+    },
+    "inventory": {
+      "title": "Birgðir",
+      "description": "Birgðavörur, magntölurnar sem Manager heldur utan um, kostnaðarútreikningur, staðsetningar, birgðasett og framleiðsla."
+    },
+    "payroll": {
+      "title": "Starfsmenn og laun",
+      "description": "Starfsmenn, launaseðlar og launaliðir."
+    },
+    "assets": {
+      "title": "Eignir og eigendur",
+      "description": "Rekstrarfjármunir, afskriftir, óefnislegar eignir, fjárfestingar, eigendareikningar og sérreikningar."
+    },
+    "tax": {
+      "title": "Skattar",
+      "description": "Skattkóðar (VSK), skattur á reikningum, skattskýrslur og afdráttarskattur."
+    },
+    "currencies": {
+      "title": "Erlendir gjaldmiðlar",
+      "description": "Erlendir gjaldmiðlar, gengi og gengishagnaður og gengistap."
+    },
+    "reports": {
+      "title": "Skýrslur",
+      "description": "Samantektin, reikningsskil og allar innbyggðar skýrslur."
+    },
+    "customize": {
+      "title": "Sérsníða",
+      "description": "Sérreitir, útlitsþemu, síðufætur, tölvupóstur, endurteknar færslur og lotuaðgerðir."
+    },
+    "admin": {
+      "title": "Gögn, notendur og útgáfur",
+      "description": "Öryggisafrit, flutningur gagna, notendur, aðgangsheimildir, netþjónsútgáfan og forritaskilin."
+    },
+    "reference": {
+      "title": "Uppflettiefni",
+      "description": "Orðskýringar, hvað hver færsla bókar, allir flipar og allar stillingar."
+    }
+  }
+}

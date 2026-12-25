@@ -56,7 +56,8 @@ function label(english, lang) {
     const file = `i18n/manager/${lang}.json`;
     managerStrings.set(lang, fs.existsSync(file) ? json(file).strings : {});
   }
-  const translated = managerStrings.get(lang)[labelKeys[english]];
+  // Some of Manager's strings carry invisible direction marks or stray spaces; they are not part of the label.
+  const translated = managerStrings.get(lang)[labelKeys[english]]?.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, "").trim();
   return translated && translated !== english ? translated : null;
 }
 const localizeLabels = (source, lang) => (!lang || lang === "en" ? source : source.split(/(^```[\s\S]*?^```)/m)

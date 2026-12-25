@@ -1,0 +1,112 @@
+{
+  "skip": "Siirry sisältöön",
+  "search": "Hae oppaista",
+  "noResults": "Yhdessäkään oppaassa ei mainita hakusanaa ”{query}”. Kokeile lyhyempää sanaa tai kysy keskustelupalstalla.",
+  "forum": "Keskustelupalsta",
+  "download": "Lataa",
+  "language": "Kieli",
+  "operatedBy": "Sivustoa {name} ylläpitää {legalName}",
+  "forAi": "Tekoälyagenteille",
+  "privacy": "Tietosuojakäytäntö",
+  "guides": "Oppaat",
+  "allGuides": "Kaikki oppaat",
+  "previous": "Edellinen",
+  "next": "Seuraava",
+  "onThisPage": "Tällä sivulla",
+  "feedback": "Onko jokin epäselvää tai väärin? Kysy keskustelupalstalla.",
+  "interactive": "Interaktiivinen",
+  "interactiveTitle": "Sisältää interaktiivisen esimerkin",
+  "translated": "Tämä sivu on käännetty automaattisesti englannista.",
+  "suggest": "Ehdota korjausta",
+  "labelHint": "Painikkeiden, välilehtien ja kenttien nimet näytetään sellaisina kuin ne näkyvät Managerissa tällä kielellä. Vie hiiren osoitin nimen päälle, niin näet sen englanniksi.",
+  "inEnglish": "englanniksi",
+  "home": {
+    "description": "Opi käyttämään Manager.io-kirjanpito-ohjelmaa ensimmäisestä laskusta tilinpäätösraportteihin. Selkokieliset oppaat ja interaktiiviset esimerkit yrittäjille ja kirjanpitäjille.",
+    "title": "Opi Manager selkeä askel kerrallaan",
+    "intro": "Kaikki, mitä tarvitset kirjanpitosi hoitamiseen Manager.io:ssa: asennuksesta ja ensimmäisen laskun lähettämisestä varastoon, ulkomaan valuuttoihin ja tilinpäätökseen. Monessa oppaassa on esimerkkejä, joita voit muuttaa ja nähdä, miten tilit reagoivat.",
+    "card1Label": "Uusi Managerin käyttäjä",
+    "card1Title": "Aloita tästä",
+    "card1Text": "Asenna ohjelma, luo yritys ja kirjaa myynti ja kulu noin puolessa tunnissa.",
+    "card2Label": "Olen yrittäjä",
+    "card2Title": "Kirjanpidon perusteet",
+    "card2Text": "Kirjanpitotaustaa ei tarvita. Opi kokeilemalla, mitä luvut tarkoittavat.",
+    "card3Label": "Olen kirjanpitäjä",
+    "card3Title": "Manager kirjanpitäjille",
+    "card3Text": "Debet ja kredit ovat sinulle tuttuja. Katso, miten Managerin pääkirja, kontrollitilit ja tilinpäätös toimivat."
+  },
+  "notFound": {
+    "title": "Sivua ei löytynyt",
+    "text": "Valitettavasti etsimääsi sivua ei löytynyt."
+  },
+  "boxes": {
+    "note": "Huomaa",
+    "tip": "Vinkki",
+    "warning": "Varo",
+    "example": "Esimerkki",
+    "accountant": "Kirjanpitäjille",
+    "owner": "Selkokielellä",
+    "manager": "Managerissa"
+  },
+  "sections": {
+    "start": {
+      "title": "Aloita tästä",
+      "description": "Asenna Manager, luo yritys ja opi liikkumaan näytöllä."
+    },
+    "concepts": {
+      "title": "Kirjanpidon perusteet",
+      "description": "Yrittäjille: mitä luvut tarkoittavat ja miten kahdenkertainen kirjanpito toimii. Mukana esimerkkejä, joilla voit kokeilla."
+    },
+    "accountants": {
+      "title": "Kirjanpitäjille",
+      "description": "Miten Managerin pääkirja, kontrollitilit, alkusaldot ja tilinpäätös eroavat tuntemistasi järjestelmistä."
+    },
+    "banking": {
+      "title": "Pankki ja käteinen",
+      "description": "Pankkitilit, kuitit, maksut, tiliotteiden tuonti, pankkisäännöt ja täsmäytys."
+    },
+    "sales": {
+      "title": "Myynti",
+      "description": "Asiakkaat, tarjoukset, tilaukset, laskut, hyvityslaskut ja maksujen saaminen."
+    },
+    "purchases": {
+      "title": "Ostot",
+      "description": "Toimittajat, ostotilaukset, ostolaskut, veloitusilmoitukset ja kululaskelmat."
+    },
+    "inventory": {
+      "title": "Varasto",
+      "description": "Nimikkeet, Managerin seuraamat määrät, kustannuslaskenta, sijainnit, tuotepaketit ja tuotanto."
+    },
+    "payroll": {
+      "title": "Työntekijät ja palkat",
+      "description": "Työntekijät, palkkalaskelmat ja palkkalaskelman kohteet."
+    },
+    "assets": {
+      "title": "Omaisuus ja omistajat",
+      "description": "Käyttöomaisuus, poistot, aineettomat hyödykkeet, sijoitukset, pääomatilit ja erityistilit."
+    },
+    "tax": {
+      "title": "Verot",
+      "description": "Verokoodit, verot laskuilla, veroraportit ja ennakonpidätys."
+    },
+    "currencies": {
+      "title": "Useat valuutat",
+      "description": "Ulkomaan valuutat, valuuttakurssit sekä kurssivoitot ja -tappiot."
+    },
+    "reports": {
+      "title": "Raportit",
+      "description": "Tiivistelmä, tilinpäätöslaskelmat ja kaikki valmiit raportit."
+    },
+    "customize": {
+      "title": "Mukauttaminen",
+      "description": "Mukautetut kentät, teemat, alatunnisteet, sähköposti, toistuvat tapahtumat ja massatyökalut."
+    },
+    "admin": {
+      "title": "Tiedot, käyttäjät ja versiot",
+      "description": "Varmuuskopiot, tietojen siirto, käyttäjät, käyttöoikeudet, palvelinversio ja API-rajapinta."
+    },
+    "reference": {
+      "title": "Viiteaineisto",
+      "description": "Sanasto, mitä kukin tapahtuma kirjaa, jokainen välilehti ja jokainen asetus."
+    }
+  }
+}

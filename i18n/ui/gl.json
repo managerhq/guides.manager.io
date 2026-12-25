@@ -1,0 +1,112 @@
+{
+  "skip": "Ir ao contido",
+  "search": "Buscar nas guías",
+  "noResults": "Ningunha guía menciona «{query}». Proba cunha palabra máis curta ou pregunta no foro.",
+  "forum": "Foro",
+  "download": "Descargar",
+  "language": "Idioma",
+  "operatedBy": "{name} é un servizo de {legalName}",
+  "forAi": "Para axentes de IA",
+  "privacy": "Política de privacidade",
+  "guides": "Guías",
+  "allGuides": "Todas as guías",
+  "previous": "Anterior",
+  "next": "Seguinte",
+  "onThisPage": "Nesta páxina",
+  "feedback": "Hai algo pouco claro ou incorrecto? Pregunta no foro.",
+  "interactive": "Interactivo",
+  "interactiveTitle": "Ten un exemplo interactivo",
+  "translated": "Esta páxina foi traducida automaticamente do inglés.",
+  "suggest": "Suxerir unha corrección",
+  "labelHint": "Os nomes dos botóns, das pestanas e dos campos móstranse tal como aparecen en Manager neste idioma. Pasa o punteiro por riba dun deles para velo en inglés.",
+  "inEnglish": "en inglés",
+  "home": {
+    "description": "Aprende a usar o programa de contabilidade Manager.io, desde a primeira factura ata os informes de peche do exercicio. Guías en linguaxe sinxela, con exemplos interactivos, para donos de empresas e contables.",
+    "title": "Aprende Manager, paso a paso e con claridade",
+    "intro": "Todo o que necesitas para levar a túa contabilidade en Manager.io: desde instalalo e enviar a túa primeira factura ata o inventario, as moedas estranxeiras e o peche do exercicio. Moitas guías teñen exemplos que podes modificar para ver como reaccionan as contas.",
+    "card1Label": "Novo en Manager",
+    "card1Title": "Comeza aquí",
+    "card1Text": "Instálao, crea unha empresa e rexistra unha venda e un gasto nunha media hora.",
+    "card2Label": "Teño unha empresa",
+    "card2Title": "Fundamentos de contabilidade",
+    "card2Text": "Non fan falta coñecementos de contabilidade. Aprende o que significan os números xogando con eles.",
+    "card3Label": "Son contable",
+    "card3Title": "Manager para contables",
+    "card3Text": "Xa coñeces o debe e o haber. Mira como funcionan o libro maior, as contas de control e o peche do exercicio en Manager."
+  },
+  "notFound": {
+    "title": "Páxina non atopada",
+    "text": "Sentímolo, non demos atopado a páxina que buscas."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Consello",
+    "warning": "Coidado",
+    "example": "Exemplo",
+    "accountant": "Para contables",
+    "owner": "En palabras sinxelas",
+    "manager": "En Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Comeza aquí",
+      "description": "Instala Manager, crea unha empresa e aprende a moverte pola pantalla."
+    },
+    "concepts": {
+      "title": "Fundamentos de contabilidade",
+      "description": "Para donos de empresas: que significan os números e como funciona a partida dobre, con exemplos cos que podes xogar."
+    },
+    "accountants": {
+      "title": "Para contables",
+      "description": "En que se diferencian o libro maior, as contas de control, os saldos iniciais e o peche do exercicio de Manager dos sistemas que coñeces."
+    },
+    "banking": {
+      "title": "Bancos e efectivo",
+      "description": "Contas bancarias, recibos, pagamentos, importación de extractos, regras bancarias e conciliación."
+    },
+    "sales": {
+      "title": "Vendas",
+      "description": "Clientes, orzamentos, pedidos, facturas, notas de crédito e cobramento."
+    },
+    "purchases": {
+      "title": "Compras",
+      "description": "Provedores, ordes de compra, facturas de compra, notas de débito e reclamacións de gastos."
+    },
+    "inventory": {
+      "title": "Inventario",
+      "description": "Artigos, as cantidades que controla Manager, cálculo de custos, localizacións, kits e produción."
+    },
+    "payroll": {
+      "title": "Empregados e nóminas",
+      "description": "Empregados, recibos de soldo e elementos da nómina."
+    },
+    "assets": {
+      "title": "Activos e propietarios",
+      "description": "Activos fixos, amortización, activos intanxibles, investimentos, contas de capital e contas especiais."
+    },
+    "tax": {
+      "title": "Impostos",
+      "description": "Códigos de impostos, impostos nas facturas, informes de impostos e retencións."
+    },
+    "currencies": {
+      "title": "Multimoeda",
+      "description": "Moedas estranxeiras, tipos de cambio e ganancias e perdas por diferenzas de cambio."
+    },
+    "reports": {
+      "title": "Informes",
+      "description": "O Resumen, os estados financeiros e todos os informes predefinidos."
+    },
+    "customize": {
+      "title": "Personalizar",
+      "description": "Campos personalizados, temas, pés de páxina, correo electrónico, transaccións recorrentes e ferramentas en lote."
+    },
+    "admin": {
+      "title": "Datos, usuarios e edicións",
+      "description": "Copias de seguridade, traslado de datos, usuarios, permisos, a edición de servidor e a API."
+    },
+    "reference": {
+      "title": "Referencia",
+      "description": "Glosario, que asentos xera cada transacción, todas as pestanas e todas as configuracións."
+    }
+  }
+}

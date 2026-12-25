@@ -1,0 +1,112 @@
+{
+  "skip": "Gå til indholdet",
+  "search": "Søg i vejledningerne",
+  "noResults": "Ingen vejledning nævner »{query}«. Prøv et kortere ord, eller spørg i forummet.",
+  "forum": "Forum",
+  "download": "Download",
+  "language": "Sprog",
+  "operatedBy": "{name} drives af {legalName}",
+  "forAi": "For AI-agenter",
+  "privacy": "Privatlivspolitik",
+  "guides": "Vejledninger",
+  "allGuides": "Alle vejledninger",
+  "previous": "Forrige",
+  "next": "Næste",
+  "onThisPage": "På denne side",
+  "feedback": "Er noget uklart eller forkert? Spørg i forummet.",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Har et interaktivt eksempel",
+  "translated": "Denne side er oversat automatisk fra engelsk.",
+  "suggest": "Foreslå en rettelse",
+  "labelHint": "Navne på knapper, faner og felter vises, som de står i Manager på dette sprog. Hold musemarkøren over et navn for at se det på engelsk.",
+  "inEnglish": "på engelsk",
+  "home": {
+    "description": "Lær regnskabsprogrammet Manager.io at kende, fra den første faktura til årsafslutningens rapporter. Letforståelige vejledninger med interaktive eksempler til virksomhedsejere og revisorer.",
+    "title": "Lær Manager, ét tydeligt trin ad gangen",
+    "intro": "Alt, hvad du skal bruge for at føre dit regnskab i Manager.io: fra installationen og din første faktura til lager, fremmedvaluta og årsafslutning. Mange vejledninger har eksempler, som du kan ændre og se kontiene reagere på.",
+    "card1Label": "Ny i Manager",
+    "card1Title": "Start her",
+    "card1Text": "Installér programmet, opret en virksomhed, og registrér et salg og en udgift på cirka en halv time.",
+    "card2Label": "Jeg driver en virksomhed",
+    "card2Title": "Grundlæggende bogføring",
+    "card2Text": "Du behøver ingen forkundskaber i bogføring. Lær, hvad tallene betyder, ved at lege med dem.",
+    "card3Label": "Jeg er revisor",
+    "card3Title": "Manager for revisorer",
+    "card3Text": "Du kender debet og kredit. Se, hvordan hovedbogen, samlekontiene og årsafslutningen fungerer i Manager."
+  },
+  "notFound": {
+    "title": "Siden blev ikke fundet",
+    "text": "Vi kunne desværre ikke finde den side, du leder efter."
+  },
+  "boxes": {
+    "note": "Bemærk",
+    "tip": "Tip",
+    "warning": "Pas på",
+    "example": "Eksempel",
+    "accountant": "For revisorer",
+    "owner": "Sagt med almindelige ord",
+    "manager": "I Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Start her",
+      "description": "Installér Manager, opret en virksomhed, og lær at finde rundt på skærmen."
+    },
+    "concepts": {
+      "title": "Grundlæggende bogføring",
+      "description": "For virksomhedsejere: hvad tallene betyder, og hvordan dobbelt bogholderi fungerer, med eksempler, du kan lege med."
+    },
+    "accountants": {
+      "title": "For revisorer",
+      "description": "Hvordan hovedbogen, samlekontiene, udgangsbalancerne og årsafslutningen i Manager adskiller sig fra de systemer, du kender."
+    },
+    "banking": {
+      "title": "Bank og kontanter",
+      "description": "Bankkonti, indbetalinger, betalinger, import af kontoudtog, bankregler og afstemning."
+    },
+    "sales": {
+      "title": "Salg",
+      "description": "Kunder, tilbud, ordrer, fakturaer, kreditnotaer og at få sine penge."
+    },
+    "purchases": {
+      "title": "Indkøb",
+      "description": "Leverandører, indkøbsordrer, købsfakturaer, debetnotaer og udgiftsbilag."
+    },
+    "inventory": {
+      "title": "Lager",
+      "description": "Varer, de antal, Manager holder styr på, kostprisberegning, lagerlokationer, sæt og produktion."
+    },
+    "payroll": {
+      "title": "Medarbejdere og løn",
+      "description": "Medarbejdere, lønsedler og lønarter."
+    },
+    "assets": {
+      "title": "Aktiver og ejere",
+      "description": "Anlægsaktiver, afskrivning, immaterielle aktiver, investeringer, kapitalkonti og særlige konti."
+    },
+    "tax": {
+      "title": "Moms",
+      "description": "Momskoder, moms på fakturaer, momsrapporter og tilbageholdt skat."
+    },
+    "currencies": {
+      "title": "Flere valutaer",
+      "description": "Fremmedvaluta, valutakurser og kursgevinster og -tab."
+    },
+    "reports": {
+      "title": "Rapporter",
+      "description": "Fanen Sum, regnskabsopgørelser og alle indbyggede rapporter."
+    },
+    "customize": {
+      "title": "Tilpas",
+      "description": "Brugerdefinerede felter, temaer, sidefødder, e-mail, gentagne transaktioner og masseværktøjer."
+    },
+    "admin": {
+      "title": "Data, brugere og udgaver",
+      "description": "Backup, flytning af data, brugere, rettigheder, serverudgaven og API'et."
+    },
+    "reference": {
+      "title": "Opslag",
+      "description": "Ordliste, hvad hver transaktion bogfører, alle faner og alle indstillinger."
+    }
+  }
+}

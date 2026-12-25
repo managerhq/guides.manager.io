@@ -1,0 +1,112 @@
+{
+  "skip": "Ugrás a tartalomra",
+  "search": "Keresés az útmutatókban",
+  "noResults": "Egyetlen útmutató sem említi ezt: „{query}”. Próbálkozzon rövidebb szóval, vagy kérdezzen a fórumon.",
+  "forum": "Fórum",
+  "download": "Letöltés",
+  "language": "Nyelv",
+  "operatedBy": "A(z) {name} üzemeltetője: {legalName}",
+  "forAi": "MI-ügynököknek",
+  "privacy": "Adatvédelmi szabályzat",
+  "guides": "Útmutatók",
+  "allGuides": "Összes útmutató",
+  "previous": "Előző",
+  "next": "Következő",
+  "onThisPage": "Ezen az oldalon",
+  "feedback": "Valami nem világos vagy hibás? Kérdezzen a fórumon.",
+  "interactive": "Interaktív",
+  "interactiveTitle": "Interaktív példát tartalmaz",
+  "translated": "Ezt az oldalt gép fordította angolból.",
+  "suggest": "Javítás javaslása",
+  "labelHint": "A gombok, lapok és mezők neve úgy szerepel, ahogyan a Managerben ezen a nyelven megjelenik. Vigye fölé az egérmutatót, ha angolul is látni szeretné.",
+  "inEnglish": "angolul",
+  "home": {
+    "description": "Ismerje meg a Manager.io könyvelőprogramot az első számlától az év végi beszámolókig. Közérthető útmutatók interaktív példákkal, cégtulajdonosoknak és könyvelőknek.",
+    "title": "Ismerje meg a Managert lépésről lépésre, érthetően",
+    "intro": "Minden, amire a Manager.io-ban vezetett könyveléshez szüksége van: a telepítéstől és az első számla elküldésétől a készletig, a külföldi pénznemekig és az év végi zárásig. Sok útmutatóban olyan példát talál, amelyet módosíthat, és közben figyelheti, hogyan reagálnak a számlák.",
+    "card1Label": "Most ismerkedem a Managerrel",
+    "card1Title": "Kezdje itt",
+    "card1Text": "Telepítse a programot, hozzon létre egy céget, és rögzítsen egy eladást meg egy kiadást nagyjából fél óra alatt.",
+    "card2Label": "Céget vezetek",
+    "card2Title": "Számviteli alapok",
+    "card2Text": "Nem kell hozzá számviteli előképzettség. Kísérletezzen a számokkal, és megérti, mit jelentenek.",
+    "card3Label": "Könyvelő vagyok",
+    "card3Title": "Manager könyvelőknek",
+    "card3Text": "A tartozik és a követel oldalt már ismeri. Nézze meg, hogyan működik a Manager főkönyve, az ellenőrzőszámlák és az évzárás."
+  },
+  "notFound": {
+    "title": "Az oldal nem található",
+    "text": "Sajnáljuk, a keresett oldalt nem találjuk."
+  },
+  "boxes": {
+    "note": "Megjegyzés",
+    "tip": "Tipp",
+    "warning": "Vigyázat",
+    "example": "Példa",
+    "accountant": "Könyvelőknek",
+    "owner": "Közérthetően",
+    "manager": "A Managerben"
+  },
+  "sections": {
+    "start": {
+      "title": "Kezdje itt",
+      "description": "Telepítse a Managert, hozzon létre egy céget, és ismerje ki magát a képernyőn."
+    },
+    "concepts": {
+      "title": "Számviteli alapok",
+      "description": "Cégtulajdonosoknak: mit jelentenek a számok, és hogyan működik a kettős könyvvitel, kipróbálható példákkal."
+    },
+    "accountants": {
+      "title": "Könyvelőknek",
+      "description": "Miben tér el a Manager főkönyve, ellenőrzőszámlái, nyitóegyenlegei és évzárása az Ön által ismert rendszerektől."
+    },
+    "banking": {
+      "title": "Bank és készpénz",
+      "description": "Bankszámlák, pénzbevételek, kifizetések, bankszámlakivonatok importálása, banki szabályok és egyeztetés."
+    },
+    "sales": {
+      "title": "Értékesítés",
+      "description": "Ügyfelek, árajánlatok, rendelések, számlák, jóváírások és a pénz beszedése."
+    },
+    "purchases": {
+      "title": "Beszerzés",
+      "description": "Beszállítók, beszerzési megrendelések, beszerzési számlák, terhelési értesítők és költségelszámolások."
+    },
+    "inventory": {
+      "title": "Készlet",
+      "description": "Cikkek, a Manager által követett mennyiségek, készletértékelés, leltárhelyek, készletcsomagok és gyártás."
+    },
+    "payroll": {
+      "title": "Alkalmazottak és bérszámfejtés",
+      "description": "Alkalmazottak, bérelszámolások és bérelszámolás-tételek."
+    },
+    "assets": {
+      "title": "Eszközök és tulajdonosok",
+      "description": "Befektetett eszközök, értékcsökkenés, immateriális javak, befektetések, tőkeszámlák és különleges számlák."
+    },
+    "tax": {
+      "title": "Adó",
+      "description": "Adókódok, adó a számlákon, adóbeszámolók és forrásadó."
+    },
+    "currencies": {
+      "title": "Több pénznem",
+      "description": "Külföldi pénznemek, árfolyamok, árfolyamnyereség és árfolyamveszteség."
+    },
+    "reports": {
+      "title": "Beszámolók",
+      "description": "Az Összesítés, a pénzügyi kimutatások és minden beépített beszámoló."
+    },
+    "customize": {
+      "title": "Testreszabás",
+      "description": "Egyéni mezők, témák, láblécek, e-mail, ismétlődő tranzakciók és tömeges eszközök."
+    },
+    "admin": {
+      "title": "Adatok, felhasználók és kiadások",
+      "description": "Biztonsági mentés, adatok áthelyezése, felhasználók, jogosultságok, a szerveres kiadás és az API."
+    },
+    "reference": {
+      "title": "Referencia",
+      "description": "Fogalomtár, mit könyvelnek az egyes tranzakciók, minden lap és minden beállítás."
+    }
+  }
+}

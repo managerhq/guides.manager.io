@@ -1,0 +1,112 @@
+{
+  "skip": "Pāriet uz saturu",
+  "search": "Meklēt ceļvežos",
+  "noResults": "Nevienā ceļvedī nav minēts „{query}”. Pamēģiniet īsāku vārdu vai jautājiet forumā.",
+  "forum": "Forums",
+  "download": "Lejupielādēt",
+  "language": "Valoda",
+  "operatedBy": "{name} uztur {legalName}",
+  "forAi": "Mākslīgā intelekta aģentiem",
+  "privacy": "Privātuma politika",
+  "guides": "Ceļveži",
+  "allGuides": "Visi ceļveži",
+  "previous": "Iepriekšējais",
+  "next": "Nākamais",
+  "onThisPage": "Šajā lapā",
+  "feedback": "Kaut kas nav skaidrs vai ir nepareizi? Jautājiet forumā.",
+  "interactive": "Interaktīvs",
+  "interactiveTitle": "Ir interaktīvs piemērs",
+  "translated": "Šī lapa ir automātiski tulkota no angļu valodas.",
+  "suggest": "Ieteikt labojumu",
+  "labelHint": "Pogu, ciļņu un lauku nosaukumi ir parādīti tā, kā tie redzami programmā Manager šajā valodā. Novietojiet rādītāju virs nosaukuma, lai redzētu to angliski.",
+  "inEnglish": "angliski",
+  "home": {
+    "description": "Apgūstiet grāmatvedības programmu Manager.io no pirmā rēķina līdz gada noslēguma pārskatiem. Vienkāršā valodā rakstīti ceļveži ar interaktīviem piemēriem uzņēmumu īpašniekiem un grāmatvežiem.",
+    "title": "Apgūstiet Manager soli pa solim",
+    "intro": "Viss, kas vajadzīgs, lai kārtotu grāmatvedību programmā Manager.io: no instalēšanas un pirmā rēķina nosūtīšanas līdz krājumiem, ārvalstu valūtām un gada noslēgumam. Daudzos ceļvežos ir piemēri, kuros varat mainīt skaitļus un vērot, kā mainās konti.",
+    "card1Label": "Pirmo reizi ar Manager",
+    "card1Title": "Sāciet šeit",
+    "card1Text": "Instalējiet programmu, izveidojiet uzņēmumu un aptuveni pusstundas laikā reģistrējiet pārdošanu un izdevumu.",
+    "card2Label": "Es vadu uzņēmumu",
+    "card2Title": "Grāmatvedības pamati",
+    "card2Text": "Priekšzināšanas grāmatvedībā nav vajadzīgas. Uzziniet, ko skaitļi nozīmē, darbojoties ar tiem.",
+    "card3Label": "Es esmu grāmatvedis",
+    "card3Title": "Manager grāmatvežiem",
+    "card3Text": "Debetu un kredītu jūs pazīstat. Uzziniet, kā programmā Manager darbojas virsgrāmata, kontroles konti un gada noslēgums."
+  },
+  "notFound": {
+    "title": "Lapa nav atrasta",
+    "text": "Diemžēl neizdevās atrast lapu, ko meklējat."
+  },
+  "boxes": {
+    "note": "Piezīme",
+    "tip": "Padoms",
+    "warning": "Uzmanību",
+    "example": "Piemērs",
+    "accountant": "Grāmatvežiem",
+    "owner": "Vienkāršiem vārdiem",
+    "manager": "Programmā Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Sāciet šeit",
+      "description": "Instalējiet Manager, izveidojiet uzņēmumu un iepazīstieties ar ekrānu."
+    },
+    "concepts": {
+      "title": "Grāmatvedības pamati",
+      "description": "Uzņēmumu īpašniekiem: ko skaitļi nozīmē un kā darbojas divkāršais ieraksts, ar piemēriem, kuros varat darboties pats."
+    },
+    "accountants": {
+      "title": "Grāmatvežiem",
+      "description": "Kā Manager virsgrāmata, kontroles konti, sākuma atlikumi un gada noslēgums atšķiras no sistēmām, ko pazīstat."
+    },
+    "banking": {
+      "title": "Banka un skaidra nauda",
+      "description": "Bankas konti, kvītis, maksājumi, izrakstu imports, bankas noteikumi un bankas konta saskaņošana."
+    },
+    "sales": {
+      "title": "Pārdošana",
+      "description": "Klienti, piedāvājumi, pasūtījumi, rēķini, kredītrēķini un maksājumu saņemšana."
+    },
+    "purchases": {
+      "title": "Pirkumi",
+      "description": "Piegādātāji, pirkuma pasūtījumi, pirkuma rēķini, debeta piezīmes un izdevumu prasības."
+    },
+    "inventory": {
+      "title": "Krājumi",
+      "description": "Inventāra vienības, daudzumi, kurus uzskaita Manager, izmaksu noteikšana, atrašanās vietas, komplekti un ražošana."
+    },
+    "payroll": {
+      "title": "Darbinieki un algas",
+      "description": "Darbinieki, algas lapas un algas lapu posteņi."
+    },
+    "assets": {
+      "title": "Aktīvi un īpašnieki",
+      "description": "Pamatlīdzekļi, nolietojums, nemateriālie aktīvi, ieguldījumi, kapitāla konti un īpašie konti."
+    },
+    "tax": {
+      "title": "Nodokļi",
+      "description": "Nodokļu kodi, nodoklis rēķinos, nodokļu pārskati un ieturētais nodoklis."
+    },
+    "currencies": {
+      "title": "Vairākas valūtas",
+      "description": "Ārvalstu valūtas, valūtas kursi un peļņa vai zaudējumi no valūtas kursu svārstībām."
+    },
+    "reports": {
+      "title": "Pārskati",
+      "description": "Kopsavilkums, finanšu pārskati un visi iebūvētie pārskati."
+    },
+    "customize": {
+      "title": "Pielāgošana",
+      "description": "Pielāgotie lauki, tēmas, kājenes, e-pasts, atkārtotas transakcijas un pakešu rīki."
+    },
+    "admin": {
+      "title": "Dati, lietotāji un izdevumi",
+      "description": "Dublējumi, datu pārvietošana, lietotāji, atļaujas, servera izdevums un API."
+    },
+    "reference": {
+      "title": "Uzziņas",
+      "description": "Terminu skaidrojums, ko grāmato katrs darījums, visas cilnes un visi iestatījumi."
+    }
+  }
+}

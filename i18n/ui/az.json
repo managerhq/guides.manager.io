@@ -1,0 +1,112 @@
+{
+  "skip": "Məzmuna keç",
+  "search": "Təlimatlarda axtar",
+  "noResults": "Heç bir təlimatda “{query}” sözü yoxdur. Daha qısa söz yoxlayın və ya forumda soruşun.",
+  "forum": "Forum",
+  "download": "Yüklə",
+  "language": "Dil",
+  "operatedBy": "{name} saytını {legalName} idarə edir",
+  "forAi": "Süni intellekt agentləri üçün",
+  "privacy": "Məxfilik siyasəti",
+  "guides": "Təlimatlar",
+  "allGuides": "Bütün təlimatlar",
+  "previous": "Əvvəlki",
+  "next": "Sonrakı",
+  "onThisPage": "Bu səhifədə",
+  "feedback": "Nəsə aydın deyil və ya səhvdir? Forumda soruşun.",
+  "interactive": "İnteraktiv",
+  "interactiveTitle": "İnteraktiv nümunəsi var",
+  "translated": "Bu səhifə ingilis dilindən avtomatik tərcümə olunub.",
+  "suggest": "Düzəliş təklif edin",
+  "labelHint": "Düymələrin, tabların və xanaların adları Manager-də bu dildə göründüyü kimi verilir. İngiliscəsini görmək üçün kursoru adın üzərinə gətirin.",
+  "inEnglish": "ingiliscə",
+  "home": {
+    "description": "Manager.io mühasibat proqramını ilk fakturadan ilin sonu hesabatlarına qədər öyrənin. Sahibkarlar və mühasiblər üçün sadə dildə yazılmış, interaktiv nümunəli təlimatlar.",
+    "title": "Manager-i addım-addım, aydın şəkildə öyrənin",
+    "intro": "Manager.io-da uçot aparmaq üçün lazım olan hər şey: quraşdırmadan və ilk fakturanı göndərməkdən mal-material uçotuna, xarici valyutalara və ilin bağlanmasına qədər. Bir çox təlimatda dəyişə biləcəyiniz və hesabların necə reaksiya verdiyini izləyə biləcəyiniz nümunələr var.",
+    "card1Label": "Manager-də yeniyəm",
+    "card1Title": "Buradan başlayın",
+    "card1Text": "Proqramı quraşdırın, təşkilat yaradın və təxminən yarım saata bir satış və bir xərc qeyd edin.",
+    "card2Label": "Biznesim var",
+    "card2Title": "Mühasibatlığın əsasları",
+    "card2Text": "Mühasibat biliyi tələb olunmur. Rəqəmlərlə oynayaraq onların nə demək olduğunu öyrənin.",
+    "card3Label": "Mühasibəm",
+    "card3Title": "Mühasiblər üçün Manager",
+    "card3Text": "Debet və krediti bilirsiniz. Manager-də baş kitabın, nəzarət hesablarının və ilin bağlanmasının necə işlədiyinə baxın."
+  },
+  "notFound": {
+    "title": "Səhifə tapılmadı",
+    "text": "Təəssüf ki, axtardığınız səhifəni tapa bilmədik."
+  },
+  "boxes": {
+    "note": "Qeyd",
+    "tip": "Məsləhət",
+    "warning": "Diqqət",
+    "example": "Nümunə",
+    "accountant": "Mühasiblər üçün",
+    "owner": "Sadə dillə",
+    "manager": "Manager-də"
+  },
+  "sections": {
+    "start": {
+      "title": "Buradan başlayın",
+      "description": "Manager-i quraşdırın, təşkilat yaradın və ekranla tanış olun."
+    },
+    "concepts": {
+      "title": "Mühasibatlığın əsasları",
+      "description": "Sahibkarlar üçün: rəqəmlər nə deməkdir və ikili yazılış necə işləyir. Özünüz sınaya biləcəyiniz nümunələrlə."
+    },
+    "accountants": {
+      "title": "Mühasiblər üçün",
+      "description": "Manager-in baş kitabı, nəzarət hesabları, ilkin qalıqları və ilin bağlanması tanıdığınız sistemlərdən nə ilə fərqlənir."
+    },
+    "banking": {
+      "title": "Bank və kassa",
+      "description": "Bank hesabları, mədaxillər, ödəmələr, çıxarışların idxalı, bank qaydaları və üzləşdirmə."
+    },
+    "sales": {
+      "title": "Satış",
+      "description": "Alıcılar, satış təklifləri, sifarişlər, fakturalar, kredit notlar və ödənişin alınması."
+    },
+    "purchases": {
+      "title": "Satınalmalar",
+      "description": "Təchizatçılar, alış sifarişləri, alış fakturaları, debit notlar və xərc iddiaları."
+    },
+    "inventory": {
+      "title": "Mal-material",
+      "description": "Mal-materiallar, Manager-in izlədiyi miqdarlar, maya dəyərinin hesablanması, anbarlar, dəstlər və istehsal."
+    },
+    "payroll": {
+      "title": "İşçilər və əmək haqqı",
+      "description": "İşçilər, hesablanmış əmək haqları və əmək haqqı maddələri."
+    },
+    "assets": {
+      "title": "Aktivlər və mülkiyyətçilər",
+      "description": "Əsas vəsaitlər, amortizasiya, qeyri-maddi aktivlər, investisiyalar, kapital hesabları və xüsusi hesablar."
+    },
+    "tax": {
+      "title": "Vergi",
+      "description": "Vergi kodları, fakturalarda vergi, vergi hesabatları və ödəmə mənbəyində vergi."
+    },
+    "currencies": {
+      "title": "Xarici valyutalar",
+      "description": "Xarici valyutalar, məzənnələr və məzənnə fərqindən gəlir və zərərlər."
+    },
+    "reports": {
+      "title": "Hesabatlar",
+      "description": "Xülasə, maliyyə hesabatları və bütün daxili hesabatlar."
+    },
+    "customize": {
+      "title": "Fərdiləşdirmə",
+      "description": "Fərdi xanalar, mövzular, altyazılar, e-poçt, təkrarlanan əməliyyatlar və toplu alətlər."
+    },
+    "admin": {
+      "title": "Məlumatlar, istifadəçilər və nəşrlər",
+      "description": "Ehtiyat nüsxələr, məlumatların köçürülməsi, istifadəçilər, hüquqlar, server nəşri və API."
+    },
+    "reference": {
+      "title": "Arayış",
+      "description": "Terminlər lüğəti, hər əməliyyatın yaratdığı yazılışlar, bütün tablar və bütün sazlamalar."
+    }
+  }
+}

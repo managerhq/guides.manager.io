@@ -1,0 +1,112 @@
+{
+  "skip": "Preskoči na sadržaj",
+  "search": "Pretražite vodiče",
+  "noResults": "Nijedan vodič ne spominje „{query}“. Pokušajte s kraćom riječi ili pitajte na forumu.",
+  "forum": "Forum",
+  "download": "Preuzimanje",
+  "language": "Jezik",
+  "operatedBy": "Stranicom {name} upravlja {legalName}",
+  "forAi": "Za AI agente",
+  "privacy": "Politika privatnosti",
+  "guides": "Vodiči",
+  "allGuides": "Svi vodiči",
+  "previous": "Prethodno",
+  "next": "Sljedeće",
+  "onThisPage": "Na ovoj stranici",
+  "feedback": "Nešto je nejasno ili pogrešno? Pitajte na forumu.",
+  "interactive": "Interaktivno",
+  "interactiveTitle": "Sadrži interaktivni primjer",
+  "translated": "Ova stranica je automatski prevedena s engleskog.",
+  "suggest": "Predložite ispravku",
+  "labelHint": "Nazivi dugmadi, kartica i polja prikazani su onako kako se pojavljuju u Manageru na ovom jeziku. Zadržite pokazivač iznad naziva da ga vidite na engleskom.",
+  "inEnglish": "na engleskom",
+  "home": {
+    "description": "Naučite raditi u računovodstvenom programu Manager.io, od prvog računa do godišnjih izvještaja. Vodiči pisani jednostavnim jezikom, s interaktivnim primjerima, za vlasnike firmi i računovođe.",
+    "title": "Naučite Manager, korak po korak",
+    "intro": "Sve što vam treba za vođenje poslovnih knjiga u Manager.io: od instalacije i slanja prvog računa do zaliha, stranih valuta i kraja godine. Mnogi vodiči imaju primjere koje možete mijenjati i gledati kako konta reaguju.",
+    "card1Label": "Novi ste u Manageru",
+    "card1Title": "Počnite ovdje",
+    "card1Text": "Instalirajte program, izradite poslovanje i evidentirajte jednu prodaju i jedan trošak za otprilike pola sata.",
+    "card2Label": "Vodim firmu",
+    "card2Title": "Osnove računovodstva",
+    "card2Text": "Nije potrebno predznanje iz računovodstva. Naučite šta brojevi znače tako što ćete se igrati njima.",
+    "card3Label": "Ja sam računovođa",
+    "card3Title": "Manager za računovođe",
+    "card3Text": "Dugovnu i potražnu stranu već poznajete. Pogledajte kako u Manageru rade glavna knjiga, kontrolni računi i kraj godine."
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "text": "Žao nam je, nismo mogli pronaći stranicu koju tražite."
+  },
+  "boxes": {
+    "note": "Napomena",
+    "tip": "Savjet",
+    "warning": "Oprez",
+    "example": "Primjer",
+    "accountant": "Za računovođe",
+    "owner": "Jednostavnim riječima",
+    "manager": "U Manageru"
+  },
+  "sections": {
+    "start": {
+      "title": "Počnite ovdje",
+      "description": "Instalirajte Manager, izradite poslovanje i upoznajte se s ekranom."
+    },
+    "concepts": {
+      "title": "Osnove računovodstva",
+      "description": "Za vlasnike firmi: šta brojevi znače i kako radi dvojno knjigovodstvo, s primjerima kojima se možete igrati."
+    },
+    "accountants": {
+      "title": "Za računovođe",
+      "description": "Po čemu se glavna knjiga, kontrolni računi, početna stanja i kraj godine u Manageru razlikuju od sistema koje poznajete."
+    },
+    "banking": {
+      "title": "Banka i gotovina",
+      "description": "Bankovni računi, priznanice, isplate, uvoz izvoda, pravila banke i usklađivanje s bankom."
+    },
+    "sales": {
+      "title": "Prodaja",
+      "description": "Kupci, ponude, narudžbe, računi, knjižna odobrenja i naplata."
+    },
+    "purchases": {
+      "title": "Nabavke",
+      "description": "Dobavljači, narudžbenice, računi nabavke, knjižna terećenja i potraživanja troškova."
+    },
+    "inventory": {
+      "title": "Zalihe",
+      "description": "Artikli, količine koje Manager prati, obračun troškova, lokacije, setovi i proizvodnja."
+    },
+    "payroll": {
+      "title": "Zaposlenici i plate",
+      "description": "Zaposlenici, platne liste i stavke na platnoj listi."
+    },
+    "assets": {
+      "title": "Imovina i vlasnici",
+      "description": "Stalna sredstva, amortizacija, nematerijalna imovina, investicije, kapitalni računi i posebni računi."
+    },
+    "tax": {
+      "title": "Porez",
+      "description": "Šifre poreza, porez na računima, porezni izvještaji i porez po odbitku."
+    },
+    "currencies": {
+      "title": "Više valuta",
+      "description": "Strane valute, kursevi i kursne razlike."
+    },
+    "reports": {
+      "title": "Izvještaji",
+      "description": "Sažetak, finansijski izvještaji i svi ugrađeni izvještaji."
+    },
+    "customize": {
+      "title": "Prilagođavanje",
+      "description": "Dodatna polja, teme, podnožja, email, ponavljajuće transakcije i grupni alati."
+    },
+    "admin": {
+      "title": "Podaci, korisnici i izdanja",
+      "description": "Sigurnosne kopije, premještanje podataka, korisnici, dozvole, serversko izdanje i API."
+    },
+    "reference": {
+      "title": "Referenca",
+      "description": "Pojmovnik, šta knjiži svaka transakcija, sve kartice i sve postavke."
+    }
+  }
+}

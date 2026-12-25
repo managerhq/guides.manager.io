@@ -1,0 +1,112 @@
+{
+  "skip": "Hopp til innholdet",
+  "search": "Søk i veiledningene",
+  "noResults": "Ingen veiledning nevner «{query}». Prøv et kortere ord, eller spør på forumet.",
+  "forum": "Forum",
+  "download": "Last ned",
+  "language": "Språk",
+  "operatedBy": "{name} drives av {legalName}",
+  "forAi": "For AI-agenter",
+  "privacy": "Personvernerklæring",
+  "guides": "Veiledninger",
+  "allGuides": "Alle veiledninger",
+  "previous": "Forrige",
+  "next": "Neste",
+  "onThisPage": "På denne siden",
+  "feedback": "Er noe uklart eller feil? Spør på forumet.",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Har et interaktivt eksempel",
+  "translated": "Denne siden er automatisk oversatt fra engelsk.",
+  "suggest": "Foreslå en rettelse",
+  "labelHint": "Navn på knapper, faner og felt vises slik de står i Manager på dette språket. Hold pekeren over et navn for å se det på engelsk.",
+  "inEnglish": "på engelsk",
+  "home": {
+    "description": "Lær regnskapsprogrammet Manager.io, fra den første fakturaen til årsoppgjørsrapportene. Veiledninger i et enkelt språk, med interaktive eksempler, for bedriftseiere og regnskapsførere.",
+    "title": "Lær Manager, ett tydelig steg om gangen",
+    "intro": "Alt du trenger for å føre regnskapet i Manager.io: fra å installere programmet og sende den første fakturaen til varelager, utenlandsk valuta og årsavslutning. Mange veiledninger har eksempler du kan endre, og se hvordan kontoene reagerer.",
+    "card1Label": "Ny i Manager",
+    "card1Title": "Start her",
+    "card1Text": "Installer programmet, opprett en bedrift og registrer et salg og en utgift på omtrent en halvtime.",
+    "card2Label": "Jeg driver en bedrift",
+    "card2Title": "Grunnleggende regnskap",
+    "card2Text": "Du trenger ingen regnskapsbakgrunn. Lær hva tallene betyr ved å leke med dem.",
+    "card3Label": "Jeg er regnskapsfører",
+    "card3Title": "Manager for regnskapsførere",
+    "card3Text": "Du kan debet og kredit. Se hvordan hovedboken, kontrollkontoene og årsavslutningen fungerer i Manager."
+  },
+  "notFound": {
+    "title": "Fant ikke siden",
+    "text": "Beklager, vi fant ikke siden du leter etter."
+  },
+  "boxes": {
+    "note": "Merk",
+    "tip": "Tips",
+    "warning": "Vær forsiktig",
+    "example": "Eksempel",
+    "accountant": "For regnskapsførere",
+    "owner": "Med enkle ord",
+    "manager": "I Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Start her",
+      "description": "Installer Manager, opprett en bedrift og bli kjent med skjermbildet."
+    },
+    "concepts": {
+      "title": "Grunnleggende regnskap",
+      "description": "For bedriftseiere: hva tallene betyr, og hvordan dobbelt bokholderi fungerer, med eksempler du kan leke med."
+    },
+    "accountants": {
+      "title": "For regnskapsførere",
+      "description": "Hvordan hovedboken, kontrollkontoene, startsaldoene og årsavslutningen i Manager skiller seg fra systemene du kjenner."
+    },
+    "banking": {
+      "title": "Bank og kontanter",
+      "description": "Bankkontoer, innbetalinger, betalinger, import av kontoutskrifter, bankregler og avstemming."
+    },
+    "sales": {
+      "title": "Salg",
+      "description": "Kunder, tilbud, ordrer, fakturaer, kreditnotaer og det å få betalt."
+    },
+    "purchases": {
+      "title": "Innkjøp",
+      "description": "Leverandører, innkjøpsordrer, kjøpsfakturaer, debetnotaer og utlegg."
+    },
+    "inventory": {
+      "title": "Varelager",
+      "description": "Lagervarer, antallene Manager holder rede på, kostnadsberegning, lagersteder, varesett og produksjon."
+    },
+    "payroll": {
+      "title": "Ansatte og lønn",
+      "description": "Ansatte, lønnsslipper og lønnsslippelementer."
+    },
+    "assets": {
+      "title": "Eiendeler og eiere",
+      "description": "Anleggsmidler, avskrivning, immaterielle eiendeler, investeringer, kapitalkontoer og spesielle kontoer."
+    },
+    "tax": {
+      "title": "Skatt og avgift",
+      "description": "Skattekoder, avgift på fakturaer, avgiftsrapporter og kildeskatt."
+    },
+    "currencies": {
+      "title": "Flere valutaer",
+      "description": "Utenlandsk valuta, valutakurser og valutagevinster og valutatap."
+    },
+    "reports": {
+      "title": "Rapporter",
+      "description": "Sammendraget, regnskapsoppstillingene og alle innebygde rapporter."
+    },
+    "customize": {
+      "title": "Tilpasse",
+      "description": "Egendefinerte felt, temaer, bunntekster, e-post, gjentakende transaksjoner og masseverktøy."
+    },
+    "admin": {
+      "title": "Data, brukere og utgaver",
+      "description": "Sikkerhetskopier, flytting av data, brukere, tillatelser, serverutgaven og API-et."
+    },
+    "reference": {
+      "title": "Referanse",
+      "description": "Ordliste, hva hver transaksjon bokfører, alle faner og alle innstillinger."
+    }
+  }
+}

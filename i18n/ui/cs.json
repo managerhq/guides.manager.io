@@ -1,0 +1,112 @@
+{
+  "skip": "Přeskočit na obsah",
+  "search": "Hledat v návodech",
+  "noResults": "Žádný návod nezmiňuje „{query}“. Zkuste kratší slovo nebo se zeptejte na fóru.",
+  "forum": "Fórum",
+  "download": "Stáhnout",
+  "language": "Jazyk",
+  "operatedBy": "{name} provozuje {legalName}",
+  "forAi": "Pro agenty AI",
+  "privacy": "Zásady ochrany osobních údajů",
+  "guides": "Návody",
+  "allGuides": "Všechny návody",
+  "previous": "Předchozí",
+  "next": "Další",
+  "onThisPage": "Na této stránce",
+  "feedback": "Je něco nejasné nebo špatně? Zeptejte se na fóru.",
+  "interactive": "Interaktivní",
+  "interactiveTitle": "Obsahuje interaktivní příklad",
+  "translated": "Tato stránka byla automaticky přeložena z angličtiny.",
+  "suggest": "Navrhnout opravu",
+  "labelHint": "Názvy tlačítek, karet a polí jsou uvedeny tak, jak je v tomto jazyce zobrazuje Manager. Když na některý najedete myší, zobrazí se anglicky.",
+  "inEnglish": "anglicky",
+  "home": {
+    "description": "Naučte se pracovat s účetním softwarem Manager.io od první faktury až po roční výkazy. Srozumitelné návody s interaktivními příklady pro majitele firem a účetní.",
+    "title": "Naučte se Manager, jeden jasný krok za druhým",
+    "intro": "Vše, co potřebujete k vedení účetnictví v Manager.io: od instalace a odeslání první faktury až po zásoby, cizí měny a konec roku. Mnoho návodů obsahuje příklady, které můžete měnit a sledovat, jak na to účty reagují.",
+    "card1Label": "S Managerem začínám",
+    "card1Title": "Začněte zde",
+    "card1Text": "Nainstalujte Manager, vytvořte firmu a zhruba za půl hodiny zaznamenejte prodej a výdaj.",
+    "card2Label": "Vedu firmu",
+    "card2Title": "Základy účetnictví",
+    "card2Text": "Nepotřebujete žádné účetní vzdělání. Zjistěte, co čísla znamenají, tak, že si s nimi pohrajete.",
+    "card3Label": "Jsem účetní",
+    "card3Title": "Manager pro účetní",
+    "card3Text": "Má dáti a Dal znáte. Podívejte se, jak v Manageru funguje hlavní kniha, kontrolní účty a konec roku."
+  },
+  "notFound": {
+    "title": "Stránka nenalezena",
+    "text": "Je nám líto, stránku, kterou hledáte, se nepodařilo najít."
+  },
+  "boxes": {
+    "note": "Poznámka",
+    "tip": "Tip",
+    "warning": "Pozor",
+    "example": "Příklad",
+    "accountant": "Pro účetní",
+    "owner": "Jednoduše řečeno",
+    "manager": "V Manageru"
+  },
+  "sections": {
+    "start": {
+      "title": "Začněte zde",
+      "description": "Nainstalujte Manager, vytvořte firmu a zorientujte se na obrazovce."
+    },
+    "concepts": {
+      "title": "Základy účetnictví",
+      "description": "Pro majitele firem: co čísla znamenají a jak funguje podvojné účetnictví, s příklady, se kterými si můžete pohrát."
+    },
+    "accountants": {
+      "title": "Pro účetní",
+      "description": "Čím se hlavní kniha, kontrolní účty, počáteční zůstatky a konec roku v Manageru liší od systémů, které znáte."
+    },
+    "banking": {
+      "title": "Banka a hotovost",
+      "description": "Bankovní účty, příjmy, platby, importy výpisů, bankovní pravidla a odsouhlasení bankovního účtu."
+    },
+    "sales": {
+      "title": "Prodej",
+      "description": "Zákazníci, nabídky, objednávky, faktury, dobropisy a přijímání plateb."
+    },
+    "purchases": {
+      "title": "Nákupy",
+      "description": "Dodavatelé, nákupní objednávky, nákupní faktury, vrubopisy a nároky na výdaje."
+    },
+    "inventory": {
+      "title": "Zásoby",
+      "description": "Položky, množství, která Manager sleduje, oceňování, místa skladování, sady a výroba."
+    },
+    "payroll": {
+      "title": "Zaměstnanci a mzdy",
+      "description": "Zaměstnanci, výplatní pásky a položky výplatní pásky."
+    },
+    "assets": {
+      "title": "Majetek a vlastníci",
+      "description": "Dlouhodobý majetek, odpisy, nehmotný majetek, investice, kapitálové účty a speciální účty."
+    },
+    "tax": {
+      "title": "Daň",
+      "description": "Daňové kódy, daň na fakturách, daňové sestavy a srážková daň."
+    },
+    "currencies": {
+      "title": "Cizí měny",
+      "description": "Cizí měny, měnové kurzy a kurzové zisky a ztráty."
+    },
+    "reports": {
+      "title": "Sestavy",
+      "description": "Souhrn, finanční výkazy a každá vestavěná sestava."
+    },
+    "customize": {
+      "title": "Přizpůsobení",
+      "description": "Vlastní pole, témata, patičky, e-mail, opakující se transakce a hromadné nástroje."
+    },
+    "admin": {
+      "title": "Data, uživatelé a edice",
+      "description": "Zálohy, přesun dat, uživatelé, oprávnění, serverová edice a API."
+    },
+    "reference": {
+      "title": "Reference",
+      "description": "Slovníček pojmů, co která transakce účtuje, každá karta a každé nastavení."
+    }
+  }
+}

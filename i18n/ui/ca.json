@@ -1,0 +1,112 @@
+{
+  "skip": "Aneu al contingut",
+  "search": "Cerqueu a les guies",
+  "noResults": "Cap guia no esmenta «{query}». Proveu amb una paraula més curta o pregunteu al fòrum.",
+  "forum": "Fòrum",
+  "download": "Baixada",
+  "language": "Idioma",
+  "operatedBy": "{name} és gestionat per {legalName}",
+  "forAi": "Per a agents d'IA",
+  "privacy": "Política de privadesa",
+  "guides": "Guies",
+  "allGuides": "Totes les guies",
+  "previous": "Anterior",
+  "next": "Següent",
+  "onThisPage": "En aquesta pàgina",
+  "feedback": "Hi ha res poc clar o incorrecte? Pregunteu al fòrum.",
+  "interactive": "Interactiu",
+  "interactiveTitle": "Té un exemple interactiu",
+  "translated": "Aquesta pàgina s'ha traduït automàticament de l'anglès.",
+  "suggest": "Suggeriu una correcció",
+  "labelHint": "Els noms dels botons, les pestanyes i els camps es mostren tal com apareixen a Manager en aquest idioma. Passeu el punter per sobre d'un per veure'l en anglès.",
+  "inEnglish": "en anglès",
+  "home": {
+    "description": "Apreneu a fer servir el programa de comptabilitat Manager.io, des de la primera factura fins als informes de tancament de l'exercici. Guies en llenguatge planer, amb exemples interactius, per a propietaris d'empreses i comptables.",
+    "title": "Apreneu Manager, pas a pas i amb claredat",
+    "intro": "Tot el que necessiteu per portar la comptabilitat amb Manager.io: des d'instal·lar-lo i enviar la primera factura fins a l'inventari, les monedes estrangeres i el tancament de l'exercici. Moltes guies tenen exemples que podeu modificar per veure com reaccionen els comptes.",
+    "card1Label": "Nou a Manager",
+    "card1Title": "Comenceu aquí",
+    "card1Text": "Instal·leu-lo, creeu una empresa i registreu una venda i una despesa en aproximadament mitja hora.",
+    "card2Label": "Tinc una empresa",
+    "card2Title": "Conceptes bàsics de comptabilitat",
+    "card2Text": "No calen coneixements de comptabilitat. Apreneu què volen dir les xifres jugant-hi.",
+    "card3Label": "Soc comptable",
+    "card3Title": "Manager per a comptables",
+    "card3Text": "Ja coneixeu el deure i l'haver. Vegeu com funcionen el llibre major, els comptes de control i el tancament de l'exercici a Manager."
+  },
+  "notFound": {
+    "title": "No s'ha trobat la pàgina",
+    "text": "No hem pogut trobar la pàgina que busqueu."
+  },
+  "boxes": {
+    "note": "Nota",
+    "tip": "Consell",
+    "warning": "Atenció",
+    "example": "Exemple",
+    "accountant": "Per a comptables",
+    "owner": "En paraules planeres",
+    "manager": "A Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Comenceu aquí",
+      "description": "Instal·leu Manager, creeu una empresa i apreneu a moure-us per la pantalla."
+    },
+    "concepts": {
+      "title": "Conceptes bàsics de comptabilitat",
+      "description": "Per a propietaris d'empreses: què volen dir les xifres i com funciona la partida doble, amb exemples amb què podeu jugar."
+    },
+    "accountants": {
+      "title": "Per a comptables",
+      "description": "En què es diferencien el llibre major, els comptes de control, els saldos inicials i el tancament de l'exercici de Manager dels sistemes que coneixeu."
+    },
+    "banking": {
+      "title": "Banc i efectiu",
+      "description": "Comptes bancaris, rebuts, pagaments, importació d'extractes, regles bancàries i conciliació."
+    },
+    "sales": {
+      "title": "Vendes",
+      "description": "Clients, pressupostos, comandes, factures, notes de crèdit i cobrament."
+    },
+    "purchases": {
+      "title": "Compres",
+      "description": "Proveïdors, comandes de compra, factures de compra, notes de dèbit i declaracions de despeses."
+    },
+    "inventory": {
+      "title": "Inventari",
+      "description": "Articles, les quantitats que Manager controla, càlcul de costos, ubicacions, kits i producció."
+    },
+    "payroll": {
+      "title": "Treballadors i nòmines",
+      "description": "Treballadors, rebuts de sou i ítems de nòmina."
+    },
+    "assets": {
+      "title": "Actius i propietaris",
+      "description": "Actius fixos, depreciació, actius intangibles, inversions, comptes de capital i comptes especials."
+    },
+    "tax": {
+      "title": "Impostos",
+      "description": "Codis d'impost, impostos a les factures, informes d'impostos i retencions."
+    },
+    "currencies": {
+      "title": "Multidivisa",
+      "description": "Monedes estrangeres, tipus de canvi i guanys i pèrdues per diferències de canvi."
+    },
+    "reports": {
+      "title": "Informes",
+      "description": "El Resum, els estats financers i tots els informes incorporats."
+    },
+    "customize": {
+      "title": "Personalitzar",
+      "description": "Camps personalitzats, temes, peus de pàgina, correu electrònic, transaccions recurrents i eines massives."
+    },
+    "admin": {
+      "title": "Dades, usuaris i edicions",
+      "description": "Còpies de seguretat, trasllat de dades, usuaris, permisos, l'edició de servidor i l'API."
+    },
+    "reference": {
+      "title": "Referència",
+      "description": "Glossari, què comptabilitza cada transacció, totes les pestanyes i totes les opcions de configuració."
+    }
+  }
+}

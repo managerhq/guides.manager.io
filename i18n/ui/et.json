@@ -1,0 +1,112 @@
+{
+  "skip": "Liigu sisu juurde",
+  "search": "Otsi juhenditest",
+  "noResults": "Üheski juhendis ei mainita sõna „{query}“. Proovi lühemat sõna või küsi foorumist.",
+  "forum": "Foorum",
+  "download": "Laadi alla",
+  "language": "Keel",
+  "operatedBy": "Saiti {name} haldab {legalName}",
+  "forAi": "Tehisaru agentidele",
+  "privacy": "Privaatsuspoliitika",
+  "guides": "Juhendid",
+  "allGuides": "Kõik juhendid",
+  "previous": "Eelmine",
+  "next": "Järgmine",
+  "onThisPage": "Sellel lehel",
+  "feedback": "Midagi on ebaselge või valesti? Küsi foorumist.",
+  "interactive": "Interaktiivne",
+  "interactiveTitle": "Sisaldab interaktiivset näidet",
+  "translated": "See leht on inglise keelest automaatselt tõlgitud.",
+  "suggest": "Paku parandust",
+  "labelHint": "Nuppude, vahekaartide ja väljade nimed on näidatud nii, nagu need on Manageris selles keeles. Ingliskeelse nime nägemiseks vii kursor nime kohale.",
+  "inEnglish": "inglise keeles",
+  "home": {
+    "description": "Õpi Manager.io raamatupidamistarkvara tundma esimesest arvest aastalõpu aruanneteni. Lihtsas keeles juhendid interaktiivsete näidetega ettevõtete omanikele ja raamatupidajatele.",
+    "title": "Õpi Managerit samm-sammult ja selgelt",
+    "intro": "Kõik, mida vajad raamatupidamise pidamiseks Manager.io-s: paigaldamisest ja esimese arve saatmisest kuni laoarvestuse, välisvaluutade ja aastalõpuni. Paljudes juhendites on näited, mida saad muuta ja jälgida, kuidas kontod sellele reageerivad.",
+    "card1Label": "Olen Manageris uus",
+    "card1Title": "Alusta siit",
+    "card1Text": "Paigalda Manager, loo ettevõte ning kirjenda müük ja kulu umbes poole tunniga.",
+    "card2Label": "Juhin ettevõtet",
+    "card2Title": "Raamatupidamise alused",
+    "card2Text": "Raamatupidamise eelteadmisi ei ole vaja. Õpi numbritega mängides, mida need tähendavad.",
+    "card3Label": "Olen raamatupidaja",
+    "card3Title": "Manager raamatupidajatele",
+    "card3Text": "Deebetit ja kreeditit sa tunned. Vaata, kuidas töötavad Manageri pearaamat, kontrollkontod ja aastalõpp."
+  },
+  "notFound": {
+    "title": "Lehte ei leitud",
+    "text": "Kahjuks ei leidnud me lehte, mida otsid."
+  },
+  "boxes": {
+    "note": "Märkus",
+    "tip": "Nõuanne",
+    "warning": "Ettevaatust",
+    "example": "Näide",
+    "accountant": "Raamatupidajatele",
+    "owner": "Lihtsate sõnadega",
+    "manager": "Manageris"
+  },
+  "sections": {
+    "start": {
+      "title": "Alusta siit",
+      "description": "Paigalda Manager, loo ettevõte ja õpi ekraanil orienteeruma."
+    },
+    "concepts": {
+      "title": "Raamatupidamise alused",
+      "description": "Ettevõtete omanikele: mida numbrid tähendavad ja kuidas kahekordne kirjendamine toimib, koos näidetega, millega saad mängida."
+    },
+    "accountants": {
+      "title": "Raamatupidajatele",
+      "description": "Kuidas Manageri pearaamat, kontrollkontod, algsaldod ja aastalõpp erinevad süsteemidest, mida tunned."
+    },
+    "banking": {
+      "title": "Pank ja kassa",
+      "description": "Pangakontod, laekumised, tasumised, väljavõtete import, panga reeglid ja saldeerimine."
+    },
+    "sales": {
+      "title": "Müük",
+      "description": "Kliendid, hinnapakkumised, tellimused, arved, kreeditarved ja raha kättesaamine."
+    },
+    "purchases": {
+      "title": "Ostud",
+      "description": "Tarnijad, ostutellimused, ostuarved, ostu-kreeditarved ja kuluaruanded."
+    },
+    "inventory": {
+      "title": "Ladu",
+      "description": "Laoartiklid, kogused, mida Manager jälgib, omahinna arvestus, lao asukohad, komplektid ja tootmine."
+    },
+    "payroll": {
+      "title": "Töötajad ja palgaarvestus",
+      "description": "Töötajad, palgalipikud ja palgalipiku artiklid."
+    },
+    "assets": {
+      "title": "Varad ja omanikud",
+      "description": "Põhivarad, kulum, immateriaalsed põhivarad, investeeringud, kapitalikontod ja erikontod."
+    },
+    "tax": {
+      "title": "Maksud",
+      "description": "Käibemaksu koodid, maks arvetel, maksuaruanded ja kinnipeetav maks."
+    },
+    "currencies": {
+      "title": "Mitu valuutat",
+      "description": "Välisvaluutad, vahetuskursid ning kursikasumid ja -kahjumid."
+    },
+    "reports": {
+      "title": "Aruanded",
+      "description": "Kokkuvõte, finantsaruanded ja kõik sisseehitatud aruanded."
+    },
+    "customize": {
+      "title": "Kohandamine",
+      "description": "Lisaväljad, kujundused, jalused, e-post, korduvad tehingud ja hulgitööriistad."
+    },
+    "admin": {
+      "title": "Andmed, kasutajad ja versioonid",
+      "description": "Varukoopiad, andmete teisaldamine, kasutajad, õigused, serveriversioon ja API."
+    },
+    "reference": {
+      "title": "Teatmik",
+      "description": "Sõnastik, mida iga tehing konteerib, kõik vahekaardid ja kõik seaded."
+    }
+  }
+}

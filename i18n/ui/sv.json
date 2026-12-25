@@ -1,0 +1,112 @@
+{
+  "skip": "Hoppa till innehållet",
+  "search": "Sök i guiderna",
+  "noResults": "Ingen guide nämner ”{query}”. Prova ett kortare ord, eller fråga i forumet.",
+  "forum": "Forum",
+  "download": "Ladda ner",
+  "language": "Språk",
+  "operatedBy": "{name} drivs av {legalName}",
+  "forAi": "För AI-agenter",
+  "privacy": "Integritetspolicy",
+  "guides": "Guider",
+  "allGuides": "Alla guider",
+  "previous": "Föregående",
+  "next": "Nästa",
+  "onThisPage": "På den här sidan",
+  "feedback": "Är något otydligt eller fel? Fråga i forumet.",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Har ett interaktivt exempel",
+  "translated": "Den här sidan har översatts automatiskt från engelska.",
+  "suggest": "Föreslå en rättelse",
+  "labelHint": "Namn på knappar, flikar och fält visas som de ser ut i Manager på det här språket. Håll muspekaren över ett namn för att se det på engelska.",
+  "inEnglish": "på engelska",
+  "home": {
+    "description": "Lär dig bokföringsprogrammet Manager.io, från den första fakturan till årsbokslutets rapporter. Lättbegripliga guider med interaktiva exempel, för företagare och redovisningskonsulter.",
+    "title": "Lär dig Manager, ett tydligt steg i taget",
+    "intro": "Allt du behöver för att sköta din bokföring i Manager.io: från att installera programmet och skicka din första faktura till lager, utländska valutor och årsbokslut. Många guider har exempel som du kan ändra och se hur kontona påverkas.",
+    "card1Label": "Ny i Manager",
+    "card1Title": "Börja här",
+    "card1Text": "Installera programmet, skapa ett företag och registrera en försäljning och en kostnad på ungefär en halvtimme.",
+    "card2Label": "Jag driver ett företag",
+    "card2Title": "Grunderna i bokföring",
+    "card2Text": "Du behöver inga förkunskaper i bokföring. Lär dig vad siffrorna betyder genom att laborera med dem.",
+    "card3Label": "Jag är redovisningskonsult",
+    "card3Title": "Manager för redovisningskonsulter",
+    "card3Text": "Du kan debet och kredit. Se hur huvudboken, kontrollkontona och årsbokslutet fungerar i Manager."
+  },
+  "notFound": {
+    "title": "Sidan hittades inte",
+    "text": "Tyvärr hittade vi inte sidan du letar efter."
+  },
+  "boxes": {
+    "note": "Obs",
+    "tip": "Tips",
+    "warning": "Varning",
+    "example": "Exempel",
+    "accountant": "För redovisningskonsulter",
+    "owner": "Enkelt uttryckt",
+    "manager": "I Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Börja här",
+      "description": "Installera Manager, skapa ett företag och lär dig hitta på skärmen."
+    },
+    "concepts": {
+      "title": "Grunderna i bokföring",
+      "description": "För företagare: vad siffrorna betyder och hur dubbel bokföring fungerar, med exempel som du kan laborera med."
+    },
+    "accountants": {
+      "title": "För redovisningskonsulter",
+      "description": "Hur huvudboken, kontrollkontona, ingångssaldona och årsbokslutet i Manager skiljer sig från de system du känner till."
+    },
+    "banking": {
+      "title": "Bank och kassa",
+      "description": "Bankkonton, inbetalningar, betalningar, import av kontoutdrag, bankregler och avstämning."
+    },
+    "sales": {
+      "title": "Försäljning",
+      "description": "Kunder, offerter, order, fakturor, kreditnotor och att få betalt."
+    },
+    "purchases": {
+      "title": "Inköp",
+      "description": "Leverantörer, inköpsorder, inköpsfakturor, debetnotor och kostnadsutlägg."
+    },
+    "inventory": {
+      "title": "Lager",
+      "description": "Artiklar, kvantiteterna som Manager håller reda på, lagervärdering, lagerplatser, lagerpaket och produktion."
+    },
+    "payroll": {
+      "title": "Medarbetare och löner",
+      "description": "Medarbetare, lönespecifikationer och lönearter."
+    },
+    "assets": {
+      "title": "Tillgångar och ägare",
+      "description": "Anläggningstillgångar, avskrivning, immateriella tillgångar, investeringar, kapitalkonton och specialkonton."
+    },
+    "tax": {
+      "title": "Moms",
+      "description": "Momskoder, moms på fakturor, momsrapporter och källskatt."
+    },
+    "currencies": {
+      "title": "Flera valutor",
+      "description": "Utländska valutor, valutakurser och kursvinster och kursförluster."
+    },
+    "reports": {
+      "title": "Rapporter",
+      "description": "Sammanfattningen, de finansiella rapporterna och alla inbyggda rapporter."
+    },
+    "customize": {
+      "title": "Anpassa",
+      "description": "Anpassade fält, teman, sidfötter, e-post, återkommande transaktioner och massverktyg."
+    },
+    "admin": {
+      "title": "Data, användare och versioner",
+      "description": "Säkerhetskopior, flytt av data, användare, behörigheter, serverversionen och API:et."
+    },
+    "reference": {
+      "title": "Referens",
+      "description": "Ordlista, vad varje transaktion bokför, alla flikar och alla inställningar."
+    }
+  }
+}
