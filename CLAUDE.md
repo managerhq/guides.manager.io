@@ -71,4 +71,7 @@ node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after 
     styling and GitHub Pages deployment.
 - All translations are machine translation and have not been reviewed by native speakers. Do not describe
   them as reviewed.
-- Commit or push only when asked.
+- Commit or push only when asked. One standing exception: the nightly scheduled translation run may push a
+  single commit to `main` without asking, if the commit changes only files under `src/translations/`,
+  `status` shows nothing out of date and `check` ends with `0 with differences` for every language touched,
+  and `npm run build` and `npm test` pass. If any of these fails it pushes nothing and reports why.
