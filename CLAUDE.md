@@ -39,7 +39,7 @@ node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after 
   (`i18n/widgets/<lang>.json`, keyed by the English string). Every example has a static table or worked
   example beside it that says the same thing. Keep examples simple first, with extra complexity opt-in.
 - **Right-to-left languages** (ar, dv, fa, he, ku, ps, ur) mirror "left" and "right" in prose.
-- **Facts about how Manager behaves come from the Manager source**, not from memory. Plain second-person
+- **Facts about how Manager behaves come from the Manager source** (https://github.com/managerhq/Manager), not from memory. Plain second-person
   prose, approachable to a beginner.
 
 ## Changing things
@@ -62,8 +62,13 @@ node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after 
 
 ## Boundaries
 
-- The Manager source and the marketing site (`www.manager.io`), when checked out beside this repository, are
-  read-only references.
+- Two public repositories are read-only references. Never edit, commit to or open pull requests against
+  them from here:
+  - Manager itself: https://github.com/managerhq/Manager — the authority on how the program behaves and on
+    its translations. `node scripts/i18n.mjs sync <path>` needs a local clone (`git clone` it beside this
+    repository if there is none, and pull before syncing).
+  - The marketing site: https://github.com/managerhq/www.manager.io — the model for this site's build,
+    styling and GitHub Pages deployment.
 - All translations are machine translation and have not been reviewed by native speakers. Do not describe
   them as reviewed.
 - Commit or push only when asked.
