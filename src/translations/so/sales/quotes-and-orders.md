@@ -2,6 +2,7 @@
 title: "Qiimaynta iibka iyo amarrada iibka"
 navTitle: "Qiimaynta iyo amarrada"
 description: "Dir qiimayn, u beddel amar, kaddibna qaansheeg. Waxa dukumenti kasta loogu talagalay iyo waxa xaaladdiisu ka dhigan tahay."
+sourceHash: "a3e31f9e1ec4"
 ---
 Qiimaynta iyo amarradu waxay ka horreeyaan qaansheegta. Midkoodna ma saameeyo xisaabaadkaaga: waxay diiwaangeliyaan ujeeddooyin, ee ma diiwaangeliyaan iib.
 

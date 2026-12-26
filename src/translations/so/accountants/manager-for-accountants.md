@@ -1,6 +1,7 @@
 ---
 title: "Manager oo loogu talagalay xisaabiyeyaasha"
 description: "Waxa Manager kaga duwan yahay barnaamijyada kale haddii aad hore u taqaannay nidaamka labada dhinac (double-entry). Buugga guud, xisaabaha kontoroolka, dhammaadka sannadka iyo waxyaabaha kaa yaabin doona."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Haddii aad hore u isticmaashay barnaamijyo kale oo xisaabeed, inta badan Manager wuxuu kuula muuqan doonaa wax aad taqaan. Dhowr go'aan oo naqshadeed ayaa se aad uga duwan, waxaana habboon inaad ogaato ka hor intaadan bilaabin. Boggani wuu taxayaa, wuxuuna kuu tilmaamayaa meesha faahfaahintu ku taal.
 

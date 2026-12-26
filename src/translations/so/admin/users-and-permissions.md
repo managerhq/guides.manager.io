@@ -1,6 +1,7 @@
 ---
 title: "Isticmaalayaasha iyo oggolaanshaha"
 description: "Daabacaadda server-ka iyo daabacaadda cloud-ka, qof kasta sii soo-gelid u gaar ah oo go'aami waxa uu arki karo iyo waxa uu samayn karo."
+sourceHash: "51271923cc98"
 ---
 Daabacaadda desktop-ku waxay leedahay hal isticmaale, oo wax walba samayn kara, mana laha soo-gelid. Tabka `Users` ee halkaas ku yaal wuxuu kuu sheegayaa oo keliya in isticmaalka dad badani uu u baahan yahay daabacaadda server-ka ama daabacaadda cloud-ka.
 

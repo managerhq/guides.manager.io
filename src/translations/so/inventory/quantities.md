@@ -2,6 +2,7 @@
 title: "Tirooyinka uu Manager la socdo"
 navTitle: "Noocyada tirada"
 description: "Tirada gacanta ku jirta, Tirada lee yahay, Tirada in la gaarsiiyo, Tirada la rabo in la qaatay, Tirada la keydiyey iyo inta kale. Waxa mid kastaa ka dhigan tahay, waxa beddela, iyo jilid aad ku tijaabiso."
+sourceHash: "7a78d14c9cc2"
 ---
 Nidaamyada kaydka badankoodu shay kasta hal tiro ayay u hayaan: imisa ayaa jira. Manager dhowr ayuu hayaa, sababtoo ah su'aasha “imisa ayaan haynaa?” waxay leedahay in ka badan hal jawaab oo daacad ah.
 

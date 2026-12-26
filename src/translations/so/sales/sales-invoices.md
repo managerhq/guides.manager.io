@@ -1,6 +1,7 @@
 ---
 title: "Qaansheegyada iibka"
 description: "Samee qaansheeg, faham ikhtiyaar kasta oo foomka ku yaal, oo akhri xaaladaha qaansheegyada."
+sourceHash: "16e51014e493"
 ---
 Qaansheeg iib waxay macmiil u sheegtaa inta aad ku leedahay iyo goorta ay tahay inuu bixiyo. Buugaagtaada laba shay ayay ka samaysaa taariikhdeeda soo-saarista: waxay diiwaangelisaa dakhliga, waxayna diiwaangelisaa in aad macmiilka wax ku leedahay.
 

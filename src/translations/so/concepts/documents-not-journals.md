@@ -2,6 +2,7 @@
 title: "Sida uu Manager buugaagta kuugu hayo"
 navTitle: "Sida uu Manager buugaagta u hayo"
 description: "Waxa dhacay waxaad u diiwaangelisaa rasiid, bixin ama qaansheeg ahaan. Manager ayaa u beddela xisaab-qoris laba-dhinac ah. Halkan waa sida ay labadu isugu xirmaan."
+sourceHash: "1e9c951303ec"
 ---
 Nidaamyadii xisaabeed ee hore, iyo buugaagta waxbarashada badankoodu, waxay ka bilaabaan joornaalka: waxaad qortaa qoraal xisaabeed, kaddibna waxaad u gudbisaa buugga guud (ledger). Manager si ka rogan ayuu u shaqeeyaa. Waxaad diiwaangelisaa **waxa dhacay**, adigoo isticmaalaya nooca dukumenti ee uu ganacsigu horeba u haysto, Manager-na qoraalka xisaabeed ayuu ka soo saaraa.
 

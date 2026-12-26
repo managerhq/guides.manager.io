@@ -2,6 +2,7 @@
 title: "Dejinta dhabta ah"
 navTitle: "Liiska hubinta dejinta"
 description: "Liis hubin oo lagu dejiyo ganacsi dhab ah gudaha Manager, kuna socda habka keena dib-u-shaqaynta ugu yar."
+sourceHash: "f716d3b98d47"
 ---
 Liiskan hal mar soo mar. Tallaabooyinka badankoodu waxay qaataan hal daqiiqo. Mid kastaa wuxuu ku xiran yahay hagaha sharraxaya.
 

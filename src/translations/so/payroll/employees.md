@@ -1,6 +1,7 @@
 ---
 title: "Shaqaalaha"
 description: "Ku dar dadka aad mushaharka siiso, oo faham haraaga uu Manager u hayo mid kasta."
+sourceHash: "8b2e4ff1237c"
 ---
 Tabka `Employees` wuxuu hayaa dadka ku jira liiskaaga mushaharka. Mid kasta Manager wuxuu u hayaa haraa socda: waxa ay iyagu ganacsiga ku leeyihiin, ama waxa ganacsigu iyaga ku leeyahay.
 

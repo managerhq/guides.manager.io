@@ -1,6 +1,7 @@
 ---
 title: "Aasaaska kaydka"
 description: "Waxa uu yahay shay kayd ah, sida loo abuuro, iyo waxa dhaca marka aad soo iibsato ama aad iibiso."
+sourceHash: "8b1343ea0c40"
 ---
 Shay kayd ah waa wax la taaban karo oo aad soo iibsato ama aad samayso, aad kaydiso, kadibna aad iibiso. Manager laba arrimood ayuu kala socdaa shaygaas: **imisa** ayaad haysaa, iyo **imisa ayay kaaga kacday**.
 

@@ -1,6 +1,7 @@
 ---
 title: "Xisaabaha Manager iskiis u abuuro"
 description: "Tixraac: xisaab kasta oo Manager iskiis u abuuro, halka ay ku taal, waxa keena inay soo muuqato iyo waxa loogu talagalay."
+sourceHash: "1efad2ad0ded"
 ---
 Manager wuxuu xisaabo ku daraa [liiskaaga xisaabaha](/accountants/chart-of-accounts/) marka aad bilowdo isticmaalka sifooyinkiisa. Magaca waad ka beddeli kartaa, kood waad siin kartaa, koox kalena waad u wareejin kartaa. Ma tirtiri kartid inta sifada u baahan weli la isticmaalayo. Way baaba'aan marka aan sifadaas la isticmaalin.
 

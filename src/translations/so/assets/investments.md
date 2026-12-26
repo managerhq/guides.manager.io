@@ -1,6 +1,7 @@
 ---
 title: "Maalgashiyada"
 description: "Diiwaangeli saamiyada iyo waraaqaha kale ee maaliyadeed ee ganacsigu haysto, oo ku muuji qiimahooda suuqa."
+sourceHash: "7a347889c95d"
 ---
 Tabka `Investments` waxaa loogu talagalay waraaqaha maaliyadeed ee ganacsigu leeyahay: saamiyo, unugyo sanduuqyo maalgashi, iyo curaaqo deyn (bonds). Manager wuxuu la socdaa tirada mid kasta, wuxuuna ku muujiyaa bayaanka booska maaliyadeed iyagoo ku qiimaysan qiimahooda suuqa.
 

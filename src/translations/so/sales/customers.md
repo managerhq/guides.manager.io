@@ -1,6 +1,7 @@
 ---
 title: "Macaamiisha"
 description: "Ku dar dadka iyo ganacsiyada aad deynta wax uga iibiso, akhri inta aad mid kasta ku leedahay, una dir bayaanno xisaabeed."
+sourceHash: "66e975dfe4be"
 ---
 Manager dhexdiisa, macmiil waa qof aad qaansheegyo u dirto oo hadhow lacagta bixiya. Uma baahnid diiwaan macmiil qofka isla markiiba lacagta bixiya: diiwaangeli [rasiid](/banking/receipts-and-payments/) oo magaciisa ku qor.
 

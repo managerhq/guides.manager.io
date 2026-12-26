@@ -1,6 +1,7 @@
 ---
 title: "Tab kasta"
 description: "Tixraac: dhammaan tabyada sida ay u kala horreeyaan, waxa mid walba loogu talagalay, waxa uu u baahan yahay iyo hagaha sharxaya."
+sourceHash: "befda6fa3c38"
 ---
 Tabyada waxaa lagu shidaa laguna damiyaa `Customize`, oo ku yaal liiska tabyada hoostiisa. Afar ayaa had iyo jeer shidan. Tab diiwaanno haya wuu sii muuqdaa xataa haddii calaamadda laga qaado. Eeg [Dooro tabyadaada](/start/tabs/).
 

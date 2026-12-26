@@ -1,6 +1,7 @@
 ---
 title: "Ogeysiisyada kredit-ka iyo lacag-celinta"
 description: "Yaree waxa aad macmiil ku leedahay marka alaab la soo celiyo, khalad dhaco ama qiimo-dhimis la bixiyo, lacagna u celi."
+sourceHash: "d6652e82c708"
 ---
 Ogeysiis kredit waa lidka qaansheegta. Wuxuu yareeyaa inta aad macmiilka ku leedahay, dakhligaagana isla inta le'eg ayuu ka dhimaa. Isticmaal marka:
 

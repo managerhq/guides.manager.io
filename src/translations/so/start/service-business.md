@@ -2,6 +2,7 @@
 title: "Deji ganacsi adeeg oo hal qof leeyahay"
 navTitle: "Ganacsi adeeg oo hal qof leeyahay"
 description: "Dejin loogu talagalay dadka madax-bannaan u shaqeeya, la-taliyeyaasha, xirfadlayaasha gacanta iyo dadka kale ee iskood u shaqaysta ee waqtigooda iibiya. Tabyada la shido, xisaabaha la sameeyo, iyo waxa laga tago."
+sourceHash: "dbb04d141310"
 ---
 Dejintani way kugu habboon tahay haddii aad naftaada u shaqayso oo aad adeegyo iibiso: xisaabiye, qareen, la-taliye, tuubbiste, nijaar, farsamayaqaan dayactir, naqshadeeye, horumariye barnaamijyo. Alaab kayd ah ma haysid, shaqaale ma lihid, inta badan waxyaabaha lacagtooda waad bixisaa marka aad iibsato, wax shuraako ahna ma lihid.
 

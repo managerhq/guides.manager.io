@@ -1,6 +1,7 @@
 ---
 title: "Ogeysiisyada debit-ka"
 description: "Diiwaangeli hoos u dhaca waxa uu iibiyuhu kugu leeyahay, marka alaab la celiyo, lacag dheeraad ah lagugu dalaco ama lagu siiyo qiimo-dhimis dambe."
+sourceHash: "c7f8e7cf32bd"
 ---
 Ogeysiiska debit-ku waa mataanka ogeysiiska kredit-ka ee dhinaca iibsashada. Wuxuu yareeyaa waxa uu iibiyuhu kugu leeyahay, wuxuuna yareeyaa kharashkii ama kaydkii aad diiwaangelisay.
 

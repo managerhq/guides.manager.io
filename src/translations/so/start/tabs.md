@@ -1,6 +1,7 @@
 ---
 title: "Dooro tabyadaada"
 description: "Ganacsi cusub wuxuu leeyahay afar tab. Kuwa kale shid marka aad u baahato. Kuwa lagu doorto noocyada ganacsi ee caanka ah."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager wax badan ayuu qaban karaa, ganacsiyada badankooduna waxay u baahan yihiin qayb ka mid ah oo keliya. Sidaas darteed ganacsi cusub wuxuu muujiyaa afar tab oo had iyo jeer jooga:
 

@@ -1,6 +1,7 @@
 ---
 title: "Bixinta iibiyeyaasha"
 description: "Diiwaangeli bixinta qaansheegyada iibiyeyaasha, bixinta qayb ahaan, lacagaha horay loo bixiyo iyo isku-jaridda haraayada."
+sourceHash: "f6985db32757"
 ---
 Marka aad bixiso qaansheegta iibiye, waxaad diiwaangelinaysaa bixin ku socota `Accounts payable`. Kharashka waa la tiriyey markii aad gelisay qaansheegta iibsashada, sidaas darteed bixintu waa inaanay mar kale tegin xisaab kharash.
 

@@ -1,6 +1,7 @@
 ---
 title: "Dhammaan warbixinnada"
 description: "Warbixin kasta oo Manager la socota, oo loo kooxeeyey sida tabka Warbixino, iyadoo la sheegayo waxa mid walba muujiso iyo goorta la isticmaalo."
+sourceHash: "c36742b912e4"
 ---
 Tabka `Reports` wuxuu warbixinnada ku kooxeeyaa cinwaanno hoostood. Warbixin waxay soo muuqataa oo keliya marka sifada ay ka tirsan tahay la isticmaalayo: warbixinnada kaydku waxay soo muuqdaan marka aad leedahay tabka `Inventory Items`, warbixinnada canshuurtuna marka aad leedahay xeer canshuureed.
 

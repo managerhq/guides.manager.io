@@ -1,6 +1,7 @@
 ---
 title: "Sida lacagaha badani u shaqeeyaan"
 description: "Fikradaha ka dambeeya lacagaha shisheeye ee Manager, iyo qaansheeg yuuro ah oo aad ku tijaabin karto."
+sourceHash: "e65e509fb28f"
 ---
 Haddii aad weligaa hal lacag oo keliya ku shaqayso, qaybtan ka bood. Haddii aad leedahay xisaab bangi oo lacag kale ah, ama macaamiil ama iibiyeyaal lacag kale qaansheeg ku soo saara oo ku bixiya, sii akhri.
 

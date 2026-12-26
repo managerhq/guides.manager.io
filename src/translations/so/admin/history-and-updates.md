@@ -2,6 +2,7 @@
 title: "Taariikhda, cusboonaysiinta iyo dayactirka"
 navTitle: "Taariikhda iyo cusboonaysiinta"
 description: "Arag cidda wax beddeshay, waxa ay beddeshay iyo goorta, Manager ka dhig mid casri ah, oo faham lambarrada nooca."
+sourceHash: "0a3f02673854"
 ---
 ## Taariikhda
 

@@ -1,6 +1,7 @@
 ---
 title: "Qoraallada dhiibista"
 description: "Alaabta ka baxaysa goobtaada u diiwaangeli si ka gooni ah qaansheeg-u-samaynteeda."
+sourceHash: "59d324a9d52e"
 ---
 Qoraal-dhiibis wuxuu taxaa alaabta macmiil loo dhiibay. Wuxuu leeyahay tirooyin, qiimayaalna ma leh. Alaabta ayuu la socdaa, macmiilkuna wuu saxiixaa.
 

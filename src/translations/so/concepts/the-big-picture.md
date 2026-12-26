@@ -2,6 +2,7 @@
 title: "Xisaabaadka oo toban daqiiqo lagu baranayo"
 navTitle: "Xisaabaadka oo toban daqiiqo ah"
 description: "Fikradda buug-haynta oo dhan oo hal bog ku jirta, loona qoray dadka aan weligood baran. Waxaa la socda foorno yar oo aad adigu maamuli karto."
+sourceHash: "d15c51860822"
 ---
 Uma baahnid inaad xisaabiye ahaato si aad Manager u isticmaasho. Waxaadse u baahan tahay sawir guud oo ku saabsan waxa ay tirooyinka shaashadda ku yaal ka dhigan yihiin, sababtoo ah Manager wuxuu ku tusayaa laga bilaabo maalinta koowaad. Boggani sawirkaas ayuu ku siinayaa.
 

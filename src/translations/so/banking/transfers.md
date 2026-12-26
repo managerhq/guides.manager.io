@@ -1,6 +1,7 @@
 ---
 title: "Wareejinta xisaabaha dhexdooda"
 description: "Lacag u kala wareeji xisaabahaaga bangiga iyo lacagta caddaanka ah ee aad adigu leedahay, iyadoon u ekaan dakhli ama kharash."
+sourceHash: "5e8de1d3eefe"
 ---
 Lacag laga wareejiyo xisaabahaaga midkood oo loo wareejiyo mid kale ganacsiga kama dhigto mid ka hodansan ama ka faqiirsan. Waa inaysan hal xisaab uga muuqan dakhli, tan kalena kharash. Manager wuxuu u leeyahay dukumenti: wareejinta xisaabaha dhexdooda.
 

@@ -1,6 +1,7 @@
 ---
 title: "Dejin kasta"
 description: "Tixraac: wax kasta oo ku yaal tabka Qaab Dejin, sida ay u kala horreeyaan, waxa uu qabto iyo hagaha sharxaya."
+sourceHash: "6cd77df801e3"
 ---
 Tabka `Settings` wuxuu muujiyaa sanduuqyo u kala horreeya sida alifbeetada. Kuwa la isticmaalayo ayaa kore ku yaal; kuwa aadan weli isticmaalin midabkoodu waa khafiif, waxayna ku yaalliin xariiq hoostiis. Qaarkood waxay soo muuqdaan oo keliya marka tab ay ku tiirsan yihiin la shido.
 

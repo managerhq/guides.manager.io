@@ -1,6 +1,7 @@
 ---
 title: "Qaybaha iyo mashaariicda"
 description: "Laba hab oo lagu arko faa'iidada qayb ka mid ah ganacsiga. Qaybaha waxaa loogu talagalay qaybaha joogtada ah sida laamaha, mashaariicdana shaqooyinka leh bilow iyo dhammaad."
+sourceHash: "bb71ad9292a0"
 ---
 Hal buugaag ah ayaa weli ka jawaabi kara “sidee laanta Sydney u socotaa?” ama “ma lacag baan ka helnay dayactirkii Smith?”. Manager wuxuu taas u leeyahay laba qalab.
 

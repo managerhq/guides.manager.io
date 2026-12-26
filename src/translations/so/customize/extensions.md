@@ -1,6 +1,7 @@
 ---
 title: "Kordhinnada"
 description: "Qalab dheeraad ah oo dejiya canshuuraha dalkaaga, dhisa liiska xisaabaha, keena mowduucyo dukumenti, iyo waxyaabo kale."
+sourceHash: "388f8d754fd8"
 ---
 Kordhinnadu waxay Manager ku daraan waxyaabo aan qof walba loogu dhex dhisin: dejinta canshuuraha iyo bayaannada canshuurta ee dal gaar ah, liisas xisaabeed oo diyaarsan, naqshado dukumenti, iyo qalab loogu talagalay hawlo gaar ah.
 

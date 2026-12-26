@@ -1,6 +1,7 @@
 ---
 title: "Qaamuuska ereyada"
 description: "Ereyada xisaabaadka iyo ereyada u gaarka ah Manager, mid walbana lagu sharxay hal ama laba weedhood."
+sourceHash: "d3977723109e"
 ---
 Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manager.
 

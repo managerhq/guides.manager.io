@@ -2,6 +2,7 @@
 title: "Bixinnada la soo celiyey iyo kuwa la laalay"
 navTitle: "Bixinnada la soo celiyey"
 description: "Waxa la sameeyo marka jeegga macmiilka la soo celiyo isagoo aan la bixin, ama bangigu dib u qaato dhigaal aad hore u diiwaangelisay."
+sourceHash: "15e4fd83a520"
 ---
 Waxaad diiwaangelisay rasiid macmiil ka yimid. Kaddib jeeggii waa la soo celiyey isagoo aan la bixin, ama bangigu dhigaalkii wuu laalay. Macmiilku weli lacagta waa lagu leeyahay, buugaagtaaduna waa inay sidaas sheegaan.
 

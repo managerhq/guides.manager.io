@@ -1,6 +1,7 @@
 ---
 title: "Mowduucyada iyo qoraallada hoose"
 description: "Beddel sida qaansheegyada iyo dukumentiyada kale u muuqdaan, oo guntooda ku dar qoraal sida faahfaahinta bangiga iyo shuruudaha."
+sourceHash: "6bffc3093548"
 ---
 Saddex shay ayaa xukuma sida dukumenti la daabacay u muuqdo:
 

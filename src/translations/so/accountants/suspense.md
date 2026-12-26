@@ -1,6 +1,7 @@
 ---
 title: "Xisaabta ku meel gaarka ah"
 description: "Waxa ay tahay Xisaabta ku meel gaarka ah (Suspense), waxyaabaha lacag geliya, iyo sida loo faaruqiyo."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` waa meesha Manager dhigo lacag marka uusan garanayn halka ay lacagtaasi ku habboon tahay. Waxay kuu oggolaanaysaa inaad kaydiso shaqo aan dhammaan iyadoo buugaagtu aysan dheelli-tirnaanta ka bixin.
 

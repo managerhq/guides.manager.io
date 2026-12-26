@@ -1,6 +1,7 @@
 ---
 title: "Dhaqdhaqaaqyada soo noqnoqda"
 description: "Deji qaansheegyada, biilasha, warqadaha mushaharka iyo diiwaangelinta joornaalka ee soo noqnoqda, oo muddo kasta ku samee dhowr guji."
+sourceHash: "1a0ba54e5fab"
 ---
 Dhaqdhaqaaqyada qaarkood bil kasta waa isku mid: kiro, qaansheeg khidmad joogto ah, mushahar, dib-u-bixin amaah. Dhaqdhaqaaq soo noqnoqdaa waa qaab-diyaarsane leh jadwal. Marka mid waqtigiisu yimaado, Manager wuu ku xusuusinayaa, dukumentigana wuu kuu samaynayaa.
 

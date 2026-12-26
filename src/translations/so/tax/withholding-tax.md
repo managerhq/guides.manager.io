@@ -1,6 +1,7 @@
 ---
 title: "Canshuurta la sii hayo"
 description: "Marka ay tahay in macaamiishu reebaan qayb ka mid ah waxa aad ku leedahay oo ay siiyaan dowladda, ama ay tahay inaad adigu sidaas oo kale ku samayso iibiyeyaasha."
+sourceHash: "342a3184fd9f"
 ---
 Dalalka qaarkood, qofka bixinaya qaansheeg waa inuu boqolley ka reebo oo uu siiyo hay'adda canshuuraha isaga oo ku matalaya iibiyaha. Iibiyuhu wuxuu helaa lacag ka yar, waxaana la siiyaa shahaado uu canshuurta ugu sheegto sidii kredit. Tan waxaa la yiraahdaa canshuurta la sii hayo (withholding tax); shaashadda Manager waxaa looga yaqaan “Canshuurta la joogo”.
 

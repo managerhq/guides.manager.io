@@ -2,6 +2,7 @@
 title: "U wareeji ganacsi, iyo halka xogtaadu ku nooshahay"
 navTitle: "U wareeji ganacsi"
 description: "Halka Manager ku kaydiyo xogtaada, sida ganacsi loogu wareejiyo kombiyuutar kale ama daabacaad kale, iyo sida loola wadaago xisaabiyahaaga."
+sourceHash: "5a6219c20207"
 ---
 ## Halka xogtaadu ku taal
 

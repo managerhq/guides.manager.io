@@ -1,6 +1,7 @@
 ---
 title: "Xeerarka canshuurta"
 description: "Deji canshuurta iibka, VAT ama GST. Heerarka, canshuuraha isku-dhafan, reverse charge, iyo xisaabta ay canshuurtu ku ururto."
+sourceHash: "c373a0837853"
 ---
 Haddii aad qaaddo canshuurta iibka, VAT ama GST, ama aad dib u sheegan karto canshuurta waxa aad iibsato, Manager waxaad ugu sheegtaa xeerarka canshuurta. Xeerka canshuurtu waa heer magac leh oo aad dul dhigto sadar dhaqdhaqaaq ka mid ah. Manager markaas wuxuu xisaabiyaa canshuurta, wuxuuna si joogto ah u hayaa wadarta aad ku leedahay hay'adda canshuuraha.
 

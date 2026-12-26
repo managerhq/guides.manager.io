@@ -1,6 +1,7 @@
 ---
 title: "Dejinta lacagaha"
 description: "Deji lacagta aasaasiga ah, ku dar lacagaha shisheeye oo geli qiimayaasha sarifka."
+sourceHash: "679d68fe80f9"
 ---
 Dejinta lacaguhu waxay ku taal `Settings` → `Currencies`. Saddex qaybood ayay ka kooban tahay: `Base Currency`, `Foreign Currencies` iyo `Exchange Rates`.
 

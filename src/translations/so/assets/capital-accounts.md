@@ -1,6 +1,7 @@
 ---
 title: "Xisaabaha raasumaalka"
 description: "La soco waxa milkiile kastaa ganacsiga geliyey, waxa uu kala baxay iyo waxa uu ka kasbaday."
+sourceHash: "7187821dab87"
 ---
 Xisaabta raasumaalku waxay diiwaangelisaa saamiga hal milkiile ku leeyahay ganacsiga. U isticmaal ganacsatada keligood leh, shuraakada, iyo xubnaha ganacsiyada la midka ah ee ay milkiilayaashoodu maamulaan.
 

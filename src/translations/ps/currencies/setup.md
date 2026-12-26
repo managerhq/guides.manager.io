@@ -1,6 +1,7 @@
 ---
 title: "د اسعارو تنظیمول"
 description: "اساسي اسعار وټاکئ، بهرني اسعار اضافه کړئ او د تبادلې نرخونه داخل کړئ."
+sourceHash: "679d68fe80f9"
 ---
 د اسعارو تنظیمات په `Settings` → `Currencies` کې دي. درې برخې لري: `Base Currency`، `Foreign Currencies` او `Exchange Rates`.
 

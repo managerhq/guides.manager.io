@@ -1,6 +1,7 @@
 ---
 title: "Bayaannada maaliyadeed"
 description: "Samee bayaanka faa'iidada iyo khasaaraha, bayaanka booska maaliyadeed, bayaanka socodka lacagta iyo bayaanka isbeddellada raasumaalka, oo leh tiirar isbarbardhig."
+sourceHash: "3a6493047119"
 ---
 Bayaannada maaliyadeed waa warbixinnada aad siiso milkiilayaasha, bangiyada iyo hay'adaha canshuuraha. Waxay ku yaalliin tabka `Reports`, cinwaanka `Financial Statements` hoostiisa.
 

@@ -1,6 +1,7 @@
 ---
 title: "Goobaha, wareejinta iyo ka-tirtiridda"
 description: "La soco kaydka ku jira in ka badan hal meel, u kala wareeji, oo diiwaangeli kaydka lumay, dhaawacmay ama la isticmaalay."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Goobaha kaydka
 

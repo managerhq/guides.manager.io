@@ -2,6 +2,7 @@
 title: "Waxyaabaha aan dakhli iyo kharash midna ahayn"
 navTitle: "Dakhli ma aha, kharashna ma aha"
 description: "Amaahyada, lacagta milkiilaha, qalabka, kaydka alaabta, canshuurta aad ururiso iyo wareejinta xisaabaha dhexdooda. Halka mid kastaa ka tirsan yahay, iyo sida loogu diiwaangeliyo Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 Khaladaadka ku jira buugaagta ganacsi yar badankoodu waxay ka yimaadaan in wax ka tirsan bayaanka booska maaliyadeed la dhigo bayaanka faa'iidada iyo khasaaraha. Lacagta soo gashaa waxay u egtahay dakhli. Lacagta baxdaa waxay u egtahay kharash. Inta badan midkoodna ma aha.
 

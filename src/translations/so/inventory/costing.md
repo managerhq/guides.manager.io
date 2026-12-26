@@ -1,6 +1,7 @@
 ---
 title: "Kharash-xisaabinta kaydka"
 description: "Sida Manager u xisaabiyo inta ay kaaga kacday alaabta aad iibisay. Celceliska kharashka, kharashaadka cutubka, iyo Saxidda Qiimaha Hantida ee ay tahay inaad socodsiiso."
+sourceHash: "88594c6d35e8"
 ---
 Marka aad shay iibiso, Manager wuxuu u baahan yahay inuu ogaado inta uu shaygaasi kaaga kacay, si uu u muujiyo faa'iidada. Haddii aad isla shayga qiimayaal kala duwan ku soo iibsatay waqtiyo kala duwan, qiimahee ayaa la qaadanayaa?
 
@@ -131,7 +132,7 @@ Kharashka iibka waxaa la diiwaangeliyaa **taariikhda qaansheegta** (ama taariikh
 
 Haraaga bilowgu wuxuu dejiyaa tirada iyo qiimaha aad ku bilaabayso. Ma abuuro kharash cutub. Kaddib markaad geliso haraayada bilowga, ama socodsii `Inventory Cost Correction` marka aad yeelato xoogaa dhaqdhaqaaqyo ah, ama shay kasta ku dar kharash cutub oo taariikhdiisu tahay taariikhdaada bilowga, lana mid ah celceliskiisa kharashka ee bilowga.
 
-## Goobta Habka qiimaynta
+## Goobta Habka qiimeynta
 
 Shay kastaa wuxuu leeyahay `Valuation method` oo leh doorashooyinka `First in, first out`, `Weighted average cost` iyo `Manual`. Waxay diiwaangelisaa habka aad shayga u isticmaasho, waxaana loo muujin karaa tiir ahaan. `Inventory Cost Correction` waxay xisaabisaa celcelis miisaaman oo guurguura.
 

@@ -1,6 +1,7 @@
 ---
 title: "Lacag-qaadashada"
 description: "Bixinta macmiilka ku diiwaangeli qaansheeg. Bixinta qayb ahaan, hal bixin oo dhowr qaansheeg ah, carbuunno, iyo sida Manager uu keligiis bixinnada ugu dabaqo."
+sourceHash: "1d26f8855b38"
 ---
 Marka macmiil qaansheeg bixiyo, waxaad diiwaangelisaa rasiid. Rasiidku wuxuu aadaa `Accounts receivable`, ee ma aado xisaab iib: iibka mar horeba waa la tiriyay markii aad qaansheegta soo saartay. Haddii mar kale iib ahaan loo diiwaangeliyo, laba jeer ayaa la tirinayaa.
 

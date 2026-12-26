@@ -1,6 +1,7 @@
 ---
 title: "Dalabyada kharashka"
 description: "Diiwaangeli kharashaadka ganacsiga ee qof ku bixiyey lacagtiisa gaarka ah, kaddibna u celi."
+sourceHash: "c3de8b983313"
 ---
 Shaqaale ayaa warqadda daabacaadda ku soo iibsaday kaarkiisa gaarka ah. Milkiilaha ayaa qado shaqo lacag caddaan ah oo jeebkiisa ku jirtay ku bixiyey. Ganacsigu ma bixin, sidaas darteed ma jirto bixin la diiwaangeliyo, laakiin kharash baa jira, ganacsigana hadda qofkaas ayaa wax ku leh.
 

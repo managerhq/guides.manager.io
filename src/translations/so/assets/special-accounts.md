@@ -1,6 +1,7 @@
 ---
 title: "Xisaabaha gaarka ah"
 description: "Meel dabacsan oo loogu talagalay amaahda, carbuunnada, lacagaha la hayo iyo wax kasta oo kale oo aad uga baahan tahay haraayo badan oo kala gooni ah."
+sourceHash: "d98f10bb54f2"
 ---
 Mararka qaarkood waxaad u baahan tahay xisaabo badan oo isku nooc ah, mid kastaana leeyahay haraagiisa, oo aan ahayn macaamiil, iibiyeyaal, shaqaale iyo xisaabo bangi midna. In mid kasta xisaab gooni ah looga sameeyo liiska xisaabaha waxay buuq gelin lahayd bayaankaaga booska maaliyadeed. Xisaabaha gaarka ah ayaa tan xalliya.
 

@@ -1,6 +1,7 @@
 ---
 title: "Taariikhda xiritaanka"
 description: "Ka jooji in dhaqdhaqaaqyada muddo dhammaatay lagu daro, la beddelo ama la tirtiro."
+sourceHash: "39a4e0c0ca23"
 ---
 Maadaama Manager uu warbixinnadiisa ka soo saaro dukumentiyadaada, beddelidda dukumenti hore waxay beddeshaa warbixinno hore. Taasi way faa'iido leedahay inta muddadu furan tahay, waana khatar marka warbixinteeda la gudbiyo. Taariikhda xiritaanku waxay ilaalisaa muddooyinka dhammaaday.
 

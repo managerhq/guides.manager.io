@@ -2,6 +2,7 @@
 title: "Warbixinnada canshuurta iyo bixinta canshuurta"
 description: "Hel tirooyinka bayaankaaga canshuurta, hubi, oo diiwaangeli lacagta la siiyay hay'adda canshuuraha."
 navTitle: "Warbixinnada canshuurta"
+sourceHash: "b35b156167b0"
 ---
 Dhammaadka muddo kasta oo canshuureed waxaad u baahan tahay laba shay: tirooyinka la gelinayo bayaanka canshuurta, iyo diiwaanka bixinta ama lacag-celinta.
 

@@ -1,6 +1,7 @@
 ---
 title: "Waa maxay Manager?"
 description: "Waxa uu Manager qabto, saddexda daabacaadood ee uu ku yimaado, iyo midda aad dooranayso."
+sourceHash: "f8ae63982c3d"
 ---
 Manager waa barnaamij xisaabeed loogu talagalay ganacsiyada yaryar. Waxaad u isticmaashaa inaad qaansheegyo dirto, diiwaangeliso waxa aad kharash garayso, la socoto cidda aad lacag ku leedahay iyo cidda lacag kugu leh, maamusho kaydka alaabta iyo mushaharka, oo aad soo saarto warbixinnada uu xisaabiyahaaga iyo hay'adda canshuuruhu kaa codsadaan.
 

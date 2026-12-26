@@ -2,6 +2,7 @@
 title: "API-ga iyo token-nada helitaanka"
 navTitle: "API-ga"
 description: "U oggolow barnaamijyo kale inay akhriyaan oo wax ka qoraan xogtaada Manager. Waxa API-gu qaban karo, sida loo helo token helitaan, iyo halka tixraacu ku yaal."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager wuxuu leeyahay is-dhexgal barnaamijeed, oo loo yaqaan API, kaas oo u oggolaanaya barnaamijyo kale inay xogtaada la shaqeeyaan: dukaan online ah oo qaansheegyo sameeya, script soo geliya dhaqdhaqaaqyo, ama qalab warbixineed oo akhriya haraaga xisaabaha.
 

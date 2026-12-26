@@ -1,6 +1,7 @@
 ---
 title: "Faa'iidada iyo khasaaraha sarifka"
 description: "Halka ay ka timaaddo tirada ku jirta Faa'iidooyinka (khasaaraha) sarifka shisheeye, kuwa la xaqiijiyey iyo kuwa aan la xaqiijin, iyo sida loo hubiyo."
+sourceHash: "4ab156596423"
 ---
 Haddii aad hayso haraayo lacag shisheeye ah, bayaankaaga faa'iidada iyo khasaaruhu wuxuu leeyahay sadar la yiraahdo `Foreign exchange gains (losses)`. Adigu marna waxba kuma diiwaangelisid. Boggani wuxuu sharxayaa sida Manager u soo saaro.
 

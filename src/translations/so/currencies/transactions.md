@@ -1,6 +1,7 @@
 ---
 title: "Dhaqdhaqaaqyada lacagaha shisheeye"
 description: "Qaansheegyada, rasiidyada, bixinnada iyo wareejinnada ay lacag shisheeye ku jirto, oo ay ka mid tahay bixinta qaansheeg shisheeye oo laga bixinayo xisaab bangi oo lacagta aasaasiga ah."
+sourceHash: "0b6732fe6993"
 ---
 Gelinta dhaqdhaqaaq lacag shisheeye ah waxay la mid tahay gelinta mid kasta oo kale, iyadoo ay u dheer yihiin hal ama laba goobood. Goobaha soo baxaya waxay ku xiran yihiin lacagaha waxyaabaha ay khusayso.
 

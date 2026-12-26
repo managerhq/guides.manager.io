@@ -1,6 +1,7 @@
 ---
 title: "Daabacaadda server-ka"
 description: "Manager ku shid kombiyuutarkaaga si kooxdaada oo dhami ay uga isticmaali karaan browser-yadooda. Rakibaadda, xulashooyinka iyo dayactirka."
+sourceHash: "6dc7d03bb100"
 ---
 Daabacaadda server-ku waa Manager oo ah bog web oo gaar ah, kuna shaqaynaya kombiyuutar aad adigu maamusho. Qof kasta oo kooxdaada ka tirsan wuxuu ku furaa browser, dhammaantoodna isku mar ayay ka shaqeeyaan isla ganacsiyada.
 

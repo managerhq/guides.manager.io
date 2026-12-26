@@ -1,6 +1,7 @@
 ---
 title: "Tabka Soo Koobid"
 description: "Sida loo akhriyo shaashadda ugu horreysa ee ganacsi kasta, loo dejiyo muddada ay daboosho, loogana faa'iidaysto helidda dhibaatooyinka."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` waa tabka ugu horreeya ee ganacsi kasta. Wuxuu labadaada bayaan ee maaliyadeed ee ugu muhiimsan ku muujiyaa dhinac dhinac, had iyo jeerna waa cusub yihiin:
 

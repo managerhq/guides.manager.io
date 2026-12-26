@@ -2,6 +2,7 @@
 title: "Su'aalaha iyo dhibaatooyinka caadiga ah"
 navTitle: "Su'aalaha caadiga ah"
 description: "Jawaabo gaagaaban oo ku saabsan su'aalaha dadku ugu badan yihiin weydiintooda, mid walbana wuxuu leeyahay xiriiriye tagaya hagaha oo dhammaystiran."
+sourceHash: "2faf14128f93"
 ---
 ## Bilowga
 

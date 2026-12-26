@@ -2,6 +2,7 @@
 title: "Waqtiga la xisaabin karo iyo kharashaadka la xisaabin karo"
 navTitle: "Waqtiga iyo kharashaadka la xisaabin karo"
 description: "Saacadaha aad shaqaysay iyo kharashaadka aad macmiil u bixisay diiwaangeli markay dhacaanba, hadhowna hal tallaabo qaansheeg kaga samee."
+sourceHash: "ae06c467bf8b"
 ---
 Haddii aad saacad ku xisaabto, ama aad macmiil kharashaad u bixiso oo aad hadhow ka qaaddo, waxaad u baahan tahay meel aad lacagahaas ku ururiso ilaa aad qaansheeg samayso. Manager mid walba meel ayuu u leeyahay.
 

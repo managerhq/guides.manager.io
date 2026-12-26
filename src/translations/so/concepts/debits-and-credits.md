@@ -1,6 +1,7 @@
 ---
 title: "Debit iyo kredit"
 description: "Waxa ay labada erey ka dhigan yihiin, hal xeer oo xaalad kasta daboolaya, iyo kedis kaa caawinaya inaad xusuusato."
+sourceHash: "a68ec4320b0d"
 ---
 Debit iyo kredit waa labada dhinac ee qoraal kasta oo xisaabeed. Dadku way ku wareeraan sababtoo ah hadalka maalinlaha ahi ereyadan si kale ayuu u isticmaalaa (“xisaabtaada kredit ayaannu u gelinnay” waxay u egtahay war wanaagsan). Buug-haynta dhexdeeda ma laha macne wanaagsan iyo mid xun midna. Waa uun **bidix** iyo **midig**.
 

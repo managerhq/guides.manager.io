@@ -2,6 +2,7 @@
 title: "Ku tababbaro ganacsi tijaabo ah"
 navTitle: "Ku tababbaro ganacsi tijaabo ah"
 description: "Samee ganacsi labaad oo aad wax ku tijaabiso, si aanay khaladaadku waxba kaaga lumin. Waxa la tijaabiyo, iyo sida loogu tababbarto nuqul ka mid ah buugaagtaada dhabta ah."
+sourceHash: "08933ee0bd37"
 ---
 Habka ugu badbaadsan ee Manager lagu barto, ama lagu tijaabiyo astaan aadan hore u isticmaalin, waa ganacsi aan muhiim ahayn. Nooc kasta waxaad ku haysan kartaa inta ganacsi ee aad rabto, mid kastaana waa fayl gooni ah. Waxa aad mid ku samayso midka kale waxba kama beddelaan.
 

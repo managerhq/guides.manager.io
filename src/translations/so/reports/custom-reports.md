@@ -2,6 +2,7 @@
 title: "Warbixinnada gaarka ah iyo weydiimaha horumarsan"
 navTitle: "Warbixinnada gaarka ah"
 description: "Ka dhis warbixintaada diiwaanka guud, ama samee muuqaalkaaga liis kasta, adigoo dooranaya tiirarka, shaandhooyinka, kala horreysiinta iyo kooxaynta."
+sourceHash: "1ab2f21e90d6"
 ---
 Marka aanay jirin warbixin diyaarsan oo su'aashaada ka jawaabaysa, Manager wuxuu leeyahay laba qalab oo kuu oggolaanaya inaad taada naqshadayso. Waxay wadaagaan isla afarta qaybood ee dhismaha:
 

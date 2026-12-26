@@ -2,6 +2,7 @@
 title: "Dhibaatooyinka kaydka iyo sida loo xalliyo"
 navTitle: "Dhibaatooyinka kaydka"
 description: "Tirooyin taban, kharash iib oo eber ah, haraa ku jira Nadiifinta kaydka taban, iyo tirooyin aan weligood hoos u dhicin."
+sourceHash: "2d39c5898243"
 ---
 Dhibaatooyinka kaydka badankoodu waxay ka yimaaddaan mid ka mid ah saddex sababood: dukumentiyo lagu geliyay siday u kala horreeyaan si khaldan, sanduuqa “waxay sidoo kale u shaqeysaa”, ama kharashaad cutub oo duugoobay. Boggani wuxuu taxayaa astaamaha iyo xalka mid kasta.
 

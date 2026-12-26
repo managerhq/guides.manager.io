@@ -1,6 +1,7 @@
 ---
 title: "Kaydinta iyo soo celinta"
 description: "Samee nuqul ganacsi oo aad soo celin karto kaddib qalad, kombiyuutar xumaaday ama xatooyo. Inta jeer ee la sameeyo, halka lagu hayo, iyo sida loo soo celiyo."
+sourceHash: "2274e2bbb696"
 ---
 Kayd (backup) waa nuqul hal ganacsi ah oo ku jira hal fayl. Waxaad ku soo celin kartaa buugaagtaada xisaabaadka kaddib marka diskigu xumaado, laptop-ka lagaa xado, ama aad gasho qalad aanad ka noqon karin. La'aantiis wax walba waad waayi kartaa.
 

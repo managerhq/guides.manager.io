@@ -1,6 +1,7 @@
 ---
 title: "Iimayl"
 description: "Qaansheegyada, bayaannada xisaabta iyo warqadaha mushaharka toos uga dir Manager. Dejinta server-ka iimaylka iyo qorista qaab-diyaarsanayaasha."
+sourceHash: "ade6c2793dca"
 ---
 Marka iimaylka la dejiyo, badhan `Email` ah ayaa ka soo muuqda dukumentiyada iyo warbixinnada. Markaad gujiso waxaa furmaya fariin uu dukumentigu ku lifaaqan yahay isaga oo PDF ah, diyaarna u ah in la diro.
 

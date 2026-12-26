@@ -1,6 +1,7 @@
 ---
 title: "Iibiyeyaasha"
 description: "Ku dar ganacsiyada aad deynta wax uga soo iibsato, oo la soco inta aad mid kasta ku leedahay."
+sourceHash: "a8b1b4b19487"
 ---
 Iibiye, sida Manager u yaqaan, waa qof ama shirkad kuu soo dirta qaansheegyo aad hadhow bixiso. Uma baahnid diiwaan iibiye waxyaabaha aad isla goobta lacagtooda ku bixiso: diiwaangeli [bixin](/banking/receipts-and-payments/) oo magaca ku qor.
 

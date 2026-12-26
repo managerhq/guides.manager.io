@@ -1,6 +1,7 @@
 ---
 title: "Faa'iidadu lacag caddaan ah ma aha"
 description: "Sababta ganacsi faa'iido leh ay lacagi uga dhammaan karto, waxa ay habka akruwaalka iyo habka naqdigu ka dhigan yihiin, iyo sida uu Manager kuugu oggolaado inaad labadaba aragto."
+sourceHash: "eaab2c916b02"
 ---
 Milkiilayaasha ganacsiyada cusubi inta badan waxay eegaan haraaga bangiga si ay u qiimeeyaan sida uu ganacsigu u socdo. Taasi ma aha tirada saxda ah ee arrintaas. Ganacsi wuxuu noqon karaa mid faa'iido leh oo lacag caddaan ahi ku yar tahay, ama mid khasaaraya oo haraa bangi oo wanaagsan leh.
 
@@ -17,9 +18,9 @@ Afar shay ayaa dhaqaajiya lacagta caddaanka ah iyagoon faa'iidada taaban, ama dh
 
 ## Laba hab oo wax loo tiriyo
 
-**Habka akruwaalka** (accrual basis; Manager wuxuu u yaqaan habka aan ku salaysnayn lacag naqdi ah) wuxuu dakhliga tiriyaa marka aad kasbato (taariikhda qaansheegta), kharashaadkana marka ay kugu dhacaan (taariikhda qaansheegta iibiyaha). Sidan ayay xisaabiyeyaashu u cabbiraan waxqabadka, waana sida uu Manager buugaagtaada u hayo.
+**Habka akruwaalka** (accrual basis; Manager wuxuu u yaqaan “Aan Ku Salaysnayn Lacag Naqdiya”) wuxuu dakhliga tiriyaa marka aad kasbato (taariikhda qaansheegta), kharashaadkana marka ay kugu dhacaan (taariikhda qaansheegta iibiyaha). Sidan ayay xisaabiyeyaashu u cabbiraan waxqabadka, waana sida uu Manager buugaagtaada u hayo.
 
-**Habka naqdiga** (cash basis; habka ku salaysan lacag naqdi ah) wuxuu dakhliga tiriyaa marka lacagtu soo gasho, kharashaadkana marka lacagtu baxdo. Hay'adaha canshuuraha qaarkood waxay ganacsiyada yaryar u oggolaadaan inay sidan warbixinta u gudbiyaan.
+**Habka naqdiga** (cash basis; Manager wuxuu u yaqaan “Ku Salaysan Lacag Naqdiya”) wuxuu dakhliga tiriyaa marka lacagtu soo gasho, kharashaadkana marka lacagtu baxdo. Hay'adaha canshuuraha qaarkood waxay ganacsiyada yaryar u oggolaadaan inay sidan warbixinta u gudbiyaan.
 
 Tusaalaha hoose waa isla ganacsiga oo labada hab loo tiriyay. Wuxuu ku bilaabmaa hal qaansheeg: beddel bisha la soo saaray iyo bisha la bixiyay. Kaddib isticmaal badhanka “+ Ku dar” ee xagga sare ku yaal si aad ugu darto bixinno qayb-qayb ah, intaas ka dibna qaansheeg iibiye iyo kiro.
 

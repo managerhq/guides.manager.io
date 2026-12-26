@@ -1,6 +1,7 @@
 ---
 title: "Xisaabaha kontoroolka"
 description: "Sadarrada bayaanka booska maaliyadeed ee isu geeya macaamiishaada, iibiyeyaashaada, xisaabahaaga bangiga iyo buug-hoosaadyada kale, iyo sida loo kala qaybiyo."
+sourceHash: "9ddcd3f29660"
 ---
 Xisaab kontorool (control account) waa hal sadar oo ku yaal bayaanka booska maaliyadeed oo u taagan haraayo badan oo gooni gooni ah.
 

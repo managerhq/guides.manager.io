@@ -2,6 +2,7 @@
 title: "Dhammaadka sannadka iyo dakhliga harsan"
 description: "Manager ma laha diiwaangelin xiritaan. Sida dakhliga harsani u shaqeeyo, waxa la sameeyo dhammaadka sannad maaliyadeed, iyo liis-hubin."
 navTitle: "Dhammaadka sannadka"
+sourceHash: "44fa56712d7b"
 ---
 Nidaamyo xisaabeed badan waxaad ku “xirtaa sannadka”: hawl ayaa faa'iidada sannadka u wareejisa dakhliga harsan, xisaabaha dakhliga iyo kharashkana eber ku celisa. Manager ma laha hawl noocaas ah, sababtoo ah uma baahna.
 

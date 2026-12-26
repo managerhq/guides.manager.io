@@ -1,6 +1,7 @@
 ---
 title: "Xirmooyinka iyo amarrada wax-soo-saarka"
 description: "Dhowr shay u iibi sidii hal xirmo, agabkana u beddel alaab dhammaatay."
+sourceHash: "874ed90b192b"
 ---
 Laba astaamood ayaa qabta shayada ka samaysan shayo kale. Hal dhinac ayay ku kala duwan yihiin: **xirmadu** lafteedu weligeed kaydka kuma jirto, halka **amarka wax-soo-saarku** uu sameeyo shay cusub oo kaydka ku jira. Shaashadda Manager xirmada waxaa looga yeeraa “Dhisme Alaabta”.
 

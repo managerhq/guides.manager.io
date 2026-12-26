@@ -1,6 +1,7 @@
 ---
 title: "ڕێکخستنی دراوەکان"
 description: "دراوی سەرەکی دیاری بکەن، دراوە بیانییەکان زیاد بکەن و ڕێژەکانی ئاڵوگۆڕی دراو بنووسن."
+sourceHash: "679d68fe80f9"
 ---
 ڕێکخستنەکانی دراو لە `Settings` → `Currencies` دان. سێ بەش هەن: `Base Currency`، `Foreign Currencies` و `Exchange Rates`.
 

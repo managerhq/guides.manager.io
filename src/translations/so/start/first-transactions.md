@@ -1,6 +1,7 @@
 ---
 title: "Dhaqdhaqaaqyadaada ugu horreeya"
 description: "Socod-barasho nus saac ah. Ku dar xisaab bangi, diiwaangeli bixin iyo rasiid, qaansheeg u dir macmiil, lacagtaada hel, natiijadana ka akhri tabka Summary."
+sourceHash: "a1d2e2c4a81c"
 ---
 Socod-barashadani waxay ganacsi cusub oo madhan soo marinaysaa waxyaabaha ay ganacsiyada badankoodu toddobaad kasta qabtaan. Haddii aad rabto, isticmaal ganacsi tijaabo ah: shaashadda `Businesses` ka samee mid la yiraahdo “Tababar”, kaddibna tirtir. Eeg [Ku tababbaro ganacsi tijaabo ah](/start/practice-business/).
 

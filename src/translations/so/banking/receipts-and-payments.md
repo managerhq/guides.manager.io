@@ -1,6 +1,7 @@
 ---
 title: "Rasiidyada iyo bixinnada"
 description: "Diiwaangeli lacagta soo gasha iyo tan baxda. Goob kasta oo foomamka ku taal, iyo xaaladaha caadiga ah oo tusaalayaal lagu sharxay."
+sourceHash: "1afc8d0c0824"
 ---
 **Rasiidku** wuxuu diiwaangeliyaa lacag soo gaartay xisaab bangi ama xisaab lacag caddaan ah. **Bixintu** waxay diiwaangelisaa lacag mid ka baxday. Labadooda ayaa daboola inta badan waxa ganacsi yar diiwaangeliyo.
 

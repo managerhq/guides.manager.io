@@ -2,6 +2,7 @@
 title: "Hantida aan la taaban karin iyo amortization-ka"
 navTitle: "Hantida aan la taaban karin"
 description: "Barnaamijyada kombiyuutarka, shatiyada, xuquuqda hal-abuurka iyo sumcadda ganacsiga. Waa isla fikraddii hantida joogtada ah, laakiin loogu talagalay waxyaabo aanad taaban karin."
+sourceHash: "d767ff305c8a"
 ---
 Hanti aan la taaban karin waa wax qiimo leh oo aan lahayn qaab muuqda, soconayana in ka badan hal sano: barnaamij kombiyuutar oo la soo iibsaday, shati, xuquuq hal-abuur (patent), astaan ganacsi, khidmadda magac-adeegsiga (franchise), ama sumcadda ganacsi (goodwill) ee ka dhalata iibsashada ganacsi.
 

@@ -1,6 +1,7 @@
 ---
 title: "Warqadaha mushaharka"
 description: "Diyaari shayada warqadda mushaharka, abuur warqad mushahar, sii shaqaalaha lacagtiisa, oo gudbi wixii aad ka jartay. Tusaale la raacay ayaa ku jira."
+sourceHash: "594e5123bd7a"
 ---
 Warqadda mushaharku waxay sheegtaa waxa uu shaqaale kasbaday muddo mushahar, waxa laga jaray, iyo waxa uu helayo. Buugaagtaada waxay ku diiwaangelisaa kharashka mushaharka iyo waxa ay kugu leeyihiin shaqaalaha, hay'adda canshuuraha iyo kuwa kale.
 

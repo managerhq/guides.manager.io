@@ -1,6 +1,7 @@
 ---
 title: "Canshuurta dhaqdhaqaaqyada"
 description: "Sida xeer canshuureed loo dul dhigo sadar, cadadyada ay canshuurtu ku jirto iyo kuwa aanay ku jirin, iyo halka sanduuqa calaamadintu ku kala duwan yahay dukumentiyada."
+sourceHash: "faf4d62d41a2"
 ---
 Marka aad haysato ugu yaraan hal [xeer canshuureed](/tax/tax-codes/), tiir `Tax Code` ah ayaa ka soo muuqda sadarrada dhaqdhaqaaqyadaada. Sadar u dooro xeer, Manager-na wuxuu xisaabinayaa canshuurta sadarkaas.
 

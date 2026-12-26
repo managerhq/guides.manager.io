@@ -1,6 +1,7 @@
 ---
 title: "Waxa uu dhaqdhaqaaq kastaa xisaabaha ku qoro"
 description: "Tixraac: debit-yada iyo kredit-yada uu Manager ka soo saaro nooc kasta oo dukumenti ah, oo ay ku jiraan saamaynta canshuurta, kaydka iyo lacagta shisheeye."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager wuxuu kaydiyaa dukumentiyo, buugga guudna iyaga ayuu ka soo saaraa. Boggani wuxuu taxayaa waxa uu dukumenti kastaa xisaabaha ku qoro. U isticmaal si aad u saadaaliso saamaynta dukumenti, si aad tiro u sharaxdo, ama marka aad qorayso software dukumentiyo ku abuuraya [API](/admin/api/)-ga.
 

@@ -1,6 +1,7 @@
 ---
 title: "Liisaska iyo qalabka wadareed"
 description: "Dooro tiirarka, u deji qiimayaal caadi ah diiwaannada cusub, u dhoofi xaashi xisaabeed, oo samee, beddel ama tirtir diiwaanno badan hal mar."
+sourceHash: "38eaa623057d"
 ---
 Afar badhan oo yaryar oo ku yaal xagga hoose ee midig ee liis kasta ayaa shaqo badan qabta: `Edit columns`, `Form Defaults`, `Batch Operations` iyo `Copy to clipboard`.
 

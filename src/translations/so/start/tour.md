@@ -1,6 +1,7 @@
 ---
 title: "Baro shaashadda"
 description: "Qaybaha shaashadda, iyo badhamada si isku mid ah uga shaqeeya tab kasta."
+sourceHash: "026399421cb0"
 ---
 Manager shaashad kasta wuu isaga mid yahay. Marka aad ogaato sida hal tab u shaqeeyo, dhammaantood waad garanaysaa.
 

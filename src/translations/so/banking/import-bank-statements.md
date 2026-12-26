@@ -1,6 +1,7 @@
 ---
 title: "Soo gelinta bayaannada bangiga"
 description: "Ka soo deji bangigaaga fayl bayaan ah, soo geli Manager, oo sadarrada u beddel rasiidyo iyo bixinno la kala saaray."
+sourceHash: "620e975c6a2b"
 ---
 Halkii aad rasiid kasta iyo bixin kasta gacanta ku qori lahayd, waxaad bangigaaga ka soo degsan kartaa fayl oo aad Manager u oggolaan kartaa inuu iyaga sameeyo. Kaddib waxaad Manager u sheegaysaa waxa mid kastaa ahaa.
 

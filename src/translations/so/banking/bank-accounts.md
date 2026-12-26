@@ -1,6 +1,7 @@
 ---
 title: "Xisaabaha bangiga iyo lacagta caddaanka ah"
 description: "Ku dar xisaabahaaga bangiga, khasnadaha lacagta caddaanka ah iyo kaararka deynta, oo faham haraaga uu Manager mid kasta u muujiyo."
+sourceHash: "cf1b30d7cb99"
 ---
 Xisaab bangi ama xisaab lacag caddaan ah oo Manager ku jirta waa meel kasta oo ganacsigu lacag ku hayo: xisaab socota, xisaab kayd, khasnadda dukaanka, lacagta kharashaadka yaryar, adeeg bixineed sida PayPal, ama kaarka deynta. Manager dhammaantood si isku mid ah ayuu ula dhaqmaa.
 

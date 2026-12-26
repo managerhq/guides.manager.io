@@ -1,6 +1,7 @@
 ---
 title: "Is-waafajinta bangiga"
 description: "Caddee in diiwaannadaadu waafaqsan yihiin bayaanka bangiga, oo hel farqiga marka aysan waafaqsanayn."
+sourceHash: "27eb22e19144"
 ---
 Is-waafajintu waa inaad hubiso in haraaga Manager ku jira uu waafaqsan yahay haraaga bayaanka bangigaaga ee isla taariikhdaas. Waxay qabataa dhaqdhaqaaqyo maqan, kuwo labanlaabmay, tirooyin khaldan iyo dhaqdhaqaaqyo xisaab khaldan galay. U samee xisaab kasta, mar kasta oo bayaan yimaado.
 

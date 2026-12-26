@@ -1,6 +1,7 @@
 ---
 title: "Goobaha gaarka ah"
 description: "Foomamka ku dar goobo adiga kuu gaar ah: lambarka amarka iibsashada oo ku yaal qaansheegyada, lambarka canshuur-bixiyaha oo ku yaal macaamiisha, lambarka taxanaha oo ku yaal sadar kasta."
+sourceHash: "5227818c96b7"
 ---
 Foomamka Manager waxay leeyihiin goobaha ganacsi kastaa u baahan yahay. Goobaha gaarka ah waxay kuu oggolaanayaan inaad ku darto kuwa ganacsigaaga oo keliya u baahan yahay.
 

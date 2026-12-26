@@ -2,6 +2,7 @@
 title: "Qiimaynta iibsashada, amarrada iyo warqadaha alaab-helidda"
 navTitle: "Amarrada iyo alaab-helidda"
 description: "Weydii iibiyeyaasha qiimaha, dir amarro, oo diiwaangeli alaabta soo gaaray adigoo ka soocaya qaansheegta."
+sourceHash: "a1ae255f2e3c"
 ---
 Saddexdan dukumenti waxay ku wareegsan yihiin qaansheegta iibsashada. Midkoodna xisaabahaaga waxba kama beddelo.
 

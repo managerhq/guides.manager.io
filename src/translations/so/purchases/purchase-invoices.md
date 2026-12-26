@@ -1,6 +1,7 @@
 ---
 title: "Qaansheegyada iibsashada"
 description: "Geli biilasha ay iibiyeyaashu kuu soo diraan, si kharashka loogu tiriyo taariikhda saxda ah oo aad u ogaato waxa lagugu leeyahay."
+sourceHash: "27d4f869ecb0"
 ---
 Qaansheegta iibsashadu waa biil iibiye ka yimid oo aad hadhow bixin doonto. Adigu ma samaysid: iibiyaha ayaa sameeya. Waxaad gelinaysaa Manager si buugaagtaadu u muujiyaan kharashka iyo deynta.
 

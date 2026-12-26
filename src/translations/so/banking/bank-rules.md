@@ -1,6 +1,7 @@
 ---
 title: "Xeerarka bangiga"
 description: "Bar Manager inuu adiga kuu kala saaro dhaqdhaqaaqyada bangiga ee la soo geliyey, isagoo la barbardhigaya erayada ku jira faahfaahintooda."
+sourceHash: "aab639849be3"
 ---
 Xeerka bangigu wuxuu leeyahay: “marka dhaqdhaqaaq la soo geliyey sidan u ekaado, sidaas u kala saar”. Dhowr bilood oo aad xeerar dhisayso kaddib, inta badan soo gelin kastaa keligeed ayay is kala saartaa.
 

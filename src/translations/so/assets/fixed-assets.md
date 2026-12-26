@@ -1,6 +1,7 @@
 ---
 title: "Hantida joogtada ah iyo qiimo-dhaca"
 description: "Diiwaangeli qalabka, gaadiidka iyo dhismayaasha, qiimahooda u qaybi sannadaha aad isticmaasho, oo maaree iibintooda ama tuuristooda."
+sourceHash: "60f9b8881bfa"
 ---
 Hanti joogto ah waa wax ganacsigu u iibsado inuu dhowr sano isticmaalo: gaari, mashiin, kombiyuutar, alaab guri, dhisme. Qiimaheedu maaha kharash sannadka aad iibsato. Waxaa loo qaybiyaa muddada ay faa'iido leedahay. Qaybta sannad kasta lagu dalaco waxaa la yiraahdaa **qiimo-dhac**.
 

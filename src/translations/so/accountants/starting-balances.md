@@ -1,6 +1,7 @@
 ---
 title: "Haraayada bilowga"
 description: "Sida ganacsi hore u jiray loogu soo geliyo Manager. Doorashada taariikhda bilowga iyo gelinta wixii aad haysatay iyo wixii lagugu lahaa maalintaas."
+sourceHash: "54928ee58f72"
 ---
 Ganacsi cusub ma laha wax la soo geliyo: ka bood tilmaan-bixiyahan. Ganacsi hore u jiray wuxuu leeyahay haraayo bangi, qaansheegyo aan la bixin, kayd, qalab iyo deymo maalinta uu bilaabo isticmaalka Manager. Kuwaasi waa haraagiisa bilowga.
 

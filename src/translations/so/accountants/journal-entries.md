@@ -1,6 +1,7 @@
 ---
 title: "Diiwaangelinta joornaalka"
 description: "Goorta la isticmaalo diiwaangelin joornaal, goorta aan la isticmaalin, sida foomka loo buuxiyo, iyo sixitaanno caadi ah oo tusaalooyin la socdaan."
+sourceHash: "f523927e0799"
 ---
 Diiwaangelinta joornaalku waa meesha keliya ee Manager ku taal ee aad adigu ku qorto debit iyo kredit, oo ah labada dhinac ee diiwaangelin kasta (shaashaddu waxay u taqaan “Midig Ka Dheelli Tirma” iyo “Bidix Ka Dheelli Tirma”). Waxaa loogu talagalay sixitaannada aan dukumenti kale daboolin.
 
@@ -153,7 +154,7 @@ Bangigu wuxuu haraaga deyntaada ku daray 85 dulsaar ah.
 | Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Kharashka dulsaarka | 85.00 | |
-| Deynta bangiga | | 85.00 |
+| Amaah bangi | | 85.00 |
 
 ### U qaybi faa'iidada shuraakada
 

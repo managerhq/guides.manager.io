@@ -1,6 +1,7 @@
 ---
 title: "Liiska xisaabaha"
 description: "Sida loo dhiso liiska xisaabahaaga. Kooxaha, wadar-hoosaadyada, xisaabaha uu Manager iskiis u daro, iyo sida qaab-dhismeedku u hago warbixinnadaada."
+sourceHash: "ec0c81c82ef0"
 ---
 Liiska xisaabuhu (chart of accounts) waa liiska xisaabaha dhaqdhaqaaqyadaada lagu kala saaro. Manager gudihiisa sidoo kale waa qaab-dhismeedka tabkaaga `Summary`, bayaankaaga booska maaliyadeed iyo bayaankaaga faa'iidada iyo khasaaraha: sida aad halkan ugu kala horraysiiso ayaa loogu muujiyaa.
 
@@ -50,7 +51,7 @@ Samee ganacsi labaad, liiska halkaas ku dhis, oo geli dhowr dhaqdhaqaaq oo caadi
 | `Inactive` | Xisaabta ka qarisa liisaska iyadoon taariikhdeeda taaban |
 
 ::: tip Ku bilow xisaabo yar
-Samee xisaab marka aad rabi lahayd inaad wadarteeda ku aragto warbixin. “Kharashka baabuurta” waa mid faa'iido leh. Xisaab gooni ah oo baabuur kasta leeyahay marar dhif ah ayay faa'iido leedahay: taas u isticmaal [mashaariic ama qaybo](/accountants/divisions-and-projects/) ama goob gaar ah.
+Samee xisaab marka aad rabi lahayd inaad wadarteeda ku aragto warbixin. “Kharashka Baabuurta” waa mid faa'iido leh. Xisaab gooni ah oo baabuur kasta leeyahay marar dhif ah ayay faa'iido leedahay: taas u isticmaal [mashaariic ama qaybo](/accountants/divisions-and-projects/) ama goob gaar ah.
 :::
 
 ## Kooxaha iyo wadarrada dhinaca faa'iidada iyo khasaaraha

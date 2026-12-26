@@ -1,6 +1,7 @@
 ---
 title: "Khidmadaha dib-u-dhaca iyo qiimo-dhimista bixinta hore"
 description: "Lacag dheeraad ah ka qaad macaamiisha goor dambe bixiya, abaalmarina kuwa goor hore bixiya."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Khidmadaha dib-u-dhaca bixinta
 

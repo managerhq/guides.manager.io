@@ -2,6 +2,7 @@
 title: "Rakib Manager oo samee ganacsi"
 navTitle: "Rakib oo samee ganacsi"
 description: "Soo deji daabacaadda desktop-ka, rakib, samee ganacsigaaga ugu horreeya oo geli faahfaahintiisa."
+sourceHash: "33e4dbfb909d"
 ---
 Hagahani wuxuu isticmaalayaa daabacaadda desktop-ka ee bilaashka ah. Haddii aad isticmaasho daabacaadda cloud-ka ama server-ka, u bood [Samee ganacsi](#create-a-business): wax kasta oo halkaas ka dambeeya waa isku mid.
 
