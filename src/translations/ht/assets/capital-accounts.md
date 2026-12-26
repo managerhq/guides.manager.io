@@ -1,6 +1,7 @@
 ---
 title: "Kont kapital"
 description: "Swiv sa chak pwopriyetè mete nan biznis la, sa li retire ladan li ak sa li touche."
+sourceHash: "7187821dab87"
 ---
 Yon kont kapital anrejistre pati yon pwopriyetè genyen nan biznis la. Sèvi ak li pou pwopriyetè inik, asosye, ak manm lòt biznis konsa se pwopriyetè yo ki dirije yo.
 
@@ -34,17 +35,17 @@ Lè yon pwopriyetè ale, ou pa ka efase kont kapital li, paske gen tranzaksyon k
 
 Okenn nan sa yo pa ni revni ni depans, kidonk okenn pa chanje pwofi a.
 
-## Soukont: wè sa ki fòme balans lan
+## Sou-kont: wè sa ki fòme balans lan
 
-Balans yon kont kapital se yon sèl chif. Pou wè kijan li fòme, sèvi ak soukont. Ale nan `Settings` → `Capital subaccounts` epi kreye, pa egzanp:
+Balans yon kont kapital se yon sèl chif. Pou wè kijan li fòme, sèvi ak sou-kont. Ale nan `Settings` → `Capital subaccounts` epi kreye, pa egzanp:
 
 - Fon pwopriyetè a mete
 - Prelèvman
 - Pati nan pwofi
 
-Menm soukont yo aplike pou tout kont kapital. Lè ou pase yon ekriti sou `Capital Accounts`, ou chwazi pwopriyetè a ak soukont lan.
+Menm sou-kont yo aplike pou tout kont kapital. Lè ou pase yon ekriti sou `Capital Accounts`, ou chwazi pwopriyetè a ak sou-kont lan.
 
-`Reports` → `Capital Accounts Summary` montre balans douvèti chak pwopriyetè, mouvman yo pa soukont ak balans fèmeti a.
+`Reports` → `Capital Accounts Summary` montre balans douvèti chak pwopriyetè, mouvman yo pa sou-kont ak balans fèmeti a.
 
 ## Pwofi
 

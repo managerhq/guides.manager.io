@@ -1,6 +1,7 @@
 ---
 title: "Manager pou kontab"
 description: "Sa ki diferan nan Manager si ou deja konnen kontablite an pati doub. Gran liv la, kont kontwòl yo, fen ane a ak sa ki pral siprann ou."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Si ou te deja sèvi ak lòt lojisyèl kontablite, pifò bagay nan Manager ap sanble ak sa ou konnen. Gen kèk chwa nan fason li fèt ki diferan ase pou ou konnen yo anvan ou kòmanse. Paj sa a bay lis yo epi li voye ou nan gid ki bay detay yo.
 

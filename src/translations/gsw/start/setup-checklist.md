@@ -2,6 +2,7 @@
 title: "Richtig einrichten"
 navTitle: "Checkliste für die Einrichtung"
 description: "Eine Checkliste, um ein echtes Unternehmen in Manager einzurichten, in der Reihenfolge, die am wenigsten Nacharbeit verursacht."
+sourceHash: "f716d3b98d47"
 ---
 Arbeiten Sie diese Liste einmal durch. Die meisten Schritte dauern eine Minute. Jeder verweist auf die Anleitung, die ihn erklärt.
 

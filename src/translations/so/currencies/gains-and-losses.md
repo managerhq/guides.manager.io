@@ -40,12 +40,12 @@ Bayaanka faa'iidada iyo khasaaruhu labada **ma** kala saaro. `Foreign exchange g
 Si aad u aragto qaybta la xaqiijiyey, isticmaal `Reports` → `Realized Currency Gains and Losses`. Waxay taxdaa bixinnada iyo `Acquisition cost`, `Settlement amount` iyo `Realized Gain` ee mid kasta. Qaybta aan la xaqiijin waa tirada bayaanka faa'iidada iyo khasaaraha marka laga jaro wadarta warbixintan.
 
 ::: accountant
-Warbixinta kuwa la xaqiijiyey waxay dhammaan haraayada isugu geysaa hal wadar-guud **lacag kasta**, ee ma aha xisaab kasta, dhimis kasta oo wadar-guudkaas ka dhacdana waxay ku qiimaysaa celceliska sarifka wadar-guudka. Sidaas darteed wareejin u dhexaysa laba xisaabood oo isku lacag shisheeye ah ma aha xaqiijin. Haddii xeerarka canshuurtaadu hab kale u baahan yihiin, sida "kii hore soo galay ayaa hore u baxa" oo qaansheeg qaansheeg loo raaco, ka xisaabi Manager dibaddiisa.
+Warbixinta kuwa la xaqiijiyey waxay dhammaan haraayada isugu geysaa hal wadar-guud **lacag kasta**, ee ma aha xisaab kasta, dhimis kasta oo wadar-guudkaas ka dhacdana waxay ku qiimaysaa celceliska sarifka wadar-guudka. Sidaas darteed wareejin u dhexaysa laba xisaabood oo isku lacag shisheeye ah ma aha xaqiijin. Haddii xeerarka canshuurtaadu hab kale u baahan yihiin, sida “kii hore soo galay ayaa hore u baxa” oo qaansheeg qaansheeg loo raaco, ka xisaabi Manager dibaddiisa.
 :::
 
 ## Sarifka ugu muhiimsan: sarifka xiritaanka
 
-Qiimaha bayaanka booska maaliyadeed ee haraa kasta oo lacag shisheeye ah wuxuu ku xiran yahay qiimaha sarifka ugu dambeeya ee taariikhda warbixinta ama ka hor. Haddii sarifkaagii yuurada ee ugu dambeeyey yahay kii Jannaayo oo aad soo saarto bayaanka booska maaliyadeed ee Juun, yuurada waxaa lagu qiimaynayaa sarifkii Jannaayo.
+Qiimaha bayaanka booska maaliyadeed ee haraa kasta oo lacag shisheeye ah wuxuu ku xiran yahay qiimaha sarifka ugu dambeeya ee taariikhda warbixinta ama ka hor. Haddii sarifkaagii yuurada ee ugu dambeeyey yahay kii Janaayo oo aad soo saarto bayaanka booska maaliyadeed ee Juun, yuurada waxaa lagu qiimaynayaa sarifkii Janaayo.
 
 Ka hor inta aadan soo saarin warbixinnada dhammaadka muddada, geli sarifka taariikhda dhammaadka muddada. Eeg [Dejinta lacagaha](/currencies/setup/).
 
@@ -55,7 +55,7 @@ Haddii uusan sarif jirin haba yaraatee, Manager wuxuu dib ugu noqdaa sarifka bil
 
 Sababtoo ah mar kasta dib ayaa loo xisaabiyaa. Ku darista qiime sarif oo cusub waxay beddeshaa sarifka xiritaanka ee warbixin kasta oo taariikhdeedu tahay taariikhdaas ama ka dambayso. Taasi waa ula kac: waa sida haraayadu ugu sii jiraan qiimaha hadda.
 
-Warbixinnada muddo tagtay ma isbeddelaan haddii aadan ku darin ama wax ka beddelin sarif taariikhdiisu ku dhex jirto muddadaas ama ka horrayso, ama aadan wax ka beddelin dhaqdhaqaaqyo ku jira. Isticmaal [taariikhda la xiray](/accountants/lock-date/) si aad taas uga hortagto.
+Warbixinnada muddo tagtay ma isbeddelaan haddii aadan ku darin ama wax ka beddelin sarif taariikhdiisu ku dhex jirto muddadaas ama ka horrayso, ama aadan wax ka beddelin dhaqdhaqaaqyo ku jira. Isticmaal [taariikhda xiritaanka](/accountants/lock-date/) si aad taas uga hortagto.
 
 ## Hubinta haraa
 
@@ -69,11 +69,11 @@ Haraa lacag shisheeye ah oo eber ah oo leh haraa lacagta aasaasiga ah oo aan ebe
 
 | Astaanta | Sababta suurtagalka ah |
 |---|---|
-| Faa'iido ama khasaare aad u weyn | Lacagta oo aan lahayn qiime sarif (sidaas darteed 1 ayaa la isticmaalay), sarif si rogan loo geliyey, ama dukumeenti lagu kaydiyey sarif khaldan |
+| Faa'iido ama khasaare aad u weyn | Lacagta oo aan lahayn qiime sarif (sidaas darteed 1 ayaa la isticmaalay), sarif si rogan loo geliyey, ama dukumenti lagu kaydiyey sarif khaldan |
 | Qaansheeg si buuxda loo bixiyey ayaa weli muujinaysa haraa yar | Rasiidku ma lahayn tirada lacagta kale, sidaas darteed sarifka shaxda ayaa la isticmaalay. Rasiidka wax ka beddel oo geli tirada lacagta shisheeye |
 | Haraaga xisaab bangi oo lacag shisheeye ah ee Manager ku jira ayaa ka duwan kan bangiga | Ku barbardhig lacagta **shisheeye**. Qiimaha lacagta aasaasiga ahi marna la mid noqon maayo wax bangigu muujiyo |
 | Faa'iidooyin ayaa ka soo muuqda xisaab aad u malaynayso inay ku jirto lacagta aasaasiga ah | Goobteeda `Currency` waa la buuxiyey. Hubi diiwaanka |
 
 ## Weligay ma diiwaangeliyaa qoraal joornaal oo dib-u-qiimayn ah?
 
-Maya. Hana diiwaangelin mid "taxaddar ahaan": Manager weli wuxuu samayn lahaa dib-u-qiimayntiisa, faa'iidadana laba jeer ayaa la tirin lahaa.
+Maya. Hana diiwaangelin mid “taxaddar ahaan”: Manager weli wuxuu samayn lahaa dib-u-qiimayntiisa, faa'iidadana laba jeer ayaa la tirin lahaa.

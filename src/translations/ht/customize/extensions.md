@@ -1,6 +1,7 @@
 ---
 title: "Ekstansyon"
 description: "Modil anplis ki konfigire taks peyi ou a, ki bati yon plan kontab, ki bay tèm pou dokiman yo, ak plis ankò."
+sourceHash: "388f8d754fd8"
 ---
 Ekstansyon yo ajoute nan Manager bagay ki pa entegre pou tout moun: konfigirasyon taks ak deklarasyon taks ki espesifik pou yon peyi, plan kontab tou pare, modèl aparans pou dokiman, ak zouti pou travay patikilye.
 

@@ -1,7 +1,7 @@
 ---
 title: "Sida uu Manager buugaagta kuugu hayo"
 navTitle: "Sida uu Manager buugaagta u hayo"
-description: "Waxa dhacay waxaad u diiwaangelisaa rasiid, bixin ama qaansheeg ahaan. Manager ayaa u beddela xisaab-qoris laba-dhinac ah. Halkan waa sida ay labadu isugu xidhmaan."
+description: "Waxa dhacay waxaad u diiwaangelisaa rasiid, bixin ama qaansheeg ahaan. Manager ayaa u beddela xisaab-qoris laba-dhinac ah. Halkan waa sida ay labadu isugu xirmaan."
 ---
 Nidaamyadii xisaabeed ee hore, iyo buugaagta waxbarashada badankoodu, waxay ka bilaabaan joornaalka: waxaad qortaa qoraal xisaabeed, kaddibna waxaad u gudbisaa buugga guud (ledger). Manager si ka rogan ayuu u shaqeeyaa. Waxaad diiwaangelisaa **waxa dhacay**, adigoo isticmaalaya nooca dukumenti ee uu ganacsigu horeba u haysto, Manager-na qoraalka xisaabeed ayuu ka soo saaraa.
 
@@ -13,10 +13,10 @@ Nidaamyadii xisaabeed ee hore, iyo buugaagta waxbarashada badankoodu, waxay ka b
 | Lacag ayaa ka baxday xisaab bangi ama lacag caddaan ah | Bixin | `Payments` |
 | Lacag ayaad u kala wareejisay xisaabahaaga | Wareejin xisaabaha dhexdooda ah | `Inter Account Transfers` |
 | Qaansheeg ayaad u dirtay macmiil mar dambe bixin doona | Qaansheeg iib | `Sales Invoices` |
-| Iibiye ayaa qaansheeg kuu soo diray, mar dambena waad bixin doontaa | Qaansheeg soo iibsi | `Purchase Invoices` |
+| Iibiye ayaa qaansheeg kuu soo diray, mar dambena waad bixin doontaa | Qaansheeg iibsasho | `Purchase Invoices` |
 | Macmiil ayaad lacag u celisay ama waxaad dhintay waxa aad ku leedahay | Ogeysiis kredit | `Credit Notes` |
 | Iibiye ayaa dhimay waxa uu kugu leeyahay | Ogeysiis debit | `Debit Notes` |
-| Qof ayaa kharash ganacsi jeebkiisa ka bixiyay | Sheegasho kharash | `Expense Claims` |
+| Qof ayaa kharash ganacsi jeebkiisa ka bixiyay | Dalab kharash | `Expense Claims` |
 | Waxaad xisaabisay mushaharka shaqaale | Warqad mushahar | `Payslips` |
 | Wax kasta oo aan meel kale ku habboonayn | Diiwaangelin joornaal | `Journal Entries` |
 
@@ -47,25 +47,25 @@ Dukumenti kastaa wuxuu leeyahay qaab go'an. Dhowr tusaale, mid kastaaba waa qadd
 | Lacag & kuwo la mid ah lacagta | 100.00 | |
 | Deyn Kaa Maqan | | 100.00 |
 
-Dukumentiyada waxaad ka dooratay oo keliya "xisaabtee bangi", "macmiilkee" iyo "xisaabtee dakhli ama kharash". Dhinaca kale waxaa go'aamiyay nooca dukumentiga.
+Dukumentiyada waxaad ka dooratay oo keliya “xisaabtee bangi”, “macmiilkee” iyo “xisaabtee dakhli ama kharash”. Dhinaca kale waxaa go'aamiyay nooca dukumentiga.
 
-Liiska oo dhammaystiran wuxuu ku jiraa [Waxa uu dhaqdhaqaaq kastaa diiwaangeliyo](/reference/postings/).
+Liiska oo dhammaystiran wuxuu ku jiraa [Waxa uu dhaqdhaqaaq kastaa xisaabaha ku qoro](/reference/postings/).
 
 ## Buugga guud had iyo jeer waa mid cusub
 
 Manager ma kaydiyo qoraallada buugga guud. Wuxuu ka soo xisaabiyaa dukumentiyadaada mar kasta oo uu tiro muujinayo. Saddex shay oo faa'iido leh ayaa tan ka dhasha:
 
-- **Ma jirto tallaabo "gudbin" ah.** Dukumentigu wuxuu saameeyaa warbixinnada isla marka aad kaydiso.
+- **Ma jirto tallaabo “gudbin” ah.** Dukumentigu wuxuu saameeyaa warbixinnada isla marka aad kaydiso.
 - **Wax-ka-beddelku wax kasta ayuu saxaa.** Haddii aad qaansheeg hore ka beddesho qaddarka, taariikhda ama xisaabta, warbixin kastaa waxay muujinaysaa isbeddelka. Ma jiraan wax la rogo oo dib loo geliyo.
 - **Tirtiriddu run ahaantii way saartaa.** Dukumenti la tirtiray wax raad ah kuma reebo xisaabaha.
 
-Xorriyaddaas ayaa ah sababta uu Manager sidoo kale u leeyahay [taariikhda xidhitaanka](/accountants/lock-date/): marka muddo la dhammaystiro, waad xidhaysaa si aanu qofna si kama' ah wax uga beddelin.
+Xorriyaddaas ayaa ah sababta uu Manager sidoo kale u leeyahay [taariikhda xiritaanka](/accountants/lock-date/): marka muddo la dhammaystiro, waad xiraysaa si aanu qofna si kama' ah wax uga beddelin.
 
 ## Arag qoraallada ka dambeeya tiro kasta
 
-Tabka `Summary`, haraa kastaa waa xidhiidhiye. Guji tirada ku ag taal `Accounts receivable`, Manager-na wuxuu muujinayaa cidda lacagta lagu leeyahay. Guji haraaga macmiil, wuxuuna taxayaa qaansheegyada iyo rasiidyada uu ka kooban yahay. Guji tirada ku ag taal xisaab kharash, waxaadna arkaysaa dhaqdhaqaaq kasta oo ku jira, oo leh tiirarka `Debit` (debit) iyo `Credit` (kredit).
+Tabka `Summary`, haraa kastaa waa xiriiriye. Guji tirada ku ag taal `Accounts receivable`, Manager-na wuxuu muujinayaa cidda lacagta lagu leeyahay. Guji haraaga macmiil, wuxuuna taxayaa qaansheegyada iyo rasiidyada uu ka kooban yahay. Guji tirada ku ag taal xisaab kharash, waxaadna arkaysaa dhaqdhaqaaq kasta oo ku jira, oo leh tiirarka `Debit` (debit) iyo `Credit` (kredit).
 
-Marka tiro khalad kuula muuqato, sidan ayaa lagu ogaadaa sababta: guji, oo sii guji ilaa aad dukumentiga gaadho.
+Marka tiro khalad kuula muuqato, sidan ayaa lagu ogaadaa sababta: guji, oo sii guji ilaa aad dukumentiga gaaro.
 
 ## Xisaabo aanad weligaa u baahnayn inaad samayso
 
@@ -87,4 +87,4 @@ Xisaabaha dakhliga iyo kharashka adiga ayaa naqshadaynaya. Eeg [Liiska xisaabaha
 
 ## Marka uusan Manager garanayn meesha uu wax dhigo
 
-Haddii aad kaydiso xariiq adigoon xisaab dooran, qaddarku wuxuu tagayaa xisaab la yidhaahdo `Suspense`. Waxay ku soo baxdaa tabka `Summary` oo keliya marka ay wax ku jiraan. U qaado liis hawlo qabyo ah: guji haraaga, fur dhaqdhaqaaq kasta oo dooro xisaabta saxda ah. Buugaag dhammaystiran ma laha haraa `Suspense` ah. Eeg [Xisaabta Suspense](/accountants/suspense/).
+Haddii aad kaydiso sadar adigoon xisaab dooran, qaddarku wuxuu tagayaa xisaab la yiraahdo `Suspense`. Waxay ku soo baxdaa tabka `Summary` oo keliya marka ay wax ku jiraan. U qaado liis hawlo qabyo ah: guji haraaga, fur dhaqdhaqaaq kasta oo dooro xisaabta saxda ah. Buugaag dhammaystiran ma laha haraa `Suspense` ah. Eeg [Xisaabta ku meel gaarka ah](/accountants/suspense/).

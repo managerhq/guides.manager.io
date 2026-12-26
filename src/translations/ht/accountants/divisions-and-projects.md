@@ -1,6 +1,7 @@
 ---
 title: "Divizyon ak pwojè"
 description: "De fason pou ou wè pwofi yon pati nan biznis la. Divizyon pou pati ki pèmanan tankou siksisal, pwojè pou travay ki gen yon kòmansman ak yon fen."
+sourceHash: "bb71ad9292a0"
 ---
 Yon sèl jwèt liv ka toujou reponn «kijan siksisal Sydney a ap mache?» oswa «èske nou te fè lajan sou renovasyon Smith la?». Manager gen de zouti pou sa.
 

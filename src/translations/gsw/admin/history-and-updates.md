@@ -2,6 +2,7 @@
 title: "Verlauf, Updates und Wartung"
 navTitle: "Verlauf und Updates"
 description: "Sehen Sie, wer was wann geändert hat, halten Sie Manager aktuell und verstehen Sie die Versionsnummern."
+sourceHash: "0a3f02673854"
 ---
 ## Verlauf
 

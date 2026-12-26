@@ -1,10 +1,11 @@
 ---
 title: "Edisyon sèvè"
 description: "Fè Manager mache sou pwòp òdinatè pa ou pou tout ekip ou a ka sèvi avè l nan navigatè yo. Enstalasyon, opsyon ak antretyen."
+sourceHash: "6dc7d03bb100"
 ---
 Edisyon sèvè a se Manager kòm yon sit wèb prive sou yon òdinatè ou kontwole. Tout moun nan ekip ou a louvri l nan yon navigatè wèb epi yo travay nan menm biznis yo an menm tan.
 
-Si ou ta pito pa jere yon sèvè oumenm, [edisyon cloud](https://www.manager.cloud) la se menm bagay la, men yo ebèje l pou ou.
+Si ou ta pito pa jere yon sèvè ou menm, [edisyon cloud](https://www.manager.cloud) la se menm bagay la, men yo ebèje l pou ou.
 
 ## Sa ou bezwen
 

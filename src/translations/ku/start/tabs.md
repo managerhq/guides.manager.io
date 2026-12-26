@@ -25,10 +25,10 @@ Manager زۆر شتی پێ دەکرێت، و زۆربەی بازرگانییەک
 
 | ئێوە | بەم تابانە دەست پێ بکەن |
 |---|---|
-| کارکەرێکی سەربەخۆ یان ڕاوێژکارن | `Bank and Cash Accounts`، `Receipts`، `Payments`، `Customers`، `Sales Invoices`. بڕوانە [بازرگانییەکی خزمەتگوزاریی تاکەکەسی](/start/service-business/) |
+| کارکەرێکی سەربەخۆ یان ڕاوێژکارن | `Bank and Cash Accounts`، `Receipts`، `Payments`، `Customers`، `Sales Invoices`. بڕواننە [بازرگانییەکی خزمەتگوزاریی تاکەکەسی](/start/service-business/) |
 | دوکانێکن کە بە کاش دەفرۆشێت | `Bank and Cash Accounts`، `Receipts`، `Payments`، `Inventory Items`، `Suppliers`، `Purchase Invoices` |
 | بازرگانییەکی کڕین و فرۆشتن یان کۆفرۆشین | ئەوانەی سەرەوە لەگەڵ `Customers`، `Sales Invoices`، `Sales Orders`، `Purchase Orders`، `Delivery Notes`، `Goods Receipts` |
-| بازرگانییەکن کە فەرمانبەری هەیە | `Employees` و `Payslips` زیاد بکەن |
+| بازرگانییەکن کە کارمەندی هەیە | `Employees` و `Payslips` زیاد بکەن |
 | بازرگانییەکن کە ئامێر یان ئۆتۆمبێلی هەیە | `Fixed Assets` و `Depreciation Entries` زیاد بکەن |
 | هاوبەشییەکن، یان تاکە خاوەنێکن کە پارە دەخاتە ناو بازرگانییەکە و لێی دەردەهێنێت | `Capital Accounts` زیاد بکەن |
 
@@ -47,7 +47,7 @@ Manager زۆر شتی پێ دەکرێت، و زۆربەی بازرگانییەک
 | `Inventory Transfers` | هەموو کاڵاکان لە یەک شوێندان |
 | `Production Orders` | هەرچی دەیفرۆشن بە ئامادەکراوی دەیکڕن |
 | `Employees`، `Payslips` | کەسێکی تر مووچەکانتان بۆ ئامادە دەکات و ئێوە تەنها کۆی گشتییەکان تۆمار دەکەن |
-| `Capital Accounts` | بازرگانییەکە کۆمپانیایەکە کە پشکداری هەیە. بڕوانە [هەژماری پشکەکان](/assets/capital-accounts/) |
+| `Capital Accounts` | بازرگانییەکە کۆمپانیایەکە کە پشکداری هەیە. بڕواننە [هەژماری پشکەکان](/assets/capital-accounts/) |
 
 ## هەموو تابەکان
 
@@ -81,17 +81,17 @@ Manager زۆر شتی پێ دەکرێت، و زۆربەی بازرگانییەک
 | `Production Orders` | گۆڕینی کەرەستە بۆ کاڵای تەواوکراو | `Inventory Items` |
 | `Projects` | داهات و تێچووی هەر کارێک بە جیا | |
 | `Employees` | ئەو کەسانەی مووچەیان دەدەنێ | |
-| `Payslips` | ئەوەی هەر فەرمانبەرێک لە ماوەیەکی مووچەدا بەدەستی هێناوە | `Employees` |
+| `Payslips` | ئەوەی هەر کارمەندێک لە ماوەیەکی مووچەدا بەدەستی هێناوە | `Employees` |
 | `Investments` | پشک و کاغەزە بەهادارەکانی تر کە بازرگانییەکە هەیەتی | |
 | `Fixed Assets` | ئامێر، ئۆتۆمبێل، بینا | |
-| `Depreciation Entries` | داخورانی ساڵانەی سەرمایە جێگیرەکان | `Fixed Assets` |
+| `Depreciation Entries` | داخورانی ساڵانەی داراییە جێگیرەکان (لە Manager دا: «سەرمایە جێگیرەکان») | `Fixed Assets` |
 | `Intangible Assets` | نەرمەکاڵا، مۆڵەت، مافی داهێنان | |
-| `Amortization Entries` | بەکارچوونی ساڵانەی سەرمایە نابەرجەستەکان | `Intangible Assets` |
+| `Amortization Entries` | تیاچوونی ساڵانەی داراییە نابەرجەستەکان | `Intangible Assets` |
 | `Capital Accounts` | پشکی هەر خاوەنێک لە بازرگانییەکەدا | |
 | `Special Accounts` | قەرز، بارمتە و هەژمارەکانی تر کە پێویستتان بە ژمارەیەکی زۆریان هەیە | |
-| `Journal Entries` | پێدراو و پێدەری دەستی | هەمیشە چالاکە |
+| `Journal Entries` | پێدراو و پێدەری دەستی (مەدین و دائین) | هەمیشە چالاکە |
 | `Folders` | کۆکردنەوەی تۆمارە پەیوەندیدارەکان | |
 | `Reports` | هەموو ڕاپۆرتەکان | هەمیشە چالاکە |
 | `Settings` | ڕێکخستن | هەمیشە چالاکە |
 
-هەر تابێک لە ڕێنمایی تایبەتی خۆیدا ڕوون کراوەتەوە. بۆ بەستەرەکان بڕوانە [هەموو تابەکان](/reference/tabs/).
+هەر تابێک لە ڕێنمایی تایبەتی خۆیدا ڕوون کراوەتەوە. بۆ بەستەرەکان بڕواننە [هەموو تابەکان](/reference/tabs/).

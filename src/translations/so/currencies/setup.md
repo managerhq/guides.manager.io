@@ -45,7 +45,7 @@ Foomku wuxuu u qoran yahay, tusaale ahaan, `1 EUR = [ ] USD`. Haddii aad sarifka
 ### Sida qiimayaasha sarifka loo isticmaalo
 
 - Sarifku wuxuu shaqeeyaa **laga bilaabo taariikhdiisa ilaa sarifka xiga** ee aad lacagtaas u geliso. Uma baahnid sarif maalin kasta ah.
-- Marka dukumeenti sarif u baahdo, Manager wuxuu qaataa kan ugu dambeeya ee taariikhda dukumeentiga ama ka hor.
+- Marka dukumenti sarif u baahdo, Manager wuxuu qaataa kan ugu dambeeya ee taariikhda dukumentiga ama ka hor.
 - Marka warbixin qiimaynayso haraa lacag shisheeye ah, waxay qaadataa kan ugu dambeeya ee taariikhda warbixinta ama ka hor.
 
 ### Inta jeer ee sarifka la geliyo
@@ -66,9 +66,9 @@ Haddii Manager uusan lacag u helin sarif haba yaraatee, wuxuu isticmaalaa 1: hal
 
 Tag `Settings` → `Web Services` oo shid adeegga qiimaha sarifka. Kaddib badhan cusboonaysiin ah ayaa ka soo baxaya goobaha qiimaha sarifka agtooda, kaas oo soo qaada sarifka taariikhdaas.
 
-### Hubinta sarifka dukumeentiyada
+### Hubinta sarifka dukumentiyada
 
-Dukumeenti kastaa wuxuu haystaa sarifkii lagu kaydiyey. Liiska `Exchange Rates` wuxuu leeyahay tiir `Transactions` ah oo muujinaya inta dhaqdhaqaaq ee ku dhacaysa muddada sarif kasta. Guji si aad sarifka dhaqdhaqaaq kasta u gaarka ah ula barbardhigto sarifka shaxda ku jira, iyo si aad hal mar u wada cusboonaysiiso haddii aad sarifka goor dambe gelisay.
+Dukumenti kastaa wuxuu haystaa sarifkii lagu kaydiyey. Liiska `Exchange Rates` wuxuu leeyahay tiir `Transactions` ah oo muujinaya inta dhaqdhaqaaq ee ku dhacaysa muddada sarif kasta. Guji si aad sarifka dhaqdhaqaaq kasta u gaarka ah ula barbardhigto sarifka shaxda ku jira, iyo si aad hal mar u wada cusboonaysiiso haddii aad sarifka goor dambe gelisay.
 
 ## Calaamadee cidda iyo waxa ku jira lacag shisheeye
 

@@ -1,6 +1,7 @@
 ---
 title: "Debi ak kredi"
 description: "Sa de mo yo vle di, yon sèl règ ki kouvri tout ka, ak yon ti tès pou sa rete nan tèt ou."
+sourceHash: "a68ec4320b0d"
 ---
 Debi ak kredi se de bò chak ekriti. Moun twouve yo konplike paske nan langaj chak jou mo yo sèvi yon lòt jan («nou kredite kont ou» sonnen tankou yon bon nouvèl). Nan kontablite, yo pa vle di ni bon ni move. Yo vle di sèlman **gòch** ak **dwat**.
 

@@ -18,7 +18,7 @@ Tirada maamulayaasha yaree.
 Isticmaalaha leh magaca isticmaale “administrator” waa mid ku dhisan. Had iyo jeer wuu jiraa, had iyo jeerna waa maamule. Maamulayaasha kale, ee aad adigu ku darto, isla awoodahaas ayay leeyihiin.
 
 ::: warning Maamulayaashu waxay arkaan ganacsi kasta
-Haddii aad buugaagta xisaabaadka dhowr macmiil oo aan xiriir lahayn ku hayso hal server ama hal akoon cloud ah, shaqaalaha macmiilka ha ka dhigin maamulayaal: waxay arki lahaayeen macaamiishaada kale. Qofka ganacsi mas'uul ka ah ka dhig `Restricted user`, u qoondee ganacsigaas oo keliya, oo sii `Full access` ganacsigaas.
+Haddii aad buugaagta xisaabaadka dhowr macmiil oo aan xiriir lahayn ku hayso hal server ama hal akoon cloud ah, shaqaalaha macmiilka ha ka dhigin maamulayaal: waxay arki lahaayeen macaamiishaada kale. Qofka ganacsi mas'uul ka ah ka dhig `Restricted user`, u qoondee ganacsigaas oo keliya, oo sii `Full access` (helitaan buuxa) ganacsigaas.
 :::
 
 ## Ku dar isticmaale
@@ -32,9 +32,9 @@ Haddii aad buugaagta xisaabaadka dhowr macmiil oo aan xiriir lahayn ku hayso hal
 | `Email address` | Waxaa loogu baahan yahay in erayga sirta ah iimayl lagu cusboonaysiiyo |
 | `Username` | Waxa uu qoro si uu u soo galo. Waxaa lagu kaydiyaa xarfo yaryar |
 | `Password` | Eraygiisa sirta ah ee ugu horreeya. Wuu beddeli karaa |
-| `Role` | `Administrator` ama `Restricted user` |
+| `Role` (doorka) | `Administrator` ama `Restricted user` |
 | `Businesses` | Isticmaale xaddidan: ganacsiyada uu furi karo |
-| `Enforce multi-factor authentication` | Waxay soo-gelidda ku xirtaa koodh ka yimaadda app xaqiijin (authenticator) |
+| `Enforce multi-factor authentication` | Waxay soo-gelidda ku xirtaa kood ka yimaadda app xaqiijin (authenticator) |
 
 3. Guji `Create`.
 
@@ -79,13 +79,13 @@ Isticmaale leh `Custom access` ma furi karo `User Permissions`. Haddii isticmaal
 | Kaaliye iib oo qaansheegyo sameeya | `Customers`: Eeg, Samee, Casriyee. `Sales Invoices` iyo `Sales Quotes`: Eeg, Samee, Casriyee. Wax kale ma jiraan |
 | Shaqaale bakhaar | `Inventory Items`: Eeg. `Delivery Notes`, `Goods Receipts`, `Inventory Transfers`: Eeg, Samee |
 | Maareeye wax-soo-saar | `Inventory Items`: Eeg. `Production Orders`: Eeg, Samee |
-| Kormeere deymeed oo lacag-bixinnada daba gala | `Customers` iyo `Sales Invoices`: Eeg. `Receipts`: Eeg, Samee. `Credit Notes` iyo `Late Payment Fees`: Eeg, Samee, Casriyee. Warbixinta “Da'da Deynta Kaa Maqan” (deymaha macaamiisha lagu leeyahay oo loo kala saaray da'dooda). `Summary` ma leh |
+| Kormeere deymeed oo bixinnada daba gala | `Customers` iyo `Sales Invoices`: Eeg. `Receipts`: Eeg, Samee. `Credit Notes` iyo `Late Payment Fees`: Eeg, Samee, Casriyee. Warbixinta “Da'da Deynta Kaa Maqan” (deymaha macaamiisha lagu leeyahay oo loo kala saaray da'dooda). `Summary` ma leh |
 | Qof ilaaliya diiwaannada shaqaalaha | `Employees` oo keliya |
 | Buug-haye | Tabyada intooda badan oo leh Eeg, Samee, Casriyee, Baabi'i. Warbixinnada. `Settings` → `Lock Date` ma leh |
 | Xisaabiyahaaga | `Full access` |
 | Milkiile doonaya inuu eego oo keliya | `Summary` iyo warbixinnada: Eeg |
 
-`View, Create` oo aan lahayn `Update` waxay ku habboon tahay diiwaanno aan la beddelin marka la geliyo kadib, sida rasiidyada: qofku mid wuu ku dari karaa, laakiin waa inuu qof kale ka codsadaa inuu saxo. Tabyada xasaasiga ah, sida `Capital Accounts` iyo `Payslips`, waxaa loo dayn karaa milkiilayaasha.
+`View, Create` oo aan lahayn `Update` waxay ku habboon tahay diiwaanno aan la beddelin marka la geliyo kaddib, sida rasiidyada: qofku mid wuu ku dari karaa, laakiin waa inuu qof kale ka codsadaa inuu saxo. Tabyada xasaasiga ah, sida `Capital Accounts` iyo `Payslips`, waxaa loo dayn karaa milkiilayaasha.
 
 Qof aan tab helitaan u lahayn ma arko tabkaas. Qof aan helitaan u lahayn `Summary` iyo warbixinnada ma arki karo faa'iidadaada.
 
@@ -99,7 +99,7 @@ Isticmaalayaashu waxay tagaan cinwaanka server-kaaga ama akoonkaaga cloud-ka, wa
 
 ### Xaqiijinta dhowr-tallaabo ah
 
-Marka `Enforce multi-factor authentication` la calaamadiyo, isticmaalaha waxaa la tusaa koodh QR ah soo-gelidda xigta. Wuxuu ku sawiraa (scan) app xaqiijin oo taleefankiisa ku jira. Wixii markaas ka dambeeya, soo-gelidda waxaa sidoo kale loo baahan yahay koodhka lixda god ah ee app-ka ka yimaadda.
+Marka `Enforce multi-factor authentication` la calaamadiyo, isticmaalaha waxaa la tusaa kood QR ah soo-gelidda xigta. Wuxuu ku sawiraa (scan) app xaqiijin oo taleefankiisa ku jira. Wixii markaas ka dambeeya, soo-gelidda waxaa sidoo kale loo baahan yahay koodka lixda god ah ee app-ka ka yimaadda.
 
 Ugu yaraan maamulayaasha u shid.
 
@@ -123,6 +123,6 @@ Shaashadda `Users`, badhanka sawirka ee ku xiga `New User` wuxuu kuu oggolaanaya
 
 Rakibaadda oo dhan waxaa u jirta hal astaan soo-gelid. Isticmaale kasta oo ganacsi kasta ka tirsan wuu arkaa, sidaas darteed xafiis xisaabeed oo macaamiishiisa martigeliya wuxuu halkaas ku muujin karaa astaantiisa. Wax xiriir ah lama laha astaanta ku daabacan dukumentiyada ganacsi, taas oo lagu dejiyo `Settings` → `Business Details`.
 
-## Macaamiisha eegaya qaansheegadahooda
+## Macaamiisha eegaya qaansheegyadooda
 
 Taasi waa sifo kale: bog macaamiil (customer portal). Eeg [Macaamiisha](/sales/customers/).

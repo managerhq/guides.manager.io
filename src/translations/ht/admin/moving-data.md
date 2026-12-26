@@ -2,6 +2,7 @@
 title: "Deplase yon biznis, epi ki kote done ou yo ye"
 navTitle: "Deplase yon biznis"
 description: "Ki kote Manager sere done ou yo, kijan pou deplase yon biznis sou yon lòt òdinatè oswa yon lòt edisyon, epi kijan pou pataje l ak kontab ou."
+sourceHash: "5a6219c20207"
 ---
 ## Ki kote done ou yo ye
 
@@ -24,7 +25,7 @@ Enstalasyon ki soti nan vèsyon anvan yo ka kenbe done yo nan dosye done aplikas
 
 Sèvi ak meni an: `File` → `Change Data Folder...`. Chwazi dosye a epi relanse Manager. `File` → `Reset Data Folder` tounen sou dosye pa defo a.
 
-Chanje dosye a pa deplase fichye ou yo. Kopye kontni ansyen dosye a nan nouvo a oumenm, pandan Manager fèmen.
+Chanje dosye a pa deplase fichye ou yo. Kopye kontni ansyen dosye a nan nouvo a ou menm, pandan Manager fèmen.
 
 Rezon pou chanje l: pou mete done ou yo sou yon lòt dis, oswa anndan yon dosye yon sèvis estokaj cloud senkwonize.
 

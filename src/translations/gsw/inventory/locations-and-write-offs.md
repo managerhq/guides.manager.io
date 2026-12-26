@@ -1,6 +1,7 @@
 ---
 title: "Lagerorte, Umlagerungen und Abschreibungen"
 description: "Ware an mehr als einem Ort führen, sie zwischen den Orten verschieben und Ware erfassen, die verloren, beschädigt oder verbraucht ist."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Lagerorte
 

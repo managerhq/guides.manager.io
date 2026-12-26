@@ -13,17 +13,17 @@ Xagga sare waxaa ku yaal:
 | Shayga | Waxa loogu talagalay |
 |---|---|
 | `Businesses` | Dib ugu noqo liiska ganacsiyada |
-| `Users` | Dadka soo geli kara (noocyada Server iyo Cloud) |
+| `Users` | Dadka soo geli kara (daabacaadaha server-ka iyo cloud-ka) |
 | `Extensions` | Kordhinno, ay ku jiraan dejimaha canshuurta ee waddan kasta u gaarka ah |
 | `Support` | Meesha caawimo laga helo |
 
-Baarka sare waxaa sidoo kale ku yaal beddelaha luqadda iyo beddelaha habka mugdiga ah. Noocyada Server iyo Cloud wuxuu muujinayaa magacaaga iyo `Logout`.
+Baarka sare waxaa sidoo kale ku yaal beddelaha luqadda iyo beddelaha habka mugdiga ah. Daabacaadaha server-ka iyo cloud-ka wuxuu muujinayaa magacaaga iyo `Logout`.
 
 ## Gudaha ganacsiga
 
 | Qaybta shaashadda | Waxa ku jira |
 |---|---|
-| Bidixda sare | Magaca ganacsiga, oo ay la socoto `Rename` |
+| Bidixda sare | Magaca ganacsiga, oo ay la socoto `Rename` (magac beddel) |
 | Midigta sare | `Backup`, `History`, `Emails`, iyo `Attachments` marka aad wax lifaaqdo |
 | Dhinaca bidix | Tabyada. Lambarka tab ag yaal waa inta diiwaan ee uu hayo |
 | Tabyada hoostooda | `Customize`, oo tabyada shida oo damiya |
@@ -73,7 +73,7 @@ Waxyaabaha ay tahay inaad ka ogaato foomamka:
 
 - **Sanduuqyada calaamadinta ayaa muujiya goobo dheeraad ah.** Astaamo badan oo ikhtiyaari ah waa sanduuq calaamadin. Calaamadee, markaas goobaha astaantaas ayaa soo muuqanaya. Haddii aadan heli karin goob hage lagu sharraxay, raadi sanduuq calaamadin oo magacaas leh.
 - **Goobuhu waxay soo muuqdaan oo keliya marka la isticmaali karo.** `Tax Code` wuxuu soo muuqdaa oo keliya ka dib markaad samayso xeer canshuureed. `Currency` wuxuu soo muuqdaa oo keliya ka dib markaad ku darto lacag shisheeye. `Division` wuxuu soo muuqdaa oo keliya ka dib markaad samayso qayb.
-- **Xariiqyo.** Dukumentiyada sida qaansheegyadu waxay leeyihiin xariiqyo. Guji `Add line` si aad mid kale u hesho.
+- **Sadarro.** Dukumentiyada sida qaansheegyadu waxay leeyihiin sadarro. Guji `Add line` si aad mid kale u hesho.
 - **Ma tirtiri kartid wax la isticmaalayo.** Haddii aad isku daydo inaad tirtirto macmiil qaansheegyo leh, Manager wuu diidayaa, wuxuuna taxayaa qaansheegyada.
 
 ## Muuqaalku wuxuu tusaa dukumentiga dhammaystiran
@@ -84,18 +84,18 @@ Guji `View` oo saf ku yaal si aad dukumentiga ugu aragto sida uu macmiilkaagu u 
 |---|---|
 | `Edit` | Dib ugu noqo foomka |
 | `Clone` | Wuxuu bilaabaa dukumenti cusub oo isla nooca ah, lehna isla waxa ku qoran |
-| `Copy to` | Kan ayuu ka bilaabaa dukumenti nooc kale ah. Tusaale ahaan, qiimayn-bixin iib waxay noqotaa dalab iib, kaddibna qaansheeg iib |
+| `Copy to` | Kan ayuu ka bilaabaa dukumenti nooc kale ah. Tusaale ahaan, qiimayn iib waxay noqotaa amar iib, kaddibna qaansheeg iib |
 | `Print` | Wuu daabacaa |
 | `PDF` | Wuxuu u soo dejiyaa fayl PDF ah |
 | `Email` | Wuxuu iimayl ugu diraa isagoo PDF ah. Wuxuu soo muuqdaa ka dib markaad dejiso [iimaylka](/customize/email/) |
 
-Manager wuxuu dukumentiga ka dhigaa mid u fudud sida waxa aad gelisay. Tiir aan xariiqna isticmaalin waa laga tagaa: qaansheeg aan xariiqyadiisu lahayn `Qty` waxaa la daabacaa isagoon lahayn tiirarka tirada iyo qiimaha halkii shay.
+Manager wuxuu dukumentiga ka dhigaa mid u fudud sida waxa aad gelisay. Tiir aan sadarna isticmaalin waa laga tagaa: qaansheeg aan sadarradeedu lahayn `Qty` waxaa la daabacaa iyadoon lahayn tiirarka tirada iyo qiimaha halkii shay.
 
-Diiwaan kasta waxaad shaashaddiisa muuqaalka uga lifaaqi kartaa faylal, sida sawir laga qaaday qaansheegta iibiye. Badhanka yar ee `History` ee ku yaal gunta muuqaalka wuxuu taxayaa isbeddel kasta oo diiwaankaas lagu sameeyay. Eeg [Taariikhda isbeddellada](/admin/history-and-updates/).
+Diiwaan kasta waxaad shaashaddiisa muuqaalka uga lifaaqi kartaa faylal, sida sawir laga qaaday qaansheegta iibiye. Badhanka yar ee `History` ee ku yaal gunta muuqaalka wuxuu taxayaa isbeddel kasta oo diiwaankaas lagu sameeyay. Eeg [Taariikhda iyo cusboonaysiinta](/admin/history-and-updates/).
 
-## Tirooyinka buluugga ahi waa xidhiidhiyeyaal
+## Tirooyinka buluugga ahi waa xiriiriyeyaal
 
-Ku dhowaad wadar kasta oo Manager ku jirta waa la gujin karaa. Tabka `Summary`, guji haraa si aad u aragto dhaqdhaqaaqyada ku jira. Tabka `Customers`, guji tirada `Accounts receivable` ee macmiil si aad u aragto qaansheegyadiisa iyo bixinnadiisa. Tan waxaa la yidhaahdaa hoos u daadegid (drill down), waana habka ugu dhaqsaha badan ee looga jawaabo "tiradani xaggee ka timid?".
+Ku dhowaad wadar kasta oo Manager ku jirta waa la gujin karaa. Tabka `Summary`, guji haraa si aad u aragto dhaqdhaqaaqyada ku jira. Tabka `Customers`, guji tirada `Accounts receivable` ee macmiil si aad u aragto qaansheegyadiisa iyo bixinnadiisa. Tan waxaa la yiraahdaa hoos u daadegid (drill down), waana habka ugu dhaqsaha badan ee looga jawaabo “tiradani xaggee ka timid?”.
 
 ## Settings
 

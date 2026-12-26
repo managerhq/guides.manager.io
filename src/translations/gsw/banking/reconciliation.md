@@ -1,6 +1,7 @@
 ---
 title: "Bankabstimmung"
 description: "Weisen Sie nach, dass Ihre Aufzeichnungen mit dem Bankauszug übereinstimmen, und finden Sie die Differenz, wenn sie es nicht tun."
+sourceHash: "27eb22e19144"
 ---
 Abstimmen heisst prüfen, ob der Saldo in Manager am selben Datum mit dem Saldo auf Ihrem Bankauszug übereinstimmt. So entdecken Sie fehlende Transaktionen, Duplikate, falsche Beträge und Transaktionen auf dem falschen Konto. Stimmen Sie jedes Konto ab, jedes Mal, wenn ein Auszug eintrifft.
 

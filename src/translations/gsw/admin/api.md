@@ -2,6 +2,7 @@
 title: "Die API und Zugriffstoken"
 navTitle: "Die API"
 description: "Lassen Sie andere Software Ihre Manager-Daten lesen und schreiben. Was die API kann, wie Sie ein Zugriffstoken erhalten und wo die Referenz zu finden ist."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager hat eine Programmierschnittstelle, eine API, über die andere Software mit Ihren Daten arbeiten kann: ein Onlineshop, der Rechnungen erstellt, ein Skript, das Transaktionen importiert, ein Auswertungswerkzeug, das Saldi liest.
 

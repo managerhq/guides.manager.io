@@ -2,6 +2,7 @@
 title: "Pwofòma vant ak kòmann vant"
 navTitle: "Pwofòma ak kòmann"
 description: "Voye yon pwofòma, fè li tounen yon kòmann epi apre sa yon fakti. Sa chak dokiman sèvi epi sa eta li vle di."
+sourceHash: "a3e31f9e1ec4"
 ---
 Pwofòma ak kòmann vini anvan fakti a. Okenn nan yo pa touche kont ou yo: yo anrejistre entansyon, yo pa anrejistre vant.
 

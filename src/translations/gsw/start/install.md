@@ -2,6 +2,7 @@
 title: "Manager installieren und ein Unternehmen anlegen"
 navTitle: "Installieren und Unternehmen anlegen"
 description: "Laden Sie die Desktop-Edition herunter, installieren Sie sie, legen Sie Ihr erstes Unternehmen an und erfassen Sie seine Angaben."
+sourceHash: "33e4dbfb909d"
 ---
 Diese Anleitung verwendet die kostenlose Desktop-Edition. Wenn Sie die Cloud- oder die Server-Edition nutzen, springen Sie zu [Ein Unternehmen anlegen](#create-a-business): Von dort an ist alles gleich.
 

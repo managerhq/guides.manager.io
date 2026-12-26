@@ -12,8 +12,8 @@ description: "سەرچاوە: هەموو ئەوەی لە تابی ڕێکخستن
 | `Business Details` | ناو، ناونیشان و لۆگۆ کە لەسەر بەڵگەنامەکان چاپ دەکرێن | | [دامەزراندن و دروستکردنی بازرگانی](/start/install/) |
 | `Capital subaccounts` | پۆلەکانی ناو هەر هەژمارێکی پشک، وەک دەرهێنانی پارە | `Capital Accounts` | [هەژماری پشکەکان](/assets/capital-accounts/) |
 | `Cash Flow Statement Groups` | گروپەکان بۆ بەیاننامەی جوڵەی کاش | `Bank and Cash Accounts` | [دەرخستە داراییەکان](/reports/financial-statements/) |
-| `Chart of Accounts` | هەژمارەکانتان، گروپەکان و کۆکان | | [ڕێبەری هەژمارەکان](/accountants/chart-of-accounts/) |
-| `Control Accounts` | هەژماری چاودێریی زیادە بۆ دابەشکردنی دەفتەرە لاوەکییەکان لە میزانییەی گشتیدا | تابە پەیوەندیدارەکە | [هەژمارەکانی چاودێری](/accountants/control-accounts/) |
+| `Chart of Accounts` | هەژمارەکانتان، گروپەکان و کۆکان | | [هێڵکاریی هەژمارەکان](/accountants/chart-of-accounts/) |
+| `Control Accounts` | هەژماری جڵەوگیری زیادە بۆ دابەشکردنی دەفتەرە یاریدەدەرەکان لە میزانییەی گشتیدا | تابە پەیوەندیدارەکە | [هەژمارە جڵەوگیرەکان](/accountants/control-accounts/) |
 | `Currencies` | دراوی سەرەکی، دراوە بیانییەکان، ڕێژەکانی ئاڵوگۆڕی دراو | | [ڕێکخستنی دراوەکان](/currencies/setup/) |
 | `Custom Buttons` | ئەو دوگمانەی لە شاشەیەکی هەڵبژێردراودا پەرەپێدانێک دەکەنەوە | | [پەرەپێدانەکان](/customize/extensions/) |
 | `Custom Fields` | خانەکانی خۆتان لە فۆڕمەکاندا | | [خانە تایبەتەکان](/customize/custom-fields/) |
@@ -24,7 +24,7 @@ description: "سەرچاوە: هەموو ئەوەی لە تابی ڕێکخستن
 | `Expense Claim Payers` | ئەو کەسانەی، جگە لە کارمەندان و خاوەنەکان، تێچووەکان لە گیرفانی خۆیان دەدەن | `Expense Claims` | [داوای خەرجیکردن](/purchases/expense-claims/) |
 | `Footers` | بلۆکەکانی دەق بۆ خوارەوەی بەڵگەنامەکان | | [ڕووکار و ژێرپەڕەکان](/customize/themes-and-footers/) |
 | `Forecasts` | داهات و خەرجیی پێشبینیکراو لەگەڵ ماوەی دووبارەبوونەوە و ڕێژەی گەشە، بۆ `Forecast Profit & Loss Statement` | | [دەرخستە داراییەکان](/reports/financial-statements/#budgets-and-forecasts) |
-| `Inventory Kits` | کۆمەڵە کاڵایەک کە وەک یەک دێڕ دەفرۆشرێن | `Inventory Items` | [گورزەکاڵا و بەرهەمهێنان](/inventory/kits-and-production/) |
+| `Inventory Kits` | کۆمەڵە کاڵایەک کە وەک یەک دێڕ دەفرۆشرێن | `Inventory Items` | [گورزەکاڵا و فەرمانەکانی بەرهەمهێنان](/inventory/kits-and-production/) |
 | `Inventory Locations` | ئەو شوێنانەی کاڵایان تێدا هەڵدەگیرێت | | [شوێنەکان، گواستنەوەکان و سڕینەوەکان](/inventory/locations-and-write-offs/) |
 | `Inventory Unit Costs` | تێچووی تاکی بەرواردار کە بۆ دیاریکردنی تێچووی فرۆش بەکاردێن؛ `Inventory Cost Correction` | `Inventory Items` | [تێچووی کۆگا](/inventory/costing/) |
 | `Investment Market Prices` | نرخی بەرواردار کە بۆ هەڵسەنگاندنی سەرمایەگوزارییەکان بەکاردێن | | [سەرمایەگوزارییەکان](/assets/investments/) |
@@ -33,10 +33,10 @@ description: "سەرچاوە: هەموو ئەوەی لە تابی ڕێکخستن
 | `Obsolete Features` | ئەو تایبەتمەندییانەی تەنها بۆ ئەوە هێڵراونەتەوە کە بازرگانییە کۆنەکان بەردەوام کار بکەن | | – |
 | `Payslip Items` | شایستەکان، لێدەرکردنەکان و بەشدارییەکان | `Payslips` | [پسووڵەکانی مووچە](/payroll/payslips/) |
 | `Recurring Transactions` | قاڵب بۆ ئەو بەڵگەنامانەی دووبارە دەبنەوە | | [مامەڵە دووبارەبووەکان](/customize/recurring-transactions/) |
-| `Starting Balances` | باڵانسەکانی سەرەتا کاتێک لە سیستەمێکی ترەوە دەگوازنەوە | | [باڵانسەکانی دەستپێک](/accountants/starting-balances/) |
+| `Starting Balances` | باڵانسەکانی سەرەتا کاتێک لە سیستەمێکی ترەوە دەگوازنەوە | | [باڵانسەکانی دەستپێکردن](/accountants/starting-balances/) |
 | `Tax Codes` | ئەو ڕێژانەی باج کە بەسەر دێڕەکاندا جێبەجێ دەکرێن | | [کۆدەکانی باج](/tax/tax-codes/) |
 | `Themes` | نەخشەکان بۆ بەڵگەنامە چاپکراوەکان | | [ڕووکار و ژێرپەڕەکان](/customize/themes-and-footers/) |
-| `User Permissions` | ئەوەی هەر بەکارهێنەرێکی سنووردار لەم بازرگانییەدا دەتوانێت بیکات | وەشانی سێرڤەر یان کلاود | [بەکارهێنەران و ڕێگەپێدانەکان](/admin/users-and-permissions/) |
+| `User Permissions` | ئەوەی هەر بەکارهێنەرێکی سنووردار لەم بازرگانییەدا دەتوانێت بیکات | وەشانی سێرڤەر یان هەوری | [بەکارهێنەران و ڕێگەپێدانەکان](/admin/users-and-permissions/) |
 | `Web Services` | هێنانی ڕێژەکانی ئاڵوگۆڕی دراو | | [ڕێکخستنی دراوەکان](/currencies/setup/) |
 | `Withholding tax` | باجی لێبڕینی وەرگیراو و باجی لێبڕینی دراو چالاک دەکات | | [باجی لێبڕین](/tax/withholding-tax/) |
 
@@ -52,4 +52,4 @@ description: "سەرچاوە: هەموو ئەوەی لە تابی ڕێکخستن
 | زمان، دۆخی تاریک | شریتی سەرەوە |
 | بوخچەی داتا (دێسکتۆپ) | لیستی `File` |
 | گۆڕینی ناوی بازرگانییەکە | `Rename`، لە تەنیشت ناوی بازرگانییەکە |
-| پاشەکەوتی یەدەگ | `Backup`، لە سەرەوەی لای چەپی بازرگانییەکە |
+| کۆپیی پاشەکەوت | `Backup`، لە سەرەوەی لای چەپی بازرگانییەکە |

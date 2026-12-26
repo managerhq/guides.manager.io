@@ -1,6 +1,7 @@
 ---
 title: "Debitorenrechnungen"
 description: "Erstellen Sie eine Rechnung, verstehen Sie jede Option des Formulars und lesen Sie den Status der Rechnungen."
+sourceHash: "16e51014e493"
 ---
 Eine Debitorenrechnung sagt einem Kunden, was er Ihnen schuldet und bis wann. In Ihrer Buchhaltung bewirkt sie am Ausstellungsdatum zweierlei: Sie erfasst den Ertrag, und sie hält fest, dass der Kunde Ihnen etwas schuldet.
 

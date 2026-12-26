@@ -1,6 +1,7 @@
 ---
 title: "Chwazi tab ou yo"
 description: "Yon nouvo biznis gen kat tab. Aktive lòt yo lè ou bezwen yo. Kilès pou ou pran pou kalite biznis ki pi kouran yo."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager ka fè anpil bagay, epi pifò biznis bezwen sèlman yon pati ladan yo. Se pou sa yon nouvo biznis montre kat tab ki toujou la:
 

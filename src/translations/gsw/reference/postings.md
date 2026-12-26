@@ -1,6 +1,7 @@
 ---
 title: "Was jede Transaktion bucht"
 description: "Referenz: die Soll- und Habenbuchungen, die Manager aus jeder Art von Dokument ableitet, einschliesslich der Auswirkungen auf Steuer, Inventar und Fremdwährung."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager speichert Dokumente und leitet daraus das Hauptbuch ab. Diese Seite führt auf, was jedes Dokument bucht. Nutzen Sie sie, um die Wirkung eines Dokuments vorherzusagen, um eine Zahl zu erklären oder wenn Sie Software schreiben, die Dokumente über die [API](/admin/api/) erstellt.
 
@@ -225,7 +226,7 @@ Genau die eingegebenen Soll- und Habenbeträge, dazu Steuerzeilen, wo ein Steuer
 
 ## Eröffnungssaldi
 
-Jeder Eröffnungssaldo wird auf sein eigenes Konto gebucht; die Gegenbuchung geht auf `Retained earnings`. Eröffnungssaldi liegen vor allen datierten Transaktionen. Siehe [Eröffnungssaldi](/accountants/starting-balances/).
+Jeder Eröffnungssaldo wird auf sein eigenes Konto gebucht; die Gegenbuchung geht auf `Retained earnings` (der Gewinnvortrag). Eröffnungssaldi liegen vor allen datierten Transaktionen. Siehe [Eröffnungssaldi](/accountants/starting-balances/).
 
 ## Steuer
 

@@ -1,6 +1,7 @@
 ---
 title: "Angestellte"
 description: "Die Personen erfassen, denen Sie Lohn zahlen, und den Saldo verstehen, den Manager für jede von ihnen führt."
+sourceHash: "8b2e4ff1237c"
 ---
 Der Reiter `Employees` enthält die Personen in Ihrer Lohnbuchhaltung. Für jede führt Manager einen laufenden Saldo: was das Unternehmen ihr schuldet oder was sie dem Unternehmen schuldet.
 

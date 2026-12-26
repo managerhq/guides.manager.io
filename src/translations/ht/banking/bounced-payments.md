@@ -2,6 +2,7 @@
 title: "Peman ki rejte ak peman ki anile"
 navTitle: "Peman ki rejte"
 description: "Sa pou ou fè lè chèk yon kliyan tounen san l pa peye oswa lè labank reprann yon depo ou te deja anrejistre."
+sourceHash: "15e4fd83a520"
 ---
 Ou te anrejistre yon resi pou yon kliyan. Apre sa, chèk la tounen san l pa peye, oswa labank anile depo a. Kliyan an toujou dwe ou, epi liv ou dwe di sa.
 

@@ -1,6 +1,7 @@
 ---
 title: "Bankauszüge importieren"
 description: "Laden Sie bei Ihrer Bank eine Auszugsdatei herunter, importieren Sie sie und machen Sie aus den Zeilen kategorisierte Quittungen und Zahlungen."
+sourceHash: "620e975c6a2b"
 ---
 Statt jede Quittung und jede Zahlung abzutippen, können Sie bei Ihrer Bank eine Datei herunterladen und Manager die Transaktionen anlegen lassen. Danach sagen Sie Manager, wofür jede einzelne war.
 

@@ -1,6 +1,7 @@
 ---
 title: "Vordefinierte Konten"
 description: "Referenz: alle Konten, die Manager von sich aus anlegt, wo sie stehen, wodurch sie erscheinen und wozu sie dienen."
+sourceHash: "1efad2ad0ded"
 ---
 Manager fügt Ihrem [Kontenplan](/accountants/chart-of-accounts/) Konten hinzu, sobald Sie Funktionen nutzen. Sie können diese Konten umbenennen, ihnen eine Kontonummer geben und sie in eine andere Gruppe verschieben. Löschen können Sie sie nicht, solange die Funktion, die sie benötigt, in Gebrauch ist. Wird die Funktion nicht mehr genutzt, verschwinden sie.
 
@@ -38,7 +39,7 @@ Manager fügt Ihrem [Kontenplan](/accountants/chart-of-accounts/) Konten hinzu, 
 
 | Konto | Erscheint, wenn | Enthält |
 |---|---|---|
-| `Retained earnings` | Immer | Alle bisherigen Gewinne und Verluste sowie die Gegenbuchungen der Eröffnungssaldi und direkte Buchungen |
+| `Retained earnings` (der Gewinnvortrag) | Immer | Alle bisherigen Gewinne und Verluste sowie die Gegenbuchungen der Eröffnungssaldi und direkte Buchungen |
 | `Capital Accounts` | Sie ein Kapitalkonto hinzufügen | Die Anteile der Inhaber |
 | `Inter Account Transfers` | Sie ein Bank- oder Kassenkonto hinzufügen | Ein Durchlaufkonto für Überträge, die als getrennte Zahlung und getrennte Quittung erfasst wurden. Sollte null sein |
 | `Suspense` | Immer, wird aber nur angezeigt, wenn es einen Saldo hat | Beträge, die Manager nicht zuordnen konnte. Sollte null sein |

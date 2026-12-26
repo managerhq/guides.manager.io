@@ -1,6 +1,7 @@
 ---
 title: "Lis ak zouti an gwo"
 description: "Chwazi kolòn yo, defini valè pa defo pou nouvo anrejistreman, ekspòte nan yon fèy kalkil, epi kreye, chanje oswa efase anpil anrejistreman an menm tan."
+sourceHash: "38eaa623057d"
 ---
 Kat ti bouton anba adwat chak lis fè anpil travay: `Edit columns`, `Form Defaults`, `Batch Operations` ak `Copy to clipboard`.
 

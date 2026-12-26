@@ -2,6 +2,7 @@
 title: "Kaufangebote, Kaufaufträge und Wareneingänge"
 description: "Holen Sie bei Lieferanten Preise ein, geben Sie Bestellungen auf und erfassen Sie eintreffende Ware getrennt von der Rechnung."
 navTitle: "Kaufaufträge und Wareneingänge"
+sourceHash: "a1ae255f2e3c"
 ---
 Diese drei Dokumente stehen rund um die Kreditorenrechnung. Keines von ihnen wirkt sich auf Ihre Konten aus.
 
@@ -24,7 +25,7 @@ Jedes Dokument lässt sich mit `Copy to` ins nächste kopieren:
 
 Das neue Dokument ist mit dem verknüpft, aus dem es entstanden ist.
 
-`Copy to` führt auch vom Verkauf zum Einkauf. Wenn Sie Ware erst einkaufen, nachdem ein Kunde sie bestellt hat, öffnen Sie das Verkaufsangebot, den Verkaufsauftrag oder die Debitorenrechnung und verwenden Sie `Copy to` → `New Purchase Order`. Die Zeilen werden übernommen, und Sie wählen den Lieferanten. Stammen die Zeilen von mehreren Lieferanten, kopieren Sie einmal pro Lieferant und löschen Sie die Zeilen, die nicht dazugehören.
+`Copy to` führt auch vom Verkauf zum Einkauf. Wenn Sie Ware erst einkaufen, nachdem ein Kunde sie bestellt hat, öffnen Sie die Offerte, den Verkaufsauftrag oder die Debitorenrechnung und verwenden Sie `Copy to` → `New Purchase Order`. Die Zeilen werden übernommen, und Sie wählen den Lieferanten. Stammen die Zeilen von mehreren Lieferanten, kopieren Sie einmal pro Lieferant und löschen Sie die Zeilen, die nicht dazugehören.
 
 ## Kaufangebote
 

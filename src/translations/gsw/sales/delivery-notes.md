@@ -1,6 +1,7 @@
 ---
 title: "Lieferscheine"
 description: "Erfassen Sie Ware, die Ihr Unternehmen verlässt, getrennt von der Rechnungsstellung."
+sourceHash: "59d324a9d52e"
 ---
 Ein Lieferschein führt die Ware auf, die einem Kunden übergeben wird. Er enthält Mengen und keine Preise. Er begleitet die Ware, und der Kunde unterschreibt ihn.
 

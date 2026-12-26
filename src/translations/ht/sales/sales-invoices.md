@@ -1,6 +1,7 @@
 ---
 title: "Fakti vant"
 description: "Kreye yon fakti, konprann chak opsyon ki sou fòm nan, epi li eta fakti yo."
+sourceHash: "16e51014e493"
 ---
 Yon fakti vant di yon kliyan sa li dwe ou epi pou ki dat. Nan liv ou yo, li fè de bagay nan dat emisyon li: li anrejistre revni an, epi li anrejistre kliyan an dwe ou.
 

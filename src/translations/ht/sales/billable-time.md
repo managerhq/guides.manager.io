@@ -2,6 +2,7 @@
 title: "Tan faktirab ak depans faktirab"
 navTitle: "Tan ak depans faktirab"
 description: "Anrejistre lè travay ak depans ou peye pou kont yon kliyan ofiramezi, epi faktire yo pita nan yon sèl etap."
+sourceHash: "ae06c467bf8b"
 ---
 Si ou faktire pa lè, oswa ou peye depans pou yon kliyan epi ou refaktire yo ba li, ou bezwen yon kote pou rasanble montan sa yo jiskaske ou fè fakti a. Manager gen youn pou chak.
 

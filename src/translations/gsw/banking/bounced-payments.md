@@ -2,6 +2,7 @@
 title: "Geplatzte und stornierte Zahlungen"
 navTitle: "Geplatzte Zahlungen"
 description: "Was zu tun ist, wenn der Check eines Kunden unbezahlt zurückkommt oder die Bank eine Gutschrift zurückbucht, die Sie bereits erfasst hatten."
+sourceHash: "15e4fd83a520"
 ---
 Sie haben eine Quittung von einem Kunden erfasst. Dann kommt der Check unbezahlt zurück, oder die Bank bucht die Gutschrift zurück. Der Kunde schuldet Ihnen das Geld weiterhin, und Ihre Buchhaltung muss das zeigen.
 

@@ -1,6 +1,7 @@
 ---
 title: "Abteilungen und Projekte"
 description: "Zwei Wege, den Gewinn für einen Teil des Unternehmens zu sehen. Abteilungen für dauerhafte Teile wie Filialen, Projekte für Aufträge mit einem Anfang und einem Ende."
+sourceHash: "bb71ad9292a0"
 ---
 Auch eine einzige Buchhaltung kann Fragen beantworten wie «Wie läuft die Filiale Sydney?» oder «Haben wir am Umbau Smith etwas verdient?». Manager hat dafür zwei Werkzeuge.
 
@@ -25,7 +26,7 @@ Wenn eine Abteilung geschlossen wird, bearbeiten Sie sie und setzen Sie das Häk
 
 Sobald eine Abteilung besteht, erscheint das Feld `Division` an zwei Arten von Stellen.
 
-**In den Zeilen von Transaktionen**, wenn das Konto der Zeile ein Ertrags- oder Aufwandkonto, ein von Ihnen angelegtes Bilanzkonto oder `Retained earnings` ist. Sie wählen die Abteilung für diese Zeile.
+**In den Zeilen von Transaktionen**, wenn das Konto der Zeile ein Ertrags- oder Aufwandkonto, ein von Ihnen angelegtes Bilanzkonto oder `Retained earnings` (der Gewinnvortrag) ist. Sie wählen die Abteilung für diese Zeile.
 
 **In Datensätzen**, für Dinge, die als Ganzes zu einer Abteilung gehören. Sie legen die Abteilung einmal im Datensatz fest, und jede Transaktion dazu folgt:
 

@@ -1,6 +1,7 @@
 ---
 title: "Gutschriften und Rückerstattungen"
 description: "Verringern Sie bei Retouren, Fehlern oder Rabatten, was ein Kunde schuldet, und zahlen Sie Geld zurück."
+sourceHash: "d6652e82c708"
 ---
 Eine Gutschrift ist das Gegenteil einer Rechnung. Sie verringert, was der Kunde Ihnen schuldet, und verringert Ihren Ertrag um denselben Betrag. Verwenden Sie eine Gutschrift, wenn:
 

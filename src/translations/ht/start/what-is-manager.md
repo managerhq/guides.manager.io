@@ -1,6 +1,7 @@
 ---
 title: "Kisa Manager ye?"
 description: "Sa Manager fè, twa edisyon li genyen yo, ak kilès pou ou chwazi."
+sourceHash: "f8ae63982c3d"
 ---
 Manager se yon lojisyèl kontablite pou ti biznis. Ou sèvi avè l pou voye fakti, pou anrejistre sa ou depanse, pou swiv kiyès ki dwe ou ak kiyès ou dwe, pou jere estòk ak pewòl, epi pou prepare rapò kontab ou ak otorite fiskal yo mande.
 

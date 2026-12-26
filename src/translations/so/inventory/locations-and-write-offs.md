@@ -18,13 +18,13 @@ Marka aad joojiso isticmaalka goob, tafatir oo calaamadee `Inactive`. Liisaska w
 
 Marka aad yeelato in ka badan hal goob, dukumentiyada alaabta si dhab ah u dhaqaajiya waxay ku weydiinayaan halka:
 
-| Dukumentiga | Khaanadda |
+| Dukumentiga | Goob |
 |---|---|
-| Qoraalka qaadashada alaabta | `To` |
+| Warqadda alaab-helidda | `To` |
 | Qoraalka dhiibista | `From` |
 | Qaansheeg iib oo leh `Also acts as delivery note` | `Inventory Location` |
-| Qaansheeg soo iibsasho oo leh `Also acts as goods receipt` | `Inventory Location` |
-| Rasiid, bixin ama dalab kharashaad oo uu ku jiro shay kayd ah | `Inventory Location` |
+| Qaansheeg iibsasho oo leh `Also acts as goods receipt` | `Inventory Location` |
+| Rasiid, bixin ama dalab kharash oo uu ku jiro shay kayd ah | `Inventory Location` |
 | Ka-tirtirid kayd, amar wax-soo-saar | `Inventory Location` |
 
 Haddii aad madhnaan ku dayso, goobta caadiga ah ayaa la isticmaalayaa.
@@ -42,7 +42,7 @@ Wareejintu kayd ayay goob ka qaaddaa oo mid kale u geysaa. Ma beddesho inta aad 
 
 Ku shid `Inventory Transfers` adigoo adeegsanaya `Customize`. Guji `New Inventory Transfer`.
 
-| Khaanadda | Waxa la geliyo |
+| Goob | Waxa la geliyo |
 |---|---|
 | `Date` | Goorta alaabtu dhaqaaqday |
 | `Reference` | Ikhtiyaari |
@@ -56,7 +56,7 @@ Wareejintu waxay dhaqaajisaa wax kasta oo si dhab ah halkaas u yaal, haddii aad 
 
 ## Ka-tirtiridda kaydka
 
-Ka-tirtiriddu (shaashadda Manager waxaa looga yeeraa "Qalabka Lagu Khasbay") waxay saartaa kayd ku baxay sabab aan iib ahayn:
+Ka-tirtiriddu (shaashadda Manager waxaa looga yeeraa “Qalabka Lagu Khasbay”) waxay saartaa kayd ku baxay sabab aan iib ahayn:
 
 - alaab dhaawacantay, wakhtigeedu dhacay ama la xaday,
 - hoos-u-dhac lagu ogaaday tirinta kaydka,
@@ -64,7 +64,7 @@ Ka-tirtiriddu (shaashadda Manager waxaa looga yeeraa "Qalabka Lagu Khasbay") wax
 
 Shid `Inventory Write-offs`. Guji `New Write-off`.
 
-| Khaanadda | Waxa la geliyo |
+| Goob | Waxa la geliyo |
 |---|---|
 | `Date` | Goorta khasaaruhu dhacay ama la ogaaday |
 | `Reference` | Ikhtiyaari |
@@ -81,7 +81,7 @@ Shid `Inventory Write-offs`. Guji `New Write-off`.
 
 Ka-tirtiridda 3 xabbo oo kharashkooda cutubku yahay 6.00:
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Qalabka Lagu Khasbay | 18.00 | |
 | alaabada La Hayo | | 18.00 |
@@ -114,7 +114,7 @@ Manager qiimaha kuuma xisaabiyo. Adiga ayaa dooranaya:
 
 Ku-qoridda 2 laambadood oo celceliskooda kharashku yahay 196.06:
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | alaabada La Hayo (Laambadda miiska, Tirada 2) | 392.12 | |
 | Qalabka Lagu Khasbay | | 392.12 |
@@ -128,7 +128,7 @@ Kaydkaaga si joogto ah u tiri: ugu yaraan dhammaadka sannadka.
 1. Tiirka `Qty on hand` ku dar liiska `Inventory Items`, oo guji `Copy to clipboard` si aad ugu dhejiso xaashi xisaabeed (spreadsheet) oo aad u isticmaasho xaashida tirinta.
 2. Tiri.
 3. Shay kasta oo tirintiisu ay **ka hoosayso** tirada Manager, farqiga u geli ka-tirtirid.
-4. Shay kasta oo tirintiisu ay **ka sarrayso**, marka hore ogow sababta. Badanaa soo iibsasho ama qoraal qaadasho alaab ayaan la gelin, ama iib ayaa laba jeer la geliyay. Taas hagaaji. Haddii aadan sabab helin, dheeraadka ku-qor. Eeg [Kayd aad hesho: ku-qoridda](#stock-you-find-writing-on).
+4. Shay kasta oo tirintiisu ay **ka sarrayso**, marka hore ogow sababta. Badanaa soo iibsasho ama warqad alaab-helid ayaan la gelin, ama iib ayaa laba jeer la geliyay. Taas hagaaji. Haddii aadan sabab helin, dheeraadka ku-qor. Eeg [Kayd aad hesho: ku-qoridda](#stock-you-find-writing-on).
 5. Socodsii `Inventory Cost Correction`.
 
 Si aad hal mar u geliso sadarro badan oo ka-tirtirid ah, isticmaal `Batch Create`. Eeg [Liisaska iyo qalabka wadareed](/customize/lists-and-bulk-tools/).

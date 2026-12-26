@@ -2,6 +2,7 @@
 title: "Was weder Ertrag noch Aufwand ist"
 navTitle: "Weder Ertrag noch Aufwand"
 description: "Darlehen, Geld des Inhabers, Geräte, Warenlager, Steuern, die Sie einziehen, und Überweisungen zwischen Konten. Wohin jedes gehört und wie Sie es in Manager erfassen."
+sourceHash: "e14ef41f7fbe"
 ---
 Die meisten Fehler in der Buchhaltung eines kleinen Unternehmens entstehen, weil etwas in die Erfolgsrechnung gesetzt wird, das in die Bilanz gehört. Geld, das hereinkommt, sieht nach Ertrag aus. Geld, das hinausgeht, sieht nach Aufwand aus. Oft ist es keines von beiden.
 

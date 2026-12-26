@@ -1,6 +1,7 @@
 ---
 title: "Balans douvèti"
 description: "Kijan pou ou mennen yon biznis ki deja egziste nan Manager. Chwazi yon dat kòmansman epi antre sa ou te genyen ak sa ou te dwe jou sa a."
+sourceHash: "54928ee58f72"
 ---
 Yon biznis ki fèk kòmanse pa gen anyen pou li mennen: sote gid sa a. Yon biznis ki deja egziste gen balans labank, fakti ki poko peye, estòk, ekipman ak dèt jou li kòmanse sèvi ak Manager. Se sa ki balans douvèti li yo.
 

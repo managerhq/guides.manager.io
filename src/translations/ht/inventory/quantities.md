@@ -2,6 +2,7 @@
 title: "Kantite Manager swiv yo"
 navTitle: "Kalite kantite"
 description: "Kte nan men, Kte posede, Kte a delivre, Kte a resevwa, Kantite rezève ak rès yo. Sa chak vle di, sa ki chanje l, ak yon similatè pou eseye l."
+sourceHash: "7a78d14c9cc2"
 ---
 Pifò sistèm estòk kenbe yon sèl chif pou chak itèm: konbyen ki genyen. Manager kenbe plizyè, paske kesyon «konbyen nou genyen?» gen plis pase yon repons ki onèt.
 

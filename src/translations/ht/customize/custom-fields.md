@@ -1,6 +1,7 @@
 ---
 title: "Chan pèsonalize"
 description: "Ajoute pwòp chan pa ou nan fòmilè yo: yon nimewo bon kòmann sou fakti yo, yon nimewo idantifikasyon fiskal sou kliyan yo, yon nimewo seri sou chak liy."
+sourceHash: "5227818c96b7"
 ---
 Fòmilè Manager yo gen chan tout biznis bezwen. Chan pèsonalize yo pèmèt ou ajoute sa se biznis pa ou sèlman ki bezwen yo.
 

@@ -1,6 +1,7 @@
 ---
 title: "Premye tranzaksyon ou yo"
 description: "Yon egzèsis demi èdtan. Ajoute yon kont labank, anrejistre yon peman ak yon resi, faktire yon kliyan, resevwa peman an, epi li rezilta a nan tab Rezime."
+sourceHash: "a1d2e2c4a81c"
 ---
 Egzèsis sa a pran yon nouvo biznis ki vid epi li fè l pase nan sa pifò biznis fè chak semèn. Sèvi ak yon biznis tès si ou vle: kreye youn ki rele «Pratik» apati ekran `Businesses` epi retire l apre. Gade [Pratike nan yon biznis tès](/start/practice-business/).
 

@@ -1,6 +1,7 @@
 ---
 title: "Überweisungen zwischen Konten"
 description: "Verschieben Sie Geld zwischen Ihren eigenen Bank- und Kassenkonten, ohne dass es wie Ertrag oder Aufwand aussieht."
+sourceHash: "5e8de1d3eefe"
 ---
 Wenn Sie Geld von einem Ihrer Konten auf ein anderes verschieben, wird das Unternehmen weder reicher noch ärmer. Es darf nicht beim einen Konto als Ertrag und beim anderen als Aufwand erscheinen. Manager hat dafür ein eigenes Dokument: die Interkonto-Überweisung.
 

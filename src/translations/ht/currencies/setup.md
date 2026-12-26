@@ -1,6 +1,7 @@
 ---
 title: "Konfigire deviz yo"
 description: "Fikse deviz prensipal la, ajoute deviz etranje epi antre to chanj."
+sourceHash: "679d68fe80f9"
 ---
 Reglaj deviz yo nan `Settings` → `Currencies`. Gen twa pati: `Base Currency`, `Foreign Currencies` ak `Exchange Rates`.
 

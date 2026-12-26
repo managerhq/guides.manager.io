@@ -1,6 +1,7 @@
 ---
 title: "Kalkil kou envantè"
 description: "Kijan Manager jwenn sa machandiz ou vann yo te koute w. Kou mwayen, kou inite, ak Koreksyon Pri Envantè ou dwe lanse a."
+sourceHash: "88594c6d35e8"
 ---
 Lè ou vann yon itèm, Manager bezwen konnen konbyen itèm sa a te koute w, pou l ka montre pwofi a. Si ou te achte menm itèm nan nan plizyè pri diferan ak tan, ki pri ki konte?
 

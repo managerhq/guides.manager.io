@@ -1,6 +1,7 @@
 ---
 title: "Steuerkennzeichen"
 description: "Umsatzsteuer, MWST oder GST einrichten. Sätze, zusammengesetzte Steuern, Reverse Charge und das Konto, auf dem sich die Steuer sammelt."
+sourceHash: "c373a0837853"
 ---
 Wenn Sie Umsatzsteuer, MWST oder GST verrechnen oder die Steuer auf Ihren Einkäufen zurückfordern können, teilen Sie das Manager mit Steuerkennzeichen mit. Ein Steuerkennzeichen ist ein Satz mit einem Namen, den Sie auf eine Zeile einer Transaktion setzen. Manager berechnet dann die Steuer und führt laufend nach, was Sie der Steuerbehörde schulden.
 

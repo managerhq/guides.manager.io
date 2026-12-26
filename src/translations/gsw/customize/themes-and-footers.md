@@ -1,6 +1,7 @@
 ---
 title: "Gestaltungen und Fusszeilen"
 description: "Ändern Sie das Aussehen von Rechnungen und anderen Dokumenten, und ergänzen Sie unten Text wie Bankverbindung und Bedingungen."
+sourceHash: "6bffc3093548"
 ---
 Drei Dinge bestimmen, wie ein gedrucktes Dokument aussieht:
 

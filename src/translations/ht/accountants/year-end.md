@@ -2,6 +2,7 @@
 title: "Fen ane ak benefis non repati"
 description: "Manager pa gen ekriti fèmti. Kijan benefis non repati yo mache, sa pou ou fè nan fen yon ane fiskal, ak yon lis verifikasyon."
 navTitle: "Fen ane"
+sourceHash: "44fa56712d7b"
 ---
 Nan anpil sistèm kontablite ou «fèmen ane a»: yon pwosesis deplase pwofi ane a nan benefis non repati epi li remete kont revni ak kont depans yo a zewo. Manager pa gen pwosesis sa a, paske li pa bezwen l.
 
@@ -18,7 +19,7 @@ Kidonk:
 Panse ak yon machin. Kontè kilomèt la montre tout kilomèt machin nan janm fè: se benefis non repati yo. Kontè vwayaj la montre kilomèt depi dènye fwa ou te deside kòmanse konte: se deklarasyon pèt ak pwofi a. Kòmanse yon nouvo ane se peze bouton kontè vwayaj la. Anyen pa rive kontè kilomèt la.
 :::
 
-Sou tab `Summary` la, `Net profit (loss)` ki adwat la deja andedan `Retained earnings` ki agoch la.
+Sou tab `Summary` la, `Net profit (loss)` ki adwat la deja andedan `Retained earnings` ki agòch la.
 
 ## Sa «pase nan nouvo ane a» vle di nan Manager
 

@@ -1,6 +1,7 @@
 ---
 title: "Spezialkonten"
 description: "Ein flexibler Ort für Darlehen, Depots, Rückbehalte und alles andere, wofür Sie viele getrennte Saldi brauchen."
+sourceHash: "d98f10bb54f2"
 ---
 Manchmal brauchen Sie viele Konten derselben Art, jedes mit eigenem Saldo, die weder Kunden noch Lieferanten, weder Angestellte noch Bankkonten sind. Für jedes ein eigenes Konto im Kontenplan zu erstellen, würde Ihre Bilanz überladen. Spezialkonten lösen dieses Problem.
 

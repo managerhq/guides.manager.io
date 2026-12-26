@@ -1,6 +1,7 @@
 ---
 title: "Enpòte etadkont labank"
 description: "Telechaje yon fichye etadkont nan labank ou, enpòte l, epi fè liy yo tounen resi ak peman ki kategorize."
+sourceHash: "620e975c6a2b"
 ---
 Olye ou tape chak resi ak chak peman, ou ka telechaje yon fichye nan labank ou epi kite Manager kreye yo. Apre sa, ou di Manager pou kisa chak te ye.
 

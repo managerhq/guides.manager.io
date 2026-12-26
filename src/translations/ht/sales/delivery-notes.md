@@ -1,6 +1,7 @@
 ---
 title: "Nòt livrezon"
 description: "Anrejistre machandiz ki kite lokal ou apa de fakti yo."
+sourceHash: "59d324a9d52e"
 ---
 Yon nòt livrezon bay lis machandiz ou renmèt yon kliyan. Li gen kantite, li pa gen pri. Li vwayaje ak machandiz yo, epi kliyan an siyen li.
 

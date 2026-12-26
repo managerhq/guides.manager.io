@@ -2,6 +2,7 @@
 title: "Rapò taks ak peman taks"
 description: "Jwenn chif pou deklarasyon taks ou a, verifye yo, epi anrejistre peman an bay otorite fiskal la."
 navTitle: "Rapò taks"
+sourceHash: "b35b156167b0"
 ---
 Nan fen chak peryòd taks ou bezwen de bagay: chif pou mete nan deklarasyon an, ak yon tras peman an oswa ranbousman an.
 

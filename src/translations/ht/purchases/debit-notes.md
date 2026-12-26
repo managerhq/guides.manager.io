@@ -1,6 +1,7 @@
 ---
 title: "Nòt debi"
 description: "Anrejistre yon rediksyon nan sa ou dwe yon founisè, pou machandiz ou remèt, pou pri ki te twò wo ak pou ristoun."
+sourceHash: "c7f8e7cf32bd"
 ---
 Yon nòt debi se menm bagay ak yon nòt kredi, men sou bò acha yo. Li diminye sa ou dwe yon founisè, epi li diminye depans oswa estòk ou te anrejistre a.
 

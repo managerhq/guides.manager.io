@@ -2,7 +2,7 @@
 title: "Xeerarka bangiga"
 description: "Bar Manager inuu adiga kuu kala saaro dhaqdhaqaaqyada bangiga ee la soo geliyey, isagoo la barbardhigaya erayada ku jira faahfaahintooda."
 ---
-Xeerka bangigu wuxuu leeyahay: "marka dhaqdhaqaaq la soo geliyey sidan u ekaado, sidaas u kala saar". Dhowr bilood oo aad xeerar dhisayso kaddib, inta badan soo gelin kastaa keligeed ayay is kala saartaa.
+Xeerka bangigu wuxuu leeyahay: “marka dhaqdhaqaaq la soo geliyey sidan u ekaado, sidaas u kala saar”. Dhowr bilood oo aad xeerar dhisayso kaddib, inta badan soo gelin kastaa keligeed ayay is kala saartaa.
 
 Xeerarku waxay khuseeyaan oo keliya dhaqdhaqaaqyada la soo geliyey ee aan weli la kala saarin. Marna ma beddelaan dhaqdhaqaaqyada aad gacanta ku gelisay ama aad hore u kala saartay.
 
@@ -35,7 +35,7 @@ Si aad dhaqdhaqaaq u qaybiso, ku dar in ka badan hal sadar. Sadar kastaa wuxuu q
 
 ## Tusaalooyin
 
-**Kirada la siiyo mulkiilaha guriga**
+**Kirada la siiyo milkiilaha guriga**
 
 - Faahfaahinta waxaa ku jira: `ACME PROPERTY`
 - Sadar: xisaabta `Rent`
@@ -80,5 +80,5 @@ Dhaqdhaqaaqyada aad gacanta ku kala saarto adigoo isticmaalaya `Edit` isla marki
 - **Shardiga tirada ku kala saar** laba shay oo isku qaate ka yimid, sida rukun bille ah iyo mid sannadle ah.
 - **Magaca xeerka geli.** Dhaqdhaqaaqyada la soo geliyey waxay yimaadaan iyagoo aan lahayn macmiil ama iibiye. Xeerku waa habka ugu fudud ee lagu buuxiyo `Paid by` ama `Payee`.
 - **Kuwa hal mar dhaca ka reeb.** Dhaqdhaqaaq aan mar dambe soo noqon doonin waxaa ka dhakhso badan inaad ku kala saarto `Edit` intii aad u samayn lahayd xeer aadan laba jeer isticmaali doonin.
-- **Soo jeedimaha dib u eeg ka hor inta aadan dhaqangelin.** Xeer ku habboon `SHELL` wuxuu sidoo kale ku habboonaanayaa "SHELLEY CONSULTING".
+- **Soo jeedimaha dib u eeg ka hor inta aadan dhaqangelin.** Xeer ku habboon `SHELL` wuxuu sidoo kale ku habboonaanayaa “SHELLEY CONSULTING”.
 - **Nadiifi.** Xeerarka iibiyeyaasha aadan hadda isticmaalin u calaamadee kuwo aan shaqaynayn.

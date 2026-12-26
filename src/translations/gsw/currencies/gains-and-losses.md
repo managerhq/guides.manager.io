@@ -1,6 +1,7 @@
 ---
 title: "Währungsgewinne und -verluste"
 description: "Woher die Zahl unter Währungsgewinne (Verluste) stammt, realisiert im Vergleich zu nicht realisiert, und wie Sie sie prüfen."
+sourceHash: "4ab156596423"
 ---
 Wenn Sie Fremdwährungssaldi halten, hat Ihre Erfolgsrechnung eine Zeile namens `Foreign exchange gains (losses)`. Sie buchen nie selbst darauf. Diese Seite erklärt, wie Manager zu dieser Zahl kommt.
 

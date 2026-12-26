@@ -1,6 +1,7 @@
 ---
 title: "Bank- und Kassenkonten"
 description: "Erfassen Sie Ihre Bankkonten, Kassen und Kreditkarten und verstehen Sie die Saldi, die Manager für jedes Konto anzeigt."
+sourceHash: "cf1b30d7cb99"
 ---
 Ein Bank- oder Kassenkonto ist in Manager jeder Ort, an dem das Unternehmen Geld aufbewahrt: ein Kontokorrent, ein Sparkonto, eine Ladenkasse, eine Portokasse, ein Zahlungsdienst wie PayPal oder eine Kreditkarte. Manager behandelt sie alle gleich.
 
@@ -60,7 +61,7 @@ Mit `Edit columns` wählen Sie, welche Spalten angezeigt werden.
 
 Manche Transaktionen brauchen Zeit. Sie stellen am 28. einen Check aus, und der Lieferant löst ihn am 4. ein. Sie nehmen am Freitag Kartenzahlungen entgegen, und das Geld trifft am Montag auf Ihrem Konto ein.
 
-Wenn beim Konto `Can have pending transactions` aktiviert ist, hat jede Quittung, jede Zahlung und jede Überweisung für dieses Konto ein Feld `Cleared`:
+Wenn beim Konto `Can have pending transactions` aktiviert ist, hat jede Quittung, jede Zahlung und jede Überweisung für dieses Konto ein Feld `Cleared` (von der Bank verbucht):
 
 | Auswahl | Bedeutung |
 |---|---|

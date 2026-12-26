@@ -1,6 +1,7 @@
 ---
 title: "Quittungen und Zahlungen"
 description: "Erfassen Sie Geld, das hereinkommt und hinausgeht. Jedes Feld der Formulare, mit den häufigsten Fällen Schritt für Schritt."
+sourceHash: "1afc8d0c0824"
 ---
 Eine **Quittung** erfasst Geld, das auf einem Bank- oder Kassenkonto eintrifft: So nennt Manager einen Zahlungseingang. Eine **Zahlung** erfasst Geld, das ein solches Konto verlässt. Zusammen decken die beiden den grössten Teil dessen ab, was ein kleines Unternehmen erfasst.
 

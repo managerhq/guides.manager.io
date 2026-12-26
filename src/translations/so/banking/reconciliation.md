@@ -6,14 +6,14 @@ Is-waafajintu waa inaad hubiso in haraaga Manager ku jira uu waafaqsan yahay har
 
 ## Fikradda
 
-Buugaagtaada iyo diiwaannada bangigu isla hal xisaab ayay sharxayaan, hal farqi mooyee: **waqtiga**. Adigu lacag-bixinta waxaad diiwaangelisaa maalinta aad bixiso. Bangigu wuxuu diiwaangeliyaa maalinta la fuliyo.
+Buugaagtaada iyo diiwaannada bangigu isla hal xisaab ayay sharxayaan, hal farqi mooyee: **waqtiga**. Adigu bixinta waxaad diiwaangelisaa maalinta aad bixiso. Bangigu wuxuu diiwaangeliyaa maalinta la fuliyo.
 
 Manager tan wuxuu ku xalliyaa taariikhda la caddeeyey ee dhaqdhaqaaq kasta leeyahay (eeg [Xisaabaha bangiga iyo lacagta caddaanka ah](/banking/bank-accounts/)):
 
 - **Haraaga la caddeeyey ee taariikh** = wax kasta oo bangigu fuliyey ilaa taariikhdaas. Kani waa tirada ay tahay inay la mid noqoto bayaanka.
 - Dhaqdhaqaaqyada **la sugayo** buugaagtaada way ku jiraan, balse weli bayaan kuma jiraan.
 
-Ku tababaro tusaalaha hoose. Wuxuu ku bilaabmayaa hal shay oo buugaagta ka khaldan. Marka aad saxdo, isticmaal badhanka "+ Ku dar" ee xagga sare si aad u tijaabiso tiro si khaldan loo qoray, kaddibna jeeg uusan bangigu weli fulin.
+Ku tababaro tusaalaha hoose. Wuxuu ku bilaabmayaa hal shay oo buugaagta ka khaldan. Marka aad saxdo, isticmaal badhanka “+ Ku dar” ee xagga sare si aad u tijaabiso tiro si khaldan loo qoray, kaddibna jeeg uusan bangigu weli fulin.
 
 <div data-widget="reconciliation"></div>
 
@@ -59,7 +59,7 @@ Liiska barbardhig bayaanka.
 
 | Waxa aad hesho | Xalka |
 |---|---|
-| Sadar bayaanka ku jira oo aan Manager ku jirin | Geli rasiidka ama lacag-bixinta maqan. Khidmadaha bangiga iyo dulsaarka ayaa inta badan sababa |
+| Sadar bayaanka ku jira oo aan Manager ku jirin | Geli rasiidka ama bixinta maqan. Khidmadaha bangiga iyo dulsaarka ayaa inta badan sababa |
 | Dhaqdhaqaaq Manager ku jira oo aan bayaanka ku jirin | Haddii uusan weli bangiga gaarin, wax ka beddel oo `Cleared` ka dhig `On a later date` taariikh la'aan, si uu u noqdo mid la sugayo. Haddii aysan ahayn inuu jiro, tirtir |
 | Isla dhaqdhaqaaqa oo laba jeer ku jira | Mid tirtir |
 | Tiro kale | Tirada ku sax Manager |
@@ -69,7 +69,7 @@ Liiska barbardhig bayaanka.
 Xeelado waxtar leh:
 
 - **Farqigu wuxuu le'eg yahay tirada hal dhaqdhaqaaq:** dhaqdhaqaaqaasi waa maqan yahay ama waa labanlaabmay.
-- **Farqigu waa laba jeer tirada dhaqdhaqaaq:** rasiid ayaa loo geliyey lacag-bixin ahaan ama lidkeeda.
+- **Farqigu waa laba jeer tirada dhaqdhaqaaq:** rasiid ayaa loo geliyey bixin ahaan ama lidkeeda.
 - **Farqigu wuxuu u qaybsamaa 9:** laba lambar ayaa la is weydaarsaday, tusaale ahaan 540 oo loo qoray 450.
 - **Liisku waa dheer yahay:** Manager wuxuu kuu soo bandhigayaa inuu qaato haraa xiritaan oo taariikh ku taal bartamaha muddada. Haraaga maalintaas ka akhri bayaankaaga oo geli. Badhka is waafaqa hadda waa la is-waafajiyey, waxaadna hubinaysaa badhka kale oo keliya. Ku celi, dhakhso ayaadna u eegaysaa dhowr maalmood halkii aad bil eegi lahayd.
 - **Farqigu wuxuu jiray tan iyo bayaan hore:** marka hore is-waafaji taariikhda hore. Hore uga soo shaqee taariikhdii ugu dambaysay ee la is-waafajiyey.
@@ -91,4 +91,4 @@ Ugu yaraan bil kasta, xisaab bangi kasta iyo kaar deyn kasta. Haddii aad bayaann
 
 ## Is-waafajinta kaddib
 
-Tabka `Bank and Cash Accounts` wuxuu taariikhda ku muujinayaa `Last Bank Reconciliation`. Marka muddo dhan la is-waafajiyo oo la hubiyo, ka fiirso inaad dejiso [taariikhda la xiray](/accountants/lock-date/).
+Tabka `Bank and Cash Accounts` wuxuu taariikhda ku muujinayaa `Last Bank Reconciliation`. Marka muddo dhan la is-waafajiyo oo la hubiyo, ka fiirso inaad dejiso [taariikhda xiritaanka](/accountants/lock-date/).

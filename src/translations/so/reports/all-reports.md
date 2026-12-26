@@ -15,7 +15,7 @@ Sida warbixin loo abuuro, loo koobiyeeyo loona wadaago, eeg [Bayaannada maaliyad
 | `Balance Sheet` | Hantida, deymaha iyo raasumaalka taariikh gaar ah |
 | `Balance Sheet by Group` | Faahfaahinta hal koox oo bayaanka booska maaliyadeed ka mid ah |
 | `Cash Flow Statement` | Dhaqdhaqaaqa lacagta caddaanka ah, oo loo kala qaybiyey hawlaha shaqada, hawlaha maalgashiga iyo hawlaha maalgelinta |
-| `Statement of Changes in Equity` | Haraaga furitaanka, faa'iidada, dhaqdhaqaaqyada kale iyo haraaga xiritaanka ee xisaab kasta oo raasumaal ah |
+| `Statement of Changes in Equity` | Haraaga bilowga, faa'iidada, dhaqdhaqaaqyada kale iyo haraaga xiritaanka ee xisaab kasta oo raasumaal ah |
 
 ## Saaqidooyinka
 
@@ -31,14 +31,14 @@ Eeg [Miisaaniyadaha iyo saadaalinta](/reports/financial-statements/#budgets-and-
 | Warbixin | Waxa ay muujiso |
 |---|---|
 | `Receipts & Payments Summary` | Lacagta soo gashay iyo tan baxday muddo gudaheed, xisaab ahaan |
-| `Bank Account Summary` | Haraaga furitaanka, rasiidyada, bixinnada iyo haraaga xiritaanka ee xisaab kasta oo bangi |
+| `Bank Account Summary` | Haraaga bilowga, rasiidyada, bixinnada iyo haraaga xiritaanka ee xisaab kasta oo bangi |
 
 ## Koonto Xisaabeedyo Guud
 
 | Warbixin | Waxa ay muujiso |
 |---|---|
 | `Trial Balance` | Haraaga debit ama kredit ee xisaab kasta |
-| `General Ledger Summary` | Haraaga furitaanka, debit-yada, kredit-yada iyo haraaga xiritaanka ee xisaab kasta |
+| `General Ledger Summary` | Haraaga bilowga, debit-yada, kredit-yada iyo haraaga xiritaanka ee xisaab kasta |
 | `General Ledger Transactions` | Qoraal xisaabeed kasta, haddii la doonana hal xisaab oo keliya |
 
 ## Xeerarka Canshuurta
@@ -47,7 +47,7 @@ Eeg [Miisaaniyadaha iyo saadaalinta](/reports/financial-statements/#budgets-and-
 |---|---|
 | `Tax Audit` | Lacagaha saafiga ah iyo canshuurta xeer kasta oo canshuureed, oo faahfaahinta loo dhaadhici karo |
 | `Tax Summary` | Canshuurta la soo ururiyey iyo tan la bixiyey ee xeer kasta, iyo farqiga saafiga ah |
-| `Tax Totals` | Wadarta canshuurta ka hor, canshuurta iyo wadarta canshuurta kadib ee xeer kasta |
+| `Tax Totals` | Wadarta canshuurta ka hor, canshuurta iyo wadarta canshuurta kaddib ee xeer kasta |
 | `Tax Reconciliation` | Dhaqdhaqaaqa xisaabaha canshuurta |
 | `Tax Transactions` | Sadar kasta oo canshuur leh |
 | `Taxable Sales per Customer` | Iibka canshuurtu ku waajibtay, macmiil ahaan |
@@ -60,7 +60,7 @@ Eeg [Warbixinnada canshuurta](/tax/tax-reports/).
 | Warbixin | Waxa ay muujiso | Waxaa loo isticmaalaa |
 |---|---|---|
 | `Aged Receivables` | Qaansheegyada aan la bixin oo loo kooxeeyey inta ay dib u dhaceen | Dabagalka lacagta |
-| `Customer Summary` | Haraaga furitaanka, inta qaansheeg laga diray, inta la helay iyo haraaga xiritaanka ee macmiil kasta | Dib-u-eegista muddo |
+| `Customer Summary` | Haraaga bilowga, inta qaansheeg laga diray, inta la helay iyo haraaga xiritaanka ee macmiil kasta | Dib-u-eegista muddo |
 | `Customer Statements (Unpaid Invoices)` | Qaansheegyada weli furan ee hal macmiil | Dirista xusuusin |
 | `Customer Statements (Transactions)` | Dhaqdhaqaaqa hal macmiil oo uu la socdo haraa socda | In macmiilka haraaga lagula heshiiyo |
 
@@ -69,11 +69,11 @@ Eeg [Warbixinnada canshuurta](/tax/tax-reports/).
 | Warbixin | Waxa ay muujiso |
 |---|---|
 | `Aged Payables` | Qaansheegyada iibiyeyaasha ee aan la bixin, da'dooda ahaan |
-| `Supplier Summary` | Haraaga furitaanka, inta qaansheeg laga helay, inta la bixiyey iyo haraaga xiritaanka ee iibiye kasta |
+| `Supplier Summary` | Haraaga bilowga, inta qaansheeg laga helay, inta la bixiyey iyo haraaga xiritaanka ee iibiye kasta |
 | `Supplier Statements (Unpaid Invoices)` | Qaansheegyada weli furan ee hal iibiye |
 | `Supplier Statements (Transactions)` | Dhaqdhaqaaqa hal iibiye |
 
-## Qaansheeg
+## Qaansheegad
 
 | Warbixin | Waxa ay muujiso |
 |---|---|
@@ -116,8 +116,8 @@ Eeg [Aasaaska kaydka](/inventory/basics/).
 
 | Cinwaan | Warbixin | Waxa ay muujiso |
 |---|---|---|
-| Sheegasho kharash | `Expense Claims Summary` | Dalabyada ay bixiyeen bixiyeyaasha dalabka kharashka, bixiye ahaan. Dalabyada ay bixiyeen shaqaalaha iyo mulkiilayaashu kuma jiraan |
-| Hesabada Hanti | `Capital Accounts Summary` | Dhaqdhaqaaqyada xisaabta mulkiile kasta |
+| Dalab kharash | `Expense Claims Summary` | Dalabyada ay bixiyeen bixiyeyaasha dalabka kharashka, bixiye ahaan. Dalabyada ay bixiyeen shaqaalaha iyo milkiilayaashu kuma jiraan |
+| Hesabada Hanti | `Capital Accounts Summary` | Dhaqdhaqaaqyada xisaabta milkiile kasta |
 | Waqtiga La Xisaabin Karo | `Billable Time Summary` | Waqtiga, macmiil iyo xaalad ahaan |
 | Qaybaha | `Division Exception Report` | Dhaqdhaqaaqyada aan qayb lahayn |
 | Maalgashi | `Realized investment gains (losses)` | Faa'iidooyinka laga helay iibka maalgashiyada |

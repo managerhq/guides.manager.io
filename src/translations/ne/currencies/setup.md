@@ -1,6 +1,7 @@
 ---
 title: "मुद्राहरू सेट गर्नुहोस्"
 description: "आधार मुद्रा तोक्नुहोस्, विदेशी मुद्राहरू थप्नुहोस् र विनिमय दरहरू प्रविष्ट गर्नुहोस्।"
+sourceHash: "679d68fe80f9"
 ---
 मुद्रासम्बन्धी सेटिङहरू `Settings` → `Currencies` मा छन्। त्यहाँ तीन भाग छन्: `Base Currency`, `Foreign Currencies` र `Exchange Rates`।
 

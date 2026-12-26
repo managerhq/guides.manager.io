@@ -1,6 +1,7 @@
 ---
 title: "Eröffnungssaldi"
 description: "So übernehmen Sie ein bestehendes Unternehmen in Manager. Ein Startdatum wählen und erfassen, was Sie an diesem Tag besassen und schuldeten."
+sourceHash: "54928ee58f72"
 ---
 Ein ganz neues Unternehmen hat nichts zu übernehmen: Überspringen Sie diese Anleitung. Ein Unternehmen, das schon besteht, hat an dem Tag, an dem es mit Manager beginnt, Bankguthaben, unbezahlte Rechnungen, Warenlager, Geräte und Schulden. Das sind seine Eröffnungssaldi.
 

@@ -1,6 +1,7 @@
 ---
 title: "Transaktionen in Fremdwährung"
 description: "Rechnungen, Quittungen, Zahlungen und Überweisungen mit einer Fremdwährung, einschliesslich der Bezahlung einer Fremdwährungsrechnung ab einem Bankkonto in Basiswährung."
+sourceHash: "0b6732fe6993"
 ---
 Eine Transaktion in Fremdwährung erfassen Sie wie jede andere, mit einem oder zwei zusätzlichen Feldern. Welche Felder erscheinen, hängt von den Währungen der Beteiligten ab.
 

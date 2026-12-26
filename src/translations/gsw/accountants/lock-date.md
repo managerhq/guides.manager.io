@@ -1,6 +1,7 @@
 ---
 title: "Sperrdatum"
 description: "Verhindern Sie, dass in einer abgeschlossenen Periode Transaktionen hinzugefügt, geändert oder gelöscht werden."
+sourceHash: "39a4e0c0ca23"
 ---
 Weil Manager seine Berichte aus Ihren Dokumenten berechnet, ändert ein geändertes altes Dokument auch alte Berichte. Das ist hilfreich, solange eine Periode offen ist, und gefährlich, sobald über sie berichtet wurde. Das Sperrdatum schützt abgeschlossene Perioden.
 

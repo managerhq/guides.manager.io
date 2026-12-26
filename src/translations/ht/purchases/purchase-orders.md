@@ -2,6 +2,7 @@
 title: "Pwofòma acha, bon kòmann ak resi machandiz"
 navTitle: "Bon kòmann ak resi machandiz"
 description: "Mande founisè yo pri, pase kòmann, epi anrejistre rive machandiz yo apa de fakti a."
+sourceHash: "a1ae255f2e3c"
 ---
 Twa dokiman sa yo antoure fakti acha a. Okenn nan yo pa touche kont ou yo.
 

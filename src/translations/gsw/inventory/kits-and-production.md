@@ -1,6 +1,7 @@
 ---
 title: "Sets und Produktionsaufträge"
 description: "Mehrere Artikel als ein Paket verkaufen und aus Material fertige Ware herstellen."
+sourceHash: "874ed90b192b"
 ---
 Zwei Funktionen sind für Artikel da, die aus anderen Artikeln bestehen. Sie unterscheiden sich in einem Punkt: Ein **Set** ist selbst nie an Lager, ein **Produktionsauftrag** dagegen erzeugt einen neuen Artikel, der an Lager ist.
 

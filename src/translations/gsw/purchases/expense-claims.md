@@ -1,6 +1,7 @@
 ---
 title: "Spesenabrechnungen"
 description: "Erfassen Sie Geschäftskosten, die jemand aus der eigenen Tasche bezahlt hat, und zahlen Sie sie zurück."
+sourceHash: "c3de8b983313"
 ---
 Eine Angestellte kauft Druckerpapier mit ihrer eigenen Karte. Der Inhaber bezahlt ein Geschäftsessen bar aus dem eigenen Portemonnaie. Das Unternehmen hat nicht bezahlt, also gibt es keine Zahlung zu erfassen. Es gibt aber einen Aufwand, und das Unternehmen schuldet dieser Person nun Geld.
 

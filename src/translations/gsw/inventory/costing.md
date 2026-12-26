@@ -1,6 +1,7 @@
 ---
 title: "Bewertung des Lagerbestands"
 description: "Wie Manager ermittelt, was die verkaufte Ware Sie gekostet hat. Durchschnittskosten, Stückkosten und die Bestandskostenkorrektur, die Sie ausführen müssen."
+sourceHash: "88594c6d35e8"
 ---
 Wenn Sie einen Artikel verkaufen, muss Manager wissen, was dieser Artikel Sie gekostet hat, damit der Gewinn ausgewiesen werden kann. Wenn Sie denselben Artikel im Lauf der Zeit zu unterschiedlichen Preisen eingekauft haben: Welcher Preis gilt dann?
 
@@ -98,7 +99,7 @@ Steuer, die Sie zurückfordern können, gehört nicht zu den Kosten.
 
 ### Beispiel für Bezugskosten
 
-Eine Kreditorenrechnung hat zwei Zeilen: Artikel A für 600 und Artikel B für 400. Die Fracht beträgt 100. Aktivieren Sie das Kästchen `Freight-in` und fügen Sie eine Zeile über 100 hinzu.
+Eine Kreditorenrechnung hat zwei Zeilen: Artikel A für 600 und Artikel B für 400. Die Fracht beträgt 100. Aktivieren Sie das Kästchen `Freight-in` und fügen Sie eine Zeile über 100 hinzu. Manager zeigt für dieses Kästchen dasselbe Wort wie für den Wareneingang; gemeint sind die Bezugskosten.
 
 - Die Kosten von Artikel A betragen neu 600 + 60 = 660.
 - Die Kosten von Artikel B betragen neu 400 + 40 = 440.

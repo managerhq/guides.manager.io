@@ -6,7 +6,7 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 ## A
 
-**Xisaab.** Qayb magac leh oo lacagaha lagu kala saaro, sida "Kiro" ama `Accounts receivable`. Eeg [Xisaabaadka oo toban daqiiqo lagu barto](/concepts/the-big-picture/).
+**Xisaab.** Qayb magac leh oo lacagaha lagu kala saaro, sida “Kiro” ama `Accounts receivable`. Eeg [Xisaabaadka oo toban daqiiqo lagu baranayo](/concepts/the-big-picture/).
 
 **Isle'egta xisaabaadka.** Hanti = Deymo + Raasumaal. Mar walba waa run.
 
@@ -14,27 +14,27 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 **`Accounts receivable`.** Wadarta aad macaamiisha ku leedahay ee qaansheegyada aan weli la bixin. Waa hanti.
 
-**Saldhigga istaahilka (accrual basis).** Dakhliga oo la tiriyo marka la kasbado, kharashaadkana marka ay dhacaan, iyadoon loo eegin goorta ay lacagtu dhaqaaqdo. Waa sida uu Manager buugaagta u hayo. Eeg [Faa'iidadu lacag caddaan ah ma aha](/concepts/profit-vs-cash/).
+**Habka akruwaalka (accrual basis).** Dakhliga oo la tiriyo marka la kasbado, kharashaadkana marka ay dhacaan, iyadoon loo eegin goorta ay lacagtu dhaqaaqdo. Waa sida uu Manager buugaagta u hayo. Eeg [Faa'iidadu lacag caddaan ah ma aha](/concepts/profit-vs-cash/).
 
 **Qiimo-dhaca la isku daray.** Dhammaan qiimo-dhaca laga xisaabay hanti ilaa hadda.
 
-**`Actual balance`.** Haraaga xisaab bangi ee buugaagtaada ku jira: haraaga la dhammaystiray oo lagu daray dhigaallada sugaya, lagana jaray lacag-bixinnada sugaya.
+**`Actual balance`.** Haraaga xisaab bangi ee buugaagtaada ku jira: haraaga la dhammaystiray oo lagu daray dhigaallada sugaya, lagana jaray bixinnada sugaya.
 
 **Weydiin horumarsan.** Muuqaal liis oo la shaandheeyey lana kaydiyey. Eeg [Warbixinnada gaarka ah](/reports/custom-reports/).
 
-**Amortization (amortization).** Qiimo-dhaca, marka ay tahay hanti aan la taaban karin.
+**Amortization.** Qiimo-dhaca, marka ay tahay hanti aan la taaban karin.
 
 **Hanti.** Wax ganacsigu leeyahay oo lacag u dhigma: lacag caddaan ah, deymo uu dad ku leeyahay, alaab kayd ah, qalab.
 
-**Lifaaq.** Fayl, sida biil la iskaan-gareeyey, oo lala kaydiyo diiwaan. Eeg [Liisaska iyo qalabka wax badan hal mar lagu qabto](/customize/lists-and-bulk-tools/).
+**Lifaaq.** Fayl, sida biil la iskaan-gareeyey, oo lala kaydiyo diiwaan. Eeg [Liisaska iyo qalabka wadareed](/customize/lists-and-bulk-tools/).
 
-**Kharashka celceliska ah.** Kharashka alaabta kaydka ah ee aad hayso oo loo qaybiyey tiradeeda. Eeg [Xisaabinta kharashka kaydka](/inventory/costing/).
+**Kharashka celceliska ah.** Kharashka alaabta kaydka ah ee aad hayso oo loo qaybiyey tiradeeda. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
 
 ## B
 
 **Bayaanka booska maaliyadeed.** Warbixin muujisa hantida, deymaha iyo raasumaalka hal taariikh.
 
-**Lacagta asaasiga ah.** Lacagta ay buugaagtaada iyo warbixinnadaadu ku qoran yihiin.
+**Lacagta aasaasiga ah.** Lacagta ay buugaagtaada iyo warbixinnadaadu ku qoran yihiin.
 
 **Liiska agabka.** Liiska qaybaha ku jira xirmo, ama agabka lagu isticmaalo amar wax-soo-saar.
 
@@ -42,11 +42,11 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 ## C
 
-**Xisaab raasumaal.** Diiwaanka saamiga uu hal mulkiile ku leeyahay ganacsiga. Eeg [Xisaabaha raasumaalka](/assets/capital-accounts/).
+**Xisaab raasumaal.** Diiwaanka saamiga uu hal milkiile ku leeyahay ganacsiga. Eeg [Xisaabaha raasumaalka](/assets/capital-accounts/).
 
-**Saldhigga lacagta caddaanka ah (cash basis).** Dakhliga iyo kharashaadka oo la tiriyo marka ay lacagtu dhaqaaqdo. Waa ikhtiyaar warbixineed oo Manager ku jira.
+**Habka naqdiga (cash basis).** Dakhliga iyo kharashaadka oo la tiriyo marka ay lacagtu dhaqaaqdo. Waa ikhtiyaar warbixineed oo Manager ku jira.
 
-**Shaxda xisaabaha.** Liiska buuxa ee xisaabaha, oo ay la socdaan kooxahoodu. Eeg [Shaxda xisaabaha](/accountants/chart-of-accounts/).
+**Liiska xisaabaha.** Liiska buuxa ee xisaabaha, oo ay la socdaan kooxahoodu. Eeg [Liiska xisaabaha](/accountants/chart-of-accounts/).
 
 **`Cleared balance`.** Wadarta dhaqdhaqaaqyada xisaab bangi ee uu bangigu hawlgeliyey. Waa inay la mid noqotaa bayaanka bangiga.
 
@@ -76,7 +76,7 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 **Diiwaangelinta laba-geesoodka ah.** Dhacdo kasta oo lagu diiwaangeliyo ugu yaraan laba xisaab, iyadoo debit-yadu la mid yihiin kredit-yada.
 
-**Lacag-la-bixidda mulkiilaha.** Lacag ama alaab uu mulkiile ganacsiga kala baxo si uu naftiisa ugu isticmaalo.
+**Lacag-la-bixidda milkiilaha.** Lacag ama alaab uu milkiile ganacsiga kala baxo si uu naftiisa ugu isticmaalo.
 
 **U dhaadhicidda faahfaahinta.** Gujinta wadar si loo arko waxa ay ka kooban tahay.
 
@@ -84,9 +84,9 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 **`Employee clearing account`.** Xisaabta haysa waxa uu shaqaale kastaa ganacsiga ku leeyahay, ama uu ganacsigu isaga ku leeyahay.
 
-**Raasumaal.** Waxa mulkiilayaasha u hara: hantida oo laga jaray deymaha.
+**Raasumaal.** Waxa milkiilayaasha u hara: hantida oo laga jaray deymaha.
 
-**Sarifka.** Qiimaha hal cutub oo lacag shisheeye ah marka loo beddelo lacagta asaasiga ah.
+**Sarifka.** Qiimaha hal cutub oo lacag shisheeye ah marka loo beddelo lacagta aasaasiga ah.
 
 **Kharash.** Wax lagu bixiyey oo la dhammeeyey si dakhli loo kasbado.
 
@@ -94,7 +94,7 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 ## F
 
-**Hanti joogto ah.** Wax loo iibsaday in dhowr sano la isticmaalo. Eeg [Hantida joogtada ah](/assets/fixed-assets/).
+**Hanti joogto ah.** Wax loo iibsaday in dhowr sano la isticmaalo. Eeg [Hantida joogtada ah iyo qiimo-dhaca](/assets/fixed-assets/).
 
 **Nidaamka heerka go'an.** Nidaam canshuureed oo aad ku dalacdo heerka caadiga ah, hay'adda canshuurahana aad siiso boqolley ka hooseeya, canshuurta soo iibsashadana aadan dib u dalban. Eeg [Xeerarka canshuurta](/tax/tax-codes/).
 
@@ -102,7 +102,7 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 **Qoraal hoose.** Qoraal ku yaal gunta dukumenti la daabacay.
 
-**Faa'iidada ama khasaaraha sarifka.** Isbeddelka ku yimaada qiimaha uu haraa lacag shisheeye ahi ku leeyahay lacagta asaasiga ah, oo uu sababay isbeddel ku yimid sarifka.
+**Faa'iidada ama khasaaraha sarifka.** Isbeddelka ku yimaada qiimaha uu haraa lacag shisheeye ahi ku leeyahay lacagta aasaasiga ah, oo uu sababay isbeddel ku yimid sarifka.
 
 **`Form Defaults`.** Qiimayaal hore loo dejiyey oo loogu talagalay diiwaannada cusub ee tab ku jira.
 
@@ -128,7 +128,7 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 ## J
 
-**Diiwaangelin joornaal.** Dukumenti aad si toos ah u geliso debit-yada iyo kredit-yada. Eeg [Diiwaangelinnada joornaalka](/accountants/journal-entries/).
+**Diiwaangelin joornaal.** Dukumenti aad si toos ah u geliso debit-yada iyo kredit-yada. Eeg [Diiwaangelinta joornaalka](/accountants/journal-entries/).
 
 ## L
 
@@ -148,7 +148,7 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 **Bixin.** Diiwaanka lacag ka baxaysa xisaab bangi ama xisaab lacag caddaan ah.
 
-**Warqadda mushaharka.** Bayaan muujinaya kasbashada, jaritaannada iyo mushaharka saafiga ah ee shaqaale muddo gudaheed.
+**Warqadda mushaharka.** Bayaan muujinaya Kasabka, ka-jaridda iyo mushaharka saafiga ah ee shaqaale muddo gudaheed.
 
 **Sugaya.** Buugaagtaada lagu diiwaangeliyey, laakiin aanu bangigu weli hawlgelin.
 
@@ -156,7 +156,7 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 **Mashruuc.** Shaqo bilow iyo dhammaad leh oo aad rabto inaad aragto dakhligeeda iyo kharashaadkeeda.
 
-**Qaansheeg soo iibsasho.** Biil ka yimid iibiye, oo mar dambe la bixin doono.
+**Qaansheeg iibsasho.** Biil ka yimid iibiye, oo mar dambe la bixin doono.
 
 ## Q
 
@@ -168,11 +168,11 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 **`Qty to receive`.** Cutubyo ay iibiyeyaashu qaansheeg ka soo direen oo aan weli soo gaarin.
 
-**`Qty reserved`.** Cutubyo lagu ballanqaaday dalabyada iibka oo aan weli qaansheeg laga dirin lana dhiibin.
+**`Qty reserved`.** Cutubyo lagu ballanqaaday amarrada iibka oo aan weli qaansheeg laga dirin lana dhiibin.
 
 **`Qty available`.** Kuwa gacanta ku jira, oo laga jaray kuwa la sugayo in la dhiibo, lagana jaray kuwa la keydiyey.
 
-**`Qty on order`.** Cutubyo ku jira dalabyada soo iibsashada oo aan weli qaansheeg laga helin lana qaban.
+**`Qty on order`.** Cutubyo ku jira amarrada iibsashada oo aan weli qaansheeg laga helin lana qaban.
 
 Dhammaantood waxaa lagu sharxay [Tirooyinka uu Manager la socdo](/inventory/quantities/).
 
@@ -198,7 +198,7 @@ Dhammaantood waxaa lagu sharxay [Tirooyinka uu Manager la socdo](/inventory/quan
 
 **Diiwaan-hoosaad.** Diiwaannada faahfaahsan ee ka dambeeya xisaab kontorool: macaamiisha gaar gaarka ah ee ka dambeeya `Accounts receivable`.
 
-**`Suspense`.** Xisaabta qaadata lacagaha uu Manager meel u waayo. Waa inay eber ahaataa. Eeg [Xisaabta "Xisaab ku meel gaar"](/accountants/suspense/).
+**`Suspense`.** Xisaabta qaadata lacagaha uu Manager meel u waayo. Waa inay eber ahaataa. Eeg [Xisaabta ku meel gaarka ah](/accountants/suspense/).
 
 ## T
 
@@ -212,7 +212,7 @@ Dhammaantood waxaa lagu sharxay [Tirooyinka uu Manager la socdo](/inventory/quan
 
 ## U
 
-**Lama qeexan (aan la kala saarin).** Dhaqdhaqaaq bangi oo la soo dejiyey oo aan weli xisaab loo qoondayn.
+**Lama qeexan (aan la kala saarin).** Dhaqdhaqaaq bangi oo la soo geliyey oo aan weli xisaab loo qoondayn.
 
 **Kharashka cutubka.** Kharashka hal cutub oo shay kayd ah uu leeyahay taariikh gaar ah, oo loo isticmaalo xisaabinta kharashka iibka.
 
@@ -227,4 +227,4 @@ Dhammaantood waxaa lagu sharxay [Tirooyinka uu Manager la socdo](/inventory/quan
 **`Withholding tax payable`.** Canshuur aad ka sii haysay qaansheegyada iibiyeyaasha oo aadan weli siin hay'adda canshuuraha.
 
 
-**Tirtirid.** Wax buugaagta laga saaro sababtoo ah wuu lumay ama lama soo ururin doono: alaab kayd ah, ama deyn.
+**Ka-tirtirid.** Wax buugaagta laga saaro sababtoo ah wuu lumay ama lama soo ururin doono: alaab kayd ah, ama deyn.

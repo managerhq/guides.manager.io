@@ -1,6 +1,7 @@
 ---
 title: "Kont labank ak kont lajan kach"
 description: "Ajoute kont labank ou yo, kès ou yo ak kat kredi ou yo, epi konprann balans Manager montre pou chak."
+sourceHash: "cf1b30d7cb99"
 ---
 Nan Manager, yon kont labank oswa yon kont lajan kach se nenpòt kote biznis la kenbe lajan: yon kont kouran, yon kont epay, yon kès, yon ti kès, yon sèvis peman tankou PayPal, oswa yon kat kredi. Manager trete yo tout menm jan.
 

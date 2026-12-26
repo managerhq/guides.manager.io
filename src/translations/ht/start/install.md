@@ -2,6 +2,7 @@
 title: "Enstale Manager epi kreye yon biznis"
 navTitle: "Enstale epi kreye yon biznis"
 description: "Telechaje edisyon desktop la, enstale l, kreye premye biznis ou epi antre enfòmasyon li yo."
+sourceHash: "33e4dbfb909d"
 ---
 Gid sa a sèvi ak edisyon desktop la, ki gratis. Si ou sèvi ak edisyon cloud oswa edisyon sèvè a, ale dirèkteman nan [Kreye yon biznis](#create-a-business): tout sa ki vin apre yo se menm bagay.
 

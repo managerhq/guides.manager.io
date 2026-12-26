@@ -1,6 +1,7 @@
 ---
 title: "Mahngebühren und Skonto"
 description: "Belasten Sie Kunden, die zu spät zahlen, und belohnen Sie jene, die früh zahlen."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Mahngebühren
 

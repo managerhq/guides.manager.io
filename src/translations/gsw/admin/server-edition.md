@@ -1,6 +1,7 @@
 ---
 title: "Server-Edition"
 description: "Betreiben Sie Manager auf Ihrem eigenen Computer, damit Ihr ganzes Team es im Browser nutzen kann. Installation, Optionen und Unterhalt."
+sourceHash: "6dc7d03bb100"
 ---
 Die Server-Edition ist Manager als private Website auf einem Computer, über den Sie selbst bestimmen. Alle in Ihrem Team öffnen sie in einem Webbrowser und arbeiten gleichzeitig in denselben Unternehmen.
 

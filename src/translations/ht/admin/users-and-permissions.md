@@ -1,6 +1,7 @@
 ---
 title: "Itilizatè ak pèmisyon"
 description: "Sou edisyon sèvè ak edisyon cloud, bay chak moun pwòp koneksyon pa l epi deside sa li ka wè ak sa li ka fè."
+sourceHash: "51271923cc98"
 ---
 Edisyon desktop la gen yon sèl itilizatè, ki ka fè tout bagay, epi li pa mande koneksyon. La a, tab `Users` la sèlman di ou aksè pou plizyè itilizatè mande edisyon sèvè oswa edisyon cloud.
 
@@ -15,7 +16,7 @@ Sou **edisyon sèvè ak edisyon cloud**, chak moun gen pwòp non itilizatè ak m
 
 Kenbe kantite administratè yo piti.
 
-Itilizatè ki gen non itilizatè «administrator» la entegre nan lojisyèl la. Li toujou egziste epi li toujou administratè. Lòt administratè, sa ou ajoute oumenm, gen menm pouvwa.
+Itilizatè ki gen non itilizatè «administrator» la entegre nan lojisyèl la. Li toujou egziste epi li toujou administratè. Lòt administratè, sa ou ajoute ou menm, gen menm pouvwa.
 
 ::: warning Administratè yo wè tout biznis
 Si ou kenbe liv kontab plizyè kliyan ki pa gen rapò youn ak lòt sou yon sèl sèvè oswa yon sèl kont cloud, pa fè anplwaye yon kliyan administratè: yo ta wè lòt kliyan ou yo. Fè moun ki responsab yon biznis yon itilizatè limite (`Restricted user`), ba li biznis sa a sèlman, epi ba li `Full access` sou li.

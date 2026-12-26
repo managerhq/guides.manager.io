@@ -1,6 +1,7 @@
 ---
 title: "Der Reiter «Zusammenfassung»"
 description: "Wie Sie den ersten Bildschirm jedes Unternehmens lesen, den Zeitraum festlegen, den er abdeckt, und damit Probleme finden."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` ist der erste Reiter jedes Unternehmens. Er zeigt Ihre zwei wichtigsten Finanzberichte nebeneinander, immer auf dem neusten Stand:
 
@@ -37,7 +38,7 @@ Klicken Sie auf einen beliebigen Saldo, um zu sehen, woraus er sich zusammensetz
 
 - `Accounts receivable` → die Liste der Kunden mit Saldi → die Rechnungen und Zahlungen eines Kunden → das Dokument.
 - Ein Aufwandkonto → jede Transaktion, die darauf gebucht wurde.
-- `Retained earnings` → die Ertrags- und Aufwandbuchungen dahinter.
+- `Retained earnings` (der Gewinnvortrag) → die Ertrags- und Aufwandbuchungen dahinter.
 
 Die Schaltfläche `Transactions` listet jede Buchung des Unternehmens auf.
 

@@ -2,6 +2,7 @@
 title: "Pratike nan yon biznis tès"
 navTitle: "Pratike nan yon biznis tès"
 description: "Kreye yon dezyèm biznis pou fè eksperyans, pou erè pa koute ou anyen. Sa pou ou eseye, ak kijan pou ou pratike sou yon kopi vrè liv kontab ou yo."
+sourceHash: "08933ee0bd37"
 ---
 Fason ki pi san danje pou aprann Manager, oswa pou eseye yon fonksyon ou poko janm itilize, se fè l nan yon biznis ki pa gen enpòtans. Ou ka kenbe kantite biznis ou vle nan tout edisyon yo, epi chak biznis se yon fichye apa. Anyen ou fè nan youn pa touche yon lòt.
 

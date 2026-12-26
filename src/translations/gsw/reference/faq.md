@@ -2,6 +2,7 @@
 title: "Häufige Fragen und Probleme"
 navTitle: "Häufige Fragen"
 description: "Kurze Antworten auf die Fragen, die am häufigsten gestellt werden, jeweils mit einem Link zur ausführlichen Anleitung."
+sourceHash: "2faf14128f93"
 ---
 ## Erste Schritte
 
@@ -29,7 +30,7 @@ description: "Kurze Antworten auf die Fragen, die am häufigsten gestellt werden
 
 **Wie beginne ich ein neues Geschäftsjahr?** Ändern Sie das Datum `From` im Reiter `Summary`. Mehr ist nicht nötig. Siehe [Jahresabschluss](/accountants/year-end/).
 
-**Das Konto «Rückstellungen» ändert sich jeden Tag.** Es enthält den bisher aufgelaufenen Gewinn. So funktioniert Manager. Siehe [Jahresabschluss](/accountants/year-end/).
+**Das Konto «Rückstellungen» ändert sich jeden Tag.** So nennt Manager den Gewinnvortrag. Es enthält den bisher aufgelaufenen Gewinn. So funktioniert Manager. Siehe [Jahresabschluss](/accountants/year-end/).
 
 **Das Konto «Interkonto-Überweisungen» weist einen Saldo aus.** Eine Seite einer Überweisung fehlt. Siehe [Überweisungen zwischen Konten](/banking/transfers/).
 
@@ -69,13 +70,13 @@ description: "Kurze Antworten auf die Fragen, die am häufigsten gestellt werden
 
 ## Inventar
 
-**Die «verfügbare Menge» ändert sich nie.** Kreuzen Sie `Also acts as delivery note` in Debitorenrechnungen und `Also acts as goods receipt` in Kreditorenrechnungen an, oder verwenden Sie Lieferscheine und Wareneingänge. Siehe [Die Mengen, die Manager nachführt](/inventory/quantities/).
+**Die «verfügbare Menge» (am Lager) ändert sich nie.** Kreuzen Sie `Also acts as delivery note` in Debitorenrechnungen und `Also acts as goods receipt` in Kreditorenrechnungen an, oder verwenden Sie Lieferscheine und Wareneingänge. Siehe [Die Mengen, die Manager nachführt](/inventory/quantities/).
 
 **Der Warenaufwand ist null.** Führen Sie `Inventory Cost Correction` aus. Siehe [Bewertung des Lagerbestands](/inventory/costing/).
 
 **Das Konto «Negativ Lagerbeständler kläre» weist einen Saldo aus.** Siehe [Probleme mit dem Inventar](/inventory/troubleshooting/).
 
-**Was ist der Unterschied zwischen «verfügbare Menge» und «Anzahl im Besitz»?** Die verfügbare Menge ist das, was physisch bei Ihnen liegt. Im Besitz ist das, was Ihnen gehört. Siehe [Die Mengen, die Manager nachführt](/inventory/quantities/).
+**Was ist der Unterschied zwischen «verfügbare Menge» (am Lager) und «Anzahl im Besitz»?** Die verfügbare Menge (am Lager) ist das, was physisch bei Ihnen liegt. Im Besitz ist das, was Ihnen gehört. Manager zeigt denselben Namen «verfügbare Menge» auch für die Menge, die Sie nach Abzug der Reservierungen noch zusagen können; diese Anleitungen schreiben deshalb «(am Lager)» oder «(nach Reservierungen)» dahinter. Siehe [Die Mengen, die Manager nachführt](/inventory/quantities/).
 
 ## Steuer
 

@@ -2,6 +2,7 @@
 title: "Wie Manager die Bücher für Sie führt"
 navTitle: "Wie Manager die Bücher führt"
 description: "Sie erfassen, was geschehen ist, als Quittung, Zahlung oder Rechnung. Manager macht daraus die doppelte Buchhaltung. So hängen die beiden zusammen."
+sourceHash: "1e9c951303ec"
 ---
 Ältere Buchhaltungssysteme und die meisten Lehrbücher gehen vom Journal aus: Sie schreiben eine Buchung und übertragen sie dann ins Hauptbuch. Manager arbeitet umgekehrt. Sie erfassen, **was geschehen ist**, mit der Art von Dokument, die ein Unternehmen ohnehin hat, und Manager leitet die Buchung daraus ab.
 

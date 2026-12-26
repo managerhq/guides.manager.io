@@ -1,6 +1,7 @@
 ---
 title: "Aprann sikile nan Manager"
 description: "Pati ekran an, ak bouton ki mache menm jan nan tout tab yo."
+sourceHash: "026399421cb0"
 ---
 Manager gen menm aparans sou tout ekran. Depi ou konnen kijan yon tab mache, ou konnen yo tout.
 

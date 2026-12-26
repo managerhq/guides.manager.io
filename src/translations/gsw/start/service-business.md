@@ -2,6 +2,7 @@
 title: "Ein Dienstleistungsunternehmen mit einer Person einrichten"
 navTitle: "Dienstleistungsunternehmen mit einer Person"
 description: "Eine Einrichtung für Freischaffende, Berater, Handwerker und andere Selbständigerwerbende, die ihre Zeit verkaufen. Welche Reiter Sie einschalten, welche Konten Sie anlegen und was Sie weglassen."
+sourceHash: "dbb04d141310"
 ---
 Diese Einrichtung passt zu Ihnen, wenn Sie selbständig arbeiten und Dienstleistungen verkaufen: als Treuhänder, Anwältin, Berater, Sanitärinstallateur, Schreinerin, Servicetechniker, Designerin oder Entwickler. Sie führen kein Lager, haben keine Angestellten, bezahlen meistens gleich beim Kauf und haben keine Geschäftspartner.
 
@@ -53,7 +54,7 @@ Gehen Sie zu `Settings` → `Chart of Accounts` und legen Sie die Ertrags- und A
 Sehen Sie sich die Aufwandkategorien in der Steuererklärung an, die Sie als Selbständigerwerbende oder Selbständigerwerbender einreichen, und benennen Sie Ihre Aufwandkonten danach. Am Jahresende lassen sich die Zahlen direkt übertragen.
 :::
 
-Die Konten, die ein Reiter braucht, legt Manager an, wenn Sie den Reiter zum ersten Mal verwenden: `Accounts receivable` mit Ihrer ersten Rechnung, `Billable time` mit Ihrem ersten Zeiteintrag. Sie können sie umbenennen, aber nicht löschen, solange sie in Gebrauch sind. Für einen alleinigen Inhaber bedeutet `Retained earnings` einfach den Gewinn, den Sie im Unternehmen gelassen haben. Sie dürfen das Konto umbenennen, etwa in «Eigenkapital des Inhabers». Siehe [Kontenplan](/accountants/chart-of-accounts/).
+Die Konten, die ein Reiter braucht, legt Manager an, wenn Sie den Reiter zum ersten Mal verwenden: `Accounts receivable` mit Ihrer ersten Rechnung, `Billable time` mit Ihrem ersten Zeiteintrag. Sie können sie umbenennen, aber nicht löschen, solange sie in Gebrauch sind. Für einen alleinigen Inhaber bedeutet `Retained earnings` (der Gewinnvortrag) einfach den Gewinn, den Sie im Unternehmen gelassen haben. Sie dürfen das Konto umbenennen, etwa in «Eigenkapital des Inhabers». Siehe [Kontenplan](/accountants/chart-of-accounts/).
 
 ## 5. Sich selbst als Inhaber hinzufügen
 

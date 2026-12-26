@@ -1,6 +1,7 @@
 ---
 title: "Kont An atant lan"
 description: "Sa kont An atant lan ye, sa ki mete montan ladan l, ak kijan pou ou vide l."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` se kote Manager mete yon montan lè li pa konnen ki kote montan an dwe ale. Li pèmèt ou anrejistre travay ki poko fini san liv yo pa sispann balanse.
 

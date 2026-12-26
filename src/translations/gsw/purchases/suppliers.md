@@ -1,6 +1,7 @@
 ---
 title: "Lieferanten"
 description: "Erfassen Sie die Unternehmen, bei denen Sie auf Rechnung einkaufen, und behalten Sie im Blick, was Sie jedem schulden."
+sourceHash: "a8b1b4b19487"
 ---
 Ein Lieferant ist in Manager jemand, der Ihnen Rechnungen schickt, die Sie später bezahlen. Für Dinge, die Sie sofort bezahlen, brauchen Sie keinen Lieferanten anzulegen: Erfassen Sie eine Zahlung und tippen Sie den Namen ein: siehe [Quittungen und Zahlungen](/banking/receipts-and-payments/).
 

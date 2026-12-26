@@ -2,6 +2,7 @@
 title: "Rapò pèsonalize ak rechèch avanse"
 navTitle: "Rapò pèsonalize"
 description: "Bati pwòp rapò ou apati gran liv la, oswa pwòp vi ou sou nenpòt lis, lè ou chwazi kolòn, filt, triyaj ak gwoupman."
+sourceHash: "1ab2f21e90d6"
 ---
 Lè pa gen okenn rapò entegre ki reponn kesyon ou an, Manager gen de zouti ki kite ou konsevwa pa ou. Yo pataje menm kat eleman debaz yo:
 

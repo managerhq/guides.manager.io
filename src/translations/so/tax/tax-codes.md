@@ -25,7 +25,7 @@ Tag `Settings` → `Tax Codes` oo guji `New Tax Code`.
 | Goobta | Waxa la geliyo |
 |---|---|
 | `Name` | Waxa aad arki doonto markaad dooranayso, tusaale ahaan “GST 10%” ama “VAT 20% caadi ah” |
-| `Label` | Ikhtiyaari. Waxa dukumiintiyada lagu daabaco halkii magaca laga daabici lahaa |
+| `Label` | Ikhtiyaari. Waxa dukumentiyada lagu daabaco halkii magaca laga daabici lahaa |
 | Kiishka canshuurta (heerka canshuurta) | `Zero (0%)`, `Pass-through (100%)` ama `Custom %` |
 | `Rate` | Haddii ay tahay `Custom %`: boqolleyda |
 | `Account` | Halka ay canshuurtu tagto. U daa `Tax payable` haddii aanad u baahnayn xisaabo kala gooni ah |
@@ -52,7 +52,7 @@ Meelaha qaarkood laba canshuurood ayaa laga qaadaa isla iibka, sida canshuur fed
 
 Qayb kasta waxaa lagu xisaabiyaa cadadka sadarka oo keliya. Haddii canshuur lagu dul qaado canshuur kale, qaybtaas u geli heerka dhabta ah ee ka dhasha.
 
-Haddii qaybaha la siiyo hay'ado kala duwan, ama taariikho kala duwan la bixiyo, qayb kasta sii xisaab deymeed u gaar ah. `Summary` markaas wuxuu muujinayaa waxa hay'ad kastaa kugu leedahay, mid kastana waxaad ku bixinaysaa lacag-bixin ku socota xisaabteeda.
+Haddii qaybaha la siiyo hay'ado kala duwan, ama taariikho kala duwan la bixiyo, qayb kasta sii xisaab deymeed u gaar ah. `Summary` markaas wuxuu muujinayaa waxa hay'ad kastaa kugu leedahay, mid kastana waxaad ku bixinaysaa bixin ku socota xisaabteeda.
 
 ::: example Canshuurta gobolka, degmada iyo gaadiidka
 Iib waxaa lagu canshuuraa 4% oo gobolka ah, 1.5% oo degmada ah iyo 0.75% oo ah degmada gaadiidka. Hal xeer, “Canshuurta iibka 6.25%”, ayaa leh saddex qaybood, oo ku dhacaya “Canshuurta iibka gobolka ee la bixinayo”, “Canshuurta iibka degmada ee la bixinayo” iyo “Canshuurta gaadiidka ee la bixinayo”.
@@ -73,7 +73,7 @@ Nidaamka reverse charge (canshuurta uu iibsaduhu isagu xisaabiyo) waxaad wax ku 
 Ka calaamadee `Reverse charged` xeer `Custom %` ah. Manager markaas wuxuu xisaabiyaa canshuurta, laba jeerna wuu diiwaangeliyaa: mar sidii canshuur lagugu leeyahay, marna sidii canshuur aad sheegan karto. Labaduba way is tirtiraan gudaha `Tax payable`, cadadka aad iibiyaha siiso isma beddelo, labada tiro-na waxay ka muuqdaan warbixinnadaada canshuurta.
 
 ::: example Software dibadda lagaga iibsaday 1,000, leh reverse charge 5% ah
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Kharashka kombiyuutarka | 1,000.00 | |
 | Canshuur la bixi karo | 50.00 | |
@@ -99,7 +99,7 @@ Tan u deji xeer `Multiple rates` ah oo leh laba qaybood:
 Macmiilka waxaa laga qaadaa 10%. Kaliya 7% ayaa ku hara xisaabta canshuurta. 3%-ka kale waxaa lagu daraa xisaabta dakhliga ee sadarka ku taal.
 
 ::: example Iib 100 ah oo xeerkan lagu sameeyay
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Deyn Kaa Maqan | 110.00 | |
 | Iibinta | | 103.00 |
@@ -110,7 +110,7 @@ Labada qaybood waxaa lagu xisaabiyaa cadadka canshuurta ka hor. Haddii nidaamkaa
 
 ## Xisaabo canshuureed oo kala gooni ah
 
-Sida caadiga ah xeer kastaa wuxuu ku dhacaa `Tax payable`. Haddii aad u baahan tahay dheelitirro kala gooni ah, tusaale ahaan laba canshuurood oo kala duwan oo la siiyo laba hay'adood, xisaabo deymeed ka samee [shaxda xisaabaadka](/accountants/chart-of-accounts/) oo ka dooro `Account` ee xeerka canshuurta.
+Sida caadiga ah xeer kastaa wuxuu ku dhacaa `Tax payable`. Haddii aad u baahan tahay dheelitirro kala gooni ah, tusaale ahaan laba canshuurood oo kala duwan oo la siiyo laba hay'adood, xisaabo deymeed ka samee [liiska xisaabaha](/accountants/chart-of-accounts/) oo ka dooro `Account` ee xeerka canshuurta.
 
 ## Xeerarka canshuurta ka dhig kuwo is-buuxiya
 

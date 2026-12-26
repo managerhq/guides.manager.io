@@ -1,6 +1,7 @@
 ---
 title: "Lohnabrechnungen"
 description: "Lohnzahlungsposten einrichten, eine Lohnabrechnung erstellen, den Angestellten bezahlen und abliefern, was Sie abgezogen haben. Mit einem durchgerechneten Beispiel."
+sourceHash: "594e5123bd7a"
 ---
 Eine Lohnabrechnung hält fest, was ein Angestellter in einer Lohnperiode verdient hat, was abgezogen wurde und was er erhält. In Ihrer Buchhaltung erfasst sie den Lohnaufwand und was Sie dem Angestellten, der Steuerbehörde und anderen schulden.
 

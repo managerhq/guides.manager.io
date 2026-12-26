@@ -1,6 +1,7 @@
 ---
 title: "Règ labank"
 description: "Montre Manager kijan pou l kategorize tranzaksyon labank ou enpòte yo pou ou, dapre mo ki nan deskripsyon yo."
+sourceHash: "aab639849be3"
 ---
 Yon règ labank di: «lè yon tranzaksyon ou enpòte sanble ak sa a, kategorize l konsa». Apre kèk mwa ou fin ap kreye règ, pifò nan chak enpòtasyon kategorize poukont li.
 

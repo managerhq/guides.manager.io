@@ -1,6 +1,7 @@
 ---
 title: "រៀបចំរូបិយប័ណ្ណ"
 description: "កំណត់រូបិយប័ណ្ណមូលដ្ឋាន បន្ថែមរូបិយប័ណ្ណបរទេស និងបញ្ចូលអត្រាប្ដូរប្រាក់។"
+sourceHash: "679d68fe80f9"
 ---
 ការកំណត់រូបិយប័ណ្ណស្ថិតនៅ `Settings` → `Currencies`។ មានបីផ្នែក៖ `Base Currency`, `Foreign Currencies` និង `Exchange Rates`។
 

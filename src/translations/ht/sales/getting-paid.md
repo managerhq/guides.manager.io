@@ -1,6 +1,7 @@
 ---
 title: "Resevwa peman"
 description: "Anrejistre peman yon kliyan sou yon fakti. Peman pasyèl, yon sèl peman pou plizyè fakti, avans, epi kijan Manager matche peman yo pou kont li."
+sourceHash: "1d26f8855b38"
 ---
 Lè yon kliyan peye yon fakti, ou anrejistre yon resi. Resi a ale nan `Accounts receivable`, li pa ale nan yon kont vant: vant lan te deja konte lè ou te fè fakti a. Si ou anrejistre li kòm vant ankò, ou konte li de fwa.
 

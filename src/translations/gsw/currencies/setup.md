@@ -1,6 +1,7 @@
 ---
 title: "Währungen einrichten"
 description: "Legen Sie die Basiswährung fest, erfassen Sie Fremdwährungen und geben Sie Wechselkurse ein."
+sourceHash: "679d68fe80f9"
 ---
 Die Währungseinstellungen finden Sie unter `Settings` → `Currencies`. Es gibt drei Teile: `Base Currency`, `Foreign Currencies` und `Exchange Rates`.
 

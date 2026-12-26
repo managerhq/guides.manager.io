@@ -1,6 +1,7 @@
 ---
 title: "Reklamasyon depans"
 description: "Anrejistre depans biznis yon moun te peye ak pwòp lajan li, epi ranbouse li."
+sourceHash: "c3de8b983313"
 ---
 Yon anplwaye achte papye pou enprimant ak pwòp kat li. Pwopriyetè a peye yon manje biznis ak lajan kach ki soti nan pòch li. Se pa biznis la ki peye, kidonk pa gen peman pou anrejistre, men gen yon depans, epi kounye a biznis la dwe moun sa a.
 

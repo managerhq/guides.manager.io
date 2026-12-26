@@ -38,8 +38,8 @@ description: "ကိုးကားချက်- တက်ဘ်အားလု�
 | `Investments` | လက်ဝယ်ထားရှိသော ငွေချေးသက်သေခံလက်မှတ်များ | – | | [ရင်းနှီးမြှုပ်နှံမှုများ](/assets/investments/) |
 | `Fixed Assets` | စက်ကိရိယာများ၊ ယာဉ်များ၊ အဆောက်အအုံများ | – | | [ပုံသေပိုင်ပစ္စည်းများ](/assets/fixed-assets/) |
 | `Depreciation Entries` | စာရင်းသွင်းထားသော တန်ဖိုးလျော့ | ရှိ | `Fixed Assets` | [ပုံသေပိုင်ပစ္စည်းများ](/assets/fixed-assets/) |
-| `Intangible Assets` | ဆော့ဖ်ဝဲ၊ လိုင်စင်များ၊ လုပ်ငန်းဂုဏ်သတင်းတန်ဖိုး | – | | [ထိတွေ့ကိုင်တွယ်မရသော ပိုင်ဆိုင်မှုများ](/assets/intangible-assets/) |
-| `Amortization Entries` | စာရင်းသွင်းထားသော အမော်တိုက်ဇေးရှင်း | ရှိ | `Intangible Assets` | [ထိတွေ့ကိုင်တွယ်မရသော ပိုင်ဆိုင်မှုများ](/assets/intangible-assets/) |
+| `Intangible Assets` | ဆော့ဖ်ဝဲ၊ လိုင်စင်များ၊ လုပ်ငန်းဂုဏ်သတင်းတန်ဖိုး | – | | [ထိတွေ့ကိုင်တွယ်မရသောပိုင်ဆိုင်မှုများ](/assets/intangible-assets/) |
+| `Amortization Entries` | စာရင်းသွင်းထားသော အမော်တိုက်ဇေးရှင်း | ရှိ | `Intangible Assets` | [ထိတွေ့ကိုင်တွယ်မရသောပိုင်ဆိုင်မှုများ](/assets/intangible-assets/) |
 | `Capital Accounts` | ပိုင်ရှင်များ၏ ရင်းနှီးထည့်ဝင်မှု | – | | [ရင်းနှီးငွေစာရင်းများ](/assets/capital-accounts/) |
 | `Special Accounts` | ချေးငွေများ၊ အပ်ငွေများနှင့် အလားတူအရာများ | – | | [အထူးစာရင်းများ](/assets/special-accounts/) |
 | `Journal Entries` | လက်ဖြင့်ထည့်သော အယူနှင့် အပေးများ | ရှိ | အမြဲဖွင့်ထားသည် | [ဂျာနယ်စာရင်းများ](/accountants/journal-entries/) |

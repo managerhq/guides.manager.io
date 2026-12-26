@@ -1,6 +1,7 @@
 ---
 title: "Kòd taks"
 description: "Konfigire taks sou lavant, TVA oswa GST. To, taks konpoze, otolikidasyon, ak kont kote taks la rasanble."
+sourceHash: "c373a0837853"
 ---
 Si ou faktire taks sou lavant, TVA oswa GST, oswa si ou ka reklame taks ki sou sa ou achte, se ak kòd taks ou fè Manager konn sa. Yon kòd taks se yon to ki gen yon non, ou mete l sou yon liy nan yon tranzaksyon. Apre sa, Manager kalkile taks la epi li kenbe yon total ajou sou sa ou dwe otorite fiskal la.
 

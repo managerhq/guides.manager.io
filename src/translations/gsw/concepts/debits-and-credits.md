@@ -1,6 +1,7 @@
 ---
 title: "Soll und Haben"
 description: "Was die beiden Wörter bedeuten, eine Regel, die jeden Fall abdeckt, und ein Quiz, damit sie sitzt."
+sourceHash: "a68ec4320b0d"
 ---
 Soll und Haben sind die beiden Seiten jeder Buchung. Viele finden sie verwirrend, weil die Alltagssprache etwas anderes nahelegt («Wir haben Ihrem Konto einen Betrag gutgeschrieben» klingt nach einer guten Nachricht). In der Buchhaltung bedeuten sie weder gut noch schlecht. Sie heissen nur **links** und **rechts**.
 

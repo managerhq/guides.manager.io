@@ -1,6 +1,7 @@
 ---
 title: "Kunden"
 description: "Legen Sie die Personen und Firmen an, denen Sie auf Rechnung verkaufen, lesen Sie ab, was jeder Kunde schuldet, und verschicken Sie Kundenauszüge."
+sourceHash: "66e975dfe4be"
 ---
 Ein Kunde ist in Manager jemand, dem Sie Rechnungen schicken und der später bezahlt. Für jemanden, der sofort bezahlt, brauchen Sie keinen Kundeneintrag: Erfassen Sie eine Quittung und tippen Sie den Namen ein: siehe [Quittungen und Zahlungen](/banking/receipts-and-payments/).
 

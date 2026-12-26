@@ -1,6 +1,7 @@
 ---
 title: "Sich zurechtfinden"
 description: "Die Bereiche des Bildschirms und die Schaltflächen, die in jedem Reiter gleich funktionieren."
+sourceHash: "026399421cb0"
 ---
 Manager sieht auf jedem Bildschirm gleich aus. Wenn Sie wissen, wie ein Reiter funktioniert, kennen Sie alle.
 

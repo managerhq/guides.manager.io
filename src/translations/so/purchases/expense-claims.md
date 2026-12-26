@@ -1,14 +1,14 @@
 ---
 title: "Dalabyada kharashka"
-description: "Diiwaangeli kharashyada ganacsiga ee qof ku bixiyey lacagtiisa gaarka ah, kaddibna u celi."
+description: "Diiwaangeli kharashaadka ganacsiga ee qof ku bixiyey lacagtiisa gaarka ah, kaddibna u celi."
 ---
-Shaqaale ayaa warqadda daabacaadda ku soo iibsaday kaarkiisa gaarka ah. Milkiilaha ayaa qado shaqo lacag caddaan ah oo jeebkiisa ku jirtay ku bixiyey. Ganacsigu ma bixin, sidaas darteed ma jirto lacag-bixin la diiwaangeliyo, laakiin kharash baa jira, ganacsigana hadda qofkaas ayaa wax ku leh.
+Shaqaale ayaa warqadda daabacaadda ku soo iibsaday kaarkiisa gaarka ah. Milkiilaha ayaa qado shaqo lacag caddaan ah oo jeebkiisa ku jirtay ku bixiyey. Ganacsigu ma bixin, sidaas darteed ma jirto bixin la diiwaangeliyo, laakiin kharash baa jira, ganacsigana hadda qofkaas ayaa wax ku leh.
 
 Dalabka kharashku labadaba wuu diiwaangeliyaa.
 
 Sidoo kale u isticmaal kharash ganacsi oo lagu dalacay kaar deyn oo shakhsi ah. Kaarka shakhsiga ah ha u diiwaangelin sidii xisaab bangi.
 
-Dalabyada kharashku gunnooyinkana way u shaqeeyaan: qiime kiiloomitirkiiba ah oo lagu bixiyo isticmaalka baabuur gaar ah, ama gunno cunto oo maalinle ah. Dukaan lacag lama siin, laakiin ganacsigu kharash buu leeyahay, qofkana wax baa loo hayaa. Gunnada ku sharax `Payee` ama `Description`, tusaale ahaan "Gunnada masaafada", tirada iyo qiimahana ku geli xariiqda.
+Dalabyada kharashku gunnooyinkana way u shaqeeyaan: qiime kiiloomitirkiiba ah oo lagu bixiyo isticmaalka baabuur gaar ah, ama gunno cunto oo maalinle ah. Dukaan lacag lama siin, laakiin ganacsigu kharash buu leeyahay, qofkana wax baa loo hayaa. Gunnada ku sharax `Payee` ama `Description`, tusaale ahaan “Gunnada masaafada”, tirada iyo qiimahana ku geli sadarka.
 
 Ku shid `Expense Claims` adigoo adeegsanaya `Customize`.
 
@@ -33,12 +33,12 @@ Fur `Expense Claims` oo guji `New Expense Claim`.
 | `Paid by` | Qofka bixiyey |
 | `Payee` | Dukaanka ama iibiyaha lacagtu u tagtay |
 | `Description` | Ikhtiyaari |
-| Xariiqyada | `Account` (kharashka), `Description`, `Qty`, `Unit price`, `Tax Code` |
+| Sadarrada | `Account` (kharashka), `Description`, `Qty`, `Unit price`, `Tax Code` |
 | `Amounts are tax inclusive` | Calaamadee haddii cadadyada rasiidka ku qoran ay canshuurtu ku jirto, sida badanaa dhacda |
 
 Ku lifaaq sawirka rasiidka ka dib marka aad kaydiso.
 
-Haddii kharashka macmiil loo sii gudbin doono, xisaabta u dooro `Billable expenses`, kaddibna macmiilka. Eeg [Waqtiga iyo kharashyada la dalaci karo](/sales/billable-time/).
+Haddii kharashka macmiil loo sii gudbin doono, xisaabta u dooro `Billable expenses`, kaddibna macmiilka. Eeg [Waqtiga iyo kharashaadka la xisaabin karo](/sales/billable-time/).
 
 ## Waxa uu sameeyo
 
@@ -52,21 +52,21 @@ Dalab shaqaale oo ah 66.00 oo qalab xafiiseed ah, ay ku jirto 10% canshuur:
 
 ## U celi qofka lacagtiisa
 
-Diiwaangeli lacag-bixin ku socota isla xisaabtii uu dalabku kredit-ka u dhigay:
+Diiwaangeli bixin ku socota isla xisaabtii uu dalabku kredit-ka u dhigay:
 
-| Bixiyuhu wuxuu ahaa | Xariiqda lacag-bixinta |
+| Bixiyuhu wuxuu ahaa | Sadarka bixinta |
 |---|---|
 | Shaqaale | `Employee clearing account` → shaqaalaha. Ama cadadka ku dar mushaharkiisa xiga: dalabku hore ayuu ugu jiraa haraagiisa |
 | Milkiile | Badanaa waxba. Dalabku wuxuu kordhiyey waxa ganacsigu milkiilaha u hayo, sida lacag uu ku darsaday oo kale. Haddii aad bixiso: `Capital Accounts` → milkiilaha |
 | Bixiye dalab kharash | `Expense claims` → bixiyaha |
 
-Agaasime ama ganacsade keligiis leh oo loo diiwaangeliyey bixiye dalab kharash waxaa laga yaabaa inaanu lacagta dib u rabin. Markaas dalabka ku xidh [diiwaangelin joornaal](/accountants/journal-entries/): debit u dhig `Expense claims` → bixiyaha, kredit-na u dhig xisaabta amaahda agaasimaha ama xisaabta raasumaalka milkiilaha.
+Agaasime ama ganacsade keligiis leh oo loo diiwaangeliyey bixiye dalab kharash waxaa laga yaabaa inaanu lacagta dib u rabin. Markaas dalabka ku xir [diiwaangelin joornaal](/accountants/journal-entries/): debit u dhig `Expense claims` → bixiyaha, kredit-na u dhig xisaabta amaahda agaasimaha ama xisaabta raasumaalka milkiilaha.
 
-## Dalab kharash mise lacag-bixin?
+## Dalab kharash mise bixin?
 
 | Yaa bixiyey | Isticmaal |
 |---|---|
-| Ganacsiga, oo ka bixiyey xisaabtiisa bangiga, kaarkiisa ama khasnaddiisa | Lacag-bixin |
+| Ganacsiga, oo ka bixiyey xisaabtiisa bangiga, kaarkiisa ama khasnaddiisa | Bixin |
 | Qof, oo ka bixiyey lacagtiisa gaarka ah | Dalab kharash |
 | Iibiye deyn ku siiyey | Qaansheegta iibsashada |
 

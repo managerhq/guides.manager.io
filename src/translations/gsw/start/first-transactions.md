@@ -1,6 +1,7 @@
 ---
 title: "Ihre ersten Buchungen"
 description: "Ein Rundgang von einer halben Stunde. Sie legen ein Bankkonto an, erfassen eine Zahlung und eine Quittung, stellen einem Kunden Rechnung, erhalten das Geld und lesen das Ergebnis im Reiter «Zusammenfassung» ab."
+sourceHash: "a1d2e2c4a81c"
 ---
 Dieser Rundgang führt ein neues, leeres Unternehmen durch das, was die meisten Unternehmen jede Woche tun. Wenn Sie möchten, nehmen Sie dafür ein Testunternehmen: Legen Sie auf dem Bildschirm `Businesses` eines mit dem Namen «Übung» an und entfernen Sie es danach wieder. Siehe [In einem Testunternehmen üben](/start/practice-business/).
 
@@ -81,7 +82,7 @@ Ihr Reiter `Summary` sollte Folgendes zeigen:
 | Kapitalkonten | 5,000.00 | Mietaufwand | 800.00 |
 | Rückstellungen | 700.00 | Nettogewinn (Nettoverlust) | 700.00 |
 
-`Retained earnings` ist in Manager der Name für den Gewinn, den das Unternehmen einbehalten hat. Der Betrag entspricht immer dem gesamten bisherigen Gewinn, und so geht die Bilanz auf: 5,700 an Aktiven, 5,000 vom Inhaber plus 700 erwirtschaftet.
+`Retained earnings` ist in Manager der Name für den Gewinnvortrag, also den Gewinn, den das Unternehmen einbehalten hat. Der Betrag entspricht immer dem gesamten bisherigen Gewinn, und so geht die Bilanz auf: 5,700 an Aktiven, 5,000 vom Inhaber plus 700 erwirtschaftet.
 
 Klicken Sie auf eine beliebige Zahl. Jede öffnet die Buchungen, die dahinterstehen.
 

@@ -1,6 +1,7 @@
 ---
 title: "Fakti acha"
 description: "Antre fakti founisè yo voye ba ou, pou depans lan konte nan bon dat la epi pou ou konnen sa ou dwe."
+sourceHash: "27d4f869ecb0"
 ---
 Yon fakti acha se yon fakti yon founisè voye ba ou pou ou peye pita. Se pa ou ki kreye li: se founisè a. Ou antre li nan Manager pou liv kontab ou yo montre depans lan ak dèt la.
 

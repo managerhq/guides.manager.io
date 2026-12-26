@@ -1,6 +1,7 @@
 ---
 title: "Belastungsanzeigen"
 description: "Erfassen Sie eine Reduktion dessen, was Sie einem Lieferanten schulden: bei Retouren, zu hohen Rechnungsbeträgen und Rückvergütungen."
+sourceHash: "c7f8e7cf32bd"
 ---
 Eine Belastungsanzeige ist das Gegenstück zur Gutschrift auf der Einkaufsseite. Sie reduziert, was Sie einem Lieferanten schulden, und reduziert den Aufwand oder den Lagerbestand, den Sie erfasst haben.
 

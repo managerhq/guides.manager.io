@@ -1,6 +1,7 @@
 ---
 title: "Plan kontab"
 description: "Kijan pou ou bati lis kont ou yo. Gwoup, sou-total, kont Manager ajoute pou kont li, ak kijan prezantasyon an detèmine rapò ou yo."
+sourceHash: "ec0c81c82ef0"
 ---
 Plan kontab la se lis kont kote tranzaksyon ou yo klase. Nan Manager, se li tou ki prezantasyon tab `Summary` ou a, bilan ou ak deklarasyon pèt ak pwofi ou: lòd ou mete isit la se lòd yo parèt la.
 
@@ -50,7 +51,7 @@ Kreye yon dezyèm biznis, bati plan kontab la ladan l epi antre kèk tranzaksyon
 | `Inactive` | Kache kont lan nan lis yo san li pa touche istwa li |
 
 ::: tip Kòmanse ak kèk kont sèlman
-Kreye yon kont lè ou ta vle wè total li sou yon rapò. «Depans machin» itil. Yon kont apa pou chak machin raman itil: sèvi ak [pwojè oswa divizyon](/accountants/divisions-and-projects/) oswa ak yon chan pèsonalize pou sa.
+Kreye yon kont lè ou ta vle wè total li sou yon rapò. «Depans veyikil a motè» itil. Yon kont apa pou chak machin raman itil: sèvi ak [pwojè oswa divizyon](/accountants/divisions-and-projects/) oswa ak yon chan pèsonalize pou sa.
 :::
 
 ## Gwoup ak total sou bò pèt ak pwofi a

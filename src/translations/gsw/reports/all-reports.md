@@ -1,6 +1,7 @@
 ---
 title: "Alle Berichte"
 description: "Alle integrierten Berichte, gruppiert wie im Reiter «Rapporte», mit dem, was jeder zeigt und wann Sie ihn verwenden."
+sourceHash: "c36742b912e4"
 ---
 Der Reiter `Reports` gruppiert die Berichte unter Überschriften. Ein Bericht erscheint nur, wenn die Funktion, zu der er gehört, in Gebrauch ist: Inventarberichte erscheinen, sobald Sie den Reiter `Inventory Items` haben, Steuerberichte, sobald Sie ein Steuerkennzeichen haben.
 

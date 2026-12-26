@@ -1,6 +1,7 @@
 ---
 title: "E-Mail"
 description: "Versenden Sie Rechnungen, Kundenauszüge und Lohnabrechnungen direkt aus Manager. Den Mailserver einrichten und Vorlagen schreiben."
+sourceHash: "ade6c2793dca"
 ---
 Sobald der E-Mail-Versand eingerichtet ist, erscheint auf Dokumenten und Berichten die Schaltfläche `Email`. Ein Klick darauf öffnet eine Nachricht, der das Dokument als PDF angehängt ist und die Sie gleich senden können.
 

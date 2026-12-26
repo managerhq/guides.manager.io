@@ -1,10 +1,11 @@
 ---
 title: "Tab Rezime a"
 description: "Kijan pou li premye ekran chak biznis, fikse peryòd li kouvri a, epi sèvi avè l pou jwenn pwoblèm."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` se premye tab chak biznis. Li montre de eta finansye prensipal ou yo kòtakòt, toujou ajou:
 
-| Agoch: `Balance Sheet` | Adwat: `Profit and Loss Statement` |
+| Agòch: `Balance Sheet` | Adwat: `Profit and Loss Statement` |
 |---|---|
 | Sa biznis la genyen ak sa li dwe | Sa li touche ak sa li depanse |
 | `Assets`, `Liabilities`, `Equity` | Revni, depans, `Net profit (loss)` |
@@ -70,7 +71,7 @@ Si ou te antre ansyen fakti ki poko peye ak dat ki anvan dat ou kòmanse a, fiks
 
 ## Benefis non repati ak pwofi nèt
 
-`Retained earnings`, ki agoch, deja gen `Net profit (loss)` ki parèt adwat la ladan l. Pwofi a se pou pwopriyetè yo, kidonk li fè pati kapital pwòp depi moman li fèt la. Manager pa gen okenn etap ki «transfere» l nan fen ane a.
+`Retained earnings`, ki agòch, deja gen `Net profit (loss)` ki parèt adwat la ladan l. Pwofi a se pou pwopriyetè yo, kidonk li fè pati kapital pwòp depi moman li fèt la. Manager pa gen okenn etap ki «transfere» l nan fen ane a.
 
 ## Rezime se pa yon rapò pou voye
 

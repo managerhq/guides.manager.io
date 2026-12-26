@@ -1,6 +1,7 @@
 ---
 title: "Finanzberichte"
 description: "Erstellen Sie eine Erfolgsrechnung, eine Bilanz, eine Geldflussrechnung und einen Eigenkapitalsspiegel, mit Vergleichsspalten."
+sourceHash: "3a6493047119"
 ---
 Die Finanzberichte sind die Berichte, die Sie Inhabern, Banken und Steuerbehörden abgeben. Sie finden sie im Reiter `Reports` unter `Financial Statements`.
 
@@ -73,7 +74,7 @@ Aktiven, Fremdkapital und Eigenkapital an einem Stichtag. Jede Spalte hat ein ei
 - `Assets = Liabilities + Equity`
 - `Assets = Equity + Liabilities`
 
-`Retained earnings` enthält den gesamten Gewinn bis zum Berichtsdatum. Eine eigene Zeile «Gewinn des laufenden Jahres» gibt es nicht: Für diese Aufteilung verwenden Sie den Eigenkapitalsspiegel.
+`Retained earnings` (der Gewinnvortrag) enthält den gesamten Gewinn bis zum Berichtsdatum. Eine eigene Zeile «Gewinn des laufenden Jahres» gibt es nicht: Für diese Aufteilung verwenden Sie den Eigenkapitalsspiegel.
 
 `Balance Sheet by Group` zeigt die Einzelheiten einer Gruppe.
 

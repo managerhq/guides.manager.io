@@ -21,7 +21,7 @@
   "labelHint": "Namen von Schaltflächen, Reitern und Feldern werden so angezeigt, wie sie in Manager in dieser Sprache erscheinen. Fahren Sie mit der Maus darüber, um die englische Bezeichnung zu sehen.",
   "inEnglish": "auf Englisch",
   "home": {
-    "description": "Lernen Sie die Buchhaltungssoftware Manager.io kennen, von der ersten Rechnung bis zu den Berichten zum Jahresabschluss. Verständliche Anleitungen mit interaktiven Beispielen für Unternehmer und Buchhalter.",
+    "description": "Lernen Sie die Buchhaltungssoftware Manager.io kennen, von der ersten Rechnung bis zu den Berichten zum Jahresabschluss. Verständliche Anleitungen mit interaktiven Beispielen für Unternehmer und Treuhänder.",
     "title": "Manager lernen, Schritt für Schritt",
     "intro": "Alles, was Sie für Ihre Buchhaltung in Manager.io brauchen: von der Installation und der ersten Rechnung bis zu Lager, Fremdwährungen und Jahresabschluss. Viele Anleitungen enthalten Beispiele, die Sie verändern können, um zu sehen, wie die Konten darauf reagieren.",
     "card1Label": "Neu bei Manager",
@@ -30,8 +30,8 @@
     "card2Label": "Ich führe ein Unternehmen",
     "card2Title": "Grundlagen der Buchhaltung",
     "card2Text": "Keine Vorkenntnisse nötig. Lernen Sie, was die Zahlen bedeuten, indem Sie mit ihnen spielen.",
-    "card3Label": "Ich bin Buchhalter",
-    "card3Title": "Manager für Buchhalter",
+    "card3Label": "Ich bin Treuhänder",
+    "card3Title": "Manager für Treuhänder",
     "card3Text": "Soll und Haben kennen Sie. Sehen Sie, wie Hauptbuch, Kontrollkonten und Jahresabschluss in Manager funktionieren."
   },
   "notFound": {
@@ -43,7 +43,7 @@
     "tip": "Tipp",
     "warning": "Achtung",
     "example": "Beispiel",
-    "accountant": "Für Buchhalter",
+    "accountant": "Für Treuhänder",
     "owner": "Einfach gesagt",
     "manager": "In Manager"
   },
@@ -57,16 +57,16 @@
       "description": "Für Unternehmer: was die Zahlen bedeuten und wie die doppelte Buchhaltung funktioniert, mit Beispielen zum Ausprobieren."
     },
     "accountants": {
-      "title": "Für Buchhalter",
-      "description": "Worin sich Hauptbuch, Kontrollkonten, Eröffnungsbilanzen und Jahresabschluss in Manager von den Systemen unterscheiden, die Sie kennen."
+      "title": "Für Treuhänder",
+      "description": "Worin sich Hauptbuch, Kontrollkonten, Eröffnungssaldi und Jahresabschluss in Manager von den Systemen unterscheiden, die Sie kennen."
     },
     "banking": {
       "title": "Bank und Kasse",
-      "description": "Bankkonten, Quittungen, Zahlungen, Import von Kontoauszügen, Bankregeln und Bankabstimmung."
+      "description": "Bankkonten, Quittungen, Zahlungen, Import von Bankauszügen, Bankregeln und Bankabstimmung."
     },
     "sales": {
       "title": "Verkäufe",
-      "description": "Kunden, Offerten, Verkaufsaufträge, Debitorenrechnungen, Gutschriften und Zahlungseingang."
+      "description": "Kunden, Offerten, Verkaufsaufträge, Debitorenrechnungen, Gutschriften und Zahlungen von Kunden."
     },
     "purchases": {
       "title": "Einkäufe",
@@ -82,19 +82,19 @@
     },
     "assets": {
       "title": "Anlagen und Inhaber",
-      "description": "Anlagevermögen, Abschreibungen, immaterielle Vermögenswerte, Investitionen, Kapitalkonten und Spezialkonten."
+      "description": "Anlagevermögen, Abschreibungen, immaterielle Anlagen, Investitionen, Kapitalkonten und Spezialkonten."
     },
     "tax": {
       "title": "Steuer",
-      "description": "Steuersätze, Steuer auf Rechnungen, Steuerberichte und Quellensteuer."
+      "description": "Steuerkennzeichen, Steuer auf Rechnungen, Steuerberichte und Quellensteuer."
     },
     "currencies": {
       "title": "Fremdwährungen",
-      "description": "Fremdwährungen, Wechselkurse sowie Kursgewinne und Kursverluste."
+      "description": "Fremdwährungen, Wechselkurse sowie Währungsgewinne und -verluste."
     },
     "reports": {
       "title": "Rapporte",
-      "description": "Die Zusammenfassung, die Jahresrechnung und alle integrierten Berichte."
+      "description": "Die Zusammenfassung, die Finanzberichte und alle integrierten Berichte."
     },
     "customize": {
       "title": "Anpassen",

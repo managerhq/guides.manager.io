@@ -16,7 +16,7 @@ Su'aal kastaa waxay leedahay warbixin u gaar ah. Tan koowaad waa **bayaanka boos
 
 ## Shan nooc oo xisaabo ah
 
-Wax kasta oo aad diiwaangeliso waxaa loo kala saaraa **xisaabo**. Xisaab waa uun tuulmo magac leh, sida "lacagta bangiga ku jirta" ama "kiro". Xisaab kastaa waxay ka tirsan tahay mid ka mid ah shan nooc:
+Wax kasta oo aad diiwaangeliso waxaa loo kala saaraa **xisaabo**. Xisaab waa uun tuulmo magac leh, sida “lacagta bangiga ku jirta” ama “kiro”. Xisaab kastaa waxay ka tirsan tahay mid ka mid ah shan nooc:
 
 | Nooca | Waxa ku jira | Tusaalooyin | Warbixinta |
 |---|---|---|---|
@@ -24,7 +24,7 @@ Wax kasta oo aad diiwaangeliso waxaa loo kala saaraa **xisaabo**. Xisaab waa uun
 | **Deymo** | Waxa dadka kale ganacsiga ku leeyihiin | Qaansheegyada iibiyeyaasha ee aan la bixin, amaahyada, canshuurta dawladda loo ururiyay | Bayaanka booska maaliyadeed |
 | **Raasumaal** | Waxa milkiilayaasha u hadha | Lacagta ay milkiilayaashu geliyeen, iyo faa'iidada ganacsiga lagu dhex reebay | Bayaanka booska maaliyadeed |
 | **Dakhli** | Waxa uu ganacsigu kasbaday | Iibka, dulsaarka la helay | Faa'iido iyo khasaare |
-| **Kharashyo** | Waxa uu ganacsigu isticmaalay si uu u kasbado | Kirada, mushaharka, qiimaha alaabta uu iibiyay | Faa'iido iyo khasaare |
+| **Kharashaad** | Waxa uu ganacsigu isticmaalay si uu u kasbado | Kirada, mushaharka, qiimaha alaabta uu iibiyay | Faa'iido iyo khasaare |
 
 ## Xeerka keliya
 
@@ -32,21 +32,21 @@ Wax kasta oo uu ganacsigu haysto meel ayay ka yimaadeen. Ama qof baa amaahiyay, 
 
 **Hanti = Deymo + Raasumaal**
 
-Weedhaas waxaa la yidhaahdaa isle'egta xisaabaadka. Waa sababta uu bayaanka booska maaliyadeed "u dheelitirmo". Ma aha wax ay tahay inaad adigu run ka dhigto: haddii dhacdo kasta si sax ah loo diiwaangeliyo, been ma noqon karto.
+Weedhaas waxaa la yiraahdaa isle'egta xisaabaadka. Waa sababta uu bayaanka booska maaliyadeed “u dheelitirmo”. Ma aha wax ay tahay inaad adigu run ka dhigto: haddii dhacdo kasta si sax ah loo diiwaangeliyo, been ma noqon karto.
 
-Faa'iidada waxaa iska leh milkiilayaasha, sidaas darteed **faa'iidadu waa qayb ka mid ah raasumaalka**. Marka uu ganacsigu 100 kasbado, hantidiisu waxay kordhaysaa 100, raasumaalkuna sidoo kale. Kaasi waa xidhiidhka ka dhexeeya labada warbixin.
+Faa'iidada waxaa iska leh milkiilayaasha, sidaas darteed **faa'iidadu waa qayb ka mid ah raasumaalka**. Marka uu ganacsigu 100 kasbado, hantidiisu waxay kordhaysaa 100, raasumaalkuna sidoo kale. Kaasi waa xiriirka ka dhexeeya labada warbixin.
 
 ## Dhacdo kastaa waxay taabataa laba xisaabood
 
-Maadaama ay isle'egtu tahay inay run ahaato mar kasta, waxba hal meel oo keliya iskama beddeli karaan. Haddii lacag bangiga soo gasho, had iyo jeer sabab baa jirta: macmiil baa bixiyay, amaah baa soo gashay, milkiilaha ayaa lacag ku daray. Diiwaangelinta labada dhinac ee dhacdo kasta waxaa la yidhaahdaa **xisaab-qorista laba-dhinac ah** (double-entry).
+Maadaama ay isle'egtu tahay inay run ahaato mar kasta, waxba hal meel oo keliya iskama beddeli karaan. Haddii lacag bangiga soo gasho, had iyo jeer sabab baa jirta: macmiil baa bixiyay, amaah baa soo gashay, milkiilaha ayaa lacag ku daray. Diiwaangelinta labada dhinac ee dhacdo kasta waxaa la yiraahdaa **xisaab-qorista laba-dhinac ah** (double-entry).
 
-Labada dhinac waxay leeyihiin magacyo yaab leh, **debit** iyo **kredit**. Hadda u qaado "dhinaca bidix" iyo "dhinaca midig". Hagaha xiga, [Debit iyo kredit](/concepts/debits-and-credits/), ayaa si habboon u sharraxaya.
+Labada dhinac waxay leeyihiin magacyo yaab leh, **debit** iyo **kredit**. Hadda u qaado “dhinaca bidix” iyo “dhinaca midig”. Hagaha xiga, [Debit iyo kredit](/concepts/debits-and-credits/), ayaa si habboon u sharraxaya.
 
 ## Tijaabi: maamul foorno
 
 Guji dhacdooyinka hoose sida aad doonto u kala horraysii. Laba shay daawo: qoraalka xisaabeed ee la diiwaangeliyo, iyo labada tiir ee had iyo jeer isla dhererka ahaada.
 
-Tusaaluhu wuxuu ku bilaabmaa si yar, isagoo leh shan dhacdo. Marka aad taas fahanto, isticmaal badhanka "+ Ku dar" ee ku yaal xaggiisa sare si aad u soo geliso labada warbixin, kaddibna deyn wax ku iibinta iyo amaahashada, kaddibna kaydka alaabta.
+Tusaaluhu wuxuu ku bilaabmaa si yar, isagoo leh shan dhacdo. Marka aad taas fahanto, isticmaal badhanka “+ Ku dar” ee ku yaal xaggiisa sare si aad u soo geliso labada warbixin, kaddibna deyn wax ku iibinta iyo amaahashada, kaddibna kaydka alaabta.
 
 <div data-widget="ledger"></div>
 
@@ -73,7 +73,7 @@ Ka dib markaad ku darto kaydka alaabta:
 - Guji `Invoice a café 1,200 for cakes`. Markan iibku wuxuu sidoo kale 500 oo maaddooyin ah ka wareejinayaa khaanadda oo u wareejinayaa kharash, sidaas darteed faa'iidadu waxay kordhaysaa 700, ma aha 1,200.
 
 ::: manager Sida ay tani ugu muuqato Manager
-Weligaa ma qortid qoraallo xisaabeed sida kuwa kore. Waxaad buuxisaa rasiid, bixin, qaansheeg iib ama qaansheeg soo iibsi, Manager ayaana qoraalka sameeya. `Cash & cash equivalents`, `Accounts receivable` iyo `Accounts payable` ee foornadu waa xisaabo uu Manager kuu sameeyo. Eeg [Sida uu Manager buugaagta kuugu hayo](/concepts/documents-not-journals/).
+Weligaa ma qortid qoraallo xisaabeed sida kuwa kore. Waxaad buuxisaa rasiid, bixin, qaansheeg iib ama qaansheeg iibsasho, Manager ayaana qoraalka sameeya. `Cash & cash equivalents`, `Accounts receivable` iyo `Accounts payable` ee foornadu waa xisaabo uu Manager kuu sameeyo. Eeg [Sida uu Manager buugaagta kuugu hayo](/concepts/documents-not-journals/).
 :::
 
 ## Isla tusaalaha oo jadwal ku jira

@@ -1,6 +1,7 @@
 ---
 title: "Envestisman"
 description: "Anrejistre aksyon ak lòt tit biznis la genyen, epi montre yo nan valè mache yo."
+sourceHash: "7a347889c95d"
 ---
 Tab `Investments` la se pou tit biznis la posede: aksyon, pati nan fon, obligasyon. Manager swiv kantite chak nan yo epi li montre yo nan bilan an nan valè mache yo.
 

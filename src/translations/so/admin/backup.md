@@ -1,8 +1,8 @@
 ---
 title: "Kaydinta iyo soo celinta"
-description: "Samee nuqul ganacsi oo aad soo celin karto kadib qalad, kombiyuutar xumaaday ama xatooyo. Inta jeer ee la sameeyo, halka lagu hayo, iyo sida loo soo celiyo."
+description: "Samee nuqul ganacsi oo aad soo celin karto kaddib qalad, kombiyuutar xumaaday ama xatooyo. Inta jeer ee la sameeyo, halka lagu hayo, iyo sida loo soo celiyo."
 ---
-Kayd (backup) waa nuqul hal ganacsi ah oo ku jira hal fayl. Waxaad ku soo celin kartaa buugaagtaada xisaabaadka kadib marka diskigu xumaado, laptop-ka lagaa xado, ama aad gasho qalad aanad ka noqon karin. La'aantiis wax walba waad waayi kartaa.
+Kayd (backup) waa nuqul hal ganacsi ah oo ku jira hal fayl. Waxaad ku soo celin kartaa buugaagtaada xisaabaadka kaddib marka diskigu xumaado, laptop-ka lagaa xado, ama aad gasho qalad aanad ka noqon karin. La'aantiis wax walba waad waayi kartaa.
 
 Daabacaadda desktop-ka iyo daabacaadda server-ka, **kaydinta adiga ayaa mas'uul ka ah**. Ma jiro wax adiga kuu sameeya.
 
@@ -29,7 +29,7 @@ Faylka `.manager` wuxuu hayaa dhammaan xogtaada xisaabeed: dhaqdhaqaaqyada, deji
 
 Kayd ku yaal isla diskiga asalku ku yaal wuxuu kaa ilaaliyaa qaladaadka, laakiin kaama ilaaliyo luminta kombiyuutarka. Nuqullo ku hay meel kale:
 
-- disk dibadeed oo aad kadib ka furto kombiyuutarka,
+- disk dibadeed oo aad kaddib ka furto kombiyuutarka,
 - adeeg kaydin cloud ah,
 - kombiyuutar kale.
 
@@ -42,26 +42,26 @@ Tijaabadu waa fudud dahay: u kaydi inta jeer ee kugu filan inaad diyaar u ahaato
 | Hawsha | Kaydi |
 |---|---|
 | Isticmaal maalinle ah | Maalin kasta oo aad xog geliso, ama ugu yaraan toddobaadkiiba mar |
-| Ka hor hawlgal wadareed ama soo dejin bangi | Mar kasta |
+| Ka hor hawlgal wadareed ama soo gelin bangi | Mar kasta |
 | Ka hor cusboonaysiinta Manager | Mar kasta |
-| Kadib dhammaynta bil ama sannad | Kaydkaas si joogto ah u hay |
+| Kaddib dhammaynta bil ama sannad | Kaydkaas si joogto ah u hay |
 
 Caado fudud: calaamadee `Timestamp`, dhammaadka maalin kasta oo shaqo ku kaydi gal uu adeeggaaga kaydinta cloud-ku isku waafajiyo (synchronise).
 
 ## Soo celi kayd
 
-Soo celintu waxay ka dhigan tahay in kaydka loo soo dejiyo sidii ganacsi.
+Soo celintu waxay ka dhigan tahay in kaydka loo soo geliyo sidii ganacsi.
 
 1. Tag shaashadda `Businesses`.
-2. Guji `Add Business` → `Import Business`.
+2. Guji `Add Business` → `Import Business` (soo geli ganacsi).
 3. Dooro faylka kaydka: fayl `.manager` ah, ama fayl `.tar` ah haddii uu lifaaqyo ku jiraan.
 4. Guji `Import Business`.
 
-Soo dejintu **weligeed kuma dul qorto** ganacsi jira. Haddii uu jiro ganacsi isla magacaas leh, kan la soo dejiyey waxaa lagu daraa isagoo lambar ku leh magaciisa dabadiis, sida “Northwind(1)”. Hubi inuu yahay kan aad doonayso, kadibna ka saar kii hore oo magaca u beddel kan cusub.
+Soo gelintu **weligeed kuma dul qorto** ganacsi jira. Haddii uu jiro ganacsi isla magacaas leh, kan la soo geliyey waxaa lagu daraa isagoo lambar ku leh magaciisa dabadiis, sida “Northwind(1)”. Hubi inuu yahay kan aad doonayso, kadibna ka saar kii hore oo magaca u beddel kan cusub.
 
-Ganacsiga la soo dejiyey waxaa loogu magac daraa faylka. Sidaas darteed kayd lagu sameeyey `Timestamp` wuxuu la yimaaddaa taariikhda oo magaciisa ku jirta, sida “Northwind (2026-03-31)”, taas oo kuu sheegaysa nuqulka aad eegayso. Si aad taariikhda uga saarto, magaca faylka beddel ka hor intaadan soo dejin, ama kadib isticmaal `Rename`. Magaca ku daabacan dukumentiyadaada ma saamoobo: kaasi waa `Business Name` ee ku hoos jira `Settings` → `Business Details`.
+Ganacsiga la soo geliyey waxaa loogu magac daraa faylka. Sidaas darteed kayd lagu sameeyey `Timestamp` wuxuu la yimaaddaa taariikhda oo magaciisa ku jirta, sida “Northwind (2026-03-31)”, taas oo kuu sheegaysa nuqulka aad eegayso. Si aad taariikhda uga saarto, magaca faylka beddel ka hor intaadan soo gelin, ama kaddib isticmaal `Rename` (magac beddel). Magaca ku daabacan dukumentiyadaada ma saamoobo: kaasi waa `Business Name` ee ku hoos jira `Settings` → `Business Details`.
 
-Fur ganacsiga la soo dejiyey oo eeg `Summary` ka hor intaadan ku tiirsan. Kadib hubi in hal nuqul oo keliya la isticmaalayo. Laba ganacsi oo magacyadoodu isku dhow yihiin waxay keenaan in xog lagu geliyo kan khaldan.
+Fur ganacsiga la soo geliyey oo eeg `Summary` ka hor intaadan ku tiirsan. Kaddib hubi in hal nuqul oo keliya la isticmaalayo. Laba ganacsi oo magacyadoodu isku dhow yihiin waxay keenaan in xog lagu geliyo kan khaldan.
 
 Hal mar ku tababbaro soo celin, ka hor intaadan u baahan.
 

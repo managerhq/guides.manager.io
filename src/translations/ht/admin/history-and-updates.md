@@ -2,6 +2,7 @@
 title: "Istorik, mizajou ak antretyen"
 navTitle: "Istorik ak mizajou"
 description: "Wè kilès ki chanje kisa ak ki lè, kenbe Manager ajou, epi konprann nimewo vèsyon yo."
+sourceHash: "0a3f02673854"
 ---
 ## Istorik
 

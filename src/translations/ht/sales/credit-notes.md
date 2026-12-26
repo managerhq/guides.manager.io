@@ -1,6 +1,7 @@
 ---
 title: "Nòt kredi ak ranbousman"
 description: "Diminye sa yon kliyan dwe pou retou machandiz, erè oswa rabè, epi renmèt lajan."
+sourceHash: "d6652e82c708"
 ---
 Yon nòt kredi se kontrè yon fakti. Li diminye sa kliyan an dwe ou epi li diminye revni ou ak menm montan an. Sèvi ak youn lè:
 

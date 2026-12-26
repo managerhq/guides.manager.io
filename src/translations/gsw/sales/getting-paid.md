@@ -1,8 +1,9 @@
 ---
 title: "Zahlungen von Kunden erfassen"
 description: "Erfassen Sie die Zahlung eines Kunden für eine Rechnung. Teilzahlungen, eine Zahlung für mehrere Rechnungen, Anzahlungen und wie Manager Zahlungen selbst zuordnet."
+sourceHash: "1d26f8855b38"
 ---
-Wenn ein Kunde eine Rechnung bezahlt, erfassen Sie eine Quittung, in Manager eine «Quittung». Die Quittung geht auf `Accounts receivable`, nicht auf ein Verkaufskonto: Der Verkauf wurde bereits gezählt, als Sie die Rechnung ausgestellt haben. Würden Sie ihn nochmals als Verkauf erfassen, wäre er doppelt gezählt.
+Wenn ein Kunde eine Rechnung bezahlt, erfassen Sie eine Quittung. Die Quittung geht auf `Accounts receivable`, nicht auf ein Verkaufskonto: Der Verkauf wurde bereits gezählt, als Sie die Rechnung ausgestellt haben. Würden Sie ihn nochmals als Verkauf erfassen, wäre er doppelt gezählt.
 
 ## Der schnelle Weg
 

@@ -1,6 +1,7 @@
 ---
 title: "Kapitalkonten"
 description: "Behalten Sie im Blick, was jeder Inhaber ins Unternehmen eingebracht, daraus bezogen und verdient hat."
+sourceHash: "7187821dab87"
 ---
 Ein Kapitalkonto hält den Anteil eines Inhabers am Unternehmen fest. Verwenden Sie es für Einzelunternehmer, Teilhaber und Mitglieder ähnlicher inhabergeführter Unternehmen.
 

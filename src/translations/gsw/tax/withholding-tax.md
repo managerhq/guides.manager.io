@@ -1,6 +1,7 @@
 ---
 title: "Quellensteuer"
 description: "Wenn Kunden einen Teil dessen, was sie Ihnen schulden, zurückbehalten und dem Staat abliefern müssen, oder wenn Sie dasselbe bei Lieferanten tun müssen."
+sourceHash: "342a3184fd9f"
 ---
 In manchen Ländern muss, wer eine Rechnung zahlt, einen Prozentsatz zurückbehalten und im Namen des Lieferanten der Steuerbehörde abliefern. Der Lieferant erhält weniger Geld und bekommt eine Bescheinigung, mit der er die Steuer als Guthaben anrechnen lassen kann. Das ist die Quellensteuer; auf dem Bildschirm nennt Manager sie teils «Abgeltungssteuer».
 

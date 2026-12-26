@@ -1,6 +1,7 @@
 ---
 title: "Souch pewòl"
 description: "Konfigire itèm souch pewòl yo, kreye yon souch pewòl, peye anplwaye a, epi remèt sa ou te retire yo. Ak yon egzanp detaye."
+sourceHash: "594e5123bd7a"
 ---
 Yon souch pewòl di sa yon anplwaye touche nan yon peryòd pewòl, sa yo retire sou li, ak sa li resevwa. Nan liv ou yo, li anrejistre kou salè a ak sa ou dwe anplwaye a, otorite fiskal la ak lòt moun.
 

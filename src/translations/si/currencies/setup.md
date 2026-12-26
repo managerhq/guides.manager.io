@@ -1,6 +1,7 @@
 ---
 title: "මුදල් ඒකක සැකසීම"
 description: "මූලික මුදල් ඒකකය සකසා, විදේශ මුදල් ඒකක එකතු කර, විනිමය අනුපාත ඇතුළත් කරන්න."
+sourceHash: "679d68fe80f9"
 ---
 මුදල් ඒකක සැකසුම් ඇත්තේ `Settings` → `Currencies` හිය. එහි කොටස් තුනක් ඇත: `Base Currency`, `Foreign Currencies` සහ `Exchange Rates`.
 

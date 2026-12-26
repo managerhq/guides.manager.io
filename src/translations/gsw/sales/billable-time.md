@@ -2,6 +2,7 @@
 title: "Verrechenbare Zeit und verrechenbarer Aufwand"
 navTitle: "Verrechenbare Zeit und Aufwand"
 description: "Erfassen Sie geleistete Stunden und für Kunden bezahlte Kosten laufend und stellen Sie sie später in einem Schritt in Rechnung."
+sourceHash: "ae06c467bf8b"
 ---
 Wenn Sie nach Stunden abrechnen oder Kosten für einen Kunden auslegen und ihm weiterverrechnen, brauchen Sie einen Ort, an dem sich diese Beträge sammeln, bis Sie die Rechnung stellen. Manager hat für beides einen.
 
@@ -67,7 +68,7 @@ Wenn ein Eintrag über 300 erfasst wird:
 | verrechenbare Zeit (Aktiven) | 300.00 | |
 | verrechenbare Zeit - Reisekosten (Ertrag) | | 300.00 |
 
-Wird er fakturiert, wird diese Buchung auf das Rechnungsdatum storniert, und die Rechnungszeile bucht im Haben auf `Billable time - invoiced`:
+Das Ertragskonto heisst in Manager «verrechenbare Zeit - Reisekosten»; gemeint ist die Veränderung der verrechenbaren Zeit, nicht Reisekosten. Wird der Eintrag fakturiert, wird diese Buchung auf das Rechnungsdatum storniert, und die Rechnungszeile bucht im Haben auf `Billable time - invoiced`:
 
 | Konto | Soll | Haben |
 |---|--:|--:|

@@ -2,6 +2,7 @@
 title: "Bagay ki pa ni revni ni depans"
 navTitle: "Ni revni, ni depans"
 description: "Prè, lajan pwopriyetè a, ekipman, estòk, taks ou kolekte ak transfè ant kont. Kote chak ladan yo dwe ale, ak kijan pou anrejistre l nan Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 Pifò erè nan liv kontab yon ti biznis soti nan mete sou deklarasyon pèt ak pwofi a yon bagay ki dwe sou bilan an. Lajan k ap antre sanble yon revni. Lajan k ap soti sanble yon depans. Souvan, se pa ni youn ni lòt.
 

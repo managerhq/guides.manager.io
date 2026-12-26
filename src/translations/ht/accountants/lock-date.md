@@ -1,6 +1,7 @@
 ---
 title: "Dat bloke"
 description: "Anpeche moun ajoute, chanje oswa efase tranzaksyon nan yon peryòd ki fini."
+sourceHash: "39a4e0c0ca23"
 ---
 Piske Manager kalkile rapò li yo apati dokiman ou yo, lè ou chanje yon ansyen dokiman, ansyen rapò yo chanje tou. Sa itil pandan yon peryòd louvri, men li danjere depi peryòd la fin rapòte. Dat bloke a pwoteje peryòd ki fini yo.
 

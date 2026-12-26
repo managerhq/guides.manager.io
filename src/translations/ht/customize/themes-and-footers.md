@@ -1,6 +1,7 @@
 ---
 title: "Tèm ak pye paj"
 description: "Chanje aparans fakti ak lòt dokiman yo, epi ajoute tèks tankou detay bankè ak kondisyon anba yo."
+sourceHash: "6bffc3093548"
 ---
 Twa bagay kontwole aparans yon dokiman enprime:
 

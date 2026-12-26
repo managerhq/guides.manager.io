@@ -1,6 +1,7 @@
 ---
 title: "Anlagevermögen und Abschreibung"
 description: "Erfassen Sie Geräte, Fahrzeuge und Gebäude, verteilen Sie deren Kosten auf die Jahre der Nutzung und buchen Sie Verkauf oder Entsorgung richtig."
+sourceHash: "60f9b8881bfa"
 ---
 Ein Anlagegut ist etwas, das das Unternehmen kauft, um es mehrere Jahre zu nutzen: ein Fahrzeug, eine Maschine, ein Computer, Mobiliar, ein Gebäude. Manager führt Anlagegüter unter der Bezeichnung «Anlagevermögen». Die Anschaffungskosten sind kein Aufwand des Jahres, in dem Sie kaufen. Sie werden über die Nutzungsdauer verteilt. Der Teil, der jedem Jahr belastet wird, heisst **Abschreibung**.
 

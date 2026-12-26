@@ -1,6 +1,6 @@
 ---
 title: "Dhaqdhaqaaqyada lacagaha shisheeye"
-description: "Qaansheegyada, rasiidyada, lacag-bixinnada iyo wareejinnada ay lacag shisheeye ku jirto, oo ay ka mid tahay bixinta qaansheeg shisheeye oo laga bixinayo xisaab bangi oo lacagta aasaasiga ah."
+description: "Qaansheegyada, rasiidyada, bixinnada iyo wareejinnada ay lacag shisheeye ku jirto, oo ay ka mid tahay bixinta qaansheeg shisheeye oo laga bixinayo xisaab bangi oo lacagta aasaasiga ah."
 ---
 Gelinta dhaqdhaqaaq lacag shisheeye ah waxay la mid tahay gelinta mid kasta oo kale, iyadoo ay u dheer yihiin hal ama laba goobood. Goobaha soo baxaya waxay ku xiran yihiin lacagaha waxyaabaha ay khusayso.
 
@@ -8,12 +8,12 @@ Gelinta dhaqdhaqaaq lacag shisheeye ah waxay la mid tahay gelinta mid kasta oo k
 
 Macmiil yuuro ah ayaa lacag ku shubaya xisaabtaada bangiga ee yuurada ah. Iibiye yuuro ah ayaa laga bixinayaa.
 
-Dukumeentigu waa yuuro. Goob `Exchange rate` ah ayaa xagga sare ka soo baxaysa.
+Dukumentigu waa yuuro. Goob `Exchange rate` ah ayaa xagga sare ka soo baxaysa.
 
-- Faaruq uga tag, Manager ayaana ku buuxinaya sarifka ugu dambeeya ee shaxdaada `Exchange Rates` ee taariikhda dukumeentiga ama ka hor.
+- Faaruq uga tag, Manager ayaana ku buuxinaya sarifka ugu dambeeya ee shaxdaada `Exchange Rates` ee taariikhda dukumentiga ama ka hor.
 - Ama qor sarifka dhabta ah.
 
-Sarifka waxaa lagu kaydiyaa dukumeentiga, wuuna la joogaa. Beddelidda shaxda mar dambe ma beddesho dukumeentiyada la kaydiyey.
+Sarifka waxaa lagu kaydiyaa dukumentiga, wuuna la joogaa. Beddelidda shaxda mar dambe ma beddesho dukumentiyada la kaydiyey.
 
 Isla sidaas ayay tahay qaansheegyada: qaansheeg iib oo loo soo saaray macmiil yuuro ah waa yuuro, waxayna leedahay `Exchange rate`.
 
@@ -21,7 +21,7 @@ Isla sidaas ayay tahay qaansheegyada: qaansheeg iib oo loo soo saaray macmiil yu
 
 Inta badan labada dhinac waxay ku kala jiraan lacago kala duwan. Macmiil yuuro ah ayaa bixinaya, lacagtuna waxay xisaabtaada bangiga ee doollarka ah ku soo dhacaysaa doollar ahaan.
 
-Marka xisaabta sadar ay leedahay cid lacagteedu ka duwan tahay lacagta dukumeentiga, goob dheeraad ah ayaa sadarkaas ka soo baxaysa, oo ay ku qoran tahay koodka lacagta kale. Aan u bixinno **tirada lacagta kale**.
+Marka xisaabta sadar ay leedahay cid lacagteedu ka duwan tahay lacagta dukumentiga, goob dheeraad ah ayaa sadarkaas ka soo baxaysa, oo ay ku qoran tahay koodka lacagta kale. Aan u bixinno **tirada lacagta kale**.
 
 Kaddib labada tiroba waad gelinaysaa, taas oo ah isla xogta ku qoran bayaankaaga bangiga iyo qaansheegta:
 
@@ -51,7 +51,7 @@ Qaansheegta si buuxda ayaa loo bixiyey, yuuro ahaan. Xisaabtaada bangigu waxay k
 
 Qaansheegta iibiyuhu waa 2,000 EUR. Bangigaagu wuxuu xisaabtaada ka jaray 2,240 USD.
 
-Lacag-bixinta:
+Bixinta:
 
 - `Paid from`: xisaabta bangiga ee USD.
 - Sadar: `Accounts payable` → iibiyaha → qaansheegta.
@@ -67,7 +67,7 @@ Macmiil doollar ah ayaa qaansheegtiisa 500 USD ka mid ah ku shubaya xisaabtaada 
 
 ### Haddii aad tirada lacagta kale faaruq uga tagto
 
-Manager wuxuu ku beddelaa shaxda `Exchange Rates` ee taariikhda dukumeentiga. Natiijadu dhif ayay si sax ah ula mid noqotaa qaansheegta, taas oo haraa yar ku reebaysa. Geli tirada lacagta kale mar kasta oo aad taqaan.
+Manager wuxuu ku beddelaa shaxda `Exchange Rates` ee taariikhda dukumentiga. Natiijadu dhif ayay si sax ah ula mid noqotaa qaansheegta, taas oo haraa yar ku reebaysa. Geli tirada lacagta kale mar kasta oo aad taqaan.
 
 ## Wareejinta xisaabahaaga dhexdooda
 
@@ -80,15 +80,15 @@ Manager wuxuu ku beddelaa shaxda `Exchange Rates` ee taariikhda dukumeentiga. Na
 
 ## Khidmadaha bangiga iyo faa'iidada bangigu sarifka ka qaato
 
-Sarifka bangigaagu inta badan wuu ka xun yahay sarifka suuqa, waxaana laga yaabaa inuu khidmad kaa qaado. Diiwaangeli wixii dhab ahaan dhacay: tirada si dhab ah u soo gaartay ama uga baxday xisaabtaada. Faa'iidada bangigu sarifka ka qaato waxay ku dhammaanaysaa `Foreign exchange gains (losses)` iyadoon shaqo dheeraad ah loo baahnayn. Khidmad gooni ah oo bayaanka ku muuqata waa lacag-bixin gooni ah, ama sadar labaad oo isla lacag-bixinta ku jira, oo aada xisaabta khidmadaha bangiga.
+Sarifka bangigaagu inta badan wuu ka xun yahay sarifka suuqa, waxaana laga yaabaa inuu khidmad kaa qaado. Diiwaangeli wixii dhab ahaan dhacay: tirada si dhab ah u soo gaartay ama uga baxday xisaabtaada. Faa'iidada bangigu sarifka ka qaato waxay ku dhammaanaysaa `Foreign exchange gains (losses)` iyadoon shaqo dheeraad ah loo baahnayn. Khidmad gooni ah oo bayaanka ku muuqata waa bixin gooni ah, ama sadar labaad oo isla bixinta ku jira, oo aada xisaabta khidmadaha bangiga.
 
-## Qoraallada joornaalka iyo sheegashooyinka kharashka
+## Qoraallada joornaalka iyo dalabyada kharashka
 
-Labadan waxay leeyihiin goobtooda `Currency`. Dooro lacag shisheeye, dhammaan tirooyinka dukumeentiguna iyada ayay ku jirayaan, waxaana lagu beddelayaa `Exchange rate` ee dukumeentiga.
+Labadan waxay leeyihiin goobtooda `Currency`. Dooro lacag shisheeye, dhammaan tirooyinka dukumentiguna iyada ayay ku jirayaan, waxaana lagu beddelayaa `Exchange rate` ee dukumentiga.
 
 ## Alaabta kaydka iyo hantida joogtada ah ee lagu iibsaday lacag shisheeye
 
-Alaabta kaydka iyo hantida joogtada ah had iyo jeer waxaa lagu hayaa lacagta aasaasiga ah. Qaansheeg iibsi oo lacag shisheeye ah waxaa lagu beddelaa qiimaheeda sarifka, qiimahaas lacagta aasaasiga ahina wuxuu noqdaa kharashka shayga. Mar dambe dib looma qiimeeyo. Hubi in qiimaha sarifka qaansheegta noocaas ahi sax yahay, sababtoo ah isaga ayaa go'aamiya kharashkaaga.
+Alaabta kaydka iyo hantida joogtada ah had iyo jeer waxaa lagu hayaa lacagta aasaasiga ah. Qaansheeg iibsasho oo lacag shisheeye ah waxaa lagu beddelaa qiimaheeda sarifka, qiimahaas lacagta aasaasiga ahina wuxuu noqdaa kharashka shayga. Mar dambe dib looma qiimeeyo. Hubi in qiimaha sarifka qaansheegta noocaas ahi sax yahay, sababtoo ah isaga ayaa go'aamiya kharashkaaga.
 
 ## Daabacidda qaansheeg shisheeye oo leh wadar lacagta aasaasiga ah
 

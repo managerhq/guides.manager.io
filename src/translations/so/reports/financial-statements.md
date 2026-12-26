@@ -2,7 +2,7 @@
 title: "Bayaannada maaliyadeed"
 description: "Samee bayaanka faa'iidada iyo khasaaraha, bayaanka booska maaliyadeed, bayaanka socodka lacagta iyo bayaanka isbeddellada raasumaalka, oo leh tiirar isbarbardhig."
 ---
-Bayaannada maaliyadeed waa warbixinnada aad siiso mulkiilayaasha, bangiyada iyo hay'adaha canshuuraha. Waxay ku yaalliin tabka `Reports`, cinwaanka `Financial Statements` hoostiisa.
+Bayaannada maaliyadeed waa warbixinnada aad siiso milkiilayaasha, bangiyada iyo hay'adaha canshuuraha. Waxay ku yaalliin tabka `Reports`, cinwaanka `Financial Statements` hoostiisa.
 
 ## Sida warbixinnadu uga shaqeeyaan Manager
 
@@ -27,7 +27,7 @@ Tiro kasta oo warbixin ku jirta waa la gujin karaa si loo arko dhaqdhaqaaqyada k
 |---|---|
 | `Title`, `Description` | Cinwaanka warbixinta korkeeda ku yaal |
 | Tiirar | Hal muddo ama in ka badan. Hoos ka eeg |
-| `Accounting method` | `Accrual basis` (saldhigga istaahilka) ama `Cash basis` (saldhigga lacagta caddaanka ah). Eeg [Faa'iidadu lacag caddaan ah ma aha](/concepts/profit-vs-cash/) |
+| `Accounting method` | `Accrual basis` (habka akruwaalka) ama `Cash basis` (habka naqdiga). Eeg [Faa'iidadu lacag caddaan ah ma aha](/concepts/profit-vs-cash/) |
 | `Rounding` | Wuxuu isu dhoweeyaa tirooyinka, tusaale ahaan cutubyo dhan ama kumanaan |
 | `Groups to collapse` | Wuxuu koox xisaabo ah u muujiyaa hal sadar |
 | `Show account codes` | Wuxuu koodadka ku muujiyaa magacyada xisaabaha dhinacooda |
@@ -51,7 +51,7 @@ Guji `Add comparative column` si aad mid ugu darto. Waxa loo isticmaalo:
 
 Dakhliga oo laga jaray kharashaadka muddo gudaheed. Tiir kastaa wuxuu leeyahay taariikhaha `From` iyo `To`, magac ikhtiyaari ah iyo qayb ikhtiyaari ah.
 
-Qaab-dhismeedkiisa, oo ay ku jiraan wadar-hoosaadyada sida faa'iidada guud, wuxuu ka yimaadaa dhinaca faa'iidada iyo khasaaraha ee [shaxdaada xisaabaha](/accountants/chart-of-accounts/).
+Qaab-dhismeedkiisa, oo ay ku jiraan wadar-hoosaadyada sida faa'iidada guud, wuxuu ka yimaadaa dhinaca faa'iidada iyo khasaaraha ee [liiskaaga xisaabaha](/accountants/chart-of-accounts/).
 
 Sida loo akhriyo:
 
@@ -73,7 +73,7 @@ Hantida, deymaha iyo raasumaalka taariikh gaar ah. Tiir kastaa wuxuu leeyahay ha
 - `Assets = Liabilities + Equity`
 - `Assets = Equity + Liabilities`
 
-`Retained earnings` waxaa ku jirta dhammaan faa'iidada ilaa taariikhda warbixinta. Ma jiro sadar gooni ah oo ah "dakhliga sannadka socda": faahfaahintaas u isticmaal Warbixinta Isbadallada Awooda.
+`Retained earnings` waxaa ku jirta dhammaan faa'iidada ilaa taariikhda warbixinta. Ma jiro sadar gooni ah oo ah “dakhliga sannadka socda”: faahfaahintaas u isticmaal Warbixinta Isbadallada Awooda.
 
 `Balance Sheet by Group` waxay muujisaa faahfaahinta hal koox.
 
@@ -85,7 +85,7 @@ Wuxuu sharxayaa sababta uu haraaga bangigu isu beddelay muddo gudaheed, wuxuuna 
 |---|---|
 | Hawlaha shaqada | Lacagta macaamiisha ka timid, lacagta la siiyey iibiyeyaasha iyo shaqaalaha, canshuurta |
 | Hawlaha maalgashiga | Iibsashada iyo iibinta qalabka iyo maalgashiyada |
-| Hawlaha maalgelinta | Amaahda la helay iyo tan la celiyey, lacagta ay mulkiilayaashu geliyeen iyo tan ay la baxeen |
+| Hawlaha maalgelinta | Amaahda la helay iyo tan la celiyey, lacagta ay milkiilayaashu geliyeen iyo tan ay la baxeen |
 
 Wuxuu leeyahay laba nooc: `Direct method`, oo taxaya lacagta caddaanka ah ee la helay iyo tan la bixiyey, iyo `Indirect method`, oo ka bilaabma faa'iidada kadibna hagaajiya waxyaabaha aan lacag caddaan ahayn.
 
@@ -102,7 +102,7 @@ Cinwaanka `General Ledger` hoostiisa:
 | Warbixin | Waxa ay muujiso |
 |---|---|
 | `Trial Balance` | Xisaab kasta oo ay la socoto haraageeda debit ama kredit. Wadarta debit-yadu waxay la mid tahay wadarta kredit-yada |
-| `General Ledger Summary` | Xisaab kasta: haraaga furitaanka, debit-yada, kredit-yada, haraaga xiritaanka |
+| `General Ledger Summary` | Xisaab kasta: haraaga bilowga, debit-yada, kredit-yada, haraaga xiritaanka |
 | `General Ledger Transactions` | Qoraal xisaabeed kasta, dhammaan xisaabaha ama mid keliya |
 
 Kuwani waa waxa uu xisaabiye ama hantidhawre ku weydiin doono.
@@ -116,7 +116,7 @@ Mararka qaarkood waxaad u baahan tahay bayaan muddo aan weligeed Manager la geli
 3. Diiwaangelinta ku dheelitir `Retained earnings`: debit haddii muddadu faa'iido samaysay.
 4. Abuur `Profit and Loss Statement` muddadaas. Ku celi muddo kasta oo hore, kadibna ku dar tiirar isbarbardhig ahaan.
 
-Bayaanka booska maaliyadeed ma saamoobo, sababtoo ah faa'iidadu si kastaba waa qayb ka mid ah `Retained earnings`. Eeg [Diiwaangelinnada joornaalka](/accountants/journal-entries/).
+Bayaanka booska maaliyadeed ma saamoobo, sababtoo ah faa'iidadu si kastaba waa qayb ka mid ah `Retained earnings`. Eeg [Diiwaangelinta joornaalka](/accountants/journal-entries/).
 
 ## Miisaaniyadaha iyo saadaalinta
 
@@ -133,7 +133,7 @@ Miisaaniyad waa qorshe hal muddo ah oo aad la barbardhigto wixii dhab ahaan dhac
 
 Warbixintu waxay muddadaas tirooyinka dhabta ah iyo kuwa miisaaniyadda ku muujisaa dhinac dhinac. Hal warbixin waxay haysaa hal miisaaniyad. Si aad bil kasta miisaaniyad ugu yeelato, abuur tan koowaad, kadibna ku samee `Clone` bil kasta oo xigta, oo beddel taariikhaha iyo lacagaha.
 
-Marka hore dhis [shaxdaada xisaabaha](/accountants/chart-of-accounts/): waxaad miisaaniyad u samayn kartaa oo keliya xisaabaha jira.
+Marka hore dhis [liiskaaga xisaabaha](/accountants/chart-of-accounts/): waxaad miisaaniyad u samayn kartaa oo keliya xisaabaha jira.
 
 ### Saadaal
 

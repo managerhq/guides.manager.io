@@ -1,6 +1,7 @@
 ---
 title: "Kijan plizyè deviz mache"
 description: "Lide ki dèyè deviz etranje nan Manager, ak yon fakti an ewo ou ka fè eksperyans sou li."
+sourceHash: "e65e509fb28f"
 ---
 Si ou travay ak yon sèl deviz sèlman, sote seksyon sa a. Si ou gen yon kont labank nan yon lòt deviz, oswa kliyan oswa founisè ki fè fakti epi ki peye nan yon lòt deviz, kontinye li.
 

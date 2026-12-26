@@ -1,6 +1,7 @@
 ---
 title: "Listen und Stapelwerkzeuge"
 description: "Spalten wählen, Vorgaben für neue Datensätze festlegen, in eine Tabellenkalkulation exportieren und viele Datensätze auf einmal erstellen, ändern oder löschen."
+sourceHash: "38eaa623057d"
 ---
 Vier kleine Schaltflächen unten rechts in jeder Liste leisten viel: `Edit columns`, `Form Defaults`, `Batch Operations` und `Copy to clipboard`.
 

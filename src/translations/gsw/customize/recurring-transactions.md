@@ -1,6 +1,7 @@
 ---
 title: "Wiederkehrende Transaktionen"
 description: "Richten Sie Debitorenrechnungen, Kreditorenrechnungen, Lohnabrechnungen und Journaleinträge ein, die sich wiederholen, und erstellen Sie sie in jeder Periode mit wenigen Klicks."
+sourceHash: "1a0ba54e5fab"
 ---
 Manche Transaktionen sind jeden Monat gleich: die Miete, die Rechnung für ein Pauschalhonorar, ein Lohn, eine Darlehensrate. Eine wiederkehrende Transaktion ist eine Vorlage mit einem Zeitplan. Wird eine fällig, erinnert Manager Sie daran und erstellt das Dokument für Sie.
 

@@ -2,6 +2,7 @@
 title: "Ein Unternehmen verschieben, und wo Ihre Daten liegen"
 navTitle: "Ein Unternehmen verschieben"
 description: "Wo Manager Ihre Daten speichert, wie Sie ein Unternehmen auf einen anderen Computer oder in eine andere Edition verschieben und wie Sie es mit Ihrem Treuhänder teilen."
+sourceHash: "5a6219c20207"
 ---
 ## Wo Ihre Daten liegen
 

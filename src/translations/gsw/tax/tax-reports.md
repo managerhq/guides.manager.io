@@ -2,6 +2,7 @@
 title: "Steuerberichte und Steuerzahlung"
 description: "Die Zahlen für Ihre Steuerabrechnung ermitteln, prüfen und die Zahlung an die Steuerbehörde erfassen."
 navTitle: "Steuerberichte"
+sourceHash: "b35b156167b0"
 ---
 Am Ende jeder Steuerperiode brauchen Sie zwei Dinge: die Zahlen für die Abrechnung und einen Beleg für die Zahlung oder die Rückerstattung.
 

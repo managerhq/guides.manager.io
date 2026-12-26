@@ -1,6 +1,7 @@
 ---
 title: "Kreditorenrechnungen"
 description: "Erfassen Sie die Rechnungen Ihrer Lieferanten, damit der Aufwand am richtigen Datum gebucht wird und Sie wissen, was Sie schulden."
+sourceHash: "27d4f869ecb0"
 ---
 Eine Kreditorenrechnung ist eine Rechnung eines Lieferanten, die Sie später bezahlen. Sie erstellen sie nicht selbst: Das tut der Lieferant. Sie erfassen sie in Manager, damit Ihre Buchhaltung den Aufwand und die Schuld zeigt.
 
@@ -36,7 +37,7 @@ Optionen unterhalb der Zeilen:
 | Option | Was sie bewirkt |
 |---|---|
 | `Amounts are tax inclusive` | Die eingetippten Preise enthalten die Steuer |
-| `Freight-in` | Schlägt Fracht- und ähnliche Kosten auf die Einstandskosten der Inventarartikel dieser Rechnung. Siehe [Bewertung des Lagerbestands](/inventory/costing/). Wenn die Fracht von jemand anderem verrechnet wird als vom Lieferanten der Ware, siehe [Fracht, die jemand anderes verrechnet](/inventory/costing/#freight-billed-by-someone-else) |
+| `Freight-in` | Bezugskosten (Manager zeigt hier dasselbe Wort wie für den Wareneingang). Schlägt Fracht- und ähnliche Kosten auf die Einstandskosten der Inventarartikel dieser Rechnung. Siehe [Bewertung des Lagerbestands](/inventory/costing/). Wenn die Fracht von jemand anderem verrechnet wird als vom Lieferanten der Ware, siehe [Fracht, die jemand anderes verrechnet](/inventory/costing/#freight-billed-by-someone-else) |
 | `Withholding tax` | Falls Sie bei der Zahlung an diesen Lieferanten Steuer abziehen müssen |
 | `Also acts as goods receipt` | Für Inventarartikel: Die Ware ist zusammen mit dieser Rechnung eingetroffen. Siehe [Die Mengen, die Manager nachführt](/inventory/quantities/) |
 | `Closed invoice` | Blendet die Rechnung in Listen aus, in denen Sie eine Rechnung wählen |

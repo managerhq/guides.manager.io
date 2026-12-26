@@ -10,7 +10,7 @@ description: "Sida loo akhriyo shaashadda ugu horreysa ee ganacsi kasta, loo dej
 | `Assets`, `Liabilities`, `Equity` | Dakhliga, kharashaadka, `Net profit (loss)` |
 | Xaalad taariikh gaar ah | Wadar muddo gudaheed |
 
-Xisaabaha iyo sida ay u kala horreeyaan waxay ka yimaadaan [shaxdaada xisaabaha](/accountants/chart-of-accounts/).
+Xisaabaha iyo sida ay u kala horreeyaan waxay ka yimaadaan [liiskaaga xisaabaha](/accountants/chart-of-accounts/).
 
 ## Sida loo akhriyo
 
@@ -22,14 +22,14 @@ Ku bilow shan tiro.
 | `Cash & cash equivalents` | Inta lacag ah ee aad haysato |
 | `Accounts receivable` | Inta aad macaamiisha ku leedahay |
 | `Accounts payable` | Inta ay iibiyeyaashu kugu leeyihiin |
-| Wadarta `Equity` | Waxa mulkiilayaasha u hari lahaa haddii wax kasta la iibiyo, deyn kastana lagu bixiyo qiimaha buugga |
+| Wadarta `Equity` | Waxa milkiilayaasha u hari lahaa haddii wax kasta la iibiyo, deyn kastana lagu bixiyo qiimaha buugga |
 
 Laba hubin oo muujinaya in buugaagtu hagaagsan yihiin:
 
 - Hanti = Deymo + Raasumaal. Tani mar walba waa run Manager dhexdiisa.
-- Ma jiro sadar `Suspense` ah. Haddii uu jiro, wax baan dhammaystirnayn: eeg [Xisaabta "Xisaab ku meel gaar"](/accountants/suspense/).
+- Ma jiro sadar `Suspense` ah. Haddii uu jiro, wax baan dhammaystirnayn: eeg [Xisaabta ku meel gaarka ah](/accountants/suspense/).
 
-Haddii ereyadani kugu cusub yihiin, akhri [Xisaabaadka oo toban daqiiqo lagu barto](/concepts/the-big-picture/).
+Haddii ereyadani kugu cusub yihiin, akhri [Xisaabaadka oo toban daqiiqo lagu baranayo](/concepts/the-big-picture/).
 
 ## Tiro kastaa waa xiriiriye
 
@@ -39,11 +39,11 @@ Guji haraa kasta si aad u aragto waxa uu ka kooban yahay.
 - Xisaab kharash → dhaqdhaqaaq kasta oo lagu qoray.
 - `Retained earnings` → qoraallada dakhliga iyo kharashaadka ee ka dambeeya.
 
-Badhanka `Transactions` wuxuu taxayaa qoraal xisaabeed kasta oo ganacsiga ku jira.
+Badhanka `Transactions` (dhaqdhaqaaqyada) wuxuu taxayaa qoraal xisaabeed kasta oo ganacsiga ku jira.
 
 ## Deji muddada
 
-Ganacsi cusub wuxuu muujiyaa wax kasta oo weligood la geliyey. Taasi way ku habboon tahay sannadka koowaad. Intaas kadib, dhinaca faa'iidada iyo khasaaraha wuxuu muujin lahaa dhammaan sannadaha oo la isku daray, sidaas darteed muddo ayaad dejinaysaa.
+Ganacsi cusub wuxuu muujiyaa wax kasta oo weligood la geliyey. Taasi way ku habboon tahay sannadka koowaad. Intaas kaddib, dhinaca faa'iidada iyo khasaaraha wuxuu muujin lahaa dhammaan sannadaha oo la isku daray, sidaas darteed muddo ayaad dejinaysaa.
 
 1. Tabka `Summary` ka guji `Edit`, oo ku yaal cinwaanka dhinaciisa.
 2. Calaamadee `Show balances for specified period`.
@@ -70,7 +70,7 @@ Haddii aad gelisay qaansheegyo hore oo aan la bixin oo taariikhdoodu ka horreyso
 
 ## Dakhliga harsan iyo faa'iidada saafiga ah
 
-`Retained earnings` ee bidixda ku yaal waxaa horeba ugu jirta `Net profit (loss)` ee midigta lagu muujiyey. Faa'iidada waxaa iska leh mulkiilayaasha, sidaas darteed waa qayb ka mid ah raasumaalka laga bilaabo marka la kasbado. Manager ma laha tallaabo "wareejisa" dhammaadka sannadka.
+`Retained earnings` ee bidixda ku yaal waxaa horeba ugu jirta `Net profit (loss)` ee midigta lagu muujiyey. Faa'iidada waxaa iska leh milkiilayaasha, sidaas darteed waa qayb ka mid ah raasumaalka laga bilaabo marka la kasbado. Manager ma laha tallaabo “wareejisa” dhammaadka sannadka.
 
 ## Soo Koobid ma aha warbixin aad dirto
 

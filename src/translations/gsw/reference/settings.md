@@ -1,6 +1,7 @@
 ---
 title: "Alle Einstellungen"
 description: "Referenz: alles im Reiter «Einstellungen» in der angezeigten Reihenfolge, mit seiner Funktion und der Anleitung, die es erklärt."
+sourceHash: "6cd77df801e3"
 ---
 Der Reiter `Settings` zeigt Kacheln in alphabetischer Reihenfolge. Die verwendeten stehen oben; die noch nicht verwendeten stehen ausgegraut unter einer Linie. Einige erscheinen nur, wenn ein Reiter eingeschaltet ist, von dem sie abhängen.
 

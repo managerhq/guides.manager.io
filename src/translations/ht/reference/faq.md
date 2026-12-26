@@ -2,6 +2,7 @@
 title: "Kesyon ak pwoblèm ki pi kouran"
 navTitle: "Kesyon kouran"
 description: "Repons kout pou kesyon moun poze pi souvan, chak ak yon lyen ki mennen nan gid konplè a."
+sourceHash: "2faf14128f93"
 ---
 ## Premye pa
 

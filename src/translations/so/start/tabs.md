@@ -59,10 +59,10 @@ Tabyo yar waxay sidoo kale ka dhigan yihiin barnaamij ka fudud meel kasta oo kal
 | `Payments` | Lacagta la bixiyay | `Bank and Cash Accounts` |
 | `Inter Account Transfers` | Lacag laga wareejiyay xisaabahaaga dhexdooda | `Bank and Cash Accounts` |
 | `Bank Reconciliations` | Is-barbardhigga diiwaannadaada iyo bayaannada bangiga | `Bank and Cash Accounts` |
-| `Expense Claims` | Kharashyo ganacsi oo qof jeebkiisa ka bixiyay | |
+| `Expense Claims` | Kharashaad ganacsi oo qof jeebkiisa ka bixiyay | |
 | `Customers` | Dadka iyo ganacsiyada aad deyn wax uga iibiso | |
-| `Sales Quotes` | Dalacaadaha qiimaha ee aad macaamiisha u dirto | `Customers` |
-| `Sales Orders` | Dalabyada ay macaamiishu soo gudbiyeen | `Customers` |
+| `Sales Quotes` | Qiimaynnada aad macaamiisha u dirto | `Customers` |
+| `Sales Orders` | Amarrada ay macaamiishu soo gudbiyeen | `Customers` |
 | `Sales Invoices` | Qaansheegyada aad macaamiisha u dirto | `Customers` |
 | `Credit Notes` | Dhimista waxa macmiil lagu leeyahay | `Sales Invoices` |
 | `Late Payment Fees` | Khidmado lagu soo rogo qaansheegyada wakhtigoodii dhaafay | `Sales Invoices` |
@@ -70,8 +70,8 @@ Tabyo yar waxay sidoo kale ka dhigan yihiin barnaamij ka fudud meel kasta oo kal
 | `Billable Time` | Saacadaha macaamiisha loo shaqeeyay, oo mar dambe la qaansheegayo | `Sales Invoices` |
 | `Withholding Tax Receipts` | Shahaadooyinka canshuurta ay macaamiishu ka hayeen bixinnada | `Sales Invoices` |
 | `Suppliers` | Dadka iyo ganacsiyada aad deyn wax uga soo iibsato | |
-| `Purchase Quotes` | Dalacaadaha qiimaha ee aad iibiyeyaasha ka hesho ama ka codsato | `Suppliers` |
-| `Purchase Orders` | Dalabyada aad iibiyeyaasha u dirto | `Suppliers` |
+| `Purchase Quotes` | Qiimaynnada aad iibiyeyaasha ka hesho ama ka codsato | `Suppliers` |
+| `Purchase Orders` | Amarrada aad iibiyeyaasha u dirto | `Suppliers` |
 | `Purchase Invoices` | Qaansheegyada aad iibiyeyaasha ka hesho | `Suppliers` |
 | `Debit Notes` | Dhimista waxa iibiye kugu leeyahay | `Purchase Invoices` |
 | `Goods Receipts` | Alaab ka timid iibiyeyaasha | `Suppliers` |
@@ -79,7 +79,7 @@ Tabyo yar waxay sidoo kale ka dhigan yihiin barnaamij ka fudud meel kasta oo kal
 | `Inventory Transfers` | Kayd laga wareejiyay goob loona wareejiyay goob kale | `Inventory Items` |
 | `Inventory Write-offs` | Kayd lumay, waxyeelloobay ama la isticmaalay | `Inventory Items` |
 | `Production Orders` | U beddelidda agabka alaab dhammaystiran | `Inventory Items` |
-| `Projects` | Dakhliga iyo kharashyada shaqo kasta oo gaar ah | |
+| `Projects` | Dakhliga iyo kharashaadka shaqo kasta oo gaar ah | |
 | `Employees` | Dadka aad mushaharka siiso | |
 | `Payslips` | Waxa shaqaale kastaa kasbaday muddo mushahar | `Employees` |
 | `Investments` | Saamiyo iyo dammaanado kale oo uu ganacsigu haysto | |
@@ -88,10 +88,10 @@ Tabyo yar waxay sidoo kale ka dhigan yihiin barnaamij ka fudud meel kasta oo kal
 | `Intangible Assets` | Barnaamijyo kombiyuutar, shatiyo, xuquuqda hal-abuurka | |
 | `Amortization Entries` | Dhammaanshaha sannadlaha ah ee hantida aan la taaban karin | `Intangible Assets` |
 | `Capital Accounts` | Saamiga milkiile kastaa ku leeyahay ganacsiga | |
-| `Special Accounts` | Amaahyo, deebaajiyo iyo xisaabo kale oo aad tiro badan uga baahan tahay | |
+| `Special Accounts` | Amaahyo, carbuunno iyo xisaabo kale oo aad tiro badan uga baahan tahay | |
 | `Journal Entries` | Debit iyo kredit gacanta lagu qoro | Had iyo jeer wuu shidan yahay |
-| `Folders` | Isu-ururinta diiwaannada isku xidhan | |
+| `Folders` | Isu-ururinta diiwaannada isku xiran | |
 | `Reports` | Dhammaan warbixinnada | Had iyo jeer wuu shidan yahay |
 | `Settings` | Dejinta | Had iyo jeer wuu shidan yahay |
 
-Tab kasta waxaa lagu sharraxay hage isaga u gaar ah. Xidhiidhiyeyaasha ka eeg [Tab kasta](/reference/tabs/).
+Tab kasta waxaa lagu sharraxay hage isaga u gaar ah. Xiriiriyeyaasha ka eeg [Tab kasta](/reference/tabs/).

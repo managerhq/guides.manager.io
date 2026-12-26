@@ -1,6 +1,7 @@
 ---
 title: "Lieferanten bezahlen"
 description: "Erfassen Sie die Zahlung von Kreditorenrechnungen, Teilzahlungen, Vorauszahlungen und Verrechnungen."
+sourceHash: "f6985db32757"
 ---
 Wenn Sie die Rechnung eines Lieferanten bezahlen, erfassen Sie eine Zahlung auf `Accounts payable`. Der Aufwand wurde schon gebucht, als Sie die Kreditorenrechnung erfasst haben. Die Zahlung darf deshalb nicht noch einmal auf ein Aufwandkonto gehen.
 

@@ -1,6 +1,7 @@
 ---
 title: "Pwofi se pa lajan kach"
 description: "Poukisa yon biznis ki fè pwofi ka manke lajan, sa baz akimilasyon ak baz trezori vle di, ak kijan Manager kite ou wè toude."
+sourceHash: "eaab2c916b02"
 ---
 Moun ki fèk gen biznis souvan gade balans labank lan pou jije kijan biznis la ap mache. Se pa bon chif pou sa. Yon biznis ka fè pwofi epi manke lajan kach, oswa ap pèdi lajan pandan balans labank li byen gra.
 

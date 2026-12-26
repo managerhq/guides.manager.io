@@ -10,17 +10,17 @@ description: "په Manager کې د یوه ریښتیني کاروبار د تن�
 | ګام | چېرته | لارښود |
 |---|---|---|
 | د کاروبار نوم، پته او لوګو دننه کړئ | `Settings` → `Business Details` | [نصبول او د کاروبار جوړول](/start/install/) |
-| بنسټیز اسعار وټاکئ | `Settings` → `Currencies` → `Base Currency` | [د اسعارو تنظیمول](/currencies/setup/) |
+| اساسي اسعار وټاکئ | `Settings` → `Currencies` → `Base Currency` | [د اسعارو تنظیمول](/currencies/setup/) |
 | د نېټې او شمېرو فارمټونه وټاکئ | `Settings` → `Date & Number Format` | |
 | هغه ټبونه فعال کړئ چې اړتیا ورته لرئ | `Customize` | [خپل ټبونه وټاکئ](/start/tabs/) |
-| د خپل هېواد د مالیې تنظیمات نصب کړئ، که موجود وي | په پورتنۍ پټۍ کې `Extensions` | [اضافي برخې](/customize/extensions/) |
+| د خپل هېواد د مالیې تنظیمات نصب کړئ، که موجود وي | په پورتنۍ پټۍ کې `Extensions` | [توسیعې](/customize/extensions/) |
 
 ## چوکاټ جوړ کړئ
 
 | ګام | چېرته | لارښود |
 |---|---|---|
 | د عاید او لګښت حسابونه جوړ کړئ | `Settings` → `Chart of Accounts` | [د حسابونو چارټ](/accountants/chart-of-accounts/) |
-| د مالیې کوډونه جوړ کړئ، که مالیه اخلئ یا یې بېرته غواړئ | `Settings` → `Tax Codes` | [د مالیې کوډونه](/tax/tax-codes/) |
+| ټیکس کوډونه جوړ کړئ، که مالیه اخلئ یا یې بېرته غواړئ | `Settings` → `Tax Codes` | [ټیکس کوډونه](/tax/tax-codes/) |
 | بانکي او نغدي حسابونه اضافه کړئ | `Bank and Cash Accounts` | [بانکي او نغدي حسابونه](/banking/bank-accounts/) |
 | مالکان اضافه کړئ | `Capital Accounts` | [د سرمایې حسابونه](/assets/capital-accounts/) |
 | پېرودونکي او عرضه کوونکي اضافه کړئ | `Customers`، `Suppliers` | [پېرودونکي](/sales/customers/)، [عرضه کوونکي](/purchases/suppliers/) |
@@ -37,27 +37,27 @@ description: "په Manager کې د یوه ریښتیني کاروبار د تن�
 | ګام | چېرته |
 |---|---|
 | بانکي بیلانسونه | `Settings` → `Starting Balances` → `Bank and Cash Accounts` |
-| د پېرودونکو نه تادیه شوي بلونه | هر یو په `Sales Invoices` کې له خپلې اصلي نېټې سره دننه کړئ |
-| د عرضه کوونکو نه تادیه شوي بلونه | هر یو په `Purchase Invoices` کې له خپلې اصلي نېټې سره دننه کړئ |
+| د پېرودونکو نه تادیه شوي انوایسونه | هر یو په `Sales Invoices` کې له خپلې اصلي نېټې سره دننه کړئ |
+| د عرضه کوونکو نه تادیه شوي انوایسونه | هر یو په `Purchase Invoices` کې له خپلې اصلي نېټې سره دننه کړئ |
 | د موجودۍ مقدارونه او لګښت | `Settings` → `Starting Balances` → `Inventory Items` |
 | ثابتې شتمنۍ: لګښت او تر اوسه استهلاک | `Settings` → `Starting Balances` → `Fixed Assets` |
-| پورونه، د مالکانو بیلانسونه او د بیلانس شیټ نور حسابونه | `Settings` → `Starting Balances` |
+| پورونه، د مالکانو بیلانسونه او د بیلنس شیټ نور حسابونه | `Settings` → `Starting Balances` |
 
-بشپړې لارښوونې په [لومړني بیلانسونه](/accountants/starting-balances/) کې دي.
+بشپړې لارښوونې په [پیلني بیلانسونه](/accountants/starting-balances/) کې دي.
 
 ## سندونه سم ښکاره کړئ
 
 | ګام | چېرته | لارښود |
 |---|---|---|
-| د بلونو اتومات شمېرې او د تادیې پیش فرض شرایط فعال کړئ | د `Sales Invoices` په ټب کې `Form Defaults` | [لېستونه او ډله ییز وسایل](/customize/lists-and-bulk-tools/) |
-| په بلونو کې د تادیې لارښوونې اضافه کړئ | `Settings` → `Footers` | [تېمونه او فوټرونه](/customize/themes-and-footers/) |
+| د انوایسونو اتومات شمېرې او د تادیې ډیفالټ شرایط فعال کړئ | د `Sales Invoices` په ټب کې `Form Defaults` | [لېستونه او ډله ییزې وسیلې](/customize/lists-and-bulk-tools/) |
+| په انوایسونو کې د تادیې لارښوونې اضافه کړئ | `Settings` → `Footers` | [تېمونه او فوټرونه](/customize/themes-and-footers/) |
 | برېښنالیک تنظیم کړئ | `Settings` → `Email Settings` | [برېښنالیک](/customize/email/) |
 
 ## خپل کار خوندي کړئ
 
 | ګام | لارښود |
 |---|---|
-| یو بیک اپ جوړ کړئ، او پرېکړه وکړئ چې څو وخت وروسته به یې جوړوئ | [بیک اپ او بېرته راګرځول](/admin/backup/) |
+| یو بیک اپ جوړ کړئ، او پرېکړه وکړئ چې څو وخت وروسته به یې جوړوئ | [بیک اپ اخیستل او بېرته راګرځول](/admin/backup/) |
 | د سرور یا کلاوډ په نسخه کې کارنان اضافه کړئ او وټاکئ چې هر یو څه کولای شي | [کارنان او اجازې](/admin/users-and-permissions/) |
 
 ## ویې ګورئ

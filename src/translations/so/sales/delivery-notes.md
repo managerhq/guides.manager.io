@@ -28,12 +28,12 @@ Shid `Delivery Notes`. Habka caadiga ah waa inaad ka bilowdo qaansheegta ama ama
 | Goob | Waxa la geliyo |
 |---|---|
 | `Delivery date` | Goorta ay alaabtu baxday |
-| `Reference` | Lambarka qoraal-dhiibiska |
+| `Reference` | Lambarka qoraalka dhiibista |
 | `From` | Goobta kaydka ee ay alaabtu ka baxday |
 | `To` | Macmiilka |
 | `Order number`, `Invoice number` | Xiriirrada amarka iibka iyo qaansheegta iibka |
 | `Delivery address` | Waxaa laga soo qaataa diiwaanka macmiilka |
-| Xariiqyada | `Item`, `Description`, `Qty` |
+| Sadarrada | `Item`, `Description`, `Qty` |
 
 Waxyaabaha ay tahay inaad ka ogaato foomka:
 
@@ -41,7 +41,7 @@ Waxyaabaha ay tahay inaad ka ogaato foomka:
 - Qoraal-dhiibis wuxuu alaab ka qaadaa hal goob kayd. Alaab laba goobood ka baxaysa waxay u baahan tahay laba qoraal-dhiibis.
 - Xiriirka amarka iibka ayaa Manager u suurtageliya inuu xisaabiyo `Delivery Status` ee amarka. `Copy to` ayaa xiriirrada kuu buuxiya. Haddii aad qoraal-dhiibis eber ka qorto, adigu dooro amarka iyo qaansheegta.
 - `Custom title` wuxuu beddelaa magaca dukumentiga, tusaale ahaan “Liiska Xirmooyinka”.
-- Alaabta ka soo noqonaysa macmiilka: geli qoraal-dhiibis leh `Qty` taban oo la socda [warqadda kredit](/sales/credit-notes/), haddii aan warqadda kredit laga calaamadeyn `Also acts as delivery note`.
+- Alaabta ka soo noqonaysa macmiilka: geli qoraal-dhiibis leh `Qty` taban oo la socda [ogeysiiska kredit-ka](/sales/credit-notes/), haddii aan ogeysiiska kredit-ka laga calaamadeyn `Also acts as delivery note`.
 
 ## Waxa uu sameeyo
 

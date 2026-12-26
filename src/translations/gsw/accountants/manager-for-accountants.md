@@ -1,6 +1,7 @@
 ---
 title: "Manager für Treuhänder"
 description: "Was an Manager anders ist, wenn Sie die doppelte Buchhaltung bereits kennen. Das Hauptbuch, Kontrollkonten, der Jahresabschluss und die Dinge, die Sie überraschen werden."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Wenn Sie schon mit anderen Buchhaltungsprogrammen gearbeitet haben, wird Ihnen das meiste in Manager vertraut vorkommen. Einige Grundsatzentscheide sind aber so anders, dass es sich lohnt, sie zu kennen, bevor Sie anfangen. Diese Seite zählt sie auf und verweist auf die Einzelheiten.
 
@@ -79,5 +80,5 @@ Eröffnungssaldi werden unter `Settings` → `Starting Balances` erfasst. Sie li
 | Das Hauptbuch für ein einzelnes Konto sehen | Klicken Sie auf `Summary` auf seinen Saldo, oder `Reports` → `General Ledger Transactions` |
 | Eine Korrekturbuchung erfassen | `Journal Entries` |
 | Sehen, was ein Dokument bucht | [Was jede Transaktion bucht](/reference/postings/) |
-| Eine Periode sperren | `Settings` → `Lock Date` |
+| Eine Periode sperren | `Settings` → `Lock Date` (das Sperrdatum) |
 | Sehen, wer was geändert hat | `History`, oben rechts innerhalb des Unternehmens |

@@ -1,6 +1,7 @@
 ---
 title: "Pwofi ak pèt sou chanj"
 description: "Kote chif ki nan kont pwofi (pèt) sou chanj lan soti, diferans ant reyalize ak poko reyalize, epi kijan pou verifye l."
+sourceHash: "4ab156596423"
 ---
 Si ou gen balans an deviz etranje, deklarasyon pèt ak pwofi ou gen yon liy ki rele `Foreign exchange gains (losses)`. Ou pa janm anrejistre anyen ladan l ou menm. Paj sa a eksplike kijan Manager rive jwenn chif la.
 

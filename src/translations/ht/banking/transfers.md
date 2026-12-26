@@ -1,6 +1,7 @@
 ---
 title: "Transfè ant kont"
 description: "Deplase lajan ant pwòp kont labank ak kont lajan kach ou yo san sa pa sanble ak yon revni oswa yon depans."
+sourceHash: "5e8de1d3eefe"
 ---
 Lè ou deplase lajan soti nan youn nan kont ou yo pou ale nan yon lòt, sa pa fè biznis la ni pi rich ni pi pòv. Li pa dwe parèt kòm revni nan yon kont ak kòm depans nan lòt la. Manager gen yon dokiman pou sa: transfè ant kont.
 

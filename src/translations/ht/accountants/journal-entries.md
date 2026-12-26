@@ -1,6 +1,7 @@
 ---
 title: "Antre jounal"
 description: "Kilè pou ou sèvi ak yon antre jounal, kilè pou ou pa sèvi avè l, kijan pou ou ranpli fòm nan, ak ajisteman ki kouran ak egzanp detaye."
+sourceHash: "f523927e0799"
 ---
 Yon antre jounal se sèl kote nan Manager ou tape debi ak kredi ou menm. Li la pou ajisteman okenn lòt dokiman pa kouvri.
 
@@ -71,7 +72,7 @@ Yon sipò pou yon nouvo kamyon te koute 100.00 ak 10% taks ladan l, epi li te an
 | Kont | Taks Kòd | Debi | Kredi |
 |---|---|--:|--:|
 | Aktif fiks, nan pri achat → kamyon an | | 100.00 | |
-| Depans machin | 10% | | 100.00 |
+| Depans veyikil a motè | 10% | | 100.00 |
 
 `For tax purposes, this is` → `purchase or purchase adjustment`. Pri kamyon an monte 100.00. Depans lan desann 90.91, ki se sa ki te pase ladan l okòmansman, epi 9.09 taks ki te reklame a anile.
 :::
@@ -162,8 +163,8 @@ Pwofi 60,000 pou ane a pataje egal ant de asosye.
 | Kont | Debi | Kredi |
 |---|--:|--:|
 | Benefis non repati | 60,000.00 | |
-| Kont Kapital → Asosye A → Pati nan pwofi | | 30,000.00 |
-| Kont Kapital → Asosye B → Pati nan pwofi | | 30,000.00 |
+| Kont Kapital → Asosye A → Pataj Benefis | | 30,000.00 |
+| Kont Kapital → Asosye B → Pataj Benefis | | 30,000.00 |
 
 Gade [Kont kapital](/assets/capital-accounts/).
 

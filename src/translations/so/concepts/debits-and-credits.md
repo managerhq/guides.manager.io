@@ -2,13 +2,13 @@
 title: "Debit iyo kredit"
 description: "Waxa ay labada erey ka dhigan yihiin, hal xeer oo xaalad kasta daboolaya, iyo kedis kaa caawinaya inaad xusuusato."
 ---
-Debit iyo kredit waa labada dhinac ee qoraal kasta oo xisaabeed. Dadku way ku wareeraan sababtoo ah hadalka maalinlaha ahi ereyadan si kale ayuu u isticmaalaa ("xisaabtaada kredit ayaannu u gelinnay" waxay u egtahay war wanaagsan). Buug-haynta dhexdeeda ma laha macne wanaagsan iyo mid xun midna. Waa uun **bidix** iyo **midig**.
+Debit iyo kredit waa labada dhinac ee qoraal kasta oo xisaabeed. Dadku way ku wareeraan sababtoo ah hadalka maalinlaha ahi ereyadan si kale ayuu u isticmaalaa (“xisaabtaada kredit ayaannu u gelinnay” waxay u egtahay war wanaagsan). Buug-haynta dhexdeeda ma laha macne wanaagsan iyo mid xun midna. Waa uun **bidix** iyo **midig**.
 
 ## Xeerka
 
 Qoraal xisaabeed wuxuu taxaa xisaabo, mid kastana qaddar ayuu u dhigaa dhinaca debit ama dhinaca kredit. Wadarta debit-yadu waa inay la mid noqotaa wadarta kredit-yada.
 
-Dhinaca xisaab kordhiya wuxuu ku xidhan yahay nooca xisaabta:
+Dhinaca xisaab kordhiya wuxuu ku xiran yahay nooca xisaabta:
 
 | Nooca xisaabta | Waxay ku korodhaa | Waxay ku yaraataa |
 |---|---|---|
@@ -18,7 +18,7 @@ Dhinaca xisaab kordhiya wuxuu ku xidhan yahay nooca xisaabta:
 | Raasumaal | Kredit | Debit |
 | Dakhli | Kredit | Debit |
 
-Hal hab oo maskaxda lagu hayo: **hantida iyo kharashyadu waa meesha ay lacagtu tagtay, sidaas darteed waxay ku yaallaan dhinaca debit. Deymaha, raasumaalka iyo dakhligu waa meesha ay lacagtu ka timid, sidaas darteed waxay ku yaallaan dhinaca kredit.**
+Hal hab oo maskaxda lagu hayo: **hantida iyo kharashaadku waa meesha ay lacagtu tagtay, sidaas darteed waxay ku yaallaan dhinaca debit. Deymaha, raasumaalka iyo dakhligu waa meesha ay lacagtu ka timid, sidaas darteed waxay ku yaallaan dhinaca kredit.**
 
 <div data-widget="dc-rule"></div>
 
@@ -28,15 +28,15 @@ Jadwalku iskama yimaadin. Ka bilow isle'egta xisaabaadka:
 
 Hanti = Deymo + Raasumaal
 
-Faa'iidada waxaa iska leh milkiilayaasha, sidaas darteed ilaa inta raasumaalka lagu darayo, dakhligu wax buu ku kordhiyaa dhinaca midig, kharashyaduna way ka jaraan:
+Faa'iidada waxaa iska leh milkiilayaasha, sidaas darteed ilaa inta raasumaalka lagu darayo, dakhligu wax buu ku kordhiyaa dhinaca midig, kharashaadkuna way ka jaraan:
 
-Hanti = Deymo + Raasumaal + Dakhli − Kharashyo
+Hanti = Deymo + Raasumaal + Dakhli − Kharashaad
 
-Kharashyada u wareeji dhinaca kale:
+Kharashaadka u wareeji dhinaca kale:
 
-**Hanti + Kharashyo = Deymo + Raasumaal + Dakhli**
+**Hanti + Kharashaad = Deymo + Raasumaal + Dakhli**
 
-Noocyada xisaabta ee bidixda ku yaal waxay ku kordhaan debit, oo macnihiisu yahay "bidix". Noocyada midigta ku yaal waxay ku kordhaan kredit, oo macnihiisu yahay "midig". Maadaama qoraal kastaa leeyahay debit iyo kredit isle'eg, labada dhinac way isle'ekaadaan dhaqdhaqaaq kasta ka dib.
+Noocyada xisaabta ee bidixda ku yaal waxay ku kordhaan debit, oo macnihiisu yahay “bidix”. Noocyada midigta ku yaal waxay ku kordhaan kredit, oo macnihiisu yahay “midig”. Maadaama qoraal kastaa leeyahay debit iyo kredit isle'eg, labada dhinac way isle'ekaadaan dhaqdhaqaaq kasta ka dib.
 
 ## Akhrinta qoraal xisaabeed
 
@@ -47,7 +47,7 @@ Halkan waa iib 1,200 ah oo deyn ah, isagoo qoraal xisaabeed ah:
 | Deyn Kaa Maqan | 1,200.00 | |
 | Iibinta | | 1,200.00 |
 
-U akhri sidan: "Macmiilka waxaan hadda ku leenahay 1,200 oo dheeraad ah (hanti baa korodhay, sidaas darteed debit). Waxaan kasbannay 1,200 (dakhli baa korodhay, sidaas darteed kredit)."
+U akhri sidan: “Macmiilka waxaan hadda ku leenahay 1,200 oo dheeraad ah (hanti baa korodhay, sidaas darteed debit). Waxaan kasbannay 1,200 (dakhli baa korodhay, sidaas darteed kredit).”
 
 Iyo macmiilka oo bixinaya:
 
@@ -56,7 +56,7 @@ Iyo macmiilka oo bixinaya:
 | Lacag & kuwo la mid ah lacagta | 1,200.00 | |
 | Deyn Kaa Maqan | | 1,200.00 |
 
-"Haraaga bangigu wuu kordhay (debit u geli hanti). Macmiilka waxba kuma lihin hadda (kredit u geli hanti si aad hoos ugu dhigto)."
+“Haraaga bangigu wuu kordhay (debit u geli hanti). Macmiilka waxba kuma lihin hadda (kredit u geli hanti si aad hoos ugu dhigto).”
 
 ## Sababta uu bayaanka bangigaagu ugu muuqdo mid rogan
 
@@ -76,7 +76,7 @@ Saddex meelood ayaad uga baahan tahay:
 
 - **Diiwaangelinta joornaalka**, halkaas oo aad adigu debit iyo kredit ku qorto. Eeg [Diiwaangelinta joornaalka](/accountants/journal-entries/).
 - **Haraaga bilowga** ee xisaabaha qaarkood, halkaas oo uu Manager ku weydiinayo in haraagu yahay debit ama kredit. Hantidu waa debit. Deymaha iyo raasumaalku waa kredit.
-- **Akhrinta buugga guud (ledger).** Guji tiro kasta oo ku taal tabka `Summary`, Manager-na wuxuu taxayaa dhaqdhaqaaqyada ka dambeeya isagoo leh tiirarka `Debit` iyo `Credit`, oo ah debit iyo kredit.
+- **Akhrinta buugga guud (ledger).** Guji tiro kasta oo ku taal tabka `Summary`, Manager-na wuxuu taxayaa dhaqdhaqaaqyada ka dambeeya isagoo leh tiirarka `Debit` iyo `Credit`. Kuwani waa debit iyo kredit: magacyada shaashaddu erey ahaan waxay leeyihiin “midig” iyo “bidix”, laakiin tiirka hore waa debit (dhinaca bidix), kan labaadna waa kredit (dhinaca midig).
 
 ::: tip Hubin degdeg ah
 Haddii aadan hubin dhinaca uu qaddar ka tirsan yahay, weydii waxa ku dhacay xisaabta bangiga, sababtoo ah taasi way fududahay: lacagta soo gashaa waa debit, lacagta baxdaana waa kredit. Xisaabta kale waxay qaadanaysaa dhinaca ka soo horjeeda.

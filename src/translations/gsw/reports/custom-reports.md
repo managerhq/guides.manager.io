@@ -2,6 +2,7 @@
 title: "Benutzerdefinierte Berichte und erweiterte Abfragen"
 navTitle: "Benutzerdefinierte Berichte"
 description: "Erstellen Sie Ihren eigenen Bericht aus dem Hauptbuch oder Ihre eigene Ansicht einer beliebigen Liste, indem Sie Spalten, Filter, Sortierung und Gruppierung wählen."
+sourceHash: "1ab2f21e90d6"
 ---
 Wenn kein integrierter Bericht Ihre Frage beantwortet, bietet Manager zwei Werkzeuge, mit denen Sie Ihren eigenen gestalten können. Beide verwenden dieselben vier Bausteine:
 

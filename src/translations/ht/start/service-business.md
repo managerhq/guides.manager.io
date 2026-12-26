@@ -2,6 +2,7 @@
 title: "Konfigire yon biznis sèvis ak yon sèl moun"
 navTitle: "Yon biznis sèvis ak yon sèl moun"
 description: "Yon konfigirasyon pou travayè endepandan, konsiltan, moun metye ak lòt moun k ap travay pou tèt yo epi ki vann tan yo. Ki tab pou aktive, ki kont pou kreye, ak sa pou kite sou kote."
+sourceHash: "dbb04d141310"
 ---
 Konfigirasyon sa a bon pou ou si w ap travay pou tèt ou epi ou vann sèvis: yon kontab, yon avoka, yon konsiltan, yon plonbye, yon bòs chapant, yon teknisyen reparasyon, yon designer, yon devlopè. Ou pa kenbe estòk, ou pa gen anplwaye, anjeneral ou peye bagay yo lè ou achte yo, epi ou pa gen asosye.
 

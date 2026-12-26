@@ -76,7 +76,7 @@ Si joogto ah u kaydi **galka xogta oo dhan**: ganacsiyada, lifaaqyada iyo isticm
 3. Faylasha barnaamijka ku beddel nooca cusub. Haddii aad Docker isticmaasho, soo jiid (pull) sawirka cusub oo container-ka dib u abuur.
 4. Bilow server-ka.
 
-Galkaaga xogtu wuu ka gooni yahay barnaamijka, lamana taabto. Ganacsiyada waa la casriyeeyaa marka ugu horraysa ee la furo. Kadib dib uguma noqon kartid nooc ka da' weyn, waana sababta aad marka hore u kaydinayso.
+Galkaaga xogtu wuu ka gooni yahay barnaamijka, lamana taabto. Ganacsiyada waa la casriyeeyaa marka ugu horraysa ee la furo. Kaddib dib uguma noqon kartid nooc ka da' weyn, waana sababta aad marka hore u kaydinayso.
 
 ## Erayga sirta ah ee maamulaha oo la illoobay
 
@@ -88,4 +88,4 @@ Server-ku habkan ayuu qoraa mar kasta oo uu bilaabmo.
 
 ## Ka guuridda desktop-ka ee loo guurayo server-ka
 
-Ganacsi kasta: `Backup` oo desktop-ka ah, kadibna `Add Business` → `Import Business` oo server-ka ah. Eeg [U wareeji ganacsi](/admin/moving-data/).
+Ganacsi kasta: `Backup` oo desktop-ka ah, kadibna `Add Business` → `Import Business` (soo geli ganacsi) oo server-ka ah. Eeg [U wareeji ganacsi](/admin/moving-data/).

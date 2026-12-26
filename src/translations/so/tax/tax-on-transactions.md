@@ -1,6 +1,6 @@
 ---
 title: "Canshuurta dhaqdhaqaaqyada"
-description: "Sida xeer canshuureed loo dul dhigo sadar, cadadyada ay canshuurtu ku jirto iyo kuwa aanay ku jirin, iyo halka sanduuqa calaamadintu ku kala duwan yahay dukumiintiyada."
+description: "Sida xeer canshuureed loo dul dhigo sadar, cadadyada ay canshuurtu ku jirto iyo kuwa aanay ku jirin, iyo halka sanduuqa calaamadintu ku kala duwan yahay dukumentiyada."
 ---
 Marka aad haysato ugu yaraan hal [xeer canshuureed](/tax/tax-codes/), tiir `Tax Code` ah ayaa ka soo muuqda sadarrada dhaqdhaqaaqyadaada. Sadar u dooro xeer, Manager-na wuxuu xisaabinayaa canshuurta sadarkaas.
 
@@ -19,19 +19,19 @@ Xisaabinta, cadad ah 110 oo heerkiisu yahay 10%:
 
 Canshuurta waxaa lagu xisaabiyaa oo lagu soo koobaa sadar kasta.
 
-## Sanduuqa calaamadintu wuu ku kala duwan yahay dukumiintiyada
+## Sanduuqa calaamadintu wuu ku kala duwan yahay dukumentiyada
 
 Tani dad badan ayay khalad gelisaa.
 
-| Dukumiintiga | Cadadyada waxaa loola dhaqmaa sidii | Si aad u beddesho, calaamadee |
+| Dukumentiga | Cadadyada waxaa loola dhaqmaa sidii | Si aad u beddesho, calaamadee |
 |---|---|---|
-| Qiimeynta iibka, amarrada iibka iyo qaansheegyada iibka; wargelinta deynta (credit note) | Canshuurtu **kuma jirto** | `Amounts are tax inclusive` |
-| Qiimeynta iibsiga, amarrada iibsiga iyo qaansheegyada iibsiga; ogeysiisyada debit (debit note) | Canshuurtu **kuma jirto** | `Amounts are tax inclusive` |
-| Sheegashooyinka kharashka | Canshuurtu **kuma jirto** | `Amounts are tax inclusive` |
-| Rasiidyada iyo lacag-bixinnada | Canshuurtu **way ku jirtaa** | `Amounts are tax exclusive` |
+| Qiimaynta iibka, amarrada iibka iyo qaansheegyada iibka; ogeysiisyada kredit-ka | Canshuurtu **kuma jirto** | `Amounts are tax inclusive` |
+| Qiimaynta iibsashada, amarrada iibsashada iyo qaansheegyada iibsashada; ogeysiisyada debit-ka | Canshuurtu **kuma jirto** | `Amounts are tax inclusive` |
+| Dalabyada kharashka | Canshuurtu **kuma jirto** | `Amounts are tax inclusive` |
+| Rasiidyada iyo bixinnada | Canshuurtu **way ku jirtaa** | `Amounts are tax exclusive` |
 | Diiwaangelinta joornaalka | Canshuurtu **way ku jirtaa**, had iyo jeer | – |
 
-Sababtu waa tan: qaansheeg waxaa badanaa laga dhisaa qiimayaal canshuurta ka horreeya. Rasiid ama lacag-bixin wuxuu ka bilaabmaa cadadka dhab ahaan bangiga ka dhaqaaqay, kaas oo ay canshuurtu ku jirto.
+Sababtu waa tan: qaansheeg waxaa badanaa laga dhisaa qiimayaal canshuurta ka horreeya. Rasiid ama bixin wuxuu ka bilaabmaa cadadka dhab ahaan bangiga ka dhaqaaqay, kaas oo ay canshuurtu ku jirto.
 
 Haddii aad had iyo jeer hal hab u shaqayso, sanduuqa calaamadinta ku deji `Form Defaults` ee tabkaas.
 
@@ -45,7 +45,7 @@ Cadadka saafiga ahi wuxuu tagaa xisaabta sadarka ku taal. Canshuurtu waxay tagta
 
 Iib 100 ah oo lagu daray 10% canshuur ah:
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Deyn Kaa Maqan | 110.00 | |
 | Iibinta | | 100.00 |
@@ -53,7 +53,7 @@ Iib 100 ah oo lagu daray 10% canshuur ah:
 
 Iibsi 100 ah oo lagu daray 10% canshuur ah:
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Dayactir | 100.00 | |
 | Canshuur la bixi karo | 10.00 | |
@@ -63,24 +63,24 @@ Labadaba ka dib, `Tax payable` waa eber: 10 ayaad ururisay, 10-na waad bixisay.
 
 ## Sadarrada aanad ku isticmaalin xeer canshuureed
 
-- **Bixinta qaansheeg.** Sadar rasiid ama lacag-bixin ah oo ku socda `Accounts receivable` ama `Accounts payable` ma laha xeer canshuureed. Canshuurta waxaa lagu xalliyay qaansheegta.
+- **Bixinta qaansheeg.** Sadar rasiid ama bixin ah oo ku socda `Accounts receivable` ama `Accounts payable` ma laha xeer canshuureed. Canshuurta waxaa lagu xalliyay qaansheegta.
 - **Lacag aan iib ama iibsi ahayn:** wareejinno, amaahyo, lacagta milkiilaha, mushaharka.
-- **Bixinta hay'adda canshuuraha.** Taasi waa lacag-bixin ku socota `Tax payable` oo aan lahayn xeer canshuureed.
+- **Bixinta hay'adda canshuuraha.** Taasi waa bixin ku socota `Tax payable` oo aan lahayn xeer canshuureed.
 - **Iibsiyada aanad canshuurta ka sheegan karin.** Geli cadadka oo dhan adiga oo aan xeer canshuureed raacin, si canshuurtu u noqoto qayb ka mid ah kharashka.
 
-## Kharashyada qayb ahaan shakhsi ah
+## Kharashaadka qayb ahaan shakhsi ah
 
 Marka qayb ka mid ah iibsi loogu talagalay isticmaalka gaarka ah ee milkiilaha, canshuurta qaybtaas badanaa lama sheegan karo. Iibsiga u kala qaybi laba sadar: saamiga ganacsiga oo leh xeerka canshuurta, iyo saamiga shakhsiga ah, ay canshuurtiisu ku jirto, oo aan lahayn xeer canshuureed laguna diiwaangeliyo milkiilaha.
 
 ::: example Shidaal 110 ah oo ay ku jirto 10% canshuur ah, badhkiisna shakhsi yahay
-Waxaa lagu geliyay lacag-bixin, halkaas oo cadadyada ay canshuurtu ku jirto:
+Waxaa lagu geliyay bixin, halkaas oo cadadyada ay canshuurtu ku jirto:
 
 | Sadarka | Xisaabta | Cadadka | Xeerka canshuurta |
 |---|---|--:|---|
 | Saamiga ganacsiga | Kharashka Baabuurta | 55.00 | GST 10% |
 | Saamiga shakhsiga ah | Xisaabta raasumaalka ee milkiilaha, sidii lacag uu la baxay | 55.00 | Midna |
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Kharashka Baabuurta | 50.00 | |
 | Canshuur la bixi karo | 5.00 | |
@@ -90,19 +90,19 @@ Waxaa lagu geliyay lacag-bixin, halkaas oo cadadyada ay canshuurtu ku jirto:
 Kaliya 5 ka mid ah 10-ka canshuurta ah ayaa la sheegtaa, warbixinnada canshuurtuna waxay muujinayaan iibsi 50 ah.
 :::
 
-Isla kala-qaybintaas ayaa ka shaqaysa qaansheegta iibsiga ama sheegashada kharashka. Xisaabiyahaaga weydii saamiga la oggol yahay.
+Isla kala-qaybintaas ayaa ka shaqaysa qaansheegta iibsashada ama dalabka kharashka. Xisaabiyahaaga weydii saamiga la oggol yahay.
 
 ## Canshuurta diiwaangelinta joornaalka
 
 Haddii sadar ka mid ah diiwaangelin joornaal ay tahay inuu ka muuqdo warbixinnada canshuurta, sii xeer canshuureed. Cadadka waxaa loola dhaqmaa sidii mid ay canshuurtu ku jirto, Manager-na canshuurta wuu ka soocaa. Isticmaal `For tax purposes, this is` si aad u sheegto in loo tirinayo iib ama iibsi.
 
-## Heerar isku-dhafan oo hal dukumiinti ku jira
+## Heerar isku-dhafan oo hal dukumenti ku jira
 
 Sadar kastaa wuxuu leeyahay xeer canshuureed u gaar ah, markaa hal qaansheeg waxay isku dari kartaa sadarro leh heerka caadiga ah, heerka la dhimay iyo heerka eberka ah.
 
-## Tiirka canshuurta ee dukumiintiyada la daabacay
+## Tiirka canshuurta ee dukumentiyada la daabacay
 
-Ka calaamadee `Show tax amount column` dukumiintiga si canshuurta sadar kasta loo daabaco. Wadarta xeer kasta oo canshuureed waxaa lagu daabacaa guntiisa.
+Ka calaamadee `Show tax amount column` dukumentiga si canshuurta sadar kasta loo daabaco. Wadarta xeer kasta oo canshuureed waxaa lagu daabacaa guntiisa.
 
 ## Canshuurta ku salaysan lacagta caddaanka ah
 

@@ -1,6 +1,7 @@
 ---
 title: "Glosè"
 description: "Mo kontablite ak tèm ki pwòp a Manager, eksplike nan youn oswa de fraz chak."
+sourceHash: "d3977723109e"
 ---
 Tèm ki ekri nan stil sa a, `this style`, se non ou wè sou ekran nan Manager.
 
@@ -196,7 +197,7 @@ Tout sa yo eksplike nan [Kantite Manager swiv yo](/inventory/quantities/).
 
 **Balans douvèti.** Sa yon kont te genyen lè ou te kòmanse sèvi ak Manager. Gade [Balans douvèti](/accountants/starting-balances/).
 
-**Liv oksilyè.** Anrejistreman detaye ki dèyè yon kont kontwòl: chak kliyan ki dèyè `Accounts receivable`.
+**Gran liv oksilyè.** Anrejistreman detaye ki dèyè yon kont kontwòl: chak kliyan ki dèyè `Accounts receivable`.
 
 **`Suspense`.** Kont ki resevwa montan Manager pa ka klase. Li ta dwe zewo. Gade [Kont An atant lan](/accountants/suspense/).
 

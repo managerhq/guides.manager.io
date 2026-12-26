@@ -1,6 +1,7 @@
 ---
 title: "Grundlagen der Lagerführung"
 description: "Was ein Inventarartikel ist, wie Sie ihn anlegen und was beim Einkauf und beim Verkauf geschieht."
+sourceHash: "8b1343ea0c40"
 ---
 Ein Inventarartikel ist etwas Greifbares, das Sie einkaufen oder herstellen, lagern und verkaufen. Manager führt darüber zwei Dinge nach: **wie viele** Sie haben und **was sie Sie gekostet haben**.
 

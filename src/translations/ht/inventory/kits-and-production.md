@@ -1,6 +1,7 @@
 ---
 title: "Kit ak kòmann pwodiksyon"
 description: "Vann plizyè itèm kòm yon sèl pakèt, epi transfòme materyo an pwodui fini."
+sourceHash: "874ed90b192b"
 ---
 De fonksyon okipe itèm ki fèt ak lòt itèm. Yo diferan sou yon sèl pwen: yon **kit** pa janm an estòk li menm, alòske yon **kòmann pwodiksyon** fè yon nouvo itèm ki an estòk.
 

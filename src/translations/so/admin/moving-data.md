@@ -36,7 +36,7 @@ Isku waafajinta galka xogtu waxay ku siinaysaa nuqul meel kale ku yaal. Manager 
 
 1. Kombiyuutarka hore: fur ganacsiga, guji `Backup`, calaamadee `Attachments` haddii aad isticmaasho, oo kaydi faylka.
 2. Faylka gaarsii kombiyuutarka cusub.
-3. Kombiyuutarka cusub: rakib Manager, kadibna `Add Business` → `Import Business`, oo dooro faylka.
+3. Kombiyuutarka cusub: rakib Manager, kadibna `Add Business` → `Import Business` (soo geli ganacsi), oo dooro faylka.
 
 Waxay ka shaqaysaa inta u dhexaysa Windows, macOS iyo Linux.
 
@@ -51,7 +51,7 @@ Isla labada tallaabo ayaa ganacsi u kala wareejiya daabacaadda desktop-ka, serve
 
 | Ka → ku | Xusuusin |
 |---|---|
-| Desktop → Cloud ama Server | Kadib ku dar isticmaalayaal kooxdaada ah. Jooji isticmaalka nuqulka desktop-ka, ama saar, si aanay cidna xog u gelin meesha khaldan |
+| Desktop → Cloud ama Server | Kaddib ku dar isticmaalayaal kooxdaada ah. Jooji isticmaalka nuqulka desktop-ka, ama saar, si aanay cidna xog u gelin meesha khaldan |
 | Cloud ama Server → Desktop | Akoonnada isticmaalayaashu qayb kama aha faylka ganacsiga, daabacaadda desktop-kuna ma laha soo-gelid |
 | Server → Cloud, ama hal server → mid kale | Akoonnada isticmaalayaashu lama socdaan: mar kale abuur. Oggolaanshaha loo dejiyey magac isticmaale kasta wuxuu ku kaydsan yahay ganacsiga, markaa wuu mar kale dhaqan galayaa marka isticmaale isla magacaas isticmaale leh ganacsiga la siiyo |
 
@@ -59,9 +59,9 @@ Isla labada tallaabo ayaa ganacsi u kala wareejiya daabacaadda desktop-ka, serve
 
 | Habaynta | Sida |
 |---|---|
-| Labadiinnuba waxaad isticmaashaan daabacaadda desktop-ka | Dir kayd. Xisaabiyahaagu wuu soo dejiyaa, wuu shaqeeyaa, wuxuuna kuu soo celiyaa kayd aad adigu soo dejiso. **Keliya midkiin ayaa xog gelin kara muddadaas**, sababtoo ah labada nuqul lama isku dari karo |
+| Labadiinnuba waxaad isticmaashaan daabacaadda desktop-ka | Dir kayd. Xisaabiyahaagu wuu soo geliyaa, wuu shaqeeyaa, wuxuuna kuu soo celiyaa kayd aad adigu soo geliso. **Keliya midkiin ayaa xog gelin kara muddadaas**, sababtoo ah labada nuqul lama isku dari karo |
 | Waxaad isticmaashaa cloud ama server | Xisaabiyahaaga ku dar isticmaale ahaan. Labadiinnuba isla ganacsiga ayaad ka shaqaynaysaan, isku mar haddii aad doontaan |
-| Xisaabiyahaagu wuxuu u baahan yahay oo keliya inuu eego | Dir kayd. Wuu soo dejiyaa si uu u eego, wuxuuna kuu soo diraa liis isbeddello ah oo aad samayso |
+| Xisaabiyahaagu wuxuu u baahan yahay oo keliya inuu eego | Dir kayd. Wuu soo geliyaa si uu u eego, wuxuuna kuu soo diraa liis isbeddello ah oo aad samayso |
 
 Si aad u hesho xisaabiye Manager yaqaan, eeg buugga tilmaamaha ee [www.manager.io](https://www.manager.io/accountants/).
 
@@ -70,8 +70,8 @@ Si aad u hesho xisaabiye Manager yaqaan, eeg buugga tilmaamaha ee [www.manager.i
 Si aad u tijaabiso wax khatar leh, ama aad u bilowdo ganacsi cusub oo leh isla habaynta mid jira:
 
 1. Samee kayd.
-2. Soo deji. Wuxuu u imanayaa sidii ganacsi labaad oo lambar ku leh magaciisa dabadiis.
-3. Magaca u beddel: fur oo guji `Rename` ee ku xiga magaca xagga sare ku yaal.
+2. Soo geli. Wuxuu u imanayaa sidii ganacsi labaad oo lambar ku leh magaciisa dabadiis.
+3. Magaca u beddel: fur oo guji `Rename` (magac beddel) ee ku xiga magaca xagga sare ku yaal.
 
 `Extensions` hoosteeda waxaa sidoo kale ku jira qalab habaynta, dhaqdhaqaaqyo la'aan, uga koobiyeeya ganacsi una gudbiya mid kale.
 

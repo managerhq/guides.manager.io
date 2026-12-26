@@ -1,6 +1,7 @@
 ---
 title: "Journaleinträge"
 description: "Wann Sie einen Journaleintrag verwenden und wann nicht, wie Sie das Formular ausfüllen, und häufige Korrekturbuchungen mit durchgerechneten Beispielen."
+sourceHash: "f523927e0799"
 ---
 Ein Journaleintrag ist die einzige Stelle in Manager, an der Sie Soll und Haben selbst eingeben. Er ist für Korrekturbuchungen gedacht, die kein anderes Dokument abdeckt.
 
@@ -157,7 +158,7 @@ Die Bank hat Ihrem Darlehenssaldo 85 Zinsen belastet.
 
 ### Den Gewinn unter Gesellschaftern aufteilen
 
-Der Jahresgewinn von 60,000 wird zu gleichen Teilen auf zwei Gesellschafter aufgeteilt.
+Der Jahresgewinn von 60,000 wird zu gleichen Teilen auf zwei Gesellschafter aufgeteilt. Er steht im Gewinnvortrag, den Manager «Rückstellungen» nennt.
 
 | Konto | Soll | Haben |
 |---|--:|--:|

@@ -56,33 +56,33 @@ Qiimayaasha caadiga ah ee ugu faa'iidada badan:
 
 | Tabka | Qiimaha caadiga ah |
 |---|---|
-| `Sales Invoices` | `Automatic reference` oo calaamadsan; shuruudahaaga caadiga ah ee `Due date`; lugta bogga oo leh faahfaahinta lacag-bixinta; `Also acts as delivery note` haddii aanad isticmaalin qoraallada dhiibista |
+| `Sales Invoices` | `Automatic reference` oo calaamadsan; shuruudahaaga caadiga ah ee `Due date`; qoraalka hoose oo leh faahfaahinta bixinta; `Also acts as delivery note` haddii aanad isticmaalin qoraallada dhiibista |
 | `Purchase Invoices` | `Also acts as goods receipt` haddii aanad isticmaalin qaadashada alaabta |
 | `Sales Quotes` | `Automatic reference`; maalmaha `Valid for` |
 | `Receipts`, `Payments` | Xisaabtaada bangiga ee ugu weyn |
-| Dukumiinti kasta | `Custom theme`; qiimayaal loogu talagalay goobaha gaarka ah |
+| Dukumenti kasta | `Custom theme`; qiimayaal loogu talagalay goobaha gaarka ah |
 
 Qiimayaasha caadiga ahi waxay saameeyaan diiwaannada cusub oo keliya. Si aad u beddesho kuwa hore u jiray, isticmaal `Batch Update`.
 
 Waxyaabaha ay tahay inaad ogaato:
 
-- `Form Defaults` wuxuu ku yaal liisaska diiwaannada iyo sidoo kale dukumiintiyada: `Customers`, `Suppliers`, `Inventory Items` iyo wixii la mid ah.
+- `Form Defaults` wuxuu ku yaal liisaska diiwaannada iyo sidoo kale dukumentiyada: `Customers`, `Suppliers`, `Inventory Items` iyo wixii la mid ah.
 - Taariikhi ma noqon karto qiime caadi ah. Diiwaannada cusubi waxay ku bilaabmaan taariikhda maanta.
-- `Clone` iyo `Copy to` waxay soo raaciyaan nuxurka dukumiintigii asalka ahaa, kaas oo markaas beddela qiimayaasha caadiga ah.
+- `Clone` iyo `Copy to` waxay soo raaciyaan nuxurka dukumentigii asalka ahaa, kaas oo markaas beddela qiimayaasha caadiga ah.
 
 ### Lambarrada tixraaca
 
-Goobta `Reference` ee dukumiintigu waxay qaadataa qoraal kasta: lambarkaaga, lambarka jeegga, lambarka qaansheegta iibiyaha. Taas beddelkeeda calaamadee `Automatic reference`, Manager-na wuxuu lambarka buuxinayaa markaad gujiso `Create`.
+Goobta `Reference` ee dukumentigu waxay qaadataa qoraal kasta: lambarkaaga, lambarka jeegga, lambarka qaansheegta iibiyaha. Taas beddelkeeda calaamadee `Automatic reference`, Manager-na wuxuu lambarka buuxinayaa markaad gujiso `Create`.
 
-Lambarka otomaatiga ahi wuxuu hal ka badan yahay lambarka ugu sarreeya ee hore loogu isticmaalay noocaas dukumiintiga ah. Si uu kan ugu sarreeya u helo, Manager wuxuu eegaa oo keliya tirooyinka ku jira tixraac kasta oo jira, wuuna iska indhatiraa xarfaha iyo calaamadaha qoraalka.
+Lambarka otomaatiga ahi wuxuu hal ka badan yahay lambarka ugu sarreeya ee hore loogu isticmaalay noocaas dukumentiga ah. Si uu kan ugu sarreeya u helo, Manager wuxuu eegaa oo keliya tirooyinka ku jira tixraac kasta oo jira, wuuna iska indhatiraa xarfaha iyo calaamadaha qoraalka.
 
 ::: warning Horgaleyaasha iyo lambarrada otomaatiga ahi isma qabtaan
-Haddii qaansheegtaadii ugu dambaysay loo qoray “INV2018-45”, Manager wuxuu u akhriyaa 201845, lambarka otomaatiga ah ee xigana waa 201846. Nooc kasta oo dukumiinti ah oo aad si otomaatig ah u lambarayso, ku isticmaal lambarro keliya.
+Haddii qaansheegtaadii ugu dambaysay loo qoray “INV2018-45”, Manager wuxuu u akhriyaa 201845, lambarka otomaatiga ah ee xigana waa 201846. Nooc kasta oo dukumenti ah oo aad si otomaatig ah u lambarayso, ku isticmaal lambarro keliya.
 :::
 
-Nooc kasta oo dukumiinti ahi wuxuu leeyahay taxane u gaar ah. Qaansheegyada iibka si otomaatig ah ayaad u lambarayn kartaa, haddana qaansheegyada iibsiga waxaad ku qori kartaa lambarrada iibiyeyaasha.
+Nooc kasta oo dukumenti ahi wuxuu leeyahay taxane u gaar ah. Qaansheegyada iibka si otomaatig ah ayaad u lambarayn kartaa, haddana qaansheegyada iibsashada waxaad ku qori kartaa lambarrada iibiyeyaasha.
 
-Si aad taxane uga bilowdo lambar gaar ah, lambarkaas ku qor dukumiintiga ugu horreeya, oo calaamadee `Automatic reference` laga bilaabo kan labaad.
+Si aad taxane uga bilowdo lambar gaar ah, lambarkaas ku qor dukumentiga ugu horreeya, oo calaamadee `Automatic reference` laga bilaabo kan labaad.
 
 ## Ku koob Clipboardka
 
@@ -96,9 +96,9 @@ Liiska hoos u furma ee `Batch Operations` wuxuu bixiyaa:
 |---|---|
 | `Batch Create` | Wuxuu diiwaanno badan ka sameeyaa safafka xaashi xisaabeed |
 | `Batch Update` | Wuxuu diiwaanno badan oo jira ku beddelaa safafka xaashi xisaabeed |
-| `Batch Recode` | Wuxuu hal goob isla qiime ugu beddelaa diiwaanno badan. Si aad sadarrada rasiidyada iyo lacag-bixinnada ugu wareejiso xisaab kale, eeg `Find & recode` oo ku jira [Rasiidyada iyo lacag-bixinnada](/banking/receipts-and-payments/) |
+| `Batch Recode` | Wuxuu hal goob isla qiime ugu beddelaa diiwaanno badan. Si aad sadarrada rasiidyada iyo bixinnada ugu wareejiso xisaab kale, eeg `Find & recode` oo ku jira [Rasiidyada iyo bixinnada](/banking/receipts-and-payments/) |
 | `Batch Delete` | Wuxuu tirtiraa diiwaannada aad calaamadayso |
-| `Batch View` | Wuxuu hal bog ku muujiyaa dukumiintiyo badan, si loo daabaco |
+| `Batch View` | Wuxuu hal bog ku muujiyaa dukumentiyo badan, si loo daabaco |
 
 ::: warning Marka hore kayd samee
 Hawlgallada wadareed wax badan ayay hal mar beddelaan, mana jiro hal tallaabo oo lagu wada celiyo. Samee [nuqul kayd ah](/admin/backup/) ka hor hawlgal wadareed oo weyn.
@@ -143,30 +143,30 @@ Wuxuu hal goob hal qiime ugu dejiyaa diiwaan kasta oo aad xulato. Isticmaalka ca
 
 ### Tirtir Dib-u-habaynta
 
-Calaamadee diiwaannada oo xaqiiji. Diiwaannada ay ilaaliso [taariikhda la xiray](/accountants/lock-date/), iyo diiwaannada ay diiwaanno kale ku tiirsan yihiin, lama tirtiri karo.
+Calaamadee diiwaannada oo xaqiiji. Diiwaannada ay ilaaliso [taariikhda xiritaanka](/accountants/lock-date/), iyo diiwaannada ay diiwaanno kale ku tiirsan yihiin, lama tirtiri karo.
 
 Isticmaalka caadiga ah: saarista bayaan bangi oo laba jeer la soo geliyay ama xisaab khaldan la geliyay, iyo nadiifinta diiwaannada tusaalaha ah. Marka hore isticmaal `Search` si safafka aad doonayso inaad tirtirto oo keliya ay liiska ugu jiraan.
 
 ### Arki Kooxda
 
-Wuxuu dukumiintiyada la xushay isku xigxiga ugu muujiyaa hal bog. Bogga daabac si aad dhammaantood u daabacdo: qaansheegyada hal bil, warqadaha mushaharka ee hal mushahar-bixin, qoraallada dhiibista ee maalinta. Si aad dhammaantood hal PDF uga dhigto, daabac oo dooro daabacaha “Save as PDF” ee kombiyuutarkaaga.
+Wuxuu dukumentiyada la xushay isku xigxiga ugu muujiyaa hal bog. Bogga daabac si aad dhammaantood u daabacdo: qaansheegyada hal bil, warqadaha mushaharka ee hal mushahar-bixin, qoraallada dhiibista ee maalinta. Si aad dhammaantood hal PDF uga dhigto, daabac oo dooro daabacaha “Save as PDF” ee kombiyuutarkaaga.
 
 ::: example
-Macmiil ayaa joojiyay lacag-bixinta. Gudaha `Sales Invoices`, magaciisa raadi, dooro `Batch View`, calaamadee qaansheegyada waqtigoodu dhaafay, oo daabac hal xirmo oo nuqullo ah si aad ula dirto xusuusintaada.
+Macmiil ayaa joojiyay bixinta. Gudaha `Sales Invoices`, magaciisa raadi, dooro `Batch View`, calaamadee qaansheegyada waqtigoodu dhaafay, oo daabac hal xirmo oo nuqullo ah si aad ula dirto xusuusintaada.
 :::
 
 ## Klon iyo Ku nuqul
 
-Shaashadda eegista ee dukumiintiga:
+Shaashadda eegista ee dukumentiga:
 
-- `Clone` wuxuu bilaabaa dukumiinti cusub oo isla nooca ah, lehna isla nuxurka.
-- `Copy to` wuxuu isaga ka bilaabaa dukumiinti nooc kale ah: qiimeyn ilaa amar, amar ilaa qaansheeg, qaansheeg ilaa wargelin deyn (credit note), qaansheeg ilaa rasiid, dukumiinti kasta ilaa dhaqdhaqaaq soo noqnoqda.
+- `Clone` wuxuu bilaabaa dukumenti cusub oo isla nooca ah, lehna isla nuxurka.
+- `Copy to` wuxuu isaga ka bilaabaa dukumenti nooc kale ah: qiimayn ilaa amar, amar ilaa qaansheeg, qaansheeg ilaa ogeysiis kredit, qaansheeg ilaa rasiid, dukumenti kasta ilaa dhaqdhaqaaq soo noqnoqda.
 
-Midkoodna waxba ma kaydiyo ilaa aad gujiso `Create`, markaa dukumiintiga cusub marka hore waad beddeli kartaa.
+Midkoodna waxba ma kaydiyo ilaa aad gujiso `Create`, markaa dukumentiga cusub marka hore waad beddeli kartaa.
 
 Nuqulku wuxuu koobiyeeyaa wax walba marka laga reebo tixraaca. Tixraacu wuxuu ku bilaabmaa madhnaan, ama `Automatic reference` haddii taasi tahay qiimaha caadiga ah ee foomkaaga, sidaas darteed nuqul weligiis ma soo celiyo lambarkii asalka. Taariikhda hubi ka hor inta aanad kaydin.
 
-`Copy to` wuxuu taxaa oo keliya noocyada dukumiintiga ee tabkooda la shiday. Marka shayo laga koobiyeeyo dukumiinti iib loona koobiyeeyo dukumiinti iibsi, ama ka rog, hubi qiimayaasha iyo xisaabaadka ku yaal dukumiintiga cusub.
+`Copy to` wuxuu taxaa oo keliya noocyada dukumentiga ee tabkooda la shiday. Marka shayo laga koobiyeeyo dukumenti iib loona koobiyeeyo dukumenti iibsi, ama ka rog, hubi qiimayaasha iyo xisaabaadka ku yaal dukumentiga cusub.
 
 Warbixinnaduna waxay leeyihiin `Clone`. Wuxuu koobiyeeyaa dejinta warbixinta, ma aha tirooyinkeeda: nuqul ka samee warbixintii muddadii hore oo beddel taariikhaha.
 
@@ -178,12 +178,12 @@ Wadarta foomku way cusboonaataa markaad wax qorayso. Haddii xisaabintu aanay dha
 
 ## Lifaaqyada
 
-Shaashadda eegista ee dukumiintiga, iyo tan diiwaannada sida macaamiisha, iibiyeyaasha iyo shayada kaydka, waxaad ku lifaaqi kartaa faylal: biil la sawiray, heshiis la saxiixay, sawirka rasiid.
+Shaashadda eegista ee dukumentiga, iyo tan diiwaannada sida macaamiisha, iibiyeyaasha iyo shayada kaydka, waxaad ku lifaaqi kartaa faylal: biil la sawiray, heshiis la saxiixay, sawirka rasiid.
 
 - Si aad mid ugu darto, guji `New Attachment` oo ku yaal shaashadda eegista guntiisa oo dooro faylka, ama faylka ku jiid meeshaas.
 - Guji magaca lifaaq si aad u furto. Ka saaristiisa diiwaanku ma taabato faylka asalka ah ee kombiyuutarkaaga ku jira.
 - `Attachments` oo ku yaal xagga sare ee midig ee ganacsiga wuxuu taxaa fayl kasta oo lifaaqan iyo diiwaanka uu ka tirsan yahay. Halkaas ka isticmaal `Edit` si aad mid magac kale ugu bixiso.
-- Markaad dukumiinti [iimayl ku dirto](/customize/email/), lifaaqyadiisa waad la diri kartaa.
+- Markaad dukumenti [iimayl ku dirto](/customize/email/), lifaaqyadiisa waad la diri kartaa.
 
 Faylasha lifaaqan waxaa loo kaydiyaa si ka gooni ah xogta kale ee ganacsigaaga. Calaamadee `Attachments` markaad samaynayso [nuqul kayd ah](/admin/backup/), haddii kale waa laga tagayaa.
 

@@ -2,6 +2,7 @@
 title: "Konfigire pou tout bon"
 navTitle: "Lis etap konfigirasyon"
 description: "Yon lis etap pou konfigire yon vrè biznis nan Manager, nan lòd ki fè ou refè mwens travay."
+sourceHash: "f716d3b98d47"
 ---
 Pase sou lis sa a yon sèl fwa. Pifò etap yo pran yon minit. Chak etap gen yon lyen ki mennen nan gid ki eksplike l la.
 

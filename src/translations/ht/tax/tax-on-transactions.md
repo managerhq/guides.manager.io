@@ -1,6 +1,7 @@
 ---
 title: "Taks sou tranzaksyon"
 description: "Mete yon kòd taks sou yon liy, montan ak taks ladan ak montan san taks, epi ki kote kaz pou koche a diferan selon dokiman an."
+sourceHash: "faf4d62d41a2"
 ---
 Depi ou gen omwen yon [kòd taks](/tax/tax-codes/), yon kolòn `Tax Code` parèt sou liy tranzaksyon ou yo. Chwazi yon kòd sou yon liy epi Manager kalkile taks la pou liy sa a.
 

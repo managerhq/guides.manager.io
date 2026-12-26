@@ -2,6 +2,7 @@
 title: "Offerten und Verkaufsaufträge"
 navTitle: "Offerten und Aufträge"
 description: "Schicken Sie eine Offerte, machen Sie daraus einen Auftrag und dann eine Rechnung. Wozu jedes Dokument dient und was sein Status bedeutet."
+sourceHash: "a3e31f9e1ec4"
 ---
 Offerten und Aufträge kommen vor der Rechnung. Keines von beiden wirkt sich auf Ihre Buchhaltung aus: Sie halten Absichten fest, keine Verkäufe.
 

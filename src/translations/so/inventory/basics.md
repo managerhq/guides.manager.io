@@ -14,11 +14,11 @@ Kayd soo iibsashadu kharash ma aha. Lacag ayaad alaab ku beddelaysaa, alaabtuna 
 
 Ku shid `Inventory Items` adigoo adeegsanaya `Customize`. Fur oo guji `New Inventory Item`.
 
-| Khaanadda | Waxa ay qabato |
+| Goob | Waxa ay qabato |
 |---|---|
-| `Item code` | Ikhtiyaari. Koodhka kaydka ama SKU. Waxaa loo muujiyaa "koodh - magac". Ha isticmaalin lambarrada taxanaha ah: xabbo kasta waxay noqon lahayd shay gaar ah |
+| `Item code` | Ikhtiyaari. Koodka kaydka ama SKU. Waxaa loo muujiyaa “koodh - magac”. Ha isticmaalin lambarrada taxanaha ah: xabbo kasta waxay noqon lahayd shay gaar ah |
 | `Item name` | Magaca shayga looga yeero dukumentiyada |
-| `Unit Name` | Ikhtiyaari: xabbo, kartoon, kg, mitir. Waxaa la daabacaa tirada kadib. Shaygu hal cutub ayuu leeyahay, sidaas darteed ku soo iibso, ku iibi oo ku tiri cutubkaas |
+| `Unit Name` | Ikhtiyaari: xabbo, kartoon, kg, mitir. Waxaa la daabacaa tirada kaddib. Shaygu hal cutub ayuu leeyahay, sidaas darteed ku soo iibso, ku iibi oo ku tiri cutubkaas |
 | `Valuation method` | Calaamad diiwaangelisa habka aad isticmaasho. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/) si aad u ogaato sida Manager u xisaabiyo kharashka |
 | `Division` | Haddii aad isticmaasho qaybo |
 | `Control account` | Haddii aad kaydka u samaysay xisaabo kontorool oo gaar ah |
@@ -29,14 +29,14 @@ Ku shid `Inventory Items` adigoo adeegsanaya `Customize`. Fur oo guji `New Inven
 | `Autofill` → `Purchases` → `Unit price` | Qiimaha aad caadi ahaan ku soo iibsato |
 | `Autofill` → `Sales` → `Unit price` | Qiimaha aad caadi ahaan ku iibiso |
 | `Autofill` → `Tax Code` | Xeerka canshuurta ee sadarka la geliyo |
-| `Hide item name on printed documents` | Koodhka keliya ayaa la daabacayaa |
+| `Hide item name on printed documents` | Koodka keliya ayaa la daabacayaa |
 | `Inactive` | Wuxuu qariyaa shay aadan mar dambe iibin |
 
 Haddii aad hadhow beddesho qiimayaasha ama qoraalka si otomaatig ah loogu buuxiyo shayga, dukumentiyada cusub keliya ayay saamaynaysaa. Dukumentiyada aad hore u gelisay tirooyinkoodii ayay haysanayaan.
 
 Shay cusub tiro ma laha. Kaydka aad horeba u haysatay, u geli haraa bilow ah: eeg [Haraayada bilowga](/accountants/starting-balances/).
 
-Marka aad shaygaaga ugu horreeya ku darto, afar xisaab ayaa ka soo muuqda liiska xisaabaadkaaga:
+Marka aad shaygaaga ugu horreeya ku darto, afar xisaab ayaa ka soo muuqda liiska xisaabahaaga:
 
 | Xisaabta | Nooca | Waxa ay haysato |
 |---|---|---|
@@ -47,11 +47,11 @@ Marka aad shaygaaga ugu horreeya ku darto, afar xisaab ayaa ka soo muuqda liiska
 
 ## Soo iibso kayd
 
-Shayga ka dooro sadarka qaansheegta soo iibsashada (ama bixinta, haddii aad isla goobta lacagta ku bixiso). Geli tirada iyo qiimaha aad bixisay.
+Shayga ka dooro sadarka qaansheegta iibsashada (ama bixinta, haddii aad isla goobta lacagta ku bixiso). Geli tirada iyo qiimaha aad bixisay.
 
 Soo iibsashada 10 xabbo oo midkiiba yahay 5.00:
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | alaabada La Hayo | 50.00 | |
 | Deyn Lagugu Leeyahay | | 50.00 |
@@ -64,7 +64,7 @@ Shayga ka dooro sadarka qaansheegta iibka (ama rasiidka, haddii uu yahay iib lac
 
 Iibka 4 xabbo oo midkiiba yahay 12.00, oo mid kastaa kaaga kacday 5.00:
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Deyn Kaa Maqan | 48.00 | |
 | Xogta - iibka | | 48.00 |
@@ -74,14 +74,14 @@ Iibka 4 xabbo oo midkiiba yahay 12.00, oo mid kastaa kaaga kacday 5.00:
 Faa'iidada guud: 28.00. Labada sadar ee dambe weligaa ma qortid. Manager ayaa ku dara, isagoo isticmaalaya kharashka cutubka ee shayga ee taariikhda iibka.
 
 ::: warning Laba wax oo ay tahay inaad samayso si tani u shaqayso
-**1. U sheeg Manager marka alaabtu si dhab ah u timaaddo iyo marka ay baxdo.** Qaansheegtu waxay beddeshaa cidda alaabta leh. Alaabta armaajadaada kuma soo darto kagamana saarto, haddii aadan calaamadayn `Also acts as goods receipt` (qaansheegyada soo iibsashada) ama `Also acts as delivery note` (qaansheegyada iibka), ama aadan gelin qoraallo gaar ah oo qaadashada alaabta iyo dhiibista ah. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
+**1. U sheeg Manager marka alaabtu si dhab ah u timaaddo iyo marka ay baxdo.** Qaansheegtu waxay beddeshaa cidda alaabta leh. Alaabta armaajadaada kuma soo darto kagamana saarto, haddii aadan calaamadayn `Also acts as goods receipt` (qaansheegyada iibsashada) ama `Also acts as delivery note` (qaansheegyada iibka), ama aadan gelin qoraallo gaar ah oo qaadashada alaabta iyo dhiibista ah. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
 
-**2. Kharashyada cutubka ka dhig kuwo la cusboonaysiiyay.** Kharashka iibku wuxuu ka yimaaddaa kharashka cutubka ee shayga, kharashyada cutubkana waxaa la cusboonaysiiyaa marka aad socodsiiso `Inventory Cost Correction`. Haddii shay uusan lahayn kharash cutub, iibkiisa waxaa lagu diiwaangeliyaa kharash eber ah. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
+**2. Kharashaadka cutubka ka dhig kuwo la cusboonaysiiyay.** Kharashka iibku wuxuu ka yimaaddaa kharashka cutubka ee shayga, kharashaadka cutubkana waxaa la cusboonaysiiyaa marka aad socodsiiso `Inventory Cost Correction`. Haddii shay uusan lahayn kharash cutub, iibkiisa waxaa lagu diiwaangeliyaa kharash eber ah. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
 :::
 
 ## Soo celinta iyo is-beddelka
 
-Alaabta ka soo noqota macmiil aad qaansheeg u dirtay waxaa lagu diiwaangeliyaa [wargelin deyn](/sales/credit-notes/). Alaabta aad dib ugu celiso iibiye qaansheeg kuu soo diray waxaa lagu diiwaangeliyaa [wargelin debit](/purchases/debit-notes/).
+Alaabta ka soo noqota macmiil aad qaansheeg u dirtay waxaa lagu diiwaangeliyaa [ogeysiis kredit](/sales/credit-notes/). Alaabta aad dib ugu celiso iibiye qaansheeg kuu soo diray waxaa lagu diiwaangeliyaa [ogeysiis debit](/purchases/debit-notes/).
 
 Marka aan qaansheeg ku lug lahayn, sababtoo ah alaabta lacagteeda isla goobta ayaa lagu bixiyay, is-beddelka hal dukumenti ayaad ku diiwaangelin kartaa. Shay kasta sii sadar u gaar ah, shayga la soo celinayana u geli tiro **taban**.
 
@@ -118,7 +118,7 @@ Guji tiro kasta si aad u aragto dhaqdhaqaaqyada ka dambeeya.
 Dukaan yar ama ganacsade aan u baahnayn qoraallada dhiibista iyo kuwa qaadashada alaabta:
 
 1. Shid `Inventory Items`, `Suppliers`, `Purchase Invoices`, iyo sidoo kale `Customers` iyo `Sales Invoices` haddii aad deyn wax ku iibiso.
-2. Gudaha `Form Defaults` ee qaansheegyada soo iibsashada, calaamadee `Also acts as goods receipt`. Gudaha `Form Defaults` ee qaansheegyada iibka, calaamadee `Also acts as delivery note`.
+2. Gudaha `Form Defaults` ee qaansheegyada iibsashada, calaamadee `Also acts as goods receipt`. Gudaha `Form Defaults` ee qaansheegyada iibka, calaamadee `Also acts as delivery note`.
 3. Abuur shayadaada oo u geli qiimaha iibka.
 4. Geli soo iibsashada iyo iibka markay dhacaanba.
 5. Bishiiba mar, ama ka hor intaadan faa'iidada eegin, socodsii `Inventory Cost Correction`.

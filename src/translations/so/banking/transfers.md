@@ -2,7 +2,7 @@
 title: "Wareejinta xisaabaha dhexdooda"
 description: "Lacag u kala wareeji xisaabahaaga bangiga iyo lacagta caddaanka ah ee aad adigu leedahay, iyadoon u ekaan dakhli ama kharash."
 ---
-Lacag laga wareejiyo xisaabahaaga midkood oo loo wareejiyo mid kale ganacsiga kama dhigto mid ka hodansan ama ka faqiirsan. Waa inaysan hal xisaab uga muuqan dakhli, tan kalena kharash. Manager wuxuu u leeyahay dukumeenti: wareejinta xisaabaha dhexdooda.
+Lacag laga wareejiyo xisaabahaaga midkood oo loo wareejiyo mid kale ganacsiga kama dhigto mid ka hodansan ama ka faqiirsan. Waa inaysan hal xisaab uga muuqan dakhli, tan kalena kharash. Manager wuxuu u leeyahay dukumenti: wareejinta xisaabaha dhexdooda.
 
 Wareejinnada caadiga ah:
 
@@ -41,13 +41,13 @@ Haddii labada xisaaboodba ay ku jiraan lacago shisheeye oo kala duwan, goob `Exc
 
 ## Wareejinnada iyo bayaannada bangiga ee la soo geliyey
 
-Marka aad labada xisaabood bayaannadooda soo geliso, wareejintu laba jeer ayay soo baxaysaa: lacag-bixin ahaan bayaanka hal xisaab, iyo rasiid ahaan kan tan kale. Haddii aad mid u kala saarto kharash, kan kalena dakhli, labaduba way khaldanaan lahaayeen.
+Marka aad labada xisaabood bayaannadooda soo geliso, wareejintu laba jeer ayay soo baxaysaa: bixin ahaan bayaanka hal xisaab, iyo rasiid ahaan kan tan kale. Haddii aad mid u kala saarto kharash, kan kalena dakhli, labaduba way khaldanaan lahaayeen.
 
 Labadaba u kala saar xisaabta `Inter Account Transfers`, mid kastana ka dooro xisaabta bangiga ee kale:
 
 | Sadarka la soo geliyey | Xisaabta | Kaddib dooro |
 |---|---|---|
-| Lacag-bixin 2,000 ah oo ka baxday xisaabta weyn | `Inter Account Transfers` | Xisaabta kaydka |
+| Bixin 2,000 ah oo ka baxday xisaabta weyn | `Inter Account Transfers` | Xisaabta kaydka |
 | Rasiid 2,000 ah oo galay xisaabta kaydka | `Inter Account Transfers` | Xisaabta weyn |
 
 Labadu way is tirtiraan. `Inter Account Transfers` waa xisaab dhexdhexaad ah (clearing account): lacagtu way dhex martaa, waana inay eber ku dhammaato.
@@ -55,7 +55,7 @@ Labadu way is tirtiraan. `Inter Account Transfers` waa xisaab dhexdhexaad ah (cl
 Haddii aad labada xisaabood midkood oo keliya bayaannadiisa soo geliso, taa beddelkeeda wareejinta gacanta ugu diiwaangeli wareejin xisaabaha dhexdooda ah, sadarka la soo geliyeyna ka bood, haddii kale xisaabta kale weligeed dhinaceeda ma heli doonto.
 
 ::: warning Haraa ku jira Inter Account Transfers
-Haddii `Inter Account Transfers` haraa ku muujiyo tabka `Summary`, wareejin dhinac ka mid ah ayaa maqan: lacag-bixin ayaa halkaas loo kala saaray, rasiidkii u dhigmayna looma kala saarin, ama tirooyinka ayaa kala duwan. Guji haraaga si aad u aragto dhaqdhaqaaqyada oo aad u hesho kan aan lammaane lahayn.
+Haddii `Inter Account Transfers` haraa ku muujiyo tabka `Summary`, wareejin dhinac ka mid ah ayaa maqan: bixin ayaa halkaas loo kala saaray, rasiidkii u dhigmayna looma kala saarin, ama tirooyinka ayaa kala duwan. Guji haraaga si aad u aragto dhaqdhaqaaqyada oo aad u hesho kan aan lammaane lahayn.
 :::
 
 [Xeer bangi](/banking/bank-rules/) ayaa tan kuu qaban kara. Tusaale ahaan: faahfaahinta waxaa ku jira `TRANSFER TO SAVINGS`, xisaabta `Inter Account Transfers`.

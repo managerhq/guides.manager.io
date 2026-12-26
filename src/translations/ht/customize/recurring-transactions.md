@@ -1,6 +1,7 @@
 ---
 title: "Tranzaksyon ki repete"
 description: "Prepare fakti vant, fakti acha, souch pewòl ak antre jounal ki repete, epi kreye yo chak peryòd ak kèk klik."
+sourceHash: "1a0ba54e5fab"
 ---
 Gen tranzaksyon ki menm bagay la chak mwa: lwaye, yon fakti pou yon abònman sèvis, yon salè, yon ranbousman prè. Yon tranzaksyon ki repete se yon modèl ki gen yon orè. Lè lè youn rive, Manager fè ou sonje epi li kreye dokiman an pou ou.
 

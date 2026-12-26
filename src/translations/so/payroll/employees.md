@@ -20,13 +20,13 @@ Tabyada isticmaal marka aad rabto in Manager uu soo saaro warqadaha mushaharka o
 
 Fur `Employees`, guji `New Employee`, buuxi foomka oo guji `Create`.
 
-| Khaanadda | Waxa ay qabato |
+| Goob | Waxa ay qabato |
 |---|---|
 | `Name` | Waxaa lagu daabacaa warqadaha mushaharka |
 | `Code` | Ikhtiyaari: lambarka shaqaalaha |
 | `Address` | Waxaa lagu daabacaa warqadaha mushaharka |
 | `Email` | Waxaa la isticmaalaa marka aad warqadaha mushaharka iimayl ku dirto |
-| `Currency` | Haddii shaqaalaha lagu siiyo lacag qalaad |
+| `Currency` | Haddii shaqaalaha lagu siiyo lacag shisheeye |
 | `Division` | Haddii aad isticmaasho qaybo |
 | `Control account` | Haddii aad shaqaalaha u samaysay xisaabo kontorool oo gaar ah |
 | `Inactive` | Wuxuu qariyaa qof shaqada ka tagay. Taariikhdiisu way sii jiraysaa. Calaamadda ka saar haddii uu soo noqdo |
@@ -41,7 +41,7 @@ Haraaga shaqaale kastaa wuxuu ku jiraa xisaab la yiraahdo `Employee clearing acc
 |---|---|
 | Waxaad soo saartaa warqad mushahar | Wuxuu kordhaa inta mushaharka saafiga ah: adiga ayay kugu leeyihiin |
 | Waxaad bixisaa mushaharkooda | Wuu yaraadaa |
-| Waxay dalbadaan kharashyo ay iyagu bixiyeen | Wuu kordhaa |
+| Waxay dalbadaan kharashaad ay iyagu bixiyeen | Wuu kordhaa |
 | Waxaad siisaa hormaris | Wuu yaraadaa, lagana yaabo inuu eber ka hoos maro: adiga ayaa ku leh |
 
 Liisku wuxuu muujiyaa haraaga iyo xaalad:
@@ -66,13 +66,13 @@ Badhanka `Amount to pay` wuxuu taxayaa shaqaale kasta oo lacag kugu leh, taas oo
 
 Si aad hormaris u siiso, diiwaangeli bixin ku socota `Employee clearing account` → shaqaalaha. Xaaladdiisu waxay noqonaysaa `Paid in advance`. Warqadda mushaharka ee xigta ayaa yaraynaysa.
 
-Amaah dheer oo bilo badan lagu soo celinayo, waxaa laga yaabaa inaad door bidayso xisaab kontorool oo gaar ah oo shaqaalaha loogu talagalay, tusaale ahaan la yiraahdo "Amaahda shaqaalaha", si aan amaahda loogu qasin mushaharka lagugu leeyahay. Eeg [Xisaabaha kontoroolka](/accountants/control-accounts/).
+Amaah dheer oo bilo badan lagu soo celinayo, waxaa laga yaabaa inaad door bidayso xisaab kontorool oo gaar ah oo shaqaalaha loogu talagalay, tusaale ahaan la yiraahdo “Amaahda shaqaalaha”, si aan amaahda loogu qasin mushaharka lagugu leeyahay. Eeg [Xisaabaha kontoroolka](/accountants/control-accounts/).
 
 Hab kale waa inaad amaahda ka fogayso haraaga shaqaalaha, dib-u-bixintana aad ka jarto mushaharkiisa:
 
-1. Ka abuur liiska xisaabaadka xisaab hanti ah, sida "Amaahda shaqaalaha".
+1. Ka abuur liiska xisaabaha xisaab hanti ah, sida “Amaahda shaqaalaha”.
 2. Marka aad amaahda dhiibto, diiwaangeli bixin ku socota xisaabtaas.
-3. Abuur [shay warqad mushahar](/payroll/payslips/) oo ka-jarid ah, sida "Dib-u-bixinta amaahda", oo xisaabtiisu tahay "Amaahda shaqaalaha".
+3. Abuur [shay warqad mushahar](/payroll/payslips/) oo ka-jarid ah, sida “Dib-u-bixinta amaahda”, oo xisaabtiisu tahay “Amaahda shaqaalaha”.
 4. Ka-jaridda ku dar warqad kasta oo mushahar ilaa amaahda la soo celiyo.
 
 Warqad kasta oo mushahar markaas waxay isku cadad ku yaraynaysaa amaahda iyo mushaharka saafiga ah ee shaqaalaha. Xisaab caadi ahi hal wadar ayay u haysaa dhammaan shaqaalaha, sidaas darteed tani waxay ku habboon tahay ganacsi leh dhowr amaahood oo keliya oo la raaco.

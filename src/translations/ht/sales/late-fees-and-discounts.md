@@ -1,6 +1,7 @@
 ---
 title: "Frè reta ak rabè pou peman bonè"
 description: "Fè kliyan ki peye an reta peye frè, epi rekonpanse sa ki peye bonè."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Frè pou peman an reta
 

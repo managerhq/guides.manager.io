@@ -2,6 +2,7 @@
 title: "Kontablite an dis minit"
 navTitle: "Kontablite an dis minit"
 description: "Tout lide kontablite a sou yon sèl paj, pou moun ki pa janm etidye l. Ak yon ti boulanjri ou ka dirije ou menm."
+sourceHash: "d15c51860822"
 ---
 Ou pa bezwen kontab pou ou sèvi ak Manager. Men ou bezwen yon lide jeneral sou sa chif ki sou ekran an vle di, paske Manager montre ou yo depi premye jou a. Paj sa a ba ou lide sa a.
 

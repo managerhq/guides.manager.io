@@ -1,6 +1,7 @@
 ---
 title: "Kliyan"
 description: "Ajoute moun ak biznis ou vann a kredi, li sa chak kliyan dwe ou, epi voye etadkont."
+sourceHash: "66e975dfe4be"
 ---
 Nan Manager, yon kliyan se yon moun ou voye fakti ba li epi ki peye pita. Ou pa bezwen yon fich kliyan pou yon moun ki peye sou plas: anrejistre yon [resi](/banking/receipts-and-payments/) epi tape non li.
 

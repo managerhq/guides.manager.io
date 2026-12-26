@@ -1,6 +1,7 @@
 ---
 title: "Imobilizasyon ak depresyasyon"
 description: "Anrejistre ekipman, machin ak bilding, reparti pri koutan yo sou ane w ap sèvi ak yo, epi jere vant yo oswa lè ou jete yo."
+sourceHash: "60f9b8881bfa"
 ---
 Yon imobilizasyon se yon bagay biznis la achte pou li sèvi pandan plizyè ane: yon machin pou woule, yon machin pou travay, yon òdinatè, mèb, yon bilding. Pri koutan li pa yon depans pou ane ou achte li a. Li reparti sou dire itilizasyon li. Pati ki pase an depans chak ane a rele **depresyasyon**.
 
@@ -113,7 +114,7 @@ De bagay pou ou konnen:
 
 <div data-widget="depreciation"></div>
 
-Si ou sèvi ak metòd lineyè a, oswa nenpòt metòd règ taks ou yo enpoze, kalkile montan yo oumenm epi tape yo nan antre depresyasyon an. Fèy kalkil la se yon fasilite, pa yon obligasyon.
+Si ou sèvi ak metòd lineyè a, oswa nenpòt metòd règ taks ou yo enpoze, kalkile montan yo ou menm epi tape yo nan antre depresyasyon an. Fèy kalkil la se yon fasilite, pa yon obligasyon.
 
 ## Li tab Imobilizasyon an
 

@@ -1,6 +1,7 @@
 ---
 title: "Erweiterungen"
 description: "Zusätze, die die Steuern Ihres Landes einrichten, einen Kontenplan aufbauen, Gestaltungen für Dokumente liefern und mehr."
+sourceHash: "388f8d754fd8"
 ---
 Erweiterungen ergänzen Manager um Dinge, die nicht für alle fest eingebaut sind: länderspezifische Steuereinrichtungen und Steuerabrechnungen, fertige Kontenpläne, Dokumentdesigns und Werkzeuge für bestimmte Aufgaben.
 

@@ -1,6 +1,7 @@
 ---
 title: "Kont kontwòl"
 description: "Liy bilan ki totalize kliyan ou yo, founisè ou yo, kont labank ou yo ak lòt gran liv oksilyè, ak kijan pou ou separe yo."
+sourceHash: "9ddcd3f29660"
 ---
 Yon kont kontwòl se yon sèl liy sou bilan an ki reprezante anpil balans endividyèl.
 

@@ -1,6 +1,7 @@
 ---
 title: "Benutzer und Berechtigungen"
 description: "Geben Sie in der Server- und der Cloud-Edition jeder Person eine eigene Anmeldung und legen Sie fest, was sie sehen und tun darf."
+sourceHash: "51271923cc98"
 ---
 Die Desktop-Edition hat einen einzigen Benutzer, der alles darf, und keine Anmeldung. Der Reiter `Users` sagt Ihnen dort nur, dass der Mehrbenutzerzugriff die Server- oder die Cloud-Edition voraussetzt.
 
@@ -81,7 +82,7 @@ Ein Benutzer mit `Custom access` kann `User Permissions` nicht öffnen. Wenn ein
 | Ein Produktionsleiter | `Inventory Items`: ansehen. `Production Orders`: ansehen, erstellen |
 | Eine Debitorenbuchhalterin, die Zahlungen eintreibt | `Customers` und `Sales Invoices`: ansehen. `Receipts`: ansehen, erstellen. `Credit Notes` und `Late Payment Fees`: ansehen, erstellen, aktualisieren. Der Bericht «Betagte Forderungen» über die Fälligkeit der Debitoren. Kein Zugriff auf `Summary` |
 | Jemand, der die Personaldossiers führt | Nur `Employees` |
-| Ein Treuhänder | Die meisten Reiter mit ansehen, erstellen, aktualisieren, löschen. Berichte. Kein Zugriff auf `Settings` → `Lock Date` |
+| Ein Buchhalter | Die meisten Reiter mit ansehen, erstellen, aktualisieren, löschen. Berichte. Kein Zugriff auf `Settings` → `Lock Date` (das Sperrdatum) |
 | Ihr Treuhänder | `Full access` |
 | Ein Inhaber, der nur Einsicht nehmen will | `Summary` und Berichte: ansehen |
 
@@ -91,7 +92,7 @@ Wer keinen Zugriff auf einen Reiter hat, sieht den Reiter nicht. Wer keinen Zugr
 
 ## Prüfen, was ein Benutzer sieht
 
-Auf dem Bildschirm `Users` meldet Sie `Impersonate` als dieser Benutzer an, sodass Sie genau das sehen, was er sieht. Melden Sie sich ab, um zu Ihrem eigenen Konto zurückzukehren.
+Auf dem Bildschirm `Users` meldet Sie die Schaltfläche `Impersonate` (gemeint ist: als dieser Benutzer anmelden) als dieser Benutzer an, sodass Sie genau das sehen, was er sieht. Melden Sie sich ab, um zu Ihrem eigenen Konto zurückzukehren.
 
 ## Anmelden
 

@@ -5,7 +5,7 @@ description: "Dejin loogu talagalay dadka madax-bannaan u shaqeeya, la-taliyeyaa
 ---
 Dejintani way kugu habboon tahay haddii aad naftaada u shaqayso oo aad adeegyo iibiso: xisaabiye, qareen, la-taliye, tuubbiste, nijaar, farsamayaqaan dayactir, naqshadeeye, horumariye barnaamijyo. Alaab kayd ah ma haysid, shaqaale ma lihid, inta badan waxyaabaha lacagtooda waad bixisaa marka aad iibsato, wax shuraako ahna ma lihid.
 
-Waxaad rabtaa inaad qiimayn bixiso, qaansheeg dirto, shaqo kasta u diiwaangeliso waqtigeeda iyo kharashyadeeda, canshuur qaaddo haddii ay kugu waajib tahay, oo aad aragto waxa aad kasbatay. Wax kasta oo hoos ku qoran waxay qaadanayaan ilaa nus saac.
+Waxaad rabtaa inaad qiimayn bixiso, qaansheeg dirto, shaqo kasta u diiwaangeliso waqtigeeda iyo kharashaadkeeda, canshuur qaaddo haddii ay kugu waajib tahay, oo aad aragto waxa aad kasbatay. Wax kasta oo hoos ku qoran waxay qaadanayaan ilaa nus saac.
 
 ## 1. Samee ganacsiga
 
@@ -27,11 +27,11 @@ Kuwan ku dar oo keliya haddii ay ku khuseeyaan.
 | Tab ama dejin | Ku dar haddii |
 |---|---|
 | `Sales Quotes` | Macaamiishu waxay filayaan qiimayn, qiyaas ama soo-jeedin ka hor inta aadan bilaabin |
-| `Billable Time` | Saacaddii ayaad lacag ku qaaddaa. Eeg [Waqtiga la xisaabin karo iyo kharashyada la xisaabin karo](/sales/billable-time/) |
-| `Settings` → `Billable Expenses` | Macmiil ayaad u bixisaa agab ama kharashyo kale, kaddibna isaga ayaad ka qaaddaa |
-| `Expense Claims` | Inta badan kharashyada ganacsiga waxaad ku bixisaa lacagtaada gaarka ah. Eeg [Sheegashooyinka kharashka](/purchases/expense-claims/) |
+| `Billable Time` | Saacaddii ayaad lacag ku qaaddaa. Eeg [Waqtiga la xisaabin karo iyo kharashaadka la xisaabin karo](/sales/billable-time/) |
+| `Settings` → `Billable Expenses` | Macmiil ayaad u bixisaa agab ama kharashaad kale, kaddibna isaga ayaad ka qaaddaa |
+| `Expense Claims` | Inta badan kharashaadka ganacsiga waxaad ku bixisaa lacagtaada gaarka ah. Eeg [Dalabyada kharashka](/purchases/expense-claims/) |
 | `Inter Account Transfers` | Waxaad leedahay wax ka badan hal xisaab bangi ama lacag caddaan ah, lacagna waad u kala wareejisaa |
-| `Fixed Assets` | Waxaad leedahay qalab, agab shaqo ama gaadhi aad qiimo-dhac u xisaabiso. Eeg [Hantida joogtada ah](/assets/fixed-assets/) |
+| `Fixed Assets` | Waxaad leedahay qalab, agab shaqo ama gaari aad qiimo-dhac u xisaabiso. Eeg [Hantida joogtada ah iyo qiimo-dhaca](/assets/fixed-assets/) |
 | `Suppliers`, `Purchase Invoices` | Deyn ayaad wax ku soo iibsataa, qaansheegyada iibiyeyaashana mar dambe ayaad bixisaa |
 
 Haddii aadan tab hubin, ka tag isagoo damsan. Waad ku dari kartaa maalinta aad u baahato.
@@ -46,14 +46,14 @@ Tag `Settings` → `Chart of Accounts` oo samee xisaabaha dakhliga iyo kharashka
 
 | Nooca | Tusaalooyin |
 |---|---|
-| Dakhli | "Khidmado", ama "Shaqo saacadle ah" iyo "Shaqo qiimo go'an leh" haddii aad rabto inaad kala aragto. "Dakhli kale" oo loogu talagalay waxyaabaha dhifka ah |
-| Kharashyo | "Kiro", "Telefoon iyo internet", "Safar", "Agab iyo qalab", "Caymis", "Khidmadaha xirfadlayaasha", "Khidmadaha bangiga" |
+| Dakhli | “Khidmado”, ama “Shaqo saacadle ah” iyo “Shaqo qiimo go'an leh” haddii aad rabto inaad kala aragto. “Dakhli kale” oo loogu talagalay waxyaabaha dhifka ah |
+| Kharashaad | “Kiro”, “Telefoon iyo internet”, “Safar”, “Agab iyo qalab”, “Caymis”, “Khidmadaha xirfadlayaasha”, “Khidmadaha bangiga” |
 
 ::: tip Waafaji warbixintaada canshuurta
 Eeg qaybaha kharashka ee ku jira warbixinta canshuurta ee aad gudbiso adigoo ah qof iskiis u shaqaysta, xisaabahaaga kharashkana u bixi magacyadooda. Dhammaadka sannadka tirooyinku si toos ah ayay ugu dhacayaan.
 :::
 
-Xisaabaha ay tabyadu u baahan yihiin Manager ayaa ku dara marka ugu horreysa ee aad tabka isticmaasho: `Accounts receivable` oo la socota qaansheegtaada ugu horreeya, `Billable time` oo la socota waqtigaaga ugu horreeya ee aad geliso. Magaca waad ka beddeli kartaa, laakiin ma tirtiri kartid inta la isticmaalayo. Milkiile keli ah, `Retained earnings` waxay si fudud uga dhigan tahay faa'iidada aad ganacsiga ku dhex reebtay. Waxaad magaceeda u beddeli kartaa wax u eg "Raasumaalka milkiilaha". Eeg [Liiska xisaabaha](/accountants/chart-of-accounts/).
+Xisaabaha ay tabyadu u baahan yihiin Manager ayaa ku dara marka ugu horreysa ee aad tabka isticmaasho: `Accounts receivable` oo la socota qaansheegtaada ugu horreeya, `Billable time` oo la socota waqtigaaga ugu horreeya ee aad geliso. Magaca waad ka beddeli kartaa, laakiin ma tirtiri kartid inta la isticmaalayo. Milkiile keli ah, `Retained earnings` waxay si fudud uga dhigan tahay faa'iidada aad ganacsiga ku dhex reebtay. Waxaad magaceeda u beddeli kartaa wax u eg “Raasumaalka milkiilaha”. Eeg [Liiska xisaabaha](/accountants/chart-of-accounts/).
 
 ## 5. Naftaada ku dar adigoo ah milkiilaha
 
@@ -66,7 +66,7 @@ Haddii ay kugu waajib tahay inaad adeegyadaada ka qaaddo canshuurta iibka, VAT a
 ## 7. Qaansheegyada si fiican u qurxi
 
 - Lambarrada qaansheegta ee otomaatigga ah iyo shuruudahaaga bixinta ee caadiga ah ku deji `Form Defaults` oo ku yaal tabka `Sales Invoices`.
-- Faahfaahinta bangigaaga iyo tilmaamaha bixinta ku qor qoraalka gunta: eeg [Muuqaal-naqshadaha iyo qoraallada gunta](/customize/themes-and-footers/).
+- Faahfaahinta bangigaaga iyo tilmaamaha bixinta ku qor qoraalka hoose: eeg [Mowduucyada iyo qoraallada hoose](/customize/themes-and-footers/).
 - Deji [iimaylka](/customize/email/) si aad qaansheegyada uga dirto Manager.
 
 ## Maalin kasta
@@ -76,9 +76,9 @@ Haddii ay kugu waajib tahay inaad adeegyadaada ka qaaddo canshuurta iibka, VAT a
 | Macmiil ayaa qiime ku weydiiya | Qiimayn iib. Marka uu aqbalo, isticmaal `Copy to` si aad qaansheegta u samayso |
 | Saacaddii ayaad ku shaqaysaa | Waqti la xisaabin karo, inta aad shaqaynayso. Qaansheeg ku dar marka aad macmiilka lacagta weydiisanayso |
 | Shaqo ayaad dhammaysaa | Qaansheeg iib |
-| Macmiilku wuu bixiyaa | Rasiid qaansheegta laga diiwaangeliyo. Eeg [Lacagtaada oo aad hesho](/sales/getting-paid/) |
+| Macmiilku wuu bixiyaa | Rasiid qaansheegta laga diiwaangeliyo. Eeg [Lacag-qaadashada](/sales/getting-paid/) |
 | Ganacsiga ayaad wax ugu iibisaa xisaabta ganacsiga | Bixin, loo diiwaangeliyo xisaabta kharashka |
-| Ganacsiga ayaad wax ugu iibisaa lacagtaada gaarka ah | Sheegasho kharash oo adigu aad tahay `Paid by` |
+| Ganacsiga ayaad wax ugu iibisaa lacagtaada gaarka ah | Dalab kharash oo adigu aad tahay `Paid by` |
 | Agab ayaad u iibisaa shaqada hal macmiil | Bixin loo diiwaangeliyo `Billable expenses`, iyadoo macmiilka la doortay |
 | Lacag ayaad naftaada u qaadataa | Bixin loo diiwaangeliyo xisaabtaada raasumaalka |
 

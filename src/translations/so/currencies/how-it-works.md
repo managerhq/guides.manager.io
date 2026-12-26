@@ -38,16 +38,16 @@ Manager dib-u-qiimayntaas keligiis ayuu sameeyaa, mar kasta oo warbixin la furo.
 
 Buugaagtaadu waxay ku qoran yihiin doollarka Mareykanka. Macmiil ayaad u soo saartay qaansheeg 1,000 yuuro ah. Tusaaluhu wuxuu ku bilaabmayaa laba qiime sarif: maalinta aad qaansheegta soo saarto iyo maalinta lacagta lagu siiyo. Dhaqaaji.
 
-Kaddib isticmaal badhanka "+ Ku dar" ee xagga sare ee tusaalaha si aad dhexda ugu darto warbixin dhammaadka bisha ah, taas kaddibna qaansheeg aan la bixin.
+Kaddib isticmaal badhanka “+ Ku dar” ee xagga sare ee tusaalaha si aad dhexda ugu darto warbixin dhammaadka bisha ah, taas kaddibna qaansheeg aan la bixin.
 
 <div data-widget="currency"></div>
 
 Waxyaabaha la tijaabiyo:
 
 - Qiimayaasha sarifka is le'ekeysii. Faa'iido iyo khasaare midna ma jiro.
-- Kor u qaad sarifka lacag-bixinta. Yuuradu waxay isu beddelaysaa doollar ka badan intii aad iib ahaan u diiwaangelisay: faa'iido.
-- Adigoo ku daray warbixinta dhammaadka bisha, kor u qaad sarifka dhammaadka Jannaayo. Deyntu waxay u dhigantaa doollar ka badan: faa'iido ayaa Jannaayo ka soo muuqanaysa, inkastoo aan waxba la bixin. Taasi waa faa'iido **aan la xaqiijin**.
-- Mar kale beddel sarifka lacag-bixinta. Marka macmiilku bixiyo, faa'iidada waxaa go'aamiya wixii dhab ahaan soo gaaray. Taasi waa faa'iido **la xaqiijiyey**.
+- Kor u qaad sarifka bixinta. Yuuradu waxay isu beddelaysaa doollar ka badan intii aad iib ahaan u diiwaangelisay: faa'iido.
+- Adigoo ku daray warbixinta dhammaadka bisha, kor u qaad sarifka dhammaadka Janaayo. Deyntu waxay u dhigantaa doollar ka badan: faa'iido ayaa Janaayo ka soo muuqanaysa, inkastoo aan waxba la bixin. Taasi waa faa'iido **aan la xaqiijin**.
+- Mar kale beddel sarifka bixinta. Marka macmiilku bixiyo, faa'iidada waxaa go'aamiya wixii dhab ahaan soo gaaray. Taasi waa faa'iido **la xaqiijiyey**.
 - Adigoo ku daray qaansheegta aan la bixin, calaamadda ka saar `The customer pays in February`. Deyntu way furnaanaysaa, dib-u-qiimaynteeduna way socotaa.
 
 ## Isla tusaalaha oo tirooyin ah
@@ -55,22 +55,22 @@ Waxyaabaha la tijaabiyo:
 | Taariikhda | Dhacdada | Sarifka (1 EUR =) | Buugaagta |
 |---|---|--:|---|
 | 10 Jan | Qaansheeg 1,000 EUR | 1.10 USD | Deyn kaa maqan iyo iib 1,100 USD ah |
-| 31 Jan | Dhammaadka bisha | 1.12 USD | Deynta kaa maqan waxaa lagu muujiyey 1,120 USD. Faa'iidada Jannaayo: 20 |
+| 31 Jan | Dhammaadka bisha | 1.12 USD | Deynta kaa maqan waxaa lagu muujiyey 1,120 USD. Faa'iidada Janaayo: 20 |
 | 15 Feb | Macmiilku wuu bixiyey; bangigaagu wuxuu u beddelay 1,150 USD | 1.15 USD | Bangigu wuxuu kordhay 1,150 USD. Deyntii kaa maqnayd waa la tirtiray. Faa'iidada Febraayo: 30 |
 
 Wadarta faa'iidada: 50, oo ah 1,150 la helay marka laga jaro 1,100 iib ahaan loo diiwaangeliyey.
 
-## Yaa go'aamiya lacagta dukumeenti
+## Yaa go'aamiya lacagta dukumenti
 
-Dukumeentiyada badankooda lacag kama dooratid. Waxay ka timaaddaa cidda ama waxa dukumeentigu u socdo.
+Dukumentiyada badankooda lacag kama dooratid. Waxay ka timaaddaa cidda ama waxa dukumentigu u socdo.
 
-| Dukumeentiga | Lacagtiisu waa lacagta |
+| Dukumentiga | Lacagtiisu waa lacagta |
 |---|---|
-| Qiime-bixinta iibka, dalabka iibka, qaansheegta iibka; ogeysiiska kredit | Macmiilka |
-| Qiime-bixinta iibsiga, dalabka iibsiga, qaansheegta iibsiga; ogeysiiska debit | Iibiyaha |
-| Rasiid, lacag-bixin | Xisaabta bangiga ama lacagta caddaanka ah |
+| Qiimaynta iibka, amarka iibka, qaansheegta iibka; ogeysiiska kredit-ka | Macmiilka |
+| Qiimaynta iibsashada, amarka iibsashada, qaansheegta iibsashada; ogeysiiska debit-ka | Iibiyaha |
+| Rasiid, bixin | Xisaabta bangiga ama lacagta caddaanka ah |
 | Warqadda mushaharka | Shaqaalaha |
-| Qoraalka joornaalka, sheegashada kharashka | Adiga ayaa foomka ka dooranaya |
+| Qoraalka joornaalka, dalabka kharashka | Adiga ayaa foomka ka dooranaya |
 
 Sidaas darteed si aad qof yuuro qaansheeg ugu soo saarto, ka dhig macmiil yuuro ah.
 

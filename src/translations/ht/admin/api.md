@@ -2,10 +2,11 @@
 title: "API a ak jeton aksè yo"
 navTitle: "API a"
 description: "Kite lòt lojisyèl li epi ekri done ou yo nan Manager. Sa API a ka fè, kijan pou jwenn yon jeton aksè, epi ki kote dokimantasyon referans lan ye."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager gen yon koòdone pwogramasyon, yon API, ki pèmèt lòt lojisyèl travay ak done ou yo: yon boutik sou entènèt ki kreye fakti, yon eskrip ki enpòte tranzaksyon, yon zouti rapò ki li balans yo.
 
-Ou bezwen API a sèlman si oumenm, oswa yon devlopè k ap travay pou ou, ap konekte Manager ak yon lòt bagay. Li pi itil sou edisyon sèvè ak edisyon cloud, paske lòt lojisyèl ka rive jwenn yo sou rezo a.
+Ou bezwen API a sèlman si ou menm, oswa yon devlopè k ap travay pou ou, ap konekte Manager ak yon lòt bagay. Li pi itil sou edisyon sèvè ak edisyon cloud, paske lòt lojisyèl ka rive jwenn yo sou rezo a.
 
 ## Sa li ka fè
 

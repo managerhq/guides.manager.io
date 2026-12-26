@@ -16,19 +16,19 @@ Fur `Sales Invoices` oo guji `New Sales Invoice`.
 |---|---|
 | `Issue date` | Taariikhda qaansheegta. Dakhliga waxaa laga tiriyaa taariikhdan |
 | `Due date` | `Immediate`, `Net` oo ay ku xigto tiro maalmo ah oo ka dambeeya taariikhda soo-saarista, ama `By` oo ay ku xigto taariikh go'an |
-| `Reference` | Lambarka qaansheegta. Calaamadee `Automatic reference`, Manager-na wuxuu isticmaalayaa lambarka ku xiga kan ugu sarreeya ee hore loo isticmaalay. Waxaa la akhriyaa oo keliya tirooyinka ku jira tixraacyada jira, sidaas darteed ka fogow horgaleyaal sida INV- marka lambarrayntu otomaatig tahay: eeg [Liisaska iyo qalabka wax-badan-mar-qura](/customize/lists-and-bulk-tools/#reference-numbers) |
-| `Customer` | Cidda aad qaansheegta u samaynayso. Shuruudahooda lacag-bixinta iyo cinwaankooda biilka ayaa la buuxiyaa |
+| `Reference` | Lambarka qaansheegta. Calaamadee `Automatic reference`, Manager-na wuxuu isticmaalayaa lambarka ku xiga kan ugu sarreeya ee hore loo isticmaalay. Waxaa la akhriyaa oo keliya tirooyinka ku jira tixraacyada jira, sidaas darteed ka fogow horgaleyaal sida INV- marka lambarrayntu otomaatig tahay: eeg [Liisaska iyo qalabka wadareed](/customize/lists-and-bulk-tools/#reference-numbers) |
+| `Customer` | Cidda aad qaansheegta u samaynayso. Shuruudahooda bixinta iyo cinwaankooda biilka ayaa la buuxiyaa |
 | `Sales Quote`, `Sales Order` | Xiriirro ikhtiyaari ah oo lagu xiro qiimaynta ama amarka ay qaansheegtani ka timid. Waxay muuqdaan ka dib marka aad macmiil doorato |
 | `Billing address` | Waxaa laga soo qaataa macmiilka. Waad u beddeli kartaa qaansheegtan |
-| `Exchange rate` | Macaamiisha lacag qalaad isticmaala oo keliya |
+| `Exchange rate` | Macaamiisha lacag shisheeye isticmaala oo keliya |
 | `Description` | Cinwaan ikhtiyaari ah oo qaansheegta oo dhan loo sameeyo |
 
-### Xariiqyada
+### Sadarrada
 
 | Tiir | Waxa la geliyo |
 |---|---|
 | `Item` | Shay kayd ah, shay aan kayd ahayn ama xirmo (kit). Marka aad mid doorato waxaa la buuxiyaa faahfaahinta, qiimaha, xisaabta iyo xeerka canshuurta |
-| `Account` | Xisaabta dakhliga ee xariiqda. Waa la buuxiyaa haddii aad shay dooratay |
+| `Account` | Xisaabta dakhliga ee sadarka. Waa la buuxiyaa haddii aad shay dooratay |
 | `Description` | Waxa aad lacagta ka qaadayso |
 | `Qty` | Tirada |
 | `Unit price` | Qiimaha halkii shay |
@@ -36,15 +36,15 @@ Fur `Sales Invoices` oo guji `New Sales Invoice`.
 | `Tax Code` | Waxay muuqataa marka aad yeelato xeerar canshuur |
 | `Project`, `Division` | Waxay muuqdaan haddii aad isticmaasho |
 
-Wadarta xariiqda = `Qty` × `Unit price` − `Discount`. Guji `Add line` si aad kuwo kale ugu darto.
+Wadarta sadarka = `Qty` × `Unit price` − `Discount`. Guji `Add line` si aad kuwo kale ugu darto.
 
-Qiimo-dhimis lagu geliyay tiirka `Discount` laguma diiwaangeliyo xisaab u gaar ah. Xariiqda ayay yaraysaa, sidaas darteed dakhli ka yar ayaa la diiwaangeliyaa, si la mid ah sidii adigoo qiime ka hooseeya qoray. Haddii aad rabto inaad qiimo-dhimisyada aad bixisay xisaabaadkaaga uga aragto sidii tiro gooni ah, taas beddelkeeda ku dar xariiq gooni ah: dooro xisaab sida “Qiimo-dhimisyada la bixiyay”, sharax qiimo-dhimista, oo u geli `Unit price` taban.
+Qiimo-dhimis lagu geliyay tiirka `Discount` laguma diiwaangeliyo xisaab u gaar ah. Sadarka ayay yaraysaa, sidaas darteed dakhli ka yar ayaa la diiwaangeliyaa, si la mid ah sidii adigoo qiime ka hooseeya qoray. Haddii aad rabto inaad qiimo-dhimisyada aad bixisay xisaabaadkaaga uga aragto sidii tiro gooni ah, taas beddelkeeda ku dar sadar gooni ah: dooro xisaab sida “Qiimo-dhimisyada la bixiyay”, sharax qiimo-dhimista, oo u geli `Unit price` taban.
 
 Uma baahnid alaab la sii diiwaangeliyay. Ganacsi fudud, qor faahfaahin, dooro xisaabtaada iibka, oo geli qiime. Alaabta la sii diiwaangeliyay waxay kaa badbaadisaa qoraal badan marka aad isla waxyaabahaas soo noqnoqod u iibiso: eeg [Alaabta aan kaydka ahayn](#non-inventory-items) ee hoose.
 
 ### Ikhtiyaarrada
 
-Xariiqyada hoostooda waxaa ku yaal liis sanduuqyo calaamadayn ah. Mid kastaa wuxuu qaansheegtan u shidaa hal astaan.
+Sadarrada hoostooda waxaa ku yaal liis sanduuqyo calaamadin ah. Mid kastaa wuxuu qaansheegtan u shidaa hal astaan.
 
 | Ikhtiyaar | Waxa uu qabto |
 |---|---|
@@ -54,9 +54,9 @@ Xariiqyada hoostooda waxaa ku yaal liis sanduuqyo calaamadayn ah. Mid kastaa wux
 | `Withholding tax` | Macaamiisha ay waajib ku tahay inay canshuur ka reebaan marka ay ku bixinayaan. Eeg [Canshuurta la sii hayo](/tax/withholding-tax/) |
 | `Early payment discount` | Wuxuu bixiyaa qiimo-dhimis haddii lagu bixiyo tiro maalmo ah gudahood |
 | `Late payment fees` | Wuxuu qaadaa boqolley bishii ah haddii goor dambe la bixiyo. Eeg [Khidmadaha dib-u-dhaca iyo qiimo-dhimista bixinta hore](/sales/late-fees-and-discounts/) |
-| `Total amount in base currency` | Qaansheegyada lacagta qalaad ku qoran, wuxuu sidoo kale wadarta ku daabacaa lacagtaada |
+| `Total amount in base currency` | Qaansheegyada lacagta shisheeye ku qoran, wuxuu sidoo kale wadarta ku daabacaa lacagtaada |
 | `Custom title` | Wuxuu beddelaa ereyga “Qaansheegad” ee sare ku yaal, tusaale ahaan “Qaansheegad Canshuureed” |
-| `Custom theme` | Wuxuu isticmaalaa qaab-muuqaal kale. Eeg [Qaab-muuqaallada iyo qoraallada hoose](/customize/themes-and-footers/) |
+| `Custom theme` | Wuxuu isticmaalaa mowduuc kale. Eeg [Mowduucyada iyo qoraallada hoose](/customize/themes-and-footers/) |
 | `Hide` → `Due date`, `Balance due` | Kuwaas kama muuqdaan qaansheegta la daabacay |
 | `Show item images`, `Show tax amount column` | Wuxuu kuwaas ku daraa qaansheegta la daabacay |
 | `Also acts as delivery note` | Qaansheegyada leh alaab kayd ah: alaabtu waxay kaydkaaga kaga baxdaa qaansheegtan. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/) |
@@ -66,7 +66,7 @@ Xariiqyada hoostooda waxaa ku yaal liis sanduuqyo calaamadayn ah. Mid kastaa wux
 Guji `Create`. Waxaad arkaysaa qaansheegta oo dhammaystiran.
 
 ::: tip Hal mar deji
-Haddii aad isla ikhtiyaarradaas ka calaamadeyso qaansheeg kasta, ka dhig kuwo hore loo dejiyay. Liiska `Sales Invoices` ka guji `Form Defaults`, foomka u buuxi sida ay tahay inay qaansheeg cusubi ku bilaabato, oo guji `Update`. Lambarraynta otomaatiga ah, shuruudaha lacag-bixinta iyo qoraallada hoose ayaa ah kuwa caadiga ah. Eeg [Liisaska iyo qalabka wax-badan-mar-qura](/customize/lists-and-bulk-tools/).
+Haddii aad isla ikhtiyaarradaas ka calaamadeyso qaansheeg kasta, ka dhig kuwo hore loo dejiyay. Liiska `Sales Invoices` ka guji `Form Defaults`, foomka u buuxi sida ay tahay inay qaansheeg cusubi ku bilaabato, oo guji `Update`. Lambarraynta otomaatiga ah, shuruudaha bixinta iyo qoraallada hoose ayaa ah kuwa caadiga ah. Eeg [Liisaska iyo qalabka wadareed](/customize/lists-and-bulk-tools/).
 :::
 
 ## Ka bilow dukumenti hore u jiray
@@ -77,11 +77,11 @@ Dhif ayaad ugu baahan tahay inaad qaansheeg eber ka qorto.
 |---|---|
 | Qaansheeg hore oo isla shaygaas ah | Fur oo guji `Clone` |
 | Qiimayn, amar ama qoraal-dhiibis | Fur, `Copy to` → `New Sales Invoice`. Eeg [Qiimaynta iyo amarrada](/sales/quotes-and-orders/) |
-| Qaansheeg iibsasho oo alaab aad sii iibinayso ah | Fur, `Copy to` → `New Sales Invoice`. Xariiqyadu waxay la yimaadaan qiimayaashaada iibka. Dooro macmiilka |
+| Qaansheeg iibsasho oo alaab aad sii iibinayso ah | Fur, `Copy to` → `New Sales Invoice`. Sadarradu waxay la yimaadaan qiimayaashaada iibka. Dooro macmiilka |
 | Waqtiga iyo kharashaadka la xisaabin karo | Ka bilow tiirka `Uninvoiced` ee tabka `Customers`. Eeg [Waqtiga iyo kharashaadka la xisaabin karo](/sales/billable-time/) |
 
 ::: tip Qiime hore casriyee
-Qaansheeg la koobiyeeyay ama la nuqulay waxay wadataa qiimayaasha dukumentigii ay ka timid. Haddii aad tan iyo markaas qiimaha shay beddeshay, madhi goobta `Item` ee xariiqda oo isla shaygii mar kale dooro. Manager wuxuu buuxiyaa qiimaha hadda ee shayga, isagoo raacinaya faahfaahintiisa caadiga ah, tiradiisa iyo xeerkiisa canshuurta, sidaas darteed kuwaas ka dib hubi. Tani waxay ka shaqaysaa foom kasta oo alaab leh.
+Qaansheeg la koobiyeeyay ama la nuqulay waxay wadataa qiimayaasha dukumentigii ay ka timid. Haddii aad tan iyo markaas qiimaha shay beddeshay, madhi goobta `Item` ee sadarka oo isla shaygii mar kale dooro. Manager wuxuu buuxiyaa qiimaha hadda ee shayga, isagoo raacinaya faahfaahintiisa caadiga ah, tiradiisa iyo xeerkiisa canshuurta, sidaas darteed kuwaas ka dib hubi. Tani waxay ka shaqaysaa foom kasta oo alaab leh.
 :::
 
 ## Dir
@@ -102,7 +102,7 @@ Qaansheeg dhan 1,000 lagu daray 10% canshuur:
 | Iibinta | | 1,000.00 |
 | Canshuur la bixi karo | | 100.00 |
 
-Haddii xariiqyadu ay ku jiraan alaab kayd ah, kharashka alaabtaasi isla taariikhdaas ayuu ka wareegayaa `Inventory on hand` una wareegayaa `Inventory - cost`. Eeg [Xisaabinta kharashka kaydka](/inventory/costing/).
+Haddii sadarradu ay ku jiraan alaab kayd ah, kharashka alaabtaasi isla taariikhdaas ayuu ka wareegayaa `Inventory on hand` una wareegayaa `Inventory - cost`. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
 
 ## Xaaladaha
 
@@ -115,21 +115,21 @@ Tiirka `Status` wuxuu kuu sheegaa halka ay qaansheeg kastaa marayso.
 | `Paid in full` | Wax la bixiyo kuma hadhin |
 | `Overpaid` | Qaansheegta waxaa lagu helay lacag ka badan wadarteeda |
 
-`Balance due` wuxuu muujiyaa waxa weli aan la bixin. Guji si aad u aragto lacag-bixinnada iyo kredit-yada lagu dabaqay qaansheegta. `Days to Due Date` iyo `Days overdue` waxay kaa caawiyaan inaad u kala horraysiiso sida ay u degdegsan yihiin.
+`Balance due` wuxuu muujiyaa waxa weli aan la bixin. Guji si aad u aragto bixinnada iyo kredit-yada lagu dabaqay qaansheegta. `Days to Due Date` iyo `Days overdue` waxay kaa caawiyaan inaad u kala horraysiiso sida ay u degdegsan yihiin.
 
-Diiwaangelinta lacag-bixinta waxaa lagu sharxay [Lacag-qaadashada](/sales/getting-paid/).
+Diiwaangelinta bixinta waxaa lagu sharxay [Lacag-qaadashada](/sales/getting-paid/).
 
 ## Beddelidda ama joojinta qaansheeg
 
 - **Khalad, ka hor inta aanu macmiilku wax ku samayn**: guji `Edit` oo sax qaansheegta.
-- **Macmiilku hore ayuu u helay**: qaansheegta iska daa oo soo saar [warqad kredit](/sales/credit-notes/), si diiwaannadaada iyo kuwiisu ay isla dukumentiyada u muujiyaan.
-- **Si khalad ah ayaa loo sameeyay**: `Edit`, kaddibna `Delete`. Qaansheeg lacag-bixin lagu dabaqay lama tirtiri karo ilaa lacag-bixinta la beddelo.
+- **Macmiilku hore ayuu u helay**: qaansheegta iska daa oo soo saar [ogeysiis kredit](/sales/credit-notes/), si diiwaannadaada iyo kuwiisu ay isla dukumentiyada u muujiyaan.
+- **Si khalad ah ayaa loo sameeyay**: `Edit`, kaddibna `Delete`. Qaansheeg bixin lagu dabaqay lama tirtiri karo ilaa bixinta la beddelo.
 
 Haddii taariikhda qaansheegtu ku jirto muddo la xiray, eeg [Taariikhda xiritaanka](/accountants/lock-date/).
 
 ## Alaabta aan kaydka ahayn
 
-Haddii aad isla adeegyada soo noqnoqod biil uga dirto, hal mar ka samee `Settings` → `Non-inventory Items`. Mid kastaa wuxuu leeyahay magac, faahfaahin caadi ah, qiime iib, xisaab dakhli iyo xeer canshuur. Marka shayga xariiq laga doorto, dhammaantood waa la buuxiyaa.
+Haddii aad isla adeegyada soo noqnoqod biil uga dirto, hal mar ka samee `Settings` → `Non-inventory Items`. Mid kastaa wuxuu leeyahay magac, faahfaahin caadi ah, qiime iib, xisaab dakhli iyo xeer canshuur. Marka shayga sadar laga doorto, dhammaantood waa la buuxiyaa.
 
 Shay aan kayd ahayn ma laha tiro kayd iyo kharash midna. Alaabta aad kaydka ku hayso, isticmaal [alaabta kaydka](/inventory/basics/).
 
@@ -148,4 +148,4 @@ Macmiil aad bil kasta isla lacagtaas biil uga dirto, u deji qaansheeg iib oo soo
 
 Saddexda warbixin ee wadarradu waxay tiriyaan qaansheegyada iibka oo keliya. Iib loo diiwaangeliyay rasiid aan qaansheeg lahayn kuma jiro, sidaas darteed wadarradoodu way ka hoosayn karaan xisaabahaaga iibka.
 
-`Sales Invoice Totals by Custom Field` wuxuu ku kooxayn karaa goob gaar ah oo ku taal qaansheegta, xariiqda qaansheegta, macmiilka, shayga kaydka ama shayga aan kaydka ahayn. Taasi waxay daboolaysaa su'aalaha badankooda: iibka shaqaale kasta oo iibiya (goob ku taal qaansheegta), waddan kasta (goob ku taal macmiilka), summad kasta (goob ku taal shayga). Iibka ay goobtu ka madhan tahay warbixinta waa laga reebaa. Eeg [Goobaha gaarka ah](/customize/custom-fields/).
+`Sales Invoice Totals by Custom Field` wuxuu ku kooxayn karaa goob gaar ah oo ku taal qaansheegta, sadarka qaansheegta, macmiilka, shayga kaydka ama shayga aan kaydka ahayn. Taasi waxay daboolaysaa su'aalaha badankooda: iibka shaqaale kasta oo iibiya (goob ku taal qaansheegta), waddan kasta (goob ku taal macmiilka), summad kasta (goob ku taal shayga). Iibka ay goobtu ka madhan tahay warbixinta waa laga reebaa. Eeg [Goobaha gaarka ah](/customize/custom-fields/).

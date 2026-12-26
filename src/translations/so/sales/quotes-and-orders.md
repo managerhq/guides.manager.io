@@ -10,13 +10,13 @@ Qiimaynta iyo amarradu waxay ka horreeyaan qaansheegta. Midkoodna ma saameeyo xi
 | Qiimaynta iibka | “Intan ayay ku kacaysaa” | Maya | Maya |
 | Amarka iibka | “Macmiilku wuu oggolaaday inuu iibsado” | Maya | Kayd ayuu u xajiyaa |
 | Qaansheegta iibka | “Macmiilka wax baan ku leenahay” | Haa | Haa |
-| Qoraal-dhiibiska | “Alaabta waa la dhiibay” | Maya | Haa |
+| Qoraalka dhiibista | “Alaabta waa la dhiibay” | Maya | Haa |
 
 Isticmaal oo keliya kuwa aad u baahan tahay. Ganacsiyo badan ayaa toos u aada qaansheegta.
 
 ## Silsiladda
 
-Dukumenti kasta waxaa loo beddeli karaa kan ku xiga iyadoo la adeegsanayo `Copy to` oo ku yaal shaashaddiisa muuqaalka. Manager wuxuu nuqulayaa macmiilka iyo xariiqyada, dukumentiga cusubna wuxuu ku xiraa kii hore.
+Dukumenti kasta waxaa loo beddeli karaa kan ku xiga iyadoo la adeegsanayo `Copy to` oo ku yaal shaashaddiisa muuqaalka. Manager wuxuu nuqulayaa macmiilka iyo sadarrada, dukumentiga cusubna wuxuu ku xiraa kii hore.
 
 1. Samee qiimayn. Dir.
 2. Macmiilku wuu aqbalayaa: fur qiimaynta, `Copy to` → `New Sales Order`.
@@ -40,7 +40,7 @@ Foomku wuxuu u eg yahay kan qaansheegta, marka laga reebo kala duwanaanshahan:
 Adeegsiyo ka baxsan dalab qiimo oo caadi ah:
 
 - **Qiimayn loo sameeyo qof aan weli macmiil ahayn**. `Customer` ka dhaaf iyadoo madhan, magaca iyo cinwaankana ku qor `Billing address`. Meeshii caadiga ahayd ayaa lagu daabacaa. Haddii qiimayntu ganacsi isu beddesho, markaas macmiilka samee. Ilaa aad taas samayso, magaca lama raaciyo marka aad qiimaynta u nuqulayso amar ama qaansheeg.
-- **Ikhtiyaarro la kala dooranayo**. Ikhtiyaar kasta ku qor xariiq u gaar ah oo calaamadee `Hide total amount`, si aanay qiimayntu isugu geyn beddelaadyo uu macmiilku mid keliya ka dooran doono.
+- **Ikhtiyaarro la kala dooranayo**. Ikhtiyaar kasta ku qor sadar u gaar ah oo calaamadee `Hide total amount`, si aanay qiimayntu isugu geyn beddelaadyo uu macmiilku mid keliya ka dooran doono.
 - **Qaansheeg pro forma ah, soo jeedin ama liis qiimo**. Calaamadee `Custom title` oo qor magaca uu dukumentigu qaadanayo.
 - **Qiimayaal la cusboonaysiiyay oo amar soo noqnoqda loogu talagalay**. Fur qaansheegtii hore, kaddibna `Copy to` → `New Sales Quote`.
 
@@ -74,7 +74,7 @@ Amar iib wuxuu diiwaangeliyaa in macmiilku ballan qaaday. Wuxuu ugu faa'iido bad
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ama `Invoiced` |
 | `Delivery Status` | Amarrada leh alaab kayd ah: `Pending` ilaa wax walba qaansheeg laga sameeyo ama la dhiibo, kaddibna `Delivered` |
 
-Amarku wuu dhammaadaa marka uu yahay `Invoiced` iyo `Delivered`. Xaaladaha amarku waxba kama sheegaan lacag-bixinta: taas waxaa lagala socdaa qaansheegta.
+Amarku wuu dhammaadaa marka uu yahay `Invoiced` iyo `Delivered`. Xaaladaha amarku waxba kama sheegaan bixinta: taas waxaa lagala socdaa qaansheegta.
 
 Calaamadee `Cancelled` amarka aan sii socon doonin.
 
@@ -84,9 +84,9 @@ Amar iib oo alaab kayd ah lagu qoray wuu u xajiyaa alaabtaas. `Qty reserved` ee 
 
 ### Qaansheeg ka samaynta qayb amar ka mid ah
 
-Amarka u nuqul qaansheeg, oo ka saar ama yaree xariiqyada aadan weli biil ka dirayn. Amarku wuxuu muujinayaa `Partially Invoiced`. Inta kale hadhow ku celi. Qaansheeg kastaa waa inay haysataa xiriirkeeda amarka: goobta `Sales Order` ee qaansheegta.
+Amarka u nuqul qaansheeg, oo ka saar ama yaree sadarrada aadan weli biil ka dirayn. Amarku wuxuu muujinayaa `Partially Invoiced`. Inta kale hadhow ku celi. Qaansheeg kastaa waa inay haysataa xiriirkeeda amarka: goobta `Sales Order` ee qaansheegta.
 
-`Invoice Status` wuxuu isbarbardhigaa lacagaha, ee ma isbarbardhigo xariiqyada. Amarku wuxuu noqdaa `Invoiced` marka qaansheegyada ku xiran wadartoodu ugu yaraan gaarto `Order Amount`. Haddii aad ugu dambayn qaansheeg ka yar intii amarku sheegay samayso, tusaale ahaan ka dib isbeddel qiimo, amarku wuxuu ahaanayaa `Partially Invoiced` ilaa aad amarka tafatirto si uu ula mid noqdo. Qaansheeg eber laga qoray oo aan amarka ku xirnayn haba yaraatee lama tiriyo.
+`Invoice Status` wuxuu isbarbardhigaa lacagaha, ee ma isbarbardhigo sadarrada. Amarku wuxuu noqdaa `Invoiced` marka qaansheegyada ku xiran wadartoodu ugu yaraan gaarto `Order Amount`. Haddii aad ugu dambayn qaansheeg ka yar intii amarku sheegay samayso, tusaale ahaan ka dib isbeddel qiimo, amarku wuxuu ahaanayaa `Partially Invoiced` ilaa aad amarka tafatirto si uu ula mid noqdo. Qaansheeg eber laga qoray oo aan amarka ku xirnayn haba yaraatee lama tiriyo.
 
 ### Dhiibista marxalado ah
 

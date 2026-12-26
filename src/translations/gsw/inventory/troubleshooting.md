@@ -2,6 +2,7 @@
 title: "Probleme mit dem Inventar und wie Sie sie beheben"
 navTitle: "Probleme mit dem Inventar"
 description: "Negative Mengen, Warenaufwand von null, ein Saldo auf dem Konto «Negativ Lagerbeständler kläre» und Mengen, die nie sinken."
+sourceHash: "2d39c5898243"
 ---
 Die meisten Probleme mit dem Inventar haben eine von drei Ursachen: Dokumente, die in der falschen Reihenfolge erfasst wurden, das Kästchen «dient auch als», oder veraltete Stückkosten. Diese Seite führt die Symptome auf und die Abhilfe für jedes.
 

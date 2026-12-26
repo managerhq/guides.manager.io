@@ -1,6 +1,7 @@
 ---
 title: "Baz envantè a"
 description: "Sa yon itèm envantè ye, kijan pou kreye youn, ak sa ki pase lè ou achte l epi ou vann li."
+sourceHash: "8b1343ea0c40"
 ---
 Yon itèm envantè se yon bagay fizik ou achte oswa ou fabrike, ou kenbe, epi ou vann. Manager swiv de bagay sou li: **konbyen** ou genyen, ak **konbyen yo koute w**.
 

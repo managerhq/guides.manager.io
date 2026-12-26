@@ -13,24 +13,24 @@ Ganacsiga iyo milkiilihiisu buugaagta way ku kala soocan yihiin, xitaa haddii sh
 1. Ku shid `Capital Accounts` adigoo adeegsanaya `Customize`.
 2. Guji `New Capital Account` oo geli magaca milkiilaha. Milkiile kasta mid u dar.
 
-Dhammaan xisaabaha raasumaalku waxay isugu geeysmaan xariiqda `Capital Accounts` ee ka hoosaysa raasumaalka bayaanka booska maaliyadeed. Haraaga mid kasta wuxuu ku yaal tabka `Capital Accounts`.
+Dhammaan xisaabaha raasumaalku waxay isugu geeysmaan sadarka `Capital Accounts` ee ka hoosaysa raasumaalka bayaanka booska maaliyadeed. Haraaga mid kasta wuxuu ku yaal tabka `Capital Accounts`.
 
-Inta aad u baahan tahay waxay ku xidhan tahay ganacsiga: hal ganacsade keligiis leh, mid shuraako kasta oo ka tirsan shirkad shuraako, mid ka-faa'iideyste kasta oo hanti-wakiileed (trust), mid xubin kasta oo sanduuq.
+Inta aad u baahan tahay waxay ku xiran tahay ganacsiga: hal ganacsade keligiis leh, mid shuraako kasta oo ka tirsan shirkad shuraako, mid ka-faa'iideyste kasta oo hanti-wakiileed (trust), mid xubin kasta oo sanduuq.
 
-Xariiqda bayaanka booska maaliyadeed magaceeda waad beddeli kartaa, tusaale ahaan "Raasumaalka milkiilaha" haddii uu ganacsade keligiis leh yahay. Xisaabta ka sax `Settings` → `Chart of Accounts`.
+Sadarka bayaanka booska maaliyadeed magaciisa waad beddeli kartaa, tusaale ahaan “Raasumaalka milkiilaha” haddii uu ganacsade keligiis leh yahay. Xisaabta ka sax `Settings` → `Chart of Accounts`.
 
 Marka milkiile baxo, xisaabtiisa raasumaalka lama tirtiri karo, sababtoo ah dhaqdhaqaaqyo ayaa tixraacaya. Sax oo calaamadee `Inactive`.
 
 ## Diiwaangeli dhaqdhaqaaqyada milkiilaha
 
-| Waxa dhacay | Diiwaangeli | Xariiq |
+| Waxa dhacay | Diiwaangeli | Sadar |
 |---|---|---|
 | Milkiiluhu lacag ayuu ganacsiga geliyey | Rasiid | `Capital Accounts` → milkiilaha |
-| Milkiiluhu lacag ayuu la baxay | Lacag-bixin | `Capital Accounts` → milkiilaha |
-| Ganacsigu wuxuu milkiilaha u bixiyey biil shakhsi ah | Lacag-bixin | `Capital Accounts` → milkiilaha |
+| Milkiiluhu lacag ayuu la baxay | Bixin | `Capital Accounts` → milkiilaha |
+| Ganacsigu wuxuu milkiilaha u bixiyey biil shakhsi ah | Bixin | `Capital Accounts` → milkiilaha |
 | Milkiiluhu kharash ganacsi ayuu jeebkiisa ka bixiyey | [Dalab kharash](/purchases/expense-claims/) oo milkiiluhu yahay `Paid by` | Xisaabta kharashka |
-| Milkiiluhu kayd ayuu naftiisa u qaatay | [Kayd la tirtiray](/inventory/locations-and-write-offs/) | Xisaab: `Capital Accounts` → milkiilaha |
-| Lacag-bixin qayb ahaan shakhsi ah, sida biil telefoon | Lacag-bixin laba xariiq leh | Xisaabta kharashka oo loo dhigo qaybta ganacsiga, `Capital Accounts` → milkiilaha oo loo dhigo inta kale |
+| Milkiiluhu kayd ayuu naftiisa u qaatay | [Ka-tirtirid kayd](/inventory/locations-and-write-offs/) | Xisaab: `Capital Accounts` → milkiilaha |
+| Bixin qayb ahaan shakhsi ah, sida biil telefoon | Bixin laba sadar leh | Xisaabta kharashka oo loo dhigo qaybta ganacsiga, `Capital Accounts` → milkiilaha oo loo dhigo inta kale |
 
 Kuwan midkoodna dakhli ama kharash maaha, sidaas darteed midkoodna faa'iidada ma beddelo.
 
@@ -44,7 +44,7 @@ Haraaga xisaabta raasumaalku waa hal tiro. Si aad u aragto sida uu u samaysmay, 
 
 Isla xisaab-hoosaadyadaas ayaa khuseeya xisaab kasta oo raasumaal. Marka aad wax ku diiwaangeliso `Capital Accounts`, waxaad markaas dooranaysaa milkiilaha iyo xisaab-hoosaadka.
 
-`Reports` → `Capital Accounts Summary` waxay tustaa haraaga furitaanka ee milkiile kasta, dhaqdhaqaaqyada oo loo kala saaray xisaab-hoosaad, iyo haraaga xiritaanka.
+`Reports` → `Capital Accounts Summary` waxay tustaa haraaga bilowga ee milkiile kasta, dhaqdhaqaaqyada oo loo kala saaray xisaab-hoosaad, iyo haraaga xiritaanka.
 
 ## Faa'iidada
 
@@ -67,4 +67,4 @@ Dalal badan ganacsade keligiis leh ama shuraako ma noqon karo shaqaale ganacsigi
 
 ## Shirkadaha
 
-Raasumaalka shirkaddu badanaa waa raasumaalka saamiyada iyo dakhliga harsan, ee maaha xisaabo raasumaal. Ka samee xisaab "Raasumaalka saamiyada" `Equity` hoostiisa ee jaantuska xisaabaadka. Xisaabta amaahda agaasime ama saamile, u isticmaal [xisaab gaar ah](/assets/special-accounts/) ama xisaab deyn.
+Raasumaalka shirkaddu badanaa waa raasumaalka saamiyada iyo dakhliga harsan, ee maaha xisaabo raasumaal. Ka samee xisaab “Raasumaalka saamiyada” `Equity` hoostiisa ee liiska xisaabaha. Xisaabta amaahda agaasime ama saamile, u isticmaal [xisaab gaar ah](/assets/special-accounts/) ama xisaab deyn.

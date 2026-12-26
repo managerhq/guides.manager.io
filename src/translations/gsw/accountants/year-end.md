@@ -2,6 +2,7 @@
 title: "Jahresabschluss und Gewinnvortrag"
 navTitle: "Jahresabschluss"
 description: "Manager kennt keine Abschlussbuchung. Wie der Gewinnvortrag funktioniert, was am Ende eines Geschäftsjahres zu tun ist, und eine Checkliste."
+sourceHash: "44fa56712d7b"
 ---
 In vielen Buchhaltungssystemen «schliesst man das Jahr ab»: Ein Vorgang überträgt den Jahresgewinn in den Gewinnvortrag und setzt die Ertrags- und Aufwandkonten auf null zurück. Manager hat keinen solchen Vorgang, weil es keinen braucht. Das Konto für den Gewinnvortrag heisst in Manager «Rückstellungen».
 

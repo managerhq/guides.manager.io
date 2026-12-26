@@ -1,7 +1,7 @@
 {
   "skip": "Ale dirèkteman nan kontni an",
   "search": "Chèche nan gid yo",
-  "noResults": "Pa gen okenn gid ki pale de « {query} ». Eseye yon mo ki pi kout, oswa poze kesyon an sou fowòm nan.",
+  "noResults": "Pa gen okenn gid ki pale de «{query}». Eseye yon mo ki pi kout, oswa poze kesyon an sou fowòm nan.",
   "forum": "Fowòm",
   "download": "Telechaje",
   "language": "Lang",
@@ -21,13 +21,13 @@
   "labelHint": "Non bouton, tab ak chan yo parèt jan yo ye nan Manager nan lang sa a. Pase kisè a sou youn pou wè l an anglè.",
   "inEnglish": "an anglè",
   "home": {
-    "description": "Aprann lojisyèl kontablite Manager.io, depi premye fakti a rive nan rapò fen ane yo. Gid nan yon langaj senp, ak egzanp entèraktif, pou pwopriyetè antrepriz ak kontab.",
+    "description": "Aprann lojisyèl kontablite Manager.io, depi premye fakti a rive nan rapò fen ane yo. Gid nan yon langaj senp, ak egzanp entèraktif, pou pwopriyetè biznis ak kontab.",
     "title": "Aprann Manager, yon etap klè alafwa",
-    "intro": "Tout sa ou bezwen pou kenbe liv kontab ou nan Manager.io: depi enstalasyon an ak premye fakti ou voye, rive nan envantè, lajan etranje ak fen ane a. Anpil gid gen egzanp ou ka chanje pou wè kijan kont yo reyaji.",
+    "intro": "Tout sa ou bezwen pou kenbe liv kontab ou nan Manager.io: depi enstalasyon an ak premye fakti ou voye, rive nan envantè, deviz etranje ak fen ane a. Anpil gid gen egzanp ou ka chanje pou wè kijan kont yo reyaji.",
     "card1Label": "Mwen fèk kòmanse ak Manager",
     "card1Title": "Kòmanse isit la",
-    "card1Text": "Enstale l, kreye yon antrepriz, epi anrejistre yon vant ak yon depans nan anviwon demi èdtan.",
-    "card2Label": "Mwen gen yon antrepriz",
+    "card1Text": "Enstale l, kreye yon biznis, epi anrejistre yon vant ak yon depans nan anviwon demi èdtan.",
+    "card2Label": "Mwen gen yon biznis",
     "card2Title": "Baz kontablite",
     "card2Text": "Ou pa bezwen okenn fòmasyon nan kontablite. Aprann sa chif yo vle di pandan w ap jwe avèk yo.",
     "card3Label": "Mwen se kontab",
@@ -50,11 +50,11 @@
   "sections": {
     "start": {
       "title": "Kòmanse isit la",
-      "description": "Enstale Manager, kreye yon antrepriz epi aprann jwenn chemen ou sou ekran an."
+      "description": "Enstale Manager, kreye yon biznis epi aprann jwenn chemen ou sou ekran an."
     },
     "concepts": {
       "title": "Baz kontablite",
-      "description": "Pou pwopriyetè antrepriz: sa chif yo vle di ak kijan kontablite an pati doub mache, ak egzanp ou ka jwe avèk yo."
+      "description": "Pou pwopriyetè biznis: sa chif yo vle di ak kijan kontablite an pati doub mache, ak egzanp ou ka jwe avèk yo."
     },
     "accountants": {
       "title": "Pou kontab",
@@ -62,19 +62,19 @@
     },
     "banking": {
       "title": "Bank ak lajan kach",
-      "description": "Kont bank, resi, pèman, enpòtasyon relve, règ labank ak rekonsilyasyon."
+      "description": "Kont labank, resi, peman, enpòtasyon etadkont, règ labank ak rekonsilyasyon."
     },
     "sales": {
       "title": "Vant",
-      "description": "Kliyan, pwofòma, kòmand, fakti, nòt kredi ak kijan pou ou touche lajan ou."
+      "description": "Kliyan, pwofòma, kòmann, fakti, nòt kredi ak kijan pou ou touche lajan ou."
     },
     "purchases": {
       "title": "Acha",
-      "description": "Founisè, bon kòmand, fakti acha, nòt debi ak reklamasyon depans."
+      "description": "Founisè, bon kòmann, fakti acha, nòt debi ak reklamasyon depans."
     },
     "inventory": {
       "title": "Envantè",
-      "description": "Itèm, kantite Manager suiv yo, kalkil pri revyen, lokasyon, kit ak pwodiksyon."
+      "description": "Itèm, kantite Manager swiv yo, kalkil kou, lye, kit ak pwodiksyon."
     },
     "payroll": {
       "title": "Anplwaye ak pewòl",
@@ -82,15 +82,15 @@
     },
     "assets": {
       "title": "Aktif ak pwopriyetè",
-      "description": "Imobilizasyon, amòtisman, aktif entanjib, envestisman, kont kapital ak kont espesyal."
+      "description": "Imobilizasyon, depresyasyon, aktif entanjib, envestisman, kont kapital ak kont espesyal."
     },
     "tax": {
       "title": "Taks",
       "description": "Kòd taks, taks sou fakti, rapò taks ak taks retni."
     },
     "currencies": {
-      "title": "Plizyè lajan",
-      "description": "Lajan etranje, to chanj ak pwofi ak pèt sou chanj."
+      "title": "Plizyè deviz",
+      "description": "Deviz etranje, to chanj, ak pwofi ak pèt sou chanj."
     },
     "reports": {
       "title": "Rapò",

@@ -2,6 +2,7 @@
 title: "Immaterielle Anlagen und Amortisation"
 description: "Software, Lizenzen, Patente und Goodwill. Derselbe Gedanke wie beim Anlagevermögen, für Dinge, die man nicht anfassen kann."
 navTitle: "Immaterielle Anlagen"
+sourceHash: "d767ff305c8a"
 ---
 Eine immaterielle Anlage ist etwas Wertvolles, das keine körperliche Gestalt hat und länger als ein Jahr hält: gekaufte Software, eine Lizenz, ein Patent, eine Marke, eine Franchisegebühr, Goodwill aus dem Kauf eines Unternehmens.
 

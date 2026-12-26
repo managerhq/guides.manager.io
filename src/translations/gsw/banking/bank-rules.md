@@ -1,6 +1,7 @@
 ---
 title: "Bankregeln"
 description: "Bringen Sie Manager bei, importierte Banktransaktionen für Sie zu kategorisieren, indem es nach Wörtern in ihren Beschreibungen sucht."
+sourceHash: "aab639849be3"
 ---
 Eine Bankregel besagt: «Wenn eine importierte Transaktion so aussieht, kategorisiere sie so.» Wenn Sie einige Monate lang Regeln aufgebaut haben, kategorisiert sich der grösste Teil jedes Imports von selbst.
 

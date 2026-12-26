@@ -2,7 +2,7 @@
 title: "Xirmooyinka iyo amarrada wax-soo-saarka"
 description: "Dhowr shay u iibi sidii hal xirmo, agabkana u beddel alaab dhammaatay."
 ---
-Laba astaamood ayaa qabta shayada ka samaysan shayo kale. Hal dhinac ayay ku kala duwan yihiin: **xirmadu** lafteedu weligeed kaydka kuma jirto, halka **amarka wax-soo-saarku** uu sameeyo shay cusub oo kaydka ku jira. Shaashadda Manager xirmada waxaa looga yeeraa "Dhisme Alaabta".
+Laba astaamood ayaa qabta shayada ka samaysan shayo kale. Hal dhinac ayay ku kala duwan yihiin: **xirmadu** lafteedu weligeed kaydka kuma jirto, halka **amarka wax-soo-saarku** uu sameeyo shay cusub oo kaydka ku jira. Shaashadda Manager xirmada waxaa looga yeeraa “Dhisme Alaabta”.
 
 | | Xirmo kayd | Amar wax-soo-saar |
 |---|---|---|
@@ -17,22 +17,22 @@ Laba astaamood ayaa qabta shayada ka samaysan shayo kale. Hal dhinac ayay ku kal
 
 Tag `Settings` → `Inventory Kits`, oo guji `New Inventory Kit`.
 
-| Khaanadda | Waxa la geliyo |
+| Goob | Waxa la geliyo |
 |---|---|
 | `Item code`, `Item name` | Sida xirmadu uga muuqato dukumentiyada |
 | `Unit Name` | Ikhtiyaari |
 | `Bill of materials` | Shayada kaydka ee ku jira hal xirmo iyo tirada mid kasta |
-| Khaanadaha `Autofill` | Faahfaahinta, qiimaha iibka iyo xeerka canshuurta ee caadiga ah |
+| Goobaha `Autofill` | Faahfaahinta, qiimaha iibka iyo xeerka canshuurta ee caadiga ah |
 | `Custom income account` | Haddii iibka xirmada loo baahan yahay inuu tago meel aan ahayn `Inventory - sales` |
 
 ### Iibi xirmo
 
-Xirmada ka dooro `Item` ee ku yaal qaansheeg iib, amar iib ama qiime-sheeg. Macmiilku wuxuu arkaa hal sadar oo hal qiime leh.
+Xirmada ka dooro `Item` ee ku yaal qaansheeg iib, amar iib ama qiimayn iib. Macmiilku wuxuu arkaa hal sadar oo hal qiime leh.
 
 Gadaasha, tirada qayb kastaa waxay hoos ugu dhacdaa tirada ay xirmadiiba ka kooban tahay oo lagu dhuftay tirada xirmooyinka la iibiyay, kharashka qayb kastaana wuxuu u gudbaa kharashka iibka.
 
 ::: example
-"Xirmada bilowga kafeega" waxay ka kooban tahay 1 shiidaha kafeega iyo 2 kiish oo bun ah, waxaana lagu iibiyaa 90. Waxaad iibisaa 3 xirmo.
+“Xirmada bilowga kafeega” waxay ka kooban tahay 1 shiidaha kafeega iyo 2 kiish oo bun ah, waxaana lagu iibiyaa 90. Waxaad iibisaa 3 xirmo.
 
 - Dakhliga: 270.
 - Kaydka: shiidayaashu 3 ayay yaraanayaan, kiishashka bunkuna 6.
@@ -43,7 +43,7 @@ Ma jirto tallaabo isku-dhejin ah, xirmada lafteedana wax laga tiriyo ma jiro.
 
 ## Amarrada wax-soo-saarka
 
-Amarka wax-soo-saarku wuxuu leeyahay: "taariikhdan waxaan isticmaalnay agabkan, waxaanan samaynay intan oo shaygaas ah".
+Amarka wax-soo-saarku wuxuu leeyahay: “taariikhdan waxaan isticmaalnay agabkan, waxaanan samaynay intan oo shaygaas ah”.
 
 ### Diyaarinta
 
@@ -54,7 +54,7 @@ Amarka wax-soo-saarku wuxuu leeyahay: "taariikhdan waxaan isticmaalnay agabkan, 
 
 Guji `New Production Order`.
 
-| Khaanadda | Waxa la geliyo |
+| Goob | Waxa la geliyo |
 |---|---|
 | `Date` | Goorta wax-soo-saarku dhammaaday |
 | `Reference` | Ikhtiyaari |
@@ -62,13 +62,13 @@ Guji `New Production Order`.
 | `Description` | Ikhtiyaari |
 | `Finished item`, `Qty` | Waxa aad samaysay iyo imisa |
 | `Bill of materials` | Agab kasta iyo tirada **guud** ee loo isticmaalay dhammaan dufcadda, ee ma aha xabbadiiba |
-| `Add non-inventory cost into production` | Calaamadee si aad ugu darto kharashyo aan agab ahayn. Sadar kastaa wuxuu leeyahay `Account` iyo `Amount` |
+| `Add non-inventory cost into production` | Calaamadee si aad ugu darto kharashaad aan agab ahayn. Sadar kastaa wuxuu leeyahay `Account` iyo `Amount` |
 
 ### Waxa uu qabto
 
 - Tirada agab kastaa hoos ayay u dhacdaa.
 - Tirada shayga la dhammeeyay kor ayay u kacdaa.
-- Kharashka agabka, oo lagu xisaabiyay kharashyadooda cutubka ee taariikhdaas, oo lagu daray kharash kasta oo aad ku dartay, wuxuu noqdaa kharashka alaabta dhammaatay.
+- Kharashka agabka, oo lagu xisaabiyay kharashaadkooda cutubka ee taariikhdaas, oo lagu daray kharash kasta oo aad ku dartay, wuxuu noqdaa kharashka alaabta dhammaatay.
 
 ::: example
 Waxaad samaysaa 100 dhalo oo malmalaado ah adigoo isticmaalaya 40 kg oo miro ah (kharashka cutubka 2.00), 30 kg oo sonkor ah (kharashka cutubka 1.00) iyo 100 dhalo (kharashka cutubka 0.50). Waxaad ku dartaa 60 oo shaqo ah.
@@ -84,13 +84,13 @@ Waxaad samaysaa 100 dhalo oo malmalaado ah adigoo isticmaalaya 40 kg oo miro ah 
 Dhalo kasta oo malmalaado ah waxay ku kacaysaa 2.20.
 :::
 
-### Ku darista shaqada iyo kharashyada guud
+### Ku darista shaqada iyo kharashaadka guud
 
 `Add non-inventory cost into production` waxay cadad ka saartaa xisaab kale waxayna ku dartaa kharashka alaabta dhammaatay. Tusaalaha, 60 waxaa kredit ahaan (dhinaca midig ee diiwaanka) loogu qoraa xisaabta aad doorato, oo caadi ahaan ah xisaabtaada kharashka mushaharka, waxayna qayb ka noqotaa `Inventory on hand`. Kharashkaas mushaharku markaas wuxuu bayaanka faa'iidada iyo khasaaraha ku gaaraa kharash iib ahaan marka malmalaadada la iibiyo, ee ma aha mushahar ahaan markii la bixiyay.
 
-### Kadib socodsii Saxidda Qiimaha Hantida
+### Kaddib socodsii Saxidda Qiimaha Hantida
 
-Kharashka shay la dhammeeyay wuxuu ku xiran yahay kharashyada cutubka ee agabkiisa, kharashka cutubka ee shayga la dhammeeyay laftiisana waxaa dejisa `Inventory Cost Correction`. Socodsii kadib markaad geliso amarro wax-soo-saar. Waxay maaraysaa silsiladaha, halkaas oo waxa ka soo baxa hal amar wax-soo-saar uu agab u yahay mid kale. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
+Kharashka shay la dhammeeyay wuxuu ku xiran yahay kharashaadka cutubka ee agabkiisa, kharashka cutubka ee shayga la dhammeeyay laftiisana waxaa dejisa `Inventory Cost Correction`. Socodsii kaddib markaad geliso amarro wax-soo-saar. Waxay maaraysaa silsiladaha, halkaas oo waxa ka soo baxa hal amar wax-soo-saar uu agab u yahay mid kale. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
 
 ### Dayactirka iyo hagaajinta shay kaydka ku jira
 
@@ -104,7 +104,7 @@ Ganacsade baabuur ayaa baabuur kasta oo iib ah u haya sidii shay kayd ah, qaybah
 
 ### Waxyaabaha ay tahay inaad ogaato
 
-- Wax-soo-saarka hal tallaabo ayaa lagu diiwaangeliyaa. Ma jirto marxalad gaar ah oo "shaqo socota" ah: amarka wax-soo-saarka geli marka alaabtu dhammaato.
+- Wax-soo-saarka hal tallaabo ayaa lagu diiwaangeliyaa. Ma jirto marxalad gaar ah oo “shaqo socota” ah: amarka wax-soo-saarka geli marka alaabtu dhammaato.
 - Haddii agabka dhab ahaan la isticmaalay uu ka duwan yahay habka diyaarinta, geli waxa dhab ahaan la isticmaalay.
 - Si aad dib ugu baakadayso, tusaale ahaan si aad jawaan 25 kg ah ugu qaybiso kiishash 1 kg ah, isticmaal amar wax-soo-saar: agabku waa 1 jawaan, shayga la dhammeeyayna waa 25 kiish.
 

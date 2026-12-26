@@ -1,6 +1,7 @@
 ---
 title: "Sa chak tranzaksyon pase nan kont yo"
 description: "Referans: debi ak kredi Manager tire nan chak kalite dokiman, ansanm ak efè taks, envantè ak deviz etranje."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager konsève dokiman epi li tire gran liv la nan yo. Paj sa a bay lis ekriti chak dokiman pase. Sèvi avè l pou prevwa efè yon dokiman, pou eksplike yon chif, oswa lè w ap ekri yon lojisyèl ki kreye dokiman atravè [API](/admin/api/) a.
 

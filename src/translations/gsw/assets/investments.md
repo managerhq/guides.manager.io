@@ -1,6 +1,7 @@
 ---
 title: "Investitionen"
 description: "Erfassen Sie Aktien und andere Wertschriften, die das Unternehmen hält, und weisen Sie sie zum Marktwert aus."
+sourceHash: "7a347889c95d"
 ---
 Der Reiter `Investments` ist für Wertschriften im Besitz des Unternehmens: Aktien, Fondsanteile, Obligationen. Manager führt die Menge jeder Wertschrift und weist sie in der Bilanz zum Marktwert aus.
 

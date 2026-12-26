@@ -16,7 +16,7 @@ Fur ganacsiga oo guji `History` ee ku yaal geeska kore ee midig. Waxaad u baahan
 | `Description` | Diiwaanka uu yahay |
 | `Action` | La abuuray, la cusboonaysiiyey ama la tirtiray |
 
-Ku shaandhee isticmaalaha, nooca diiwaanka ama ficilka. Guji `View` oo saf ku yaal si aad u aragto qiimayaasha diiwaanka ka hor iyo kadib, iyadoo qiimayaashii hore xarriiq la dhex mariyey.
+Ku shaandhee isticmaalaha, nooca diiwaanka ama ficilka. Guji `View` oo saf ku yaal si aad u aragto qiimayaasha diiwaanka ka hor iyo kaddib, iyadoo qiimayaashii hore xarriiq la dhex mariyey.
 
 Si aad u aragto taariikhda hal diiwaan oo keliya, diiwaanka ku fur `View` oo guji badhanka yar ee `History` ee ku yaal shaashadda hoosteeda. Wuxuu ka jawaabayaa “goorma ayaa qaansheegtan la sameeyey, yaase beddelay tan iyo markaas?” adigoon raadin.
 
@@ -33,7 +33,7 @@ Faa'iidooyinka:
 - `Undo` kuma koobna isbeddelka ugu dambeeya. Waxaad ka noqon kartaa qoraal kasta oo liiska ku jira, si kasta oo aad u kala horraysiiso.
 - Waxay shaqaysaa oo keliya haddii diiwaanku weli yahay sidii isbeddelkaasi uga tegey. Haddii diiwaanka mar kale la beddelay tan iyo markaas, waxba ma dhacayaan: marka hore ka noqo isbeddelka dambe, ama diiwaanka gacanta ku sax.
 - Qoraalka aad ka noqoto wuu ka baaba'aa `History`.
-- Diiwaannadu midba midka kale ayuu tilmaamaa. Tusaale ahaan, ka noqoshada abuurista hanti go'an waxay saamaysaa qaansheegtii iibsiga ee lagu iibsaday. Marka diiwaanno kale ay ku tiirsan yihiin kan aad celinayso, marka hore samee [kayd](/admin/backup/).
+- Diiwaannadu midba midka kale ayuu tilmaamaa. Tusaale ahaan, ka noqoshada abuurista hanti joogto ah waxay saamaysaa qaansheegtii iibsashada ee lagu iibsaday. Marka diiwaanno kale ay ku tiirsan yihiin kan aad celinayso, marka hore samee [kayd](/admin/backup/).
 :::
 
 Taariikhdu waa qayb ka mid ah faylka ganacsiga, sidaas darteed waxay la socotaa kaydadka.
@@ -72,7 +72,7 @@ Eeg [Daabacaadda server-ka](/admin/server-edition/).
 Had iyo jeer waxay ku shaqaysaa nooca ugu dambeeya. Ma jiro wax lagaa rabo.
 
 ::: warning Dib uma noqon kartid
-Marka nooc ka cusubi uu ganacsi furo, nooc ka da' weyni ma furi doono. Tani waxay muhiim tahay marka laba kombiyuutar ay ku lug leeyihiin: haddii xisaabiyahaagu cusboonaysiiyo oo uu ganacsigaaga kuu soo celiyo, adna waa inaad cusboonaysiisaa ka hor intaadan soo dejin karin. Daabacaadda cloud-ku had iyo jeer waxay ku jirtaa nooca ugu dambeeya, markaa cusboonaysii daabacaaddaada desktop-ka ka hor intaadan soo dejin kayd laga soo qaaday cloud-ka.
+Marka nooc ka cusubi uu ganacsi furo, nooc ka da' weyni ma furi doono. Tani waxay muhiim tahay marka laba kombiyuutar ay ku lug leeyihiin: haddii xisaabiyahaagu cusboonaysiiyo oo uu ganacsigaaga kuu soo celiyo, adna waa inaad cusboonaysiisaa ka hor intaadan soo gelin karin. Daabacaadda cloud-ku had iyo jeer waxay ku jirtaa nooca ugu dambeeya, markaa cusboonaysii daabacaaddaada desktop-ka ka hor intaadan soo dejin kayd laga soo qaaday cloud-ka.
 
 Haddii ay weligaa kugu qasbanaato inaad ku noqoto nooc ka da' weyn, dariiqa keliya waa inaad soo celiso kayd la sameeyey cusboonaysiinta ka hor.
 :::
@@ -84,14 +84,14 @@ Haddii ay weligaa kugu qasbanaato inaad ku noqoto nooc ka da' weyn, dariiqa keli
 
 ### Waxa beddelidda luqaddu turjunto iyo waxa aanay turjumin
 
-Manager wuxuu turjumaa erayadiisa: magacyada tabyada, summadaha goobaha, badhamada, cinwaannada warbixinnada iyo magacyada xisaabaha ku dhisan. Ma turjumo wax aad adigu qortay: xisaabaha iyo kooxaha aad abuurtay, magacyada alaabta, faahfaahinnada, magacyada goobaha gaarka ah, qoraallada bogga hoostiisa (footers).
+Manager wuxuu turjumaa erayadiisa: magacyada tabyada, summadaha goobaha, badhamada, cinwaannada warbixinnada iyo magacyada xisaabaha ku dhisan. Ma turjumo wax aad adigu qortay: xisaabaha iyo kooxaha aad abuurtay, magacyada alaabta, faahfaahinnada, magacyada goobaha gaarka ah, qoraallada hoose (footers).
 
 Summadaha ku dhisan ee dukumentiyada la daabaco waxay raacaan luqadda aad markaas ku shaqaynayso. Si aad hal macmiil ugu soo saarto qaansheeg Faransiis ah, u beddel Faransiis, fur qaansheegta oo daabac ama iimayl ku dir, kadibna dib u beddel.
 
 Haddii aad laba luqadood ku shaqayso:
 
 - Xisaabahaaga labadaba ugu magac dar, tusaale “Donaciones | Donations”. Xisaabaha ku dhisan adiga ayaa laguu turjumaa.
-- Faahfaahinnada, shuruudaha lacag-bixinta iyo qoraallada bogga hoostiisa ku qor luqadda qofka dukumentiga akhriyi doona.
+- Faahfaahinnada, shuruudaha bixinta iyo qoraallada hoose ku qor luqadda qofka dukumentiga akhriyi doona.
 - Hore iyo gadaal u kala beddel oo dukumentiyadaada ku eeg luqad kasta ka hor intaadan midna dirin.
 
 Carabi, Dhivehi, Cibraani, Kurdi, Pashto, Faarisi ama Urdu, shaashadda oo dhan, iyo dukumentiyadaada, waxay ka socdaan midig ilaa bidix.

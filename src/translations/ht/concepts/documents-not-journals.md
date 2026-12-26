@@ -2,6 +2,7 @@
 title: "Kijan Manager kenbe liv kontab yo pou ou"
 navTitle: "Kijan Manager kenbe liv yo"
 description: "Ou anrejistre sa ki pase a kòm yon resi, yon peman oswa yon fakti. Manager transfòme l an pati doub. Men kijan de bagay sa yo konekte."
+sourceHash: "1e9c951303ec"
 ---
 Ansyen sistèm kontablite yo, ak pifò liv lekòl, kòmanse ak jounal la: ou ekri yon ekriti, apre sa ou pase l nan gran liv la. Manager travay nan sans kontrè. Ou anrejistre **sa ki pase a**, ak kalite dokiman yon biznis genyen deja, epi Manager tire ekriti a ladan l.
 

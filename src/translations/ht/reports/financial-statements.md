@@ -1,6 +1,7 @@
 ---
 title: "Eta finansye"
 description: "Kreye yon deklarasyon pèt ak pwofi, yon bilan, yon deklarasyon flo lajan kach ak yon rapò varyasyon kapital pwòp, ak kolòn konparatif."
+sourceHash: "3a6493047119"
 ---
 Eta finansye yo se rapò ou bay pwopriyetè, labank ak otorite fiskal. Yo nan tab `Reports`, anba `Financial Statements`.
 

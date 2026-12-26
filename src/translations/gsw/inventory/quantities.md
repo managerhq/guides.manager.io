@@ -2,6 +2,7 @@
 title: "Die Mengen, die Manager nachführt"
 navTitle: "Mengenarten"
 description: "«verfügbare Menge», «Anzahl im Besitz», «Zu liefernde Menge», «Zu erhaltende Menge», «Mängi reserviert» und die übrigen. Was jede bedeutet, was sie verändert, und ein Simulator zum Ausprobieren."
+sourceHash: "7a78d14c9cc2"
 ---
 Die meisten Lagersysteme führen pro Artikel eine einzige Zahl: wie viele es gibt. Manager führt mehrere, denn auf die Frage «Wie viele haben wir?» gibt es mehr als eine ehrliche Antwort.
 
@@ -17,7 +18,7 @@ Aus der Lücke zwischen den beiden Fragen ergeben sich zwei weitere Zahlen: Ware
 
 ## Die Mengenspalten
 
-Klicken Sie im Reiter `Inventory Items` auf `Edit columns`, um sie einzublenden.
+Klicken Sie im Reiter `Inventory Items` auf `Edit columns`, um sie einzublenden. Manager zeigt in dieser Sprache für zwei dieser Spalten denselben Namen, «verfügbare Menge»: für die physisch vorhandene Menge und für die Menge, die Sie noch zusagen können. Diese Anleitung schreibt deshalb «(am Lager)» hinter die erste und «(nach Reservierungen)» hinter die zweite.
 
 | Spalte | Bedeutung | Wie sie berechnet wird |
 |---|---|---|
@@ -34,7 +35,7 @@ Klicken Sie im Reiter `Inventory Items` auf `Edit columns`, um sie einzublenden.
 
 Die Formel, die Sie sich merken sollten:
 
-**Anzahl im Besitz = verfügbare Menge + Zu erhaltende Menge − Zu liefernde Menge**
+**Anzahl im Besitz = verfügbare Menge (am Lager) + Zu erhaltende Menge − Zu liefernde Menge**
 
 ## Probieren Sie es aus
 

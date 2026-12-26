@@ -1,6 +1,7 @@
 ---
 title: "Tout tab yo"
 description: "Referans: tout tab yo nan lòd yo parèt la, sa chak sèvi, sa li bezwen ak gid ki eksplike l."
+sourceHash: "befda6fa3c38"
 ---
 Ou aktive ak dezaktive tab yo ak `Customize`, anba lis tab yo. Kat ladan yo toujou aktive. Yon tab ki gen anrejistreman rete vizib menm lè li pa koche. Gade [Chwazi tab ou yo](/start/tabs/).
 

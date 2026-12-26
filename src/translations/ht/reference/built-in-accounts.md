@@ -1,6 +1,7 @@
 ---
 title: "Kont Manager kreye poukont li"
 description: "Referans: chak kont Manager kreye poukont li, kote li ye, kisa ki fè li parèt ak sa li sèvi."
+sourceHash: "1efad2ad0ded"
 ---
 Manager ajoute kont nan [plan kontab](/accountants/chart-of-accounts/) ou a amezi ou kòmanse sèvi ak fonksyon yo. Ou ka chanje non yo, ba yo yon kòd epi deplase yo nan yon lòt gwoup. Ou pa ka efase yo toutotan fonksyon ki bezwen yo a ap sèvi. Yo disparèt lè fonksyon an pa sèvi ankò.
 
@@ -70,8 +71,8 @@ Manager ajoute kont nan [plan kontab](/accountants/chart-of-accounts/) ou a amez
 
 ## Kont kontwòl ak vèsyon pèsonalize yo
 
-Anpil nan kont bilan ki anwo yo se kont kontwòl: yon sèl liy ki bay total yon liv oksilyè. Ou ka kreye plis nan chak kalite anba `Settings` → `Control Accounts` epi mete anrejistreman sou yo. Depi pa gen anyen ki sèvi ak kont pa defo a ankò, li disparèt. Gade [Kont kontwòl](/accountants/control-accounts/).
+Anpil nan kont bilan ki anwo yo se kont kontwòl: yon sèl liy ki bay total yon gran liv oksilyè. Ou ka kreye plis nan chak kalite anba `Settings` → `Control Accounts` epi mete anrejistreman sou yo. Depi pa gen anyen ki sèvi ak kont pa defo a ankò, li disparèt. Gade [Kont kontwòl](/accountants/control-accounts/).
 
-## Kont ou kreye oumenm
+## Kont ou kreye ou menm
 
 Tout rès la: kont vant ou yo pou sèvis, chak depans òdinè, prè, kapital aksyon, chaj ki poko peye ak depans ki peye davans. Gade [Plan kontab](/accountants/chart-of-accounts/).

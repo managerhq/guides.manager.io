@@ -1,6 +1,7 @@
 ---
 title: "Tout reglaj yo"
 description: "Referans: tout sa ki nan tab Reglaj la, nan lòd yo parèt la, ak sa chak fè ak gid ki eksplike l."
+sourceHash: "6cd77df801e3"
 ---
 Tab `Settings` montre plizyè kawo nan lòd alfabetik. Sa w ap sèvi yo anlè; sa ou poko sèvi yo pi pal, anba yon liy. Gen kèk ki parèt sèlman lè yon tab yo depann de li aktive.
 
@@ -13,7 +14,7 @@ Tab `Settings` montre plizyè kawo nan lòd alfabetik. Sa w ap sèvi yo anlè; s
 | `Capital subaccounts` | Kategori anndan chak kont kapital, tankou prelèvman | `Capital Accounts` | [Kont kapital](/assets/capital-accounts/) |
 | `Cash Flow Statement Groups` | Gwoup pou deklarasyon flo lajan kach la | `Bank and Cash Accounts` | [Eta finansye](/reports/financial-statements/) |
 | `Chart of Accounts` | Kont ou yo, gwoup yo ak total yo | | [Plan kontab](/accountants/chart-of-accounts/) |
-| `Control Accounts` | Kont kontwòl anplis pou separe liv oksilyè yo sou bilan an | Tab ki konsène a | [Kont kontwòl](/accountants/control-accounts/) |
+| `Control Accounts` | Kont kontwòl anplis pou separe gran liv oksilyè yo sou bilan an | Tab ki konsène a | [Kont kontwòl](/accountants/control-accounts/) |
 | `Currencies` | Deviz prensipal, deviz etranje, to chanj | | [Konfigire deviz yo](/currencies/setup/) |
 | `Custom Buttons` | Bouton ki louvri yon ekstansyon sou yon ekran ou chwazi | | [Ekstansyon](/customize/extensions/) |
 | `Custom Fields` | Pwòp chan pa ou nan fòmilè yo | | [Chan pèsonalize](/customize/custom-fields/) |

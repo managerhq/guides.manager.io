@@ -1,6 +1,7 @@
 ---
 title: "Glossar"
 description: "Begriffe der Buchhaltung und die eigenen Bezeichnungen von Manager, jeweils in einem oder zwei Sätzen erklärt."
+sourceHash: "d3977723109e"
 ---
 Begriffe in `this style` sind Bezeichnungen, die Sie in Manager auf dem Bildschirm sehen.
 
@@ -110,7 +111,7 @@ Begriffe in `this style` sind Bezeichnungen, die Sie in Manager auf dem Bildschi
 
 **Hauptbuch.** Alle Soll- und Habenbuchungen, nach Konten geordnet. In Manager wird es aus Ihren Dokumenten abgeleitet.
 
-**Wareneingang.** Ein Dokument über Ware, die von einem Lieferanten eintrifft. Ändert Mengen, keine Konten.
+**Wareneingang.** Ein Dokument über Ware, die von einem Lieferanten eintrifft. Ändert Mengen, keine Konten. Manager zeigt dasselbe Wort auch für das Kästchen für Bezugskosten (Fracht) in einer Kreditorenrechnung.
 
 **Bruttogewinn.** Verkaufserlös abzüglich der Kosten der verkauften Ware.
 
@@ -160,7 +161,7 @@ Begriffe in `this style` sind Bezeichnungen, die Sie in Manager auf dem Bildschi
 
 ## Q
 
-**`Qty on hand` (am Lager).** Einheiten, die physisch bei Ihnen liegen.
+**`Qty on hand` (am Lager).** Einheiten, die physisch bei Ihnen liegen. Manager zeigt für diese Menge und für die Menge nach Reservierungen denselben Namen, «verfügbare Menge»; diese Anleitungen schreiben deshalb «(am Lager)» oder «(nach Reservierungen)» dahinter.
 
 **`Qty owned`.** Einheiten, die Ihnen gehören: die physisch vorhandenen, plus die noch zu erhaltenden, abzüglich der noch zu liefernden.
 
@@ -184,7 +185,7 @@ Alle werden in [Die Mengen, die Manager nachführt](/inventory/quantities/) erkl
 
 **Abstimmung.** Die Prüfung, ob Ihre Aufzeichnungen zu einem Bankkonto mit dem Bankauszug übereinstimmen. Siehe [Bankabstimmung](/banking/reconciliation/).
 
-**`Retained earnings`.** Der gesamte Gewinn, den das Unternehmen erzielt und behalten hat. In Manager ist der Gewinn des laufenden Zeitraums jederzeit darin enthalten. Siehe [Jahresabschluss](/accountants/year-end/).
+**`Retained earnings`.** Der Gewinnvortrag: der gesamte Gewinn, den das Unternehmen erzielt und behalten hat. In Manager ist der Gewinn des laufenden Zeitraums jederzeit darin enthalten. Siehe [Jahresabschluss](/accountants/year-end/).
 
 **Bezugsteuer (Reverse Charge).** Eine Regel, nach der der Käufer die Steuer auf einem Einkauf selbst abrechnet, und zwar gleichzeitig als geschuldete und als rückforderbare Steuer. Siehe [Steuerkennzeichen](/tax/tax-codes/).
 

@@ -1,6 +1,7 @@
 ---
 title: "Lye, transfè ak anlèvman"
 description: "Swiv estòk nan plis pase yon kote, deplase l ant kote sa yo, epi anrejistre estòk ki pèdi, ki domaje oswa ki sèvi."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Lye envantè
 

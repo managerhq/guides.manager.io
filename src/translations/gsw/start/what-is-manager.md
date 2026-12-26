@@ -1,6 +1,7 @@
 ---
 title: "Was ist Manager?"
 description: "Was Manager kann, in welchen drei Ausgaben es das Programm gibt und welche Sie wählen sollten."
+sourceHash: "f8ae63982c3d"
 ---
 Manager ist eine Buchhaltungssoftware für kleine Unternehmen. Sie versenden damit Rechnungen, erfassen Ihre Ausgaben, behalten im Blick, wer Ihnen etwas schuldet und wem Sie etwas schulden, führen Lager und Lohnbuchhaltung und erstellen die Berichte, die Ihr Treuhänder und die Steuerbehörde verlangen.
 

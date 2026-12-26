@@ -10,13 +10,13 @@ description: "ဆော့ဖ်ဝဲ၊ လိုင်စင်၊ မူပ�
 | ပုံသေပိုင်ပစ္စည်းများ | ထိတွေ့ကိုင်တွယ်မရသောပိုင်ဆိုင်မှုများ |
 |---|---|
 | `Fixed Assets` တက်ဘ် | `Intangible Assets` တက်ဘ် |
-| `Depreciation Entries` တက်ဘ် | `Amortization Entries` တက်ဘ် |
+| `Depreciation Entries` တက်ဘ် (တန်ဖိုးလျော့ စာရင်းသွင်းချက်များ) | `Amortization Entries` တက်ဘ် (အမော်တိုက်ဇေးရှင်း စာရင်းသွင်းချက်များ) |
 | `Fixed assets, at cost` | `Intangible assets, at cost` |
 | `Fixed assets, accumulated depreciation` | `Intangible assets, accumulated amortization` |
 | `Fixed assets - depreciation` | `Intangible assets - amortization` |
 | `Fixed assets - loss on disposal` | `Intangible assets - loss on disposal` |
-| `Depreciation rate` | `Amortization rate` |
-| `Depreciation Calculation Worksheet` | `Amortization Calculation Worksheet` |
+| `Depreciation rate` (တန်ဖိုးလျော့နှုန်း) | `Amortization rate` (အမော်တိုက်ဇေးရှင်းနှုန်း) |
+| `Depreciation Calculation Worksheet` (တန်ဖိုးလျော့အတွက်) | `Amortization Calculation Worksheet` (အမော်တိုက်ဇေးရှင်းအတွက်) |
 | `Fixed Asset Summary` | `Intangible Asset Summary` |
 
 ## အဆင့်များ

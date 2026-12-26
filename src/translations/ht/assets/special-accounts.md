@@ -1,6 +1,7 @@
 ---
 title: "Kont espesyal"
 description: "Yon kote fleksib pou prè, depo, retni garanti ak nenpòt lòt bagay ki mande anpil balans separe."
+sourceHash: "d98f10bb54f2"
 ---
 Pafwa ou bezwen anpil kont menm kalite, chak ak pwòp balans li, ki pa ni kliyan, ni founisè, ni anplwaye, ni kont labank. Si ou ta kreye yon kont apa nan plan kontab la pou chak, sa ta ankonbre bilan ou. Kont espesyal yo rezoud pwoblèm sa a.
 

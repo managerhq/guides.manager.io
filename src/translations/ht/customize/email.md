@@ -1,6 +1,7 @@
 ---
 title: "Imèl"
 description: "Voye fakti, etadkont ak souch pewòl dirèkteman apati Manager. Kijan pou konfigire sèvè imèl la epi ekri modèl yo."
+sourceHash: "ade6c2793dca"
 ---
 Yon fwa imèl la konfigire, yon bouton `Email` parèt sou dokiman ak rapò yo. Lè ou klike sou li, yon mesaj louvri ak dokiman an atache an PDF, tou pare pou voye.
 

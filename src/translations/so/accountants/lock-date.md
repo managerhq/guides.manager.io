@@ -2,7 +2,7 @@
 title: "Taariikhda xiritaanka"
 description: "Ka jooji in dhaqdhaqaaqyada muddo dhammaatay lagu daro, la beddelo ama la tirtiro."
 ---
-Maadaama Manager ay warbixinnadeeda ka soo saarto dukumentiyadaada, beddelidda dukumenti hore waxay beddeshaa warbixinno hore. Taasi way faa'iido leedahay inta muddadu furan tahay, waana khatar marka warbixinteeda la gudbiyo. Taariikhda xiritaanku waxay ilaalisaa muddooyinka dhammaaday.
+Maadaama Manager uu warbixinnadiisa ka soo saaro dukumentiyadaada, beddelidda dukumenti hore waxay beddeshaa warbixinno hore. Taasi way faa'iido leedahay inta muddadu furan tahay, waana khatar marka warbixinteeda la gudbiyo. Taariikhda xiritaanku waxay ilaalisaa muddooyinka dhammaaday.
 
 ## Deji
 
@@ -19,7 +19,7 @@ Dhaqdhaqaaqyada taariikhdoodu tahay **taariikhda xiritaanka ama ka hor**:
 
 - lama samayn karo,
 - lama tirtiri karo,
-- lamana beddeli karo si xisaabaadka wax uga beddelaysa.
+- lamana beddeli karo si xisaabaha wax uga beddelaysa.
 
 Dhaqdhaqaaq xiran weli waad ka sixi kartaa waxyaabaha aan tirooyinka saamaynayn, sida faahfaahinta.
 
@@ -27,7 +27,7 @@ Waxay sidoo kale joojisaa:
 
 - sarifyada iyo qiimayaasha cutubka kaydka ee taariikhdoodu ku jirto muddada xiran,
 - `Batch Delete` ee dhaqdhaqaaqyada xiran,
-- xariiqyada bayaanka bangiga ee la soo dejiyey ee taariikhdoodu tahay taariikhda xiritaanka ama ka hor, kuwaas oo la boodo.
+- sadarrada bayaanka bangiga ee la soo geliyey ee taariikhdoodu tahay taariikhda xiritaanka ama ka hor, kuwaas oo la boodo.
 
 `Inventory Cost Correction` waxay dib u xisaabisaa keliya taariikhaha ka dambeeya taariikhda xiritaanka.
 
@@ -36,7 +36,7 @@ Waxay sidoo kale joojisaa:
 | Goorta | Taariikhda xiritaanka ka dhig |
 |---|---|
 | Waxaad gudbisay canshuur-sheegasho muddo | Maalinta ugu dambaysa ee muddadaas |
-| Xisaabiyahaagu wuu dhammeeyey xisaabaadka sannadka | Taariikhda dhammaadka sannadka |
+| Xisaabiyahaagu wuu dhammeeyey xisaabaha sannadka | Taariikhda dhammaadka sannadka |
 | Waxaad dhammaysay oo hubisay bil | Maalinta ugu dambaysa ee bishaas, haddii aad rabto xakamayn bil-bil ah |
 
 ## Beddelidda muddo xiran

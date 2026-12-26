@@ -12,13 +12,13 @@ Marka aanay jirin warbixin diyaarsan oo su'aashaada ka jawaabaysa, Manager wuxuu
 | `Order by` | Sida loo kala horreysiinayo |
 | `Group by` | Waxa wadaraha loo samaynayo |
 
-`Select` had iyo jeer way joogtaa. Saddexda kale waa sanduuqyo calaamadeed: mid calaamadee si sadarradiisa loogu daro.
+`Select` had iyo jeer way joogtaa. Saddexda kale waa sanduuqyo calaamadin: mid calaamadee si sadarradiisa loogu daro.
 
 | | Warbixinnada gaarka ah | Weydiimaha horumarsan |
 |---|---|---|
 | Waxa ay ku shaqeeyaan | Dhaqdhaqaaqyada diiwaanka guud: qoraal xisaabeed kasta oo ganacsiga ku jira | Safafka hal tab, sida qaansheegyada iibka ama macaamiisha |
-| Halka laga helo | `Reports` → `Custom Reports` | Liiska hoos u dhaca ee ku yaal `Search` dhinaceeda, liis kasta |
-| Waxa ay ku fiican yihiin | "Kharashaadka iibiye ahaan", "iibka mashruuc iyo bil ahaan" | "Qaansheegyada aan la bixin ee ka badan 1,000", "macaamiisha hal magaalo jooga" |
+| Halka laga helo | `Reports` → `Custom Reports` | Liiska hoos u furma ee ku yaal `Search` dhinaceeda, liis kasta |
+| Waxa ay ku fiican yihiin | “Kharashaadka iibiye ahaan”, “iibka mashruuc iyo bil ahaan” | “Qaansheegyada aan la bixin ee ka badan 1,000”, “macaamiisha hal magaalo jooga” |
 
 ## Weydiimaha horumarsan
 
@@ -27,13 +27,13 @@ Weydiin horumarsan waa muuqaal liis oo la kaydiyey.
 ### Mid abuur
 
 1. Fur tabka, tusaale ahaan `Sales Invoices`.
-2. Fur liiska hoos u dhaca ee ku yaal sanduuqa `Search` dhinaciisa, kadibna guji `New Advanced Query`.
+2. Fur liiska hoos u furma ee ku yaal sanduuqa `Search` dhinaciisa, kadibna guji `New Advanced Query`.
 3. Sii `Name`.
 4. Qaybta `Select` ka dooro tiirarka.
 5. Haddii aad rabto, ku dar shuruudo, kala horreysiin iyo kooxayn.
 6. Guji `Create`.
 
-Weydiinta waxaa loo kaydiyaa tabkaas. Ka dooro isla liiskaas hoos u dhaca mar kasta oo aad u baahato.
+Weydiinta waxaa loo kaydiyaa tabkaas. Ka dooro isla liiskaas hoos u furma mar kasta oo aad u baahato.
 
 ### Shuruudaha
 
@@ -86,7 +86,7 @@ Ku bilow xulasho yar iyo muddo gaaban, eeg natiijada, kadibna sii hagaaji.
 Laba arrimood ayaa dadka ku khalda:
 
 - **Safafku waa qoraallo xisaabeed, ma aha dukumentiyo.** Hal qaansheeg iib oo shay kayd ah leh waxay wax ku qortaa deymaha kuu maqan, iibka, canshuurta, kaydka iyo kharashka iibka, sidaas darteed shuruud la'aan dhowr jeer ayay soo muuqataa. Ku dar shuruud `Where` ah oo xisaabta ku saabsan si aad u reebto qoraallada aad rabto.
-- **Shuruudaha waxaa isku xira "iyo".** Qoraal waa inuu mid walba ka gudbo. "Ama" ma jirto: si aad u hesho "kan ama kaas", ka saar wax kasta oo kale.
+- **Shuruudaha waxaa isku xira “iyo”.** Qoraal waa inuu mid walba ka gudbo. “Ama” ma jirto: si aad u hesho “kan ama kaas”, ka saar wax kasta oo kale.
 
 Si aad warbixin nooc kale uga samayso, ku fur `View`, guji `Clone`, kadibna beddel nuqulka.
 
@@ -94,7 +94,7 @@ Si aad warbixin nooc kale uga samayso, ku fur `View`, guji `Clone`, kadibna bedd
 
 | Waxaad rabtaa | Isticmaal |
 |---|---|
-| Tiirar kale oo liis lagu muujiyo | `Edit columns`: eeg [Liisaska iyo qalabka wax badan hal mar lagu qabto](/customize/lists-and-bulk-tools/) |
+| Tiirar kale oo liis lagu muujiyo | `Edit columns`: eeg [Liisaska iyo qalabka wadareed](/customize/lists-and-bulk-tools/) |
 | Liis dukumentiyo ah oo la shaandheeyey ama la isu geeyey | Weydiin horumarsan |
 | Wadaraha dhaqdhaqaaqa xisaabaha oo cabbir uun loo kala qaybiyey | Warbixin gaar ah |
-| Bayaannada caadiga ah | [Warbixinnada diyaarsan](/reports/all-reports/) |
+| Bayaannada caadiga ah | [Dhammaan warbixinnada](/reports/all-reports/) |

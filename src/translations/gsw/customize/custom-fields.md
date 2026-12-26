@@ -1,6 +1,7 @@
 ---
 title: "Benutzerdefinierte Felder"
 description: "Ergänzen Sie Formulare um eigene Felder: eine Bestellnummer auf Rechnungen, eine Steuernummer bei Kunden, eine Seriennummer auf einzelnen Zeilen."
+sourceHash: "5227818c96b7"
 ---
 Die Formulare von Manager enthalten die Felder, die jedes Unternehmen braucht. Mit benutzerdefinierten Feldern fügen Sie jene hinzu, die nur Ihr Unternehmen braucht.
 

@@ -1,6 +1,7 @@
 ---
 title: "Das Interimskonto"
 description: "Was das Interimskonto ist, wodurch Beträge darauf gelangen und wie Sie es ausgleichen."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` ist das Konto, auf das Manager einen Betrag stellt, wenn es nicht weiss, wohin er gehört. So können Sie unfertige Arbeit speichern, ohne dass die Bücher aus dem Gleichgewicht geraten.
 

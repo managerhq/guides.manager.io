@@ -1,6 +1,7 @@
 ---
 title: "Anplwaye"
 description: "Ajoute moun ou peye yo, epi konprann balans Manager kenbe pou chak ladan yo."
+sourceHash: "8b2e4ff1237c"
 ---
 Tab `Employees` gen moun ki sou pewòl ou. Pou chak ladan yo, Manager kenbe yon balans ki swiv tout mouvman yo: sa biznis la dwe yo, oswa sa yo dwe biznis la.
 

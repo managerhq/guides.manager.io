@@ -1,6 +1,7 @@
 ---
 title: "Tranzaksyon an deviz etranje"
 description: "Fakti, resi, peman ak transfè ki gen yon deviz etranje ladan yo, ansanm ak peman yon fakti an deviz etranje apati yon kont labank ki nan deviz prensipal la."
+sourceHash: "0b6732fe6993"
 ---
 Antre yon tranzaksyon an deviz etranje se menm bagay ak antre nenpòt lòt, ak youn oswa de chan anplis. Ki chan ki parèt, sa depann de deviz bagay ki konsène yo.
 

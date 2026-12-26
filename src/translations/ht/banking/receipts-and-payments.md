@@ -1,6 +1,7 @@
 ---
 title: "Resi ak peman"
 description: "Anrejistre lajan k ap antre ak lajan k ap soti. Chak chan ki nan fòm yo, ak ka ki pi kouran yo eksplike etap pa etap."
+sourceHash: "1afc8d0c0824"
 ---
 Yon **resi** anrejistre lajan ki rive nan yon kont labank oswa yon kont lajan kach. Yon **peman** anrejistre lajan ki soti nan youn. Ansanm, yo kouvri pifò nan sa yon ti biznis anrejistre.
 

@@ -2,6 +2,7 @@
 title: "Aktif entanjib ak amòtisman"
 navTitle: "Aktif entanjib"
 description: "Lojisyèl, lisans, brevè ak fon komès. Menm lide ak imobilizasyon yo, pou bagay ou pa ka manyen."
+sourceHash: "d767ff305c8a"
 ---
 Yon aktif entanjib se yon bagay ki gen valè, ki pa gen fòm fizik epi ki dire plis pase yon ane: yon lojisyèl ou achte, yon lisans, yon brevè, yon mak komèsyal, yon frè franchiz, fon komès ki soti nan acha yon biznis.
 

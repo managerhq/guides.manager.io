@@ -2,7 +2,7 @@
 title: "Dhaqdhaqaaqyadaada ugu horreeya"
 description: "Socod-barasho nus saac ah. Ku dar xisaab bangi, diiwaangeli bixin iyo rasiid, qaansheeg u dir macmiil, lacagtaada hel, natiijadana ka akhri tabka Summary."
 ---
-Socod-barashadani waxay ganacsi cusub oo madhan soo marinaysaa waxyaabaha ay ganacsiyada badankoodu toddobaad kasta qabtaan. Haddii aad rabto, isticmaal ganacsi tijaabo ah: shaashadda `Businesses` ka samee mid la yidhaahdo "Tababar", kaddibna tirtir. Eeg [Ku tababbaro ganacsi tijaabo ah](/start/practice-business/).
+Socod-barashadani waxay ganacsi cusub oo madhan soo marinaysaa waxyaabaha ay ganacsiyada badankoodu toddobaad kasta qabtaan. Haddii aad rabto, isticmaal ganacsi tijaabo ah: shaashadda `Businesses` ka samee mid la yiraahdo “Tababar”, kaddibna tirtir. Eeg [Ku tababbaro ganacsi tijaabo ah](/start/practice-business/).
 
 ## 1. Shid tabyada
 
@@ -11,10 +11,10 @@ Guji `Customize` oo calaamadee `Bank and Cash Accounts`, `Receipts`, `Payments`,
 ## 2. Ku dar xisaab bangi
 
 1. Fur `Bank and Cash Accounts` oo guji `New Bank or Cash Account`.
-2. Gudaha `Name`, ku qor magaca aad xisaabta u taqaan, tusaale ahaan "Xisaabta jeegagga ee ganacsiga".
+2. Gudaha `Name`, ku qor magaca aad xisaabta u taqaan, tusaale ahaan “Xisaabta jeegagga ee ganacsiga”.
 3. Guji `Create`.
 
-Xisaabtu waxay ka bilaabmaysaa eber. Haddii xisaabtaada dhabta ahi horeba lacag ugu jirto, Manager waxaad taas ugu sheegaysaa `Settings` → `Starting Balances`. Eeg [Haraaga bilowga](/accountants/starting-balances/). Socod-barashadan, eber ku daa.
+Xisaabtu waxay ka bilaabmaysaa eber. Haddii xisaabtaada dhabta ahi horeba lacag ugu jirto, Manager waxaad taas ugu sheegaysaa `Settings` → `Starting Balances`. Eeg [Haraayada bilowga](/accountants/starting-balances/). Socod-barashadan, eber ku daa.
 
 Hadda eeg tabka `Summary`. Sadar cusub ayaa ka soo hoos baxay `Assets`: `Cash & cash equivalents`. Manager ayaa xisaabtaas kuu daray.
 
@@ -25,7 +25,7 @@ Xisaab madhan wax kama bixin kartid, sidaas darteed marka hore diiwaangeli lacag
 1. Tabka `Capital Accounts` ku shid `Customize`, fur, guji `New Capital Account`, geli magaca milkiilaha oo guji `Create`.
 2. Fur `Receipts` oo guji `New Receipt`.
 3. Deji `Date`. Xisaabtaada bangiga ka dooro `Received in`.
-4. Xariiqa koowaad, gudaha `Account` ka dooro `Capital Accounts`, kaddibna dooro milkiilaha.
+4. Sadarka koowaad, gudaha `Account` ka dooro `Capital Accounts`, kaddibna dooro milkiilaha.
 5. Qaddarka u geli 5,000. Guji `Create`.
 
 Gudaha `Summary`, `Cash & cash equivalents` waa 5,000.00, sidoo kale `Capital Accounts` oo ka hooseeya `Equity`. Faa'iidadu weli waa eber: lacagta milkiiluhu dakhli ma aha.
@@ -36,31 +36,31 @@ Manager lama yimaado liis xisaabo dakhli iyo kharash ah. Adiga ayaa samaynaya ku
 
 1. Tag `Settings` → `Chart of Accounts`.
 2. Dhinaca `Profit and Loss Statement` ka guji `New Account`.
-3. U bixi "Kiro" oo guji `Create`. Sidaas oo kale u samee "Iibinta" iyo "Qalabka xafiiska".
+3. U bixi “Kiro” oo guji `Create`. Sidaas oo kale u samee “Iibinta” iyo “Qalabka xafiiska”.
 
 Hadda bixi kirada:
 
 1. Fur `Payments` oo guji `New Payment`.
 2. Deji `Date`, xisaabta bangigana ka dooro `Paid from`.
 3. Gudaha `Payee`, dooro `Other` oo qor magaca milkiilaha guriga.
-4. Xariiqa, gudaha `Account` ka dooro `Rent` oo geli 800.
+4. Sadarka, gudaha `Account` ka dooro `Rent` oo geli 800.
 5. Guji `Create`.
 
-`Summary` hadda wuxuu muujinayaa `Rent` 800.00 oo kharashyada ka hooseeya, khasaare saafi ah oo 800.00 ah, iyo 4,200.00 oo bangiga ku jirta.
+`Summary` hadda wuxuu muujinayaa `Rent` 800.00 oo kharashaadka ka hooseeya, khasaare saafi ah oo 800.00 ah, iyo 4,200.00 oo bangiga ku jirta.
 
 ## 5. Qaansheeg u dir macmiil
 
 1. Fur `Customers`, guji `New Customer`, geli magac oo guji `Create`.
 2. Fur `Sales Invoices` oo guji `New Sales Invoice`.
 3. Deji `Issue date` oo dooro `Customer`.
-4. Xariiqa, wax ku qor `Description`, gudaha `Account` ka dooro `Sales`, `Qty` u geli 1, `Unit price` u geli 1,500.
+4. Sadarka, wax ku qor `Description`, gudaha `Account` ka dooro `Sales`, `Qty` u geli 1, `Unit price` u geli 1,500.
 5. Guji `Create`.
 
 Hadda waxaad eegaysaa qaansheegta sida uu macmiilku u arki doono. Isticmaal `Print`, `PDF` ama `Email` si aad u dirto.
 
 Hubi `Summary`: `Accounts receivable` waa 1,500.00, `Sales` waa 1,500.00. Waxaad leedahay faa'iido 700.00 ah, haraaga bangiguna isma beddelin. Iibka waxaa la tiriyaa laga bilaabo taariikhda qaansheegta, haddii lacagta lagu siiyay iyo haddii kaleba.
 
-Liiska `Sales Invoices`, qaansheegtu wuxuu muujinayaa `Balance due` oo ah 1,500.00.
+Liiska `Sales Invoices`, qaansheegtu waxay muujinaysaa `Balance due` oo ah 1,500.00.
 
 ## 6. Lacagtaada hel
 
@@ -88,9 +88,9 @@ Guji mid kasta oo tirooyinka ka mid ah. Mid kastaa wuxuu furayaa dhaqdhaqaaqyada
 ## Waxa aad baratay
 
 - Lacagta soo gashaa waa **rasiid**. Lacagta baxdaa waa **bixin**. Mid kastaa wuxuu u baahan yahay xisaab bangi ama lacag caddaan ah, iyo xisaab sheegaysa waxa loo bixiyay.
-- **Qaansheeg iib** wuxuu diiwaangeliyaa dakhliga maalinta aad qaansheegta dirto, iyo deyn macmiilka lagu leeyahay. **Rasiid** laga diiwaangeliyo `Accounts receivable` ayaa deynta tirtira.
+- **Qaansheeg iib** waxay diiwaangelisaa dakhliga maalinta aad qaansheegta dirto, iyo deyn macmiilka lagu leeyahay. **Rasiid** laga diiwaangeliyo `Accounts receivable` ayaa deynta tirtira.
 - Xisaabaha qaarkood Manager ayaa sameeya. Xisaabaha dakhliga iyo kharashka adiga ayaa sameeya.
-- `Summary` had iyo jeer wuxuu muujiyaa xaaladda hadda. Looma baahna in wax la gudbiyo ama la xidho.
+- `Summary` had iyo jeer wuxuu muujiyaa xaaladda hadda. Looma baahna in wax la gudbiyo ama la xiro.
 
 ## Halkee xigta
 

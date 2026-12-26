@@ -1,6 +1,7 @@
 ---
 title: "Peye founisè"
 description: "Anrejistre peman fakti founisè yo, peman an pati, peman davans ak konpansasyon."
+sourceHash: "f6985db32757"
 ---
 Lè ou peye fakti yon founisè, ou anrejistre yon peman sou `Accounts payable`. Depans lan te deja konte lè ou te antre fakti acha a, kidonk peman an pa dwe ale sou yon kont depans ankò.
 

@@ -1,6 +1,7 @@
 ---
 title: "Tout rapò yo"
 description: "Chak rapò ki entegre nan Manager, gwoupe menm jan ak nan tab Rapò a, ak sa chak montre ak ki lè pou sèvi avè l."
+sourceHash: "c36742b912e4"
 ---
 Tab `Reports` gwoupe rapò yo anba plizyè tit. Yon rapò parèt sèlman lè fonksyon li mache avè l la ap sèvi: rapò envantè yo parèt depi ou gen tab `Inventory Items`, rapò taks yo depi ou gen yon kòd taks.
 
@@ -122,7 +123,7 @@ Gade [Baz envantè a](/inventory/basics/).
 | Divizyon | `Division Exception Report` | Tranzaksyon ki pa gen divizyon |
 | Investisyon | `Realized investment gains (losses)` | Gen ou fè sou vant envestisman |
 | Lajan | `Realized Currency Gains and Losses` | Pwofi sou chanj ou fè sou balans ki regle |
-| Pèsonalize Rapò | `Custom Reports` | Rapò ou konsevwa oumenm |
+| Pèsonalize Rapò | `Custom Reports` | Rapò ou konsevwa ou menm |
 
 ## Ki rapò ki reponn kesyon mwen an?
 

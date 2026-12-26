@@ -3,13 +3,13 @@ title: "Dhibaatooyinka kaydka iyo sida loo xalliyo"
 navTitle: "Dhibaatooyinka kaydka"
 description: "Tirooyin taban, kharash iib oo eber ah, haraa ku jira Nadiifinta kaydka taban, iyo tirooyin aan weligood hoos u dhicin."
 ---
-Dhibaatooyinka kaydka badankoodu waxay ka yimaaddaan mid ka mid ah saddex sababood: dukumentiyo lagu geliyay siday u kala horreeyaan si khaldan, sanduuqa "waxay sidoo kale u shaqeysaa", ama kharashyo cutub oo duugoobay. Boggani wuxuu taxayaa astaamaha iyo xalka mid kasta.
+Dhibaatooyinka kaydka badankoodu waxay ka yimaaddaan mid ka mid ah saddex sababood: dukumentiyo lagu geliyay siday u kala horreeyaan si khaldan, sanduuqa “waxay sidoo kale u shaqeysaa”, ama kharashaad cutub oo duugoobay. Boggani wuxuu taxayaa astaamaha iyo xalka mid kasta.
 
 ## Tirada gacanta ku jirta weligeed hoos uma dhacdo (ama weligeed kor uma kacdo)
 
 **Astaanta.** Bilo ayaad wax iibinaysay, `Qty on hand` na isma beddelin. `Qty to deliver` way weyn tahay.
 
-**Sababta.** Qaansheegyadaada iibka laguma calaamadayn `Also acts as delivery note`, mana gelinaysid qoraallo dhiibis. Dhinaca soo iibsashada waa sidan: `Qty to receive` way weyn tahay sababtoo ah qaansheegyada soo iibsashada laguma calaamadayn `Also acts as goods receipt`.
+**Sababta.** Qaansheegyadaada iibka laguma calaamadayn `Also acts as delivery note`, mana gelinaysid qoraallo dhiibis. Dhinaca soo iibsashada waa sidan: `Qty to receive` way weyn tahay sababtoo ah qaansheegyada iibsashada laguma calaamadayn `Also acts as goods receipt`.
 
 **Xalka.**
 
@@ -22,7 +22,7 @@ Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
 
 **Astaanta.** `Inventory - cost` waa eber ama aad ayay u hoosaysaa. `Inventory Profit Margin` waxay muujinaysaa saami faa'iido oo ku dhow 100%.
 
-**Sababta.** Shayadu ma laha kharash cutub, ama kharashyada cutubku way duugoobeen.
+**Sababta.** Shayadu ma laha kharash cutub, ama kharashaadka cutubku way duugoobeen.
 
 **Xalka.** Socodsii `Inventory Cost Correction`: `Settings` → `Inventory Unit Costs` → `Inventory Cost Correction`, kadibna `Apply Changes`. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
 
@@ -53,7 +53,7 @@ Rasiidku had iyo jeer alaabta armaajada isla markiiba ayuu ka qaadaa. Haddii aad
 
 **Waxa ay tahay.** Marka tirada la leeyahay ee shay ay eber ama taban tahay, armaajada waxba kuma jiraan oo `Inventory on hand` ay qiimayso. Cadad kasta oo kharash ah oo weli shayga ku dheggan waxaa lagu muujiyaa `Negative inventory clearing` beddelkeeda, si `Inventory on hand` ay had iyo jeer u muujiso keliya qiimaha kaydka aad dhab ahaan leedahay.
 
-Haraa halkaas ku jiraa wuxuu ka dhigan yahay: shayadani waxay leeyihiin tiro eber ah ama ka yar, kharashyadoodana lama isu dheellitirin.
+Haraa halkaas ku jiraa wuxuu ka dhigan yahay: shayadani waxay leeyihiin tiro eber ah ama ka yar, kharashaadkoodana lama isu dheellitirin.
 
 **Xalka.**
 
@@ -61,7 +61,7 @@ Haraa halkaas ku jiraa wuxuu ka dhigan yahay: shayadani waxay leeyihiin tiro ebe
 2. Wax ka qabo sababta: badanaa waa soo iibsasho maqan ama daahday, sida jadwalka sare ku qoran.
 3. Guji `Recalculate` si aad u socodsiiso `Inventory Cost Correction`.
 
-Marka shaygu mar kale kayd yeesho, kharashyadiisana dib loo xisaabiyo, haraagu isagaa is nadiifinaya.
+Marka shaygu mar kale kayd yeesho, kharashaadkiisana dib loo xisaabiyo, haraagu isagaa is nadiifinaya.
 
 Haddii cadad yar uu u hadho shay aadan mar dambe kaydin, isla shaashaddaas waxay leedahay badhan `New Journal Entry` ah. Wuxuu diyaariyaa diiwaan-gelin u wareejinaysa haraayada la doortay `Inventory - cost`.
 
@@ -82,15 +82,15 @@ Guji `Total cost` ama `Qty owned` ee shayga si aad u taxdo dhaqdhaqaaq kasta iyo
 | Waxa aad aragto | Macnaha |
 |---|---|
 | Soo iibsasho leh tiro oo aan cadad lahayn, ama cadad leh oo aan tiro lahayn | Sadar si khaldan loo geliyay. Tafatir dukumentiga |
-| Soo iibsasho lacag qalaad ah oo leh qiime yaab leh | Sarrifka qaansheegtaas ku qoran waa khalad |
-| Qaansheeg soo iibsasho oo leh qiimayaal canshuurtu ku jirto, xeer canshuureedna aan lahayn | Canshuurta ayaa lagu daray kharashka |
-| Iibab lagu kharash-xisaabiyay kharashyo cutub oo aad u kala duwan, taariikho isku dhow | Kharashyada cutubka gacanta ayaa lagu geliyay, ama saxid ayaa la daahiyay. Socodsii `Inventory Cost Correction` |
+| Soo iibsasho lacag shisheeye ah oo leh qiime yaab leh | Sarrifka qaansheegtaas ku qoran waa khalad |
+| Qaansheeg iibsasho oo leh qiimayaal canshuurtu ku jirto, xeer canshuureedna aan lahayn | Canshuurta ayaa lagu daray kharashka |
+| Iibab lagu kharash-xisaabiyay kharashaad cutub oo aad u kala duwan, taariikho isku dhow | Kharashaadka cutubka gacanta ayaa lagu geliyay, ama saxid ayaa la daahiyay. Socodsii `Inventory Cost Correction` |
 
 ## Waxaan beddelay soo iibsasho hore, waxbana kuma dhicin kharashka iibka
 
-Kharashyada cutubka waxaa la cusboonaysiiyaa keliya marka aad socodsiiso `Inventory Cost Correction`. Socodsii.
+Kharashaadka cutubka waxaa la cusboonaysiiyaa keliya marka aad socodsiiso `Inventory Cost Correction`. Socodsii.
 
-Haddii muddadu xiran tahay, kharashyada cutubka ee ku jira lama beddeli doono. Eeg [Taariikhda la xiray](/accountants/lock-date/).
+Haddii muddadu xiran tahay, kharashaadka cutubka ee ku jira lama beddeli doono. Eeg [Taariikhda xiritaanka](/accountants/lock-date/).
 
 ## Ma tirtiri karo shay kayd ah
 

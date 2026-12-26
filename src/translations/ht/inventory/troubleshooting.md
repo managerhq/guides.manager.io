@@ -2,6 +2,7 @@
 title: "Pwoblèm envantè ak kijan pou rezoud yo"
 navTitle: "Pwoblèm envantè"
 description: "Kantite negatif, kou vant ki zewo, yon balans nan Netwayaj envantè negatif, ak kantite ki pa janm desann."
+sourceHash: "2d39c5898243"
 ---
 Pifò pwoblèm envantè soti nan youn nan twa kòz sa yo: dokiman ki antre nan move lòd, kaz «aji kòm … tou» a, oswa kou inite ki pa ajou. Paj sa a bay lis sentòm yo ak solisyon pou chak.
 

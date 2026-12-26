@@ -1,6 +1,7 @@
 ---
 title: "Steuer auf Transaktionen"
 description: "Ein Steuerkennzeichen auf eine Zeile setzen, Beträge inklusive und exklusive Steuer, und wo sich das Kontrollkästchen je nach Dokument unterscheidet."
+sourceHash: "faf4d62d41a2"
 ---
 Sobald Sie mindestens ein [Steuerkennzeichen](/tax/tax-codes/) haben, erscheint auf den Zeilen Ihrer Transaktionen die Spalte `Tax Code`. Wählen Sie auf einer Zeile ein Kennzeichen, und Manager berechnet die Steuer für diese Zeile.
 
@@ -31,7 +32,7 @@ Darüber stolpern viele.
 | Quittungen und Zahlungen | **inklusive** Steuer | `Amounts are tax exclusive` |
 | Journaleinträge | **inklusive** Steuer, immer | – |
 
-Die Überlegung dahinter: Eine Rechnung wird meist aus Preisen vor Steuer aufgebaut. Eine Quittung (eine Quittung) oder eine Zahlung geht vom Betrag aus, der tatsächlich über die Bank geflossen ist, und dieser enthält die Steuer.
+Die Überlegung dahinter: Eine Rechnung wird meist aus Preisen vor Steuer aufgebaut. Eine Quittung oder eine Zahlung geht vom Betrag aus, der tatsächlich über die Bank geflossen ist, und dieser enthält die Steuer.
 
 Wenn Sie immer gleich arbeiten, legen Sie das Kontrollkästchen für diesen Reiter unter `Form Defaults` fest.
 

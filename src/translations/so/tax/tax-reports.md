@@ -3,7 +3,7 @@ title: "Warbixinnada canshuurta iyo bixinta canshuurta"
 description: "Hel tirooyinka bayaankaaga canshuurta, hubi, oo diiwaangeli lacagta la siiyay hay'adda canshuuraha."
 navTitle: "Warbixinnada canshuurta"
 ---
-Dhammaadka muddo kasta oo canshuureed waxaad u baahan tahay laba shay: tirooyinka la gelinayo bayaanka canshuurta, iyo diiwaanka lacag-bixinta ama lacag-celinta.
+Dhammaadka muddo kasta oo canshuureed waxaad u baahan tahay laba shay: tirooyinka la gelinayo bayaanka canshuurta, iyo diiwaanka bixinta ama lacag-celinta.
 
 ## Warbixinnada
 
@@ -15,7 +15,7 @@ Waxay ku yaallaan tabka `Reports`, cinwaanka `Tax Codes` hoostiisa, marka aad ha
 | `Tax Audit` | Xeer kasta oo canshuureed: iibka iyo iibsiga saafiga ah iyo canshuurta, oo aad ka gali karto ilaa dhaqdhaqaaq kasta | Hubinta tirooyinka iyo ka jawaabidda su'aalaha laga keeno |
 | `Tax Totals` | Xeer kasta oo canshuureed iyo qayb kasta: wadarta canshuurta ka hor, canshuurta, wadarta ay canshuurtu ku jirto | Bayaannada weydiiya iibka guud ee canshuurtu ku waajibtay |
 | `Tax Transactions` | Sadar kasta oo la canshuuray muddada | Liis dhammaystiran, oo loogu talagalay dib-u-eegis ama dhoofin |
-| `Tax Reconciliation` | Xisaabaha canshuurta: dheelitirka furitaanka, canshuurta ka dhalatay xeerarka canshuurta, lacag-bixinnada iyo lacag-celinnada, dheelitirka xiritaanka | Caddaynta in bayaanka booska maaliyadeed uu waafaqsan yahay bayaannadaada canshuurta |
+| `Tax Reconciliation` | Xisaabaha canshuurta: dheelitirka furitaanka, canshuurta ka dhalatay xeerarka canshuurta, bixinnada iyo lacag-celinnada, dheelitirka xiritaanka | Caddaynta in bayaanka booska maaliyadeed uu waafaqsan yahay bayaannadaada canshuurta |
 | `Taxable Sales per Customer` | Iibka canshuurtu ku waajibtay oo loo kooxeeyay macmiil ahaan | Bayaannada taxa macaamiisha |
 | `Taxable Purchases per Supplier` | Iibsiga canshuurtu ku waajibtay oo loo kooxeeyay iibiye ahaan | Bayaannada taxa iibiyeyaasha |
 
@@ -37,7 +37,7 @@ Warbixinnada waa la kaydiyaa. Muddada xigta, fur warbixintii muddadii hore, guji
 3. **Raadi xeerarka maqan.** Gudaha `Summary`, guji dheelitirka xisaab dakhli, oo hubi in sadar kasta oo ay tahay inuu canshuur yeesho uu leeyahay.
 4. **Is-waafaji.** Gudaha `Tax Reconciliation`, dheelitirka xiritaanka ee `Tax payable` waa inuu noqdaa cadadka aad hadda bixin rabto, oo lagu daray wax kasta oo aan la bixin oo ka haray muddooyinkii hore.
 
-## Diiwaangeli lacag-bixinta
+## Diiwaangeli bixinta
 
 Marka aad wax siiso hay'adda canshuuraha:
 
@@ -45,14 +45,14 @@ Marka aad wax siiso hay'adda canshuuraha:
 2. `Paid from`: xisaabtaada bangiga. `Payee`: `Other`, hay'adda canshuuraha.
 3. Sadarka: `Account` `Tax payable`. Cadadka: waxa aad bixisay. **Xeer canshuureed ma leh.**
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Canshuur la bixi karo | 1,850.00 | |
 | Lacag & kuwo la mid ah lacagta | | 1,850.00 |
 
 Lacag ay hay'adda canshuuruhu kuu soo celiso waa rasiid ku socda `Tax payable`, isla sidaas oo kale.
 
-Lacag-bixinta ka dib, `Tax payable` waa inuu muujiyaa oo keliya canshuurta dhalatay tan iyo dhammaadkii muddada aad bixisay.
+Bixinta ka dib, `Tax payable` waa inuu muujiyaa oo keliya canshuurta dhalatay tan iyo dhammaadkii muddada aad bixisay.
 
 ## Soo koobidda tirooyinka iyo hagaajinta
 
@@ -62,7 +62,7 @@ Ganaaxyada iyo dulsaarka ay hay'adda canshuuruhu kugu soo rogto canshuur ma aha:
 
 ## Xir muddada
 
-Gudbinta ka dib, [taariikhda la xiray](/accountants/lock-date/) u deji maalinta ugu dambaysa ee muddada, si tirooyinka aad soo sheegtay aanay isu beddeli karin.
+Gudbinta ka dib, [taariikhda xiritaanka](/accountants/lock-date/) u deji maalinta ugu dambaysa ee muddada, si tirooyinka aad soo sheegtay aanay isu beddeli karin.
 
 ## Bayaannada dal gaar u ah
 

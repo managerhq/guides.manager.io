@@ -1,6 +1,7 @@
 ---
 title: "Fè bakòp epi restore"
 description: "Fè yon kopi yon biznis pou ou ka restore l apre yon erè, yon òdinatè ki an pàn oswa yon vòl. Chak konbyen tan, ki kote pou kenbe l, epi kijan pou reprann li."
+sourceHash: "2274e2bbb696"
 ---
 Yon bakòp se yon kopi yon sèl biznis nan yon sèl fichye. Avèk li ou ka reprann liv kontab ou yo apre yon dis ki an pàn, yon òdinatè pòtab yo vòlè, oswa yon erè ou pa ka defèt. San li ou ka pèdi tout bagay.
 

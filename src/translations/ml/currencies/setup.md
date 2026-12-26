@@ -1,6 +1,7 @@
 ---
 title: "നാണയങ്ങൾ സജ്ജീകരിക്കുക"
 description: "അടിസ്ഥാന നാണയം നിശ്ചയിക്കുക, വിദേശ നാണയങ്ങൾ ചേർക്കുക, വിനിമയ നിരക്കുകൾ നൽകുക."
+sourceHash: "679d68fe80f9"
 ---
 നാണയ ക്രമീകരണങ്ങൾ `Settings` → `Currencies` എന്നതിലാണ്. മൂന്ന് ഭാഗങ്ങളുണ്ട്: `Base Currency`, `Foreign Currencies`, `Exchange Rates`.
 

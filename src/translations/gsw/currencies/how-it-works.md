@@ -1,6 +1,7 @@
 ---
 title: "So funktionieren mehrere Währungen"
 description: "Die Grundgedanken hinter Fremdwährungen in Manager, mit einer Rechnung in Euro zum Ausprobieren."
+sourceHash: "e65e509fb28f"
 ---
 Wenn Sie immer nur mit einer Währung zu tun haben, überspringen Sie diesen Abschnitt. Wenn Sie ein Bankkonto in einer anderen Währung haben oder Kunden oder Lieferanten, die in einer anderen Währung Rechnung stellen und bezahlen, lesen Sie weiter.
 
@@ -66,7 +67,7 @@ Auf den meisten Dokumenten wählen Sie keine Währung. Sie ergibt sich daraus, f
 
 | Dokument | Seine Währung ist die Währung |
 |---|---|
-| Verkaufsangebot, Verkaufsauftrag, Debitorenrechnung; Gutschrift | des Kunden |
+| Offerte, Verkaufsauftrag, Debitorenrechnung; Gutschrift | des Kunden |
 | Kaufangebot, Kaufauftrag, Kreditorenrechnung; Belastungsanzeige | des Lieferanten |
 | Quittung, Zahlung | des Bank- oder Kassenkontos |
 | Lohnabrechnung | des Angestellten |

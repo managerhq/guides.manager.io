@@ -1,6 +1,7 @@
 ---
 title: "Rekonsilyasyon bankè"
 description: "Pwouve liv ou dakò ak etadkont labank la, epi jwenn diferans lan lè yo pa dakò."
+sourceHash: "27eb22e19144"
 ---
 Rekonsilye vle di verifye balans ki nan Manager dakò ak balans ki sou etadkont labank ou nan menm dat la. Sa pèmèt ou dekouvri tranzaksyon ki manke, doublon, move montan ak tranzaksyon ki nan move kont. Fè l pou chak kont, chak fwa yon etadkont rive.
 

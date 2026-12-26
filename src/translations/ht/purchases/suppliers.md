@@ -1,6 +1,7 @@
 ---
 title: "Founisè"
 description: "Ajoute biznis ou achte nan men yo sou kredi, epi swiv sa ou dwe chak nan yo."
+sourceHash: "a8b1b4b19487"
 ---
 Yon founisè nan Manager se yon moun ki voye fakti ba ou pou ou peye pita. Ou pa bezwen yon anrejistreman founisè pou bagay ou peye menm kote a: anrejistre yon [peman](/banking/receipts-and-payments/) epi tape non an.
 

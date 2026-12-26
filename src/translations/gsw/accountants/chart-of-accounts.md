@@ -1,6 +1,7 @@
 ---
 title: "Kontenplan"
 description: "So bauen Sie Ihre Kontenliste auf. Gruppen, Zwischentotale, die Konten, die Manager selbst hinzufügt, und wie die Gliederung Ihre Berichte bestimmt."
+sourceHash: "ec0c81c82ef0"
 ---
 Der Kontenplan ist die Liste der Konten, auf die Ihre Transaktionen verteilt werden. In Manager ist er zugleich die Gliederung Ihres Reiters `Summary`, Ihrer Bilanz und Ihrer Erfolgsrechnung: Die Reihenfolge, die Sie hier festlegen, ist die Reihenfolge, in der sie angezeigt werden.
 
@@ -101,7 +102,7 @@ Sobald Sie eine Funktion zu nutzen beginnen, erscheinen die Konten, die sie brau
 
 | Konto | Erscheint, wenn |
 |---|---|
-| `Retained earnings` | Immer |
+| `Retained earnings` (der Gewinnvortrag) | Immer |
 | `Cash & cash equivalents` | Sie ein Bank- oder Kassenkonto hinzufügen |
 | `Accounts receivable` | Sie einen Kunden hinzufügen |
 | `Accounts payable` | Sie einen Lieferanten hinzufügen |

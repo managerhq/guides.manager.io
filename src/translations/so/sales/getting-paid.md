@@ -1,6 +1,6 @@
 ---
 title: "Lacag-qaadashada"
-description: "Lacag-bixinta macmiilka ku diiwaangeli qaansheeg. Bixinta qayb ahaan, hal lacag-bixin oo dhowr qaansheeg ah, carbuunno, iyo sida Manager uu keligiis lacag-bixinnada ugu dabaqo."
+description: "Bixinta macmiilka ku diiwaangeli qaansheeg. Bixinta qayb ahaan, hal bixin oo dhowr qaansheeg ah, carbuunno, iyo sida Manager uu keligiis bixinnada ugu dabaqo."
 ---
 Marka macmiil qaansheeg bixiyo, waxaad diiwaangelisaa rasiid. Rasiidku wuxuu aadaa `Accounts receivable`, ee ma aado xisaab iib: iibka mar horeba waa la tiriyay markii aad qaansheegta soo saartay. Haddii mar kale iib ahaan loo diiwaangeliyo, laba jeer ayaa la tirinayaa.
 
@@ -16,7 +16,7 @@ Marka macmiil qaansheeg bixiyo, waxaad diiwaangelisaa rasiid. Rasiidku wuxuu aad
 Rasiid cusub dhexdiisa:
 
 1. `Paid by`: `Customer`, oo dooro macmiilka.
-2. Xariiqda, `Account`: `Accounts receivable`.
+2. Sadarka, `Account`: `Accounts receivable`.
 3. Laba goobood oo kale ayaa soo muuqanaya. `Customer`: dooro macmiilka. `Invoice`: dooro qaansheegta, ama ku dhaaf `Automatic`.
 4. Geli lacagta.
 
@@ -31,16 +31,16 @@ Faa'iidada waxba kama beddelaan.
 
 ## Bixinta qayb ahaan
 
-Geli lacagta dhab ahaan la helay. Qaansheegtu waxay ahaanaysaa `Coming due` ama `Overdue`, iyadoo leh `Balance due` ka yar. Lacag-bixinta xigta si la mid ah u diiwaangeli.
+Geli lacagta dhab ahaan la helay. Qaansheegtu waxay ahaanaysaa `Coming due` ama `Overdue`, iyadoo leh `Balance due` ka yar. Bixinta xigta si la mid ah u diiwaangeli.
 
-## Hal lacag-bixin oo dhowr qaansheeg ah
+## Hal bixin oo dhowr qaansheeg ah
 
 Labadan midkood:
 
-- qaansheeg kasta u dar xariiq, mid kastaana lahaado `Accounts receivable`, macmiilka, qaansheegta iyo lacagta qaansheegtaas; ama
-- isticmaal hal xariiq, `Invoice` ku dhaaf `Automatic`, oo Manager u daa inuu lacagta qaybiyo.
+- qaansheeg kasta u dar sadar, mid kastaana lahaado `Accounts receivable`, macmiilka, qaansheegta iyo lacagta qaansheegtaas; ama
+- isticmaal hal sadar, `Invoice` ku dhaaf `Automatic`, oo Manager u daa inuu lacagta qaybiyo.
 
-Warbixinta `Customer Statements (Unpaid Invoices)` dhexdeeda, `Copy to` → `New Receipt` wuxuu abuuraa rasiid leh hal xariiq qaansheeg kasta oo aan la bixin.
+Warbixinta `Customer Statements (Unpaid Invoices)` dhexdeeda, `Copy to` → `New Receipt` wuxuu abuuraa rasiid leh hal sadar qaansheeg kasta oo aan la bixin.
 
 ## Isku-dabaqidda otomaatiga ah
 
@@ -50,13 +50,13 @@ Marka lacag kredit ahaan loogu dhigo macmiil iyadoo aan qaansheeg la magacaabin,
 2. Tan koowaad ayuu bixiyaa, kaddibna waxa hadha ayuu u gudbiyaa tan xigta.
 3. Wixii hadha marka qaansheegyada oo dhan la bixiyo waxay ku hadhaan xisaabta macmiilka sidii kredit, waxaana isticmaasha qaansheegtiisa xigta.
 
-Marka qaansheeg lagu magacaabo xariiqda, lacagtaas habkan lagama raaco.
+Marka qaansheeg lagu magacaabo sadarka, lacagtaas habkan lagama raaco.
 
-Tijaabi. Macmiilka hoose wuxuu leeyahay saddex qaansheeg oo aan la bixin. Geli lacag la helay oo eeg halka ay aaddo. Kaddibna isticmaal badhanka “+ Ku dar” ee sare ku yaal si aad qaansheeg ugu magacowdo xariiqda rasiidka.
+Tijaabi. Macmiilka hoose wuxuu leeyahay saddex qaansheeg oo aan la bixin. Geli lacag la helay oo eeg halka ay aaddo. Kaddibna isticmaal badhanka “+ Ku dar” ee sare ku yaal si aad qaansheeg ugu magacowdo sadarka rasiidka.
 
 <div data-widget="allocation"></div>
 
-Isla isku-dabaqiddan waxaa lagu dabaqaa warqadaha kredit ee aan qaansheeg loo dooran, dhinaca iibsashadana lacag-bixinnada aad iibiyeyaasha siiso.
+Isla isku-dabaqiddan waxaa lagu dabaqaa ogeysiisyada kredit-ka ee aan qaansheeg loo dooran, dhinaca iibsashadana bixinnada aad iibiyeyaasha siiso.
 
 ::: tip Goorta qaansheegta la magacaabo
 Ku dhaaf otomaatig marka macmiilku si fudud u bixinayo waxa lagu leeyahay, kan ugu da'da weyn marka hore. Qaansheegta magacow marka macmiilku kuu sheego midda uu bixinayo, gaar ahaan haddii uu mid ka da' weyn ka doodayo.
@@ -74,9 +74,9 @@ Ilaa markaas lacagtu dakhli ma aha. Waxay ku jirtaa xisaabtaada bangiga, laakiin
 
 Waxyaabaha la iska ilaaliyo:
 
-- **Ha ka dooran `Item`** xariiqda carbuunta, xataa haddii carbuuntu alaab tahay. Shay wuxuu diiwaangelin lahaa iib. Iibka hadhow ayaa la diiwaangeliyaa, qaansheegta ayaana diiwaangelisa.
+- **Ha ka dooran `Item`** sadarka carbuunta, xataa haddii carbuuntu alaab tahay. Shay wuxuu diiwaangelin lahaa iib. Iibka hadhow ayaa la diiwaangeliyaa, qaansheegta ayaana diiwaangelisa.
 - **Canshuurta**. Carbuun caadi ahaan ma laha `Tax Code`, sababtoo ah weli waxba lama bixin. Maamullada canshuuraha qaarkood carbuunnada canshuur ayay ka qaadaan marka la helo. Hubi xeerka ka jira halka aad joogto.
-- **Qof kale ayaa carbuunta bixiya**. `Paid by` ka dhig `Other` oo qor magaca bixiyaha. Xariiqda `Accounts receivable` waxaad markaas ka dooran kartaa macmiil kasta.
+- **Qof kale ayaa carbuunta bixiya**. `Paid by` ka dhig `Other` oo qor magaca bixiyaha. Sadarka `Accounts receivable` waxaad markaas ka dooran kartaa macmiil kasta.
 - **Carbuunta waxaa isticmaasha qaansheeg oo keliya**. Haddii aad hadhow iibka u diiwaangeliso sidii rasiid caadi ah oo aaday xisaab dakhli, carbuuntu waxay ku sii jiraysaa xisaabta macmiilka iyada oo aan la taaban. Iibka u soo saar qaansheeg, kuna diiwaangeli rasiid qaybta aanay carbuuntu daboolin.
 - **Macmiilku wuxuu leeyahay qaansheegyo hore oo aan la bixin**. Carbuun sidan loo diiwaangeliyay kuwaas ayaa marka hore lagu dabaqaa, tan taariikhdeeda bixintu ugu horrayso marka hore, taas oo laga yaabo inaanay ahayn wixii aad ku heshiiseen. Si aad taas uga hortagto, carbuunta ka fogee `Accounts receivable` sida hoos lagu sharxay.
 
@@ -86,10 +86,10 @@ Haddii carbuun aan loo baahnayn in qaansheegyo kale liqaan, ama aad rabto in car
 
 1. Carbuunta macmiilka u samee xisaab gaar ah, oo ku jirta xisaab kontorool oo deymaha hoos timaada, sida “Carbuunnada macaamiisha ee la hayo”.
 2. Rasiidka ku diiwaangeli xisaabtaas gaarka ah halkii aad ku diiwaangelin lahayd `Accounts receivable`. Qaansheegyada macmiilku waxay ahaanayaan kuwo aan la bixin, xisaabta gaarka ahina waxay muujinaysaa waxa aad hayso.
-3. Marka aad shaqada qaansheeg ka samayso, qaansheegta ku dar xariiq isla xisaabtaas gaarka ah oo carbuuntu ku qoran tahay lacag taban. Wadarta qaansheegtu waa waxa uu macmiilku weli bixinayo, xisaabta gaarka ahina waxay ku noqonaysaa eber.
+3. Marka aad shaqada qaansheeg ka samayso, qaansheegta ku dar sadar isla xisaabtaas gaarka ah oo carbuuntu ku qoran tahay lacag taban. Wadarta qaansheegtu waa waxa uu macmiilku weli bixinayo, xisaabta gaarka ahina waxay ku noqonaysaa eber.
 
 ::: example
-Macmiil leh laba qaansheeg oo aan la bixin ayaa 5,000 u bixiya carbuun amar cusub. Haddii lagu diiwaangeliyo `Accounts receivable`, 5,000-ku wuxuu bixin lahaa labadii qaansheeg ee hore. Haddii lagu diiwaangeliyo xisaabta gaarka ah, qaansheegyadii hore sidoodii ayay ugu taagnaanayaan in la bixiyo. Amarka hadhow waxaa qaansheeg looga sameeyaa 12,000 iyadoo ay la socoto xariiq labaad oo ah −5,000 kuna socota xisaabta gaarka ah, sidaas darteed qaansheegtu waxay dalbanaysaa 7,000.
+Macmiil leh laba qaansheeg oo aan la bixin ayaa 5,000 u bixiya carbuun amar cusub. Haddii lagu diiwaangeliyo `Accounts receivable`, 5,000-ku wuxuu bixin lahaa labadii qaansheeg ee hore. Haddii lagu diiwaangeliyo xisaabta gaarka ah, qaansheegyadii hore sidoodii ayay ugu taagnaanayaan in la bixiyo. Amarka hadhow waxaa qaansheeg looga sameeyaa 12,000 iyadoo ay la socoto sadar labaad oo ah −5,000 kuna socota xisaabta gaarka ah, sidaas darteed qaansheegtu waxay dalbanaysaa 7,000.
 :::
 
 Tani waa ikhtiyaari. Ganacsiyada badankooda habka fudud ee kor ku xusan ayaa ku filan.
@@ -106,7 +106,7 @@ Waxaad samaysaa qaansheeg, `Balance due` ee ay leedahayna isla markiiba wuu ka h
 
 Haddii aadan kredit filayn, raadi halka uu ka yimid:
 
-1. Guji `Balance due` ee qaansheegta. Liisku wuxuu tusayaa rasiidka ama warqadda kredit ee lagu dabaqay.
+1. Guji `Balance due` ee qaansheegta. Liisku wuxuu tusayaa rasiidka ama ogeysiiska kredit-ka ee lagu dabaqay.
 2. Sawirka oo dhan, guji tirada `Accounts receivable` ee macmiilka ee ku taal tabka `Customers`, ama u samee warbixin `Customer Statements (Transactions)` ah.
 
 Sababaha caadiga ah:
@@ -115,7 +115,7 @@ Sababaha caadiga ah:
 |---|---|
 | Macmiilku runtii lacag dheeraad ah ayuu bixiyay ama hore ayuu u bixiyay | Waxba. Tani waa sax |
 | Rasiid ayaa lagu diiwaangeliyay macmiil khaldan | Tafatir rasiidka oo dooro macmiilka saxda ah |
-| Rasiid ama warqad kredit loogu talagalay hal qaansheeg ayaa lagu dhaafay `Automatic`, qaansheegtaasina ma ahayn tan ugu da'da weyn | Tafatir oo dooro qaansheegta |
+| Rasiid ama ogeysiis kredit loogu talagalay hal qaansheeg ayaa lagu dhaafay `Automatic`, qaansheegtaasina ma ahayn tan ugu da'da weyn | Tafatir oo dooro qaansheegta |
 
 ### Qaansheeg ayaa muujinaysa `Overpaid`
 
@@ -123,9 +123,9 @@ Qaansheegta waxaa lagu dabaqay wax ka badan wadarteeda, sidaas darteed `Balance 
 
 | Sababta | Xalka |
 |---|---|
-| Macmiilku wuxuu bixiyay wax ka badan qaansheegta | Tafatir rasiidka oo u kala qaybi laba xariiq: lacagta qaansheegta oo qaansheegta la doortay, iyo inta kale oo `Invoice` lagu dhaafay `Automatic`. Inta kale waxay aadaysaa qaansheegyadiisa kale ee aan la bixin ama waxay u hadhaysaa kredit |
+| Macmiilku wuxuu bixiyay wax ka badan qaansheegta | Tafatir rasiidka oo u kala qaybi laba sadar: lacagta qaansheegta oo qaansheegta la doortay, iyo inta kale oo `Invoice` lagu dhaafay `Automatic`. Inta kale waxay aadaysaa qaansheegyadiisa kale ee aan la bixin ama waxay u hadhaysaa kredit |
 | Rasiid ayaa magacaabaya qaansheeg khaldan | Tafatir rasiidka oo dooro tan saxda ah |
-| Warqad kredit ayaa magacaabaysa qaansheeg hore loo bixiyay | Haraaga macmiilka waxba kama khaldana. Si kredit-ku ugu wareego qaansheegyo kale, tafatir warqadda kredit oo madhi `Sales Invoice` |
+| Ogeysiis kredit ayaa magacaabaya qaansheeg hore loo bixiyay | Haraaga macmiilka waxba kama khaldana. Si kredit-ku ugu wareego qaansheegyo kale, tafatir ogeysiiska kredit-ka oo madhi `Sales Invoice` |
 | Waxaad hal rasiid ku magacowday qaansheeg, macmiilkuna mid kale ayuu ula jeeday | Eeg tusaalaha |
 
 ::: example Magacaabista qaansheeg khaldan
@@ -143,15 +143,15 @@ Qaansheeg `Overpaid` ah macnaheedu ma aha in wadarta macmiilku khaldan tahay. `A
 
 | Xaaladda | Sida loo diiwaangeliyo |
 |---|---|
-| Macmiilku alaab ayuu soo celiyay ama waxaad ku heshiiseen dhimis | [Warqad kredit](/sales/credit-notes/) |
-| Macmiilku canshuur ayuu ka reebay lacag-bixinta | [Canshuurta la sii hayo](/tax/withholding-tax/) |
+| Macmiilku alaab ayuu soo celiyay ama waxaad ku heshiiseen dhimis | [Ogeysiis kredit](/sales/credit-notes/) |
+| Macmiilku canshuur ayuu ka reebay bixinta | [Canshuurta la sii hayo](/tax/withholding-tax/) |
 | Isla dhinacaas ayaa lacag kugu leh iibiye ahaan, waxaadna ku heshiiseen in la isu jaro | Diiwaangelin joornaal: debit `Accounts payable` → iibiyaha, kredit `Accounts receivable` → macmiilka |
 | Deynta weligeed lama bixin doono | Tirtir: eeg [Diiwaangelinta joornaalka](/accountants/journal-entries/) |
-| Bangigu khidmad ayuu ka jaray lacag-bixinta | Laba xariiq oo rasiidka ku yaal: `Accounts receivable` oo ah lacagta qaansheegta oo dhan, iyo xariiq taban oo khidmadda ah kuna socota xisaab kharash oo khidmadaha bangiga ah |
+| Bangigu khidmad ayuu ka jaray bixinta | Laba sadar oo rasiidka ku yaal: `Accounts receivable` oo ah lacagta qaansheegta oo dhan, iyo sadar taban oo khidmadda ah kuna socda xisaab kharash oo khidmadaha bangiga ah |
 
-## Lacag-bixinnada ku yimaada soo-dejinta bangiga
+## Bixinnada ku yimaada soo-dejinta bangiga
 
-Marka aad soo dejiso bayaan bangi, lacag-bixinta macmiilku waxay u timaaddaa sidii rasiid aan la kala saarin. U kala saar `Accounts receivable` → macmiilka. [Xeer bangi](/banking/bank-rules/) ayaa tan u samayn kara macaamiisha si joogto ah u bixiya.
+Marka aad soo geliso bayaan bangi, bixinta macmiilku waxay u timaaddaa sidii rasiid aan la kala saarin. U kala saar `Accounts receivable` → macmiilka. [Xeer bangi](/banking/bank-rules/) ayaa tan u samayn kara macaamiisha si joogto ah u bixiya.
 
 ## Hubi cidda bixisay
 

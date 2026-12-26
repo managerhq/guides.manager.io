@@ -2,15 +2,15 @@
 title: "Waxa uu dhaqdhaqaaq kastaa xisaabaha ku qoro"
 description: "Tixraac: debit-yada iyo kredit-yada uu Manager ka soo saaro nooc kasta oo dukumenti ah, oo ay ku jiraan saamaynta canshuurta, kaydka iyo lacagta shisheeye."
 ---
-Manager wuxuu kaydiyaa dukumentiyo, diiwaanka guudna iyaga ayuu ka soo saaraa. Boggani wuxuu taxayaa waxa uu dukumenti kastaa xisaabaha ku qoro. U isticmaal si aad u saadaaliso saamaynta dukumenti, si aad tiro u sharaxdo, ama marka aad qorayso software dukumentiyo ku abuuraya [API](/admin/api/)-ga.
+Manager wuxuu kaydiyaa dukumentiyo, buugga guudna iyaga ayuu ka soo saaraa. Boggani wuxuu taxayaa waxa uu dukumenti kastaa xisaabaha ku qoro. U isticmaal si aad u saadaaliso saamaynta dukumenti, si aad tiro u sharaxdo, ama marka aad qorayso software dukumentiyo ku abuuraya [API](/admin/api/)-ga.
 
 Heshiisyada qoraalka:
 
-- **Dr** waa debit, **Cr** waa kredit.
+- **Dr** waa debit, **Cr** waa kredit. Shaashadda Manager tiirarkan waxay u taqaan “Midig Ka Dheelli Tirma” (debit) iyo “Bidix Ka Dheelli Tirma” (kredit).
 - Qoraallada xisaabeed waxay qaataan taariikhda dukumentiga, haddii aan si kale loo sheegin.
-- "Xisaabta sadarka" waxaa loola jeedaa xisaabta sadarka laga doortay, ama xisaabta uu tilmaamayo shayga sadarka ku jira.
+- “Xisaabta sadarka” waxaa loola jeedaa xisaabta sadarka laga doortay, ama xisaabta uu tilmaamayo shayga sadarka ku jira.
 - Xisaabaha kontoroolka had iyo jeer waxaa wax loogu qoraa iyadoo ay la socoto xisaab-hoosaadkoodu: macmiilka, iibiyaha, shaqaalaha, hantida iyo wixii la mid ah.
-- Lacagaha waxaa loogu beddelaa lacagta asaasiga ah sarifka dukumentiga.
+- Lacagaha waxaa loogu beddelaa lacagta aasaasiga ah sarifka dukumentiga.
 
 ## Dukumentiyada aan waxba qorin
 
@@ -18,9 +18,9 @@ Kuwani waxay diiwaangeliyaan ujeeddooyin ama dhaqdhaqaaq jireed. Weligood ma saa
 
 | Dukumenti | Saamayn |
 |---|---|
-| Qiimo-bixin iib, qiimo-bixin soo iibsasho | Midna |
-| Dalab iib | `Qty reserved` |
-| Dalab soo iibsasho | `Qty on order` |
+| Qiimayn iib, qiimayn iibsasho | Midna |
+| Amar iib | `Qty reserved` |
+| Amar iibsasho | `Qty on order` |
 | Qoraal-dhiibis | `Qty on hand` way yaraataa, `Qty to deliver` way yaraataa |
 | Alaab-qabasho | `Qty on hand` way kordhaa, `Qty to receive` way yaraataa |
 | Wareejin kayd | `Qty on hand` waxay u kala wareegtaa goobaha |
@@ -60,7 +60,7 @@ Sadar leh shay kayd ah wuxuu debit ku qoraa `Inventory on hand`, wuxuuna kordhiy
 | Dr | Xisaabta bangiga ee lacagta lagu helay |
 | Cr | Xisaabta bangiga ee lacagta laga bixiyey |
 
-Labada xisaab ee bangiga si toos ah ayaa wax loogu qoraa. Xisaabta `Inter Account Transfers` waxaa la isticmaalaa oo keliya marka wareejin loo diiwaangeliyo bixin iyo rasiid kala gaar ah, oo mid walba iyada lagu qoro: eeg [Wareejinnada xisaabaha dhexdooda](/banking/transfers/).
+Labada xisaab ee bangiga si toos ah ayaa wax loogu qoraa. Xisaabta `Inter Account Transfers` waxaa la isticmaalaa oo keliya marka wareejin loo diiwaangeliyo bixin iyo rasiid kala gaar ah, oo mid walba iyada lagu qoro: eeg [Wareejinta xisaabaha dhexdooda](/banking/transfers/).
 
 ### Is-waafajinta bangiga
 
@@ -102,7 +102,7 @@ Waa lidka qaansheeg iib.
 | Dr | Xisaabta xeerka canshuurta, canshuurta |
 | Cr | `Accounts receivable` (macmiilka; qaansheegta la doortay, ama mid si otomaatig ah loogu beegay) |
 
-Shayada kaydka: Dr `Inventory on hand`, Cr `Inventory - cost`, iyadoo la isticmaalayo kharashka cutubka ee taariikhda ogeysiiska kredit.
+Shayada kaydka: Dr `Inventory on hand`, Cr `Inventory - cost`, iyadoo la isticmaalayo kharashka cutubka ee taariikhda ogeysiiska kredit-ka.
 
 ### Khidmadda dib-u-dhaca bixinta
 
@@ -111,7 +111,7 @@ Shayada kaydka: Dr `Inventory on hand`, Cr `Inventory - cost`, iyadoo la isticma
 | Dr | `Accounts receivable` (macmiilka, qaansheegta) |
 | Cr | `Late payment fees` |
 
-### Waqtiga la dalaci karo
+### Waqtiga la xisaabin karo
 
 | Goorta | Dr | Cr |
 |---|---|---|
@@ -129,7 +129,7 @@ Shayada kaydka: Dr `Inventory on hand`, Cr `Inventory - cost`, iyadoo la isticma
 
 ## Soo iibsashada
 
-### Qaansheeg soo iibsasho
+### Qaansheeg iibsasho
 
 | | Xisaab |
 |---|---|
@@ -148,7 +148,7 @@ Tirooyinka: `Qty owned` way kordhaa. `Qty to receive` way kordhaa, ama `Qty on h
 
 ### Ogeysiis debit
 
-Waa lidka qaansheeg soo iibsasho: Dr `Accounts payable`; Cr xisaabta sadarka ama `Inventory on hand`; Cr canshuurta.
+Waa lidka qaansheeg iibsasho: Dr `Accounts payable`; Cr xisaabta sadarka ama `Inventory on hand`; Cr canshuurta.
 
 ### Dalab kharash
 
@@ -167,8 +167,8 @@ Waa lidka qaansheeg soo iibsasho: Dr `Accounts payable`; Cr xisaabta sadarka ama
 | Dr | Xisaabta kharashka ee shay kasta oo kasbasho ah | Kasbashada |
 | Cr | Xisaabta shay kasta oo jaritaan ah | Jaritaannada |
 | Cr | `Employee clearing account` (shaqaalaha) | Mushaharka saafiga ah = kasbashada − jaritaannada |
-| Dr | Xisaabta kharashka ee shay kasta oo tabarruc ah | Tabarrucyada |
-| Cr | Xisaabta deynta ee shay kasta oo tabarruc ah | Tabarrucyada |
+| Dr | Xisaabta kharashka ee shay kasta oo tabaruc ah | Tabarucaadka |
+| Cr | Xisaabta deynta ee shay kasta oo tabaruc ah | Tabarucaadka |
 
 ## Hantida
 
@@ -196,15 +196,15 @@ Ma aha dukumenti: waxay ka dhalataa calaamadaynta sanduuqa iska saaridda ee hant
 | Dr | `Fixed assets - loss on disposal`, ama xisaabta la doortay | Qiimaha buugga |
 | Cr | `Fixed assets, at cost` (hantida) | Kharashka |
 
-Lacagta iibka laga helay ee lagu diiwaangeliyey xisaabta kharashka asalka ah ee hantida, oo taariikhdeedu tahay taariikhda iska saaridda ama ka hor, waxay yaraysaa lacagta gelaysa khasaaraha iska saaridda. Eeg [Hantida joogtada ah](/assets/fixed-assets/).
+Lacagta iibka laga helay ee lagu diiwaangeliyey xisaabta kharashka asalka ah ee hantida, oo taariikhdeedu tahay taariikhda iska saaridda ama ka hor, waxay yaraysaa lacagta gelaysa khasaaraha iska saaridda. Eeg [Hantida joogtada ah iyo qiimo-dhaca](/assets/fixed-assets/).
 
 ## Kaydka
 
-### Tirtirid kayd
+### Ka-tirtirid kayd
 
 | | Xisaab | Lacag |
 |---|---|---|
-| Dr | Xisaabta tirtiridda ee la doortay (tan asalka ah: xisaabta kharashka ee "Qalabka Lagu Khasbay") | Tirada × kharashka cutubka ee taariikhdaas |
+| Dr | Xisaabta ka-tirtiridda ee la doortay (tan asalka ah: xisaabta kharashka ee “Qalabka Lagu Khasbay”) | Tirada × kharashka cutubka ee taariikhdaas |
 | Cr | `Inventory on hand` | Isla intaas |
 
 ### Amar wax-soo-saar
@@ -217,7 +217,7 @@ Lacagta iibka laga helay ee lagu diiwaangeliyey xisaabta kharashka asalka ah ee 
 
 ### Kharashka cutubka
 
-"Kharashka cutubka" kasta oo kor ku xusan waa gelinta shayga ee ku jirta `Settings` → `Inventory Unit Costs` ee leh taariikhda ugu dambeysa oo ku beegan ama ka horreysa taariikhda dhaqdhaqaaqa. Haddii aan gelin jirin, kharashku waa eber. Eeg [Xisaabinta kharashka kaydka](/inventory/costing/).
+“Kharashka cutubka” kasta oo kor ku xusan waa gelinta shayga ee ku jirta `Settings` → `Inventory Unit Costs` ee leh taariikhda ugu dambeysa oo ku beegan ama ka horreysa taariikhda dhaqdhaqaaqa. Haddii aan gelin jirin, kharashku waa eber. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
 
 ## Diiwaangelin joornaal
 
@@ -244,9 +244,9 @@ Kuwani lama kaydiyo, dukumentina kuma xirna. Waxaa la xisaabiyaa mar kasta oo wa
 | Qoraal | Waxa uu qabto | Eeg |
 |---|---|---|
 | Faa'iidada oo raasumaalka loo gudbiyo | Qoraal kasta oo lagu sameeyo xisaab dakhli ama kharash waxaa sidoo kale lagu tiriyaa `Retained earnings` ee bayaanka booska maaliyadeed | [Dhammaadka sannadka](/accountants/year-end/) |
-| Dib-u-qiimaynta lacagta shisheeye | Haraa kasta oo lacag shisheeye ah wuxuu dib ugu xisaabiyaa sarifka ugu dambeeya ee ku beegan ama ka horreeya taariikhda warbixinta; farqigu wuxuu galaa `Foreign exchange gains (losses)` | [Faa'iidooyinka iyo khasaaraha sarifka](/currencies/gains-and-losses/) |
+| Dib-u-qiimaynta lacagta shisheeye | Haraa kasta oo lacag shisheeye ah wuxuu dib ugu xisaabiyaa sarifka ugu dambeeya ee ku beegan ama ka horreeya taariikhda warbixinta; farqigu wuxuu galaa `Foreign exchange gains (losses)` | [Faa'iidada iyo khasaaraha sarifka](/currencies/gains-and-losses/) |
 | Dib-u-qiimaynta maalgashiga | Maalgashi kasta wuxuu dib ugu xisaabiyaa tirada × qiimaha suuqa ee ugu dambeeya; farqigu wuxuu galaa `Investment gains (losses)` | [Maalgashiyada](/assets/investments/) |
 | Kaydka taban | Qiimaha shayada tirada laga leeyahay ay eber tahay ama taban tahay wuxuu ka wareejiyaa `Inventory on hand` wuxuuna u wareejiyaa `Negative inventory clearing` | [Dhibaatooyinka kaydka](/inventory/troubleshooting/) |
-| Isku-beegidda otomaatigga ah ee qaansheegyada | Rasiidyada, bixinnada iyo kredit-yada aan qaansheeg magacaabin wuxuu ku dabaqaa qaansheegyada iyadoo loo kala horreysiinayo taariikhda bixinta loo qabtay | [Lacag-helidda](/sales/getting-paid/) |
-| Saldhigga lacagta caddaanka ah | Marka warbixin isticmaasho `Cash basis`: wuxuu ka saaraa saamiga aan la bixin ee dakhliga, kharashka iyo canshuurta qaansheeg kasta | [Faa'iidadu lacag caddaan ah ma aha](/concepts/profit-vs-cash/) |
+| Isku-beegidda otomaatigga ah ee qaansheegyada | Rasiidyada, bixinnada iyo kredit-yada aan qaansheeg magacaabin wuxuu ku dabaqaa qaansheegyada iyadoo loo kala horreysiinayo taariikhda bixinta loo qabtay | [Lacag-qaadashada](/sales/getting-paid/) |
+| Habka naqdiga | Marka warbixin isticmaasho `Cash basis`: wuxuu ka saaraa saamiga aan la bixin ee dakhliga, kharashka iyo canshuurta qaansheeg kasta | [Faa'iidadu lacag caddaan ah ma aha](/concepts/profit-vs-cash/) |
 | Amaahda qaybaha dhexdooda | Wuxuu dheelitiraa qayb kasta marka dhaqdhaqaaq uu qaybo ka gudbo | [Qaybaha iyo mashaariicda](/accountants/divisions-and-projects/) |

@@ -2,6 +2,7 @@
 title: "In einem Testunternehmen üben"
 navTitle: "In einem Testunternehmen üben"
 description: "Legen Sie ein zweites Unternehmen zum Ausprobieren an, damit Fehler nichts kosten. Was Sie ausprobieren können und wie Sie an einer Kopie Ihrer echten Buchhaltung üben."
+sourceHash: "08933ee0bd37"
 ---
 Am sichersten lernen Sie Manager kennen oder probieren eine Funktion aus, die Sie noch nie benutzt haben, in einem Unternehmen, bei dem es auf nichts ankommt. Sie können in jeder Ausgabe so viele Unternehmen führen, wie Sie möchten, und jedes ist eine eigene Datei. Was Sie in einem tun, wirkt sich auf kein anderes aus.
 

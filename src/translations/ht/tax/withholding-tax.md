@@ -1,6 +1,7 @@
 ---
 title: "Taks retni"
 description: "Lè kliyan yo dwe kenbe yon pati nan sa yo dwe ou pou peye l bay gouvènman an, oswa lè ou dwe fè menm bagay la ak founisè yo."
+sourceHash: "342a3184fd9f"
 ---
 Nan kèk peyi, moun k ap peye yon fakti dwe kenbe yon pousantaj epi peye l bay otorite fiskal la nan non founisè a. Founisè a resevwa mwens lajan epi li jwenn yon sètifika pou reklame taks la kòm yon kredi.
 

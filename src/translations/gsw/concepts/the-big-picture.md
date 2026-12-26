@@ -2,6 +2,7 @@
 title: "Buchhaltung in zehn Minuten"
 navTitle: "Buchhaltung in zehn Minuten"
 description: "Die ganze Idee der Buchhaltung auf einer Seite, für alle, die sie nie gelernt haben. Mit einer kleinen Bäckerei, die Sie selbst führen können."
+sourceHash: "d15c51860822"
 ---
 Sie müssen nicht Treuhänderin oder Treuhänder sein, um Manager zu benutzen. Sie brauchen aber ein ungefähres Bild davon, was die Zahlen auf dem Bildschirm bedeuten, denn Manager zeigt sie Ihnen vom ersten Tag an. Diese Seite vermittelt Ihnen dieses Bild.
 

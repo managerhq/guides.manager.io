@@ -19,7 +19,7 @@ Manager wuxuu maareeyaa labada jiho.
 
 Tag `Settings` → `Withholding tax` oo calaamadee mid ama labadaba. Mid kastaa wuxuu ku darayaa xisaabtiisa bayaanka booska maaliyadeed iyo sanduuq calaamadin oo `Withholding tax` ah oo ku yaal qaansheegyada.
 
-Canshuurta la sii hayo waxaa lagu diiwaangeliyaa qaansheegyada oo keliya. Rasiid ama lacag-bixin ma laha sanduuq calaamadin oo noocaas ah, markaa iib ay ku lug leedahay canshuur la reebo waa in loo geliyaa sidii qaansheeg iib, xitaa haddii isla goobta lagu bixiyo.
+Canshuurta la sii hayo waxaa lagu diiwaangeliyaa qaansheegyada oo keliya. Rasiid ama bixin ma laha sanduuq calaamadin oo noocaas ah, markaa iib ay ku lug leedahay canshuur la sii hayo waa in loo geliyaa sidii qaansheeg iib, xitaa haddii isla goobta lagu bixiyo.
 
 ## Marka macaamiishu wax kaa reebaan
 
@@ -29,12 +29,12 @@ Qaansheeg iib ka calaamadee `Withholding tax` oo geli `Rate` oo boqolley ah, ama
 
 `Rate` waxaa lagu dabaqaa wadarta qaansheegta, ay ku jirto canshuur kasta oo iib, VAT ama GST ah oo ku taal. Haddii xeerkaagu ka duwan yahay, tusaale ahaan boqolley ka mid ah cadadka canshuurta ka hor, ama heerar kala duwan oo loogu talagalay sadarro kala duwan, tirada adigu xisaabi oo u geli sidii `Amount`.
 
-Wadarta qaansheegtu isma beddesho. Qaybta la reebay waxaa laga saaraa waxa uu macmiilku kugu leeyahay, waxaana loo wareejiyaa dheelitir gooni ah, oo isna macmiil kasta u gaar ah: `Withholding tax receivable`.
+Wadarta qaansheegtu isma beddesho. Qaybta la sii hayey waxaa laga saaraa waxa uu macmiilku kugu leeyahay, waxaana loo wareejiyaa dheelitir gooni ah, oo isna macmiil kasta u gaar ah: `Withholding tax receivable`.
 
 ::: example
 Qaansheeg ah 1,000. Macmiilku waa inuu reebo 10%.
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Deyn Kaa Maqan (macmiilka) | 900.00 | |
 | Canshuur la qaadan karo (macmiilka) | 100.00 | |
@@ -45,7 +45,7 @@ Macmiilku wuxuu ku siinayaa 900, qaansheegtuna si buuxda ayaa loo bixiyay.
 
 Tabka `Customers` wuxuu leeyahay tiir `Withholding tax receivable` ah oo muujinaya waxa macmiil kastaa reebay ee aan weli shahaado loo keenin.
 
-[Wargelinta deynta (credit note)](/sales/credit-notes/) waxay leedahay isla sanduuqa calaamadinta ee `Withholding tax`. Isticmaal marka aad kredit u samaynayso qaansheeg canshuur laga reebay, si cadadka la reebayna loo yareeyo.
+[Ogeysiisyada kredit-ka](/sales/credit-notes/) waxay leeyihiin isla sanduuqa calaamadinta ee `Withholding tax`. Isticmaal marka aad kredit u samaynayso qaansheeg canshuur laga sii hayey, si cadadka la sii hayeyna loo yareeyo.
 
 ### Marka shahaadadu timaado
 
@@ -55,7 +55,7 @@ Habka ugu dhakhsaha badan waa tabka `Customers`: guji tirada macmiilka ee ku jir
 
 Ama tabka `Withholding Tax Receipts` ku shid `Customize` oo guji `New Withholding Tax Receipt`. Tabku wuxuu taxayaa dhammaan shahaadooyinka aad diiwaangelisay.
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Canshuurta la joogo | 100.00 | |
 | Canshuur la qaadan karo (macmiilka) | | 100.00 |
@@ -71,7 +71,7 @@ Sheegashada kreditku waxay ka dhacdaa bayaanka canshuurta, ma aha gudaha Manager
 | Canshuur ganacsigu leeyahay, sida canshuurta dakhliga shirkadda | Xisaabta kharashka canshuurta ama xisaabta deynta canshuurta ee ay yaraynayso |
 | Canshuurta dakhliga shakhsiga ah ee milkiilaha, sida ganacsade keligiis ah ama shuraako | Xisaabta raasumaalka ee milkiilaha, sidii lacag uu la baxay |
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Kharashka canshuurta dakhliga | 100.00 | |
 | Canshuurta la joogo | | 100.00 |
@@ -80,14 +80,14 @@ Xisaabiyahaaga ayaa kuu sheegi doona midka ku habboon.
 
 ## Marka aad wax ka reebto iibiyeyaasha
 
-### Qaansheegta iibsiga dhexdeeda
+### Qaansheegta iibsashada dhexdeeda
 
-Qaansheegta iibsiga ku geli kharashkeeda oo dhan, iyada oo wadata xisaabaheeda iyo xeerarkeeda canshuurta ee caadiga ah. Dabadeed calaamadee `Withholding tax` oo geli heerka ama cadadka. Reebiddu kharash kuuma aha: kharashku wuxuu ku sii jiraa cadadka oo dhan, waxa keliya ee hoos u dhacaana waa waxa uu iibiyuhu kugu leeyahay.
+Qaansheegta iibsashada ku geli kharashkeeda oo dhan, iyada oo wadata xisaabaheeda iyo xeerarkeeda canshuurta ee caadiga ah. Dabadeed calaamadee `Withholding tax` oo geli heerka ama cadadka. Reebiddu kharash kuuma aha: kharashku wuxuu ku sii jiraa cadadka oo dhan, waxa keliya ee hoos u dhacaana waa waxa uu iibiyuhu kugu leeyahay.
 
 ::: example
 Qaansheeg iibiye oo ah 2,000. Waa inaad reebto 5%.
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Khidmadaha la-talinta | 2,000.00 | |
 | Deyn Lagugu Leeyahay (iibiyaha) | | 1,900.00 |
@@ -100,11 +100,11 @@ Tabka `Suppliers` wuxuu leeyahay tiir `Withholding tax payable` ah.
 
 ### Siinta hay'adda canshuuraha
 
-Tabka `Suppliers` dhexdiisa, guji tirada iibiyaha ee ku jirta tiirka `Withholding tax payable`, dabadeed `New Payment`. Lacag-bixintu waxay furmaysaa iyada oo leh sadar `Withholding tax payable` ah, oo iibiyaha iyo cadadka lagu leeyahay hore loo buuxiyay. Dooro xisaabta bangiga oo kaydi.
+Tabka `Suppliers` dhexdiisa, guji tirada iibiyaha ee ku jirta tiirka `Withholding tax payable`, dabadeed `New Payment`. Bixintu waxay furmaysaa iyada oo leh sadar `Withholding tax payable` ah, oo iibiyaha iyo cadadka lagu leeyahay hore loo buuxiyay. Dooro xisaabta bangiga oo kaydi.
 
 Waxaad sidoo kale ka bilaabi kartaa `Payments`: sadarka ka dooro xisaabta `Withholding tax payable`, dabadeed iibiyaha.
 
-| Xisaabta | Debit | Kredit |
+| Xisaab | Debit | Kredit |
 |---|--:|--:|
 | Canshuur la qaban karo (iibiyaha) | 100.00 | |
 | Lacag & kuwo la mid ah lacagta | | 100.00 |
@@ -115,4 +115,4 @@ Haddii ay tahay inaad iibiyeyaasha siiso shahaado, ama aad ku taxdo bayaan cansh
 
 ## Waxyaabaha ay tahay inaad gudaha dalkaaga ka hubiso
 
-Heerarka, lacag-bixinnada ay khusayso, in boqolleyda la dabaqo canshuurta iibka ka hor ama ka dib, iyo sida shahaadooyinku u eg yihiin, dhammaantood waxay ku xiran yihiin dalkaaga. Weydii xisaabiyahaaga ama hay'adda canshuuraha, oo geli `Amount` halkii aad ka gelin lahayd `Rate` marka xisaabintu aanay ahayn boqolley fudud oo qaansheegta ka mid ah.
+Heerarka, bixinnada ay khusayso, in boqolleyda la dabaqo canshuurta iibka ka hor ama ka dib, iyo sida shahaadooyinku u eg yihiin, dhammaantood waxay ku xiran yihiin dalkaaga. Weydii xisaabiyahaaga ama hay'adda canshuuraha, oo geli `Amount` halkii aad ka gelin lahayd `Rate` marka xisaabintu aanay ahayn boqolley fudud oo qaansheegta ka mid ah.

@@ -1,6 +1,7 @@
 ---
 title: "Ihre Reiter auswählen"
 description: "Ein neues Unternehmen hat vier Reiter. Die übrigen schalten Sie ein, wenn Sie sie brauchen. Welche sich für gängige Arten von Unternehmen eignen."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager kann viel, und die meisten Unternehmen brauchen nur einen Teil davon. Deshalb zeigt ein neues Unternehmen vier Reiter, die immer vorhanden sind:
 

@@ -3,7 +3,7 @@ title: "Dhammaadka sannadka iyo dakhliga harsan"
 description: "Manager ma laha diiwaangelin xiritaan. Sida dakhliga harsani u shaqeeyo, waxa la sameeyo dhammaadka sannad maaliyadeed, iyo liis-hubin."
 navTitle: "Dhammaadka sannadka"
 ---
-Nidaamyo xisaabeed badan waxaad ku “xirtaa sannadka”: hawl ayaa faa'iidada sannadka u wareejisa dakhliga harsan, xisaabaadka dakhliga iyo kharashkana eber ku celisa. Manager ma laha hawl noocaas ah, sababtoo ah uma baahna.
+Nidaamyo xisaabeed badan waxaad ku “xirtaa sannadka”: hawl ayaa faa'iidada sannadka u wareejisa dakhliga harsan, xisaabaha dakhliga iyo kharashkana eber ku celisa. Manager ma laha hawl noocaas ah, sababtoo ah uma baahna.
 
 ## Sida ay u shaqayso
 
@@ -49,15 +49,15 @@ Tusaalooyin la xalliyey waxay ku jiraan [Diiwaangelinta joornaalka](/accountants
 
 ## Habayn ka fudud oo loogu talagalay ganacsatada keligood ah
 
-Haddii aad tahay milkiilaha keliya, faa'iidada oo dhan adigaa leh, sidoo kale wax kasta oo ku jira `Retained earnings`. Markaas waad ka maarmi kartaa gebi ahaanba xisaabaadka raasumaalka iyo wareejinnada dhammaadka sannadka.
+Haddii aad tahay milkiilaha keliya, faa'iidada oo dhan adigaa leh, sidoo kale wax kasta oo ku jira `Retained earnings`. Markaas waad ka maarmi kartaa gebi ahaanba xisaabaha raasumaalka iyo wareejinnada dhammaadka sannadka.
 
 1. Tag `Settings` → `Chart of Accounts`, guji `Edit` ee dhinaca `Retained earnings` oo magaceeda beddel, tusaale ahaan “Raasumaalka milkiilaha”.
 2. Marka aad lacag geliso ganacsiga, rasiidka ku diiwaangeli xisaabtaas. Marka aad lacag kala baxdo, bixinta ku diiwaangeli iyada.
-3. Xariiqyadaas sii faahfaahin isku mid ah, sida “Lacag la qaatay” iyo “Lacag la geliyey”.
+3. Sadarradaas sii faahfaahin isku mid ah, sida “Lacag la qaatay” iyo “Lacag la geliyey”.
 
-Bayaanka booska maaliyadeed markaas wuxuu leeyahay hal xariiq oo raasumaal ah. Si aad u aragto inta aad sannadkan la baxday, samee `Statement of Changes in Equity` oo sannadka ah: dhaqdhaqaaqyada xisaabta waxaa loo wadareeyaa faahfaahin ahaan, sidaas darteed dhammaan xariiqyada faahfaahintoodu tahay “Lacag la qaatay” waxay u muuqdaan hal tiro oo dhinac taal faa'iidada sannadka.
+Bayaanka booska maaliyadeed markaas wuxuu leeyahay hal sadar oo raasumaal ah. Si aad u aragto inta aad sannadkan la baxday, samee `Statement of Changes in Equity` oo sannadka ah: dhaqdhaqaaqyada xisaabta waxaa loo wadareeyaa faahfaahin ahaan, sidaas darteed dhammaan sadarrada faahfaahintoodu tahay “Lacag la qaatay” waxay u muuqdaan hal tiro oo dhinac taal faa'iidada sannadka.
 
-Tani waxay ku habboon tahay ganacsi hal milkiile leh oo keliya. Marka ay jiraan shuraako ama saamileyaal waxaad u baahan tahay inaad ogaato saamiga qof kasta, taas oo ah waxa [xisaabaadka raasumaalka](/assets/capital-accounts/) loogu talagalay.
+Tani waxay ku habboon tahay ganacsi hal milkiile leh oo keliya. Marka ay jiraan shuraako ama saamileyaal waxaad u baahan tahay inaad ogaato saamiga qof kasta, taas oo ah waxa [xisaabaha raasumaalka](/assets/capital-accounts/) loogu talagalay.
 
 ## Liis-hubinta dhammaadka sannadka
 
@@ -67,10 +67,10 @@ Tani waxay ku habboon tahay ganacsi hal milkiile leh oo keliya. Marka ay jiraan 
 | Faaruqi `Suspense` iyo dhaqdhaqaaqyada bangiga ee aan la kala saarin | [Xisaabta ku meel gaarka ah](/accountants/suspense/) |
 | Dib u eeg `Aged Receivables`. Tirtir deymaha aan la bixin doonin | [Macaamiisha](/sales/customers/) |
 | Dib u eeg `Aged Payables`. Hubi qaansheegyada iibiyeyaasha ee aan weli la gelin | [Iibiyeyaasha](/purchases/suppliers/) |
-| Tiri kaydka. Tirtir wixii dhiman. Socodsii `Inventory Cost Correction` | [Qiimaynta kaydka](/inventory/costing/) |
+| Tiri kaydka. Tirtir wixii dhiman. Socodsii `Inventory Cost Correction` | [Kharash-xisaabinta kaydka](/inventory/costing/) |
 | Geli qiimo-dhaca sannadka | [Hantida joogtada ah iyo qiimo-dhaca](/assets/fixed-assets/) |
 | Geli kharashaadka la galay ee aan la bixin iyo lacagaha hore loo bixiyey | [Diiwaangelinta joornaalka](/accountants/journal-entries/) |
-| Geli sarifyada taariikhda dhammaadka sannadka, haddii aad leedahay lacago qalaad | [Dejinta lacagaha](/currencies/setup/) |
+| Geli sarifyada taariikhda dhammaadka sannadka, haddii aad leedahay lacago shisheeye | [Dejinta lacagaha](/currencies/setup/) |
 | `Tax payable` barbar dhig canshuur-sheegashooyinkaaga | [Warbixinnada canshuurta](/tax/tax-reports/) |
 | Soo saar bayaanka faa'iidada iyo khasaaraha, bayaanka booska maaliyadeed iyo miisaanka tijaabada | [Bayaannada maaliyadeed](/reports/financial-statements/) |
 | Samee kayd oo hayso | [Kaydinta iyo soo celinta](/admin/backup/) |

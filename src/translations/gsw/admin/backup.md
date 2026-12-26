@@ -1,6 +1,7 @@
 ---
 title: "Sichern und wiederherstellen"
 description: "Erstellen Sie eine Kopie eines Unternehmens, die Sie nach einem Fehler, einem defekten Computer oder einem Diebstahl wiederherstellen können. Wie oft, wo Sie sie aufbewahren und wie Sie sie zurückholen."
+sourceHash: "2274e2bbb696"
 ---
 Ein Backup ist eine Kopie eines Unternehmens in einer einzigen Datei. Damit holen Sie Ihre Buchhaltung zurück: nach einem Festplattenausfall, einem gestohlenen Laptop oder einem Fehler, der sich nicht rückgängig machen lässt. Ohne Backup können Sie alles verlieren.
 

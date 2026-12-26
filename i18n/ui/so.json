@@ -21,9 +21,9 @@
   "labelHint": "Magacyada badhamada, tabyada iyo goobaha waxaa loo muujiyaa sida ay Manager uga muuqdaan luqaddan. Mid dul saar tilmaamaha (mouse) si aad ugu aragto Ingiriisi.",
   "inEnglish": "Ingiriisi ahaan",
   "home": {
-    "description": "Baro barnaamijka xisaabaadka ee Manager.io, laga bilaabo qaansheegadda ugu horraysa ilaa warbixinnada dhammaadka sannadka. Tilmaamo luqad fudud ku qoran, oo leh tusaalooyin is-dhexgal leh, loogu talagalay milkiilayaasha ganacsiga iyo xisaabiyeyaasha.",
+    "description": "Baro barnaamijka xisaabaadka ee Manager.io, laga bilaabo qaansheegta ugu horraysa ilaa warbixinnada dhammaadka sannadka. Tilmaamo luqad fudud ku qoran, oo leh tusaalooyin is-dhexgal leh, loogu talagalay milkiilayaasha ganacsiga iyo xisaabiyeyaasha.",
     "title": "Baro Manager, tallaabo cad markiiba",
-    "intro": "Wax kasta oo aad u baahan tahay si aad buugaagtaada xisaabaadka ugu hayso Manager.io: laga bilaabo rakibiddiisa iyo dirista qaansheegaddaada ugu horraysa ilaa alaabta kaydka, lacagaha shisheeye iyo dhammaadka sannadka. Tilmaamo badan waxay leeyihiin tusaalooyin aad beddeli karto oo aad ku arki karto sida xisaabuhu uga falceliyaan.",
+    "intro": "Wax kasta oo aad u baahan tahay si aad buugaagtaada xisaabaadka ugu hayso Manager.io: laga bilaabo rakibiddiisa iyo dirista qaansheegtaada ugu horraysa ilaa alaabta kaydka, lacagaha shisheeye iyo dhammaadka sannadka. Tilmaamo badan waxay leeyihiin tusaalooyin aad beddeli karto oo aad ku arki karto sida xisaabuhu uga falceliyaan.",
     "card1Label": "Manager waan ku cusbahay",
     "card1Title": "Halkan ka bilow",
     "card1Text": "Rakib, samee ganacsi, oo diiwaangeli iib iyo kharash qiyaastii nus saac gudihiis.",
@@ -54,27 +54,27 @@
     },
     "concepts": {
       "title": "Aasaaska xisaabaadka",
-      "description": "Milkiilayaasha ganacsiga: waxa tirooyinku ka dhigan yihiin iyo sida diiwaangelinta labada dhinac ah (double-entry) u shaqayso, oo leh tusaalooyin aad ku ciyaari karto."
+      "description": "Milkiilayaasha ganacsiga: waxa tirooyinku ka dhigan yihiin iyo sida xisaab-qorista laba-dhinac ah (double-entry) u shaqayso, oo leh tusaalooyin aad ku ciyaari karto."
     },
     "accountants": {
       "title": "Xisaabiyeyaasha",
-      "description": "Sida buugga guud ee Manager, xisaabaha kontoroolka, haraaga bilowga iyo dhammaadka sannadku uga duwan yihiin nidaamyada aad taqaan."
+      "description": "Sida buugga guud ee Manager, xisaabaha kontoroolka, haraayada bilowga iyo dhammaadka sannadku uga duwan yihiin nidaamyada aad taqaan."
     },
     "banking": {
       "title": "Bangiga iyo lacagta caddaanka ah",
-      "description": "Xisaabaha bangiga, rasiidhada, lacag-bixinnada, soo dejinta bayaannada bangiga, xeerarka bangiga iyo isu-waafajinta."
+      "description": "Xisaabaha bangiga, rasiidyada, bixinnada, soo gelinta bayaannada bangiga, xeerarka bangiga iyo is-waafajinta."
     },
     "sales": {
       "title": "Iibinta",
-      "description": "Macaamiisha, qiimo-sheegyada, dalabaadka, qaansheegadaha, ogeysiisyada kredit-ka iyo sida lacagta loo helo."
+      "description": "Macaamiisha, qiimaynta, amarrada, qaansheegyada, ogeysiisyada kredit-ka iyo lacag-qaadashada."
     },
     "purchases": {
-      "title": "Iibka",
-      "description": "Alaab-qeybiyeyaasha, dalabaadka iibsiga, qaansheegadaha iibsiga, ogeysiisyada debit-ka iyo sheegashooyinka kharashka."
+      "title": "Iibsashada",
+      "description": "Iibiyeyaasha, amarrada iibsashada, qaansheegyada iibsashada, ogeysiisyada debit-ka iyo dalabyada kharashka."
     },
     "inventory": {
       "title": "Alaabta kaydka",
-      "description": "Alaabta, tirooyinka Manager la socdo, qiimaynta kharashka, goobaha, xirmooyinka iyo wax-soo-saarka."
+      "description": "Alaabta, tirooyinka uu Manager la socdo, kharash-xisaabinta, goobaha, xirmooyinka iyo wax-soo-saarka."
     },
     "payroll": {
       "title": "Shaqaalaha iyo mushaharka",
@@ -82,11 +82,11 @@
     },
     "assets": {
       "title": "Hantida iyo milkiilayaasha",
-      "description": "Hantida go'an, qiimo-dhaca, hantida aan la taaban karin, maalgashiyada, xisaabaha raasamaalka iyo xisaabaha gaarka ah."
+      "description": "Hantida joogtada ah, qiimo-dhaca, hantida aan la taaban karin, maalgashiyada, xisaabaha raasumaalka iyo xisaabaha gaarka ah."
     },
     "tax": {
       "title": "Canshuur",
-      "description": "Xeerarka canshuurta, canshuurta qaansheegadaha, warbixinnada canshuurta iyo canshuurta la hayo (withholding tax)."
+      "description": "Xeerarka canshuurta, canshuurta qaansheegyada, warbixinnada canshuurta iyo canshuurta la sii hayo (withholding tax)."
     },
     "currencies": {
       "title": "Lacago badan",
@@ -94,19 +94,19 @@
     },
     "reports": {
       "title": "Warbixino",
-      "description": "Soo Koobidda, bayaannada maaliyadeed iyo warbixin kasta oo ku dhisan."
+      "description": "Tabka Soo Koobid, bayaannada maaliyadeed iyo warbixin kasta oo ku dhisan."
     },
     "customize": {
       "title": "Habee",
-      "description": "Goobaha gaarka ah, mowduucyada, qoraallada bogga hoostiisa, iimaylka, dhaqdhaqaaqyada soo noqnoqda iyo qalabka wadareed."
+      "description": "Goobaha gaarka ah, mowduucyada, qoraallada hoose, iimaylka, dhaqdhaqaaqyada soo noqnoqda iyo qalabka wadareed."
     },
     "admin": {
       "title": "Xogta, isticmaalayaasha iyo daabacaadaha",
-      "description": "Kaydadka, wareejinta xogta, isticmaalayaasha, oggolaanshaha, daabacaadda server-ka iyo API-ga."
+      "description": "Kaydinta, wareejinta xogta, isticmaalayaasha, oggolaanshaha, daabacaadda server-ka iyo API-ga."
     },
     "reference": {
       "title": "Tixraac",
-      "description": "Qaamuuska ereyada, waxa dhaqdhaqaaq kastaa diiwaangeliyo, tab kasta iyo dejin kasta."
+      "description": "Qaamuuska ereyada, waxa uu dhaqdhaqaaq kastaa xisaabaha ku qoro, tab kasta iyo dejin kasta."
     }
   }
 }

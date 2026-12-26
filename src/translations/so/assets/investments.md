@@ -15,29 +15,29 @@ Laba xisaabood ayaa soo muuqda: `Investments` (hanti) iyo `Investment gains (los
 
 ## Iibsashada
 
-Diiwaangeli lacag-bixin.
+Diiwaangeli bixin.
 
 1. Shid tiirka tirada: calaamadee `Column` → `Qty`.
-2. Xariiqda ka dooro xisaabta `Investments`, kaddibna maalgashiga.
+2. Sadarka ka dooro xisaabta `Investments`, kaddibna maalgashiga.
 3. Geli `Qty` la iibsaday iyo qiimaha.
 
 ## Iibinta
 
-Si la mid ah u diiwaangeli rasiid: xisaabta `Investments`, maalgashiga, `Qty` la iibiyey iyo qiimaha. Tirada u geli tiro togan. Lacag-bixintu unugyo ayay ku dartaa waxa aad haysato, rasiidkuna wuu ka saaraa.
+Si la mid ah u diiwaangeli rasiid: xisaabta `Investments`, maalgashiga, `Qty` la iibiyey iyo qiimaha. Tirada u geli tiro togan. Bixintu unugyo ayay ku dartaa waxa aad haysato, rasiidkuna wuu ka saaraa.
 
 ## Khidmadda dilaalka iyo khidmadaha kale
 
-Khidmad iib lagu dalaco waxay yaraysaa lacagta aad hesho. Ku dar rasiidka iyadoo ah xariiq labaad, ku socota xisaab kharash sida "Khidmadaha dilaalka", oo leh cadad **taban**.
+Khidmad iib lagu dalaco waxay yaraysaa lacagta aad hesho. Ku dar rasiidka isagoo ah sadar labaad, ku socda xisaab kharash sida “Khidmadaha dilaalka”, oo leh cadad **taban**.
 
 ::: example
-Waxaad iibinaysaa 10 saami oo midkiiba yahay 75.00, dilaalkuna wuxuu la hadhayaa 15.00. Rasiidku wuxuu leeyahay xariiq ah 10 saami oo midkiiba yahay 75.00 oo ku socda `Investments`, iyo xariiq ah −15.00 oo ku socda "Khidmadaha dilaalka". Wadarta, 735.00, waa waxa soo gaadha xisaabtaada bangiga.
+Waxaad iibinaysaa 10 saami oo midkiiba yahay 75.00, dilaalkuna wuxuu la hadhayaa 15.00. Rasiidku wuxuu leeyahay sadar ah 10 saami oo midkiiba yahay 75.00 oo ku socda `Investments`, iyo sadar ah −15.00 oo ku socda “Khidmadaha dilaalka”. Wadarta, 735.00, waa waxa soo gaara xisaabtaada bangiga.
 :::
 
-Khidmad iibsasho lagu dalaco waa xariiq labaad oo togan oo lacag-bixinta ku jira. In ay tagto xisaab kharash, ama in lagu daro qiimaha maalgashiga iyadoo lagu diiwaangelinayo `Investments` → maalgashiga, waxay ku xidhan tahay xeerarkaaga canshuurta iyo xisaabaadka. Weydii xisaabiyahaaga.
+Khidmad iibsasho lagu dalaco waa sadar labaad oo togan oo bixinta ku jira. In ay tagto xisaab kharash, ama in lagu daro qiimaha maalgashiga iyadoo lagu diiwaangelinayo `Investments` → maalgashiga, waxay ku xiran tahay xeerarkaaga canshuurta iyo xisaabaadka. Weydii xisaabiyahaaga.
 
 ## Qiimayaasha suuqa
 
-Tag `Settings` → `Investment Market Prices` oo guji `New Investment Market Price`. Geli `Date`, `Investment` iyo qiimaha halkii unug. Haddii qiimaha lagu sheegay lacag qalaad, dooro lacagta.
+Tag `Settings` → `Investment Market Prices` oo guji `New Investment Market Price`. Geli `Date`, `Investment` iyo qiimaha halkii unug. Haddii qiimaha lagu sheegay lacag shisheeye, dooro lacagta.
 
 Ku dar qiime mar kasta oo aad rabto in qiimaynta la cusboonaysiiyo: tusaale ahaan dhammaadka bil kasta ama dhammaadka sannadka.
 
@@ -45,7 +45,7 @@ Ku dar qiime mar kasta oo aad rabto in qiimaynta la cusboonaysiiyo: tusaale ahaa
 
 Bayaanka booska maaliyadeed wuxuu maalgashi kasta ku muujiyaa **tirada × qiimaha suuqa ee ugu dambeeya** ee taariikhdiisu tahay taariikhda warbixinta ama ka hor.
 
-Farqiga u dhexeeya qiimahaas iyo wixii aad bixisay wuxuu tagaa `Investment gains (losses)` ee bayaanka faa'iidada iyo khasaaraha. Sida lacagaha qalaad oo kale, Manager tan wuu xisaabiyaa mar kasta oo warbixin la soo saaro. Weligaa dib-u-qiimayn ma diiwaangelisid.
+Farqiga u dhexeeya qiimahaas iyo wixii aad bixisay wuxuu tagaa `Investment gains (losses)` ee bayaanka faa'iidada iyo khasaaraha. Sida lacagaha shisheeye oo kale, Manager tan wuu xisaabiyaa mar kasta oo warbixin la soo saaro. Weligaa dib-u-qiimayn ma diiwaangelisid.
 
 Tabka `Investments` wuxuu mid kasta u tusaa `Qty`, `Market price` iyo `Market value`.
 
@@ -64,4 +64,4 @@ Ilaa maalgashi loo helo qiime suuq oo taariikhdiisu tahay taariikhda warbixinta 
 
 ## Saami-qaybsiga iyo dulsaarka
 
-Diiwaangeli rasiid ku socda xisaab dakhli sida "Dakhliga saami-qaybsiga". Ma beddelo tirada ama qiimaha maalgashiga.
+Diiwaangeli rasiid ku socda xisaab dakhli sida “Dakhliga saami-qaybsiga”. Ma beddelo tirada ama qiimaha maalgashiga.

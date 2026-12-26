@@ -1,6 +1,7 @@
 ---
 title: "Gewinn ist nicht Geld"
 description: "Warum einem rentablen Unternehmen das Geld ausgehen kann, was Periodenabgrenzung und Kassenprinzip bedeuten und wie Manager Ihnen beides zeigt."
+sourceHash: "eaab2c916b02"
 ---
 Wer neu ein Unternehmen führt, beurteilt dessen Lage oft nach dem Banksaldo. Dafür ist das die falsche Zahl. Ein Unternehmen kann Gewinn machen und knapp bei Kasse sein, oder Verlust machen und einen gesunden Banksaldo haben.
 

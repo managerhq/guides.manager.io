@@ -1,6 +1,7 @@
 ---
 title: "Kontrollkonten"
 description: "Die Bilanzzeilen, die Ihre Kunden, Lieferanten, Bankkonten und anderen Nebenbücher zusammenfassen, und wie Sie sie aufteilen."
+sourceHash: "9ddcd3f29660"
 ---
 Ein Kontrollkonto ist eine einzelne Zeile in der Bilanz, die für viele Einzelsaldi steht.
 
