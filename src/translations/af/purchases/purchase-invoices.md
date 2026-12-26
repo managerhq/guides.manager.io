@@ -1,9 +1,13 @@
 ---
 title: "Aankoopsfakture"
 description: "Voer die fakture in wat verskaffers vir jou stuur, sodat die uitgawe op die regte datum tel en jy weet wat jy skuld."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 'n Aankoopsfaktuur is 'n faktuur van 'n verskaffer wat jy later sal betaal. Jy skep dit nie: die verskaffer doen dit. Jy voer dit in Manager in sodat jou boeke die uitgawe en die skuld wys.
+
+::: note Dadelik betaal? Jy het nie 'n aankoopsfaktuur nodig nie
+As jy betaal wanneer jy koop, is daar geen skuld om aan te teken nie. Voer eerder 'n betaling in en kies die uitgawerekening of die item op die lyn daarvan: sien [Die keuse van die rekening](/banking/receipts-and-payments/#choosing-the-account). Die uitsondering is 'n aankoop met terughoudingsbelasting, wat 'n faktuur moet wees selfs al word dit dadelik betaal.
+:::
 
 Skakel `Suppliers` en `Purchase Invoices` aan met `Customize`.
 

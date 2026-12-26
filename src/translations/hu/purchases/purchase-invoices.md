@@ -1,9 +1,13 @@
 ---
 title: "Beszerzési számlák"
 description: "Rögzítse a beszállítóktól kapott számlákat, hogy a költség a megfelelő dátummal jelenjen meg, és tudja, mennyivel tartozik."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 A beszerzési számla egy beszállítótól kapott számla, amelyet később fog kifizetni. Nem Ön állítja ki, hanem a beszállító. Azért rögzíti a Managerben, hogy a könyveiben megjelenjen a költség és a tartozás.
+
+::: note Azonnal fizetett? Nincs szükség beszerzési számlára
+Ha a vásárláskor fizet, nincs rögzítendő tartozás. Vigyen be helyette kifizetést, és a sorában válassza ki a költségszámlát vagy a cikket: lásd [A könyvelési számla kiválasztása](/banking/receipts-and-payments/#choosing-the-account). Kivétel a forrásadóval járó beszerzés, amelynek akkor is számlának kell lennie, ha azonnal kifizetik.
+:::
 
 Kapcsolja be a `Suppliers` és a `Purchase Invoices` lapot a `Customize` segítségével.
 

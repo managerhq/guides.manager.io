@@ -1,9 +1,13 @@
 ---
 title: "Faktury zakupowe"
 description: "Wprowadzaj faktury przysyłane przez dostawców, aby koszt został ujęty z właściwą datą i aby było wiadomo, ile masz do zapłaty."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Faktura zakupowa to rachunek od dostawcy, który zapłacisz później. Nie Ty ją wystawiasz, tylko dostawca. Wprowadzasz ją do Managera, aby księgi pokazywały koszt i dług.
+
+::: note Zapłacono od razu? Faktura zakupowa nie jest potrzebna
+Jeśli płacisz w chwili zakupu, nie ma długu do zarejestrowania. Wprowadź zamiast niej płatność i w jej wierszu wybierz konto kosztów lub pozycję: zobacz [Wybór konta](/banking/receipts-and-payments/#choosing-the-account). Wyjątkiem jest zakup z podatkiem u źródła, który musi być fakturą, nawet jeśli zapłacono za niego od razu.
+:::
 
 Włącz zakładki `Suppliers` i `Purchase Invoices`, klikając `Customize`.
 

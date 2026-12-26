@@ -1,9 +1,13 @@
 ---
 title: "Faktur pembelian"
 description: "Masukkan tagihan yang dikirim pemasok agar beban tercatat pada tanggal yang tepat dan Anda tahu berapa utang Anda."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Faktur pembelian adalah tagihan dari pemasok yang akan Anda bayar nanti. Bukan Anda yang membuatnya, melainkan pemasok. Anda memasukkannya ke Manager agar pembukuan Anda menunjukkan beban dan utangnya.
+
+::: note Dibayar di tempat? Anda tidak memerlukan faktur pembelian
+Jika Anda membayar pada saat membeli, tidak ada utang yang perlu dicatat. Masukkan pembayaran sebagai gantinya dan pilih akun beban atau item pada barisnya: lihat [Memilih akun](/banking/receipts-and-payments/#choosing-the-account). Pengecualiannya adalah pembelian dengan potongan pajak penghasilan, yang harus berupa faktur meskipun langsung dibayar.
+:::
 
 Aktifkan `Suppliers` dan `Purchase Invoices` melalui `Customize`.
 

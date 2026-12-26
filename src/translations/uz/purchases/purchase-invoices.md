@@ -1,9 +1,13 @@
 ---
 title: "Xarid hisob-fakturalari"
 description: "Ta'minotchilar yuborgan hisoblarni kiriting: shunda xarajat to'g'ri sanada hisobga olinadi va qancha qarzdor ekaningizni bilasiz."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Xarid hisob-fakturasi ta'minotchidan kelgan va siz keyinroq to'laydigan hisobdir. Uni siz emas, ta'minotchi tuzadi. Siz uni Manager dasturiga kiritasiz, shunda hisobingizda xarajat ham, qarz ham ko'rinadi.
+
+::: note Joyida to'ladingizmi? Sizga xarid hisob-fakturasi kerak emas
+Agar xarid paytida to'lasangiz, qayd etiladigan qarz yo'q. Uning o'rniga to'lov kiriting va uning qatorida xarajat hisobvarag'ini yoki buyumni tanlang, qarang: [Hisobvaraqni tanlash](/banking/receipts-and-payments/#choosing-the-account). Manbada ushlab qolinadigan soliqli xarid bundan mustasno: u darhol to'langan bo'lsa ham, hisob-faktura bo'lishi shart.
+:::
 
 `Suppliers` va `Purchase Invoices` yorliqlarini yorliqlar ostidagi `Customize` tugmasi orqali yoqing.
 

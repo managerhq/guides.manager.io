@@ -1,9 +1,13 @@
 ---
 title: "Satın alma faturaları"
 description: "Satıcıların size gönderdiği faturaları girin; böylece gider doğru tarihte sayılır ve ne kadar borcunuz olduğunu bilirsiniz."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Satın alma faturası, bir satıcıdan gelen ve daha sonra ödeyeceğiniz faturadır. Onu siz düzenlemezsiniz: satıcı düzenler. Defterlerinizin gideri ve borcu göstermesi için faturayı Manager'a girersiniz.
+
+::: note Anında mı ödediniz? Satın alma faturasına ihtiyacınız yok
+Satın alırken ödüyorsanız kaydedilecek bir borç yoktur. Bunun yerine bir ödeme girin ve satırında gider hesabını ya da ürünü seçin: bkz. [Hesabı seçme](/banking/receipts-and-payments/#choosing-the-account). Bunun istisnası stopaj vergili satın alımdır; hemen ödense bile fatura olması gerekir.
+:::
 
 `Customize` ile `Suppliers` ve `Purchase Invoices` sekmelerini etkinleştirin.
 

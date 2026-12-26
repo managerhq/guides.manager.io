@@ -1,9 +1,13 @@
 ---
 title: "Fakti vant"
 description: "Kreye yon fakti, konprann chak opsyon ki sou fòm nan, epi li eta fakti yo."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Yon fakti vant di yon kliyan sa li dwe ou epi pou ki dat. Nan liv ou yo, li fè de bagay nan dat emisyon li: li anrejistre revni an, epi li anrejistre kliyan an dwe ou.
+
+::: note Yo peye ou touswit? Ou pa bezwen yon fakti
+Yon fakti se pou yon kliyan ki peye pita. Si kliyan an peye nan moman lavant lan, anrejistre yon resi pito epi chwazi kont vant ou a oswa itèm nan sou liy li a: gade [Yon lavant kach](/banking/receipts-and-payments/#a-cash-sale). Eksepsyon an se yon lavant ki gen taks retni, ki dwe yon fakti menm si yo peye l touswit.
+:::
 
 Aktive `Customers` ak `Sales Invoices` ak `Customize`.
 

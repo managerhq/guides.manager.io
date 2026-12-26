@@ -1,9 +1,13 @@
 ---
 title: "Qaansheegyada iibsashada"
 description: "Geli biilasha ay iibiyeyaashu kuu soo diraan, si kharashka loogu tiriyo taariikhda saxda ah oo aad u ogaato waxa lagugu leeyahay."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Qaansheegta iibsashadu waa biil iibiye ka yimid oo aad hadhow bixin doonto. Adigu ma samaysid: iibiyaha ayaa sameeya. Waxaad gelinaysaa Manager si buugaagtaadu u muujiyaan kharashka iyo deynta.
+
+::: note Isla markiiba ma bixisay? Uma baahnid qaansheeg iibsasho
+Haddii aad bixiso waqtiga aad wax iibsanayso, ma jirto deyn la diiwaangeliyo. Beddelkeeda geli bixin oo sadarkeeda ka dooro xisaabta kharashka ama shayga: eeg [Doorashada xisaabta](/banking/receipts-and-payments/#choosing-the-account). Waxa ka reeban iibsasho leh canshuurta la sii hayo, taas oo waa inay qaansheeg ahaataa xataa haddii isla markiiba la bixiyo.
+:::
 
 Ku shid `Suppliers` iyo `Purchase Invoices` adigoo adeegsanaya `Customize`.
 

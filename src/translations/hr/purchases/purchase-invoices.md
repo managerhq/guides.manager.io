@@ -1,9 +1,13 @@
 ---
 title: "Ulazni računi"
 description: "Unesite račune koje vam šalju dobavljači kako bi se trošak računao na pravi datum i kako biste znali koliko dugujete."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Ulazni račun je račun dobavljača koji ćete platiti kasnije. Ne izrađujete ga vi, nego dobavljač. U Manager ga unosite da bi vaše knjige pokazivale trošak i dug.
+
+::: note Plaćeno odmah na mjestu? Ne treba vam ulazni račun
+Ako platite u trenutku kupnje, nema duga koji treba evidentirati. Umjesto računa unesite isplatnicu i u njezinu retku odaberite konto troška ili artikl: pogledajte [Odabir konta](/banking/receipts-and-payments/#choosing-the-account). Iznimka je kupnja s porezom po odbitku, koja mora biti račun čak i ako je plaćena odmah.
+:::
 
 Kartice `Suppliers` i `Purchase Invoices` uključite pomoću opcije `Customize`.
 

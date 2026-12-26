@@ -1,9 +1,13 @@
 ---
 title: "购货发票"
 description: "录入供应商发来的账单，让费用计入正确的日期，并让您清楚自己欠了多少钱。"
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 购货发票是供应商开给您、您稍后才支付的账单。它不是由您开具的，而是由供应商开具的。您把它录入 Manager，账簿上才会反映这笔费用和这笔欠款。
+
+::: note 当场付款？您不需要录入购货发票
+如果您在购买时付款，就没有欠款需要记录。请改为录入一笔付款，并在其行中选择费用账户或物品：参见[选择账户](/banking/receipts-and-payments/#choosing-the-account)。例外情况是涉及预扣税的采购，即使当场付清，也必须使用发票。
+:::
 
 通过`Customize`启用`Suppliers`和`Purchase Invoices`。
 

@@ -1,9 +1,13 @@
 ---
 title: "Savdo hisob-fakturalari"
 description: "Hisob-faktura yarating, shakldagi har bir parametrni tushunib oling va hisob-faktura holatlarini o'qishni o'rganing."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Savdo hisob-fakturasi mijozga sizga qancha va qaysi muddatgacha qarzdor ekanini bildiradi. Hisobingizda u berilgan sanasida ikki ish qiladi: daromadni qayd etadi va mijoz sizdan qarzdor ekanini qayd etadi.
+
+::: note Joyida to'landimi? Sizga hisob-faktura kerak emas
+Hisob-faktura keyinroq to'laydigan mijoz uchun. Agar mijoz savdo paytida to'lasa, uning o'rniga kirim kvitansiyasini qayd eting va uning qatorida sotish hisobvarag'ingizni yoki buyumni tanlang, qarang: [Naqd savdo](/banking/receipts-and-payments/#a-cash-sale). Manbada ushlab qolinadigan soliqli savdo bundan mustasno: u darhol to'langan bo'lsa ham, hisob-faktura bo'lishi shart.
+:::
 
 Yorliqlar ostidagi `Customize` tugmasi orqali `Customers` va `Sales Invoices` yorliqlarini yoqing.
 

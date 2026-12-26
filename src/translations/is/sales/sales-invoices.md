@@ -1,9 +1,13 @@
 ---
 title: "Sölureikningar"
 description: "Stofnaðu reikning, kynntu þér alla valkosti á spjaldinu og lærðu að lesa stöður reikninga."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Sölureikningur segir viðskiptamanni hvað hann skuldar þér og hvenær á að greiða. Í bókhaldinu þínu gerir hann tvennt á útgáfudegi sínum: hann skráir tekjurnar og hann skráir að viðskiptamaðurinn skuldi þér.
+
+::: note Greitt á staðnum? Þú þarft ekki reikning
+Reikningur er fyrir viðskiptamann sem greiðir síðar. Ef viðskiptamaðurinn greiðir um leið og salan fer fram skaltu skrá innborgun í staðinn og velja sölulykilinn þinn eða vöruna í línu hennar: sjá [Staðgreiðslusala](/banking/receipts-and-payments/#a-cash-sale). Undantekningin er sala með afdráttarskatti, sem verður að vera reikningur jafnvel þótt hún sé greidd strax.
+:::
 
 Kveiktu á `Customers` og `Sales Invoices` með `Customize`.
 

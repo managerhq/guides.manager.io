@@ -1,9 +1,13 @@
 ---
 title: "Faktury sprzedaży"
 description: "Utwórz fakturę, poznaj każdą opcję formularza i naucz się czytać statusy faktur."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Faktura sprzedaży informuje klienta, ile jest Ci winien i do kiedy ma zapłacić. W Twoich księgach z datą wystawienia robi dwie rzeczy: rejestruje przychód i rejestruje, że klient jest Ci winien pieniądze.
+
+::: note Zapłacono od razu? Faktura nie jest potrzebna
+Faktura jest dla klienta, który płaci później. Jeśli klient płaci w chwili sprzedaży, zarejestruj zamiast niej wpływ i w jego wierszu wybierz konto sprzedaży lub pozycję: zobacz [Sprzedaż gotówkowa](/banking/receipts-and-payments/#a-cash-sale). Wyjątkiem jest sprzedaż z podatkiem u źródła, która musi być fakturą, nawet jeśli zapłacono za nią od razu.
+:::
 
 Włącz zakładki `Customers` i `Sales Invoices` za pomocą opcji `Customize`.
 

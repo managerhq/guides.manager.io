@@ -1,9 +1,13 @@
 ---
 title: "Factures de vente"
 description: "Créez une facture, comprenez chaque option du formulaire et lisez les statuts des factures."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Une facture de vente indique à un client ce qu'il vous doit et pour quelle date. Dans votre comptabilité, elle fait deux choses à sa date d'émission : elle enregistre le revenu, et elle enregistre que le client vous doit de l'argent.
+
+::: note Payé sur-le-champ ? Vous n'avez pas besoin de facture
+Une facture est destinée à un client qui paie plus tard. Si le client paie au moment de la vente, enregistrez plutôt un reçu et choisissez sur sa ligne votre compte de ventes ou l'item : voir [Une vente au comptant](/banking/receipts-and-payments/#a-cash-sale). L'exception est une vente avec retenue à la source, qui doit être une facture même si elle est payée immédiatement.
+:::
 
 Activez `Customers` et `Sales Invoices` à l'aide de `Customize`.
 

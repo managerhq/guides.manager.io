@@ -1,9 +1,13 @@
 ---
 title: "Fakturor"
 description: "Skapa en faktura, förstå alla alternativ i formuläret och läs av fakturornas status."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 En faktura talar om för en kund vad kunden är skyldig dig och när det ska vara betalt. I din bokföring gör den två saker per fakturadatumet: den bokför intäkten, och den bokför att kunden är skyldig dig pengar.
+
+::: note Betalt på plats? Du behöver ingen faktura
+En faktura är till för en kund som betalar senare. Om kunden betalar vid försäljningstillfället registrerar du i stället en inbetalning och väljer ditt försäljningskonto eller artikeln på dess rad: se [En kontantförsäljning](/banking/receipts-and-payments/#a-cash-sale). Undantaget är en försäljning med källskatt, som måste vara en faktura även om den betalas direkt.
+:::
 
 Slå på `Customers` och `Sales Invoices` med `Customize`.
 

@@ -1,9 +1,13 @@
 ---
 title: "Faktur penjualan"
 description: "Buat faktur, pahami setiap opsi pada formulirnya, dan baca status faktur."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Faktur penjualan memberi tahu pelanggan berapa utangnya kepada Anda dan kapan harus dibayar. Dalam pembukuan Anda, faktur melakukan dua hal pada tanggal terbitnya: mencatat pendapatan, dan mencatat bahwa pelanggan berutang kepada Anda.
+
+::: note Dibayar di tempat? Anda tidak memerlukan faktur
+Faktur adalah untuk pelanggan yang membayar nanti. Jika pelanggan membayar pada saat penjualan, catat penerimaan sebagai gantinya dan pilih akun penjualan Anda atau item pada barisnya: lihat [Penjualan tunai](/banking/receipts-and-payments/#a-cash-sale). Pengecualiannya adalah penjualan dengan potongan pajak penghasilan, yang harus berupa faktur meskipun langsung dibayar.
+:::
 
 Aktifkan `Customers` dan `Sales Invoices` melalui `Customize`.
 

@@ -1,9 +1,13 @@
 ---
 title: "Pārdošanas rēķini"
 description: "Izveidojiet rēķinu, izprotiet katru veidlapas iespēju un lasiet rēķinu statusus."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Pārdošanas rēķins pasaka klientam, cik viņš jums ir parādā un līdz kuram datumam. Jūsu grāmatvedībā tas izdošanas datumā izdara divas lietas: reģistrē ieņēmumus un reģistrē, ka klients ir jums parādā.
+
+::: note Samaksāts uzreiz? Rēķins nav vajadzīgs
+Rēķins ir domāts klientam, kas maksā vēlāk. Ja klients maksā pārdošanas brīdī, tā vietā reģistrējiet kvīti un tās rindā izvēlieties pārdošanas kontu vai preci: skatiet [Pārdošana skaidrā naudā](/banking/receipts-and-payments/#a-cash-sale). Izņēmums ir pārdošana ar ieturēto nodokli: tai jābūt rēķinam pat tad, ja samaksāts uzreiz.
+:::
 
 Ieslēdziet cilnes `Customers` un `Sales Invoices`, izmantojot `Customize`.
 

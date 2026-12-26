@@ -1,9 +1,13 @@
 ---
 title: "Faturat e blerjeve"
 description: "Regjistroni faturat që ju dërgojnë furnitorët, që shpenzimi të llogaritet në datën e duhur dhe ta dini sa detyroheni."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Fatura e blerjes është një faturë nga një furnitor, të cilën do ta paguani më vonë. Nuk e krijoni ju: e krijon furnitori. Ju e regjistroni në Manager që librat tuaj të tregojnë shpenzimin dhe borxhin.
+
+::: note Paguat në vend? Nuk ju duhet një faturë blerjeje
+Nëse paguani në çastin kur blini, nuk ka borxh për të regjistruar. Regjistroni në vend të saj një pagesë dhe zgjidhni në rreshtin e saj llogarinë e shpenzimit ose artikullin: shihni [Zgjedhja e llogarisë](/banking/receipts-and-payments/#choosing-the-account). Përjashtim bën një blerje me tatim në burim, e cila duhet të jetë faturë edhe nëse paguhet menjëherë.
+:::
 
 Aktivizoni `Suppliers` dhe `Purchase Invoices` te `Customize`.
 

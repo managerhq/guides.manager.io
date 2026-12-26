@@ -1,9 +1,13 @@
 ---
 title: "Facturas de venda"
 description: "Crea unha factura, entende todas as opcións do formulario e interpreta os estados das facturas."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Unha factura de venda dille a un cliente canto che debe e para cando. Nos teus libros fai dúas cousas na súa data de emisión: rexistra o ingreso e rexistra que o cliente che debe.
+
+::: note Páganche no momento? Non precisas unha factura
+Unha factura é para un cliente que paga máis adiante. Se o cliente paga no momento da venda, rexistra no seu lugar un recibo e escolle na súa liña a túa conta de vendas ou o artigo: consulta [Unha venda ao contado](/banking/receipts-and-payments/#a-cash-sale). A excepción é unha venda con retención fiscal, que ten que ser unha factura aínda que se pague no momento.
+:::
 
 Activa `Customers` e `Sales Invoices` con `Customize`.
 

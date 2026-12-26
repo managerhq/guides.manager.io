@@ -1,9 +1,13 @@
 ---
 title: "Facturas de venta"
 description: "Crea una factura, entiende cada opción del formulario e interpreta los estados de las facturas."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Una factura de venta le dice a un cliente cuánto te debe y para cuándo. En tu contabilidad hace dos cosas en su fecha de emisión: registra el ingreso y registra que el cliente te debe ese importe.
+
+::: note ¿Te pagan en el acto? No necesitas una factura
+Una factura es para un cliente que paga más adelante. Si el cliente paga en el momento de la venta, registra en su lugar un cobro y elige en su línea tu cuenta de ventas o el artículo: consulta [Una venta al contado](/banking/receipts-and-payments/#a-cash-sale). La excepción es una venta con retención, que debe ser una factura aunque se pague en el acto.
+:::
 
 Activa `Customers` y `Sales Invoices` con `Customize`.
 

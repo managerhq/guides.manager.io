@@ -1,9 +1,13 @@
 ---
 title: "Ausgangsrechnungen"
 description: "Eine Rechnung erstellen, jede Option des Formulars verstehen und den Status von Rechnungen lesen."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Eine Ausgangsrechnung teilt einem Kunden mit, was er Ihnen schuldet und bis wann. In Ihren Büchern bewirkt sie zum Ausstellungsdatum zweierlei: Sie erfasst den Ertrag, und sie hält fest, dass der Kunde Ihnen etwas schuldet.
+
+::: note Sofort bezahlt? Sie brauchen keine Rechnung
+Eine Rechnung ist für einen Kunden gedacht, der später bezahlt. Bezahlt der Kunde schon beim Verkauf, erfassen Sie stattdessen einen Zahlungseingang und wählen in dessen Position Ihr Verkaufskonto oder den Artikel: siehe [Ein Barverkauf](/banking/receipts-and-payments/#a-cash-sale). Die Ausnahme ist ein Verkauf mit Quellensteuer: Er muss eine Rechnung sein, auch wenn er sofort bezahlt wird.
+:::
 
 Schalten Sie `Customers` und `Sales Invoices` über `Customize` ein.
 

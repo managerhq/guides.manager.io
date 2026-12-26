@@ -1,9 +1,13 @@
 ---
 title: "Izlazni računi"
 description: "Izradite račun, upoznajte svaku mogućnost na obrascu i naučite čitati statuse računa."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Izlazni račun govori kupcu koliko vam duguje i do kada. U vašim knjigama s datumom izdavanja čini dvije stvari: evidentira prihod i evidentira da vam kupac duguje.
+
+::: note Plaćeno odmah na mjestu? Ne treba vam račun
+Račun je za kupca koji plaća kasnije. Ako kupac plati u trenutku prodaje, umjesto računa evidentirajte uplatnicu i u njezinu retku odaberite svoj konto prodaje ili artikl: pogledajte [Gotovinska prodaja](/banking/receipts-and-payments/#a-cash-sale). Iznimka je prodaja s porezom po odbitku, koja mora biti račun čak i ako je plaćena odmah.
+:::
 
 Uključite `Customers` i `Sales Invoices` klikom na `Customize`.
 

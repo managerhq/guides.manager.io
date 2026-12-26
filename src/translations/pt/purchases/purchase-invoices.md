@@ -1,9 +1,13 @@
 ---
 title: "Faturas de compra"
 description: "Introduza as faturas que os fornecedores lhe enviam, para que a despesa conte na data certa e saiba quanto deve."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Uma fatura de compra é uma conta de um fornecedor que vai pagar mais tarde. Não é criada por si: quem a cria é o fornecedor. É introduzida no Manager para que a sua contabilidade mostre a despesa e a dívida.
+
+::: note Pago no momento? Não precisa de uma fatura de compra
+Se pagar no momento da compra, não há dívida a registar. Introduza antes um pagamento e escolha na respetiva linha a conta de despesa ou o item: consulte [Escolher a conta](/banking/receipts-and-payments/#choosing-the-account). A exceção é uma compra com retenção na fonte, que tem de ser uma fatura mesmo que seja paga de imediato.
+:::
 
 Ative `Suppliers` e `Purchase Invoices` em `Customize`.
 

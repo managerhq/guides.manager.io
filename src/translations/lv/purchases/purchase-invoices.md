@@ -1,9 +1,13 @@
 ---
 title: "Pirkuma rēķini"
 description: "Ievadiet rēķinus, ko jums atsūta piegādātāji, lai izdevumi tiktu uzskaitīti pareizajā datumā un jūs zinātu, cik esat parādā."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Pirkuma rēķins ir piegādātāja rēķins, ko apmaksāsiet vēlāk. Jūs to neveidojat: to izraksta piegādātājs. Jūs to ievadāt programmā Manager, lai jūsu grāmatvedībā būtu redzami izdevumi un parāds.
+
+::: note Samaksājāt uzreiz? Pirkuma rēķins nav vajadzīgs
+Ja maksājat pirkšanas brīdī, nav parāda, ko reģistrēt. Tā vietā ievadiet maksājumu un tā rindā izvēlieties izdevumu kontu vai preci: skatiet [Konta izvēle](/banking/receipts-and-payments/#choosing-the-account). Izņēmums ir pirkums ar ieturēto nodokli: tam jābūt rēķinam pat tad, ja samaksāts uzreiz.
+:::
 
 Ieslēdziet cilnes `Suppliers` un `Purchase Invoices`, noklikšķinot uz `Customize`.
 

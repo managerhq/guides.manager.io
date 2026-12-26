@@ -1,9 +1,13 @@
 ---
 title: "Ulazne fakture"
 description: "Unesite fakture koje vam šalju dobavljači, da bi trošak bio uračunat na pravi datum i da biste znali koliko dugujete."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Ulazna faktura je faktura dobavljača koju ćete platiti kasnije. Ne kreirate je vi, nego dobavljač. U Manager je unosite da bi vaše knjige prikazale trošak i dug.
+
+::: note Plaćeno na licu mesta? Ne treba vam ulazna faktura
+Ako platite u trenutku kupovine, nema duga koji treba evidentirati. Umesto fakture unesite isplatu i u njenom redu izaberite konto troškova ili artikal: pogledajte [Izbor konta](/banking/receipts-and-payments/#choosing-the-account). Izuzetak je kupovina sa porezom po odbitku, koja mora da bude faktura čak i ako je plaćena odmah.
+:::
 
 Uključite `Suppliers` i `Purchase Invoices` pomoću opcije `Customize`.
 

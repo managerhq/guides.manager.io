@@ -1,9 +1,13 @@
 ---
 title: "Pirkimo sąskaitos faktūros"
 description: "Įveskite tiekėjų atsiųstas sąskaitas faktūras, kad išlaidos būtų pripažintos tinkamą dieną ir žinotumėte, kiek esate skolingi."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Pirkimo sąskaita faktūra yra tiekėjo sąskaita faktūra, kurią apmokėsite vėliau. Ją sukuriate ne jūs, o tiekėjas. Į programą Manager ją įvedate tam, kad jūsų apskaitoje būtų matomos išlaidos ir skola.
+
+::: note Sumokėjote iš karto? Pirkimo sąskaitos faktūros nereikia
+Jei mokate pirkdami, nėra skolos, kurią reikėtų registruoti. Vietoj sąskaitos faktūros įveskite mokėjimą ir jo eilutėje pasirinkite išlaidų sąskaitą arba prekę: žr. [Sąskaitos pasirinkimas](/banking/receipts-and-payments/#choosing-the-account). Išimtis – pirkimas su išskaičiuojamuoju mokesčiu: jam sąskaita faktūra būtina, net jei sumokama iš karto.
+:::
 
 Skirtukus `Suppliers` ir `Purchase Invoices` įjunkite spustelėję `Customize`.
 

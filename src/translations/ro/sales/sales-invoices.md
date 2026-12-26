@@ -1,9 +1,13 @@
 ---
 title: "Facturi de vânzare"
 description: "Creați o factură, înțelegeți fiecare opțiune din formular și citiți stările facturilor."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 O factură de vânzare îi spune unui client cât vă datorează și până când. În evidențele dumneavoastră face două lucruri la data emiterii: înregistrează venitul și înregistrează faptul că clientul vă datorează.
+
+::: note Plată pe loc? Nu aveți nevoie de o factură
+O factură este pentru un client care plătește mai târziu. Dacă clientul plătește în momentul vânzării, înregistrați în schimb o chitanță și alegeți pe linia ei contul de vânzări sau articolul: vedeți [O vânzare cu plata pe loc](/banking/receipts-and-payments/#a-cash-sale). Excepția este o vânzare cu impozit cu reținere la sursă, care trebuie să fie o factură chiar dacă este plătită imediat.
+:::
 
 Activați `Customers` și `Sales Invoices` din `Customize`.
 

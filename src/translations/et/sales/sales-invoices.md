@@ -1,9 +1,13 @@
 ---
 title: "Müügiarved"
 description: "Koosta arve, saa aru vormi igast valikust ja loe arvete staatusi."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Müügiarve ütleb kliendile, kui palju ja mis ajaks ta sulle võlgneb. Sinu raamatupidamises teeb see arve kuupäeval kahte asja: kirjendab tulu ja kirjendab, et klient on sulle võlgu.
+
+::: note Makstud kohapeal? Arvet pole vaja
+Arve on kliendile, kes maksab hiljem. Kui klient maksab müügi hetkel, kirjenda selle asemel laekumine ja vali selle real oma müügikonto või artikkel: vaata [Sularahamüük](/banking/receipts-and-payments/#a-cash-sale). Erand on kinnipeetava maksuga müük, mis peab olema arve ka siis, kui selle eest makstakse kohe.
+:::
 
 Lülita vahekaardid `Customers` ja `Sales Invoices` sisse nupuga `Customize`.
 

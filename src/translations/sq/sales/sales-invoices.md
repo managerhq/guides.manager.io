@@ -1,9 +1,13 @@
 ---
 title: "Faturat e shitjeve"
 description: "Krijoni një faturë, kuptoni çdo opsion të formularit dhe lexoni statuset e faturave."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Fatura e shitjes i tregon klientit sa ju detyrohet dhe deri kur. Në librat tuaj ajo bën dy gjëra në datën e lëshimit: regjistron të ardhurat dhe regjistron se klienti ju detyrohet.
+
+::: note Paguar në vend? Nuk ju duhet një faturë
+Fatura është për një klient që paguan më vonë. Nëse klienti paguan në çastin e shitjes, regjistroni në vend të saj një arkëtim dhe zgjidhni në rreshtin e tij llogarinë tuaj të shitjeve ose artikullin: shihni [Një shitje me para në dorë](/banking/receipts-and-payments/#a-cash-sale). Përjashtim bën një shitje me tatim në burim, e cila duhet të jetë faturë edhe nëse paguhet menjëherë.
+:::
 
 Aktivizoni `Customers` dhe `Sales Invoices` me `Customize`.
 

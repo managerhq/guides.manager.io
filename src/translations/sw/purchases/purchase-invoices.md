@@ -1,9 +1,13 @@
 ---
 title: "Ankara za manunuzi"
 description: "Ingiza ankara ambazo wasambazaji wanakutumia, ili gharama ihesabiwe katika tarehe sahihi na ujue unadaiwa kiasi gani."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Ankara ya manunuzi ni ankara kutoka kwa msambazaji ambayo utailipa baadaye. Huitengenezi wewe: msambazaji ndiye anayeitengeneza. Unaiingiza kwenye Manager ili vitabu vyako vionyeshe gharama na deni.
+
+::: note Umelipa papo hapo? Huhitaji ankara ya manunuzi
+Ukilipa wakati unaponunua, hakuna deni la kurekodi. Ingiza malipo badala yake na uchague akaunti ya matumizi au bidhaa kwenye mstari wake: tazama [Kuchagua akaunti](/banking/receipts-and-payments/#choosing-the-account). Isipokuwa ni manunuzi yenye kodi ya zuio, ambayo lazima yawe ankara hata kama yamelipwa mara moja.
+:::
 
 Washa `Suppliers` na `Purchase Invoices` kupitia `Customize`.
 

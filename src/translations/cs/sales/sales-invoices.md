@@ -1,9 +1,13 @@
 ---
 title: "Prodejní faktury"
 description: "Vytvořte fakturu, pochopte každou volbu na formuláři a naučte se číst stavy faktur."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Prodejní faktura říká zákazníkovi, kolik vám dluží a do kdy má zaplatit. Ve vašem účetnictví udělá k datu vydání dvě věci: zaznamená výnos a zaznamená, že vám zákazník dluží.
+
+::: note Zaplaceno na místě? Fakturu nepotřebujete
+Faktura je pro zákazníka, který platí později. Pokud zákazník zaplatí v okamžiku prodeje, zaznamenejte místo ní příjem a na jeho řádku vyberte účet prodeje nebo položku: viz [Prodej za hotové](/banking/receipts-and-payments/#a-cash-sale). Výjimkou je prodej se srážkovou daní, který musí být fakturou, i když je zaplacen hned.
+:::
 
 Karty `Customers` a `Sales Invoices` zapněte pomocí volby `Customize`.
 

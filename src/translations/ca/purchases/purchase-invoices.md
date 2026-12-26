@@ -1,9 +1,13 @@
 ---
 title: "Factures de compra"
 description: "Introduïu les factures que us envien els proveïdors perquè la despesa compti en la data correcta i sapigueu què deveu."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Una factura de compra és una factura d'un proveïdor que pagareu més endavant. No la creeu vosaltres: la crea el proveïdor. La introduïu a Manager perquè els vostres llibres mostrin la despesa i el deute.
+
+::: note Heu pagat a l'acte? No us cal cap factura de compra
+Si pagueu en el moment de comprar, no hi ha cap deute per registrar. Introduïu un pagament en lloc d'una factura i trieu a la seva línia el compte de despeses o l'article: vegeu [Triar el compte](/banking/receipts-and-payments/#choosing-the-account). L'excepció és una compra amb retenció d'impostos, que ha de ser una factura encara que es pagui a l'acte.
+:::
 
 Activeu `Suppliers` i `Purchase Invoices` amb `Customize`.
 

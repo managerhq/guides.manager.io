@@ -1,9 +1,13 @@
 ---
 title: "Ankara za mauzo"
 description: "Tengeneza ankara, elewa kila chaguo lililo kwenye fomu, na usome hali za ankara."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Ankara ya mauzo humwambia mteja kiasi anachodaiwa na anapaswa kulipa kufikia lini. Kwenye vitabu vyako hufanya mambo mawili katika tarehe yake ya kutolewa: hurekodi mapato, na hurekodi kwamba mteja anadaiwa.
+
+::: note Umelipwa papo hapo? Huhitaji ankara
+Ankara ni ya mteja anayelipa baadaye. Mteja akilipa wakati wa mauzo, rekodi stakabadhi badala yake na uchague akaunti yako ya mauzo au bidhaa kwenye mstari wake: tazama [Mauzo ya taslimu](/banking/receipts-and-payments/#a-cash-sale). Isipokuwa ni mauzo yenye kodi ya zuio, ambayo lazima yawe ankara hata kama yamelipwa mara moja.
+:::
 
 Washa `Customers` na `Sales Invoices` kupitia `Customize`.
 

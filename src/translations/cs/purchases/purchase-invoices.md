@@ -1,9 +1,13 @@
 ---
 title: "Nákupní faktury"
 description: "Zadávejte faktury, které vám posílají dodavatelé, aby se náklad zaúčtoval ke správnému datu a abyste věděli, kolik dlužíte."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Nákupní faktura je faktura od dodavatele, kterou zaplatíte později. Nevystavujete ji vy, ale dodavatel. Do Manageru ji zadáváte, aby vaše účetnictví ukazovalo náklad i dluh.
+
+::: note Zaplaceno na místě? Nákupní fakturu nepotřebujete
+Pokud platíte v okamžiku nákupu, nevzniká žádný dluh k zaznamenání. Zadejte místo ní platbu a na jejím řádku vyberte nákladový účet nebo položku: viz [Výběr účtu](/banking/receipts-and-payments/#choosing-the-account). Výjimkou je nákup se srážkovou daní, který musí být fakturou, i když je zaplacen hned.
+:::
 
 Karty `Suppliers` a `Purchase Invoices` zapněte přes `Customize`.
 

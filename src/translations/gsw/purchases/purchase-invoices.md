@@ -1,9 +1,13 @@
 ---
 title: "Kreditorenrechnungen"
 description: "Erfassen Sie die Rechnungen Ihrer Lieferanten, damit der Aufwand am richtigen Datum gebucht wird und Sie wissen, was Sie schulden."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Eine Kreditorenrechnung ist eine Rechnung eines Lieferanten, die Sie später bezahlen. Sie erstellen sie nicht selbst: Das tut der Lieferant. Sie erfassen sie in Manager, damit Ihre Buchhaltung den Aufwand und die Schuld zeigt.
+
+::: note Sofort bezahlt? Sie brauchen keine Kreditorenrechnung
+Wenn Sie schon beim Kauf bezahlen, gibt es keine Schuld zu erfassen. Erfassen Sie stattdessen eine Zahlung und wählen Sie auf deren Zeile das Aufwandkonto oder den Artikel: siehe [Das Konto wählen](/banking/receipts-and-payments/#choosing-the-account). Die Ausnahme ist ein Einkauf mit Quellensteuer: Er muss eine Rechnung sein, auch wenn er sofort bezahlt wird.
+:::
 
 Schalten Sie `Suppliers` und `Purchase Invoices` über `Customize` ein.
 

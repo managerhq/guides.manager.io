@@ -1,9 +1,13 @@
 ---
 title: "Kjøpsfakturaer"
 description: "Legg inn regningene leverandørene sender deg, slik at utgiften teller på riktig dato og du vet hva du skylder."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 En kjøpsfaktura (i Manager kalt «Transport faktura») er en regning fra en leverandør som du skal betale senere. Du lager den ikke selv: det gjør leverandøren. Du legger den inn i Manager slik at regnskapet ditt viser utgiften og gjelden.
+
+::: note Betalt på stedet? Du trenger ingen kjøpsfaktura
+Hvis du betaler når du kjøper, er det ingen gjeld å registrere. Legg inn en betaling i stedet, og velg utgiftskontoen eller artikkelen på linjen: se [Velge konto](/banking/receipts-and-payments/#choosing-the-account). Unntaket er et kjøp med kildeskatt, som må være en faktura selv om det betales med én gang.
+:::
 
 Slå på `Suppliers` og `Purchase Invoices` med `Customize`.
 

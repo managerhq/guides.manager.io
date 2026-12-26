@@ -1,9 +1,13 @@
 ---
 title: "Satış faturaları"
 description: "Fatura oluşturun, formdaki her seçeneği anlayın ve fatura durumlarını okuyun."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Satış faturası, müşteriye size ne kadar ve ne zamana kadar borçlu olduğunu bildirir. Defterlerinizde düzenleme tarihinde iki şey yapar: geliri kaydeder ve müşterinin size borçlu olduğunu kaydeder.
+
+::: note Anında mı ödendi? Faturaya ihtiyacınız yok
+Fatura, daha sonra ödeyen müşteri içindir. Müşteri satış sırasında ödüyorsa bunun yerine bir tahsilat kaydedin ve satırında satış hesabınızı ya da ürünü seçin: bkz. [Peşin satış](/banking/receipts-and-payments/#a-cash-sale). Bunun istisnası stopaj vergili satıştır; hemen ödense bile fatura olması gerekir.
+:::
 
 `Customize` ile `Customers` ve `Sales Invoices` sekmelerini açın.
 

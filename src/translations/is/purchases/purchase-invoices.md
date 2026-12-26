@@ -1,9 +1,13 @@
 ---
 title: "Innkaupareikningar"
 description: "Skráðu reikningana sem birgjar senda þér, svo að kostnaðurinn teljist á réttum degi og þú vitir hvað þú skuldar."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Innkaupareikningur er reikningur frá birgi sem þú greiðir síðar. Þú býrð hann ekki til: það gerir birgirinn. Þú skráir hann í Manager svo að bókhaldið sýni kostnaðinn og skuldina.
+
+::: note Greitt á staðnum? Þú þarft ekki innkaupareikning
+Ef þú greiðir um leið og þú kaupir er engin skuld til að skrá. Skráðu greiðslu í staðinn og veldu gjaldalykilinn eða vöruna í línu hennar: sjá [Að velja lykilinn](/banking/receipts-and-payments/#choosing-the-account). Undantekningin er kaup með afdráttarskatti, sem verða að vera reikningur jafnvel þótt þau séu greidd strax.
+:::
 
 Kveiktu á flipunum `Suppliers` og `Purchase Invoices` (svo heita innkaupareikningar á skjánum) með `Customize`.
 

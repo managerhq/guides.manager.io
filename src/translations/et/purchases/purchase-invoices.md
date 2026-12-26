@@ -1,9 +1,13 @@
 ---
 title: "Ostuarved"
 description: "Sisesta arved, mille tarnijad sulle saadavad, et kulu läheks arvesse õigel kuupäeval ja sa teaksid, kui palju võlgned."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Ostuarve on tarnija arve, mille tasud hiljem. Sina seda ei koosta: seda teeb tarnija. Sa sisestad selle Managerisse, et sinu raamatupidamine näitaks kulu ja võlga.
+
+::: note Maksid kohapeal? Ostuarvet pole vaja
+Kui maksad ostmise hetkel, ei ole võlga, mida kirjendada. Sisesta selle asemel tasumine ja vali selle real kulukonto või artikkel: vaata [Konto valimine](/banking/receipts-and-payments/#choosing-the-account). Erand on kinnipeetava maksuga ost, mis peab olema arve ka siis, kui selle eest makstakse kohe.
+:::
 
 Lülita vahekaardid `Suppliers` ja `Purchase Invoices` sisse valiku `Customize` alt.
 

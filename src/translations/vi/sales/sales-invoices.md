@@ -1,9 +1,13 @@
 ---
 title: "Hóa đơn bán hàng"
 description: "Tạo hóa đơn, hiểu mọi tùy chọn trên biểu mẫu và đọc các trạng thái của hóa đơn."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Hóa đơn bán hàng cho khách hàng biết họ nợ bạn bao nhiêu và phải trả trước ngày nào. Trong sổ sách của bạn, vào ngày phát hành, nó làm hai việc: ghi nhận thu nhập, và ghi nhận rằng khách hàng nợ bạn.
+
+::: note Trả tiền ngay? Bạn không cần hóa đơn
+Hóa đơn dành cho khách hàng trả tiền sau. Nếu khách hàng trả tiền ngay lúc bán, hãy ghi một phiếu thu thay cho hóa đơn và chọn tài khoản bán hàng của bạn hoặc mặt hàng trên dòng của phiếu: xem [Bán hàng thu tiền ngay](/banking/receipts-and-payments/#a-cash-sale). Ngoại lệ là giao dịch bán hàng có thuế khấu trừ tại nguồn, vốn phải là hóa đơn ngay cả khi được trả tiền ngay.
+:::
 
 Bật `Customers` và `Sales Invoices` bằng `Customize`.
 

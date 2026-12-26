@@ -1,9 +1,13 @@
 ---
 title: "Predajné faktúry"
 description: "Vytvorte faktúru, pochopte každú možnosť vo formulári a naučte sa čítať stavy faktúr."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Predajná faktúra hovorí zákazníkovi, koľko vám dlhuje a dokedy má zaplatiť. Vo vašom účtovníctve urobí k dátumu vystavenia dve veci: zaznamená výnos a zaznamená, že vám zákazník dlhuje.
+
+::: note Zaplatené na mieste? Faktúru nepotrebujete
+Faktúra je pre zákazníka, ktorý platí neskôr. Ak zákazník zaplatí v čase predaja, zaznamenajte namiesto nej príjem a v jeho riadku vyberte účet predaja alebo položku: pozrite [Predaj za hotovosť](/banking/receipts-and-payments/#a-cash-sale). Výnimkou je predaj so zrážkovou daňou, ktorý musí byť faktúrou, aj keď je zaplatený hneď.
+:::
 
 Karty `Customers` a `Sales Invoices` zapnite cez `Customize`.
 

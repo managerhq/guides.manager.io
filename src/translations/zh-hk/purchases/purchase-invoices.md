@@ -1,9 +1,13 @@
 ---
 title: "購貨發票"
 description: "輸入供應商寄來的賬單，讓開支在正確的日期入賬，並讓你知道自己欠多少款項。"
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 購貨發票是供應商發出、你稍後才支付的賬單。它不是由你開立，而是由供應商開立。你把它輸入 Manager，賬簿才會顯示這項開支和這筆欠款。
+
+::: note 即場付款？你不需要購貨發票
+如果你在購買時付款，便沒有欠款需要記錄。請改為輸入一筆付款，並在該行選擇開支賬目或項目：參閱[選擇賬目](/banking/receipts-and-payments/#choosing-the-account)。例外情況是涉及預扣稅的購貨，即使即場付清，也必須使用發票。
+:::
 
 用`Customize`啟用`Suppliers`和`Purchase Invoices`。
 

@@ -1,9 +1,13 @@
 ---
 title: "Factures de venda"
 description: "Creeu una factura, enteneu totes les opcions del formulari i interpreteu els estats de les factures."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Una factura de venda diu a un client què us deu i fins quan té per pagar. Als vostres llibres fa dues coses en la data d'emissió: registra l'ingrés i registra que el client us deu diners.
+
+::: note Us han pagat a l'acte? No us cal cap factura
+Una factura és per a un client que paga més endavant. Si el client paga en el moment de la venda, registreu un rebut en lloc d'una factura i trieu a la seva línia el vostre compte de vendes o l'article: vegeu [Una venda al comptat](/banking/receipts-and-payments/#a-cash-sale). L'excepció és una venda amb retenció d'impostos, que ha de ser una factura encara que es pagui a l'acte.
+:::
 
 Activeu `Customers` i `Sales Invoices` amb `Customize`.
 

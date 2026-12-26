@@ -1,9 +1,13 @@
 ---
 title: "Facturi de achiziții"
 description: "Introduceți facturile pe care vi le trimit furnizorii, pentru ca fiecare cheltuială să fie luată în calcul la data corectă și să știți cât datorați."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 O factură de achiziții este o factură de la un furnizor, pe care o veți plăti mai târziu. Nu dumneavoastră o întocmiți, ci furnizorul. O introduceți în Manager pentru ca evidența dumneavoastră contabilă să arate cheltuiala și datoria.
+
+::: note Plată pe loc? Nu aveți nevoie de o factură de achiziții
+Dacă plătiți în momentul în care cumpărați, nu există nicio datorie de înregistrat. Introduceți în schimb o plată și alegeți pe linia ei contul de cheltuieli sau articolul: vedeți [Alegerea contului](/banking/receipts-and-payments/#choosing-the-account). Excepția este o achiziție cu impozit cu reținere la sursă, care trebuie să fie o factură chiar dacă este plătită imediat.
+:::
 
 Activați `Suppliers` și `Purchase Invoices` cu `Customize`.
 

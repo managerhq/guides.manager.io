@@ -1,9 +1,13 @@
 ---
 title: "Inköpsfakturor"
 description: "Registrera de räkningar leverantörerna skickar, så att kostnaden hamnar på rätt datum och du vet vad du är skyldig."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 En inköpsfaktura är en räkning från en leverantör som du betalar senare. Det är inte du som skapar den, utan leverantören. Du registrerar den i Manager så att din bokföring visar kostnaden och skulden.
+
+::: note Betalt på plats? Du behöver ingen inköpsfaktura
+Om du betalar när du köper finns det ingen skuld att bokföra. Registrera i stället en betalning och välj kostnadskontot eller artikeln på dess rad: se [Välja konto](/banking/receipts-and-payments/#choosing-the-account). Undantaget är ett inköp med källskatt, som måste vara en faktura även om det betalas direkt.
+:::
 
 Aktivera `Suppliers` och `Purchase Invoices` med `Customize`.
 

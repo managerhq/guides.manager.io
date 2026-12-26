@@ -1,9 +1,13 @@
 ---
 title: "Nákupné faktúry"
 description: "Zadávajte faktúry, ktoré vám posielajú dodávatelia, aby sa náklad započítal k správnemu dátumu a aby ste vedeli, koľko dlhujete."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Nákupná faktúra je faktúra od dodávateľa, ktorú zaplatíte neskôr. Nevystavujete ju vy, ale dodávateľ. Do Managera ju zadávate preto, aby vaše účtovníctvo ukazovalo náklad aj dlh.
+
+::: note Zaplatené na mieste? Nákupnú faktúru nepotrebujete
+Ak platíte v čase nákupu, nevzniká žiadny dlh, ktorý by bolo treba zaznamenať. Zadajte namiesto nej platbu a v jej riadku vyberte nákladový účet alebo položku: pozrite [Výber účtu](/banking/receipts-and-payments/#choosing-the-account). Výnimkou je nákup so zrážkovou daňou, ktorý musí byť faktúrou, aj keď je zaplatený hneď.
+:::
 
 Zapnite `Suppliers` a `Purchase Invoices` cez `Customize`.
 

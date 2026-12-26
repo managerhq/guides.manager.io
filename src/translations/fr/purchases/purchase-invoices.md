@@ -1,9 +1,13 @@
 ---
 title: "Factures d'achat"
 description: "Saisissez les factures que vos fournisseurs vous envoient, pour que la dépense soit comptée à la bonne date et que vous sachiez ce que vous devez."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Une facture d'achat est une facture d'un fournisseur que vous paierez plus tard. Ce n'est pas vous qui la créez : c'est le fournisseur. Vous la saisissez dans Manager pour que votre comptabilité fasse apparaître la dépense et la dette.
+
+::: note Payé sur-le-champ ? Vous n'avez pas besoin de facture d'achat
+Si vous payez au moment de l'achat, il n'y a pas de dette à enregistrer. Saisissez plutôt un paiement et choisissez sur sa ligne le compte de dépenses ou l'item : voir [Choisir le compte](/banking/receipts-and-payments/#choosing-the-account). L'exception est un achat avec retenue à la source, qui doit être une facture même s'il est payé immédiatement.
+:::
 
 Activez les onglets `Suppliers` et `Purchase Invoices` à l'aide de `Customize`.
 

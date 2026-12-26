@@ -1,9 +1,13 @@
 ---
 title: "Računi nabavke"
 description: "Unesite račune koje vam šalju dobavljači, kako bi trošak bio uračunat na pravi datum i kako biste znali koliko dugujete."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Račun nabavke je račun dobavljača koji ćete platiti kasnije. Ne izrađujete ga vi, nego dobavljač. Unosite ga u Manager kako bi vaše knjige pokazivale trošak i dug.
+
+::: note Plaćeno na licu mjesta? Ne treba vam račun nabavke
+Ako platite u trenutku kupovine, nema duga koji bi trebalo evidentirati. Umjesto toga unesite isplatu i u njenom redu odaberite konto rashoda ili artikal: pogledajte [Izbor konta](/banking/receipts-and-payments/#choosing-the-account). Izuzetak je kupovina s porezom po odbitku, koja mora biti račun nabavke čak i ako je plaćena odmah.
+:::
 
 Uključite `Suppliers` i `Purchase Invoices` preko opcije `Customize`.
 

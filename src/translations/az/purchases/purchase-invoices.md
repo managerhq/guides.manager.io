@@ -1,9 +1,13 @@
 ---
 title: "Alış fakturaları"
 description: "Təchizatçıların sizə göndərdiyi fakturaları daxil edin ki, xərc düzgün tarixdə nəzərə alınsın və nə qədər borcunuz olduğunu biləsiniz."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Alış fakturası təchizatçının sizə göndərdiyi və sonradan ödəyəcəyiniz hesabdır. Onu siz tərtib etmirsiniz: təchizatçı tərtib edir. Siz onu Manager-ə daxil edirsiniz ki, uçotunuzda həm xərc, həm də borc görünsün.
+
+::: note Yerindəcə ödəmisiniz? Alış fakturasına ehtiyac yoxdur
+Alış anında ödəyirsinizsə, qeyd ediləcək borc yoxdur. Əvəzinə ödəniş daxil edin və onun sətrində xərc hesabını və ya malı seçin: bax [Hesabın seçilməsi](/banking/receipts-and-payments/#choosing-the-account). İstisna ödəmə mənbəyində vergi tutulan alışdır: o, dərhal ödənilsə belə, faktura olmalıdır.
+:::
 
 `Customize` vasitəsilə `Suppliers` və `Purchase Invoices` tablarını aktivləşdirin.
 

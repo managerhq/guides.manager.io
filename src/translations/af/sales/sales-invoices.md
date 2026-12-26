@@ -1,9 +1,13 @@
 ---
 title: "Verkoopsfakture"
 description: "Skep 'n faktuur, verstaan elke opsie op die vorm, en lees faktuurstatusse."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 'n Verkoopsfaktuur sê vir 'n kliënt wat hulle jou skuld en teen wanneer. In jou boeke doen dit twee dinge op sy uitreikdatum: dit teken die inkomste aan, en dit teken aan dat die kliënt jou skuld.
+
+::: note Dadelik betaal? Jy het nie 'n faktuur nodig nie
+'n Faktuur is vir 'n kliënt wat later betaal. As die kliënt ten tyde van die verkoop betaal, teken eerder 'n kwitansie aan en kies jou verkooprekening of die item op die lyn daarvan: sien ['n Kontantverkoop](/banking/receipts-and-payments/#a-cash-sale). Die uitsondering is 'n verkoop met terughoudingsbelasting, wat 'n faktuur moet wees selfs al word dit dadelik betaal.
+:::
 
 Skakel `Customers` en `Sales Invoices` aan met `Customize`.
 

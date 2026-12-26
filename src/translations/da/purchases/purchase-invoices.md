@@ -1,9 +1,13 @@
 ---
 title: "Købsfakturaer"
 description: "Indtast de regninger, leverandørerne sender dig, så udgiften tæller på den rigtige dato, og du ved, hvad du skylder."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 En købsfaktura er en regning fra en leverandør, som du betaler senere. Du opretter den ikke selv: Det gør leverandøren. Du indtaster den i Manager, så dit regnskab viser udgiften og gælden.
+
+::: note Betalt på stedet? Du behøver ikke en købsfaktura
+Hvis du betaler, når du køber, er der ingen gæld at registrere. Indtast i stedet en betaling, og vælg udgiftskontoen eller varen på dens linje: se [Valg af konto](/banking/receipts-and-payments/#choosing-the-account). Undtagelsen er et køb med tilbageholdt skat, som skal være en faktura, selv om det betales med det samme.
+:::
 
 Slå `Suppliers` og `Purchase Invoices` til under `Customize`.
 

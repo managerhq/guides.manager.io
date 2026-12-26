@@ -1,9 +1,13 @@
 ---
 title: "Fatture d'acquisto"
 description: "Inserire le fatture inviate dai fornitori, in modo che il costo sia rilevato alla data giusta e si sappia quanto si deve."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Una fattura d'acquisto è una fattura di un fornitore che verrà pagata in seguito. Non la crea l'azienda: la crea il fornitore. La si inserisce in Manager perché la contabilità mostri il costo e il debito.
+
+::: note Pagamento immediato? La fattura d'acquisto non serve
+Se si paga al momento dell'acquisto, non c'è alcun debito da registrare. Inserire invece un pagamento e scegliere sulla sua riga il conto di costo o l'articolo: vedere [Scegliere il conto](/banking/receipts-and-payments/#choosing-the-account). L'eccezione è un acquisto con ritenuta d'acconto, che deve essere una fattura anche se viene pagato subito.
+:::
 
 Attivare `Suppliers` e `Purchase Invoices` con `Customize`.
 

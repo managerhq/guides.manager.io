@@ -1,9 +1,13 @@
 ---
 title: "Salgsfakturaer"
 description: "Opprett en faktura, forstå alle valgene i skjemaet, og les fakturastatusene."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 En salgsfaktura forteller en kunde hva kunden skylder deg, og innen når. I regnskapet ditt gjør den to ting på fakturadatoen: den registrerer inntekten, og den registrerer at kunden skylder deg penger.
+
+::: note Betalt på stedet? Du trenger ingen faktura
+En faktura er for en kunde som betaler senere. Hvis kunden betaler når salget skjer, registrerer du en innbetaling i stedet og velger salgskontoen din eller artikkelen på linjen: se [Et kontantsalg](/banking/receipts-and-payments/#a-cash-sale). Unntaket er et salg med kildeskatt, som må være en faktura selv om det betales med én gang.
+:::
 
 Slå på `Customers` og `Sales Invoices` med `Customize`.
 

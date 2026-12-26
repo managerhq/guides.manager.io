@@ -1,9 +1,13 @@
 ---
 title: "Pardavimo sąskaitos faktūros"
 description: "Sukurkite sąskaitą faktūrą, supraskite kiekvieną formos parinktį ir išmokite skaityti sąskaitų faktūrų būsenas."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Pardavimo sąskaita faktūra nurodo klientui, kiek jis jums skolingas ir iki kada turi sumokėti. Jūsų apskaitoje išrašymo dieną ji padaro du dalykus: užregistruoja pajamas ir užregistruoja, kad klientas jums skolingas.
+
+::: note Sumokėta iš karto? Sąskaitos faktūros nereikia
+Sąskaita faktūra skirta klientui, kuris moka vėliau. Jei klientas sumoka pardavimo metu, vietoj jos užregistruokite įplauką ir jos eilutėje pasirinkite pardavimų sąskaitą arba prekę: žr. [Pardavimas už grynuosius](/banking/receipts-and-payments/#a-cash-sale). Išimtis – pardavimas su išskaičiuojamuoju mokesčiu: jam sąskaita faktūra būtina, net jei sumokama iš karto.
+:::
 
 Skirtukus `Customers` ir `Sales Invoices` įjunkite spustelėję `Customize`.
 

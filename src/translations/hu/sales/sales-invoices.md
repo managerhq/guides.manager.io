@@ -1,9 +1,13 @@
 ---
 title: "Értékesítési számlák"
 description: "Hozzon létre számlát, ismerje meg az űrlap minden beállítását, és olvassa le a számlák állapotát."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Az értékesítési számla közli az ügyféllel, mennyivel tartozik Önnek, és meddig kell fizetnie. A könyvelésben a kiállítás dátumával két dolgot tesz: rögzíti az árbevételt, és rögzíti, hogy az ügyfél tartozik Önnek.
+
+::: note Azonnal fizettek? Nincs szükség számlára
+A számla olyan ügyfélnek szól, aki később fizet. Ha az ügyfél az értékesítéskor fizet, rögzítsen helyette pénzbevételt, és a sorában válassza ki az értékesítés könyvelési számláját vagy a cikket: lásd [Készpénzes értékesítés](/banking/receipts-and-payments/#a-cash-sale). Kivétel a forrásadóval járó értékesítés, amelynek akkor is számlának kell lennie, ha azonnal kifizetik.
+:::
 
 Kapcsolja be az `Customers` és az `Sales Invoices` lapot a `Customize` gombbal.
 

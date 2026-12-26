@@ -1,9 +1,13 @@
 ---
 title: "Faturas de venda"
 description: "Crie uma fatura, compreenda todas as opções do formulário e interprete os estados das faturas."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Uma fatura de venda diz a um cliente quanto lhe deve e até quando. Na sua contabilidade faz duas coisas na data de emissão: lança a receita e lança o que o cliente lhe fica a dever.
+
+::: note Pago no momento? Não precisa de uma fatura
+Uma fatura destina-se a um cliente que paga mais tarde. Se o cliente pagar no momento da venda, registe antes um recibo e escolha na respetiva linha a sua conta de vendas ou o item: consulte [Uma venda a dinheiro](/banking/receipts-and-payments/#a-cash-sale). A exceção é uma venda com retenção na fonte, que tem de ser uma fatura mesmo que seja paga de imediato.
+:::
 
 Ative `Customers` e `Sales Invoices` em `Customize`.
 

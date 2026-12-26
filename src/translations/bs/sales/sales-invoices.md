@@ -1,9 +1,13 @@
 ---
 title: "Prodajne fakture"
 description: "Kreirajte fakturu, upoznajte svaku opciju na obrascu i naučite čitati statuse faktura."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Prodajna faktura, koju Manager na ekranu zove „Prodajni račun“, govori kupcu koliko vam duguje i do kada. U vašim knjigama ona na datum izdavanja radi dvije stvari: evidentira prihod i evidentira da vam kupac duguje.
+
+::: note Plaćeno na licu mjesta? Ne treba vam faktura
+Faktura je za kupca koji plaća kasnije. Ako kupac plati u trenutku prodaje, umjesto toga evidentirajte priznanicu i u njenom redu odaberite svoj konto prodaje ili artikal: pogledajte [Gotovinska prodaja](/banking/receipts-and-payments/#a-cash-sale). Izuzetak je prodaja s porezom po odbitku, koja mora biti faktura čak i ako je plaćena odmah.
+:::
 
 Kartice `Customers` i `Sales Invoices` uključite pomoću opcije `Customize`.
 

@@ -1,9 +1,13 @@
 ---
 title: "Invois belian"
 description: "Masukkan bil yang dihantar oleh pembekal, supaya perbelanjaan diambil kira pada tarikh yang betul dan anda tahu berapa yang anda hutang."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Invois belian ialah bil daripada pembekal yang akan anda bayar kemudian. Bukan anda yang menciptanya: pembekal yang mengeluarkannya. Anda memasukkannya ke dalam Manager supaya buku anda menunjukkan perbelanjaan dan hutang itu.
+
+::: note Dibayar serta-merta? Anda tidak memerlukan invois belian
+Jika anda membayar semasa membeli, tiada hutang untuk direkodkan. Masukkan bayaran sebagai ganti dan pilih akaun perbelanjaan atau item pada barisnya: lihat [Memilih akaun](/banking/receipts-and-payments/#choosing-the-account). Pengecualiannya ialah belian dengan cukai pegangan, yang mesti menjadi invois walaupun dibayar serta-merta.
+:::
 
 Hidupkan `Suppliers` dan `Purchase Invoices` melalui `Customize`.
 

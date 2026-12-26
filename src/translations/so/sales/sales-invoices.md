@@ -1,9 +1,13 @@
 ---
 title: "Qaansheegyada iibka"
 description: "Samee qaansheeg, faham ikhtiyaar kasta oo foomka ku yaal, oo akhri xaaladaha qaansheegyada."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Qaansheeg iib waxay macmiil u sheegtaa inta aad ku leedahay iyo goorta ay tahay inuu bixiyo. Buugaagtaada laba shay ayay ka samaysaa taariikhdeeda soo-saarista: waxay diiwaangelisaa dakhliga, waxayna diiwaangelisaa in aad macmiilka wax ku leedahay.
+
+::: note Isla markiiba ma la bixiyay? Uma baahnid qaansheeg
+Qaansheegtu waxay u tahay macmiil hadhow bixiya. Haddii macmiilku bixiyo waqtiga iibka, beddelkeeda diiwaangeli rasiid oo sadarkiisa ka dooro xisaabtaada iibka ama shayga: eeg [Iib caddaan ah](/banking/receipts-and-payments/#a-cash-sale). Waxa ka reeban iib leh canshuurta la sii hayo, kaas oo waa inuu qaansheeg ahaadaa xataa haddii isla markiiba la bixiyo.
+:::
 
 `Customers` iyo `Sales Invoices` ka shid `Customize`.
 

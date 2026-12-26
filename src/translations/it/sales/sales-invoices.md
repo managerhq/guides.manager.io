@@ -1,9 +1,13 @@
 ---
 title: "Fatture di vendita"
 description: "Creare una fattura, capire ogni opzione del modulo e leggere gli stati delle fatture."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Una fattura di vendita dice a un cliente quanto deve ed entro quando. In contabilità fa due cose alla data di emissione: registra il ricavo e registra il credito verso il cliente.
+
+::: note Pagamento immediato? La fattura non serve
+Una fattura è per un cliente che paga in seguito. Se il cliente paga al momento della vendita, registrare invece un incasso e scegliere sulla sua riga il conto delle vendite o l'articolo: vedere [Una vendita in contanti](/banking/receipts-and-payments/#a-cash-sale). L'eccezione è una vendita con ritenuta d'acconto, che deve essere una fattura anche se viene pagata subito.
+:::
 
 Attivare `Customers` e `Sales Invoices` con `Customize`.
 

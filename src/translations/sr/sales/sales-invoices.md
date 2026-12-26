@@ -1,9 +1,13 @@
 ---
 title: "Izlazne fakture"
 description: "Kreirajte fakturu, upoznajte svaku opciju na obrascu i naučite da čitate statuse faktura."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Izlazna faktura govori kupcu koliko vam duguje i do kada treba da plati. U vašim knjigama ona na datum izdavanja radi dve stvari: evidentira prihod i evidentira da vam kupac duguje.
+
+::: note Plaćeno na licu mesta? Ne treba vam faktura
+Faktura je za kupca koji plaća kasnije. Ako kupac plati u trenutku prodaje, umesto fakture evidentirajte uplatu i u njenom redu izaberite svoj konto prodaje ili artikal: pogledajte [Gotovinska prodaja](/banking/receipts-and-payments/#a-cash-sale). Izuzetak je prodaja sa porezom po odbitku, koja mora da bude faktura čak i ako je plaćena odmah.
+:::
 
 Uključite tabove `Customers` i `Sales Invoices` pomoću opcije `Customize`.
 

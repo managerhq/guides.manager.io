@@ -1,9 +1,13 @@
 ---
 title: "Myyntilaskut"
 description: "Luo lasku, ymmärrä lomakkeen jokainen valinta ja opi lukemaan laskujen tiloja."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Myyntilasku kertoo asiakkaalle, paljonko hän on sinulle velkaa ja mihin mennessä. Kirjanpidossasi se tekee laskun päivämääränä kaksi asiaa: se kirjaa tulon, ja se kirjaa, että asiakas on sinulle velkaa.
+
+::: note Maksettiinko heti? Et tarvitse laskua
+Lasku on asiakkaalle, joka maksaa myöhemmin. Jos asiakas maksaa myyntihetkellä, kirjaa sen sijaan kuitti ja valitse sen rivillä myyntitilisi tai nimike: katso [Käteismyynti](/banking/receipts-and-payments/#a-cash-sale). Poikkeus on myynti, johon liittyy ennakonpidätys: sen on oltava lasku, vaikka se maksettaisiin heti.
+:::
 
 Ota `Customers` ja `Sales Invoices` käyttöön kohdasta `Customize`.
 

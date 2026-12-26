@@ -1,9 +1,13 @@
 ---
 title: "Verkoopfacturen"
 description: "Maak een factuur aan, begrijp elke optie op het formulier en lees de statussen van facturen."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Een verkoopfactuur vertelt een klant wat die je schuldig is en wanneer het betaald moet zijn. In je boekhouding doet de factuur op de factuurdatum twee dingen: de opbrengst wordt vastgelegd, en er wordt vastgelegd dat de klant je iets schuldig is.
+
+::: note Ter plekke betaald? Je hebt geen factuur nodig
+Een factuur is voor een klant die later betaalt. Betaalt de klant op het moment van de verkoop, leg dan in plaats daarvan een ontvangst vast en kies op de regel je verkooprekening of het artikel: zie [Een contante verkoop](/banking/receipts-and-payments/#a-cash-sale). De uitzondering is een verkoop met bronbelasting: die moet een factuur zijn, ook als er meteen wordt betaald.
+:::
 
 Schakel `Customers` en `Sales Invoices` in met `Customize`.
 

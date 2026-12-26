@@ -1,9 +1,13 @@
 ---
 title: "Facturas de compra"
 description: "Introduce las facturas que te envían los proveedores, para que el gasto se contabilice en la fecha correcta y sepas lo que debes."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Una factura de compra es una factura de un proveedor que pagarás más adelante. No la creas tú: la crea el proveedor. La introduces en Manager para que tu contabilidad refleje el gasto y la deuda.
+
+::: note ¿Pagas en el acto? No necesitas una factura de compra
+Si pagas en el momento de comprar, no hay ninguna deuda que registrar. Introduce en su lugar un pago y elige en su línea la cuenta de gastos o el artículo: consulta [Elegir la cuenta](/banking/receipts-and-payments/#choosing-the-account). La excepción es una compra con retención, que debe ser una factura aunque se pague en el acto.
+:::
 
 Activa `Suppliers` y `Purchase Invoices` desde `Customize`.
 

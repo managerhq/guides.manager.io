@@ -1,9 +1,13 @@
 ---
 title: "Izdani računi"
 description: "Ustvarite račun, spoznajte vse možnosti na obrazcu in se naučite brati statuse računov."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Izdani račun stranki pove, koliko vam dolguje in do kdaj. V vaših knjigah na datum izdaje naredi dvoje: evidentira prihodek in evidentira, da vam stranka dolguje.
+
+::: note Plačano takoj na mestu? Računa ne potrebujete
+Račun je za stranko, ki plača pozneje. Če stranka plača ob prodaji, namesto računa evidentirajte prejem in v njegovi vrstici izberite svoj konto prodaje ali artikel: glejte [Gotovinska prodaja](/banking/receipts-and-payments/#a-cash-sale). Izjema je prodaja z davčnim odtegljajem, ki mora biti račun, tudi če je plačana takoj.
+:::
 
 Zavihka `Customers` in `Sales Invoices` vklopite z gumbom `Customize`.
 

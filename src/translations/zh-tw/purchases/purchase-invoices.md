@@ -1,9 +1,13 @@
 ---
 title: "採購帳單"
 description: "輸入供應商寄來的帳單，讓費用計入正確的日期，也讓您知道自己欠了多少。"
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 採購帳單是供應商開給您、您稍後才付款的帳單。它不是由您開立的，而是由供應商開立。您把它輸入 Manager，帳簿才會顯示這筆費用和這筆債務。
+
+::: note 當場付款？您不需要採購帳單
+如果您在購買當下付款，就沒有債務需要記錄。請改為輸入一筆付款，並在該行選擇費用帳戶或項目：請參閱[選擇帳戶](/banking/receipts-and-payments/#choosing-the-account)。例外情況是有預扣稅的採購，即使當場付清，也必須使用帳單。
+:::
 
 透過`Customize`啟用`Suppliers`和`Purchase Invoices`。
 

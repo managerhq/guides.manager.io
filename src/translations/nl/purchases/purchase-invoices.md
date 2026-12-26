@@ -1,9 +1,13 @@
 ---
 title: "Inkoopfacturen"
 description: "Voer de facturen in die leveranciers je sturen, zodat de kosten op de juiste datum meetellen en je weet wat je verschuldigd bent."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Een inkoopfactuur is een factuur van een leverancier die je later betaalt. Je maakt haar niet zelf: dat doet de leverancier. Je voert haar in Manager in, zodat je boekhouding de kosten en de schuld laat zien.
+
+::: note Ter plekke betaald? Je hebt geen inkoopfactuur nodig
+Als je betaalt op het moment dat je koopt, is er geen schuld om vast te leggen. Voer in plaats daarvan een betaling in en kies op de regel de kostenrekening of het artikel: zie [De rekening kiezen](/banking/receipts-and-payments/#choosing-the-account). De uitzondering is een aankoop met bronbelasting: die moet een factuur zijn, ook als er meteen wordt betaald.
+:::
 
 Schakel `Suppliers` en `Purchase Invoices` in via `Customize`.
 

@@ -1,9 +1,13 @@
 ---
 title: "Invois jualan"
 description: "Cipta invois, fahami setiap pilihan pada borang, dan baca status invois."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Invois jualan memberitahu pelanggan jumlah hutangnya kepada anda dan bila perlu dibayar. Dalam buku akaun anda, invois melakukan dua perkara pada tarikh ia dikeluarkan: merekodkan pendapatan, dan merekodkan bahawa pelanggan berhutang dengan anda.
+
+::: note Dibayar serta-merta? Anda tidak memerlukan invois
+Invois adalah untuk pelanggan yang membayar kemudian. Jika pelanggan membayar semasa jualan dibuat, rekodkan resit sebagai ganti dan pilih akaun jualan anda atau item pada barisnya: lihat [Jualan tunai](/banking/receipts-and-payments/#a-cash-sale). Pengecualiannya ialah jualan dengan cukai pegangan, yang mesti menjadi invois walaupun dibayar serta-merta.
+:::
 
 Hidupkan `Customers` dan `Sales Invoices` melalui `Customize`.
 

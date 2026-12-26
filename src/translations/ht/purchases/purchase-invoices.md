@@ -1,9 +1,13 @@
 ---
 title: "Fakti acha"
 description: "Antre fakti founisè yo voye ba ou, pou depans lan konte nan bon dat la epi pou ou konnen sa ou dwe."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Yon fakti acha se yon fakti yon founisè voye ba ou pou ou peye pita. Se pa ou ki kreye li: se founisè a. Ou antre li nan Manager pou liv kontab ou yo montre depans lan ak dèt la.
+
+::: note Ou peye touswit? Ou pa bezwen yon fakti acha
+Si ou peye nan moman ou achte a, pa gen dèt pou anrejistre. Antre yon peman pito epi chwazi kont depans lan oswa itèm nan sou liy li a: gade [Chwazi kont lan](/banking/receipts-and-payments/#choosing-the-account). Eksepsyon an se yon acha ki gen taks retni, ki dwe yon fakti menm si ou peye l touswit.
+:::
 
 Aktive `Suppliers` ak `Purchase Invoices` ak `Customize`.
 

@@ -1,9 +1,13 @@
 ---
 title: "Hóa đơn mua hàng"
 description: "Nhập các hóa đơn nhà cung cấp gửi cho bạn, để chi phí được tính đúng ngày và bạn biết mình đang nợ bao nhiêu."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Hóa đơn mua hàng là hóa đơn của nhà cung cấp mà bạn sẽ thanh toán sau. Bạn không tạo ra nó: nhà cung cấp mới là người lập. Bạn nhập nó vào Manager để sổ sách của bạn thể hiện khoản chi phí và khoản nợ.
+
+::: note Trả tiền ngay? Bạn không cần hóa đơn mua hàng
+Nếu bạn trả tiền ngay lúc mua, không có khoản nợ nào để ghi nhận. Hãy nhập một phiếu chi thay cho hóa đơn và chọn tài khoản chi phí hoặc mặt hàng trên dòng của phiếu: xem [Chọn tài khoản](/banking/receipts-and-payments/#choosing-the-account). Ngoại lệ là giao dịch mua hàng có thuế khấu trừ tại nguồn, vốn phải là hóa đơn ngay cả khi được trả tiền ngay.
+:::
 
 Bật `Suppliers` và `Purchase Invoices` bằng `Customize`.
 

@@ -1,9 +1,13 @@
 ---
 title: "Prejeti računi"
 description: "Vnesite račune, ki vam jih pošljejo dobavitelji, da bo strošek upoštevan na pravi datum in da boste vedeli, koliko dolgujete."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Prejeti (nabavni) račun je račun dobavitelja, ki ga boste plačali pozneje. Ne ustvarite ga vi, temveč dobavitelj. V Manager ga vnesete zato, da vaše knjige pokažejo strošek in dolg.
+
+::: note Plačano takoj na mestu? Prejetega računa ne potrebujete
+Če plačate ob nakupu, ni dolga, ki bi ga bilo treba evidentirati. Namesto računa vnesite plačilo in v njegovi vrstici izberite konto stroškov ali artikel: glejte [Izbira konta](/banking/receipts-and-payments/#choosing-the-account). Izjema je nakup z davčnim odtegljajem, ki mora biti račun, tudi če je plačan takoj.
+:::
 
 Zavihka `Suppliers` in `Purchase Invoices` vključite z gumbom `Customize`.
 

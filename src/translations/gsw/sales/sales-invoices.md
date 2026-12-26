@@ -1,9 +1,13 @@
 ---
 title: "Debitorenrechnungen"
 description: "Erstellen Sie eine Rechnung, verstehen Sie jede Option des Formulars und lesen Sie den Status der Rechnungen."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Eine Debitorenrechnung sagt einem Kunden, was er Ihnen schuldet und bis wann. In Ihrer Buchhaltung bewirkt sie am Ausstellungsdatum zweierlei: Sie erfasst den Ertrag, und sie hält fest, dass der Kunde Ihnen etwas schuldet.
+
+::: note Sofort bezahlt? Sie brauchen keine Rechnung
+Eine Rechnung ist für einen Kunden gedacht, der später bezahlt. Bezahlt der Kunde schon beim Verkauf, erfassen Sie stattdessen eine Quittung und wählen auf deren Zeile Ihr Verkaufskonto oder den Artikel: siehe [Ein Barverkauf](/banking/receipts-and-payments/#a-cash-sale). Die Ausnahme ist ein Verkauf mit Quellensteuer: Er muss eine Rechnung sein, auch wenn er sofort bezahlt wird.
+:::
 
 Schalten Sie die Reiter `Customers` und `Sales Invoices` über die Schaltfläche `Customize` ein.
 

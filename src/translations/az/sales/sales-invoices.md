@@ -1,9 +1,13 @@
 ---
 title: "Satış fakturaları"
 description: "Faktura yaradın, formadakı hər seçimi anlayın və faktura vəziyyətlərini oxuyun."
-sourceHash: "16e51014e493"
+sourceHash: "dc61139d94e2"
 ---
 Satış fakturası alıcıya sizə nə qədər və hansı tarixədək borclu olduğunu bildirir. Uçotunuzda o, öz tarixində iki iş görür: gəliri qeyd edir və alıcının sizə borclu olduğunu qeyd edir.
+
+::: note Yerindəcə ödənilib? Fakturaya ehtiyac yoxdur
+Faktura sonradan ödəyən alıcı üçündür. Alıcı satış anında ödəyirsə, əvəzinə mədaxil qeyd edin və onun sətrində satış hesabınızı və ya malı seçin: bax [Nağd satış](/banking/receipts-and-payments/#a-cash-sale). İstisna ödəmə mənbəyində vergi tutulan satışdır: o, dərhal ödənilsə belə, faktura olmalıdır.
+:::
 
 `Customers` və `Sales Invoices` tablarını `Customize` vasitəsilə aktivləşdirin.
 

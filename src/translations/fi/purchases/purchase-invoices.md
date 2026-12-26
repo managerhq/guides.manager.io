@@ -1,9 +1,13 @@
 ---
 title: "Ostolaskut"
 description: "Tallenna toimittajien lähettämät laskut, jotta kulu kirjautuu oikealle päivälle ja tiedät, paljonko olet velkaa."
-sourceHash: "27d4f869ecb0"
+sourceHash: "508da6b0f6c5"
 ---
 Ostolasku on toimittajan lasku, jonka maksat myöhemmin. Et luo sitä itse, vaan sen laatii toimittaja. Tallennat sen Manageriin, jotta kirjanpidossasi näkyvät kulu ja velka.
+
+::: note Maksoitko heti? Et tarvitse ostolaskua
+Jos maksat ostohetkellä, kirjattavaa velkaa ei ole. Syötä sen sijaan maksu ja valitse sen rivillä kulutili tai nimike: katso [Tilin valinta](/banking/receipts-and-payments/#choosing-the-account). Poikkeus on osto, johon liittyy ennakonpidätys: sen on oltava lasku, vaikka se maksettaisiin heti.
+:::
 
 Ota `Suppliers` ja `Purchase Invoices` käyttöön kohdasta `Customize`.
 
