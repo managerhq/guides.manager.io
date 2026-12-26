@@ -1,6 +1,7 @@
 ---
 title: "Liggings, oorplasings en afskrywings"
 description: "Hou voorraad op meer as een plek by, skuif dit tussen hulle, en teken voorraad aan wat verlore, beskadig of gebruik is."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Voorraadliggings
 

@@ -2,6 +2,7 @@
 title: "Daudzumi, kurus uzskaita Manager"
 navTitle: "Daudzumu veidi"
 description: "Krājuma daudzums, piederošais daudzums, piegādājamais, saņemamais, rezervētais daudzums un pārējie. Ko katrs nozīmē, kas to maina, un simulators, lai to izmēģinātu."
+sourceHash: "7a78d14c9cc2"
 ---
 Lielākā daļa noliktavas sistēmu katrai precei glabā vienu skaitli: cik to ir. Manager glabā vairākus, jo uz jautājumu „cik daudz mums ir?” ir vairāk nekā viena godīga atbilde.
 

@@ -1,6 +1,7 @@
 ---
 title: "Daxili hesablar"
 description: "Məlumat: Manager-in özü yaratdığı bütün hesablar, onların yeri, nəyə görə yarandıqları və nə üçün lazım olduqları."
+sourceHash: "1efad2ad0ded"
 ---
 Siz funksiyalardan istifadə etməyə başladıqca Manager [hesablar planınıza](/accountants/chart-of-accounts/) hesablar əlavə edir. Onların adını dəyişə, onlara kod verə və başqa qrupa köçürə bilərsiniz. Onlara ehtiyacı olan funksiya istifadə edildiyi müddətdə bu hesabları silmək olmur. Funksiya daha istifadə edilmədikdə hesablar özləri yox olur.
 
@@ -21,7 +22,7 @@ Siz funksiyalardan istifadə etməyə başladıqca Manager [hesablar planınıza
 | `Billable time` | Alıcıya hesablanacaq iş vaxtını qeyd etdikdə | Görülmüş, lakin hələ fakturası yazılmamış iş |
 | `Billable expenses` | Alıcı tərəfindən qarşılanan xərcləri aktivləşdirdikdə | Alıcılardan geri alınacaq xərclər |
 | `Withholding tax receivable` | `Settings` → `Withholding tax` bölməsində aktivləşdirdikdə | Alıcıların tutduğu və arayışı gözlənilən vergi |
-| `Withholding tax` | Mənbədən vergi mədaxilini qeyd etdikdə | Arayışla təsdiqlənmiş, əvəzləşdirə biləcəyiniz mənbədən tutulan vergi |
+| `Withholding tax` | Mənbədən vergi mədaxilini qeyd etdikdə | Arayışla təsdiqlənmiş, əvəzləşdirə biləcəyiniz ödəmə mənbəyində tutulan vergi |
 
 ## Balans: öhdəliklər
 
@@ -30,9 +31,9 @@ Siz funksiyalardan istifadə etməyə başladıqca Manager [hesablar planınıza
 | `Accounts payable` | Təchizatçı əlavə etdikdə | Təchizatçılara olan borcunuz |
 | `Tax payable` | Dərəcəsi olan və standart hesaba bağlı vergi kodu əlavə etdikdə | Yığılmış vergi ilə ödənilmiş verginin fərqi: vergi orqanına olan borcunuz |
 | `Employee clearing account` | İşçi əlavə etdikdə | Sizin işçilərə, yaxud işçilərin sizə olan borcu |
-| `Expense claims` | Təhtəlhesab xərcləri ödəyən şəxs əlavə etdikdə | Müəssisənin xərclərini öz pulu ilə ödəmiş şəxslərə olan borcunuz |
+| `Expense claims` | Təhtəlhesab xərcləri ödəyən şəxs əlavə etdikdə | Təşkilatın xərclərini öz pulu ilə ödəmiş şəxslərə olan borcunuz |
 | `Withholding tax payable` | `Settings` → `Withholding tax` bölməsində aktivləşdirdikdə | Təchizatçılardan tutduğunuz və vergi orqanına ödəməli olduğunuz vergi |
-| `Interdivisional loan` | Bölmə əlavə etdikdə | Bölmələrin bir-birinə olan borcu. Müəssisə üzrə cəmi sıfıra bərabər olur |
+| `Interdivisional loan` | Bölmə əlavə etdikdə | Bölmələrin bir-birinə olan borcu. Təşkilat üzrə cəmi sıfıra bərabər olur |
 
 ## Balans: kapital
 
@@ -70,7 +71,7 @@ Siz funksiyalardan istifadə etməyə başladıqca Manager [hesablar planınıza
 
 ## Nəzarət hesabları və onların fərdi variantları
 
-Yuxarıdakı balans hesablarının çoxu nəzarət hesabıdır (Manager onları “Müxabirləşmə üçün Xüsusi Hesablar” adlandırır): bu, yardımçı kitabın cəmini göstərən bir sətirdir. `Settings` → `Control Accounts` bölməsində hər növdən əlavə nəzarət hesabları yarada və qeydləri onlara bağlaya bilərsiniz. Standart hesabdan heç nə istifadə etmədikdə o yox olur. Bax: [Nəzarət hesabları](/accountants/control-accounts/).
+Yuxarıdakı balans hesablarının çoxu nəzarət hesabıdır (Manager onları «Müxabirləşmə üçün Xüsusi Hesablar» adlandırır): bu, köməkçi kitabın cəmini göstərən bir sətirdir. `Settings` → `Control Accounts` bölməsində hər növdən əlavə nəzarət hesabları yarada və qeydləri onlara bağlaya bilərsiniz. Standart hesabdan heç nə istifadə etmədikdə o yox olur. Bax: [Nəzarət hesabları](/accountants/control-accounts/).
 
 ## Özünüz yaratdığınız hesablar
 

@@ -1,32 +1,33 @@
 ---
 title: "Xərc iddiaları"
 description: "Kiminsə öz pulu ilə ödədiyi biznes xərclərini qeydə alın və həmin pulu ona qaytarın."
+sourceHash: "c3de8b983313"
 ---
-İşçi öz kartı ilə printer kağızı alır. Sahib işgüzar naharın pulunu öz cibindən nağd ödəyir. Biznes ödəniş etməyib, ona görə də qeydə alınacaq ödəmə yoxdur. Lakin xərc var və biznes indi həmin şəxsə borcludur.
+İşçi öz kartı ilə printer kağızı alır. Sahib işgüzar naharın pulunu öz cibindən nağd ödəyir. Təşkilat ödəniş etməyib, ona görə də qeydə alınacaq ödəmə yoxdur. Lakin xərc var və təşkilat indi həmin şəxsə borcludur.
 
 Xərc iddiası bunların hər ikisini qeydə alır. Bu şəkildə pul xərcləyən şəxsə mühasibatlıqda təhtəlhesab şəxs deyilir və Manager-in bəzi ekranlarında məhz bu söz işlədilir.
 
 Şəxsi kredit kartından ödənilmiş biznes xərci üçün də xərc iddiasından istifadə edin. Şəxsi kartı bank hesabı kimi yaratmayın.
 
-Xərc iddiaları müavinətlər üçün də yarayır: şəxsi avtomobildən istifadəyə görə kilometr başına tarif və ya gündəlik yemək müavinəti. Heç bir mağazaya pul ödənilməyib, lakin biznesin xərci var və o, şəxsə borcludur. Müavinəti `Payee` və ya `Description` sahəsində təsvir edin, məsələn “Yürüş müavinəti”, sətirdə isə miqdarı və tarifi daxil edin.
+Xərc iddiaları müavinətlər üçün də yarayır: şəxsi avtomobildən istifadəyə görə kilometr başına tarif və ya gündəlik yemək müavinəti. Heç bir mağazaya pul ödənilməyib, lakin biznesin xərci var və o, şəxsə borcludur. Müavinəti `Payee` və ya `Description` xanasında təsvir edin, məsələn «Yürüş müavinəti», sətirdə isə miqdarı və tarifi daxil edin.
 
-`Customize` vasitəsilə `Expense Claims` vərəqini aktivləşdirin.
+`Customize` vasitəsilə `Expense Claims` tabını aktivləşdirin.
 
 ## Kim ödəyən ola bilər
 
-| Ödəyən | Harada yaradılır | Biznesin ona borcu bu hesabda görünür |
+| Ödəyən | Harada yaradılır | Təşkilatın ona borcu bu hesabda görünür |
 |---|---|---|
-| İşçi | `Employees` vərəqi | `Employee clearing account` |
-| Sahib | `Capital Accounts` vərəqi | Onun kapital hesabı |
+| İşçi | `Employees` tabı | `Employee clearing account` |
+| Sahib | `Capital Accounts` tabı | Onun kapital hesabı |
 | Hər hansı başqa şəxs | `Settings` → `Expense Claim Payers` | `Expense claims` |
 
 Bir şəxs bunların bir neçəsində yaradıla bilər. Məsələn, ortaq gündəlik iddiaları kapital hesabından kənarda saxlamaq üçün həm də təhtəlhesab şəxs kimi əlavə edilə bilər. Onda o, `Paid by` siyahısında iki dəfə görünür, buna görə də iki qeydə bir-birindən ayırd edə biləcəyiniz adlar verin.
 
 ## İddianı daxil edin
 
-`Expense Claims` vərəqini açın və `New Expense Claim` düyməsini klikləyin.
+`Expense Claims` tabını açın və `New Expense Claim` düyməsini klikləyin.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Date` | Qəbzdəki tarix |
 | `Reference` | Məcburi deyil |
@@ -38,13 +39,13 @@ Bir şəxs bunların bir neçəsində yaradıla bilər. Məsələn, ortaq günd�
 
 Yadda saxladıqdan sonra qəbzin şəklini əlavə edin.
 
-Xərc sonradan alıcının hesabına yazılacaqsa, hesab kimi `Billable expenses`, sonra isə alıcını seçin. Bax: [Alıcıya hesablanan vaxt və xərclər](/sales/billable-time/).
+Xərc sonradan alıcının hesabına yazılacaqsa, hesab kimi `Billable expenses`, sonra isə alıcını seçin. Bax: [Ödənişli iş vaxtı və xərclər](/sales/billable-time/).
 
 ## İddia nə edir
 
 İşçinin 10% vergi daxil olmaqla 66.00 məbləğində dəftərxana ləvazimatı üzrə iddiası:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Dəftərxana ləvazimatı | 60.00 | |
 | Ödənilməli vergi | 6.00 | |
@@ -57,17 +58,17 @@ Xərc sonradan alıcının hesabına yazılacaqsa, hesab kimi `Billable expenses
 | Ödəyən kim idi | Ödəmə sətri |
 |---|---|
 | İşçi | `Employee clearing account` → işçi. Yaxud məbləği onun növbəti əmək haqqı ödəməsinə əlavə edin: iddia artıq onun qalığındadır |
-| Sahib | Çox vaxt heç nə. İddia, kapital qoyuluşu kimi, biznesin sahibə olan borcunu artırıb. Əgər pulu həqiqətən ödəyirsinizsə: `Capital Accounts` → sahib |
+| Sahib | Çox vaxt heç nə. İddia, kapital qoyuluşu kimi, təşkilatın sahibə olan borcunu artırıb. Əgər pulu həqiqətən ödəyirsinizsə: `Capital Accounts` → sahib |
 | Təhtəlhesab şəxs | `Expense claims` → ödəyən |
 
-Təhtəlhesab şəxs kimi yaradılmış direktor və ya fərdi sahibkar pulu geri almaq istəməyə bilər. Onda iddianı [jurnal yazılışı](/accountants/journal-entries/) (Manager-də “Birbaşa Müxabirləşmə”) ilə bağlayın: debet `Expense claims` → ödəyən, kredit direktorun borc hesabı və ya sahibin kapital hesabı.
+Təhtəlhesab şəxs kimi yaradılmış direktor və ya fərdi sahibkar pulu geri almaq istəməyə bilər. Onda iddianı [jurnal yazılışı](/accountants/journal-entries/) (Manager-də «Birbaşa Müxabirləşmə») ilə bağlayın: debet `Expense claims` → ödəyən, kredit direktorun borc hesabı və ya sahibin kapital hesabı.
 
 ## Xərc iddiası, yoxsa ödəmə?
 
 | Kim ödəyib | Nədən istifadə edilir |
 |---|---|
-| Biznes: öz bank hesabından, kartından və ya kassasından | Ödəmə |
+| Təşkilat: öz bank hesabından, kartından və ya kassasından | Ödəmə |
 | Şəxs: öz pulundan | Xərc iddiası |
 | Təchizatçı: borca verib | Alış fakturası |
 
-`Reports` → `Expense Claims Summary` hər bir təhtəlhesab şəxs üzrə iddiaları, qaytarılan məbləğləri və qalan borcu göstərir. Buraya işçilərin iddiaları daxil deyil, onlar `Employees` vərəqində hər işçinin qalığındadır. Sahiblərin iddiaları da daxil deyil, onlar kapital hesablarındadır. Hamının iddialarını bir hesabatda görmək istəyirsinizsə, hamını təhtəlhesab şəxs kimi yaradın.
+`Reports` → `Expense Claims Summary` hər bir təhtəlhesab şəxs üzrə iddiaları, qaytarılan məbləğləri və qalan borcu göstərir. Buraya işçilərin iddiaları daxil deyil, onlar `Employees` tabında hər işçinin qalığındadır. Sahiblərin iddiaları da daxil deyil, onlar kapital hesablarındadır. Hamının iddialarını bir hesabatda görmək istəyirsinizsə, hamını təhtəlhesab şəxs kimi yaradın.

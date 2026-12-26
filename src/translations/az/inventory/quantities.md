@@ -2,6 +2,7 @@
 title: "Manager-in izlədiyi miqdarlar"
 navTitle: "Miqdar növləri"
 description: "Anbarda olan, əldə olan, çatdırılası, qəbul olunası, rezerv edilmiş miqdar və qalanları. Hər biri nə deməkdir, onu nə dəyişir və sınamaq üçün simulyator."
+sourceHash: "7a78d14c9cc2"
 ---
 Əksər anbar sistemləri hər mal-material üçün bir rəqəm saxlayır: neçə ədəd var. Manager bir neçəsini saxlayır, çünki «bizdə neçə ədəd var?» sualının birdən çox düzgün cavabı var.
 
@@ -65,7 +66,7 @@ Bu aydın olanda nümunənin yuxarısındakı «+ Əlavə et» düyməsi ilə ə
 | Kredit notu (alıcıdan qaytarma) | +q | – | – | −q | – | – |
 | `Also acts as delivery note` işarələnmiş kredit notu | +q | +q | – | – | – | – |
 | Sətrində mal-material olan mədaxil (nağd satış) | −q | −q | – | – | – | – |
-| Mal-materialın olduğu ödəmə və ya təhtəlhesab şəxsin hesabatı (nağd alış) | +q | +q | – | – | – | – |
+| Mal-materialın olduğu ödəmə və ya xərc iddiası (nağd alış) | +q | +q | – | – | – | – |
 | Mal-materialın silinməsi | −q | −q | – | – | – | – |
 | Mal-materialların daxili yerdəyişməsi | – | bir anbarda −q, başqasında +q | – | – | – | – |
 | İstehsal sifarişi | Hazır məhsul +, materiallar − | Eyni | – | – | – | – |
@@ -88,7 +89,7 @@ Alış fakturasında: `Also acts as goods receipt`.
 | Satış fakturası | Mallar `Qty on hand` göstəricisindən indi çıxır | Mallar anbarda qalır və qaimə-faktura daxil edənə qədər `Qty to deliver` sütununda görünür |
 | Alış fakturası | Mallar `Qty on hand` göstəricisinə indi əlavə olunur | Mallar mal-material mədaxili daxil edənə qədər `Qty to receive` sütununda görünür |
 
-Bu, müəssisə və ya mal-material üçün sazlama deyil, hər sənəddə edilən seçimdir. Manager `Delivery Notes` və ya `Goods Receipts` tablarının işə salınıb-salınmadığına baxmır.
+Bu, təşkilat və ya mal-material üçün sazlama deyil, hər sənəddə edilən seçimdir. Manager `Delivery Notes` və ya `Goods Receipts` tablarının işə salınıb-salınmadığına baxmır.
 
 ::: warning Mal-materiallarla bağlı ən çox rast gəlinən səhv
 Xananı heç vaxt işarələməsəniz və heç vaxt qaimə-faktura və ya mal-material mədaxili daxil etməsəniz, `Qty on hand` başladığı yerdə qalır, `Qty to deliver` və `Qty to receive` isə hədsiz artır. `Qty owned` yenə də düzgündür.
@@ -129,7 +130,7 @@ Hər miqdar bir keçiddir.
 
 ## Yenidən sifariş
 
-Mal-materialda `Reorder point` xanasını işarələyin və `Qty desired` sahəsini doldurun. Siyahıya `Qty to order` sütununu əlavə edin. Siyahını ona görə çeşidləyin və yolda olan və artıq vəd edilmiş ehtiyatı nəzərə alan alış siyahınız hazırdır.
+Mal-materialda `Reorder point` xanasını işarələyin və `Qty desired` xanasını doldurun. Siyahıya `Qty to order` sütununu əlavə edin. Siyahını ona görə çeşidləyin və yolda olan və artıq vəd edilmiş ehtiyatı nəzərə alan alış siyahınız hazırdır.
 
 ## Mənfi «Anbarda olan qalığ say ilə»
 

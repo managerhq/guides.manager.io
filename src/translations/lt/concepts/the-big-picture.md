@@ -2,6 +2,7 @@
 title: "Apskaita per dešimt minučių"
 navTitle: "Apskaita per dešimt minučių"
 description: "Visa buhalterinės apskaitos esmė viename puslapyje – tiems, kurie niekada jos nesimokė. Su maža kepykla, kuriai galite vadovauti patys."
+sourceHash: "d15c51860822"
 ---
 Kad naudotumėtės Manager, nebūtina būti buhalteriu. Tačiau reikia bent apytiksliai suprasti, ką reiškia skaičiai ekrane, nes Manager juos rodo nuo pat pirmos dienos. Šis puslapis tą supratimą ir duoda.
 

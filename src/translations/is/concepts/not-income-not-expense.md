@@ -2,6 +2,7 @@
 title: "Það sem er hvorki tekjur né gjöld"
 navTitle: "Hvorki tekjur né gjöld"
 description: "Lán, fé eigandans, búnaður, birgðir, skattur sem þú innheimtir og millifærslur milli reikninga. Hvar hvert þeirra á heima og hvernig þú skráir það í Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 Flest mistök í bókhaldi lítilla fyrirtækja stafa af því að eitthvað er sett á rekstrarreikninginn sem á heima á efnahagsreikningnum. Peningar sem koma inn líta út eins og tekjur. Peningar sem fara út líta út eins og gjöld. Oft eru þeir hvorugt.
 

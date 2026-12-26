@@ -1,6 +1,7 @@
 ---
 title: "Kursni dobici i gubici"
 description: "Odakle dolazi iznos na kontu Dobici (gubici) od kursnih razlika, razlika između realiziranih i nerealiziranih i kako ga provjeriti."
+sourceHash: "4ab156596423"
 ---
 Ako imate salda u stranoj valuti, vaš bilans uspjeha ima red pod nazivom `Foreign exchange gains (losses)`. Na njega nikada ne knjižite. Ova stranica objašnjava kako Manager dolazi do tog iznosa.
 
@@ -61,7 +62,7 @@ Izvještaji za protekli period ne mijenjaju se, osim ako dodate ili uredite kurs
 
 1. Na kartici `Summary` kliknite na kontrolni račun, na primjer `Accounts receivable`.
 2. Kliknite na saldo kupca u stranoj valuti.
-3. Spisak transakcija prikazuje svaki iznos u valuti kupca i u osnovnoj valuti, a revalorizaciju kao poseban red.
+3. Lista transakcija prikazuje svaki iznos u valuti kupca i u osnovnoj valuti, a revalorizaciju kao poseban red.
 
 Saldo u stranoj valuti jednak nuli uz saldo u osnovnoj valuti koji nije nula normalna je pojava: taj iznos u osnovnoj valuti je realizirani dobitak ili gubitak po izmirenim transakcijama.
 

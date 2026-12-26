@@ -1,6 +1,7 @@
 ---
 title: "Įplaukos ir mokėjimai"
 description: "Registruokite gaunamus ir išleidžiamus pinigus. Visi formų laukai ir išnagrinėti dažniausi atvejai."
+sourceHash: "1afc8d0c0824"
 ---
 **Įplauka** registruoja pinigus, patenkančius į banko arba grynųjų pinigų sąskaitą. **Mokėjimas** registruoja pinigus, išeinančius iš jos. Šiais dviem dokumentais užregistruojama didžioji dalis to, ką apskaito maža įmonė.
 

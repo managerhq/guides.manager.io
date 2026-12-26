@@ -1,6 +1,7 @@
 ---
 title: "Investicijos"
 description: "Užregistruokite verslo turimas akcijas ir kitus vertybinius popierius ir rodykite juos rinkos verte."
+sourceHash: "7a347889c95d"
 ---
 Skirtukas `Investments` skirtas vertybiniams popieriams, kurie priklauso verslui: akcijoms, fondų vienetams, obligacijoms. Manager seka kiekvieno iš jų kiekį ir balanse rodo juos rinkos verte.
 

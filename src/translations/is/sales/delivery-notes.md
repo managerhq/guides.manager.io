@@ -1,6 +1,7 @@
 ---
 title: "Afhendingarseðlar"
 description: "Skráðu vörur sem fara út úr húsi hjá þér aðskilið frá reikningsfærslu þeirra."
+sourceHash: "59d324a9d52e"
 ---
 Afhendingarseðill telur upp vörur sem eru afhentar viðskiptamanni. Á honum er magn en ekkert verð. Hann fylgir vörunum og viðskiptamaðurinn kvittar á hann.
 

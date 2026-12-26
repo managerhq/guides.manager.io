@@ -1,6 +1,7 @@
 ---
 title: "Pravila banke"
 description: "Naučite Manager da umjesto vas kategorizira uvezene bankovne transakcije, prepoznavanjem riječi u njihovim opisima."
+sourceHash: "aab639849be3"
 ---
 Pravilo banke kaže: „kada uvezena transakcija izgleda ovako, kategoriziraj je onako“. Nakon nekoliko mjeseci izrade pravila najveći dio svakog uvoza kategorizira se sam.
 
@@ -8,9 +9,9 @@ Pravila se primjenjuju samo na uvezene, nekategorizirane transakcije. Nikada ne 
 
 ## Izrada pravila
 
-Najlakše je krenuti sa spiska nekategoriziranih transakcija: pored transakcije za koju ne postoji odgovarajuće pravilo upotrijebite dugme za izradu pravila. Manager umjesto vas popunjava opis.
+Najlakše je krenuti s liste nekategoriziranih transakcija: pored transakcije za koju ne postoji odgovarajuće pravilo upotrijebite dugme za izradu pravila. Manager umjesto vas popunjava opis.
 
-Možete otići i na `Settings` → `Bank Rules`. Tamo su dva spiska: `Receipt Rules` za novac koji ulazi i `Payment Rules` za novac koji izlazi. Kliknite na `New Receipt Rule` ili `New Payment Rule`.
+Možete otići i na `Settings` → `Bank Rules`. Tamo su dvije liste: `Receipt Rules` za novac koji ulazi i `Payment Rules` za novac koji izlazi. Kliknite na `New Receipt Rule` ili `New Payment Rule`.
 
 ### Uslovi
 
@@ -72,7 +73,7 @@ Manager koristi najodređenije: pravilo čije su riječi iz opisa ukupno najduž
 4. Označite redove s kojima se slažete ili označite sve.
 5. Kliknite na `Batch Update`.
 
-Transakcije koje ručno kategorizirate pomoću dugmeta `Edit` odmah nestaju sa spiska, pa je ono što označavate obično samo ono što su prepoznala pravila.
+Transakcije koje ručno kategorizirate pomoću dugmeta `Edit` odmah nestaju s liste, pa je ono što označavate obično samo ono što su prepoznala pravila.
 
 ## Savjeti za dobra pravila
 

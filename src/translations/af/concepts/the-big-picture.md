@@ -2,6 +2,7 @@
 title: "Rekeningkunde in tien minute"
 navTitle: "Rekeningkunde in tien minute"
 description: "Die hele idee van boekhouding op een bladsy, vir mense wat dit nog nooit bestudeer het nie. Met 'n klein bakkery wat jy self kan bedryf."
+sourceHash: "d15c51860822"
 ---
 Jy hoef nie 'n rekenmeester te wees om Manager te gebruik nie. Jy het wel 'n breë beeld nodig van wat die getalle op die skerm beteken, want Manager wys hulle van die eerste dag af vir jou. Hierdie bladsy gee jou daardie beeld.
 

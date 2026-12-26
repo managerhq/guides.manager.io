@@ -1,6 +1,7 @@
 ---
 title: "Maksājumi piegādātājiem"
 description: "Reģistrējiet piegādātāju rēķinu apmaksu, daļējus maksājumus, avansa maksājumus un savstarpējo ieskaitu."
+sourceHash: "f6985db32757"
 ---
 Kad apmaksājat piegādātāja rēķinu, jūs reģistrējat maksājumu uz kontu `Accounts payable`. Izdevumi tika uzskaitīti, kad ievadījāt pirkuma rēķinu, tāpēc maksājums nedrīkst vēlreiz nonākt izdevumu kontā.
 

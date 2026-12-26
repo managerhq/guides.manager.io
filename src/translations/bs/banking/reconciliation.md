@@ -1,6 +1,7 @@
 ---
 title: "Usaglašavanje bankovnog računa"
 description: "Dokažite da se vaša evidencija slaže s bankovnim izvodom i pronađite razliku kada se ne slaže."
+sourceHash: "27eb22e19144"
 ---
 Usaglašavanje znači provjeru da li se saldo u Manageru slaže sa saldom na vašem bankovnom izvodu na isti datum. Njime se otkrivaju transakcije koje nedostaju, duplikati, pogrešni iznosi i transakcije na pogrešnom računu. Radite ga za svaki račun, svaki put kada stigne izvod.
 
@@ -55,7 +56,7 @@ Kliknite na iznos u koloni `Discrepancy`. Manager vas vodi kroz provjeru:
 2. Prikazuje transakcije koje su još na čekanju. Provjerite da li je neka od njih zapravo stigla u banku do datuma izvoda. Ako jeste, kliknite na `Edit` i unesite datum obrade u banci.
 3. Prikazuje transakcije obrađene u banci nakon prethodnog usaglašavanja, s dugmadima `New Receipt` i `New Payment` za stavke koje nedostaju. Neto promjena po tim transakcijama mora biti jednaka razlici između dva završna salda.
 
-Uporedite spisak s izvodom.
+Uporedite listu s izvodom.
 
 | Šta pronađete | Rješenje |
 |---|---|
@@ -71,7 +72,7 @@ Korisni trikovi:
 - **Neslaganje je jednako iznosu jedne transakcije:** ta transakcija nedostaje ili je unesena dvaput.
 - **Neslaganje je dvostruki iznos jedne transakcije:** priznanica je unesena kao isplata ili obrnuto.
 - **Neslaganje je djeljivo sa 9:** dvije cifre su zamijenile mjesta, na primjer 540 je otkucano kao 450.
-- **Spisak je dugačak:** Manager nudi da unesete završni saldo za datum na sredini perioda. Pročitajte saldo tog dana sa svog izvoda i unesite ga. Polovina koja se slaže sada je usaglašena, pa provjeravate samo drugu polovinu. Ponavljajte to i uskoro ćete umjesto cijelog mjeseca gledati samo nekoliko dana.
+- **Lista je dugačka:** Manager nudi da unesete završni saldo za datum na sredini perioda. Pročitajte saldo tog dana sa svog izvoda i unesite ga. Polovina koja se slaže sada je usaglašena, pa provjeravate samo drugu polovinu. Ponavljajte to i uskoro ćete umjesto cijelog mjeseca gledati samo nekoliko dana.
 - **Neslaganje postoji još od nekog ranijeg izvoda:** prvo usaglasite raniji datum. Krenite naprijed od posljednjeg datuma koji je bio usaglašen.
 
 Kada otklonite uzrok, status se sam mijenja u `Reconciled`. Usaglašavanje ne morate uređivati.

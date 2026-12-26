@@ -1,6 +1,7 @@
 ---
 title: "Pardavimo sąskaitos faktūros"
 description: "Sukurkite sąskaitą faktūrą, supraskite kiekvieną formos parinktį ir išmokite skaityti sąskaitų faktūrų būsenas."
+sourceHash: "16e51014e493"
 ---
 Pardavimo sąskaita faktūra nurodo klientui, kiek jis jums skolingas ir iki kada turi sumokėti. Jūsų apskaitoje išrašymo dieną ji padaro du dalykus: užregistruoja pajamas ir užregistruoja, kad klientas jums skolingas.
 
@@ -27,7 +28,7 @@ Atidarykite skirtuką `Sales Invoices` ir spustelėkite `New Sales Invoice`.
 
 | Stulpelis | Ką įvesti |
 |---|---|
-| `Item` | Atsargų prekė, ne atsargų prekė arba rinkinys. Jį pasirinkus užpildomas aprašymas, kaina, sąskaita ir mokesčio kodas |
+| `Item` | Atsargų prekė, ne atsargų prekė arba rinkinys. Pasirinkus prekę ar rinkinį, užpildomas aprašymas, kaina, sąskaita ir mokesčio kodas |
 | `Account` | Eilutės pajamų sąskaita. Užpildoma, jei pasirinkote prekę |
 | `Description` | Už ką imate mokestį |
 | `Qty` | Kiekis |

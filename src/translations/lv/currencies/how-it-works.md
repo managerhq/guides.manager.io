@@ -1,6 +1,7 @@
 ---
 title: "Kā darbojas vairākas valūtas"
 description: "Ārvalstu valūtu pamatprincipi programmā Manager un rēķins eiro, ar kuru varat eksperimentēt."
+sourceHash: "e65e509fb28f"
 ---
 Ja strādājat tikai ar vienu valūtu, izlaidiet šo sadaļu. Ja jums ir bankas konts citā valūtā vai klienti vai piegādātāji, kuri izraksta rēķinus un maksā citā valūtā, lasiet tālāk.
 

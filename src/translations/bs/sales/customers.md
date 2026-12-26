@@ -1,6 +1,7 @@
 ---
 title: "Kupci"
 description: "Dodajte osobe i firme kojima prodajete na odgodu, pročitajte koliko vam svaka od njih duguje i šaljite izvode."
+sourceHash: "66e975dfe4be"
 ---
 Kupac je u Manageru neko kome šaljete fakture i ko plaća kasnije. Za nekoga ko plaća odmah ne treba vam evidencija kupca: unesite [priznanicu](/banking/receipts-and-payments/) i upišite njegovo ime.
 

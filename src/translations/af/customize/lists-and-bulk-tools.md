@@ -1,6 +1,7 @@
 ---
 title: "Lyste en grootmaatgereedskap"
 description: "Kies kolomme, stel verstekwaardes vir nuwe rekords, voer uit na 'n sigblad, en skep, verander of skrap baie rekords tegelyk."
+sourceHash: "38eaa623057d"
 ---
 Vier klein knoppies regs onder elke lys doen baie werk: `Edit columns`, `Form Defaults`, `Batch Operations` en `Copy to clipboard`.
 
@@ -42,7 +43,7 @@ Sorteer en soek werk saam: sorteer eers en soek dan, of andersom, en albei bly v
 
 ## Stap deur rekords
 
-Wanneer jy 'n rekord met `View` uit 'n lys oopmaak, neem pyltjies regs bo op die besigtigingskerm jou na die eerste, vorige, volgende en laaste rekord van daardie lys, sonder om daarheen terug te gaan. Tussen die pyltjies sien jy waar jy is, byvoorbeeld 5 / 51.
+Wanneer jy 'n rekord met `View` uit 'n lys oopmaak, neem pyltjies regs bo op die aansigskerm jou na die eerste, vorige, volgende en laaste rekord van daardie lys, sonder om daarheen terug te gaan. Tussen die pyltjies sien jy waar jy is, byvoorbeeld 5 / 51.
 
 Die pyltjies volg die lys soos dit was toe jy dit verlaat het, met jou soektog en sorteervolgorde. Soek na 'n kliënt op `Sales Invoices`, maak die eerste faktuur oop, en stap net deur daardie kliënt se fakture.
 
@@ -149,7 +150,7 @@ Tipiese gebruike: om 'n bankstaat te verwyder wat twee keer of in die verkeerde 
 
 ### Besigtig Bondel
 
-Wys die gekose dokumente een na die ander op 'n enkele bladsy. Druk die bladsy om hulle almal te druk: 'n maand se fakture, 'n betaallopie se betaaladviesstrokies, die dag se afleweringsnotas. Om een PDF van die hele klomp te kry, druk en kies jou rekenaar se drukker “Stoor as PDF”.
+Wys die gekose dokumente een na die ander op 'n enkele bladsy. Druk die bladsy om hulle almal te druk: 'n maand se fakture, 'n betaallopie se betaalstrokies, die dag se afleweringsnotas. Om een PDF van die hele klomp te kry, druk en kies jou rekenaar se drukker “Stoor as PDF”.
 
 ::: example
 'n Kliënt het opgehou betaal. Soek op `Sales Invoices` na sy naam, kies `Batch View`, merk die agterstallige fakture, en druk een stel afskrifte om saam met jou herinnering te stuur.
@@ -157,7 +158,7 @@ Wys die gekose dokumente een na die ander op 'n enkele bladsy. Druk die bladsy o
 
 ## Kloon en Kopieer na
 
-Op 'n dokument se besigtigingskerm:
+Op 'n dokument se aansigskerm:
 
 - `Clone` begin 'n nuwe dokument van dieselfde soort met dieselfde inhoud.
 - `Copy to` begin 'n dokument van 'n ander soort daaruit: kwotasie na bestelling, bestelling na faktuur, faktuur na kredietnota, faktuur na kwitansie, enige dokument na 'n herhalende transaksie.
@@ -168,7 +169,7 @@ Nie een van die twee stoor iets voordat jy `Create` klik nie, dus kan jy eers di
 
 `Copy to` lys slegs soorte dokumente waarvan die oortjie aangeskakel is. Wanneer items van 'n verkoopsdokument na 'n aankoopsdokument gekopieer word, of andersom, gaan die pryse en rekeninge op die nuwe dokument na.
 
-Verslae het ook `Clone`. Dit kopieer die verslag se instellings, nie sy syfers nie: kloon die vorige tydperk se verslag en verander die datums.
+Verslae het ook `Clone`. Dit kopieer die verslag se verstellings, nie sy syfers nie: kloon die vorige tydperk se verslag en verander die datums.
 
 ## Berekeninge in getalvelde
 
@@ -178,9 +179,9 @@ Totale op die vorm word bygewerk terwyl jy tik. As die berekening nie volledig o
 
 ## Aanhangsels
 
-Op die besigtigingskerm van 'n dokument, en van rekords soos kliënte, verskaffers en voorraaditems, kan jy lêers aanheg: 'n geskandeerde rekening, 'n getekende kontrak, 'n foto van 'n kwitansie.
+Op die aansigskerm van 'n dokument, en van rekords soos kliënte, verskaffers en voorraaditems, kan jy lêers aanheg: 'n geskandeerde rekening, 'n getekende kontrak, 'n foto van 'n kwitansie.
 
-- Om een by te voeg, klik `New Attachment` onderaan die besigtigingskerm en kies die lêer, of sleep die lêer na daardie area.
+- Om een by te voeg, klik `New Attachment` onderaan die aansigskerm en kies die lêer, of sleep die lêer na daardie area.
 - Klik 'n aanhangsel se naam om dit oop te maak. As jy dit van die rekord verwyder, raak dit nie die oorspronklike lêer op jou rekenaar nie.
 - `Attachments` regs bo in die besigheid lys elke aangehegte lêer met die rekord waaraan dit behoort. Gebruik `Edit` daar om een te hernoem.
 - Wanneer jy 'n dokument [e-pos](/customize/email/), kan jy sy aanhangsels saamstuur.

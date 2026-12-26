@@ -1,6 +1,7 @@
 ---
 title: "Manager vir rekenmeesters"
 description: "Wat anders is aan Manager as jy reeds dubbelinskrywing ken. Die grootboek, kontrolerekeninge, jaareinde en die dinge wat jou sal verras."
+sourceHash: "4dc3ee6ed1d7"
 ---
 As jy al ander rekeningkundige pakkette gebruik het, sal die meeste van Manager bekend voel. 'n Paar ontwerpbesluite verskil egter genoeg dat dit die moeite werd is om hulle te ken voordat jy begin. Hierdie bladsy lys hulle en verwys na die besonderhede.
 
@@ -13,11 +14,11 @@ Die gevolge:
 - **Geen boekingstap, geen bondels, geen ongeboekte toestand nie.** 'n Gestoorde dokument is in die grootboek.
 - **Wysigings herboek die verlede.** As jy 'n ou faktuur, die rekening agter 'n voorraaditem, 'n kliënt se kontrolerekening of die koers van 'n belastingkode verander, verander die grootboek vir elke transaksie wat geraak word, op die oorspronklike datums.
 - **Skrapping laat geen omkeerinskrywing agter nie.** Die ouditspoor is die skerm `History`, wat elke skepping, wysiging en skrapping met die waardes voor en na aanteken, nie 'n ketting van omkerings nie.
-- **Die integriteit van periodes is jou verantwoordelikheid.** Gebruik die [sluitdatum](/accountants/lock-date/) sodra daar oor 'n periode verslag gedoen is.
+- **Die integriteit van tydperke is jou verantwoordelikheid.** Gebruik die [sluitdatum](/accountants/lock-date/) sodra daar oor 'n tydperk verslag gedoen is.
 
 ## Daar is geen jaareindafsluiting nie
 
-Wins-en-verliesrekeninge word nooit na ekwiteit afgesluit nie. Elke boeking na 'n wins-en-verliesrekening word op dieselfde oomblik by `Retained earnings` op die balansstaat ingereken. 'n Balansstaat op enige datum toon dus teruggehoue verdienste met die resultaat tot op daardie datum ingesluit, en dit balanseer altyd.
+Inkomstestaatrekeninge word nooit na eienaarsbelang afgesluit nie. Elke boeking na 'n inkomstestaatrekening word op dieselfde oomblik by `Retained earnings` op die balansstaat ingereken. 'n Balansstaat op enige datum toon dus teruggehoue verdienste met die resultaat tot op daardie datum ingesluit, en dit balanseer altyd.
 
 'n Inkomstestaat tel bloot die inkomste- en uitgawerekeninge tussen twee datums op. 'n Nuwe jaar begin by nul omdat jy nuwe datums kies. Sien [Jaareinde](/accountants/year-end/).
 
@@ -31,7 +32,7 @@ Kliënte, verskaffers, bankrekeninge, werknemers, voorraaditems, vaste bates, be
 
 ## Die tabel van rekeninge begin byna leeg
 
-Daar is geen sjabloon vir die tabel van rekeninge nie en geen veld vir 'n rekening se “tipe” nie. 'n Rekening se aard kom van waar jy dit plaas: aan die balansstaatkant onder `Assets`, `Liabilities` of `Equity`, of aan die wins-en-verlieskant in 'n inkomste- of uitgawegroep. Jy bou self die uitleg van die inkomstestaat met groepe en subtotale. Sien [Tabel van rekeninge](/accountants/chart-of-accounts/).
+Daar is geen sjabloon vir die tabel van rekeninge nie en geen veld vir 'n rekening se “tipe” nie. 'n Rekening se aard kom van waar jy dit plaas: aan die balansstaatkant onder `Assets`, `Liabilities` of `Equity`, of aan die inkomstestaatkant in 'n inkomste- of uitgawegroep. Jy bou self die uitleg van die inkomstestaat met groepe en subtotale. Sien [Tabel van rekeninge](/accountants/chart-of-accounts/).
 
 Rekeningkodes is opsioneel.
 
@@ -45,7 +46,7 @@ Die boeke word altyd op die toevallingsgrondslag gehou (Manager noem dit “Opge
 
 ## Betalings word outomaties toegewys tensy jy anders sê
 
-'n Kwitansie wat na `Accounts receivable` vir 'n kliënt geboek word sonder dat 'n faktuur gekies is, word toegepas op daardie kliënt se fakture, beginnende by die vroegste betaaldatum. Dieselfde geld vir verskaffers. Kies 'n faktuur op die lyn om dit te oorheers. Sien [Om betaal te word](/sales/getting-paid/).
+'n Kwitansie wat na `Accounts receivable` vir 'n kliënt geboek word sonder dat 'n faktuur gekies is, word toegepas op daardie kliënt se fakture, beginnende by die vroegste vervaldatum. Dieselfde geld vir verskaffers. Kies 'n faktuur op die lyn om dit te oorheers. Sien [Om betaal te word](/sales/getting-paid/).
 
 ## Buitelandse valuta word in verslae herwaardeer, nooit deur 'n inskrywing nie
 
@@ -55,7 +56,7 @@ Saldo's in buitelandse valuta (bankrekeninge, kliënte, verskaffers, werknemers,
 
 Voorraad word deurlopend bygehou. Aankope debiteer `Inventory on hand`. Verkope boek die koste van verkope op die faktuurdatum teen 'n gedateerde eenheidskoste. Daardie eenheidskostes word nie outomaties bygehou nie: jy voer `Inventory Cost Correction` uit, wat 'n bewegende geweegde gemiddelde uit die transaksiegeskiedenis bereken en hulle bywerk. Totdat jy dit doen, boek verkope van 'n item sonder eenheidskoste 'n koste van nul. Sien [Voorraadkosteberekening](/inventory/costing/).
 
-Hoeveelhede word in twee dimensies nagespoor, eienaarskap en fisiese ligging, sodat goedere wat gefaktureer maar nog nie afgelewer is nie, sigbaar is. Sien [Die hoeveelhede wat Manager naspoor](/inventory/quantities/).
+Hoeveelhede word in twee dimensies nagespoor, eienaarskap en fisiese ligging, sodat goedere wat gefaktureer maar nog nie afgelewer is nie, sigbaar is. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
 
 ## Waardevermindering word ingevoer, nie geskeduleer nie
 
@@ -67,8 +68,8 @@ Openingsaldo's word onder `Settings` → `Starting Balances` ingevoer. Hulle lê
 
 ## Om met kliënte te werk
 
-- 'n Kliënt op die desktop-uitgawe kan vir jou 'n rugsteunlêer stuur. Jy voer dit in, werk daaraan en stuur 'n rugsteun terug. Net een van julle behoort op 'n slag data in te voer.
-- Op die bediener- of wolk-uitgawe voeg die kliënt jou as 'n gebruiker by. Sien [Gebruikers en toestemmings](/admin/users-and-permissions/).
+- 'n Kliënt op die lessenaar-edisie kan vir jou 'n rugsteunlêer stuur. Jy voer dit in, werk daaraan en stuur 'n rugsteun terug. Net een van julle behoort op 'n slag data in te voer.
+- Op die bediener- of wolk-edisie voeg die kliënt jou as 'n gebruiker by. Sien [Gebruikers en toestemmings](/admin/users-and-permissions/).
 - Grootmaatwysigings word gedoen deur 'n lys na 'n sigblad te kopieer, dit te wysig en dit terug te plak. Sien [Lyste en grootmaatgereedskap](/customize/lists-and-bulk-tools/).
 
 ## Vinnige verwysing
@@ -79,5 +80,5 @@ Openingsaldo's word onder `Settings` → `Starting Balances` ingevoer. Hulle lê
 | Die grootboek vir een rekening sien | Klik op sy saldo op `Summary`, of `Reports` → `General Ledger Transactions` |
 | 'n Aansuiwering boek | `Journal Entries` |
 | Sien wat 'n dokument boek | [Wat elke transaksie boek](/reference/postings/) |
-| 'n Periode sluit | `Settings` → `Lock Date` |
+| 'n Tydperk sluit | `Settings` → `Lock Date` |
 | Sien wie wat verander het | `History`, regs bo binne die besigheid |

@@ -2,6 +2,7 @@
 title: "Pardavimo pasiūlymai ir pardavimų užsakymai"
 navTitle: "Pasiūlymai ir užsakymai"
 description: "Išsiųskite pasiūlymą, paverskite jį užsakymu, o paskui sąskaita faktūra. Kam skirtas kiekvienas dokumentas ir ką reiškia jo būsena."
+sourceHash: "a3e31f9e1ec4"
 ---
 Pasiūlymai ir užsakymai eina prieš sąskaitą faktūrą. Nei vieni, nei kiti jūsų apskaitos sąskaitų neveikia: jie fiksuoja ketinimus, o ne pardavimus.
 
@@ -72,7 +73,7 @@ Pardavimų užsakymas fiksuoja, kad klientas įsipareigojo pirkti. Naudingiausia
 | `Order Amount` | Užsakymo vertė |
 | `Invoice Amount` | Su juo susietų sąskaitų faktūrų bendra suma |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` arba `Invoiced` |
-| `Delivery Status` | Užsakymams su atsargų prekėmis: `Pending`, kol viskam išrašytos sąskaitos faktūros arba viskas pristatyta, tada `Delivered` |
+| `Delivery Status` | Užsakymams su atsargų prekėmis: `Pending`, kol ne viskam išrašytos sąskaitos faktūros ir ne viskas pristatyta, tada `Delivered` |
 
 Užsakymas baigtas, kai jo būsenos yra `Invoiced` ir `Delivered`. Užsakymo būsenos nieko nesako apie apmokėjimą: jis sekamas sąskaitoje faktūroje.
 

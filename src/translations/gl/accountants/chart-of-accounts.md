@@ -1,8 +1,9 @@
 ---
 title: "Plan de contas"
 description: "Como construír a túa lista de contas. Grupos, subtotais, as contas que Manager engade pola súa conta e como a estrutura determina os teus informes."
+sourceHash: "ec0c81c82ef0"
 ---
-O plan de contas é a lista de contas nas que se clasifican as túas transaccións. En Manager é tamén a estrutura da pestana `Summary`, do balance e da conta de perdas e ganancias: a orde que fixas aquí é a orde na que se mostran.
+O plan de contas é a lista de contas nas que se clasifican as túas transaccións. En Manager é tamén a estrutura da pestana `Summary`, do balance de situación e da conta de perdas e ganancias: a orde que fixas aquí é a orde na que se mostran.
 
 Ábreo en `Settings` → `Chart of Accounts`.
 
@@ -30,8 +31,8 @@ O plan de contas decide o que os teus informes che poden dicir, así que dedíca
 - **Fai contas que duren.** Unha conta que ten transaccións non se pode eliminar. «Eventos» é unha boa conta. «Cea benéfica 2026» non o é: seguirá nos teus estados financeiros anos despois. Usa un [proxecto](/accountants/divisions-and-projects/) para os traballos puntuais, e nunca fagas unha conta por cliente.
 - **Anota que vai onde.** Unha liña por conta, dicindo que transaccións lle corresponden, axuda a quen leve a contabilidade despois de ti.
 
-::: tip Próbao nun negocio de proba
-Crea un segundo negocio, constrúe alí o plan de contas e introduce unhas cantas transaccións típicas. Mira `Summary` e os informes. Desbotar un negocio de proba é máis doado que reorganizar unha contabilidade real.
+::: tip Próbao nunha empresa de proba
+Crea unha segunda empresa, constrúe alí o plan de contas e introduce unhas cantas transaccións típicas. Mira `Summary` e os informes. Desbotar unha empresa de proba é máis doado que reorganizar unha contabilidade real.
 :::
 
 ## Engadir unha conta de ingresos ou de gastos
@@ -92,7 +93,7 @@ Antes de crear unha conta de balance, comproba que Manager non teña xa unha fun
 Cada unha delas leva un saldo por conta bancaria, cliente, activo ou persoa, cousa que unha conta simple non pode facer.
 
 ::: warning Non fagas a túa propia conta «Contas a cobrar»
-Se creas unha conta simple con ese nome, Manager non pode vincular as facturas de venda cos clientes, clasificar por antigüidade o que se debe, nin aplicar un anticipo ou un pago en exceso a unha factura. O mesmo vale para unha «Contas a pagar» caseira. Engade un cliente ou un provedor e aparece a conta de verdade.
+Se creas unha conta simple con ese nome, Manager non pode vincular as facturas de venda cos clientes, clasificar por antigüidade o que se debe, nin aplicar un anticipo ou un pagamento en exceso a unha factura. O mesmo vale para unha «Contas a pagar» caseira. Engade un cliente ou un provedor e aparece a conta de verdade.
 :::
 
 ## Contas que Manager engade por ti
@@ -106,7 +107,7 @@ Cando comezas a usar unha función, as contas que necesita aparecen no plan de c
 | `Accounts receivable` | Engades un cliente |
 | `Accounts payable` | Engades un provedor |
 | `Inventory on hand`, `Inventory - sales`, `Inventory - cost` | Engades un artigo de inventario |
-| `Tax payable` | Engades un código de imposto cunha taxa |
+| `Tax payable` | Engades un código de imposto cun tipo |
 | `Employee clearing account` | Engades un empregado |
 | `Fixed assets, at cost`, `Fixed assets, accumulated depreciation`, `Fixed assets - depreciation` | Engades un activo fixo |
 | `Capital Accounts` | Engades unha conta de capital |
@@ -125,7 +126,7 @@ Usa as frechas de cada fila para mover contas e grupos. A orde de aquí é a ord
 ## Cambiar o plan de contas máis adiante
 
 - **Renomear ou mover** unha conta é seguro en calquera momento. Os informes de períodos anteriores usan o nome e o lugar novos, porque o libro maior se calcula de novo cada vez.
-- **Fusionar** dúas contas: non hai botón para fusionar. Usa `Batch Recode` nas pestanas que conteñen transaccións, ou unha busca con recodificación, para pasar as transaccións dunha conta á outra, e despois elimina a que quedou baleira. Consulta [Listas e ferramentas masivas](/customize/lists-and-bulk-tools/).
+- **Fusionar** dúas contas: non hai botón para fusionar. Usa `Batch Recode` nas pestanas que conteñen transaccións, ou unha busca con recodificación, para pasar as transaccións dunha conta á outra, e despois elimina a que quedou baleira. Consulta [Listas e ferramentas en lote](/customize/lists-and-bulk-tools/).
 - **Eliminar** unha conta só funciona cando nada a usa. Se non, márcaa como `Inactive`.
 
 ## Plans de contas xa feitos

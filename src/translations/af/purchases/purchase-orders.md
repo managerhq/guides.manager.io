@@ -2,6 +2,7 @@
 title: "Aankoopkwotasies, bestellings en goedere-ontvangste"
 navTitle: "Bestellings en goedere-ontvangste"
 description: "Vra verskaffers vir pryse, plaas bestellings, en teken goedere wat aankom afsonderlik van die faktuur aan."
+sourceHash: "a1ae255f2e3c"
 ---
 Hierdie drie dokumente omring die aankoopsfaktuur. Nie een van hulle raak jou rekeninge nie.
 
@@ -12,7 +13,7 @@ Hierdie drie dokumente omring die aankoopsfaktuur. Nie een van hulle raak jou re
 | Aankoopsfaktuur | “Ons skuld die verskaffer” | Ja | Ja |
 | Goedere-ontvangs | “Die goedere het aangekom” | Nee | Ja |
 
-Gebruik net wat jy nodig het. 'n Onderneming wat oor die toonbank koop, het nie een van hulle nodig nie.
+Gebruik net wat jy nodig het. 'n Besigheid wat oor die toonbank koop, het nie een van hulle nodig nie.
 
 ## Die ketting
 

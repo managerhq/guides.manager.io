@@ -1,6 +1,7 @@
 ---
 title: "Afdráttarskattur"
 description: "Þegar viðskiptamenn þurfa að halda eftir hluta af því sem þeir skulda þér og greiða hann ríkinu, eða þú þarft að gera það sama gagnvart birgjum."
+sourceHash: "342a3184fd9f"
 ---
 Í sumum löndum þarf greiðandi reiknings að halda eftir tiltekinni prósentu og greiða hana skattyfirvöldum fyrir hönd birgisins. Birgirinn fær minna greitt í peningum og fær vottorð til að geta nýtt skattinn sem inneign.
 

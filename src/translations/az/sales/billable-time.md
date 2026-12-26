@@ -2,6 +2,7 @@
 title: "Ödənişli iş vaxtı və alıcı tərəfindən qarşılanan xərclər"
 navTitle: "Ödənişli iş vaxtı və xərclər"
 description: "İşlədiyiniz saatları və alıcının adından ödədiyiniz xərcləri yarandıqca qeyd edin, sonra isə bir addımla onlara faktura yazın."
+sourceHash: "ae06c467bf8b"
 ---
 Haqqı saat hesabı ilə alırsınızsa və ya alıcının xərclərini ödəyib sonra ona faktura yazırsınızsa, bu məbləğləri faktura yazana qədər toplamaq üçün bir yer lazımdır. Manager-də hər biri üçün belə bir yer var.
 
@@ -9,13 +10,13 @@ Haqqı saat hesabı ilə alırsınızsa və ya alıcının xərclərini ödəyib
 
 ### Quraşdırın
 
-`Billable Time` vərəqini `Customize` vasitəsilə aktivləşdirin. Alıcının adi saat haqqı varsa, onu alıcının kartında `Autofill` → `Billable Time` → `Hourly rate` sahəsinə daxil edin.
+`Billable Time` tabını `Customize` vasitəsilə aktivləşdirin. Alıcının adi saat haqqı varsa, onu alıcının kartında `Autofill` → `Billable Time` → `Hourly rate` xanasına daxil edin.
 
 ### Vaxtı qeyd edin
 
-`Billable Time` vərəqini açın və `New Billable Time` düyməsini basın.
+`Billable Time` tabını açın və `New Billable Time` düyməsini basın.
 
-| Sahə | Nə daxil etməli |
+| Xana | Nə daxil etməli |
 |---|---|
 | `Date` | İşin görüldüyü gün |
 | `Customer` | İş kimin üçün görülüb |
@@ -26,11 +27,11 @@ Haqqı saat hesabı ilə alırsınızsa və ya alıcının xərclərini ödəyib
 
 Ödənişli iş vaxtı haqqı alınacaq işin qeydidir. O, iş vaxtının uçotu cədvəli deyil: başlama və bitmə vaxtları yoxdur və əmək haqqı hesablamalarına ötürülmür.
 
-İşi kimin gördüyünü və ya hansı növ iş olduğunu qeyd etmək üçün ödənişli iş vaxtına [fərdi xanalar](/customize/custom-fields/) əlavə edin, məsələn, əməkdaşın adını və ya xidmət növlərinin siyahısını. Onlar vərəqdə sütun kimi göstərilə bilər; orada onlara görə axtarış aparmaq və çeşidləmək olur.
+İşi kimin gördüyünü və ya hansı növ iş olduğunu qeyd etmək üçün ödənişli iş vaxtına [fərdi xanalar](/customize/custom-fields/) əlavə edin, məsələn, əməkdaşın adını və ya xidmət növlərinin siyahısını. Onlar tabda sütun kimi göstərilə bilər; orada onlara görə axtarış aparmaq və çeşidləmək olur.
 
 ### Faktura yazın
 
-1. `Customers` vərəqini açın. `Uninvoiced` sütunu hər alıcı üzrə hələ faktura yazılmamış vaxtın dəyərini göstərir.
+1. `Customers` tabını açın. `Uninvoiced` sütunu hər alıcı üzrə hələ faktura yazılmamış vaxtın dəyərini göstərir.
 2. Məbləğə klikləyin. Manager qeydləri sadalayır.
 3. Faktura yazılacaq qeydləri işarələyin və `New Sales Invoice` düyməsini basın.
 
@@ -42,7 +43,7 @@ Bu, adi fakturadır. Göndərməzdən əvvəl başqa sətirlər əlavə etmək, 
 
 | Nə vaxt | Nə etməli |
 |---|---|
-| Fakturadan əvvəl, ona heç vaxt faktura yazmayacaqsınız | Qeydi redaktə edin və `Status` sahəsində `Written-off` seçin |
+| Fakturadan əvvəl, ona heç vaxt faktura yazmayacaqsınız | Qeydi redaktə edin və `Status` xanasında `Written-off` seçin |
 | Fakturadan əvvəl, bir hissəsinə faktura yazacaqsınız | Qeydi redaktə edin və vaxtı və ya saat haqqını azaldın |
 | Faktura yazarkən | Yeni fakturanı redaktə edin və qiyməti aşağı salın və ya sətirdə `Discount` daxil edin |
 | Fakturadan sonra | Sətri `Billable time - invoiced` hesabına yazılan və fakturası seçilmiş [kredit not](/sales/credit-notes/). Alıcı sadəcə ödəyə bilmirsə, bunun əvəzinə borcu silin: bax [Jurnal yazılışları](/accountants/journal-entries/) |
@@ -62,14 +63,14 @@ Bu, adi fakturadır. Göndərməzdən əvvəl başqa sətirlər əlavə etmək, 
 
 300 məbləğində qeyd daxil ediləndə:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | İş Vaxtı üçün Alıcıdan alınan ödəniş (aktiv) | 300.00 | |
 | İş Vaxtı üçün Alıcıdan alınan ödəniş - hərəkət (gəlir) | | 300.00 |
 
 Ona faktura yazılanda bu yazılış faktura tarixində geri çevrilir və faktura sətri `Billable time - invoiced` hesabının kreditinə yazılır:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları | 300.00 | |
 | Fakturalı vaxt - Hesab-Faktura yazılmışdı (gəlir) | | 300.00 |
@@ -81,7 +82,7 @@ Ona faktura yazılanda bu yazılış faktura tarixində geri çevrilir və faktu
 Fakturada qiyməti dəyişsəniz, yalnız `Billable time - invoiced` sətri dəyişir. Geri çevirmə həmişə qeyd edilmiş 300 məbləğində olur. Vaxta 250 məbləğində faktura yazsanız, gəlir sonda 250 olur: əvvəl tanınmış 300, çıxılsın geri çevrilmiş 300, üstəgəl faktura yazılmış 250.
 :::
 
-Sadə dillə desək: faktura yazılmamış vaxt `Summary` vərəqinizdə aktiv kimi göstərilir və artıq gəlir sayılır.
+Sadə dillə desək: faktura yazılmamış vaxt `Summary` tabınızda aktiv kimi göstərilir və artıq gəlir sayılır.
 
 `Reports` → `Billable Time Summary` alıcılar üzrə yekunları verir.
 
@@ -95,11 +96,11 @@ Alıcı tərəfindən qarşılanan xərc alıcı üçün ödədiyiniz və sonra 
 
 ### Xərci qeyd edin
 
-Xərc üzrə ödəməni, alış fakturasını və ya xərc iddiasını qeyd edərkən sətirdə hesab kimi `Billable expenses` seçin, sonra `Customer` sahəsində alıcını seçin.
+Xərc üzrə ödəməni, alış fakturasını və ya xərc iddiasını qeyd edərkən sətirdə hesab kimi `Billable expenses` seçin, sonra `Customer` xanasında alıcını seçin.
 
 Bu mərhələdə xərc sizin öz xərciniz deyil. O, mühasibat balansında geri alınacaq məbləğ kimi durur.
 
-Eyni şeyi jurnal yazılışının sətrində də edə bilərsiniz. Alıcının hesabına keçirdiyiniz xərc üzrə təchizatçıdan gələn [debit not](/purchases/debit-notes/) da `Billable expenses` hesabına və eyni alıcıya yazılır. O, alıcıya ötürüləcək mənfi məbləğ kimi göstərilir.
+Eyni şeyi jurnal yazılışının (Manager-də «Birbaşa Müxabirləşmə») sətrində də edə bilərsiniz. Alıcının hesabına keçirdiyiniz xərc üzrə təchizatçıdan gələn [debit not](/purchases/debit-notes/) da `Billable expenses` hesabına və eyni alıcıya yazılır. O, alıcıya ötürüləcək mənfi məbləğ kimi göstərilir.
 
 ::: note Xərcdən vergi
 - **Geri ala bildiyiniz vergi** (alışlarınız üzrə ƏDV və ya GST): alış sətrində vergi kodundan həmişəki kimi istifadə edin. Vergi vergi hesabınıza gedir və yalnız xalis xərc alıcıdan tutulacaq məbləğə düşür.
@@ -108,7 +109,7 @@ Eyni şeyi jurnal yazılışının sətrində də edə bilərsiniz. Alıcının 
 
 ### Faktura yazın
 
-Xərc `Customers` vərəqində ödənişli iş vaxtı ilə birlikdə eyni `Uninvoiced` sütununda görünür. Məbləğə klikləyin, xərcləri işarələyin və `New Sales Invoice` düyməsini basın.
+Xərc `Customers` tabında ödənişli iş vaxtı ilə birlikdə eyni `Uninvoiced` sütununda görünür. Məbləğə klikləyin, xərcləri işarələyin və `New Sales Invoice` düyməsini basın.
 
 ::: accountant
 Faktura yazılanda faktura sətri `Billable expenses - invoiced` hesabının (gəlir) kreditinə yazılır, ilkin xərc isə `Billable expenses` aktivindən `Billable expenses - cost` hesabına (xərc) keçirilir. Bundan sonra mənfəət və zərər hesabatı alıcıdan tutulan məbləği və onun maya dəyərini ayrı-ayrı sətirlərdə göstərir.
@@ -136,8 +137,8 @@ Alıcı üçün materiallara 350 ödəmisiniz və ona 400 məbləğində faktura
 
 `Uninvoiced` siyahısı təhlükəsiz yoldur. Alıcıdan tutulacaq məbləği fakturaya özünüz yazırsınızsa, sətirdə hesab kimi `Billable expenses - invoiced` seçin. Sonra Manager-ə onun hansı xərcə aid olduğunu bildirin:
 
-- **Xərc artıq qeyd edilib.** Ödəməni və ya alış fakturasını redaktə edin. `Billable expenses` sətrində `Invoice` sahəsini `Uninvoiced` əvəzinə həmin satış fakturasına dəyişin.
-- **Xərc sonra yaranacaq.** Onu qeyd edərkən `Billable expenses` hesabını, alıcını və `Invoice` sahəsində həmin satış fakturasını seçin.
+- **Xərc artıq qeyd edilib.** Ödəməni və ya alış fakturasını redaktə edin. `Billable expenses` sətrində `Invoice` xanasını `Uninvoiced` əvəzinə həmin satış fakturasına dəyişin.
+- **Xərc sonra yaranacaq.** Onu qeyd edərkən `Billable expenses` hesabını, alıcını və `Invoice` xanasında həmin satış fakturasını seçin.
 
 ::: warning
 Bunu etməsəniz, xərc sanki hələ faktura yazılmalıymış kimi `Billable expenses` hesabında qalır. Onu əlaqələndirənə qədər həm aktivləriniz, həm də mənfəətiniz şişirdilmiş olur.

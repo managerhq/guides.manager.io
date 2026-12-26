@@ -1,6 +1,7 @@
 ---
 title: "Bankovni i gotovinski računi"
 description: "Dodajte svoje bankovne račune, kase i kreditne kartice i saznajte šta znače salda koja Manager prikazuje za svaki od njih."
+sourceHash: "cf1b30d7cb99"
 ---
 Bankovni ili gotovinski račun u Manageru je svako mjesto na kojem firma drži novac: tekući račun, štedni račun, kasa, priručna blagajna, platni servis kao što je PayPal ili kreditna kartica. Manager sa svima njima postupa na isti način.
 
@@ -21,7 +22,7 @@ Uključite karticu `Bank and Cash Accounts` pomoću opcije `Customize` ako to ve
 | `International Bank Account Number (IBAN)` | Označite da biste upisali IBAN |
 | `Can have pending transactions` | Označite za račune kod kojih se plaćanje može evidentirati prije nego što ga banka obradi. Objašnjeno u nastavku |
 | `Credit limit` | Označite da biste upisali dozvoljeno prekoračenje ili limit kreditne kartice |
-| `Inactive` | Sakriva zatvoreni račun sa spiskova |
+| `Inactive` | Sakriva zatvoreni račun s lista |
 
 Novi račun ima saldo nula. Da biste unijeli novac koji se već nalazi na njemu, idite na `Settings` → `Starting Balances` → `Bank and Cash Accounts`. Pogledajte [Početna stanja](/accountants/starting-balances/).
 

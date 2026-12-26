@@ -1,10 +1,11 @@
 ---
 title: "Šta je Manager?"
 description: "Šta Manager radi, tri izdanja u kojima dolazi i koje odabrati."
+sourceHash: "f8ae63982c3d"
 ---
-Manager je računovodstveni program za male firme. Njime šaljete račune, evidentirate šta trošite, pratite ko vam duguje i kome vi dugujete, vodite zalihe i plate te izrađujete izvještaje koje traže vaš računovođa i porezna uprava.
+Manager je računovodstveni program za male firme. Njime šaljete fakture, evidentirate šta trošite, pratite ko vam duguje i kome vi dugujete, vodite zalihe i plate te izrađujete izvještaje koje traže vaš računovođa i porezna uprava.
 
-U osnovi je to potpun sistem dvojnog knjigovodstva. Na površini radite s običnim poslovnim dokumentima: priznanicama, isplatama, računima, platnim listama. Manager svaki dokument umjesto vas pretvara u knjiženja.
+U osnovi je to potpun sistem dvojnog knjigovodstva. Na površini radite s običnim poslovnim dokumentima: priznanicama, isplatama, fakturama, platnim listama. Manager svaki dokument umjesto vas pretvara u knjiženja.
 
 ## Šta njime možete raditi
 

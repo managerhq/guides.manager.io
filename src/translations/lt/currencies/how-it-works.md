@@ -1,6 +1,7 @@
 ---
 title: "Kaip veikia kelios valiutos"
 description: "Pagrindinės užsienio valiutų programoje Manager idėjos ir sąskaita faktūra eurais, su kuria galite eksperimentuoti."
+sourceHash: "e65e509fb28f"
 ---
 Jei visada dirbate tik viena valiuta, šį skyrių praleiskite. Jei turite banko sąskaitą kita valiuta arba klientų ar tiekėjų, kurie sąskaitas faktūras išrašo ir moka kita valiuta, skaitykite toliau.
 

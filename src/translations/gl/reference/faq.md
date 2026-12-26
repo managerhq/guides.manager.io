@@ -2,6 +2,7 @@
 title: "Preguntas e problemas frecuentes"
 navTitle: "Preguntas frecuentes"
 description: "Respostas breves ás preguntas que máis se fan, cada unha cunha ligazón á guía completa."
+sourceHash: "2faf14128f93"
 ---
 ## Primeiros pasos
 
@@ -9,9 +10,9 @@ description: "Respostas breves ás preguntas que máis se fan, cada unha cunha l
 
 **Onde están os meus datos?** Nun ficheiro por empresa, no cartafol `Manager.io` dentro do teu cartafol Documentos. Consulta [Mover unha empresa](/admin/moving-data/).
 
-**Onde está o botón de gardar?** Para a empresa non hai ningún. Cada formulario gárdase cando premes `Create` ou `Update`.
+**Onde está o botón de gardar?** Para a empresa non hai ningún. Cada formulario gárdase cando fas clic en `Create` ou `Update`.
 
-**Só vexo catro pestanas.** Preme `Customize` debaixo das pestanas e marca as que necesites. Consulta [Escolle as túas pestanas](/start/tabs/).
+**Só vexo catro pestanas.** Fai clic en `Customize` debaixo das pestanas e marca as que necesites. Consulta [Escolle as túas pestanas](/start/tabs/).
 
 **Non atopo un campo que menciona unha guía.** Os campos aparecen cando se poden usar. `Tax Code` necesita que exista un código de imposto; `Currency` necesita unha moeda estranxeira; `Division` necesita unha división; `Control account` necesita unha conta de control personalizada. Outros están detrás dun cadro de verificación do formulario.
 
@@ -19,9 +20,9 @@ description: "Respostas breves ás preguntas que máis se fan, cada unha cunha l
 
 ## A pestana Resumen
 
-**Hai unha conta chamada Temporal.** Algo está incompleto. Preme no saldo e corrixe cada transacción. Consulta [A conta Temporal](/accountants/suspense/).
+**Hai unha conta chamada Temporal.** Algo está incompleto. Fai clic no saldo e corrixe cada transacción. Consulta [A conta Temporal](/accountants/suspense/).
 
-**O beneficio parece demasiado alto.** Comproba, por esta orde: se o período do Resumen abrangue máis dun ano ([A pestana Resumen](/reports/summary/)); se hai préstamos ou diñeiro do propietario rexistrados como ingresos ([Nin ingreso nin gasto](/concepts/not-income-not-expense/)); se hai pagamentos de clientes rexistrados como vendas ademais da factura ([Cobrar](/sales/getting-paid/)); se hai artigos de inventario sen custo unitario ([Cálculo de custos do inventario](/inventory/costing/)).
+**O beneficio parece demasiado alto.** Comproba, por esta orde: se o período do Resumen abrangue máis dun ano ([A pestana Resumen](/reports/summary/)); se hai préstamos ou diñeiro do propietario rexistrados como ingresos ([Nin ingreso nin gasto](/concepts/not-income-not-expense/)); se hai pagamentos de clientes rexistrados como vendas ademais da factura ([Cobrar](/sales/getting-paid/)); se hai artigos de inventario sen custo unitario ([Cálculo do custo do inventario](/inventory/costing/)).
 
 **O beneficio parece demasiado baixo.** Equipamento ou existencias rexistrados como gasto; pagamentos a provedores rexistrados como gastos ademais da factura de compra; pagamentos de salarios rexistrados como gasto ademais da nómina.
 
@@ -35,7 +36,7 @@ description: "Respostas breves ás preguntas que máis se fan, cada unha cunha l
 
 ## Banco
 
-**O saldo de Manager non coincide co do meu banco.** Compara co extracto `Cleared balance`, non `Actual balance`, e despois fai a reconciliación. Consulta [Reconciliación bancaria](/banking/reconciliation/).
+**O saldo de Manager non coincide co do meu banco.** Compara co extracto `Cleared balance`, non `Actual balance`, e despois fai a conciliación. Consulta [Conciliación bancaria](/banking/reconciliation/).
 
 **Importei un extracto dúas veces.** As liñas coa mesma data e o mesmo importe que transaccións liquidadas xa existentes omítense, así que normalmente non se duplica nada. Consulta [Importar extractos bancarios](/banking/import-bank-statements/).
 
@@ -69,27 +70,27 @@ description: "Respostas breves ás preguntas que máis se fan, cada unha cunha l
 
 ## Inventario
 
-**A cantidade dispoñible nunca cambia.** Marca `Also acts as delivery note` nas facturas de venda e `Also acts as goods receipt` nas facturas de compra, ou usa notas de entrega e recibos de mercadorías. Consulta [As cantidades que controla Manager](/inventory/quantities/).
+**A cantidade en existencia (en Manager, «Cantidade dispoñible») nunca cambia.** Marca `Also acts as delivery note` nas facturas de venda e `Also acts as goods receipt` nas facturas de compra, ou usa notas de entrega e recibos de mercadorías. Consulta [As cantidades que controla Manager](/inventory/quantities/).
 
-**O custo das vendas é cero.** Executa `Inventory Cost Correction`. Consulta [Cálculo de custos do inventario](/inventory/costing/).
+**O custo das vendas é cero.** Executa `Inventory Cost Correction`. Consulta [Cálculo do custo do inventario](/inventory/costing/).
 
 **Hai un saldo en Liquidación negativa de inventario.** Consulta [Problemas de inventario](/inventory/troubleshooting/).
 
-**Que diferenza hai entre a cantidade dispoñible e a cantidade en propiedade?** A dispoñible é a que tes fisicamente contigo. A que está en propiedade é a que che pertence. Consulta [As cantidades que controla Manager](/inventory/quantities/).
+**Que diferenza hai entre a cantidade en existencia e a cantidade en propiedade?** A que está en existencia é a que tes fisicamente contigo. A que está en propiedade é a que che pertence. Consulta [As cantidades que controla Manager](/inventory/quantities/).
 
 ## Impostos
 
-**Engádese o imposto cando os meus prezos xa o inclúen.** Marca `Amounts are tax inclusive` na factura. Consulta [Impostos nas transaccións](/tax/tax-on-transactions/).
+**Engádese o imposto cando os meus prezos xa o inclúen.** Marca `Amounts are tax inclusive` na factura. Consulta [O imposto nas transaccións](/tax/tax-on-transactions/).
 
 **Como rexistro o pagamento da miña débeda tributaria?** Un pagamento a `Tax payable`, sen código de imposto. Consulta [Informes de impostos](/tax/tax-reports/).
 
-**Cambiou a taxa do imposto.** Crea un código de imposto novo. Non edites o antigo. Consulta [Códigos de imposto](/tax/tax-codes/).
+**Cambiou o tipo do imposto.** Crea un código de imposto novo. Non edites o antigo. Consulta [Códigos de imposto](/tax/tax-codes/).
 
-**Parte dun gasto é privada.** Divídeo en dúas liñas: a parte da empresa co código de imposto e a parte privada sen ningún, contabilizada ao propietario. Consulta [Impostos nas transaccións](/tax/tax-on-transactions/).
+**Parte dun gasto é privada.** Divídeo en dúas liñas: a parte da empresa co código de imposto e a parte privada sen ningún, contabilizada ao propietario. Consulta [O imposto nas transaccións](/tax/tax-on-transactions/).
 
 **Compro no estranxeiro e teño que declarar o imposto eu.** Usa un código de imposto que teña marcado `Reverse charged`. Consulta [Códigos de imposto](/tax/tax-codes/).
 
-**Un cliente pagou menos porque reteu imposto.** Rexistra a retención na factura de venda, non no recibo. Consulta [Retención de impostos](/tax/withholding-tax/).
+**Un cliente pagou menos porque reteu imposto.** Rexistra a retención na factura de venda, non no recibo. Consulta [Retencións fiscais](/tax/withholding-tax/).
 
 ## Nóminas
 
@@ -99,17 +100,17 @@ description: "Respostas breves ás preguntas que máis se fan, cada unha cunha l
 
 ## Moedas
 
-**Un saldo en moeda estranxeira mostra unha ganancia ou unha perda enorme.** Falta un tipo de cambio ou está invertido. Consulta [Ganancias e perdas por tipo de cambio](/currencies/gains-and-losses/).
+**Un saldo en moeda estranxeira mostra unha ganancia ou unha perda enorme.** Falta un tipo de cambio ou está invertido. Consulta [Ganancias e perdas por diferenzas de cambio](/currencies/gains-and-losses/).
 
 **Como facturo noutra moeda?** Establece `Currency` no cliente. Consulta [Configurar as moedas](/currencies/setup/).
 
 ## Datos
 
-**Como fago unha copia de seguridade?** `Backup`, na parte superior dereita da empresa. Consulta [Copia de seguridade e restauración](/admin/backup/).
+**Como fago unha copia de seguridade?** `Backup`, na parte superior dereita da empresa. Consulta [Copias de seguridade e restauración](/admin/backup/).
 
 **Eliminei algo por erro.** Mira en `History`. Consulta [Historial e actualizacións](/admin/history-and-updates/).
 
-**Como lle envío a miña contabilidade ao meu asesor contable?** Cun ficheiro de copia de seguridade, ou engadíndoo como usuario. Consulta [Mover unha empresa](/admin/moving-data/).
+**Como lle envío a miña contabilidade ao meu contable?** Cun ficheiro de copia de seguridade, ou engadíndoo como usuario. Consulta [Mover unha empresa](/admin/moving-data/).
 
 **Podo importar datos desde unha folla de cálculo?** Si, con `Batch Create`. Consulta [Listas e ferramentas en lote](/customize/lists-and-bulk-tools/).
 

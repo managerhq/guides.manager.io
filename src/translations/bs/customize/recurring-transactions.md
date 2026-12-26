@@ -1,8 +1,9 @@
 ---
 title: "Ponavljajuće transakcije"
 description: "Podesite prodajne fakture, račune nabavke, platne liste i unose u dnevnik koji se ponavljaju i kreirajte ih u svakom periodu s nekoliko klikova."
+sourceHash: "1a0ba54e5fab"
 ---
-Neke transakcije su iste svakog mjeseca: zakupnina, račun za paušalnu naknadu, plata, otplata kredita. Ponavljajuća transakcija je predložak s rasporedom. Kada neka dospije, Manager vas podsjeti i kreira dokument umjesto vas.
+Neke transakcije su iste svakog mjeseca: zakupnina, faktura za paušalnu naknadu, plata, otplata kredita. Ponavljajuća transakcija je predložak s rasporedom. Kada neka dospije, Manager vas podsjeti i kreira dokument umjesto vas.
 
 ## Šta se može ponavljati
 
@@ -23,7 +24,7 @@ Prodajne ponude, prodajne narudžbe, prodajne fakture, narudžbenice, računi na
 | Dan u mjesecu | Za mjesečne rasporede: isti dan svakog mjeseca ili posljednji dan |
 | Završava | `Until further notice` ili na određeni datum |
 
-Ostatak formulara isti je kao kod običnog dokumenta: kupac ili dobavljač, redovi, iznosi, šifre poreza. Ponavljajuće prodajne fakture imaju i rok plaćanja u danima.
+Ostatak obrasca isti je kao kod običnog dokumenta: kupac ili dobavljač, redovi, iznosi, šifre poreza. Ponavljajuće prodajne fakture imaju i rok plaćanja u danima.
 
 ## Kako se kreiraju
 

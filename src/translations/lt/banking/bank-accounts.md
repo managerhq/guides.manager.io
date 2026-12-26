@@ -1,6 +1,7 @@
 ---
 title: "Banko ir grynųjų pinigų sąskaitos"
 description: "Įtraukite savo banko sąskaitas, kasas ir kredito korteles ir išsiaiškinkite, ką reiškia kiekvienos sąskaitos likučiai, kuriuos rodo Manager."
+sourceHash: "cf1b30d7cb99"
 ---
 Banko arba grynųjų pinigų sąskaita programoje Manager yra bet kuri vieta, kurioje įmonė laiko pinigus: atsiskaitomoji sąskaita, taupomoji sąskaita, parduotuvės kasa, smulkių išlaidų kasa, mokėjimo paslauga, pavyzdžiui, PayPal, arba kredito kortelė. Manager su visomis jomis elgiasi vienodai.
 

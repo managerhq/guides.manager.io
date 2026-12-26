@@ -1,38 +1,39 @@
 ---
 title: "Xarici valyuta ilə əməliyyatlar"
 description: "Xarici valyuta ilə bağlı fakturalar, mədaxillər, ödəmələr və köçürmələr, o cümlədən xarici fakturanın əsas valyutalı bank hesabından ödənilməsi."
+sourceHash: "0b6732fe6993"
 ---
-Xarici valyuta ilə əməliyyatın daxil edilməsi hər hansı başqa əməliyyatın daxil edilməsi ilə eynidir, sadəcə bir-iki əlavə sahə olur. Hansı sahələrin görünəcəyi əməliyyatda iştirak edənlərin valyutalarından asılıdır.
+Xarici valyuta ilə əməliyyatın daxil edilməsi hər hansı başqa əməliyyatın daxil edilməsi ilə eynidir, sadəcə bir-iki əlavə xana olur. Hansı xanaların görünəcəyi əməliyyatda iştirak edənlərin valyutalarından asılıdır.
 
 ## Hər iki tərəfdə eyni valyuta
 
 Avro alıcısı avro bank hesabınıza ödəyir. Avro təchizatçısına həmin hesabdan ödənilir.
 
-Sənəd avro ilədir. Yuxarıda `Exchange rate` sahəsi görünür.
+Sənəd avro ilədir. Yuxarıda `Exchange rate` xanası görünür.
 
 - Onu boş saxlasanız, Manager `Exchange Rates` cədvəlinizdən sənədin tarixinə və ya ondan əvvələ olan ən son məzənnəni doldurur.
 - Yaxud faktiki məzənnəni yazın.
 
 Məzənnə sənəddə saxlanılır və onunla qalır. Cədvəli sonradan dəyişmək saxlanılmış sənədləri dəyişmir.
 
-Eyni şey fakturalara da aiddir: avro alıcısına satış fakturası avro ilədir və onun `Exchange rate` sahəsi var.
+Eyni şey fakturalara da aiddir: avro alıcısına satış fakturası avro ilədir və onun `Exchange rate` xanası var.
 
-## Müxtəlif valyutalar: valyuta məbləği sahəsi
+## Müxtəlif valyutalar: valyuta məbləği xanası
 
 Çox vaxt iki tərəf müxtəlif valyutalarda olur. Avro alıcısı ödəyir, pul isə dollar bank hesabınıza dollarla daxil olur.
 
-Sətrin hesabı valyutası sənədin valyutasından fərqlənən birinə aiddirsə, həmin sətirdə digər valyutanın kodu ilə adlandırılmış əlavə sahə görünür. Gəlin onu **valyuta məbləği** adlandıraq.
+Sətrin hesabı valyutası sənədin valyutasından fərqlənən birinə aiddirsə, həmin sətirdə digər valyutanın kodu ilə adlandırılmış əlavə xana görünür. Gəlin onu **valyuta məbləği** adlandıraq.
 
 Bu halda hər iki məbləği daxil edirsiniz, yəni məhz bank çıxarışınızda və fakturada olan məlumatı:
 
-| Sahə | Daxil edin |
+| Xana | Daxil edin |
 |---|---|
 | Sətrin məbləği | Bank hesabında hərəkət edən məbləğ, bank hesabının valyutasında |
 | Valyuta məbləği | Bunun bağladığı məbləğ, alıcının və ya təchizatçının valyutasında |
 
 Məzənnə bu iki məbləğdən məlum olur. Onu heç vaxt özünüz hesablamalı olmursunuz.
 
-Bu sahə `Accounts receivable`, `Accounts payable`, `Employee clearing account` hesablarına, xüsusi hesablara və bank hesablarına aid sətirlərdə görünür.
+Bu xana `Accounts receivable`, `Accounts payable`, `Employee clearing account` hesablarına, özəl hesablara və bank hesablarına aid sətirlərdə görünür.
 
 ### Nümunə: dollar hesabına ödənilən avro fakturası
 
@@ -71,7 +72,7 @@ Manager sənədin tarixinə `Exchange Rates` cədvəlindən istifadə edərək �
 
 ## Öz hesablarınız arasında köçürmələr
 
-Müxtəlif valyutalardakı hesablar arasında [hesablararası köçürmədə](/banking/transfers/) `Received in` sahəsinin yanında ikinci `Amount` sahəsi görünür. Bir hesabdan nə qədər çıxdığını və digərinə nə qədər daxil olduğunu yazın.
+Müxtəlif valyutalardakı hesablar arasında [hesablararası köçürmədə](/banking/transfers/) `Received in` xanasının yanında ikinci `Amount` xanası görünür. Bir hesabdan nə qədər çıxdığını və digərinə nə qədər daxil olduğunu yazın.
 
 | Hesablar | Nə daxil edirsiniz |
 |---|---|
@@ -82,9 +83,9 @@ Müxtəlif valyutalardakı hesablar arasında [hesablararası köçürmədə](/b
 
 Bankınızın məzənnəsi adətən bazar məzənnəsindən pis olur və bank haqq da tuta bilər. Həqiqətən baş verəni qeydə alın: hesabınıza faktiki daxil olan və ya ondan çıxan məbləği. Bankın marjası heç bir əlavə iş görmədən `Foreign exchange gains (losses)` hesabına düşür. Çıxarışda ayrıca göstərilən haqq ayrıca ödəmədir, yaxud eyni ödəmədə bank xərcləri hesabına ikinci sətirdir.
 
-## Jurnal yazılışları və təhtəlhesab şəxsin xərc hesabatları
+## Jurnal yazılışları və xərc iddiaları
 
-Bu ikisinin öz `Currency` sahəsi var. Xarici valyutanı seçin və sənəddəki bütün məbləğlər həmin valyutada olacaq, sənədin `Exchange rate` sahəsindəki məzənnə ilə çevriləcək.
+Bu ikisinin (jurnal yazılışı Manager-də «Birbaşa Müxabirləşmə» adlanır) öz `Currency` xanası var. Xarici valyutanı seçin və sənəddəki bütün məbləğlər həmin valyutada olacaq, sənədin `Exchange rate` xanasındakı məzənnə ilə çevriləcək.
 
 ## Xarici valyuta ilə alınmış mal-material və əsas vəsaitlər
 

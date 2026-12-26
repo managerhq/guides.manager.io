@@ -1,6 +1,7 @@
 ---
 title: "Усе налады"
 description: "Даведнік: усё, што ёсць на ўкладцы «Налады», у тым парадку, у якім яно паказана, з тлумачэннем, што яно робіць, і кіраўніцтвам, дзе пра гэта расказана."
+sourceHash: "6cd77df801e3"
 ---
 Укладка `Settings` паказвае пліткі ў алфавітным парадку. Тыя, што выкарыстоўваюцца, знаходзяцца ўверсе; тыя, якімі вы яшчэ не карысталіся, паказаны бляклымі пад лініяй. Некаторыя з'яўляюцца толькі тады, калі ўключана ўкладка, ад якой яны залежаць.
 
@@ -8,13 +9,13 @@ description: "Даведнік: усё, што ёсць на ўкладцы «Н
 |---|---|---|---|
 | `Access Tokens` | Сакрэтныя ключы, якія дазваляюць іншым праграмам карыстацца API | | [API](/admin/api/) |
 | `Bank Rules` | Правілы, якія размяркоўваюць па рахунках імпартаваныя банкаўскія транзакцыі | `Receipts` або `Payments` | [Банкаўскія правілы](/banking/bank-rules/) |
-| `Billable Expenses` | Уключае ўлік выдаткаў, якія перавыстаўляюцца кліентам | `Customers` | [Час для аплаты і перавыстаўляныя выдаткі](/sales/billable-time/) |
+| `Billable Expenses` | Уключае ўлік выдаткаў да кампенсацыі | `Customers` | [Час для аплаты і выдаткі да кампенсацыі](/sales/billable-time/) |
 | `Business Details` | Назва, адрас і лагатып, якія друкуюцца ў дакументах | | [Усталяванне і стварэнне бізнесу](/start/install/) |
 | `Capital subaccounts` | Катэгорыі ўнутры кожнага рахунку капіталу, напрыклад выняцці ўласніка | `Capital Accounts` | [Рахункі капіталу](/assets/capital-accounts/) |
 | `Cash Flow Statement Groups` | Групы для справаздачы аб руху грашовых сродкаў | `Bank and Cash Accounts` | [Фінансавая справаздачнасць](/reports/financial-statements/) |
 | `Chart of Accounts` | Вашы рахункі, групы і вынікі | | [План рахункаў](/accountants/chart-of-accounts/) |
 | `Control Accounts` | Дадатковыя кантрольныя рахункі, каб падзяліць дапаможныя кнігі ў балансе | Адпаведная ўкладка | [Кантрольныя рахункі](/accountants/control-accounts/) |
-| `Currencies` | Базавая валюта, замежныя валюты, курсы валют | | [Наладжванне валют](/currencies/setup/) |
+| `Currencies` | Базавая валюта, замежныя валюты, курсы валют | | [Налада валют](/currencies/setup/) |
 | `Custom Buttons` | Кнопкі, якія адкрываюць пашырэнне на выбраным экране | | [Пашырэнні](/customize/extensions/) |
 | `Custom Fields` | Вашы ўласныя палі ў формах | | [Карыстальніцкія палі](/customize/custom-fields/) |
 | `Customer Portals` | Анлайн-доступ кліента да яго ўласных дакументаў | `Customers` | [Кліенты](/sales/customers/) |
@@ -24,20 +25,20 @@ description: "Даведнік: усё, што ёсць на ўкладцы «Н
 | `Expense Claim Payers` | Людзі, апрача супрацоўнікаў і ўласнікаў, якія аплачваюць выдаткі з уласных грошай | `Expense Claims` | [Авансавыя справаздачы](/purchases/expense-claims/) |
 | `Footers` | Блокі тэксту для ніжняй часткі дакументаў | | [Тэмы і ніжнія калантытулы](/customize/themes-and-footers/) |
 | `Forecasts` | Прагнозныя даходы і выдаткі з інтэрвалам паўтарэння і тэмпам росту для справаздачы `Forecast Profit & Loss Statement` | | [Фінансавая справаздачнасць](/reports/financial-statements/#budgets-and-forecasts) |
-| `Inventory Kits` | Камплекты пазіцый, якія прадаюцца адным радком | `Inventory Items` | [Наборы і вытворчасць](/inventory/kits-and-production/) |
+| `Inventory Kits` | Камплекты пазіцый, якія прадаюцца адным радком | `Inventory Items` | [Наборы і заказы на вытворчасць](/inventory/kits-and-production/) |
 | `Inventory Locations` | Месцы, дзе захоўваюцца запасы | | [Месцы захоўвання, перамяшчэнні і спісанні](/inventory/locations-and-write-offs/) |
-| `Inventory Unit Costs` | Датаваныя значэнні сабекошту адзінкі, па якіх разлічваецца сабекошт продажаў; `Inventory Cost Correction` | `Inventory Items` | [Разлік сабекошту запасаў](/inventory/costing/) |
+| `Inventory Unit Costs` | Датаваныя значэнні сабекошту адзінкі, па якіх разлічваецца сабекошт продажаў; `Inventory Cost Correction` | `Inventory Items` | [Сабекошт запасаў](/inventory/costing/) |
 | `Investment Market Prices` | Датаваныя цэны, па якіх ацэньваюцца інвестыцыі | | [Інвестыцыі](/assets/investments/) |
 | `Lock Date` | Абараняе закрытыя перыяды ад змяненняў | | [Дата блакіроўкі](/accountants/lock-date/) |
 | `Non-inventory Items` | Пазіцыі радкоў для паслуг і збораў, якія можна выкарыстоўваць шматразова | | [Рахункі-фактуры па продажах](/sales/sales-invoices/) |
 | `Obsolete Features` | Функцыі, пакінутыя толькі дзеля таго, каб старыя бізнесы працавалі далей | | – |
-| `Payslip Items` | Налічэнні, утрыманні і ўзносы наймальніка | `Payslips` | [Разліковыя ведамасці](/payroll/payslips/) |
-| `Recurring Transactions` | Шаблоны дакументаў, якія паўтараюцца | | [Перыядычныя транзакцыі](/customize/recurring-transactions/) |
+| `Payslip Items` | Налічэнні, утрыманні і ўзносы наймальніка | `Payslips` | [Разліковыя лісткі](/payroll/payslips/) |
+| `Recurring Transactions` | Шаблоны дакументаў, якія паўтараюцца | | [Паўторныя транзакцыі](/customize/recurring-transactions/) |
 | `Starting Balances` | Пачатковыя застаткі пры пераходзе з іншай сістэмы | | [Пачатковыя застаткі](/accountants/starting-balances/) |
 | `Tax Codes` | Падатковыя стаўкі, якія прымяняюцца да радкоў | | [Коды падатку](/tax/tax-codes/) |
 | `Themes` | Макеты друкаваных дакументаў | | [Тэмы і ніжнія калантытулы](/customize/themes-and-footers/) |
 | `User Permissions` | Што кожны карыстальнік з абмежаванымі правамі можа рабіць у гэтым бізнесе | Серверная або воблачная версія | [Карыстальнікі і правы доступу](/admin/users-and-permissions/) |
-| `Web Services` | Загрузка курсаў валют | | [Наладжванне валют](/currencies/setup/) |
+| `Web Services` | Загрузка курсаў валют | | [Налада валют](/currencies/setup/) |
 | `Withholding tax` | Уключае ўтрыманы падатак да атрымання і да выплаты | | [Утрыманы падатак](/tax/withholding-tax/) |
 
 ## Налады, якія знаходзяцца ў іншых месцах

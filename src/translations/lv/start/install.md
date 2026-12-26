@@ -2,6 +2,7 @@
 title: "Instalējiet Manager un izveidojiet uzņēmumu"
 navTitle: "Instalēšana un uzņēmuma izveide"
 description: "Lejupielādējiet darbvirsmas izdevumu, instalējiet to, izveidojiet savu pirmo uzņēmumu un ievadiet tā datus."
+sourceHash: "33e4dbfb909d"
 ---
 Šajā ceļvedī izmantots bezmaksas darbvirsmas izdevums. Ja lietojat mākoņa vai servera izdevumu, pārejiet uzreiz uz sadaļu [Izveidojiet uzņēmumu](#create-a-business): no turienes viss ir vienādi.
 

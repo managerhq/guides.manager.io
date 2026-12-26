@@ -1,6 +1,7 @@
 ---
 title: "Piegādes pavadzīmes"
 description: "Reģistrējiet preču izsniegšanu no jūsu telpām atsevišķi no rēķina izrakstīšanas."
+sourceHash: "59d324a9d52e"
 ---
 Piegādes pavadzīmē ir uzskaitītas klientam nodotās preces. Tajā ir daudzumi, bet nav cenu. Tā ceļo kopā ar precēm, un klients to paraksta. Manager cilnē šos dokumentus sauc par „Piegādes Piezīmes”.
 

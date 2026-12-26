@@ -1,6 +1,7 @@
 ---
 title: "Finanšu pārskati"
 description: "Izveidojiet peļņas vai zaudējumu aprēķinu, bilanci, naudas plūsmas pārskatu un pašu kapitāla izmaiņu pārskatu ar salīdzinošajām kolonnām."
+sourceHash: "3a6493047119"
 ---
 Finanšu pārskati ir pārskati, ko iesniedzat īpašniekiem, bankām un nodokļu administrācijai. Tie atrodas cilnē `Reports` zem virsraksta `Financial Statements`.
 

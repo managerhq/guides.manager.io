@@ -1,6 +1,7 @@
 ---
 title: "Afdelings en projekte"
 description: "Twee maniere om die wins van 'n deel van die besigheid te sien. Afdelings vir permanente dele soos takke, projekte vir take met 'n begin en 'n einde."
+sourceHash: "bb71ad9292a0"
 ---
 Een stel boeke kan steeds antwoord op “hoe vaar die Sydney-tak?” of “het ons geld gemaak op die Smith-opknapping?”. Manager het twee hulpmiddels hiervoor.
 
@@ -19,7 +20,7 @@ Jy kan albei gelyktydig gebruik.
 
 `Settings` → `Divisions` → `New Division`. Voer 'n `Name` in en opsioneel 'n `Code`.
 
-Wanneer 'n afdeling sluit, wysig dit en merk `Inactive`. Dit word nie meer op nuwe transaksies aangebied nie en bly in verslae vir vroeër periodes.
+Wanneer 'n afdeling sluit, wysig dit en merk `Inactive`. Dit word nie meer op nuwe transaksies aangebied nie en bly in verslae vir vroeër tydperke.
 
 ### Merk transaksies
 
@@ -55,7 +56,7 @@ Op die `Profit and Loss Statement`, `Balance Sheet` en `Trial Balance` kan elke 
 
 'n Afdeling se kolom bevat net wat met daardie afdeling gemerk is. Ongemerkte inkomste en uitgawes verskyn net in die kolom vir die hele besigheid, dus tel die afdelingskolomme dalk nie tot daardie kolom op nie.
 
-`Reports` → `Division Exception Report` vind wat jy vergeet het om te merk. Vir 'n periode lys dit die inkomste- en uitgawerekeninge wat bedrae sonder 'n afdeling het. Klik op 'n bedrag om die transaksies te sien, en maak elkeen met `Edit` oop om die afdeling by te voeg. Die verslag kan jou net sê dat 'n afdeling ontbreek, nie dat die een wat gekies is reg is nie.
+`Reports` → `Division Exception Report` vind wat jy vergeet het om te merk. Vir 'n tydperk lys dit die inkomste- en uitgawerekeninge wat bedrae sonder 'n afdeling het. Klik op 'n bedrag om die transaksies te sien, en maak elkeen met `Edit` oop om die afdeling by te voeg. Die verslag kan jou net sê dat 'n afdeling ontbreek, nie dat die een wat gekies is reg is nie.
 
 ## Projekte
 

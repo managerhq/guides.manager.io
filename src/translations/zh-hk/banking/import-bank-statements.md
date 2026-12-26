@@ -1,6 +1,7 @@
 ---
 title: "匯入銀行月結單"
 description: "從銀行下載月結單檔案，把它匯入，再把各行變成已分類的收款和付款。"
+sourceHash: "620e975c6a2b"
 ---
 你不必逐筆輸入收款和付款，可以從銀行下載檔案，讓 Manager 替你建立。之後你再告訴 Manager 每一筆的用途。
 
@@ -24,11 +25,11 @@ PDF 月結單不能匯入。
 CSV 檔案是一個純文字表格，而各間銀行的編排都不同。Manager 需要：
 
 - 第一列是各欄的標題。
-- 一個日期欄，標題例如是 ``Date`` 或 ``Transaction Date``。
-- 一個金額欄，標題例如是 ``Amount``。或者兩欄：``Debit`` 和 ``Credit``。
-- 另可選擇加入 ``Description``、``Payee`` 和 ``Reference``。
+- 一個日期欄，標題例如是``Date``或``Transaction Date``。
+- 一個金額欄，標題例如是``Amount``。或者兩欄：``Debit``和``Credit``。
+- 另可選擇加入``Description``、``Payee``和``Reference``。
 
-如果銀行檔案的標題不同，請用試算表開啟，更改標題，然後再儲存為 CSV。
+如果銀行檔案的標題不同，請用電子試算表開啟，更改標題，然後再儲存為 CSV。
 
 CSV 檔案不會說明 03/04 是 4 月 3 日還是 3 月 4 日。Manager 會根據檔案內的所有日期推算。只涵蓋某個月頭十二日的檔案，令它無從判斷，所以匯入這類檔案後要檢查日期。只在銀行不提供其他任何格式時才用 CSV。
 
@@ -58,7 +59,7 @@ CSV 檔案不會說明 03/04 是 4 月 3 日還是 3 月 4 日。Manager 會根�
 
 ## 3. 分類
 
-匯入之後，`Bank and Cash Accounts`標籤會在`Uncategorized Receipts`和`Uncategorized Payments`下顯示數目。在你處理之前，這些交易的金額會留在`Suspense`賬目內。
+匯入之後，`Bank and Cash Accounts`標籤頁會在`Uncategorized Receipts`和`Uncategorized Payments`下顯示數目。在你處理之前，這些交易的金額會留在`Suspense`賬目內。
 
 按一下數目。Manager 會列出該賬戶的未分類交易。
 
@@ -101,4 +102,4 @@ CSV 檔案不會說明 03/04 是 4 月 3 日還是 3 月 4 日。Manager 會根�
 
 ## 還原匯入
 
-如果你匯入了錯誤的檔案，或匯入到錯誤的賬戶，請在企業畫面的右上角開啟`History`，在那裏還原該次匯入。又或者在`Receipts`和`Payments`標籤使用`Batch Delete`，移除該次匯入所建立的交易。
+如果你匯入了錯誤的檔案，或匯入到錯誤的賬戶，請在企業畫面的右上角開啟`History`，在那裏還原該次匯入。又或者在`Receipts`和`Payments`標籤頁使用`Batch Delete`，移除該次匯入所建立的交易。

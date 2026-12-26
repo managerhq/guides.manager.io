@@ -1,6 +1,7 @@
 ---
 title: "Provedores"
 description: "Engade as empresas ás que lles compras a crédito e leva a conta do que lle debes a cada unha."
+sourceHash: "a8b1b4b19487"
 ---
 Un provedor en Manager é alguén que che envía facturas que pagas máis adiante. Non necesitas un rexistro de provedor para o que pagas no momento: rexistra un [pagamento](/banking/receipts-and-payments/) e escribe o nome.
 

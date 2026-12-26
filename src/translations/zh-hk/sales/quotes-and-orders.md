@@ -1,7 +1,8 @@
 ---
-title: "報價單與銷售訂單"
-navTitle: "報價單與訂單"
+title: "報價單及銷售訂單"
+navTitle: "報價單及訂單"
 description: "發出報價單，把它轉為訂單，再轉為發票。每種文件的用途，以及其狀況的含義。"
+sourceHash: "a3e31f9e1ec4"
 ---
 報價單和訂單在發票之前出現。兩者都不影響你的賬目：它們記錄的是意向，不是銷售。
 
@@ -50,7 +51,7 @@ description: "發出報價單，把它轉為訂單，再轉為發票。每種文
 
 | 狀況 | 何時出現 |
 |---|---|
-| `Active` | 報價單尚未有結果，而且仍在有效期內 |
+| `Active` | 報價單尚未有結果，而且仍在有效期內（Manager 的畫面把這個狀態顯示為「封存」，意思是仍然有效） |
 | `Accepted` | 已由它建立銷售訂單或銷售發票 |
 | `Expired` | 有效期已過，而沒有訂單或發票 |
 | `Cancelled` | 你剔選了`Cancelled` |
@@ -80,7 +81,7 @@ description: "發出報價單，把它轉為訂單，再轉為發票。每種文
 
 ### 訂單與存貨
 
-包含存貨項目的銷售訂單會預留這些項目。該項目的`Qty reserved`會增加，`Qty available`會減少，讓你看到貨架上的存貨已經答應給別人。當你就該訂單開出發票或送貨時，預留便會解除。參閱[Manager 追蹤的數量](/inventory/quantities/)。
+包含存貨項目的銷售訂單會預留這些項目。該項目的`Qty reserved`會增加，`Qty available`會減少，讓你看到貨架上的存貨已經答應給別人。當你就該訂單開出發票或送貨時，預留便會解除。參閱[Manager 記錄的各種數量](/inventory/quantities/)。
 
 ### 就訂單的一部分開出發票
 
@@ -94,6 +95,6 @@ description: "發出報價單，把它轉為訂單，再轉為發票。每種文
 
 ## 提示
 
-- 讓報價單、訂單和發票各有自己的編號序列。在每個標籤的`Form Defaults`中開啟`Automatic reference`。
+- 讓報價單、訂單和發票各有自己的編號序列。在每個標籤頁的`Form Defaults`中開啟`Automatic reference`。
 - 想修訂報價單時：按`Clone`複製，修改複本，並在原來的報價單上剔選`Cancelled`。
 - 報價單和訂單可以設為重覆。參閱[重覆交易](/customize/recurring-transactions/)。

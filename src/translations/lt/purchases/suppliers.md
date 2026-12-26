@@ -1,6 +1,7 @@
 ---
 title: "Tiekėjai"
 description: "Pridėkite įmones, iš kurių perkate skolon, ir sekite, kiek kiekvienai esate skolingi."
+sourceHash: "a8b1b4b19487"
 ---
 Tiekėjas programoje Manager yra tas, kas jums siunčia sąskaitas faktūras, kurias apmokate vėliau. Tiekėjo įrašo nereikia tam, už ką sumokate iš karto: užregistruokite [mokėjimą](/banking/receipts-and-payments/) ir įrašykite pavadinimą.
 

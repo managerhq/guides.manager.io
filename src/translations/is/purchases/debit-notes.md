@@ -1,6 +1,7 @@
 ---
 title: "Debetreikningar"
 description: "Skráðu lækkun á skuld þinni við birgi vegna vöruskila, of hárra reikninga og afslátta sem veittir eru eftir á."
+sourceHash: "c7f8e7cf32bd"
 ---
 Debetreikningur er hliðstæða kreditreiknings á innkaupahliðinni. Hann lækkar skuld þína við birgi og lækkar kostnaðinn eða birgðirnar sem þú skráðir.
 

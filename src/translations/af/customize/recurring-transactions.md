@@ -1,12 +1,13 @@
 ---
 title: "Herhalende transaksies"
-description: "Stel fakture, rekeninge, betaaladviesstrokies en joernaalinskrywings op wat herhaal, en skep hulle elke tydperk met 'n paar klikke."
+description: "Stel fakture, rekeninge, betaalstrokies en joernaalinskrywings op wat herhaal, en skep hulle elke tydperk met 'n paar klikke."
+sourceHash: "1a0ba54e5fab"
 ---
 Party transaksies is elke maand dieselfde: huur, 'n faktuur vir 'n vaste maandfooi, 'n salaris, 'n leningspaaiement. 'n Herhalende transaksie is 'n sjabloon met 'n skedule. Wanneer een verval, herinner Manager jou en skep die dokument vir jou.
 
 ## Wat kan herhaal
 
-Verkoopskwotasies, verkoopsbestellings, verkoopsfakture, aankoopsbestellings, aankoopsfakture, kwitansies, betalings, tussenrekening-oorplasings, betaaladviesstrokies en joernaalinskrywings. Elkeen is beskikbaar sodra sy oortjie aangeskakel is.
+Verkoopskwotasies, verkoopsbestellings, verkoopsfakture, aankoopsbestellings, aankoopsfakture, kwitansies, betalings, tussenrekening-oorplasings, betaalstrokies en joernaalinskrywings. Elkeen is beskikbaar sodra sy oortjie aangeskakel is.
 
 ## Skep een
 
@@ -64,6 +65,6 @@ As die bedrag elke keer verander, soos 'n elektrisiteitsrekening, spaar 'n herha
 | Verkoopsfaktuur | Huur wat van huurders gehef word, vaste maandfooie, intekeninge, onderhoudskontrakte |
 | Aankoopsfaktuur | Huur, huurkontrakte, versekeringspaaiemente, sagteware-intekeninge |
 | Betaling | Leningspaaiemente, staande betaalopdragte |
-| Betaaladviesstrokie | Personeel met 'n vaste salaris |
+| Betaalstrokie | Personeel met 'n vaste salaris |
 | Joernaalinskrywing | 'n Vooruitbetaling wat maand vir maand vrygestel word, 'n maandelikse oploping |
 | Tussenrekening-oorplasing | 'n Gereelde oorplasing na 'n spaar- of belastingreserwerekening |

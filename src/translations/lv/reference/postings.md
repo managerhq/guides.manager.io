@@ -1,6 +1,7 @@
 ---
 title: "Ko grāmato katrs darījums"
 description: "Uzziņa: debeta un kredīta ieraksti, ko Manager atvasina no katra dokumenta veida, tostarp nodokļu, krājumu un ārvalstu valūtas ietekme."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager glabā dokumentus un no tiem atvasina virsgrāmatu (programmā „Galvenā grāmata”). Šajā lapā uzskaitīts, ko grāmato katrs dokuments. Izmantojiet to, lai paredzētu dokumenta ietekmi, izskaidrotu kādu skaitli vai rakstītu programmatūru, kas veido dokumentus, izmantojot [API](/admin/api/).
 

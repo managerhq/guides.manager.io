@@ -1,6 +1,7 @@
 ---
 title: "Platne liste"
 description: "Postavite stavke platne liste, napravite platnu listu, isplatite zaposlenika i uplatite ono što ste odbili. S primjerom korak po korak."
+sourceHash: "594e5123bd7a"
 ---
 Platna lista navodi koliko je zaposlenik zaradio u obračunskom periodu, šta mu je odbijeno i koliko prima. U vašim knjigama ona evidentira trošak plata i ono što dugujete zaposleniku, poreznoj upravi i drugima.
 

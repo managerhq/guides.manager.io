@@ -2,6 +2,7 @@
 title: "Configurar a empresa de verdade"
 navTitle: "Lista de comprobación da configuración"
 description: "Unha lista de comprobación para configurar unha empresa real en Manager, na orde que obriga a refacer menos traballo."
+sourceHash: "f716d3b98d47"
 ---
 Percorre esta lista unha vez. A maioría dos pasos levan un minuto. Cada un enlaza coa guía que o explica.
 
@@ -49,7 +50,7 @@ As instrucións completas están en [Saldos iniciais](/accountants/starting-bala
 
 | Paso | Onde | Guía |
 |---|---|---|
-| Activar a numeración automática das facturas e as condicións de pagamento predeterminadas | `Form Defaults` na pestana `Sales Invoices` | [Listas e ferramentas masivas](/customize/lists-and-bulk-tools/) |
+| Activar a numeración automática das facturas e as condicións de pagamento predeterminadas | `Form Defaults` na pestana `Sales Invoices` | [Listas e ferramentas en lote](/customize/lists-and-bulk-tools/) |
 | Engadir instrucións de pagamento ás facturas | `Settings` → `Footers` | [Temas e pés de páxina](/customize/themes-and-footers/) |
 | Configurar o correo electrónico | `Settings` → `Email Settings` | [Correo electrónico](/customize/email/) |
 
@@ -57,7 +58,7 @@ As instrucións completas están en [Saldos iniciais](/accountants/starting-bala
 
 | Paso | Guía |
 |---|---|
-| Facer unha copia de seguridade e decidir cada canto tempo farás unha | [Copia de seguridade e restauración](/admin/backup/) |
+| Facer unha copia de seguridade e decidir cada canto tempo farás unha | [Copias de seguridade e restauración](/admin/backup/) |
 | Na edición de servidor ou na nube, engadir usuarios e establecer o que pode facer cada un | [Usuarios e permisos](/admin/users-and-permissions/) |
 
 ## Comprobalo
@@ -66,4 +67,4 @@ Abre a pestana `Summary`.
 
 - É `Cash & cash equivalents` igual ao total dos teus saldos bancarios reais na data de inicio, máis ou menos o que introduciches desde entón?
 - Coinciden `Accounts receivable` e `Accounts payable` co que che deben os clientes e co que lles debes aos provedores?
-- Hai unha liña `Suspense`? Se a hai, prémea e corrixe o que contén. Consulta [A conta «Temporal»](/accountants/suspense/).
+- Hai unha liña `Suspense`? Se a hai, fai clic nela e corrixe o que contén. Consulta [A conta «Temporal»](/accountants/suspense/).

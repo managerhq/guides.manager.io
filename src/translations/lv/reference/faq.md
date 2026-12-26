@@ -2,6 +2,7 @@
 title: "Biežāk uzdotie jautājumi un problēmas"
 navTitle: "Biežāk uzdotie jautājumi"
 description: "Īsas atbildes uz jautājumiem, ko cilvēki uzdod visbiežāk, katra ar saiti uz pilnu ceļvedi."
+sourceHash: "2faf14128f93"
 ---
 ## Darba sākšana
 

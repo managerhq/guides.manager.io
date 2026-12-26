@@ -2,6 +2,7 @@
 title: "A contabilidade en dez minutos"
 navTitle: "A contabilidade en dez minutos"
 description: "Toda a idea da contabilidade nunha páxina, para quen nunca a estudou. Cunha pequena panadaría que podes levar ti mesmo."
+sourceHash: "d15c51860822"
 ---
 Non necesitas ser contable para usar Manager. Si necesitas unha idea aproximada do que significan os números da pantalla, porque Manager amósachos desde o primeiro día. Esta páxina dáche esa idea.
 
@@ -44,7 +45,7 @@ Os dous lados teñen nomes estraños, **debe** e **haber**. Polo de agora tráta
 
 ## Próbao: leva unha panadaría
 
-Preme os feitos de abaixo en calquera orde. Fíxate en dúas cousas: o asento que se rexistra e as dúas barras, que sempre teñen a mesma lonxitude.
+Fai clic nos feitos de abaixo en calquera orde. Fíxate en dúas cousas: o asento que se rexistra e as dúas barras, que sempre teñen a mesma lonxitude.
 
 O exemplo empeza pequeno, con cinco feitos. Cando iso che resulte claro, usa o botón «+ Engadir» da súa parte superior para incorporar os dous informes, despois a venda a crédito e os préstamos, e despois as existencias.
 
@@ -54,23 +55,23 @@ Cousas que paga a pena probar:
 
 Na versión sinxela:
 
-- Preme `Owner puts in 10,000`. O efectivo é 10,000 e non se gañou nada. **Que entre diñeiro non é o mesmo que ter ingresos.**
-- Preme `Buy an oven for 3,000`. As barras non cambian de lonxitude. **Comprar algo que dura non é un gasto.** Cambia un activo por outro.
-- Preme `Sell 400 of bread for cash` e despois `Pay 600 rent`. Un ingreso fai medrar o lado dos propietarios, un gasto faino minguar.
+- Fai clic en `Owner puts in 10,000`. O efectivo é 10,000 e non se gañou nada. **Que entre diñeiro non é o mesmo que ter ingresos.**
+- Fai clic en `Buy an oven for 3,000`. As barras non cambian de lonxitude. **Comprar algo que dura non é un gasto.** Cambia un activo por outro.
+- Fai clic en `Sell 400 of bread for cash` e despois `Pay 600 rent`. Un ingreso fai medrar o lado dos propietarios, un gasto faino minguar.
 
 Despois de engadir os dous informes, repite eses clics e mira en que informe vai parar cada feito.
 
 Despois de engadir o crédito e os préstamos:
 
-- Preme `Borrow 5,000 from the bank`. O efectivo sobe e o beneficio non. Pedir prestado tampouco é un ingreso.
-- Preme `Invoice a café 1,200 for cakes`. O beneficio sobe aínda que non chegou diñeiro ningún. **O ingreso gáñalo cando fas a venda, non cando che pagan.**
-- Preme `The café pays 1,200`. O efectivo sobe. O beneficio non cambia.
-- Preme `Owner takes out 500`. O efectivo baixa. O beneficio non cambia. **O diñeiro que retira o propietario non é un gasto.**
+- Fai clic en `Borrow 5,000 from the bank`. O efectivo sobe e o beneficio non. Pedir prestado tampouco é un ingreso.
+- Fai clic en `Invoice a café 1,200 for cakes`. O beneficio sobe aínda que non chegou diñeiro ningún. **O ingreso gáñalo cando fas a venda, non cando che pagan.**
+- Fai clic en `The café pays 1,200`. O efectivo sobe. O beneficio non cambia.
+- Fai clic en `Owner takes out 500`. O efectivo baixa. O beneficio non cambia. **O diñeiro que retira o propietario non é un gasto.**
 
 Despois de engadir as existencias:
 
-- Preme `Buy 800 of flour on credit`. Aínda non hai gasto: a fariña é un activo que tes no andel.
-- Preme `Invoice a café 1,200 for cakes`. Esta vez a venda tamén pasa 500 de ingredientes do andel a un gasto, así que o beneficio sobe en 700, non en 1,200.
+- Fai clic en `Buy 800 of flour on credit`. Aínda non hai gasto: a fariña é un activo que tes no andel.
+- Fai clic en `Invoice a café 1,200 for cakes`. Esta vez a venda tamén pasa 500 de ingredientes do andel a un gasto, así que o beneficio sobe en 700, non en 1,200.
 
 ::: manager Como se ve isto en Manager
 Nunca escribes asentos como os de arriba. Enches un recibo, un pagamento, unha factura de venda ou unha factura de compra, e Manager fai o asento. `Cash & cash equivalents`, `Accounts receivable` e `Accounts payable` da panadaría son contas que Manager crea por ti. Consulta [Como leva Manager a contabilidade por ti](/concepts/documents-not-journals/).

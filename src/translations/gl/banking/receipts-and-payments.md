@@ -1,6 +1,7 @@
 ---
 title: "Recibos e pagamentos"
 description: "Rexistra o diñeiro que entra e o que sae. Todos os campos dos formularios, cos casos máis habituais resoltos paso a paso."
+sourceHash: "1afc8d0c0824"
 ---
 Un **recibo** rexistra diñeiro que chega a unha conta bancaria ou de efectivo. Un **pagamento** rexistra diñeiro que sae dunha. Entre os dous cobren a maior parte do que rexistra unha pequena empresa.
 
@@ -26,8 +27,8 @@ Despois veñen as liñas. Cada liña di a que correspondía cada parte do diñei
 | `Item` | Opcional. Un artigo de inventario ou un artigo non inventariado. Enche o resto da liña |
 | `Account` | A que correspondía o diñeiro |
 | `Description` | Detalle opcional |
-| `Qty`, `Unit price` | Aparecen se activas esas columnas. Se non, hai só unha columna `Amount` |
-| `Tax Code` | Aparece cando xa tes códigos de impostos |
+| `Qty` (unidades), `Unit price` | Aparecen se activas esas columnas. Se non, hai só unha columna `Amount` (o importe). Manager dálles en galego o mesmo nome, «Cantidade», ás dúas |
+| `Tax Code` | Aparece cando xa tes códigos de imposto |
 | `Project`, `Division` | Aparecen se os usas e a conta os admite |
 
 Fai clic en `Add line` para repartir un recibo entre varias contas. Fai clic en `Create` cando remates.
@@ -61,7 +62,7 @@ Os importes dos recibos e dos pagamentos trátanse como importes **con impostos 
 
 Marca `Amounts are tax exclusive` se os importes que escribes son sen impostos.
 
-É o contrario do que pasa nas facturas, onde os importes non inclúen os impostos a non ser que marques `Amounts are tax inclusive`. Consulta [Impostos nas transaccións](/tax/tax-on-transactions/).
+É o contrario do que pasa nas facturas, onde os importes non inclúen os impostos a non ser que marques `Amounts are tax inclusive`. Consulta [O imposto nas transaccións](/tax/tax-on-transactions/).
 
 ## Opcións debaixo das liñas
 

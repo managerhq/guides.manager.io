@@ -1,11 +1,12 @@
 ---
 title: "Kapitaalrekeninge"
-description: "Hou tred met wat elke eienaar in die onderneming gesit het, uitgeneem het en verdien het."
+description: "Hou tred met wat elke eienaar in die besigheid gesit het, uitgeneem het en verdien het."
+sourceHash: "7187821dab87"
 ---
-'n Kapitaalrekening teken een eienaar se belang in die onderneming aan. Gebruik dit vir alleeneienaars, vennote en lede van soortgelyke ondernemings wat deur die eienaars self bestuur word.
+'n Kapitaalrekening teken een eienaar se belang in die besigheid aan. Gebruik dit vir alleeneienaars, vennote en lede van soortgelyke besighede wat deur die eienaars self bestuur word.
 
 ::: owner
-Die onderneming en sy eienaar is afsonderlik in die boeke, selfs al beskou die wet hulle as een. Wanneer jy jou eie geld in die onderneming se bankrekening inbetaal, het die onderneming dit nie verdien nie: dit skuld dit aan jou. Wanneer jy geld vir jouself uitneem, het die onderneming dit nie bestee nie: dit het 'n deel van jou belang teruggegee. 'n Kapitaalrekening is waar albei aangeteken word.
+Die besigheid en sy eienaar is afsonderlik in die boeke, selfs al beskou die wet hulle as een. Wanneer jy jou eie geld in die besigheid se bankrekening inbetaal, het die besigheid dit nie verdien nie: dit skuld dit aan jou. Wanneer jy geld vir jouself uitneem, het die besigheid dit nie bestee nie: dit het 'n deel van jou belang teruggegee. 'n Kapitaalrekening is waar albei aangeteken word.
 :::
 
 ## Opstelling
@@ -15,7 +16,7 @@ Die onderneming en sy eienaar is afsonderlik in die boeke, selfs al beskou die w
 
 Alle kapitaalrekeninge tel op tot die lyn `Capital Accounts` onder eienaarsbelang op die balansstaat. Die saldo van elkeen is op die oortjie `Capital Accounts`.
 
-Hoeveel jy nodig het, hang van die onderneming af: een vir 'n alleeneienaar, een vir elke vennoot in 'n vennootskap, een vir elke begunstigde van 'n trust, een vir elke lid van 'n fonds.
+Hoeveel jy nodig het, hang van die besigheid af: een vir 'n alleeneienaar, een vir elke vennoot in 'n vennootskap, een vir elke begunstigde van 'n trust, een vir elke lid van 'n fonds.
 
 Jy kan die balansstaatlyn hernoem, byvoorbeeld na “Eienaarsekwiteit” vir 'n alleeneienaar. Wysig die rekening onder `Settings` → `Chart of Accounts`.
 
@@ -25,9 +26,9 @@ Wanneer 'n eienaar vertrek, kan hul kapitaalrekening nie geskrap word nie, want 
 
 | Wat gebeur het | Teken aan | Lyn |
 |---|---|---|
-| Die eienaar sit geld in die onderneming | Kwitansie | `Capital Accounts` → die eienaar |
+| Die eienaar sit geld in die besigheid | Kwitansie | `Capital Accounts` → die eienaar |
 | Die eienaar neem geld uit | Betaling | `Capital Accounts` → die eienaar |
-| Die onderneming betaal 'n private rekening vir die eienaar | Betaling | `Capital Accounts` → die eienaar |
+| Die besigheid betaal 'n private rekening vir die eienaar | Betaling | `Capital Accounts` → die eienaar |
 | Die eienaar betaal 'n sakekoste uit eie sak | [Uitgawe-eis](/purchases/expense-claims/) met die eienaar as `Paid by` | Die uitgawerekening |
 | Die eienaar neem voorraad vir hulself | [Voorraadafskrywing](/inventory/locations-and-write-offs/) | Rekening: `Capital Accounts` → die eienaar |
 | 'n Betaling is gedeeltelik privaat, soos 'n telefoonrekening | Betaling met twee lyne | Die uitgawerekening vir die sakedeel, `Capital Accounts` → die eienaar vir die res |
@@ -63,8 +64,8 @@ Sien [Jaareinde](/accountants/year-end/).
 
 ## Die eienaar se loon
 
-In baie lande kan 'n alleeneienaar of vennoot nie 'n werknemer van hul eie onderneming wees nie, en geld wat hulle neem, is onttrekkings, nie loon nie. Teken dit teen hul kapitaalrekening aan. 'n Maatskappydirekteur wat op die betaalstaat is, is 'n [werknemer](/payroll/employees/). Vra jou rekenmeester watter een van toepassing is.
+In baie lande kan 'n alleeneienaar of vennoot nie 'n werknemer van hul eie besigheid wees nie, en geld wat hulle neem, is onttrekkings, nie loon nie. Teken dit teen hul kapitaalrekening aan. 'n Maatskappydirekteur wat op die betaalstaat is, is 'n [werknemer](/payroll/employees/). Vra jou rekenmeester watter een van toepassing is.
 
 ## Maatskappye
 
-'n Maatskappy se ekwiteit is gewoonlik aandelekapitaal en teruggehoue verdienste, nie kapitaalrekeninge nie. Skep 'n rekening “Aandelekapitaal” onder `Equity` in die rekeningkaart. Vir 'n direkteur of aandeelhouer se leningsrekening, gebruik 'n [spesiale rekening](/assets/special-accounts/) of 'n lasterekening.
+'n Maatskappy se eienaarsbelang is gewoonlik aandelekapitaal en teruggehoue verdienste, nie kapitaalrekeninge nie. Skep 'n rekening “Aandelekapitaal” onder `Equity` in die tabel van rekeninge. Vir 'n direkteur of aandeelhouer se leningsrekening, gebruik 'n [spesiale rekening](/assets/special-accounts/) of 'n lasterekening.

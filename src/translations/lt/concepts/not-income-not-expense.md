@@ -2,6 +2,7 @@
 title: "Kas nėra nei pajamos, nei išlaidos"
 navTitle: "Nei pajamos, nei išlaidos"
 description: "Paskolos, savininko pinigai, įranga, atsargos, jūsų surenkami mokesčiai ir pervedimai tarp sąskaitų. Kur kiekvienas iš jų priklauso ir kaip tai užregistruoti programoje Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 Dauguma klaidų mažos įmonės apskaitoje atsiranda todėl, kad į pelno (nuostolių) ataskaitą įrašoma tai, kas priklauso balansui. Gaunami pinigai atrodo kaip pajamos. Išleidžiami pinigai atrodo kaip išlaidos. Dažnai tai nėra nei viena, nei kita.
 

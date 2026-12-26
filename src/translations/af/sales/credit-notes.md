@@ -1,6 +1,7 @@
 ---
 title: "Kredietnotas en terugbetalings"
 description: "Verminder wat 'n kliënt skuld weens terugsendings, foute of afslag, en gee geld terug."
+sourceHash: "d6652e82c708"
 ---
 'n Kredietnota is die teenoorgestelde van 'n faktuur. Dit verminder wat die kliënt jou skuld en verminder jou inkomste met dieselfde bedrag. Gebruik een wanneer:
 

@@ -1,6 +1,7 @@
 ---
 title: "Temas e pés de páxina"
 description: "Cambia o aspecto das facturas e doutros documentos, e engade ao pé textos como os datos bancarios e as condicións."
+sourceHash: "6bffc3093548"
 ---
 Tres cousas determinan o aspecto dun documento impreso:
 
@@ -28,7 +29,7 @@ Un pé de páxina é un bloque de texto que se imprime na parte inferior dun doc
 ### Crear un pé de páxina
 
 1. Vai a `Settings` → `Footers`.
-2. Escolle a clase de documento: facturas de venda, orzamentos de venda, ordes de compra, recibos de salario, etc. Cada clase ten a súa propia lista.
+2. Escolle a clase de documento: facturas de venda, orzamentos de venda, ordes de compra, nóminas, etc. Cada clase ten a súa propia lista.
 3. Fai clic en `New Footer`.
 4. Introduce un `Name` para a túa propia referencia e o `Content`.
 

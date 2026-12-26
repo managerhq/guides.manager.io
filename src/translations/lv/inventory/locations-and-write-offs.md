@@ -1,6 +1,7 @@
 ---
 title: "Atrašanās vietas, pārsūtīšana un norakstīšana"
 description: "Uzskaitiet krājumus vairāk nekā vienā vietā, pārvietojiet tos starp vietām un reģistrējiet krājumus, kas zuduši, bojāti vai izlietoti."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Inventāra atrašanās vietas
 

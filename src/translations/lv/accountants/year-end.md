@@ -2,6 +2,7 @@
 title: "Gada slēgšana un nesadalītā peļņa"
 description: "Programmā Manager nav slēguma ieraksta. Kā darbojas nesadalītā peļņa, kas jādara finanšu gada beigās, un kontrolsaraksts."
 navTitle: "Gada slēgšana"
+sourceHash: "44fa56712d7b"
 ---
 Daudzās grāmatvedības sistēmās gadu „slēdz”: process pārceļ gada peļņu uz nesadalīto peļņu un atiestata ieņēmumu un izdevumu kontus uz nulli. Programmā Manager šāda procesa nav, jo tas nav vajadzīgs.
 

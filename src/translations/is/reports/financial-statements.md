@@ -1,6 +1,7 @@
 ---
 title: "Reikningsskil"
 description: "Búðu til rekstrarreikning, efnahagsreikning, sjóðstreymisyfirlit og eiginfjáryfirlit, með samanburðardálkum."
+sourceHash: "3a6493047119"
 ---
 Reikningsskilin eru skýrslurnar sem þú afhendir eigendum, bönkum og skattyfirvöldum. Þær eru á flipanum `Reports` undir `Financial Statements`.
 

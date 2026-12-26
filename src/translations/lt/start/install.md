@@ -2,6 +2,7 @@
 title: "Įdiekite Manager ir sukurkite įmonę"
 navTitle: "Diegimas ir įmonės kūrimas"
 description: "Atsisiųskite darbalaukio leidimą, įdiekite jį, sukurkite pirmąją įmonę ir įveskite jos duomenis."
+sourceHash: "33e4dbfb909d"
 ---
 Šiame vadove naudojamas nemokamas darbalaukio leidimas. Jei naudojate debesijos arba serverio leidimą, pereikite prie skyriaus [Sukurkite įmonę](#create-a-business): nuo ten viskas vienoda.
 

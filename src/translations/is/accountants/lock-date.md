@@ -1,6 +1,7 @@
 ---
 title: "Læsingardagur"
 description: "Komdu í veg fyrir að færslum á loknu tímabili sé bætt við, breytt eða eytt."
+sourceHash: "39a4e0c0ca23"
 ---
 Þar sem Manager reiknar skýrslurnar sínar út frá skjölunum þínum breytir breyting á gömlu skjali gömlum skýrslum. Það er gagnlegt á meðan tímabil er opið en hættulegt þegar búið er að skila tölum fyrir það. Læsingardagurinn ver lokin tímabil.
 

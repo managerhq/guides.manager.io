@@ -1,6 +1,7 @@
 ---
 title: "Serversko izdanje"
 description: "Pokrenite Manager na vlastitom računaru tako da ga cijeli vaš tim može koristiti iz svojih preglednika. Instalacija, opcije i održavanje."
+sourceHash: "6dc7d03bb100"
 ---
 Serversko izdanje je Manager kao privatna web stranica na računaru koji je pod vašom kontrolom. Svi u vašem timu otvaraju ga u web pregledniku i rade u istim poslovanjima u isto vrijeme.
 

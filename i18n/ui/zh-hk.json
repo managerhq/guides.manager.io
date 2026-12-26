@@ -18,7 +18,7 @@
   "interactiveTitle": "附有互動例子",
   "translated": "本頁由英文自動翻譯而成。",
   "suggest": "建議修正",
-  "labelHint": "按鈕、標籤和欄位的名稱，按 Manager 在本語言中顯示的方式呈現。把游標移到名稱上，可以看到英文原文。",
+  "labelHint": "按鈕、標籤頁和欄位的名稱，按 Manager 在本語言中顯示的方式呈現。把游標移到名稱上，可以看到英文原文。",
   "inEnglish": "英文",
   "home": {
     "description": "學習使用 Manager.io 會計軟件，由第一張發票到年結報告。淺白易明的指南，附有互動例子，適合東主和會計師。",
@@ -66,22 +66,22 @@
     },
     "sales": {
       "title": "銷售",
-      "description": "客戶、報價單、訂單、發票、折讓通知書和收取款項。"
+      "description": "客戶、報價單、訂單、發票、應付折讓通知書（貸項通知單）和收取款項。"
     },
     "purchases": {
       "title": "購貨",
-      "description": "供應商、購貨訂單、購貨發票、折讓通知書和開支報銷。"
+      "description": "供應商、購貨訂單、購貨發票、應收折讓通知書（借項通知單）和開支報銷。"
     },
     "inventory": {
       "title": "存貨",
-      "description": "品項、Manager 追蹤的數量、成本計算、存貨地點、存貨組合和生產。"
+      "description": "存貨項目、Manager 記錄的各種數量、成本計算、存貨地點、存貨組合及生產。"
     },
     "payroll": {
-      "title": "員工與薪酬",
+      "title": "員工及薪酬",
       "description": "員工、糧單和糧單項目。"
     },
     "assets": {
-      "title": "資產與東主",
+      "title": "資產及東主",
       "description": "固定資產、折舊、無形資產、投資、資本賬戶和特別賬戶。"
     },
     "tax": {
@@ -90,23 +90,23 @@
     },
     "currencies": {
       "title": "多種貨幣",
-      "description": "外幣、匯率和匯兌損益。"
+      "description": "外幣、匯率，以及貨幣收益及虧損。"
     },
     "reports": {
       "title": "報告",
-      "description": "「總結」畫面、財務報表和每一份內置報告。"
+      "description": "「總結」標籤頁、財務報表和每一份內置報告。"
     },
     "customize": {
       "title": "自訂",
       "description": "自定項目、主題、頁腳、電郵、重覆交易和批次工具。"
     },
     "admin": {
-      "title": "資料、用戶與版本",
+      "title": "資料、用戶及版本",
       "description": "備份、轉移資料、用戶、權限、伺服器版和 API。"
     },
     "reference": {
       "title": "參考",
-      "description": "詞彙表、每種交易的過賬方式、每個標籤和每項設定。"
+      "description": "詞彙表、每種交易的過賬內容、每個標籤頁和每項設定。"
     }
   }
 }

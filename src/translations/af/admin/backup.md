@@ -1,6 +1,7 @@
 ---
 title: "Rugsteun en herstel"
 description: "Maak 'n kopie van 'n besigheid wat jy ná 'n fout, 'n stukkende rekenaar of 'n diefstal kan herstel. Hoe gereeld, waar om dit te bêre, en hoe om dit terug te kry."
+sourceHash: "2274e2bbb696"
 ---
 'n Rugsteun is 'n kopie van een besigheid in 'n enkele lêer. Daarmee kan jy jou boeke terugkry ná 'n skyffout, 'n gesteelde skootrekenaar of 'n fout wat jy nie kan ontdoen nie. Daarsonder kan jy alles verloor.
 
@@ -43,7 +44,7 @@ Die toets is eenvoudig: rugsteun gereeld genoeg dat jy bereid, en in staat, sou 
 |---|---|
 | Daaglikse gebruik | Elke dag waarop jy data invoer, of ten minste weekliks |
 | Voor 'n bondelbewerking of 'n bankinvoer | Elke keer |
-| Voordat jy Manager bywerk | Elke keer |
+| Voordat jy Manager opdateer | Elke keer |
 | Nadat jy 'n maand of 'n jaar afgesluit het | Hou daardie rugsteun permanent |
 
 'n Eenvoudige roetine: merk `Timestamp` en rugsteun aan die einde van elke werksdag na 'n vouer wat jou wolkbergingsdiens sinchroniseer.
@@ -65,14 +66,14 @@ Maak die ingevoerde besigheid oop en kyk na `Summary` voordat jy daarop staatmaa
 
 Oefen 'n herstel een keer, voordat jy dit nodig het.
 
-'n Rugsteun wat deur 'n nuwer weergawe van Manager gemaak is, kan nie deur 'n ouer weergawe oopgemaak word nie. Werk Manager eers by.
+'n Rugsteun wat deur 'n nuwer weergawe van Manager gemaak is, kan nie deur 'n ouer weergawe oopgemaak word nie. Dateer Manager eers op.
 
 ## Ontdoen sonder 'n rugsteun
 
 Vir 'n enkele fout het jy dalk glad nie 'n rugsteun nodig nie:
 
 - **Wysig of skrap** die verkeerde transaksie. Verslae korrigeer hulself.
-- **Geskiedenis**, regs bo in die besigheid, lys elke verandering met wie dit gemaak het en wanneer, en wys hoe 'n rekord voorheen gelyk het. Sien [Geskiedenis, bywerkings en instandhouding](/admin/history-and-updates/).
+- **Geskiedenis**, regs bo in die besigheid, lys elke verandering met wie dit gemaak het en wanneer, en wys hoe 'n rekord voorheen gelyk het. Sien [Geskiedenis, opdaterings en instandhouding](/admin/history-and-updates/).
 - **'n Verwyderde besigheid** word nie geskrap nie. Dit gaan na 'n asblik, waaruit jy dit kan herstel.
 
 ## Verwyder 'n besigheid

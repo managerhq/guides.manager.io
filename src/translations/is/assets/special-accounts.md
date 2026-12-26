@@ -1,6 +1,7 @@
 ---
 title: "Sérreikningar"
 description: "Sveigjanlegur staður fyrir lán, tryggingar, geymslufé og allt annað sem þú þarft margar aðskildar stöður fyrir."
+sourceHash: "d98f10bb54f2"
 ---
 Stundum þarftu marga reikninga sömu tegundar, hvern með sína stöðu, sem eru hvorki viðskiptamenn, birgjar, starfsmenn né bankareikningar. Ef þú stofnaðir sérstakan lykil í lyklarammanum fyrir hvern þeirra yrði efnahagsreikningurinn ofhlaðinn. Sérreikningar leysa þetta.
 

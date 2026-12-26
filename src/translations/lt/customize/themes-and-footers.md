@@ -1,6 +1,7 @@
 ---
 title: "Temos ir poraštės"
 description: "Pakeiskite sąskaitų faktūrų ir kitų dokumentų išvaizdą ir pridėkite apačioje tekstą, pavyzdžiui, banko rekvizitus ir sąlygas."
+sourceHash: "6bffc3093548"
 ---
 Spausdinto dokumento išvaizdą lemia trys dalykai:
 

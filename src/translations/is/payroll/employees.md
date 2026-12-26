@@ -1,6 +1,7 @@
 ---
 title: "Starfsmenn"
 description: "Bættu við fólkinu sem þú greiðir laun og áttaðu þig á stöðunni sem Manager heldur fyrir hvern og einn."
+sourceHash: "8b2e4ff1237c"
 ---
 Flipinn `Employees` geymir fólkið á launaskrá hjá þér. Fyrir hvern starfsmann heldur Manager hlaupandi stöðu: það sem reksturinn skuldar honum, eða það sem hann skuldar rekstrinum.
 

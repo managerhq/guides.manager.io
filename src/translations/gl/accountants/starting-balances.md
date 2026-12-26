@@ -1,12 +1,13 @@
 ---
 title: "Saldos iniciais"
-description: "Como traer a Manager un negocio que xa existe. Escoller unha data de inicio e introducir o que tiñas e o que debías ese día."
+description: "Como traer a Manager unha empresa que xa existe. Escoller unha data de inicio e introducir o que tiñas e o que debías ese día."
+sourceHash: "54928ee58f72"
 ---
-Un negocio acabado de crear non ten nada que traer: sáltate esta guía. Un negocio que xa existe ten saldos bancarios, facturas sen pagar, existencias, equipos e débedas o día que comeza a usar Manager. Eses son os seus saldos iniciais.
+Unha empresa acabada de crear non ten nada que traer: sáltate esta guía. Unha empresa que xa existe ten saldos bancarios, facturas sen pagar, existencias, equipos e débedas o día que comeza a usar Manager. Eses son os seus saldos iniciais.
 
 ## Escolle unha data de inicio
 
-Escolle o día a partir do cal todas as transaccións se van introducir en Manager. O primeiro día dun exercicio é o máis doado, porque podes tomar as cifras do balance de peche do ano anterior. O primeiro día de calquera mes tamén serve.
+Escolle o día a partir do cal todas as transaccións se van introducir en Manager. O primeiro día dun exercicio é o máis doado, porque podes tomar as cifras do balance de situación de peche do ano anterior. O primeiro día de calquera mes tamén serve.
 
 Os teus saldos iniciais son os saldos **ao final do día anterior**.
 
@@ -41,13 +42,13 @@ Os activos van ao debe. Os pasivos e o patrimonio neto van ao haber. Así, un pr
 
 Introduce en `Cleared balance` o saldo que mostra o extracto bancario ao final do día anterior á túa data de inicio.
 
-Se había cheques que emitiras ou ingresos que fixeras e que aínda non estaban no extracto, introduce cada un como un pago ou recibo ordinario, coa data na que se emitiu, e déixao pendente. Consulta [Conciliación bancaria](/banking/reconciliation/).
+Se había cheques que emitiras ou ingresos que fixeras e que aínda non estaban no extracto, introduce cada un como un pagamento ou recibo ordinario, coa data na que se emitiu, e déixao pendente. Consulta [Conciliación bancaria](/banking/reconciliation/).
 
 Para comprobalo, mira a pestana `Bank and Cash Accounts`. `Cleared balance` debería ser igual ao extracto, e `Actual balance` debería ser igual ao saldo da túa contabilidade antiga, con `Pending deposits` e `Pending withdrawals` explicando a diferenza.
 
 ## Clientes e provedores
 
-Non hai un único «saldo de apertura» para un cliente. Manager necesita saber que facturas están sen pagar, para poder casar os pagos e para que os extractos de conta e os informes de antigüidade sexan correctos.
+Non hai un único «saldo inicial» para un cliente. Manager necesita saber que facturas están sen pagar, para poder casar os pagamentos e para que os extractos de conta e os informes de antigüidade sexan correctos.
 
 1. Para cada factura que estaba sen pagar no inicio, créaa na pestana `Sales Invoices` coa súa data de emisión, a súa data de vencemento e a súa referencia **orixinais**.
 2. Se unha factura se pagara en parte, vai a `Settings` → `Starting Balances` → `Sales Invoices`, fai clic en `New Starting Balance`, escolle a factura e introduce o importe xa recibido en `Partial payment`.
@@ -69,7 +70,7 @@ Para cada artigo, en `Settings` → `Starting Balances` → `Inventory Items`:
 3. Se compraras mercadorías que aínda non chegaran, marca `Qty to receive` e introdúceas por provedor. Se venderas mercadorías que aínda non entregaras, marca `Qty to deliver` e introdúceas por cliente.
 4. Introduce o `Average cost` por unidade. Manager mostra `Qty owned` e `Total cost`.
 
-Despois engade un custo por unidade para o artigo, de modo que as túas primeiras vendas recollan un custo: consulta [Cálculo de custos do inventario](/inventory/costing/).
+Despois engade un custo unitario para o artigo, de modo que as túas primeiras vendas recollan un custo: consulta [Cálculo do custo do inventario](/inventory/costing/).
 
 ::: warning As facturas antigas tamén moven existencias
 Unha factura sen pagar que introduces coa súa data orixinal segue contando os seus artigos de inventario. Unha factura de venda antiga saca as súas unidades das existencias, e unha factura de compra antiga mete as súas unidades nas existencias, ademais do saldo inicial. Así que a cantidade inicial dun artigo é a cantidade **antes** desas facturas:
@@ -82,11 +83,11 @@ Se as mercadorías xa se entregaran ou recibiran, marca `Also acts as delivery n
 
 ## Activos fixos
 
-Crea primeiro cada activo na pestana `Fixed Assets`. Despois, en `Starting Balances` → `Fixed Assets`, introduce o seu `Acquisition cost` orixinal e a `Accumulated depreciation` ata a data de inicio, é dicir, a amortización acumulada. A diferenza é o seu valor contable.
+Crea primeiro cada activo na pestana `Fixed Assets`. Despois, en `Starting Balances` → `Fixed Assets`, introduce o seu `Acquisition cost` orixinal e a `Accumulated depreciation` ata a data de inicio. A diferenza é o seu valor contable.
 
-## Todo o demais do balance
+## Todo o demais do balance de situación
 
-Préstamos, impostos debidos, gastos devindicados, pagos anticipados: crea a conta no plan de contas e despois introduce o seu saldo en `Balance Sheet Accounts`.
+Préstamos, impostos debidos, gastos devindicados, pagamentos anticipados: crea a conta no plan de contas e despois introduce o seu saldo en `Balance Sheet Accounts`.
 
 Para `Tax payable`, o máis sinxelo é introducir o que lle debías á administración tributaria no inicio como un saldo no haber desa conta.
 
@@ -99,13 +100,13 @@ Cando o introduciches todo, `Retained earnings` é igual aos activos menos os pa
 ## Comproba o teu traballo
 
 1. Abre `Reports` → `Balance Sheet` e crea un informe con data do día anterior á túa data de inicio.
-2. Compárao liña a liña co balance de peche do teu sistema antigo.
+2. Compárao liña a liña co balance de situación de peche do teu sistema antigo.
 3. Compara o total de `Accounts receivable` coa túa lista antiga de facturas de clientes sen pagar, e `Accounts payable` coas facturas de provedores sen pagar.
 
-Se `Retained earnings` difire do sistema antigo, falta algo ou está introducido no lado equivocado, ou o balance antigo non cadraba. Busca a causa e corrixe ese saldo inicial. Non contabilices un axuste en `Retained earnings` para forzar que as cifras coincidan: iso agocha o erro e deixa outra conta mal.
+Se `Retained earnings` difire do sistema antigo, falta algo ou está introducido no lado equivocado, ou o balance de situación antigo non cadraba. Busca a causa e corrixe ese saldo inicial. Non contabilices un axuste en `Retained earnings` para forzar que as cifras coincidan: iso agocha o erro e deixa outra conta mal.
 
 ## Se o teu sistema antigo pode exportar un balance de comprobación
 
-Úsao como lista de comprobación. Cada liña de balance que apareza nel ten que acabar en Manager a través dunha das seccións de arriba. As liñas de perdas e ganancias dun balance de comprobación de peche de exercicio xa están dentro dos beneficios retidos e non se introducen.
+Úsao como lista de comprobación. Cada liña do balance de situación que apareza nel ten que acabar en Manager a través dunha das seccións de arriba. As liñas de perdas e ganancias dun balance de comprobación de peche de exercicio xa están dentro dos beneficios retidos e non se introducen.
 
 Se comezas a metade de ano e queres ter en Manager os ingresos e gastos deste ano ata a data, introduce as transaccións desde que comezou o ano, ou ben contabiliza un único asento de diario con data do día anterior á túa data de inicio cos totais acumulados do ano de cada conta de ingresos e gastos, coa contrapartida en `Retained earnings`.

@@ -1,6 +1,7 @@
 ---
 title: "Prolazni konto"
 description: "Šta je prolazni konto, šta sve stavlja iznose na njega i kako ga isprazniti."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` je prolazni konto: mjesto na koje Manager stavlja iznos kada ne zna gdje taj iznos pripada. Omogućava vam da sačuvate nedovršen posao, a da knjige ne izađu iz ravnoteže.
 
@@ -12,7 +13,7 @@ Konto `Suspense` ne možete kreirati, preimenovati, premjestiti ni izbrisati i n
 
 | Uzrok | Kako ispraviti |
 |---|---|
-| Red na priznanici, isplati ili računu nema ni `Account` ni `Item` | Otvorite dokument i odaberite konto |
+| Red na priznanici, isplati ili fakturi nema ni `Account` ni `Item` | Otvorite dokument i odaberite konto |
 | Uvezene bankovne transakcije koje još nisu kategorisane | Kategorišite ih: pogledajte [Uvoz bankovnih izvoda](/banking/import-bank-statements/) |
 | Red koristi kontrolni račun, ali analitički konto nedostaje, na primjer `Accounts receivable` bez kupca ili `Fixed assets, at cost` bez sredstva | Odaberite kupca, dobavljača, sredstvo, zaposlenika ili drugi analitički konto |
 | Unos u dnevnik u kojem se dugovni i potražni iznosi razlikuju | Ispravite unos |

@@ -1,6 +1,7 @@
 ---
 title: "Valiutų nustatymas"
 description: "Nustatykite pagrindinę valiutą, pridėkite užsienio valiutas ir įveskite valiutų kursus."
+sourceHash: "679d68fe80f9"
 ---
 Valiutų nustatymai yra `Settings` → `Currencies`. Juos sudaro trys dalys: `Base Currency`, `Foreign Currencies` ir `Exchange Rates`.
 

@@ -1,12 +1,13 @@
 ---
 title: "Mühasiblər üçün Manager"
 description: "İkili yazılışı artıq bilirsinizsə, Manager-də nəyin fərqli olduğu. Baş kitab, nəzarət hesabları, ilin sonu və sizi təəccübləndirə biləcək məqamlar."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Başqa mühasibat proqramlarından istifadə etmisinizsə, Manager-in çox hissəsi sizə tanış gələcək. Bəzi layihə qərarları isə o qədər fərqlidir ki, işə başlamazdan əvvəl onları bilməyə dəyər. Bu səhifədə həmin qərarlar sadalanır və təfərrüatlara keçidlər verilir.
 
 ## Baş kitab saxlanmır, sənədlərdən yaradılır
 
-Manager sənədləri saxlayır: mədaxillər, ödəmələr, fakturalar, hesablanmış əmək haqları, birbaşa müxabirləşmələr. Baş kitab yazılışlarını isə saxlamır. Hər dəfə bir rəqəm lazım olanda baş kitab sənədlər əsasında yenidən qurulur.
+Manager sənədləri saxlayır: mədaxillər, ödəmələr, fakturalar, əmək haqqı vərəqələri, jurnal yazılışları (Manager-də «Birbaşa Müxabirləşmələr»). Baş kitab yazılışlarını isə saxlamır. Hər dəfə bir rəqəm lazım olanda baş kitab sənədlər əsasında yenidən qurulur.
 
 Nəticələr:
 
@@ -17,7 +18,7 @@ Nəticələr:
 
 ## İlin bağlanması yoxdur
 
-Mənfəət və zərər hesabları heç vaxt kapitala bağlanmır. Mənfəət və zərər hesabına aparılan hər yazılış elə həmin anda balans hesabatındakı `Retained earnings` maddəsində də nəzərə alınır. Buna görə istənilən tarixə tərtib edilmiş balans hesabatı bölüşdürülməmiş mənfəəti həmin tarixədək olan nəticə ilə birlikdə göstərir və həmişə tarazdır.
+Mənfəət və zərər hesabları heç vaxt kapitala bağlanmır. Mənfəət və zərər hesabına aparılan hər yazılış elə həmin anda mühasibat balansındakı `Retained earnings` maddəsində də nəzərə alınır. Buna görə istənilən tarixə tərtib edilmiş mühasibat balansı bölüşdürülməmiş mənfəəti həmin tarixədək olan nəticə ilə birlikdə göstərir və həmişə tarazdır.
 
 Mənfəət və zərər hesabatı sadəcə iki tarix arasındakı gəlir və xərc hesablarını cəmləyir. Yeni il sıfırdan başlayır, çünki siz yeni tarixlər seçirsiniz. Bax: [İlin sonu](/accountants/year-end/).
 
@@ -37,7 +38,7 @@ Hesab kodları məcburi deyil.
 
 ## Yoxlama xətaları əvəzinə aralıq hesab
 
-Manager natamam sənədi yadda saxlamaqdan imtina etmir: onu saxlayır və nişanlayır. Hesabı olmayan sətir, tarazlaşmamış birbaşa müxabirləşmə və ya kateqoriyası müəyyən edilməmiş bank idxalı izah olunmamış məbləği `Suspense` adlı aralıq hesaba yazır. Bu hesab `Summary` vərəqində yalnız qalığı olanda görünür. Bax: [Aralıq hesab](/accountants/suspense/).
+Manager natamam sənədi yadda saxlamaqdan imtina etmir: onu saxlayır və nişanlayır. Hesabı olmayan sətir, tarazlaşmamış jurnal yazılışı və ya kateqoriyası müəyyən edilməmiş bank idxalı izah olunmamış məbləği `Suspense` adlı aralıq hesaba yazır. Bu hesab `Summary` tabında yalnız qalığı olanda görünür. Bax: [Aralıq hesab](/accountants/suspense/).
 
 ## Uçot hesablama metodu ilə, kassa metodu isə istəyə görə
 
@@ -49,26 +50,26 @@ Alıcı üzrə `Accounts receivable` hesabına yazılan və fakturası seçilmə
 
 ## Xarici valyuta yazılışla deyil, hesabatlarda yenidən qiymətləndirilir
 
-Xarici valyutada olan qalıqlar (bank hesabları, alıcılar, təchizatçılar, işçilər, özəl hesablar) hər dəfə hesabat qurulanda hesabat tarixinə və ya ondan əvvələ aid ən son məzənnə ilə yenidən hesablanır. Fərq `Foreign exchange gains (losses)` hesabına gedir. Yenidən qiymətləndirmə müxabirləşməsini heç vaxt aparmırsınız. Mənfəət və zərər hesabatında reallaşdırılmış və reallaşdırılmamış məbləğlər ayrılmır; reallaşdırılmış hissəni ayrıca hesabat göstərir. Bax: [Məzənnə fərqlərindən gəlir və zərərlər](/currencies/gains-and-losses/).
+Xarici valyutada olan qalıqlar (bank hesabları, alıcılar, təchizatçılar, işçilər, özəl hesablar) hər dəfə hesabat qurulanda hesabat tarixinə və ya ondan əvvələ aid ən son məzənnə ilə yenidən hesablanır. Fərq `Foreign exchange gains (losses)` hesabına gedir. Yenidən qiymətləndirmə yazılışını heç vaxt aparmırsınız. Mənfəət və zərər hesabatında reallaşdırılmış və reallaşdırılmamış məbləğlər ayrılmır; reallaşdırılmış hissəni ayrıca hesabat göstərir. Bax: [Məzənnə fərqindən qazanc və zərərlər](/currencies/gains-and-losses/).
 
 ## Mal-materiallar: daimi uçot və özünüz işə saldığınız maya dəyəri hesablaması
 
-Mal-materialların uçotu daimi sistemlə aparılır. Alışlar `Inventory on hand` hesabının debetinə yazılır. Satışlar faktura tarixində, həmin tarixə qüvvədə olan vahidin maya dəyəri ilə satışın maya dəyərini yazır. Bu vahid maya dəyərləri avtomatik yenilənmir: `Inventory Cost Correction` funksiyasını siz işə salırsınız, o da əməliyyatların tarixçəsi əsasında sürüşən orta çəkili dəyəri hesablayır və maya dəyərlərini yeniləyir. Bunu edənədək vahid maya dəyəri olmayan malın satışları sıfır maya dəyəri yazır. Bax: [Mal-materialların maya dəyəri](/inventory/costing/).
+Mal-materialların uçotu daimi sistemlə aparılır. Alışlar `Inventory on hand` hesabının debetinə yazılır. Satışlar faktura tarixində, həmin tarixə qüvvədə olan vahidin maya dəyəri ilə satışın maya dəyərini yazır. Bu vahid maya dəyərləri avtomatik yenilənmir: `Inventory Cost Correction` funksiyasını siz işə salırsınız, o da əməliyyatların tarixçəsi əsasında sürüşən orta çəkili dəyəri hesablayır və maya dəyərlərini yeniləyir. Bunu edənədək vahid maya dəyəri olmayan malın satışları sıfır maya dəyəri yazır. Bax: [Mal-materialların maya dəyərinin hesablanması](/inventory/costing/).
 
 Miqdarlar iki ölçüdə izlənir: mülkiyyət və fiziki yer. Beləliklə, fakturası yazılmış, lakin təhvil verilməmiş mallar görünür. Bax: [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
 
 ## Köhnəlmə cədvəl üzrə hesablanmır, daxil edilir
 
-Köhnəlmənin (amortizasiyanın) avtomatik hesablanması yoxdur. İş vərəqi hesabatı məbləğləri azalan qalıq üsulu ilə hesablayır və yazılışı sizin üçün yarada bilir; qalan hallarda məbləği özünüz daxil edirsiniz. Bax: [Əsas vəsaitlər və köhnəlmə](/assets/fixed-assets/).
+Köhnəlmənin (amortizasiyanın) avtomatik hesablanması yoxdur. İş tabı hesabatı məbləğləri azalan qalıq üsulu ilə hesablayır və yazılışı sizin üçün yarada bilir; qalan hallarda məbləği özünüz daxil edirsiniz. Bax: [Əsas vəsaitlər və köhnəlmə](/assets/fixed-assets/).
 
 ## İlkin qalıqların tarixi yoxdur
 
-İlkin qalıqlar `Settings` → `Starting Balances` altında daxil edilir. Onlar tarixi olan bütün əməliyyatlardan əvvəl dayanır və hər biri `Retained earnings` hesabı ilə tarazlaşır, ona görə tarazlaşdırılmalı olan açılış müxabirləşməsi yoxdur. Debitor və kreditor borcları ayrı-ayrı ödənilməmiş fakturalar şəklində gətirilir. Bax: [İlkin qalıqlar](/accountants/starting-balances/).
+İlkin qalıqlar `Settings` → `Starting Balances` altında daxil edilir. Onlar tarixi olan bütün əməliyyatlardan əvvəl dayanır və hər biri `Retained earnings` hesabı ilə tarazlaşır, ona görə tarazlaşdırılmalı olan açılış yazılışı yoxdur. Debitor və kreditor borcları ayrı-ayrı ödənilməmiş fakturalar şəklində gətirilir. Bax: [İlkin qalıqlar](/accountants/starting-balances/).
 
 ## Müştərilərlə iş
 
-- Masaüstü versiyadan istifadə edən müştəri sizə ehtiyat nüsxə faylı göndərə bilər. Onu idxal edir, işləyir və ehtiyat nüsxəni geri göndərirsiniz. Eyni vaxtda yalnız biriniz məlumat daxil etməlidir.
-- Server və ya bulud versiyasında müştəri sizi istifadəçi kimi əlavə edir. Bax: [İstifadəçilər və icazələr](/admin/users-and-permissions/).
+- Masaüstü nəşrdən istifadə edən müştəri sizə ehtiyat nüsxə faylı göndərə bilər. Onu idxal edir, işləyir və ehtiyat nüsxəni geri göndərirsiniz. Eyni vaxtda yalnız biriniz məlumat daxil etməlidir.
+- Server və ya bulud nəşrində müştəri sizi istifadəçi kimi əlavə edir. Bax: [İstifadəçilər və hüquqlar](/admin/users-and-permissions/).
 - Kütləvi dəyişikliklər siyahını elektron cədvələ köçürmək, redaktə etmək və geri yapışdırmaqla aparılır. Bax: [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/).
 
 ## Qısa arayış
@@ -76,7 +77,7 @@ Köhnəlmənin (amortizasiyanın) avtomatik hesablanması yoxdur. İş vərəqi 
 | İstəyirsiniz | Bura keçin |
 |---|---|
 | Sınaq balansına baxmaq | `Reports` → `Trial Balance` |
-| Bir hesabın baş kitab yazılışlarına baxmaq | `Summary` vərəqində onun qalığına klikləyin və ya `Reports` → `General Ledger Transactions` |
+| Bir hesabın baş kitab yazılışlarına baxmaq | `Summary` tabında onun qalığına klikləyin və ya `Reports` → `General Ledger Transactions` |
 | Düzəliş yazılışı aparmaq | `Journal Entries` |
 | Sənədin hansı yazılışları yaratdığını görmək | [Hər əməliyyatın yaratdığı yazılışlar](/reference/postings/) |
 | Dövrü bağlamaq | `Settings` → `Lock Date` |

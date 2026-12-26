@@ -1,6 +1,7 @@
 ---
 title: "Laatbetalingsfooie en afslag vir vroeë betaling"
 description: "Hef fooie van kliënte wat laat betaal, en beloon dié wat vroeg betaal."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Laatbetalingsfooie
 
@@ -50,7 +51,7 @@ Jy kan ook 'n fooi met die hand invoer: `New Late Payment Fee`, dan die `Date`, 
 | Rekeninge ontvangbaar (die kliënt, op daardie faktuur) | 15.00 | |
 | Laat betalingsfooie (inkomste) | | 15.00 |
 
-Die faktuur se uitstaande saldo styg met die fooi. Die inkomsterekening `Late payment fees` word deur Manager by jou rekeningplan gevoeg. Jy kan dit hernoem of na 'n ander groep skuif onder `Settings` → `Chart of Accounts`.
+Die faktuur se uitstaande saldo styg met die fooi. Die inkomsterekening `Late payment fees` word deur Manager by jou tabel van rekeninge gevoeg. Jy kan dit hernoem of na 'n ander groep skuif onder `Settings` → `Chart of Accounts`.
 
 ## Afslag vir vroeë betaling
 

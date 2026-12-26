@@ -1,10 +1,11 @@
 ---
 title: "Vergi kodları"
 description: "Satış vergisini, ƏDV-ni və ya GST-ni sazlayın. Dərəcələr, mürəkkəb vergilər, əks hesablama və verginin toplandığı hesab."
+sourceHash: "c373a0837853"
 ---
 Satış vergisi, ƏDV və ya GST tutursunuzsa, yaxud aldıqlarınıza görə ödədiyiniz vergini əvəzləşdirə bilirsinizsə, bunu Manager-ə vergi kodları vasitəsilə bildirirsiniz. Vergi kodu əməliyyatın sətrinə qoyduğunuz adlandırılmış dərəcədir. Bundan sonra Manager vergini hesablayır və vergi orqanına borcunuzun cari yekununu aparır.
 
-Belə heç bir vergi üzrə qeydiyyatda deyilsinizsə, bu bölməni ötürün. Vergi kodları olmayanda vergi sahələri görünmür.
+Belə heç bir vergi üzrə qeydiyyatda deyilsinizsə, bu bölməni ötürün. Vergi kodları olmayanda vergi xanaları görünmür.
 
 ::: tip Əvvəlcə hazır sazlamanın olub-olmadığını yoxlayın
 Yuxarı paneldə `Extensions` bölməsini açın. Bir çox ölkə üçün düzgün vergi kodlarını, bəzən isə vergi bəyannaməsi hesabatlarını da sizin üçün yaradan paket var. Bax [Əlavələr](/customize/extensions/).
@@ -22,7 +23,7 @@ Alıcılardan tutduğunuz vergi sizin gəliriniz deyil. Onu dövlət üçün yı
 
 `Settings` → `Tax Codes` bölməsinə keçin və `New Tax Code` düyməsini klikləyin.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Name` | Kodu seçəndə görəcəyiniz ad, məsələn «GST 10%» və ya «ƏDV 20% standart» |
 | `Label` | Məcburi deyil. Sənədlərdə adın əvəzinə çap olunan yazı |
@@ -73,7 +74,7 @@ Tətbiq oluna bilən hər komponent kombinasiyası üçün bir kod yaradın. Bir
 `Custom %` kodunda `Reverse charged` seçimini işarələyin. Onda Manager vergini hesablayır və onu iki dəfə yazır: bir dəfə ödənilməli vergi, bir dəfə də əvəzləşdirilən vergi kimi. `Tax payable` hesabında bu ikisi bir-birini silir, təchizatçıya ödədiyiniz məbləğ dəyişmir və hər iki rəqəm vergi hesabatlarınızda görünür.
 
 ::: example Xaricdən 1,000-ə alınmış proqram təminatı, 5% əks hesablama ilə
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Kompüter xərcləri | 1,000.00 | |
 | Ödənilməli vergi | 50.00 | |
@@ -99,7 +100,7 @@ Bunu iki komponentli `Multiple rates` kodu kimi sazlayın:
 Alıcıdan 10% tutulur. Vergi hesabında yalnız 7% qalır. Qalan 3% sətirdəki gəlir hesabına əlavə olunur.
 
 ::: example Bu kodla 100 məbləğində satış
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları | 110.00 | |
 | Satış | | 103.00 |
@@ -110,7 +111,7 @@ Hər iki komponent vergidən əvvəlki məbləğdən hesablanır. Sxeminiz faizi
 
 ## Ayrı vergi hesabları
 
-Standart olaraq hər kod `Tax payable` hesabına yazılır. Ayrı qalıqlara ehtiyacınız varsa, məsələn iki orqana ödənilən iki müxtəlif vergi üçün, [hesablar planınızda](/accountants/chart-of-accounts/) öhdəlik hesabları yaradın və onları vergi kodundakı `Account` sahəsində seçin.
+Standart olaraq hər kod `Tax payable` hesabına yazılır. Ayrı qalıqlara ehtiyacınız varsa, məsələn iki orqana ödənilən iki müxtəlif vergi üçün, [hesablar planınızda](/accountants/chart-of-accounts/) öhdəlik hesabları yaradın və onları vergi kodundakı `Account` xanasında seçin.
 
 ## Vergi kodlarının özü dolmasını təmin etmək
 

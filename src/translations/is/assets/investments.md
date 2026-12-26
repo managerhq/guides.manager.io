@@ -1,6 +1,7 @@
 ---
 title: "Fjárfestingar"
 description: "Skráðu hlutabréf og önnur verðbréf sem reksturinn á og sýndu þau á markaðsvirði."
+sourceHash: "7a347889c95d"
 ---
 Flipinn `Investments` er fyrir verðbréf sem reksturinn á: hlutabréf, hlutdeildarskírteini í sjóðum, skuldabréf. Manager heldur utan um magn hvers og eins og sýnir þau á efnahagsreikningnum á markaðsvirði.
 

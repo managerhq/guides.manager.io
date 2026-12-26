@@ -1,6 +1,7 @@
 ---
 title: "Datum zaključavanja"
 description: "Spriječite dodavanje, izmjenu ili brisanje transakcija u završenom periodu."
+sourceHash: "39a4e0c0ca23"
 ---
 Budući da Manager svoje izvještaje izračunava iz vaših dokumenata, izmjena starog dokumenta mijenja stare izvještaje. To je korisno dok je period otvoren, a opasno kada se o njemu već izvijestilo. Datum zaključavanja štiti završene periode.
 

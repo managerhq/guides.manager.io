@@ -1,6 +1,7 @@
 ---
 title: "Wat is Manager?"
 description: "Wat Manager doen, die drie uitgawes waarin dit beskikbaar is, en watter een om te kies."
+sourceHash: "f8ae63982c3d"
 ---
 Manager is rekeningkundige sagteware vir klein besighede. Jy gebruik dit om fakture te stuur, aan te teken wat jy uitgee, by te hou wie jou skuld en wie jy skuld, voorraad en salarisse te bestuur, en die verslae op te stel wat jou rekenmeester en die belastingowerheid vra.
 
@@ -24,7 +25,7 @@ Jy sien nie alles hiervan op een slag nie. 'n Nuwe besigheid begin met vier oort
 
 Al drie uitgawes het dieselfde funksies en gebruik dieselfde lêerformaat. Hulle verskil in waar die program loop en hoeveel mense dit kan gebruik.
 
-| | Desktop | Bediener | Wolk |
+| | Lessenaar | Bediener | Wolk |
 |---|---|---|---|
 | Loop op | Jou eie rekenaar | 'n Rekenaar wat jy aangeskakel hou | Bedieners wat deur Manager bedryf word, by [manager.cloud](https://www.manager.cloud) |
 | Wie dit kan gebruik | Een persoon, op daardie rekenaar | Jou hele span, vanaf enige blaaier op jou netwerk | Jou hele span, vanaf enige blaaier, waar ook al |
@@ -33,13 +34,13 @@ Al drie uitgawes het dieselfde funksies en gebruik dieselfde lêerformaat. Hulle
 | Koste | Gratis. Geen proeftydperk, geen advertensies, geen registrasie nie | Geen maandelikse fooi nie. Sien [www.manager.io](https://www.manager.io/server-edition/) | Maandelikse intekening, met 'n gratis proeftydperk |
 | Jy sien self om na | Rugsteune en opdaterings | Die bediener, rugsteune en opdaterings | Niks |
 
-Vir die huidige pryse van die wolkuitgawe, sien [manager.cloud](https://www.manager.cloud).
+Vir die huidige pryse van die wolk-edisie, sien [manager.cloud](https://www.manager.cloud).
 
 ### Watter een moet ek kies?
 
-- **Jy werk alleen op een rekenaar:** Desktop.
+- **Jy werk alleen op een rekenaar:** Lessenaar.
 - **Verskeie mense het toegang nodig, of jy wil van enige plek af by jou boeke uitkom, en jy wil nie self 'n bediener bedryf nie:** Wolk.
-- **Verskeie mense het toegang nodig en jy wil die data op jou eie hardeware hê:** Bediener. Sien [Bedieneruitgawe](/admin/server-edition/).
+- **Verskeie mense het toegang nodig en jy wil die data op jou eie hardeware hê:** Bediener. Sien [Bediener-edisie](/admin/server-edition/).
 
 Jy is nie vasgevang nie. 'n Besigheid kan van enige uitgawe na enige ander geskuif word deur 'n rugsteun in die een te maak en dit in die ander in te voer. Sien [Skuif 'n besigheid](/admin/moving-data/).
 

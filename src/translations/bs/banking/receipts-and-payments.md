@@ -1,6 +1,7 @@
 ---
 title: "Priznanice i isplate"
 description: "Evidentirajte novac koji ulazi i novac koji izlazi. Svako polje na obrascima, uz razrađene najčešće slučajeve."
+sourceHash: "1afc8d0c0824"
 ---
 **Priznanica** evidentira novac koji stiže na bankovni ili gotovinski račun. **Isplata** evidentira novac koji s njega odlazi. Zajedno pokrivaju većinu onoga što mala firma evidentira. Na ekranu Managera kartica s priznanicama zove se „Računi“, a kartica s isplatama „Uplate“.
 
@@ -42,8 +43,8 @@ Konto odgovara na pitanje „na šta se ovaj novac odnosio?“.
 |---|---|
 | Gotovinska prodaja | Vaš konto prihoda od prodaje ili odaberite artikal zaliha |
 | Kupac plaća fakturu | `Accounts receivable`, zatim kupac, zatim faktura |
-| Plaćanje fakture dobavljača | `Accounts payable`, zatim dobavljač, zatim faktura |
-| Plaćanje računa koji nikada niste unijeli kao fakturu | Konto rashoda: zakupnina, struja, gorivo |
+| Plaćanje računa dobavljača | `Accounts payable`, zatim dobavljač, zatim račun |
+| Plaćanje računa koji nikada niste unijeli kao račun nabavke | Konto rashoda: zakupnina, struja, gorivo |
 | Vlasnik ulaže novac ili ga podiže | `Capital Accounts` (konta kapitala), zatim vlasnik |
 | Isplata plate zaposleniku | `Employee clearing account`, zatim zaposlenik |
 | Kupovina opreme | `Fixed assets, at cost`, zatim sredstvo |
@@ -113,18 +114,18 @@ Ako je prvobitna kupovina bila račun nabavke s knjižnim terećenjem, umjesto t
 
 Ček kupca vrati se nenaplaćen ili banka povuče polog. Pogledajte [Vraćene i stornirane uplate](/banking/bounced-payments/).
 
-## Spiskovi
+## Liste
 
-Spiskovi `Receipts` i `Payments` prikazuju datum, kada je transakcija obrađena u banci, referencu, ko je platio ili kome je plaćeno, bankovni račun, opis, korištena konta i iznos. Pomoću polja `Search` pronađite transakciju po iznosu, imenu ili referenci.
+Liste `Receipts` i `Payments` prikazuju datum, kada je transakcija obrađena u banci, referencu, ko je platio ili kome je plaćeno, bankovni račun, opis, korištena konta i iznos. Pomoću polja `Search` pronađite transakciju po iznosu, imenu ili referenci.
 
-Prijenosi između računa nisu na ovim spiskovima. Oni imaju svoju karticu. Sve tri vrste pojavljuju se zajedno kada kliknete na saldo nekog računa na kartici `Bank and Cash Accounts`.
+Prijenosi između računa nisu na ovim listama. Oni imaju svoju karticu. Sve tri vrste pojavljuju se zajedno kada kliknete na saldo nekog računa na kartici `Bank and Cash Accounts`.
 
 ## Premještanje mnogo redova na drugi konto
 
 `Find & recode`, na dnu kartica `Receipts` i `Payments`, mijenja konto ili šifru poreza na mnogo redova odjednom.
 
-1. Kliknite na `Find & recode`. Manager prikazuje redove priznanica (ili redove isplata), po jedan red spiska za svaki red transakcije, tako da se jedan red podijeljene transakcije može promijeniti bez ostalih.
-2. Kucajte u polje za pretragu da suzite spisak. Pretražuju se datum, bankovni račun, opis, konto i šifra poreza.
+1. Kliknite na `Find & recode`. Manager prikazuje redove priznanica (ili redove isplata), po jedan red liste za svaki red transakcije, tako da se jedan red podijeljene transakcije može promijeniti bez ostalih.
+2. Kucajte u polje za pretragu da suzite listu. Pretražuju se datum, bankovni račun, opis, konto i šifra poreza.
 3. Označite redove koje želite promijeniti.
 4. Na dnu odaberite novi `Account`, novu šifru poreza ili oboje. Ono što ostavite prazno ostaje kako jeste.
 5. Kliknite na `Bulk Update`.

@@ -1,6 +1,7 @@
 ---
 title: "Dəstlər və istehsal sifarişləri"
 description: "Bir neçə mal-materialı bir komplekt kimi satın və materialları hazır məhsula çevirin."
+sourceHash: "874ed90b192b"
 ---
 Başqa mal-materiallardan ibarət mal-materiallar üçün iki funksiya var. Onlar bir cəhətdən fərqlənir: **dəstin** özü heç vaxt anbarda olmur, **istehsal sifarişi** isə anbarda olan yeni mal-material yaradır.
 
@@ -17,17 +18,17 @@ Başqa mal-materiallardan ibarət mal-materiallar üçün iki funksiya var. Onla
 
 `Settings` → `Inventory Kits` bölməsinə keçin, `New Inventory Kit` düyməsini basın.
 
-| Sahə | Nə daxil etməli |
+| Xana | Nə daxil etməli |
 |---|---|
 | `Item code`, `Item name` | Dəst sənədlərdə necə görünür |
 | `Unit Name` | Məcburi deyil |
 | `Bill of materials` | Bir dəstdəki mal-materiallar və hər birinin miqdarı |
-| `Autofill` sahələri | Standart təsvir, satış qiyməti və vergi kodu |
+| `Autofill` xanaları | Standart təsvir, satış qiyməti və vergi kodu |
 | `Custom income account` | Dəst satışları `Inventory - sales` hesabından başqa yerə getməlidirsə |
 
 ### Dəst satın
 
-Satış fakturasında, sifarişində və ya təklifində `Item` sahəsində dəsti seçin. Alıcı bir qiyməti olan bir sətir görür.
+Satış fakturasında, sifarişində və ya təklifində `Item` xanasında dəsti seçin. Alıcı bir qiyməti olan bir sətir görür.
 
 Pərdə arxasında hər komponentin miqdarı onun bir dəstdəki miqdarının satılmış dəstlərin sayına hasili qədər azalır və hər komponentin maya dəyəri satışın maya dəyərinə keçir.
 
@@ -54,7 +55,7 @@ Yığma mərhələsi yoxdur və dəstin özü üçün sayılası heç nə yoxdur
 
 `New Production Order` düyməsini basın.
 
-| Sahə | Nə daxil etməli |
+| Xana | Nə daxil etməli |
 |---|---|
 | `Date` | İstehsalın başa çatdığı vaxt |
 | `Reference` | Məcburi deyil |

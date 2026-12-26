@@ -1,6 +1,7 @@
 ---
 title: "Sąrašai ir masiniai įrankiai"
 description: "Pasirinkite stulpelius, nustatykite numatytąsias naujų įrašų reikšmes, eksportuokite į skaičiuoklę ir vienu kartu sukurkite, pakeiskite arba ištrinkite daug įrašų."
+sourceHash: "38eaa623057d"
 ---
 Keturi maži mygtukai kiekvieno sąrašo apačioje dešinėje atlieka daug darbo: `Edit columns`, `Form Defaults`, `Batch Operations` ir `Copy to clipboard`.
 

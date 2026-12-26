@@ -2,6 +2,7 @@
 title: "Die hoeveelhede wat Manager byhou"
 navTitle: "Soorte hoeveelhede"
 description: "Aantal voorhande, Aantal besit, Aantal vir aflewering, Aantal vir ontvangs, Hoeveelheid gereserveer en die res. Wat elkeen beteken, wat dit verander, en 'n simulator om dit uit te probeer."
+sourceHash: "7a78d14c9cc2"
 ---
 Die meeste voorraadstelsels hou een getal per item: hoeveel daar is. Manager hou verskeie, want “hoeveel het ons?” het meer as een eerlike antwoord.
 
@@ -83,20 +84,20 @@ Hiervoor moet die faktuur of afleweringsnota aan die bestelling gekoppel wees. D
 Op 'n verkoopsfaktuur: `Also acts as delivery note`.
 Op 'n aankoopsfaktuur: `Also acts as goods receipt`.
 
-| | Blokkie gemerk | Blokkie nie gemerk nie |
+| | Merkblokkie gemerk | Merkblokkie nie gemerk nie |
 |---|---|---|
 | Verkoopsfaktuur | Goedere verlaat `Qty on hand` nou | Goedere bly voorhande en wys in `Qty to deliver` totdat jy 'n afleweringsnota invoer |
 | Aankoopsfaktuur | Goedere word nou by `Qty on hand` gevoeg | Goedere wys in `Qty to receive` totdat jy 'n goedere-ontvangs invoer |
 
-Dit is 'n keuse op elke dokument, nie 'n instelling vir die besigheid of die item nie. Manager kyk nie of die oortjies `Delivery Notes` of `Goods Receipts` aangeskakel is nie.
+Dit is 'n keuse op elke dokument, nie 'n verstelling vir die besigheid of die item nie. Manager kyk nie of die oortjies `Delivery Notes` of `Goods Receipts` aangeskakel is nie.
 
 ::: warning Die algemeenste voorraadfout
-As jy nooit die blokkie merk nie en nooit afleweringsnotas of goedere-ontvangste invoer nie, bly `Qty on hand` waar dit begin het, terwyl `Qty to deliver` en `Qty to receive` sonder perk groei. `Qty owned` is steeds reg.
+As jy nooit die merkblokkie merk nie en nooit afleweringsnotas of goedere-ontvangste invoer nie, bly `Qty on hand` waar dit begin het, terwyl `Qty to deliver` en `Qty to receive` sonder perk groei. `Qty owned` is steeds reg.
 
 Besluit hoe jy werk, en stel dit dan in `Form Defaults`:
 
-- **Goedere skuif saam met die faktuur:** merk albei blokkies in `Form Defaults` vir verkoopsfakture en aankoopsfakture.
-- **Goedere skuif afsonderlik:** los die blokkies ongemerk en gebruik die oortjies `Delivery Notes` en `Goods Receipts`.
+- **Goedere skuif saam met die faktuur:** merk albei merkblokkies in `Form Defaults` vir verkoopsfakture en aankoopsfakture.
+- **Goedere skuif afsonderlik:** los die merkblokkies ongemerk en gebruik die oortjies `Delivery Notes` en `Goods Receipts`.
 :::
 
 ## Uitgewerkte voorbeeld

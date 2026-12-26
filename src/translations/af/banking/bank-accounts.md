@@ -1,8 +1,9 @@
 ---
 title: "Bank- en kontantrekeninge"
 description: "Voeg jou bankrekeninge, kontantkasse en kredietkaarte by, en verstaan die saldo's wat Manager vir elkeen wys."
+sourceHash: "cf1b30d7cb99"
 ---
-'n Bank- of kontantrekening in Manager is enige plek waar die onderneming geld hou: 'n tjekrekening, 'n spaarrekening, 'n kasregister, kleinkas, 'n betaaldiens soos PayPal, of 'n kredietkaart. Manager hanteer hulle almal op dieselfde manier.
+'n Bank- of kontantrekening in Manager is enige plek waar die besigheid geld hou: 'n tjekrekening, 'n spaarrekening, 'n kasregister, kleinkas, 'n betaaldiens soos PayPal, of 'n kredietkaart. Manager hanteer hulle almal op dieselfde manier.
 
 Skakel die oortjie `Bank and Cash Accounts` aan met `Customize` as jy dit nog nie gedoen het nie.
 
@@ -25,11 +26,11 @@ Skakel die oortjie `Bank and Cash Accounts` aan met `Customize` as jy dit nog ni
 
 'n Nuwe rekening het 'n saldo van nul. Om die geld in te voer wat reeds daarin is, gaan na `Settings` → `Starting Balances` → `Bank and Cash Accounts`. Sien [Beginsaldo's](/accountants/starting-balances/).
 
-::: note Voeg net rekeninge by wat aan die onderneming behoort
-Moenie 'n persoonlike bankrekening of persoonlike kaart byvoeg wat net nou en dan vir die onderneming gebruik word nie. Teken eerder dit wat daarmee gekoop is as 'n [uitgawe-eis](/purchases/expense-claims/) aan.
+::: note Voeg net rekeninge by wat aan die besigheid behoort
+Moenie 'n persoonlike bankrekening of persoonlike kaart byvoeg wat net nou en dan vir die besigheid gebruik word nie. Teken eerder dit wat daarmee gekoop is as 'n [uitgawe-eis](/purchases/expense-claims/) aan.
 :::
 
-Wanneer jy jou eerste rekening byvoeg, word twee rekeninge in jou rekeningplan geskep: `Cash & cash equivalents`, wat al jou bank- en kontantrekeninge op die balansstaat saamtel, en `Inter Account Transfers`, wat in [Oorplasings tussen rekeninge](/banking/transfers/) verduidelik word.
+Wanneer jy jou eerste rekening byvoeg, word twee rekeninge in jou tabel van rekeninge geskep: `Cash & cash equivalents`, wat al jou bank- en kontantrekeninge op die balansstaat saamtel, en `Inter Account Transfers`, wat in [Oorplasings tussen rekeninge](/banking/transfers/) verduidelik word.
 
 ## Geld in, geld uit
 
@@ -83,7 +84,7 @@ Tel die kontant gereeld en vergelyk dit met die saldo in Manager. As hulle versk
 
 ## Kredietkaarte
 
-'n Kredietkaart wat aan die onderneming behoort, is 'n bankrekening met 'n negatiewe saldo. Aankope is betalings vanaf die kaart, dus daal die saldo. Terugbetalings en die betaling van die kaartrekening bring dit weer op.
+'n Kredietkaart wat aan die besigheid behoort, is 'n bankrekening met 'n negatiewe saldo. Aankope is betalings vanaf die kaart, dus daal die saldo. Terugbetalings en die betaling van die kaartrekening bring dit weer op.
 
 1. Voeg die kaart as 'n bankrekening by. Merk `Credit limit` om die kaart se limiet aan te teken.
 2. Teken elke aankoop aan as 'n betaling vanaf die kaart.

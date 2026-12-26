@@ -1,6 +1,7 @@
 ---
 title: "Maliyyə hesabatları"
 description: "Müqayisəli sütunlarla mənfəət və zərər hesabatı, mühasibat balansı, pul vəsaitlərinin hərəkəti haqqında hesabat və kapitalda dəyişikliklər haqqında hesabat yaradın."
+sourceHash: "3a6493047119"
 ---
 Maliyyə hesabatları sahiblərə, banklara və vergi orqanlarına təqdim etdiyiniz hesabatlardır. Onlar `Reports` tabında, `Financial Statements` başlığı altındadır.
 
@@ -58,7 +59,7 @@ Necə oxumalı:
 | Sətir | Cavab verdiyi sual |
 |---|---|
 | Satışlar çıxılsın satışların maya dəyəri = ümumi mənfəət | Malları sizə başa gəldiyindən baha satırsınız? |
-| Ümumi mənfəət çıxılsın əməliyyat xərcləri | Bu marja müəssisəni işlətməyin xərclərini ödəyir? |
+| Ümumi mənfəət çıxılsın əməliyyat xərcləri | Bu marja təşkilatı işlətməyin xərclərini ödəyir? |
 | `Net profit (loss)` | Nə qalır |
 
 `Profit and Loss Statement by Group` bir qrupun təfsilatını göstərir; əsas hesabatda həmin qrup yığılmış halda olduqda faydalıdır.
@@ -73,7 +74,7 @@ Müəyyən tarixə aktivlər, öhdəliklər və kapital, yəni mühasibat balans
 - `Assets = Liabilities + Equity`
 - `Assets = Equity + Liabilities`
 
-`Retained earnings` sətrinə hesabat tarixinə qədərki bütün mənfəət daxildir. Ayrıca “cari ilin mənfəəti” sətri yoxdur: belə bölgü üçün kapitalda dəyişikliklər haqqında hesabatdan istifadə edin.
+`Retained earnings` sətrinə hesabat tarixinə qədərki bütün mənfəət daxildir. Ayrıca «cari ilin mənfəəti» sətri yoxdur: belə bölgü üçün kapitalda dəyişikliklər haqqında hesabatdan istifadə edin.
 
 `Balance Sheet by Group` bir qrupun təfsilatını göstərir.
 
@@ -111,12 +112,12 @@ Mühasib və ya auditor məhz bunları istəyəcək.
 
 Bəzən Manager-ə heç vaxt daxil edilməmiş dövr üçün hesabat lazım olur: bank keçən ilin mənfəət və zərər hesabatını istəyir, yaxud əvvəlki illəri müqayisəli sütunlar kimi görmək istəyirsiniz. Yekunları, məsələn elektron cədvəldən bilirsinizsə, hər əməliyyatı daxil etməyə ehtiyac yoxdur.
 
-1. Tarixi dövrün son günü olan bir birbaşa müxabirləşmə yaradın.
+1. Tarixi dövrün son günü olan bir jurnal yazılışı (Manager-də «Birbaşa Müxabirləşmə») yaradın.
 2. Hər gəlir hesabını dövr üzrə yekunu ilə kreditləşdirin, hər xərc hesabını isə yekunu ilə debetləşdirin.
 3. Yazılışı `Retained earnings` hesabı ilə tarazlaşdırın: dövr mənfəətlə bağlanıbsa, debet üzrə.
 4. Həmin dövr üçün `Profit and Loss Statement` hesabatını yaradın. Bunu hər əvvəlki dövr üçün təkrarlayın və onları müqayisəli sütunlar kimi əlavə edin.
 
-Balansa təsir etmir, çünki mənfəət onsuz da `Retained earnings` sətrinin tərkib hissəsidir. Bax: [Birbaşa müxabirləşmələr](/accountants/journal-entries/).
+Balansa təsir etmir, çünki mənfəət onsuz da `Retained earnings` sətrinin tərkib hissəsidir. Bax: [Jurnal yazılışları](/accountants/journal-entries/).
 
 ## Büdcələr və təxminlər
 

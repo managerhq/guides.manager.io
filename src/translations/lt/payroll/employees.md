@@ -1,6 +1,7 @@
 ---
 title: "Darbuotojai"
 description: "Pridėkite žmones, kuriems mokate atlyginimą, ir supraskite likutį, kurį Manager seka kiekvienam iš jų."
+sourceHash: "8b2e4ff1237c"
 ---
 Skirtuke `Employees` laikomi žmonės, kuriems skaičiuojate darbo užmokestį. Kiekvienam iš jų Manager seka einamąjį likutį: kiek įmonė skolinga darbuotojui arba kiek darbuotojas skolingas įmonei.
 

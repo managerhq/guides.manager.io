@@ -2,6 +2,7 @@
 title: "Að flytja fyrirtæki og hvar gögnin þín eru geymd"
 navTitle: "Að flytja fyrirtæki"
 description: "Hvar Manager geymir gögnin þín, hvernig þú flytur fyrirtæki á aðra tölvu eða í aðra útgáfu og hvernig þú deilir því með bókaranum þínum."
+sourceHash: "5a6219c20207"
 ---
 ## Hvar gögnin þín eru
 

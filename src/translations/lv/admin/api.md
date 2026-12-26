@@ -2,6 +2,7 @@
 title: "API un piekļuves marķieri"
 navTitle: "API"
 description: "Ļaujiet citām programmām lasīt un rakstīt jūsu Manager datus. Ko API spēj, kā iegūt piekļuves marķieri un kur atrodama dokumentācija."
+sourceHash: "c3dd9efe36f1"
 ---
 Programmai Manager ir programmēšanas saskarne jeb API, kas ļauj citām programmām strādāt ar jūsu datiem: interneta veikals var veidot rēķinus, skripts var importēt darījumus, pārskatu rīks var nolasīt atlikumus.
 

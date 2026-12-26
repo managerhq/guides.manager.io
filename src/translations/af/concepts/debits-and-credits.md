@@ -1,6 +1,7 @@
 ---
 title: "Debiete en krediete"
 description: "Wat die twee woorde beteken, een reël wat elke geval dek, en 'n vasvra om dit te laat vassteek."
+sourceHash: "a68ec4320b0d"
 ---
 Debiet en krediet is die twee kante van elke inskrywing. Mense vind hulle verwarrend omdat die alledaagse taal die woorde anders gebruik (“ons het jou rekening gekrediteer” klink soos goeie nuus). In boekhouding het hulle geen goeie of slegte betekenis nie. Hulle is bloot **links** en **regs**.
 

@@ -1,6 +1,7 @@
 ---
 title: "Configurar as moedas"
 description: "Establece a moeda base, engade moedas estranxeiras e introduce tipos de cambio."
+sourceHash: "679d68fe80f9"
 ---
 A configuración das moedas está en `Settings` → `Currencies`. Ten tres partes: `Base Currency`, `Foreign Currencies` e `Exchange Rates`.
 
@@ -56,7 +57,7 @@ O formulario di, por exemplo, `1 EUR = [ ] USD`. Se tes o tipo de cambio ao rev�
 | Comercio exterior habitual | Como mínimo cada mes, a fin de mes |
 | Saldos bancarios en moeda estranxeira que pesan nos teus resultados | Sempre que xeres informes |
 
-Introduce sempre un tipo de cambio para a túa **data de peche do exercicio**, para que o balance valore os saldos estranxeiros ao tipo de cambio de peche.
+Introduce sempre un tipo de cambio para a túa **data de peche do exercicio**, para que o balance de situación valore os saldos estranxeiros ao tipo de cambio de peche.
 
 ::: warning Se falta o tipo de cambio, úsase 1
 Se Manager non atopa ningún tipo de cambio para unha moeda, usa 1: un euro cóntase como un dólar. Nada te avisa. Se un saldo estranxeiro parece totalmente disparatado, comproba que a moeda teña tipos de cambio.

@@ -1,6 +1,7 @@
 ---
 title: "Jou eerste transaksies"
 description: "'n Halfuur lange deurloop. Voeg 'n bankrekening by, teken 'n betaling en 'n kwitansie aan, faktureer 'n kliënt, word betaal, en lees die resultaat op die oortjie Opsomming."
+sourceHash: "a1d2e2c4a81c"
 ---
 Hierdie deurloop neem 'n nuwe, leë besigheid deur die dinge wat die meeste besighede elke week doen. Gebruik 'n toetsbesigheid as jy wil: skep een met die naam “Oefen” vanaf die skerm `Businesses` en verwyder dit agterna. Sien [Oefen in 'n toetsbesigheid](/start/practice-business/).
 

@@ -1,6 +1,7 @@
 ---
 title: "Gengishagnaður og gengistap"
 description: "Hvaðan talan á lyklinum Gengishagnaður (-tap) kemur, munurinn á innleystu og óinnleystu, og hvernig á að sannreyna hana."
+sourceHash: "4ab156596423"
 ---
 Ef þú átt stöður í erlendum gjaldmiðli er á rekstrarreikningnum þínum lína sem heitir `Foreign exchange gains (losses)`. Þú bókar aldrei á hana. Þessi síða skýrir hvernig Manager kemst að tölunni.
 

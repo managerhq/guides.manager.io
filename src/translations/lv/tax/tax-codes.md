@@ -1,6 +1,7 @@
 ---
 title: "Nodokļu kodi"
 description: "Iestatiet pārdošanas nodokli, PVN vai GST. Likmes, saliktie nodokļi, apgrieztā nodokļa maksāšana un konts, kurā nodoklis uzkrājas."
+sourceHash: "c373a0837853"
 ---
 Ja piemērojat pārdošanas nodokli, PVN vai GST vai varat atgūt nodokli par to, ko pērkat, programmai Manager to norādāt ar nodokļu kodiem. Nodokļu kods ir likme ar nosaukumu, ko piešķirat darījuma rindai. Manager tad aprēķina nodokli un uzskaita, cik kopā esat parādā nodokļu administrācijai.
 

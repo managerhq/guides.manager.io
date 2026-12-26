@@ -1,6 +1,7 @@
 ---
 title: "Manager grāmatvežiem"
 description: "Ar ko Manager atšķiras, ja divkāršo ierakstu jau pārzināt. Virsgrāmata, kontroles konti, gada slēgšana un tas, kas jūs pārsteigs."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Ja esat strādājis ar citām grāmatvedības programmām, lielākā daļa Manager jums šķitīs pazīstama. Daži uzbūves lēmumi tomēr atšķiras tik ļoti, ka par tiem ir vērts zināt, pirms sākat darbu. Šajā lapā tie ir uzskaitīti kopā ar saitēm uz sīkāku skaidrojumu.
 

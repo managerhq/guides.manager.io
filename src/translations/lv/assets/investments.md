@@ -1,6 +1,7 @@
 ---
 title: "Ieguldījumi"
 description: "Reģistrējiet akcijas un citus vērtspapīrus, kas pieder uzņēmumam, un uzrādiet tos tirgus vērtībā."
+sourceHash: "7a347889c95d"
 ---
 Cilne `Investments` ir paredzēta vērtspapīriem, kas pieder uzņēmumam: akcijām, fondu daļām, obligācijām. Manager uzskaita katra ieguldījuma daudzumu un bilancē uzrāda tos tirgus vērtībā.
 

@@ -1,6 +1,7 @@
 ---
 title: "Veldu flipana þína"
 description: "Nýtt fyrirtæki hefur fjóra flipa. Kveiktu á hinum eftir því sem þú þarft þá. Hverja er gott að velja fyrir algengar tegundir fyrirtækja."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager getur margt og flest fyrirtæki þurfa aðeins hluta af því. Þess vegna sýnir nýtt fyrirtæki fjóra flipa sem eru alltaf til staðar:
 

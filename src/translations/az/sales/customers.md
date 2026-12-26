@@ -1,23 +1,24 @@
 ---
 title: "Alıcılar"
-description: "Nisyə satış etdiyiniz şəxsləri və müəssisələri əlavə edin, hər birinin nə qədər borclu olduğunu görün və onlara hesabat göndərin."
+description: "Nisyə satış etdiyiniz şəxsləri və təşkilatları əlavə edin, hər birinin nə qədər borclu olduğunu görün və onlara hesabat göndərin."
+sourceHash: "66e975dfe4be"
 ---
 Manager-də alıcı sizin faktura göndərdiyiniz və sonradan ödəyən şəxsdir. Yerindəcə ödəyən şəxs üçün alıcı kartı lazım deyil: [mədaxil](/banking/receipts-and-payments/) qeyd edin və onun adını yazın.
 
-`Customers` vərəqini `Customize` vasitəsilə aktivləşdirin.
+`Customers` tabını `Customize` vasitəsilə aktivləşdirin.
 
 ## Alıcı əlavə edin
 
-`Customers` vərəqini açın, `New Customer` düyməsini basın, formanı doldurun və `Create` düyməsini basın.
+`Customers` tabını açın, `New Customer` düyməsini basın, formanı doldurun və `Create` düyməsini basın.
 
-| Sahə | Nə üçündür |
+| Xana | Nə üçündür |
 |---|---|
 | `Name` | Alıcının sənədlərdə çap olunan adı |
 | `Code` | Məcburi deyil. Alıcını seçərkən adın əvəzinə kodu yaza bilərsiniz |
 | `Credit limit` | Alıcının sizə ola biləcək borcunun razı olduğunuz ən yüksək həddi. Manager limitdən nə qədər qaldığını göstərir. Limitdən artıq faktura yazmağınıza mane olmur |
 | `Currency` | Xarici valyutalarınız varsa göstərilir. Bu halda həmin alıcı üçün bütün təkliflər, sifarişlər, fakturalar və kredit notlar bu valyutada olur |
 | `Billing address` | Təkliflərdə, sifarişlərdə, fakturalarda və kredit notlarda avtomatik doldurulur |
-| `Delivery address` | Qaimə-fakturalarda doldurulur. `Delivery Notes` vərəqindən istifadə edirsinizsə göstərilir |
+| `Delivery address` | Qaimə-fakturalarda doldurulur. `Delivery Notes` tabından istifadə edirsinizsə göstərilir |
 | `Email` | Sənədi alıcıya e-poçtla göndərəndə istifadə olunur |
 | `Division` | Bölmələrdən istifadə edirsinizsə göstərilir |
 | `Control account` | Alıcılar üçün əlavə nəzarət hesabları yaratmısınızsa göstərilir |
@@ -65,7 +66,7 @@ Bu məbləğ alıcının növbəti fakturasına avtomatik hesablanır. Bunun əv
 
 ## Alıcı üzrə hesabatlar
 
-Alıcı üzrə hesabat alıcıya nə qədər borclu olduğunu xatırlatmaq üçün göndərdiyiniz icmaldır. İki növü var, hər ikisi `Reports` vərəqindədir:
+Alıcı üzrə hesabat alıcıya nə qədər borclu olduğunu xatırlatmaq üçün göndərdiyiniz icmaldır. İki növü var, hər ikisi `Reports` tabındadır:
 
 | Hesabat | Nəyi göstərir | Nə vaxt istifadə etməli |
 |---|---|---|
@@ -77,7 +78,7 @@ Hesabatın üzərinə, sonra `New Report` düyməsinə klikləyin, alıcını v�
 Alıcı üzrə hesabatın hesablarınıza heç bir təsiri yoxdur. Əməliyyatlar üzrə hesabatda fakturalar debet (alıcının borcu artır), ödənişlər isə kredit (alıcının borcu azalır) kimi göstərilir.
 
 ::: note Nağd satışlar bu hesabatlarda görünmür
-Alıcı üzrə hesabat alıcının `Accounts receivable` qalığından keçən əməliyyatları göstərir. Yalnız gəlir hesabına mədaxil kimi qeyd edilmiş satış bu qalığa heç vaxt toxunmayıb, ona görə də `Paid by` sahəsində alıcını seçmiş olsanız belə, hesabatda görünmür.
+Alıcı üzrə hesabat alıcının `Accounts receivable` qalığından keçən əməliyyatları göstərir. Yalnız gəlir hesabına mədaxil kimi qeyd edilmiş satış bu qalığa heç vaxt toxunmayıb, ona görə də `Paid by` xanasında alıcını seçmiş olsanız belə, hesabatda görünmür.
 :::
 
 ## Kim sizə borcludur və nə qədər gecikib
@@ -86,7 +87,7 @@ Alıcı üzrə hesabat alıcının `Accounts receivable` qalığından keçən �
 
 ## Alıcı portalı
 
-Server və bulud versiyalarında alıcıya öz sənədlərinə onlayn baxmaq imkanı verə bilərsiniz.
+Server və bulud nəşrlərində alıcıya öz sənədlərinə onlayn baxmaq imkanı verə bilərsiniz.
 
 ### Portalı yaradın
 
@@ -97,7 +98,7 @@ Server və bulud versiyalarında alıcıya öz sənədlərinə onlayn baxmaq imk
 İstifadəçi adı və ya parol yoxdur. Portal uzun təsadüfi identifikatoru olan veb-ünvandır və bu ünvanı bilən hər kəs onu aça bilər.
 
 1. `Settings` → `Customer Portals` bölməsində portalın yanındakı `View` düyməsini basın.
-2. `Customer Portal` sahəsində `Go to Customer Portal` keçidi göstərilir. Keçidin ünvanını kopyalayın.
+2. `Customer Portal` xanasında `Go to Customer Portal` keçidi göstərilir. Keçidin ünvanını kopyalayın.
 3. Ünvanı alıcıya göndərin.
 
 ### Alıcı nə görür
@@ -110,7 +111,7 @@ Portal yalnız oxumaq üçündür. Alıcı heç nəyi dəyişə bilməz, mədaxi
 
 ### Bilməli olduqlarınız
 
-- Alıcının brauzeri sizin Manager-ə çata bilməlidir. Bulud versiyasında bu həmişə belədir. Server versiyasında serveriniz internetdən əlçatan olmalıdır. Masaüstü versiyada keçid yalnız öz kompüterinizdə açılır.
+- Alıcının brauzeri sizin Manager-ə çata bilməlidir. Bulud nəşrində bu həmişə belədir. Server nəşrində serveriniz internetdən əlçatan olmalıdır. Masaüstü nəşrdə keçid yalnız öz kompüterinizdə açılır.
 - Alıcının nə gördüyünü dəyişmək üçün portalı redaktə edin və sənəd növlərini işarələyin və ya işarəni götürün.
 - Portalı bağlamaq üçün onu redaktə edin və `Delete` düyməsini basın. Ünvan dərhal işləməz olur.
 
@@ -120,4 +121,4 @@ Portal yalnız oxumaq üçündür. Alıcı heç nəyi dəyişə bilməz, mədaxi
 
 ## Həm də alıcı olan təchizatçı
 
-Onu hər vərəqdə bir dəfə yaradın. Alıcının `View` ekranında `Copy to` → `New Supplier` məlumatları köçürür. Onun iki qalığı ayrı-ayrı saxlanılır. Birini digəri ilə əvəzləşdirmək üçün bax [Təchizatçılara ödəniş](/purchases/paying-suppliers/).
+Onu hər tabda bir dəfə yaradın. Alıcının `View` ekranında `Copy to` → `New Supplier` məlumatları köçürür. Onun iki qalığı ayrı-ayrı saxlanılır. Birini digəri ilə əvəzləşdirmək üçün bax [Təchizatçılara ödəmə](/purchases/paying-suppliers/).

@@ -1,6 +1,7 @@
 ---
 title: "Banko taisyklės"
 description: "Išmokykite Manager kategorizuoti importuotas banko operacijas už jus pagal žodžius jų aprašymuose."
+sourceHash: "aab639849be3"
 ---
 Banko taisyklė sako: „kai importuota operacija atrodo šitaip, kategorizuok ją štai taip“. Kelis mėnesius pakūrus taisykles, didžioji kiekvieno importo dalis kategorizuojama savaime.
 

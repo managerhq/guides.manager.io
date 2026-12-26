@@ -1,6 +1,7 @@
 ---
 title: "Mokesčių kodai"
 description: "Nustatykite pardavimo mokestį, PVM arba GST. Tarifai, sudėtiniai mokesčiai, atvirkštinis apmokestinimas ir sąskaita, kurioje kaupiamas mokestis."
+sourceHash: "c373a0837853"
 ---
 Jei taikote pardavimo mokestį, PVM arba GST arba galite susigrąžinti pirkimų mokestį, apie tai Manager pranešate mokesčių kodais. Mokesčio kodas yra pavadinimą turintis tarifas, kurį priskiriate operacijos eilutei. Tada Manager apskaičiuoja mokestį ir nuolat seka, kiek esate skolingi mokesčių administratoriui.
 

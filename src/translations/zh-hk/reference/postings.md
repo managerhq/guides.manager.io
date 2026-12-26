@@ -1,6 +1,7 @@
 ---
 title: "每種交易的過賬內容"
 description: "參考資料：Manager 從每種單據推算出來的借方和貸方，包括稅項、存貨及外幣方面的影響。"
+sourceHash: "be4b4cc8dec2"
 ---
 Manager 儲存的是單據，總分類賬則由單據推算出來。本頁列出每種單據的過賬內容。你可以用它來預計一張單據的影響、解釋某個數字，或者在編寫透過 [API](/admin/api/) 建立單據的軟件時作參考。
 
@@ -25,7 +26,7 @@ Manager 儲存的是單據，總分類賬則由單據推算出來。本頁列出
 | 貨物收據 | `Qty on hand`增加，`Qty to receive`減少 |
 | 存貨轉移 | `Qty on hand`在不同地點之間移動 |
 
-請參閱[Manager 追蹤的各種數量](/inventory/quantities/)。
+請參閱[Manager 記錄的各種數量](/inventory/quantities/)。
 
 ## 銀行及現金
 
@@ -88,13 +89,13 @@ Manager 儲存的是單據，總分類賬則由單據推算出來。本頁列出
 | 選項 | 過賬 |
 |---|---|
 | `Rounding` | 捨入差額過賬至`Rounding expense` |
-| `Withholding tax` | Dr `Withholding tax receivable`（客戶），Cr `Accounts receivable`，金額為預扣的款額 |
+| `Withholding tax` | Dr `Withholding tax receivable`（客戶），Cr `Accounts receivable`，金額為預扣的金額 |
 
 數量：`Qty owned`減少。`Qty to deliver`增加；如已剔選`Also acts as delivery note`，則`Qty on hand`減少。
 
 ### 應付折讓通知書
 
-與銷售發票相反。
+與銷售發票相反（即發給客戶的貸項通知單）。
 
 | | 賬目 |
 |---|---|
@@ -148,7 +149,7 @@ Manager 儲存的是單據，總分類賬則由單據推算出來。本頁列出
 
 ### 應收折讓通知書
 
-與購貨發票相反：Dr `Accounts payable`；Cr 該行的賬目或`Inventory on hand`；Cr 稅款。
+與購貨發票相反（即發給供應商的借項通知單）：Dr `Accounts payable`；Cr 該行的賬目或`Inventory on hand`；Cr 稅款。
 
 ### 開支報銷
 
@@ -164,7 +165,7 @@ Manager 儲存的是單據，總分類賬則由單據推算出來。本頁列出
 
 | | 賬目 | 金額 |
 |---|---|---|
-| Dr | 每個收入項目（畫面上稱為「盈餘」）的開支賬目 | 收入 |
+| Dr | 每個薪酬收入項目（畫面上稱為「盈餘」）的開支賬目 | 收入 |
 | Cr | 每個扣除項目的賬目 | 扣除 |
 | Cr | `Employee clearing account`（員工） | 淨薪酬 = 收入 − 扣除 |
 | Dr | 每個供款項目的開支賬目 | 供款 |
@@ -244,9 +245,9 @@ Manager 儲存的是單據，總分類賬則由單據推算出來。本頁列出
 | 分錄 | 作用 | 參閱 |
 |---|---|---|
 | 盈利轉入權益 | 每筆過賬至收入或開支賬目的金額，同時計入資產負債表上的`Retained earnings` | [年結](/accountants/year-end/) |
-| 外幣重估 | 按報告日期或之前的最新匯率重新列示每項外幣結餘；差額過賬至`Foreign exchange gains (losses)` | [匯兌損益](/currencies/gains-and-losses/) |
+| 外幣重估 | 按報告日期或之前的最新匯率重新列示每項外幣結餘；差額過賬至`Foreign exchange gains (losses)` | [貨幣收益及虧損](/currencies/gains-and-losses/) |
 | 投資重估 | 按數量 × 最新市價重新列示每項投資；差額過賬至`Investment gains (losses)` | [投資](/assets/investments/) |
 | 負存貨 | 把擁有數量為零或負數的項目的價值，從`Inventory on hand`轉到`Negative inventory clearing` | [存貨問題](/inventory/troubleshooting/) |
-| 自動配對發票 | 把沒有指明發票的收款、付款及折讓，按到期日的先後次序用來抵銷發票 | [收取貨款](/sales/getting-paid/) |
+| 自動配對發票 | 把沒有指明發票的收款、付款及折讓，按到期日的先後次序用來抵銷發票 | [收取款項](/sales/getting-paid/) |
 | 現金準則 | 當報告使用`Cash basis`時：剔除每張發票的收入、開支及稅項中未付的比例 | [盈利不等於現金](/concepts/profit-vs-cash/) |
 | 部門借貸 | 當交易跨越多個部門時，令每個部門各自平衡 | [部門及項目](/accountants/divisions-and-projects/) |

@@ -1,8 +1,9 @@
 ---
 title: "Porez po odbitku"
 description: "Kada kupci moraju zadržati dio onoga što vam duguju i uplatiti ga državi, ili kada vi to isto morate učiniti dobavljačima."
+sourceHash: "342a3184fd9f"
 ---
-U nekim zemljama platilac računa mora zadržati određeni procenat i uplatiti ga poreznoj upravi u ime dobavljača. Dobavljač prima manje novca i dobija potvrdu na osnovu koje taj porez može iskoristiti kao porezni kredit.
+U nekim zemljama platilac fakture mora zadržati određeni procenat i uplatiti ga poreznoj upravi u ime dobavljača. Dobavljač prima manje novca i dobija potvrdu na osnovu koje taj porez može iskoristiti kao porezni kredit.
 
 To se razlikuje od poreza na promet, PDV-a ili GST-a, koji se vode pomoću [šifara poreza](/tax/tax-codes/). Ako tamo gdje poslujete porez po odbitku ne postoji, preskočite ovu stranicu.
 
@@ -17,22 +18,22 @@ Manager podržava oba smjera.
 
 ## Uključivanje
 
-Idite na `Settings` → `Withholding tax` i označite jedno ili oboje. Svaka opcija dodaje svoj konto bilansa stanja i polje za potvrdu `Withholding tax` na računima.
+Idite na `Settings` → `Withholding tax` i označite jedno ili oboje. Svaka opcija dodaje svoj konto bilansa stanja i polje za potvrdu `Withholding tax` na fakturama.
 
-Porez po odbitku evidentira se samo na računima. Priznanica ili isplata nema takvo polje za potvrdu, pa se prodaja koja uključuje porez po odbitku mora unijeti kao prodajna faktura, čak i ako je plaćena odmah.
+Porez po odbitku evidentira se samo na fakturama. Priznanica ili isplata nema takvo polje za potvrdu, pa se prodaja koja uključuje porez po odbitku mora unijeti kao prodajna faktura, čak i ako je plaćena odmah.
 
 ## Kada kupci zadržavaju porez od vas
 
-### Na računu
+### Na fakturi
 
 Na prodajnoj fakturi označite `Withholding tax` i unesite `Rate` u procentima ili `Amount`.
 
-`Rate` se primjenjuje na ukupan iznos računa, uključujući porez na promet, PDV ili GST na njemu. Ako je vaše pravilo drugačije, na primjer procenat od iznosa prije poreza ili različite stope za različite redove, sami izračunajte iznos i unesite ga u polje `Amount`.
+`Rate` se primjenjuje na ukupan iznos fakture, uključujući porez na promet, PDV ili GST na njoj. Ako je vaše pravilo drugačije, na primjer procenat od iznosa prije poreza ili različite stope za različite redove, sami izračunajte iznos i unesite ga u polje `Amount`.
 
-Ukupan iznos računa se ne mijenja. Zadržani dio se izdvaja iz onoga što vam kupac duguje i prenosi na poseban saldo, koji se također vodi po kupcu: `Withholding tax receivable`.
+Ukupan iznos fakture se ne mijenja. Zadržani dio se izdvaja iz onoga što vam kupac duguje i prenosi na poseban saldo, koji se također vodi po kupcu: `Withholding tax receivable`.
 
 ::: example
-Račun na 1,000. Kupac mora zadržati 10%.
+Faktura na 1,000. Kupac mora zadržati 10%.
 
 | Konto | Duguje | Potražuje |
 |---|--:|--:|
@@ -40,12 +41,12 @@ Račun na 1,000. Kupac mora zadržati 10%.
 | Potraživanje za zadržani porez (kupac) | 100.00 | |
 | Prodaja | | 1,000.00 |
 
-Kupac vam plaća 900 i račun je plaćen u cijelosti.
+Kupac vam plaća 900 i faktura je plaćena u cijelosti.
 :::
 
 Kartica `Customers` ima kolonu `Withholding tax receivable`, koja pokazuje koliko je svaki kupac zadržao, a za šta još nije dostavio potvrdu.
 
-[Knjižno odobrenje](/sales/credit-notes/) ima isto polje za potvrdu `Withholding tax`. Koristite ga kada odobravate račun na kojem je bio zadržan porez, tako da se smanji i zadržani iznos.
+[Knjižno odobrenje](/sales/credit-notes/) ima isto polje za potvrdu `Withholding tax`. Koristite ga kada odobravate fakturu na kojoj je bio zadržan porez, tako da se smanji i zadržani iznos.
 
 ### Kada stigne potvrda
 
@@ -115,4 +116,4 @@ Ako dobavljačima morate izdati potvrdu ili ih navesti u prijavi, ekran iza svak
 
 ## Šta treba provjeriti u svojoj zemlji
 
-Stope, koja su plaćanja obuhvaćena, da li se procenat primjenjuje prije ili poslije poreza na promet i kako potvrde izgledaju, sve to zavisi od vaše zemlje. Pitajte svog računovođu ili poreznu upravu, a kada obračun nije jednostavan procenat od računa, unesite `Amount` umjesto `Rate`.
+Stope, koja su plaćanja obuhvaćena, da li se procenat primjenjuje prije ili poslije poreza na promet i kako potvrde izgledaju, sve to zavisi od vaše zemlje. Pitajte svog računovođu ili poreznu upravu, a kada obračun nije jednostavan procenat od fakture, unesite `Amount` umjesto `Rate`.

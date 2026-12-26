@@ -1,6 +1,7 @@
 ---
 title: "Porez na transakcijama"
 description: "Stavljanje šifre poreza na red, iznosi s porezom i bez poreza te gdje se polje za potvrdu razlikuje od dokumenta do dokumenta."
+sourceHash: "faf4d62d41a2"
 ---
 Čim imate barem jednu [šifru poreza](/tax/tax-codes/), na redovima vaših transakcija pojavljuje se kolona `Tax Code`. Odaberite šifru na redu i Manager izračunava porez za taj red.
 
@@ -31,7 +32,7 @@ Na ovome se često pogriješi.
 | Priznanice i isplate | **S** porezom | `Amounts are tax exclusive` |
 | Unosi u dnevnik | **S** porezom, uvijek | – |
 
-Obrazloženje: račun se obično sastavlja od cijena prije poreza. Priznanica ili isplata polazi od iznosa koji je stvarno prošao kroz banku, a on uključuje porez.
+Obrazloženje: faktura se obično sastavlja od cijena prije poreza. Priznanica ili isplata polazi od iznosa koji je stvarno prošao kroz banku, a on uključuje porez.
 
 Ako uvijek radite na isti način, postavite polje za potvrdu u `Form Defaults` za tu karticu.
 
@@ -63,7 +64,7 @@ Nakon obje transakcije `Tax payable` je na nuli: prikupili ste 10 i platili 10.
 
 ## Redovi na kojima ne treba koristiti šifru poreza
 
-- **Plaćanje računa.** Red priznanice ili isplate na `Accounts receivable` ili `Accounts payable` nema šifru poreza. Porez je riješen na računu.
+- **Plaćanje fakture.** Red priznanice ili isplate na `Accounts receivable` ili `Accounts payable` nema šifru poreza. Porez je riješen na fakturi.
 - **Novac koji nije prodaja ni nabavka:** prijenosi, krediti, novac vlasnika, plate.
 - **Plaćanje poreznoj upravi.** To je isplata na `Tax payable` bez šifre poreza.
 - **Nabavke kod kojih ne možete odbiti porez.** Unesite puni iznos bez šifre poreza, tako da porez postane dio troška.
@@ -98,7 +99,7 @@ Ako se red unosa u dnevnik treba pojaviti u poreznim izvještajima, dajte mu ši
 
 ## Različite stope na jednom dokumentu
 
-Svaki red ima vlastitu šifru poreza, pa jedan račun može kombinovati redove sa standardnom, sniženom i nultom stopom.
+Svaki red ima vlastitu šifru poreza, pa jedna faktura može kombinovati redove sa standardnom, sniženom i nultom stopom.
 
 ## Kolona poreza na odštampanim dokumentima
 

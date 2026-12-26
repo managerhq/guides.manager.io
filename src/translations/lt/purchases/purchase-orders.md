@@ -2,6 +2,7 @@
 title: "Pirkimo pasiūlymai, užsakymai ir prekių įplaukos"
 navTitle: "Užsakymai ir prekių įplaukos"
 description: "Teiraukitės tiekėjų kainų, pateikite užsakymus ir registruokite prekių įplaukas atskirai nuo sąskaitos faktūros."
+sourceHash: "a1ae255f2e3c"
 ---
 Šie trys dokumentai supa pirkimo sąskaitą faktūrą. Nė vienas iš jų nepaveikia jūsų sąskaitų.
 

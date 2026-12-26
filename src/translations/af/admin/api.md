@@ -2,6 +2,7 @@
 title: "Die API en toegangstokens"
 navTitle: "Die API"
 description: "Laat ander sagteware jou Manager-data lees en skryf. Wat die API kan doen, hoe om 'n toegangstoken te kry, en waar die naslaandokumentasie is."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager het 'n programmeerkoppelvlak, 'n API, waarmee ander sagteware met jou data kan werk: 'n aanlyn winkel wat fakture skep, 'n skrip wat transaksies invoer, 'n verslagdoeningsnutsding wat saldo's lees.
 
@@ -59,7 +60,7 @@ As jy versoeke vinniger stuur as wat die bediener aanvaar, antwoord dit met stat
 - **Kyk eers na 'n regte rekord.** Skep een op die skerm, lees dit deur die API, en gebruik die resultaat as sjabloon vir wat jy stuur.
 - **Name en kodes.** Gee kliënte, items en rekeninge 'n `Code` as jy 'n stabiele eie identifiseerder nodig het om hulle mee op te soek.
 - **Moenie grootboekinskrywings boek nie.** Skep dokumente: 'n verkoopsfaktuur, 'n kwitansie. Manager lei die boekhouding daaruit af, net soos vir dokumente wat met die hand ingevoer is. Sien [Wat elke transaksie boek](/reference/postings/).
-- **Bondelinvoer sonder kode.** As die taak 'n eenmalige invoer is, is `Batch Create` vanuit 'n sigblad dalk al wat jy nodig het: sien [Lyste en grootmaatnutsgoed](/customize/lists-and-bulk-tools/).
+- **Bondelinvoer sonder kode.** As die taak 'n eenmalige invoer is, is `Batch Create` vanuit 'n sigblad dalk al wat jy nodig het: sien [Lyste en grootmaatgereedskap](/customize/lists-and-bulk-tools/).
 
 ## Uitbreidings gebruik dieselfde API
 

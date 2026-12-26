@@ -1,6 +1,7 @@
 ---
 title: "Wat elke transaksie boek"
 description: "Naslaan: die debiete en krediete wat Manager uit elke soort dokument aflei, met die uitwerking van belasting, voorraad en buitelandse geldeenhede."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager stoor dokumente en lei die grootboek daaruit af. Hierdie bladsy lys wat elke dokument boek. Gebruik dit om die uitwerking van 'n dokument te voorspel, om 'n syfer te verklaar, of wanneer jy sagteware skryf wat dokumente deur die [API](/admin/api/) skep.
 
@@ -22,7 +23,7 @@ Hulle teken voornemens of fisiese bewegings aan. Hulle raak nooit 'n rekeningsal
 | Verkoopsbestelling | `Qty reserved` |
 | Aankoopsbestelling | `Qty on order` |
 | Afleweringsnota | `Qty on hand` af, `Qty to deliver` af |
-| Goedere-ontvangsnota | `Qty on hand` op, `Qty to receive` af |
+| Goedere-ontvangs | `Qty on hand` op, `Qty to receive` af |
 | Voorraadoorplasing | `Qty on hand` skuif tussen liggings |
 
 Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).

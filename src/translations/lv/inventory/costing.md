@@ -1,6 +1,7 @@
 ---
 title: "Krājumu izmaksu noteikšana"
 description: "Kā Manager aprēķina, cik jums izmaksāja pārdotās preces. Vidējās izmaksas, vienības izmaksas un inventāra izmaksu korekcija, kas jums jāpalaiž."
+sourceHash: "88594c6d35e8"
 ---
 Kad jūs pārdodat preci, Manager ir jāzina, cik šī prece jums izmaksāja, lai varētu parādīt peļņu. Ja vienu un to pašu preci laika gaitā esat pircis par dažādām cenām, kura cena ir spēkā?
 

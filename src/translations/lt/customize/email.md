@@ -1,6 +1,7 @@
 ---
 title: "El. paštas"
 description: "Siųskite sąskaitas faktūras, klientų ataskaitas ir algalapius tiesiai iš Manager. Pašto serverio nustatymas ir šablonų rašymas."
+sourceHash: "ade6c2793dca"
 ---
 Kai el. paštas nustatytas, dokumentuose ir ataskaitose atsiranda mygtukas `Email`. Jį spustelėjus atidaromas laiškas su dokumentu, pridėtu PDF formatu ir paruoštu siųsti.
 

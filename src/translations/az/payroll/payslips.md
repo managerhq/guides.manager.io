@@ -1,6 +1,7 @@
 ---
 title: "Əmək haqqı vərəqələri"
 description: "Əmək haqqı maddələrini quraşdırın, əmək haqqı vərəqəsi yaradın, işçiyə ödəyin və tutduğunuz məbləğləri köçürün. İzahlı nümunə ilə."
+sourceHash: "594e5123bd7a"
 ---
 Əmək haqqı vərəqəsi (Manager-də «Hesablanmış Əmək Haqqı» adlanır) işçinin ödəniş dövründə nə qədər qazandığını, ondan nə tutulduğunu və əlinə nə qədər çatdığını göstərir. Uçotunuzda o, əmək haqqı xərcini və işçiyə, vergi orqanına və başqalarına olan borcunuzu qeydə alır.
 
@@ -30,7 +31,7 @@ Hesabı olmayan maddə öz məbləğlərini `Suspense` hesabına göndərir.
 Maddələr və hesablar barədə qərar verəndə kömək edən bir neçə məqam:
 
 - **Maddələr işçinin gördüyüdür. Hesablar sizin gördüyünüzdür.** Bir neçə maddə bir hesabı paylaşa bilər. «Adi əmək haqqı», «Məzuniyyət haqqı» və «Əlavə iş vaxtı» hamısı «Əmək haqqı» hesabına gedə bilər, onları mənfəət və zərər hesabatında ayrı görmək istəyirsinizsə, hər biri öz hesabına gedə bilər. Vergi orqanınızın bəzi ödəniş növləri barədə ayrıca hesabat tələb edib-etmədiyini yoxlayın.
-- **Tutulmanın hesabını pulun kimə çatdığını soruşaraq seçin.** Vergi vergi orqanına, həmkarlar ittifaqı haqları ittifaqa gedir, deməli, bunlar öhdəlik hesablarıdır. Müəssisənin özündə qalan tutulma, məsələn, işçiyə verilmiş borcun qaytarılması, həmin borcun saxlanıldığı aktiv hesabına gedir. [İşçilərə avanslar və borclar](/payroll/employees/#advances-and-loans-to-staff) bölməsinə baxın.
+- **Tutulmanın hesabını pulun kimə çatdığını soruşaraq seçin.** Vergi vergi orqanına, həmkarlar ittifaqı haqları ittifaqa gedir, deməli, bunlar öhdəlik hesablarıdır. Təşkilatın özündə qalan tutulma, məsələn, işçiyə verilmiş borcun qaytarılması, həmin borcun saxlanıldığı aktiv hesabına gedir. [İşçilərə avanslar və borclar](/payroll/employees/#advances-and-loans-to-staff) bölməsinə baxın.
 - **İşəgötürənin ayırması həm xərc, həm də borcdur.** Onu işçinin əmək haqqından əlavə olaraq ödəyirsiniz, deməli, bu, xərcdir. Hələ köçürməmisiniz, deməli, bu, həm də öhdəlikdir. Buna görə işəgötürən ayırması maddəsinin iki hesabı olur. İşəgötürənin və işçinin pensiya ayırmaları bir öhdəlik hesabını paylaşa bilər, çünki hər ikisi eyni fonda gedir.
 - **Köhnə maddələr.** Artıq istifadə etmədiyiniz maddədə `Inactive` xanasını işarələyin. O, keçmiş əmək haqqı vərəqələrində qalır.
 
@@ -38,7 +39,7 @@ Maddələr və hesablar barədə qərar verəndə kömək edən bir neçə məqa
 
 `Customize` vasitəsilə `Payslips` tabını işə salın. `New Payslip` düyməsini basın.
 
-| Sahə | Nə daxil etməli |
+| Xana | Nə daxil etməli |
 |---|---|
 | `Date` | Ödəniş tarixi və ya ödəniş dövrünün son günü |
 | `Reference` | Məcburi deyil |
@@ -69,7 +70,7 @@ Maria ayda 3,000 qazanır. Siz 450 gəlir vergisi və onun pensiyası üçün 15
 
 Əmək haqqı vərəqəsi hesablarınıza belə təsir edir:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Əmək haqqı | 3,000.00 | |
 | İşəgötürənin pensiya ayırmaları | 240.00 | |
@@ -81,19 +82,19 @@ Ay üzrə əmək haqqı xərciniz 3,240-dır. Siz Mariaya 2,400, vergi orqanına
 
 ## 4. İşçiyə ödəyin
 
-Ödəməni başlamağın üç yolu var. Hamısı eyni müxabirləşmə ilə nəticələnir.
+Ödəməni başlamağın üç yolu var. Hamısı eyni yazılışla nəticələnir.
 
 | Vəziyyət | Belə edin |
 |---|---|
-| Bir işçi üçün bir əmək haqqı vərəqəsi | Əmək haqqı vərəqəsini açın və `Copy to` → `New Payment` düyməsini basın. Sətir `Employee clearing account`, işçi və xalis ödənişlə doldurulur. `Paid from` sahəsində bank hesabını seçin |
-| Əmək haqqı günü hamıya birdən | `Employees` tabında `Amount to pay` bölməsini açın və `New Payment` düyməsini basın. Ödəmədə borclu olduğunuz hər işçi üçün borc məbləği ilə bir sətir olur. `Payee` sahəsinə «Əmək haqqı» kimi bir şey yazın |
+| Bir işçi üçün bir əmək haqqı vərəqəsi | Əmək haqqı vərəqəsini açın və `Copy to` → `New Payment` düyməsini basın. Sətir `Employee clearing account`, işçi və xalis ödənişlə doldurulur. `Paid from` xanasında bank hesabını seçin |
+| Əmək haqqı günü hamıya birdən | `Employees` tabında `Amount to pay` bölməsini açın və `New Payment` düyməsini basın. Ödəmədə borclu olduğunuz hər işçi üçün borc məbləği ilə bir sətir olur. `Payee` xanasına «Əmək haqqı» kimi bir şey yazın |
 | Əl ilə | `Payments` → `New Payment`. `Paid from`: bank hesabınız. Sətir: `Account` `Employee clearing account`, sonra işçi. Məbləğ: ödədiyiniz məbləğ |
 
 İşçiyə birdən çox əmək haqqı vərəqəsi üzrə və ya əlavə olaraq xərclərin əvəzi üzrə borclusunuzsa, onun bütün qalığını bir sətirlə ödəyin. Qalığın nədən ibarət olduğunu görmək üçün `Employees` tabında onu basın.
 
 Ödəmənin qeydə alınması heç bir pul göndərmir. Bank köçürmələrini də edin, çekləri də yazın və ya əmək haqqı zərflərini də doldurun.
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | İşçilərin əmək haqqı hesabı (Maria) | 2,400.00 | |
 | Pul vəsaitləri və onların ekvivalentləri | | 2,400.00 |

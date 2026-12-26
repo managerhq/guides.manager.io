@@ -1,6 +1,7 @@
 ---
 title: "Liste i skupni alati"
 description: "Birajte kolone, zadajte podrazumijevane vrijednosti za nove zapise, izvozite u tabelu te kreirajte, mijenjajte ili brišite mnogo zapisa odjednom."
+sourceHash: "38eaa623057d"
 ---
 Četiri mala dugmeta dolje desno na svakoj listi obavljaju mnogo posla: `Edit columns`, `Form Defaults`, `Batch Operations` i `Copy to clipboard`.
 
@@ -24,14 +25,14 @@ Kako se traži podudaranje:
 
 - Ukucajte nekoliko riječi da suzite rezultat. Red mora sadržavati sve njih, bilo kojim redoslijedom: i „bob ware“ i „ware bob“ pronalaze „Bob's Hardware“.
 - Podudaraju se i dijelovi riječi, a velika i mala slova ne prave razliku.
-- Brojevi i datumi porede se kao tekst. „55“ pronalazi račun 55, ali i saldo od 1,550.00.
+- Brojevi i datumi porede se kao tekst. „55“ pronalazi fakturu 55, ali i saldo od 1,550.00.
 - Navodnici nemaju posebno značenje. Izostavite ih.
 - Pretražuje se cijela lista, a ne samo stranica na kojoj se nalazite.
 - Pretražuju se samo prikazane kolone. Da biste tražili po nečemu drugom, prvo dodajte tu kolonu pomoću `Edit columns`.
 - Zbirovi kolona na dnu mijenjaju se u zbir pronađenih redova.
 
 ::: example
-Kupac pita za nešto što je kupio početkom 2015. Na kartici `Sales Invoices` potražite zajedno njegovo ime i „2015“ da vidite samo te račune.
+Kupac pita za nešto što je kupio početkom 2015. Na kartici `Sales Invoices` potražite zajedno njegovo ime i „2015“ da vidite samo te fakture.
 :::
 
 ## Sortiranje
@@ -44,13 +45,13 @@ Sortiranje i pretraga rade zajedno: prvo sortirajte pa pretražite, ili obrnuto,
 
 Kada zapis otvorite iz liste pomoću `View`, strelice gore desno na ekranu za pregled vode vas na prvi, prethodni, sljedeći i posljednji zapis te liste, bez vraćanja na nju. Između strelica vidite gdje se nalazite, na primjer 5 / 51.
 
-Strelice prate listu onakvu kakva je bila kada ste je napustili, uključujući pretragu i redoslijed sortiranja. Na kartici `Sales Invoices` potražite kupca, otvorite prvi račun i prolazite samo kroz račune tog kupca.
+Strelice prate listu onakvu kakva je bila kada ste je napustili, uključujući pretragu i redoslijed sortiranja. Na kartici `Sales Invoices` potražite kupca, otvorite prvu fakturu i prolazite samo kroz fakture tog kupca.
 
 Za preciznije filtere koristite [napredni upit](/reports/custom-reports/).
 
-## Zadane vrijednosti formulara
+## Zadane vrijednosti obrasca
 
-`Form Defaults` određuje s čim počinje novi zapis na toj kartici. Kliknite na to dugme, popunite formular onako kako novi zapis treba izgledati i kliknite na `Update`. `Reset` briše zadane vrijednosti.
+`Form Defaults` određuje s čim počinje novi zapis na toj kartici. Kliknite na to dugme, popunite obrazac onako kako novi zapis treba izgledati i kliknite na `Update`. `Reset` briše zadane vrijednosti.
 
 Najkorisnije zadane vrijednosti:
 
@@ -77,7 +78,7 @@ Polje `Reference` na dokumentu prima bilo kakav tekst: vaš vlastiti broj, broj 
 Automatski broj je za jedan veći od najvećeg broja već upotrijebljenog na toj vrsti dokumenta. Da bi našao najveći, Manager gleda samo cifre u svakoj postojećoj referenci, a slova i interpunkciju zanemaruje.
 
 ::: warning Prefiksi i automatski brojevi ne idu zajedno
-Ako je vaš posljednji račun ukucan kao „INV2018-45“, Manager to čita kao 201845, pa je sljedeći automatski broj 201846. Na svakoj vrsti dokumenta koju numerišete automatski koristite obične brojeve.
+Ako je vaša posljednja faktura ukucana kao „INV2018-45“, Manager to čita kao 201845, pa je sljedeći automatski broj 201846. Na svakoj vrsti dokumenta koju numerišete automatski koristite obične brojeve.
 :::
 
 Svaka vrsta dokumenta ima vlastiti niz. Prodajne fakture možete numerisati automatski, a na računima nabavke i dalje kucati brojeve koje su dodijelili dobavljači.
@@ -106,7 +107,7 @@ Skupne operacije mijenjaju mnogo toga odjednom i ne mogu se poništiti jednim po
 
 ### Napravi seriju
 
-Koristite je za uvoz kupaca, dobavljača, artikala na zalihi, početnih računa ili bilo čega drugog što imate u tabeli.
+Koristite je za uvoz kupaca, dobavljača, artikala na zalihi, početnih faktura ili bilo čega drugog što imate u tabeli.
 
 1. Na kartici odaberite `Batch Operations` → `Batch Create`.
 2. Kliknite na `Copy to clipboard`. Time se kopiraju **zaglavlja kolona** koja Manager očekuje.
@@ -118,7 +119,7 @@ Koristite je za uvoz kupaca, dobavljača, artikala na zalihi, početnih računa 
 
 Savjeti:
 
-- Tamo gdje se kolona odnosi na drugi zapis, na primjer na kupca na računu, možete ukucati **naziv ili šifru** tog zapisa.
+- Tamo gdje se kolona odnosi na drugi zapis, na primjer na kupca na fakturi, možete ukucati **naziv ili šifru** tog zapisa.
 - Niste sigurni šta kolona očekuje? Ručno kreirajte jedan zapis sa svim popunjenim poljima, zatim otvorite `Batch Update` i kopirajte ga. Taj red je vaš uzorak.
 - Red sa zaglavljima ostavite tačno onakav kakav vam je dao Manager.
 - Prvo probajte s tri reda.
@@ -133,7 +134,7 @@ Isti put tamo i nazad, ali polazeći od postojećih podataka.
 3. Zalijepite u tabelu i promijenite šta trebate. **Ne mijenjajte i ne brišite kolonu s ključem** i zadržite sve ostale kolone, čak i one koje ne mijenjate. Redove koje ne želite mijenjati možete izbrisati.
 4. Kopirajte sve nazad, `Next`, pregledajte, `Batch Update`.
 
-Tipične primjene: nove prodajne cijene za sve artikle; kontrolni račun za mnogo kupaca; označavanje `Also acts as delivery note` na svim ranijim računima.
+Tipične primjene: nove prodajne cijene za sve artikle; kontrolni račun za mnogo kupaca; označavanje `Also acts as delivery note` na svim ranijim fakturama.
 
 `Batch Update` ne može dodavati zapise, jer novi red nema ključ. Za njih koristite `Batch Create`.
 
@@ -149,10 +150,10 @@ Tipične primjene: uklanjanje bankovnog izvoda koji je uvezen dva puta ili na po
 
 ### Prikaz serije
 
-Prikazuje odabrane dokumente jedan za drugim na jednoj stranici. Odštampajte stranicu da ih odštampate sve: račune za mjesec, platne liste jednog obračuna plata, dostavnice za taj dan. Da sve dobijete kao jedan PDF, pokrenite štampanje i odaberite štampač „Sačuvaj kao PDF“ na svom računaru.
+Prikazuje odabrane dokumente jedan za drugim na jednoj stranici. Odštampajte stranicu da ih odštampate sve: fakture za mjesec, platne liste jednog obračuna plata, dostavnice za taj dan. Da sve dobijete kao jedan PDF, pokrenite štampanje i odaberite štampač „Sačuvaj kao PDF“ na svom računaru.
 
 ::: example
-Kupac je prestao plaćati. Na kartici `Sales Invoices` potražite njegovo ime, odaberite `Batch View`, označite dospjele neplaćene račune i odštampajte jedan komplet kopija da ga pošaljete uz opomenu.
+Kupac je prestao plaćati. Na kartici `Sales Invoices` potražite njegovo ime, odaberite `Batch View`, označite dospjele neplaćene fakture i odštampajte jedan komplet kopija da ga pošaljete uz opomenu.
 :::
 
 ## Kloniraj i Kopiraj u
@@ -160,11 +161,11 @@ Kupac je prestao plaćati. Na kartici `Sales Invoices` potražite njegovo ime, o
 Na ekranu za pregled dokumenta:
 
 - `Clone` započinje novi dokument iste vrste s istim sadržajem.
-- `Copy to` iz njega započinje dokument druge vrste: iz ponude narudžbu, iz narudžbe fakturu, iz fakture knjižno odobrenje, iz računa priznanicu, iz bilo kojeg dokumenta ponavljajuću transakciju.
+- `Copy to` iz njega započinje dokument druge vrste: iz ponude narudžbu, iz narudžbe fakturu, iz fakture knjižno odobrenje, iz fakture priznanicu, iz bilo kojeg dokumenta ponavljajuću transakciju.
 
 Ni jedno ni drugo ne čuva ništa dok ne kliknete na `Create`, pa novi dokument prije toga možete izmijeniti.
 
-Klon kopira sve osim reference. Referenca počinje prazna, ili kao `Automatic reference` ako vam je to zadana vrijednost formulara, tako da klon nikada ne ponavlja broj izvornog dokumenta. Prije čuvanja provjerite datum.
+Klon kopira sve osim reference. Referenca počinje prazna, ili kao `Automatic reference` ako vam je to zadana vrijednost obrasca, tako da klon nikada ne ponavlja broj izvornog dokumenta. Prije čuvanja provjerite datum.
 
 `Copy to` navodi samo vrste dokumenata čija je kartica uključena. Kada se artikli kopiraju s prodajnog dokumenta na nabavni ili obrnuto, provjerite cijene i konta na novom dokumentu.
 
@@ -172,9 +173,9 @@ I izvještaji imaju `Clone`. On kopira postavke izvještaja, a ne njegove brojke
 
 ## Računanje u brojčanim poljima
 
-Brojčana polja na formularima, kao što su `Qty`, `Unit price` i `Amount`, prihvataju računsku operaciju umjesto broja. Ukucajte `3*12.5`, `1200/12` ili `(40+25)*2` i Manager će upotrijebiti rezultat. Koristite `+`, `-`, `*`, `/` i zagrade, bez znaka jednakosti.
+Brojčana polja na obrascima, kao što su `Qty`, `Unit price` i `Amount`, prihvataju računsku operaciju umjesto broja. Ukucajte `3*12.5`, `1200/12` ili `(40+25)*2` i Manager će upotrijebiti rezultat. Koristite `+`, `-`, `*`, `/` i zagrade, bez znaka jednakosti.
 
-Zbirovi na formularu ažuriraju se dok kucate. Ako računska operacija nije potpuna ili nije ispravna, polje je označeno kao greška dok je ne ispravite. Čuva se samo rezultat: kada kasnije uređujete zapis, vidite broj, a ne računsku operaciju.
+Zbirovi na obrascu ažuriraju se dok kucate. Ako računska operacija nije potpuna ili nije ispravna, polje je označeno kao greška dok je ne ispravite. Čuva se samo rezultat: kada kasnije uređujete zapis, vidite broj, a ne računsku operaciju.
 
 ## Prilozi
 

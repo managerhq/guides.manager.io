@@ -1,8 +1,9 @@
 ---
 title: "Stel geldeenhede op"
 description: "Stel die basisgeldeenheid, voeg buitelandse geldeenhede by en voer wisselkoerse in."
+sourceHash: "679d68fe80f9"
 ---
-Die instellings vir geldeenhede is by `Settings` → `Currencies`. Daar is drie dele: `Base Currency`, `Foreign Currencies` en `Exchange Rates`.
+Die verstellings vir geldeenhede is by `Settings` → `Currencies`. Daar is drie dele: `Base Currency`, `Foreign Currencies` en `Exchange Rates`.
 
 ## Basisgeldeenheid
 

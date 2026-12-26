@@ -1,6 +1,7 @@
 ---
 title: "Að fá greitt"
 description: "Skráðu greiðslu viðskiptamanns á móti reikningi. Hlutagreiðslur, ein greiðsla fyrir marga reikninga, fyrirframgreiðslur og hvernig Manager jafnar greiðslum sjálfur á móti reikningum."
+sourceHash: "1d26f8855b38"
 ---
 Þegar viðskiptamaður greiðir reikning skráir þú innborgun. Innborgunin fer á `Accounts receivable`, ekki á sölulykil: salan var þegar talin þegar þú gafst út reikninginn. Ef þú skráðir hana aftur sem sölu yrði hún tvítalin.
 

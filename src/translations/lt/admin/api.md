@@ -2,6 +2,7 @@
 title: "API ir prieigos žetonai"
 navTitle: "API"
 description: "Leiskite kitoms programoms skaityti ir rašyti jūsų Manager duomenis. Ką gali API, kaip gauti prieigos žetoną ir kur rasti žinyną."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager turi programavimo sąsają (API), per kurią su jūsų duomenimis gali dirbti kitos programos: internetinė parduotuvė, kurianti sąskaitas faktūras, scenarijus, importuojantis operacijas, ataskaitų įrankis, skaitantis likučius.
 

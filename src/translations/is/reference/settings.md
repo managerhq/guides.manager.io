@@ -1,6 +1,7 @@
 ---
 title: "Allar stillingar"
 description: "Uppflettiefni: allt sem er á flipanum Stillingar, í þeirri röð sem það birtist, með því sem það gerir og leiðbeiningunum sem útskýra það."
+sourceHash: "6cd77df801e3"
 ---
 Flipinn `Settings` sýnir flísar í stafrófsröð. Þær sem eru í notkun eru efst; þær sem þú hefur ekki notað eru gráleitar fyrir neðan línu. Sumar birtast aðeins þegar kveikt er á flipa sem þær byggja á.
 

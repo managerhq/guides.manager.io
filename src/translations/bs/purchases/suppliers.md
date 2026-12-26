@@ -1,6 +1,7 @@
 ---
 title: "Dobavljači"
 description: "Dodajte firme od kojih kupujete na odgodu plaćanja i pratite koliko kojoj dugujete."
+sourceHash: "a8b1b4b19487"
 ---
 Dobavljač je u Manager neko ko vam šalje račune koje plaćate kasnije. Za ono što plaćate odmah ne treba vam zapis o dobavljaču: evidentirajte [isplatu](/banking/receipts-and-payments/) i upišite naziv.
 
@@ -52,11 +53,11 @@ Izvodi dobavljača, koje Manager na ekranu zove „izjave dobavljača“, služe
 
 U izvještaju `Supplier Statements (Transactions)` dugovna i potražna strana prikazane su sa stanovišta onoga što dugujete: račun je na potražnoj strani, jer povećava dug, a isplata na dugovnoj.
 
-U izvodu je samo ono što je prošlo kroz `Accounts payable`. Račun koji ste platili običnom isplatom na konto troškova nije u njemu, čak ni ako ste dobavljača izabrali u polju `Payee`.
+U izvodu je samo ono što je prošlo kroz `Accounts payable`. Račun koji ste platili običnom isplatom na konto rashoda nije u njemu, čak ni ako ste dobavljača izabrali u polju `Payee`.
 
-## Kada vam dobavljači uopće ne trebaju
+## Kada vam dobavljači uopšte ne trebaju
 
-Ako svaki račun platite čim stigne, možete preskočiti `Suppliers` i `Purchase Invoices` i svaki račun evidentirati kao isplatu na konto troškova. Gubite mogućnost da vidite koliko dugujete, jer nikada ništa i ne dugujete dugo.
+Ako svaki račun platite čim stigne, možete preskočiti `Suppliers` i `Purchase Invoices` i svaki račun evidentirati kao isplatu na konto rashoda. Gubite mogućnost da vidite koliko dugujete, jer nikada ništa i ne dugujete dugo.
 
 Možete kombinovati oba načina: računi nabavke za dobavljače koji vam daju odgodu plaćanja, obične isplate za prodavnicu, komunalije i sve što kupite karticom. Imajte na umu da obična isplata ne troši avans ni preplatu koju imate kod dobavljača i da ne ulazi u historiju tog dobavljača. Za to unesite račun nabavke i platite ga.
 

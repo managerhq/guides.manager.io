@@ -1,14 +1,15 @@
 ---
 title: "收取款項"
 description: "就發票記錄客戶的付款。部分付款、一筆付款支付多張發票、訂金，以及 Manager 如何自行配對付款。"
+sourceHash: "1d26f8855b38"
 ---
-客戶支付發票時，你要記錄一筆收款。這筆收款記入`Accounts receivable`，而不是銷售賬戶：銷售在你開出發票時已經計算。再次把它記為銷售，便會重複計算。
+客戶支付發票時，你要記錄一筆收款。這筆收款記入`Accounts receivable`，而不是銷售賬目：銷售在你開出發票時已經計算。再次把它記為銷售，便會重複計算。
 
 ## 快捷的方法
 
 1. 用`View`打開發票。
 2. 按`Copy to` → `New Receipt`。
-3. Manager 會填入客戶、賬戶、發票和待付結餘。設定`Date`，在`Received in`選擇賬戶；如果是部分付款，請更改金額。
+3. Manager 會填入客戶、賬目、發票和待付結餘。設定`Date`，在`Received in`選擇賬戶；如果是部分付款，請更改金額。
 4. 按`Create`。
 
 ## 逐步輸入的方法
@@ -22,7 +23,7 @@ description: "就發票記錄客戶的付款。部分付款、一筆付款支付
 
 ## 對賬目的影響
 
-| 賬戶 | 借方 | 貸方 |
+| 賬目 | 借方 | 貸方 |
 |---|--:|--:|
 | 現金及現金等價物（該銀行賬戶） | 1,100.00 | |
 | 應收賬款（該客戶） | | 1,100.00 |
@@ -40,7 +41,7 @@ description: "就發票記錄客戶的付款。部分付款、一筆付款支付
 - 每張發票各加一行，每行都填上`Accounts receivable`、客戶、發票和該發票的金額；或
 - 只用一行，把`Invoice`保留為`Automatic`，由 Manager 分配款項。
 
-在`Customer Statements (Unpaid Invoices)`報表上，按`Copy to` → `New Receipt`會建立一筆收款，每張未付款的發票各佔一行。
+在`Customer Statements (Unpaid Invoices)`報告上，按`Copy to` → `New Receipt`會建立一筆收款，每張未付款的發票各佔一行。
 
 ## 自動配對
 
@@ -56,7 +57,7 @@ description: "就發票記錄客戶的付款。部分付款、一筆付款支付
 
 <div data-widget="allocation"></div>
 
-同樣的配對方式也適用於沒有選擇發票的應付折讓通知書，以及採購方面你向供應商支付的付款。
+同樣的配對方式也適用於沒有選擇發票的應付折讓通知書（即發給客戶的貸項通知單），以及採購方面你向供應商支付的付款。
 
 ::: tip 何時應指明發票
 如果客戶只是按先舊後新的次序支付欠款，保留自動便可。如果客戶告訴你付的是哪一張發票，尤其是對方正就較舊的一張提出爭議時，請指明發票。
@@ -77,7 +78,7 @@ description: "就發票記錄客戶的付款。部分付款、一筆付款支付
 - **不要在訂金行上選擇`Item`**，即使訂金是為了購買貨品。選擇項目會記錄一筆銷售。銷售應該稍後由發票記錄。
 - **稅款**。訂金通常不帶`Tax Code`，因為尚未供應任何東西。有些稅務機關會在收到訂金時徵稅。請查明你所在地的規則。
 - **由其他人支付訂金**。把`Paid by`設為`Other`，並輸入付款人的名稱。這樣你便可以在`Accounts receivable`行上選擇任何客戶。
-- **訂金只會由發票動用**。如果你其後把銷售記錄為一筆記入收入賬戶的普通收款，訂金會原封不動地留在客戶的賬戶中。請就該銷售開出發票，並就訂金未能抵銷的部分記錄一筆收款。
+- **訂金只會由發票動用**。如果你其後把銷售記錄為一筆記入收入賬目的普通收款，訂金會原封不動地留在客戶的賬戶中。請就該銷售開出發票，並就訂金未能抵銷的部分記錄一筆收款。
 - **客戶有較舊的未付款發票**。以這種方式記錄的訂金會先用於這些發票，到期日最早的排先，這未必符合你們的協議。要避免這種情況，請按下文所述，不要把訂金記入`Accounts receivable`。
 
 ### 把訂金分開存放
@@ -107,7 +108,7 @@ description: "就發票記錄客戶的付款。部分付款、一筆付款支付
 如果你沒有預料到會有貸方結餘，請找出它的來源：
 
 1. 按一下發票的`Balance due`。清單會顯示用了哪一筆收款或哪一張應付折讓通知書。
-2. 想了解全貌，請在`Customers`標籤上按一下該客戶的`Accounts receivable`數字，或為該客戶建立一份`Customer Statements (Transactions)`報表。
+2. 想了解全貌，請在`Customers`標籤頁上按一下該客戶的`Accounts receivable`數字，或為該客戶建立一份`Customer Statements (Transactions)`報告。
 
 常見的原因：
 
@@ -145,9 +146,9 @@ description: "就發票記錄客戶的付款。部分付款、一筆付款支付
 |---|---|
 | 客戶退貨，或你同意減價 | 開出[應付折讓通知書](/sales/credit-notes/) |
 | 客戶從付款中預扣了稅款 | [預扣稅](/tax/withholding-tax/) |
-| 對方同時是你的供應商，你欠對方款項，雙方同意互相抵銷 | 一筆日記記賬：借記`Accounts payable` → 供應商，貸記`Accounts receivable` → 客戶 |
-| 欠款永遠不會收回 | 把它銷賬：參閱[日記記賬](/accountants/journal-entries/) |
-| 銀行從付款中扣除了手續費 | 在收款上分兩行：`Accounts receivable`一行記入發票全數，另一行以負數把手續費記入銀行費用開支賬戶 |
+| 對方同時是你的供應商，你欠對方款項，雙方同意互相抵銷 | 一筆日記分錄：借記`Accounts payable` → 供應商，貸記`Accounts receivable` → 客戶 |
+| 欠款永遠不會收回 | 把它銷賬：參閱[日記分錄](/accountants/journal-entries/) |
+| 銀行從付款中扣除了手續費 | 在收款上分兩行：`Accounts receivable`一行記入發票全數，另一行以負數把手續費記入銀行費用開支賬目 |
 
 ## 經銀行匯入而來的付款
 
@@ -155,6 +156,6 @@ description: "就發票記錄客戶的付款。部分付款、一筆付款支付
 
 ## 查看誰已付款
 
-- `Sales Invoices`標籤：按`Status`或`Days overdue`排序。
-- `Customers`標籤：`Accounts receivable`欄。
+- `Sales Invoices`標籤頁：按`Status`或`Days overdue`排序。
+- `Customers`標籤頁：`Accounts receivable`欄。
 - `Reports` → `Aged Receivables`。

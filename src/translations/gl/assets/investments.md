@@ -1,10 +1,11 @@
 ---
 title: "Investimentos"
-description: "Rexistra as accións e outros valores que posúe o negocio e móstraos ao seu valor de mercado."
+description: "Rexistra as accións e outros valores que posúe a empresa e móstraos ao seu valor de mercado."
+sourceHash: "7a347889c95d"
 ---
-A pestana `Investments` é para os valores que posúe o negocio: accións, participacións en fondos, bonos. Manager leva a conta da cantidade de cada un e móstraos no balance de situación ao seu valor de mercado.
+A pestana `Investments` é para os valores que posúe a empresa: accións, participacións en fondos, bonos. Manager leva a conta da cantidade de cada un e móstraos no balance de situación ao seu valor de mercado.
 
-Non é para depósitos a prazo nin para contas de aforro, que son [contas bancarias](/banking/bank-accounts/), nin para os equipos do propio negocio, que son [activos fixos](/assets/fixed-assets/).
+Non é para depósitos a prazo nin para contas de aforro, que son [contas bancarias](/banking/bank-accounts/), nin para os equipos da propia empresa, que son [activos fixos](/assets/fixed-assets/).
 
 ## Configuración
 

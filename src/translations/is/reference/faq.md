@@ -2,6 +2,7 @@
 title: "Algengar spurningar og vandamál"
 navTitle: "Algengar spurningar"
 description: "Stutt svör við þeim spurningum sem fólk spyr oftast, hvert með tengli á ítarlegri leiðbeiningar."
+sourceHash: "2faf14128f93"
 ---
 ## Fyrstu skrefin
 

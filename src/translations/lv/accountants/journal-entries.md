@@ -1,6 +1,7 @@
 ---
 title: "Žurnāla ieraksti"
 description: "Kad izmantot žurnāla ierakstu un kad ne, kā aizpildīt veidlapu, un biežākās korekcijas ar piemēriem."
+sourceHash: "f523927e0799"
 ---
 Žurnāla ieraksts ir vienīgā vieta programmā Manager, kur debetu un kredītu ievadāt pats. Tas paredzēts korekcijām, ko nesedz neviens cits dokuments.
 
@@ -111,7 +112,7 @@ Klients nekad nesamaksās rēķinu 1042 par 950.
 
 Pēc tam rēķins tiek rādīts kā apmaksāts. Ieņēmumi paliek tur, kur tie sākotnēji reģistrēti, tāpēc pārdošanas skaitļi joprojām rāda šo pārdošanu, un izdevumi kontā „Bezcerīgie parādi” to dzēš.
 
-Norakstīšana ir paredzēta naudai, ko nevarat piedzīt. Atgrieztas preces, cenas samazinājumi un garantijas atmaksas ir [kredītrēķini](/sales/credit-notes/) (ekrānā „Kredīta piezīmes”), nevis bezcerīgi parādi.
+Norakstīšana ir paredzēta naudai, ko nevarat piedzīt. Atgrieztas preces, cenas samazinājumi un garantijas atmaksas ir [kredītrēķini](/sales/credit-notes/) (ekrānā „Kredīta Piezīmes”), nevis bezcerīgi parādi.
 
 **Ja rēķinā bija nodoklis**, ieraksts ir atkarīgs no jūsu nodokļu noteikumiem. Jautājiet savam grāmatvedim, kurš variants attiecas uz jums. Ņemsim rēķinu par 350.00 plus 10% nodoklis, kopā 385.00.
 

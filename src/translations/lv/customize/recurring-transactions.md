@@ -1,6 +1,7 @@
 ---
 title: "Atkārtotas transakcijas"
 description: "Iestatiet pārdošanas un pirkuma rēķinus, algas lapas un žurnāla ierakstus, kas atkārtojas, un izveidojiet tos katrā periodā ar dažiem klikšķiem."
+sourceHash: "1a0ba54e5fab"
 ---
 Daži darījumi katru mēnesi ir vienādi: īre, rēķins par pastāvīgu pakalpojumu maksu, alga, aizdevuma atmaksa. Atkārtota transakcija ir veidne ar grafiku. Kad pienāk tās termiņš, Manager jums atgādina un izveido dokumentu jūsu vietā.
 

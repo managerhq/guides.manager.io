@@ -1,6 +1,7 @@
 ---
 title: "Glosario"
 description: "Palabras de contabilidade e termos propios de Manager, explicados cada un nunha ou dúas frases."
+sourceHash: "d3977723109e"
 ---
 Os termos en `this style` son nomes que ves na pantalla de Manager.
 
@@ -40,7 +41,7 @@ Os termos en `this style` son nomes que ves na pantalla de Manager.
 
 **Campo personalizado.** Un campo que engades ti a un formulario. Consulta [Campos personalizados](/customize/custom-fields/).
 
-**`Qty on hand`.** As unidades que tes fisicamente no teu poder.
+**`Qty on hand`.** As unidades que tes fisicamente no teu poder (en existencia). Manager dálle en galego o mesmo nome, «Cantidade dispoñible», que á cantidade que aínda podes vender, que aparece máis abaixo.
 
 **`Qty owned`.** As unidades que che pertencen: as que tes fisicamente, máis as que están por recibir, menos as que están por entregar.
 
@@ -50,7 +51,7 @@ Os termos en `this style` son nomes que ves na pantalla de Manager.
 
 **`Qty reserved`.** As unidades comprometidas en pedidos de venda aínda non facturados nin entregados.
 
-**`Qty available`.** As que tes fisicamente, menos as que están por entregar, menos as reservadas.
+**`Qty available`.** As unidades que aínda podes vender: as que tes fisicamente, menos as que están por entregar, menos as reservadas.
 
 **`Qty on order`.** As unidades de ordes de compra aínda non facturadas nin recibidas.
 
@@ -58,7 +59,9 @@ Todas estas cantidades explícanse en [As cantidades que controla Manager](/inve
 
 **Cartafol.** Un lugar para anexar ficheiros que non pertencen a unha única transacción.
 
-**Código de imposto.** Unha taxa de imposto con nome que se aplica a unha liña. Consulta [Códigos de imposto](/tax/tax-codes/).
+**Código de imposto.** Un tipo impositivo con nome que se aplica a unha liña. Consulta [Códigos de imposto](/tax/tax-codes/).
+
+**Conciliación.** Comprobar que os teus rexistros dunha conta bancaria coinciden co extracto do banco. Consulta [Conciliación bancaria](/banking/reconciliation/).
 
 **Consulta avanzada.** Unha vista gardada e filtrada dunha lista. Consulta [Informes personalizados](/reports/custom-reports/).
 
@@ -86,7 +89,7 @@ Todas estas cantidades explícanse en [As cantidades que controla Manager](/inve
 
 **Custo das mercadorías vendidas (custo das vendas).** O que che custaron as mercadorías que vendiches. En Manager: `Inventory - cost`.
 
-**Custo medio.** O custo das existencias que tes dividido pola súa cantidade. Consulta [Cálculo de custos do inventario](/inventory/costing/).
+**Custo medio.** O custo das existencias que tes dividido pola súa cantidade. Consulta [Cálculo do custo do inventario](/inventory/costing/).
 
 **Custo unitario.** O custo dunha unidade dun artigo de inventario nunha data, que se usa para calcular o custo das vendas.
 
@@ -100,7 +103,7 @@ Todas estas cantidades explícanse en [As cantidades que controla Manager](/inve
 
 **Depreciación acumulada.** Toda a depreciación cargada sobre un activo ata o momento.
 
-**Desagregar.** Premer nun total para ver de que está composto.
+**Desagregar.** Facer clic nun total para ver de que está composto.
 
 **División.** Unha parte permanente da empresa da que se informa por separado. Consulta [Divisións e proxectos](/accountants/divisions-and-projects/).
 
@@ -190,15 +193,13 @@ Todas estas cantidades explícanse en [As cantidades que controla Manager](/inve
 
 **Reclamación de gastos.** Un rexistro dun custo da empresa que unha persoa pagou co seu propio diñeiro.
 
-**Reconciliación.** Comprobar que os teus rexistros dunha conta bancaria coinciden co extracto do banco. Consulta [Reconciliación bancaria](/banking/reconciliation/).
-
-**Retención de impostos.** O imposto que quen paga unha factura retén e lle ingresa á administración tributaria. Consulta [Retención de impostos](/tax/withholding-tax/).
+**Retención fiscal.** O imposto que quen paga unha factura retén e lle ingresa á administración tributaria. Consulta [Retencións fiscais](/tax/withholding-tax/).
 
 **`Withholding tax payable`.** O imposto que retiveches das facturas dos provedores e que aínda non lle pagaches á administración tributaria.
 
 **Retiradas.** Diñeiro ou bens que un propietario saca da empresa para si mesmo.
 
-**Réxime de taxa fixa.** Un réxime fiscal no que cobras a taxa xeral, lle pagas á administración tributaria unha porcentaxe máis baixa e non deduces o imposto das compras. Consulta [Códigos de imposto](/tax/tax-codes/).
+**Réxime de tipo fixo.** Un réxime fiscal no que cobras o tipo xeral, lle pagas á administración tributaria unha porcentaxe máis baixa e non deduces o imposto das compras. Consulta [Códigos de imposto](/tax/tax-codes/).
 
 ## S
 

@@ -1,6 +1,7 @@
 ---
 title: "Debeta piezīmes"
 description: "Reģistrējiet piegādātājam maksājamās summas samazinājumu: preču atgriešanu, pārāk lielu rēķinu un pēcatlaides."
+sourceHash: "c7f8e7cf32bd"
 ---
 Debeta piezīme ir kredītrēķina (ekrānā „Kredīta piezīme”) dvīnis pirkumu pusē. Tā samazina summu, ko esat parādā piegādātājam, un samazina reģistrētos izdevumus vai krājumus.
 

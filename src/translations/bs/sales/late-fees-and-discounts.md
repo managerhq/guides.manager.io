@@ -1,6 +1,7 @@
 ---
 title: "Naknade za kašnjenje i popusti za rano plaćanje"
 description: "Naplatite naknadu kupcima koji plaćaju sa zakašnjenjem i nagradite one koji plate ranije."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Naknade za kašnjenje pri plaćanju
 

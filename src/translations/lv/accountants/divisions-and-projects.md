@@ -1,6 +1,7 @@
 ---
 title: "Nodaļas un projekti"
 description: "Divi veidi, kā redzēt uzņēmuma daļas peļņu. Nodaļas pastāvīgām daļām, piemēram, filiālēm, projekti darbiem, kam ir sākums un beigas."
+sourceHash: "bb71ad9292a0"
 ---
 Arī viena grāmatvedība var atbildēt uz jautājumiem „kā klājas Sidnejas filiālei?” vai „vai nopelnījām ar Smitu remontu?”. Programmā Manager tam ir divi rīki.
 
@@ -65,7 +66,7 @@ Ieslēdziet cilni `Projects` ar `Customize`. Noklikšķiniet uz `New Project` un
 
 ### Darījumu iezīmēšana
 
-Lauks `Project` parādās kvīšu (cilne „Ieņēmumi”), maksājumu, pārdošanas un pirkuma rēķinu, kredītrēķinu (ekrānā „Kredīta piezīmes”), debeta piezīmju, žurnāla ierakstu, izdevumu prasību, algas lapu, inventāra norakstīšanas un pirkuma pasūtījumu rindās. Tas tiek piedāvāts, ja rinda ir ieņēmumi vai izdevumi. Rindas, kas tikai pārvieto naudu starp bilances kontiem, piemēram, rēķina apmaksa, netiek iezīmētas. Ieņēmumi vai izdevumi jau tika iezīmēti rēķinā, un, iezīmējot arī maksājumu, tie tiktu ieskaitīti divreiz.
+Lauks `Project` parādās kvīšu (cilne „Ieņēmumi”), maksājumu, pārdošanas un pirkuma rēķinu, kredītrēķinu (ekrānā „Kredīta Piezīmes”), debeta piezīmju, žurnāla ierakstu, izdevumu prasību, algas lapu, inventāra norakstīšanas un pirkuma pasūtījumu rindās. Tas tiek piedāvāts, ja rinda ir ieņēmumi vai izdevumi. Rindas, kas tikai pārvieto naudu starp bilances kontiem, piemēram, rēķina apmaksa, netiek iezīmētas. Ieņēmumi vai izdevumi jau tika iezīmēti rēķinā, un, iezīmējot arī maksājumu, tie tiktu ieskaitīti divreiz.
 
 Nepievienojiet kontu plānam kontus projekta dēļ. Projekti beidzas, bet konti jūsu pārskatos paliek uz visiem laikiem.
 

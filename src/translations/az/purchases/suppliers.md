@@ -1,16 +1,17 @@
 ---
 title: "Təchizatçılar"
-description: "Borca mal və xidmət aldığınız müəssisələri əlavə edin və hər birinə nə qədər borcunuz olduğunu izləyin."
+description: "Borca mal və xidmət aldığınız təşkilatları əlavə edin və hər birinə nə qədər borcunuz olduğunu izləyin."
+sourceHash: "a8b1b4b19487"
 ---
 Manager-də təchizatçı sizə sonradan ödədiyiniz fakturalar göndərən tərəfdir. Yerindəcə pulunu ödədiyiniz şeylər üçün təchizatçı qeydi lazım deyil: [ödəmə](/banking/receipts-and-payments/) qeydə alın və adı əllə yazın.
 
-`Customize` vasitəsilə `Suppliers` vərəqini aktivləşdirin.
+`Customize` vasitəsilə `Suppliers` tabını aktivləşdirin.
 
 ## Təchizatçı əlavə edin
 
-`Suppliers` vərəqini açın, `New Supplier` düyməsini klikləyin, formanı doldurun və `Create` düyməsini klikləyin.
+`Suppliers` tabını açın, `New Supplier` düyməsini klikləyin, formanı doldurun və `Create` düyməsini klikləyin.
 
-| Sahə | Nə edir |
+| Xana | Nə edir |
 |---|---|
 | `Name` | Təchizatçının adı |
 | `Code` | Məcburi deyil. Adın əvəzinə onu yaza bilərsiniz |
@@ -24,7 +25,7 @@ Manager-də təchizatçı sizə sonradan ödədiyiniz fakturalar göndərən tə
 
 Əməliyyatları olan təchizatçını silmək olmaz, çünki əməliyyatlar təchizatçısız qalardı. Bunun əvəzinə `Inactive` xanasını işarələyin. Aktiv olmayan təchizatçılar `Suppliers` siyahısının sonunda solğun rəngdə qalır; orada onları redaktə edə və işarəni yenidən götürə bilərsiniz.
 
-`Code` yalnız sürətli daxiletmə üçün faydalı deyil: o, eyni adlı iki təchizatçını və ya ayrı-ayrı təchizatçı kimi yaratdığınız bir şirkətin iki sifariş şöbəsini bir-birindən fərqləndirir. Təchizatçı haqqında başqa bir məlumatı, məsələn əlaqələndirici şəxsi qeydə almaq üçün [fərdi sahə](/customize/custom-fields/) əlavə edin.
+`Code` yalnız sürətli daxiletmə üçün faydalı deyil: o, eyni adlı iki təchizatçını və ya ayrı-ayrı təchizatçı kimi yaratdığınız bir şirkətin iki sifariş şöbəsini bir-birindən fərqləndirir. Təchizatçı haqqında başqa bir məlumatı, məsələn əlaqələndirici şəxsi qeydə almaq üçün [fərdi xana](/customize/custom-fields/) əlavə edin.
 
 ## Siyahını oxuyun
 
@@ -56,7 +57,7 @@ Hesabatda yalnız `Accounts payable` hesabından keçənlər olur. Xərc hesabı
 
 ## Təchizatçılar sizə ümumiyyətlə lazım olmayanda
 
-Hər fakturanı gələn kimi ödəyirsinizsə, `Suppliers` və `Purchase Invoices` vərəqlərindən imtina edə və hər fakturanı xərc hesabına ödəmə kimi qeydə ala bilərsiniz. Onda nə qədər borcunuz olduğunu görmək imkanını itirirsiniz, çünki heç vaxt uzun müddət borclu qalmırsınız.
+Hər fakturanı gələn kimi ödəyirsinizsə, `Suppliers` və `Purchase Invoices` tablarından imtina edə və hər fakturanı xərc hesabına ödəmə kimi qeydə ala bilərsiniz. Onda nə qədər borcunuz olduğunu görmək imkanını itirirsiniz, çünki heç vaxt uzun müddət borclu qalmırsınız.
 
 İkisini qarışdıra bilərsiniz: sizə borca satan təchizatçılar üçün fakturalar, mağaza, kommunal xidmətlər və kartla alınan hər şey üçün adi ödəmələr. Unutmayın ki, adi ödəmə təchizatçıda olan depozitinizi və ya kreditinizi sərf etmir və həmin təchizatçının tarixçəsinə düşmür. Bunun üçün alış fakturası daxil edin və onu ödəyin.
 

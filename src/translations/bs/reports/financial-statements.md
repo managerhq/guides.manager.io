@@ -1,6 +1,7 @@
 ---
 title: "Finansijski izvještaji"
 description: "Izradite bilans uspjeha, bilans stanja, izvještaj o novčanom toku i izvještaj o promjenama u kapitalu, s kolonama za poređenje."
+sourceHash: "3a6493047119"
 ---
 Finansijski izvještaji su izvještaji koje dajete vlasnicima, bankama i poreznim organima. Nalaze se na kartici `Reports` pod naslovom `Financial Statements`.
 

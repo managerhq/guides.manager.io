@@ -1,16 +1,17 @@
 ---
 title: "Terughoudingsbelasting"
 description: "Wanneer kliënte 'n deel van wat hulle jou skuld moet terughou en aan die regering betaal, of jy dieselfde met verskaffers moet doen."
+sourceHash: "342a3184fd9f"
 ---
 In party lande moet die betaler van 'n faktuur 'n persentasie terughou en dit namens die verskaffer aan die belastingowerheid betaal. Die verskaffer ontvang minder kontant en kry 'n sertifikaat om die belasting as 'n krediet te eis.
 
 Dit verskil van verkoopsbelasting, BTW of GST, wat met [belastingkodes](/tax/tax-codes/) hanteer word. As terughoudingsbelasting nie bestaan waar jy is nie, slaan hierdie bladsy oor.
 
-Dit verskil ook van belasting wat van werknemers se besoldiging afgetrek word. Dit is 'n aftrekking op die [betaaladviesstrokie](/payroll/payslips/).
+Dit verskil ook van belasting wat van werknemers se besoldiging afgetrek word. Dit is 'n aftrekking op die [betaalstrokie](/payroll/payslips/).
 
 Manager hanteer albei rigtings.
 
-| Rigting | Wie hou terug | Instelling |
+| Rigting | Wie hou terug | Verstelling |
 |---|---|---|
 | Ontvangbaar | Jou kliënte hou terug van wat hulle jou betaal | `Withholding tax receivable` |
 | Betaalbaar | Jy hou terug van wat jy verskaffers betaal | `Withholding tax payable` |

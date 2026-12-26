@@ -1,6 +1,7 @@
 ---
 title: "Pojmovnik"
 description: "Računovodstveni izrazi i Managerovi vlastiti pojmovi, svaki objašnjen u rečenici ili dvije."
+sourceHash: "d3977723109e"
 ---
 Pojmovi istaknuti ovako: `this style`, nazivi su koje vidite na ekranu u Manageru.
 
@@ -12,7 +13,7 @@ Pojmovi istaknuti ovako: `this style`, nazivi su koje vidite na ekranu u Manager
 
 **`Accounts payable`.** Ukupan iznos koji dugujete dobavljačima za račune koji još nisu plaćeni. Obaveza.
 
-**`Accounts receivable`.** Ukupan iznos koji vam kupci duguju za račune koji još nisu plaćeni. Imovina.
+**`Accounts receivable`.** Ukupan iznos koji vam kupci duguju za fakture koje još nisu plaćene. Imovina.
 
 **Obračunska osnova.** Prihodi se priznaju kada su zarađeni, a rashodi kada su nastali, bez obzira na to kada se novac kreće. Tako Manager vodi knjige. Pogledajte [Dobit nije novac](/concepts/profit-vs-cash/).
 
@@ -178,7 +179,7 @@ Sve je objašnjeno u vodiču [Količine koje Manager prati](/inventory/quantitie
 
 ## R
 
-**Realizovani dobitak.** Dobitak koji je utvrđen završenom transakcijom, na primjer plaćanjem računa u stranoj valuti.
+**Realizovani dobitak.** Dobitak koji je utvrđen završenom transakcijom, na primjer plaćanjem fakture u stranoj valuti.
 
 **Priznanica.** Evidencija novca koji pristiže na bankovni ili gotovinski račun.
 
@@ -220,9 +221,9 @@ Sve je objašnjeno u vodiču [Količine koje Manager prati](/inventory/quantitie
 
 ## W
 
-**Porez po odbitku.** Porez koji platilac računa zadržava i uplaćuje poreznoj upravi. Pogledajte [Porez po odbitku](/tax/withholding-tax/).
+**Porez po odbitku.** Porez koji platilac fakture zadržava i uplaćuje poreznoj upravi. Pogledajte [Porez po odbitku](/tax/withholding-tax/).
 
-**`Withholding tax receivable`.** Porez koji su vaši kupci zadržali od računa, a za koji još nema potvrde da je uplaćen. Kada se potvrdi, prelazi na `Withholding tax`, što je kredit koji umanjuje vaš vlastiti porez.
+**`Withholding tax receivable`.** Porez koji su vaši kupci zadržali od faktura, a za koji još nema potvrde da je uplaćen. Kada se potvrdi, prelazi na `Withholding tax`, što je kredit koji umanjuje vaš vlastiti porez.
 
 **`Withholding tax payable`.** Porez koji ste zadržali od računa dobavljača i još ga niste uplatili poreznoj upravi.
 

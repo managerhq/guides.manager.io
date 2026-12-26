@@ -1,6 +1,7 @@
 ---
 title: "Lokacije, prijenosi i otpisi"
 description: "Pratite zalihe na više mjesta, premještajte ih s jednog na drugo i evidentirajte zalihe koje su izgubljene, oštećene ili utrošene."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Lokacije zaliha
 

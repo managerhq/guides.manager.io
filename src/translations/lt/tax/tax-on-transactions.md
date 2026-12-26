@@ -1,6 +1,7 @@
 ---
 title: "Mokestis operacijose"
 description: "Mokesčio kodo priskyrimas eilutei, sumos su mokesčiu ir be mokesčio ir kuo žymimasis langelis skiriasi įvairiuose dokumentuose."
+sourceHash: "faf4d62d41a2"
 ---
 Kai turite bent vieną [mokesčio kodą](/tax/tax-codes/), jūsų operacijų eilutėse atsiranda stulpelis `Tax Code`. Pasirinkite eilutėje kodą, ir Manager apskaičiuos tos eilutės mokestį.
 

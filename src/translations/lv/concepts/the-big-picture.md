@@ -2,6 +2,7 @@
 title: "Grāmatvedība desmit minūtēs"
 navTitle: "Grāmatvedība desmit minūtēs"
 description: "Visa grāmatvedības būtība vienā lapā tiem, kas to nekad nav mācījušies. Ar nelielu maiznīcu, ko varat vadīt pats."
+sourceHash: "d15c51860822"
 ---
 Lai lietotu Manager, jums nav jābūt grāmatvedim. Taču jums ir vajadzīgs aptuvens priekšstats par to, ko nozīmē skaitļi ekrānā, jo Manager tos rāda jau no pirmās dienas. Šī lapa jums tādu priekšstatu sniedz.
 

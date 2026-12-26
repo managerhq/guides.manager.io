@@ -1,6 +1,7 @@
 ---
 title: "Valyutaların qurulması"
 description: "Əsas valyutanı təyin edin, xarici valyutaları əlavə edin və məzənnələri daxil edin."
+sourceHash: "679d68fe80f9"
 ---
 Valyuta sazlamaları `Settings` → `Currencies` bölməsindədir. Orada üç hissə var: `Base Currency`, `Foreign Currencies` və `Exchange Rates`.
 
@@ -10,7 +11,7 @@ Uçotunuzun və hesabatlarınızın aparıldığı valyuta. Adətən bu, fəaliy
 
 `Base Currency` bölməsini açın və doldurun:
 
-| Sahə | Nümunə |
+| Xana | Nümunə |
 |---|---|
 | `Code` | USD |
 | `Name` | ABŞ dolları |
@@ -24,23 +25,23 @@ Uçotunuzun və hesabatlarınızın aparıldığı valyuta. Adətən bu, fəaliy
 
 ## Xarici valyutalar
 
-`Foreign Currencies` bölməsini açın və işlədiyiniz hər valyuta üçün `New Foreign Currency` düyməsini basın. Sahələr əsas valyutadakı ilə eynidir.
+`Foreign Currencies` bölməsini açın və işlədiyiniz hər valyuta üçün `New Foreign Currency` düyməsini basın. Xanalar əsas valyutadakı ilə eynidir.
 
 Valyutadan istifadəni dayandırdıqda onu `Inactive` kimi işarələyin.
 
-İlk xarici valyutanı əlavə etdikdə `Foreign exchange gains (losses)` hesabı yaranır və bank hesablarında, alıcılarda, təchizatçılarda, işçilərdə və xüsusi hesablarda valyuta sahələri görünür.
+İlk xarici valyutanı əlavə etdikdə `Foreign exchange gains (losses)` hesabı yaranır və bank hesablarında, alıcılarda, təchizatçılarda, işçilərdə və özəl hesablarda valyuta xanaları görünür.
 
 ## Məzənnələr
 
 `Exchange Rates` bölməsini açın və `New Exchange Rate` düyməsini basın.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Date` | Məzənnənin qüvvəyə mindiyi tarix |
 | `Currency` | Xarici valyuta |
 | `Exchange rate` | Xarici valyutanın bir vahidinin əsas valyutanın neçə vahidinə bərabər olduğu |
 
-Formada, məsələn, `1 EUR = [ ] USD` yazılır. Məzənnə sizdə əks istiqamətdədirsə, sahənin yanındakı düymə ilə onu çevirin ki, `1 USD = [ ] EUR` yazılsın.
+Formada, məsələn, `1 EUR = [ ] USD` yazılır. Məzənnə sizdə əks istiqamətdədirsə, xananın yanındakı düymə ilə onu çevirin ki, `1 USD = [ ] EUR` yazılsın.
 
 ### Məzənnələrdən necə istifadə olunur
 
@@ -56,7 +57,7 @@ Formada, məsələn, `1 EUR = [ ] USD` yazılır. Məzənnə sizdə əks istiqam
 | Müntəzəm xarici ticarət | Ən azı ayda bir dəfə, ayın sonunda |
 | Nəticələrinizə əhəmiyyətli təsir edən xarici valyutalı bank qalıqları | Hər dəfə hesabat hazırladıqda |
 
-Həmişə **ilin son günü** üçün məzənnə daxil edin ki, balans hesabatı xarici qalıqları bağlanış məzənnəsi ilə qiymətləndirsin.
+Həmişə **ilin son günü** üçün məzənnə daxil edin ki, mühasibat balansı xarici qalıqları bağlanış məzənnəsi ilə qiymətləndirsin.
 
 ::: warning Məzənnə yoxdursa, 1 götürülür
 Manager valyuta üçün ümumiyyətlə heç bir məzənnə tapmasa, 1-dən istifadə edir: bir avro bir dollar kimi hesablanır. Heç nə sizi xəbərdar etmir. Xarici qalıq kəskin şəkildə səhv görünürsə, valyutanın məzənnələrinin olub-olmadığını yoxlayın.
@@ -64,21 +65,21 @@ Manager valyuta üçün ümumiyyətlə heç bir məzənnə tapmasa, 1-dən istif
 
 ### Məzənnələrin yüklənməsi
 
-`Settings` → `Web Services` bölməsinə keçin və məzənnə xidmətini aktiv edin. Bundan sonra məzənnə sahələrinin yanında yeniləmə düyməsi görünür və o, həmin tarix üçün məzənnəni yükləyir.
+`Settings` → `Web Services` bölməsinə keçin və məzənnə xidmətini aktiv edin. Bundan sonra məzənnə xanalarının yanında yeniləmə düyməsi görünür və o, həmin tarix üçün məzənnəni yükləyir.
 
 ### Sənədlərdəki məzənnələrin yoxlanılması
 
-Hər sənəd saxlanıldığı zamankı məzənnəni özündə saxlayır. `Exchange Rates` siyahısında hər məzənnənin dövrünə neçə əməliyyatın düşdüyünü göstərən `Transactions` sütunu var. Hər əməliyyatın öz məzənnəsini cədvəldəki məzənnə ilə müqayisə etmək və məzənnələri gec daxil etmisinizsə, onları toplu şəkildə yeniləmək üçün onu basın.
+Hər sənəd saxlanıldığı zamankı məzənnəni özündə saxlayır. `Exchange Rates` siyahısında hər məzənnənin dövrünə neçə əməliyyatın düşdüyünü göstərən `Transactions` sütunu var. Hər əməliyyatın öz məzənnəsini cədvəldəki məzənnə ilə müqayisə etmək və məzənnələri gec daxil etmisinizsə, onları kütləvi şəkildə yeniləmək üçün onu basın.
 
 ## Kimin və nəyin xarici valyutada olduğunu göstərin
 
-Bunların hər birində `Currency` sahəsində valyutanı seçin:
+Bunların hər birində `Currency` xanasında valyutanı seçin:
 
 - [Bank və kassa hesabları](/banking/bank-accounts/)
 - [Alıcılar](/sales/customers/)
 - [Təchizatçılar](/purchases/suppliers/)
 - [İşçilər](/payroll/employees/)
-- [Xüsusi hesablar](/assets/special-accounts/)
+- [Özəl hesablar](/assets/special-accounts/)
 
 Əsas valyuta üçün boş saxlayın.
 

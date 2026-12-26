@@ -1,6 +1,7 @@
 ---
 title: "Beginsaldo's"
 description: "Hoe om 'n bestaande besigheid na Manager oor te bring. Kies 'n begindatum en voer in wat jy op daardie dag besit en geskuld het."
+sourceHash: "54928ee58f72"
 ---
 'n Splinternuwe besigheid het niks om oor te bring nie: slaan hierdie gids oor. 'n Besigheid wat reeds bestaan, het banksaldo's, onbetaalde fakture, voorraad, toerusting en skuld op die dag waarop dit Manager begin gebruik. Dit is sy beginsaldo's.
 
@@ -34,7 +35,7 @@ Gaan na `Settings` → `Starting Balances`. Die skerm lys 'n gedeelte vir elke s
 Inkomste- en uitgawerekeninge het geen beginsaldo's nie. Hulle begin by nul.
 
 ::: tip Debiet of krediet?
-Bates is debiete. Laste en ekwiteit is krediete. 'n Lening wat jy skuld, is dus 'n krediet. Lone wat jy aan 'n werknemer skuld, is 'n krediet. Geld wat 'n werknemer jou skuld, is 'n debiet.
+Bates is debiete. Laste en eienaarsbelang is krediete. 'n Lening wat jy skuld, is dus 'n krediet. Lone wat jy aan 'n werknemer skuld, is 'n krediet. Geld wat 'n werknemer jou skuld, is 'n debiet.
 :::
 
 ## Bankrekeninge
@@ -49,7 +50,7 @@ Om dit na te gaan, kyk na die oortjie `Bank and Cash Accounts`. `Cleared balance
 
 Daar is nie 'n enkele “openingsaldo” vir 'n kliënt nie. Manager moet weet watter fakture onbetaal is, sodat betalings daarmee gepaar kan word en state en ouderdomsontledings reg is.
 
-1. Skep elke faktuur wat by die begin onbetaal was, op die oortjie `Sales Invoices` met sy **oorspronklike** uitreikdatum, betaaldatum en verwysing.
+1. Skep elke faktuur wat by die begin onbetaal was, op die oortjie `Sales Invoices` met sy **oorspronklike** uitreikdatum, vervaldatum en verwysing.
 2. As 'n faktuur gedeeltelik betaal was, gaan na `Settings` → `Starting Balances` → `Sales Invoices`, klik op `New Starting Balance`, kies die faktuur en voer die bedrag wat reeds ontvang is in `Partial payment` in.
 
 Doen dieselfde vir verskaffers met `Purchase Invoices`.
@@ -57,7 +58,7 @@ Doen dieselfde vir verskaffers met `Purchase Invoices`.
 'n Kliënt wat jou vooruit betaal het, of aan wie jy 'n terugbetaling geskuld het, word as 'n kredietnota ingevoer.
 
 ::: warning Ou fakture en hierdie jaar se wins
-'n Faktuur met 'n datum voor jou begindatum dra sy inkomste op daardie vroeër datum. As jou oortjie `Summary` alle tye toon, is daardie inkomste by die winssyfer ingesluit. Stel die periode van die Opsomming op jou huidige finansiële jaar om dit uit te laat: klik op die oortjie `Summary` op `Edit`, merk `Show balances for specified period` en stel die datums. Sien [Die Opsomming-oortjie](/reports/summary/).
+'n Faktuur met 'n datum voor jou begindatum dra sy inkomste op daardie vroeër datum. As jou oortjie `Summary` alle tye toon, is daardie inkomste by die winssyfer ingesluit. Stel die tydperk van die Opsomming op jou huidige finansiële jaar om dit uit te laat: klik op die oortjie `Summary` op `Edit`, merk `Show balances for specified period` en stel die datums. Sien [Die Opsomming-oortjie](/reports/summary/).
 :::
 
 ## Voorraad
@@ -106,6 +107,6 @@ As `Retained earnings` van die ou stelsel verskil, ontbreek iets of is iets aan 
 
 ## As jou ou stelsel 'n proefbalans kan uitvoer
 
-Gebruik dit as jou kontrolelys. Elke balansstaatlyn daarop moet deur een van die gedeeltes hierbo in Manager beland. Wins-en-verlieslyne op 'n jaareindproefbalans is reeds binne teruggehoue verdienste en word nie ingevoer nie.
+Gebruik dit as jou kontrolelys. Elke balansstaatlyn daarop moet deur een van die gedeeltes hierbo in Manager beland. Inkomstestaatlyne op 'n jaareindproefbalans is reeds binne teruggehoue verdienste en word nie ingevoer nie.
 
 As jy halfpad deur 'n jaar begin en hierdie jaar se inkomste en uitgawes tot op datum in Manager wil hê, voer óf die transaksies sedert die begin van die jaar in, óf boek een joernaalinskrywing, gedateer op die dag voor jou begindatum, met die jaar-tot-datum-totale van elke inkomste- en uitgawerekening, gebalanseer teen `Retained earnings`.

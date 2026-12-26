@@ -1,6 +1,7 @@
 ---
 title: "Əməliyyatlarda vergi"
 description: "Sətrə vergi kodunun qoyulması, vergi daxil və vergi xaric məbləğlər və işarə qutusunun sənədlər arasında necə fərqləndiyi."
+sourceHash: "faf4d62d41a2"
 ---
 Ən azı bir [vergi kodunuz](/tax/tax-codes/) olan kimi əməliyyatlarınızın sətirlərində `Tax Code` sütunu görünür. Sətirdə kodu seçin və Manager həmin sətir üçün vergini hesablayacaq.
 
@@ -29,11 +30,11 @@ Vergi hər sətir üzrə hesablanır və yuvarlaqlaşdırılır.
 | Alış təklifləri, sifarişləri və fakturaları; debit notlar | Vergi **xaric** | `Amounts are tax inclusive` |
 | Xərc iddiaları | Vergi **xaric** | `Amounts are tax inclusive` |
 | Mədaxillər və ödəmələr | Vergi **daxil** | `Amounts are tax exclusive` |
-| Birbaşa müxabirləşmələr | Həmişə vergi **daxil** | – |
+| Jurnal yazılışları (Manager-də «Birbaşa Müxabirləşmələr») | Həmişə vergi **daxil** | – |
 
 Məntiq belədir: faktura adətən vergidən əvvəlki qiymətlərdən qurulur. Mədaxil və ya ödəmə isə bankda faktiki hərəkət etmiş məbləğdən başlayır və bu məbləğə vergi daxildir.
 
-Həmişə eyni üsulla işləyirsinizsə, işarə qutusunu həmin vərəq üçün `Form Defaults` vasitəsilə təyin edin.
+Həmişə eyni üsulla işləyirsinizsə, işarə qutusunu həmin tab üçün `Form Defaults` vasitəsilə təyin edin.
 
 ::: warning Mal-material qiymətləri çevrilmir
 Mal-materialda və ya qeyri-mal-material maddəsində saxlanmış satış və ya alış qiyməti olduğu kimi doldurulur. İşarə qutusunu işarələmək və ya işarəni götürmək onu yenidən hesablamır. Qiymətlərinizə verginin daxil olub-olmadığını qərarlaşdırın və işarə qutusunu buna uyğun qoyun.
@@ -45,7 +46,7 @@ Xalis məbləğ sətirdəki hesaba gedir. Vergi isə vergi kodunun hesabına, ad
 
 100 üstəgəl 10% vergi ilə satış:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları | 110.00 | |
 | Satış | | 100.00 |
@@ -53,7 +54,7 @@ Xalis məbləğ sətirdəki hesaba gedir. Vergi isə vergi kodunun hesabına, ad
 
 100 üstəgəl 10% vergi ilə alış:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Təmir | 100.00 | |
 | Ödənilməli vergi | 10.00 | |
@@ -64,13 +65,13 @@ Hər ikisindən sonra `Tax payable` sıfırdır: 10 yığmısınız və 10 ödə
 ## Vergi kodundan istifadə etməməli olduğunuz sətirlər
 
 - **Fakturanın ödənilməsi.** `Accounts receivable` və ya `Accounts payable` hesabına yazılan mədaxil və ya ödəmə sətrində vergi kodu olmur. Vergi artıq fakturada nəzərə alınıb.
-- **Satış və ya alış olmayan pul:** köçürmələr, kreditlər, mülkiyyətçinin pulu, əmək haqları.
+- **Satış və ya alış olmayan pul:** köçürmələr, kreditlər, sahibin pulu, əmək haqları.
 - **Vergi orqanına ödəniş.** Bu, `Tax payable` hesabına vergi kodu olmadan yazılan ödəmədir.
 - **Vergini əvəzləşdirə bilmədiyiniz alışlar.** Tam məbləği vergi kodu olmadan daxil edin ki, vergi maya dəyərinin bir hissəsi olsun.
 
 ## Qismən şəxsi xərclər
 
-Alışın bir hissəsi mülkiyyətçinin şəxsi istifadəsi üçündürsə, həmin hissənin vergisini adətən əvəzləşdirmək olmur. Alışı iki sətrə bölün: vergi kodu ilə biznes payı və vergisi də daxil olmaqla, vergi kodu olmadan mülkiyyətçiyə yazılan şəxsi pay.
+Alışın bir hissəsi sahibin şəxsi istifadəsi üçündürsə, həmin hissənin vergisini adətən əvəzləşdirmək olmur. Alışı iki sətrə bölün: vergi kodu ilə biznes payı və vergisi də daxil olmaqla, vergi kodu olmadan sahibə yazılan şəxsi pay.
 
 ::: example 10% vergi daxil 110-luq yanacaq, yarısı şəxsi
 Məbləğlərə verginin daxil olduğu ödəmədə daxil edilib:
@@ -78,13 +79,13 @@ Məbləğlərə verginin daxil olduğu ödəmədə daxil edilib:
 | Sətir | Hesab | Məbləğ | Vergi kodu |
 |---|---|--:|---|
 | Biznes payı | Avtomobil xərcləri | 55.00 | GST 10% |
-| Şəxsi pay | Mülkiyyətçinin kapital hesabı, götürülən vəsait kimi | 55.00 | Yoxdur |
+| Şəxsi pay | Sahibin kapital hesabı, götürülən vəsait kimi | 55.00 | Yoxdur |
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Avtomobil xərcləri | 50.00 | |
 | Ödənilməli vergi | 5.00 | |
-| Kapital Hesabları (mülkiyyətçi) | 55.00 | |
+| Kapital Hesabları (sahib) | 55.00 | |
 | Pul vəsaitləri və onların ekvivalentləri | | 110.00 |
 
 10 vergidən yalnız 5-i əvəzləşdirilir və vergi hesabatları 50 məbləğində alış göstərir.
@@ -92,9 +93,9 @@ Məbləğlərə verginin daxil olduğu ödəmədə daxil edilib:
 
 Eyni bölgü alış fakturasında və ya xərc iddiasında da işləyir. Hansı paya icazə verildiyini mühasibinizdən soruşun.
 
-## Birbaşa müxabirləşmələrdə vergi
+## Jurnal yazılışlarında vergi
 
-Birbaşa müxabirləşmənin sətri vergi hesabatlarında görünməlidirsə, ona vergi kodu verin. Məbləğ vergi daxil kimi qəbul olunur və Manager vergini ondan ayırır. Sətrin satış, yoxsa alış sayıldığını bildirmək üçün `For tax purposes, this is` sahəsindən istifadə edin.
+Jurnal yazılışının sətri vergi hesabatlarında görünməlidirsə, ona vergi kodu verin. Məbləğ vergi daxil kimi qəbul olunur və Manager vergini ondan ayırır. Sətrin satış, yoxsa alış sayıldığını bildirmək üçün `For tax purposes, this is` xanasından istifadə edin.
 
 ## Bir sənəddə müxtəlif dərəcələr
 

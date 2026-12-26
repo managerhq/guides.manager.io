@@ -1,6 +1,7 @@
 ---
 title: "Staðsetningar, tilfærslur og rýrnun"
 description: "Haltu utan um birgðir á fleiri en einum stað, færðu þær á milli staða og skráðu birgðir sem týnast, skemmast eða eru notaðar."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Birgðastaðsetningar
 

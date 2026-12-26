@@ -1,6 +1,7 @@
 ---
 title: "Manager fyrir bókara"
 description: "Hvað er öðruvísi í Manager ef þú kannt tvíhliða bókhald nú þegar. Aðalbókin, safnlyklar, áramót og það sem kemur þér á óvart."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Ef þú hefur notað önnur bókhaldskerfi kemur flest í Manager þér kunnuglega fyrir sjónir. Nokkrar hönnunarákvarðanir eru þó það frábrugðnar að gott er að þekkja þær áður en þú byrjar. Þessi síða telur þær upp og vísar á nánari umfjöllun.
 

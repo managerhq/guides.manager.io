@@ -1,6 +1,7 @@
 ---
 title: "Pielāgotie lauki"
 description: "Pievienojiet formām savus laukus: pasūtījuma numuru rēķinos, nodokļu maksātāja numuru klientiem, sērijas numuru rindās."
+sourceHash: "5227818c96b7"
 ---
 Manager formās ir lauki, kas vajadzīgi ikvienam uzņēmumam. Ar pielāgotajiem laukiem varat pievienot tos, kas vajadzīgi tikai jūsu uzņēmumam.
 
@@ -45,7 +46,7 @@ Teksta laukiem varat izvēlēties arī tipu (viena rinda, rindkopa, nolaižamais
 
 Uzņēmuma datos; bankas kontiem, klientiem, piegādātājiem, darbiniekiem, inventāra vienībām, precēm, kas nav noliktavā, pamatlīdzekļiem un nemateriālajiem aktīviem, kapitāla un īpašajiem kontiem, nodokļu kodiem un mapēm; kā arī gandrīz visu veidu dokumentos.
 
-Pārdošanas piedāvājumos, pasūtījumos, rēķinos, kredītrēķinos (ekrānā „Kredīta piezīmes”), piegādes pavadzīmēs (ekrānā „Piegādes piezīme”), debeta piezīmēs, preču saņemšanas dokumentos un inventāra pārsūtīšanas dokumentos lauku varat izvietot vai nu dokumentā kopumā, vai **katrā rindā**.
+Pārdošanas piedāvājumos, pasūtījumos, rēķinos, kredītrēķinos (ekrānā „Kredīta Piezīmes”), piegādes pavadzīmēs (ekrānā „Piegādes piezīme”), debeta piezīmēs, preču saņemšanas dokumentos un inventāra pārsūtīšanas dokumentos lauku varat izvietot vai nu dokumentā kopumā, vai **katrā rindā**.
 
 ## Ko var darīt ar pielāgotu lauku
 

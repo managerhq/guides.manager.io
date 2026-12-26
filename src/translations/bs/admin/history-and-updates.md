@@ -2,6 +2,7 @@
 title: "Historija, ažuriranja i održavanje"
 navTitle: "Historija i ažuriranja"
 description: "Pogledajte ko je šta promijenio i kada, održavajte Manager ažurnim i razumijte brojeve verzija."
+sourceHash: "0a3f02673854"
 ---
 ## Historija
 
@@ -18,7 +19,7 @@ Otvorite poslovanje i kliknite na `History` gore desno. Potreban vam je potpuni 
 
 Filtrirajte po korisniku, po vrsti zapisa ili po akciji. Kliknite na `View` u retku da vidite vrijednosti zapisa prije i poslije, pri čemu su stare vrijednosti precrtane.
 
-Da vidite historiju samo jednog zapisa, otvorite zapis pomoću dugmeta `View` i kliknite na malo dugme `History` na dnu ekrana. Ono bez pretraživanja odgovara na pitanje „kada je ovaj račun izrađen i ko ga je otada mijenjao?“.
+Da vidite historiju samo jednog zapisa, otvorite zapis pomoću dugmeta `View` i kliknite na malo dugme `History` na dnu ekrana. Ono bez pretraživanja odgovara na pitanje „kada je ova faktura izrađena i ko ju je otada mijenjao?“.
 
 Slanje emaila nije promjena u vašim poslovnim knjigama, pa ga nema na ekranu `History`. Poslani emailovi imaju vlastitu listu: pogledajte ispod.
 
@@ -86,7 +87,7 @@ Ako se ikada budete morali vratiti na stariju verziju, jedini način je da vrati
 
 Manager prevodi vlastite riječi: nazive kartica, oznake polja, dugmad, naslove izvještaja i nazive ugrađenih konta. Ne prevodi ništa što ste vi upisali: konta i grupe koje ste izradili, nazive artikala, opise, nazive dodatnih polja, podnožja.
 
-Ugrađene oznake na ispisanim dokumentima prate jezik na kojem u tom trenutku radite. Da biste za jednog kupca izradili račun na francuskom, prebacite se na francuski, otvorite račun i ispišite ga ili pošaljite emailom, a zatim se prebacite nazad.
+Ugrađene oznake na ispisanim dokumentima prate jezik na kojem u tom trenutku radite. Da biste za jednog kupca izradili fakturu na francuskom, prebacite se na francuski, otvorite fakturu i ispišite je ili pošaljite emailom, a zatim se prebacite nazad.
 
 Ako radite na dva jezika:
 

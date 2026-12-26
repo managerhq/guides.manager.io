@@ -1,6 +1,7 @@
 ---
 title: "Todos os informes"
 description: "Todos os informes integrados, agrupados como na pestana Informes, co que mostra cada un e cando usalo."
+sourceHash: "c36742b912e4"
 ---
 A pestana `Reports` agrupa os informes baixo títulos. Un informe só aparece cando está en uso a función á que pertence: os informes de inventario aparecen cando tes a pestana `Inventory Items`, e os de impostos cando tes un código de imposto.
 
@@ -90,9 +91,9 @@ Consulta [Informes de impostos](/tax/tax-reports/).
 | `Inventory Profit Margin` | As vendas, o custo das vendas, o beneficio e a marxe por artigo |
 | `Inventory Price List` | Os prezos de venda |
 | `Inventory Costing Calculation Worksheet` | A cantidade e o valor finais segundo o método de valoración escollido |
-| `Inventory Quantity by Location` | A cantidade dispoñible por localización |
+| `Inventory Quantity by Location` | A cantidade en existencia por localización |
 
-Consulta [Fundamentos do inventario](/inventory/basics/).
+Consulta [Conceptos básicos do inventario](/inventory/basics/).
 
 ## Activos fixos e activos intanxibles
 
@@ -137,6 +138,6 @@ Consulta [Fundamentos do inventario](/inventory/basics/).
 | Que produtos dan máis beneficio? | `Inventory Profit Margin` |
 | Cales son os meus maiores clientes? | `Sales Invoice Totals by Customer` |
 | Canto custaron as nóminas? | `Payslip Summary` |
-| Que necesita o meu asesor contable? | `Trial Balance`, `General Ledger Transactions` e unha [copia de seguridade](/admin/backup/) |
+| Que necesita o meu contable? | `Trial Balance`, `General Ledger Transactions` e unha [copia de seguridade](/admin/backup/) |
 
 Se ningún serve, consulta [Informes personalizados e consultas avanzadas](/reports/custom-reports/).

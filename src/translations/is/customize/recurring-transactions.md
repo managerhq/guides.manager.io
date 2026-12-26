@@ -1,6 +1,7 @@
 ---
 title: "Endurteknar færslur"
 description: "Settu upp sölu- og innkaupareikninga, launaseðla og dagbókarfærslur sem endurtaka sig og stofnaðu þau á hverju tímabili með fáeinum smellum."
+sourceHash: "1a0ba54e5fab"
 ---
 Sumar færslur eru eins í hverjum mánuði: húsaleiga, reikningur fyrir fasta þóknun, laun, afborgun af láni. Endurtekin færsla er sniðmát með áætlun. Þegar komið er að henni minnir Manager þig á og stofnar skjalið fyrir þig.
 

@@ -2,6 +2,7 @@
 title: "Informes personalizados e consultas avanzadas"
 navTitle: "Informes personalizados"
 description: "Constrúe o teu propio informe a partir do libro maior, ou a túa propia vista de calquera lista, escollendo columnas, filtros, ordenación e agrupación."
+sourceHash: "1ab2f21e90d6"
 ---
 Cando ningún informe integrado responde á túa pregunta, Manager ten dúas ferramentas que che permiten deseñar o teu. As dúas comparten os mesmos catro bloques de construción:
 
@@ -27,11 +28,11 @@ Unha consulta avanzada é unha vista gardada dunha lista.
 ### Crear unha
 
 1. Abre a pestana, por exemplo `Sales Invoices`.
-2. Abre a lista despregable que hai ao lado da caixa `Search` e preme `New Advanced Query`.
+2. Abre a lista despregable que hai ao lado da caixa `Search` e fai clic en `New Advanced Query`.
 3. Ponlle un nome en `Name`.
 4. En `Select`, escolle as columnas.
 5. Se queres, engade condicións, ordenación e agrupación.
-6. Preme `Create`.
+6. Fai clic en `Create`.
 
 A consulta queda gardada para esa pestana. Escóllea na mesma lista despregable sempre que a necesites.
 
@@ -67,7 +68,7 @@ Un informe personalizado consulta o libro maior: todos os cargos e aboamentos qu
 2. Introduce un nome en `Name` e o período en `From` e `To`.
 3. Escolle a opción de `Accounting method`.
 4. Constrúe a consulta con `Select` e, se queres, con condicións, orde e agrupación.
-5. Preme `Create`.
+5. Fai clic en `Create`.
 
 Cada liña de `Select` convértese nunha columna. Se o nome do campo é longo, escribe en `Alias` un título máis curto para ela. Se está marcado `Group by`, tamén podes marcar `Groups to collapse`, que mostra cada grupo como unha soa liña de total.
 
@@ -88,7 +89,7 @@ Hai dúas cousas que adoitan confundir:
 - **As filas son apuntamentos, non documentos.** Unha factura de venda dun artigo de inventario contabilízase en contas a cobrar, vendas, impostos, inventario e custo das vendas, así que sen unha condición aparece varias veces. Engade unha condición `Where` sobre a conta para quedar cos apuntamentos que queres.
 - **As condicións únense con «e».** Un apuntamento ten que cumprilas todas. Non hai «ou»: para obter «isto ou aquilo», exclúe todo o demais.
 
-Para facer unha variante dun informe, ábreo con `View`, preme `Clone` e cambia a copia.
+Para facer unha variante dun informe, ábreo con `View`, fai clic en `Clone` e cambia a copia.
 
 ## Cando usar cada ferramenta
 

@@ -2,6 +2,7 @@
 title: "Apmokamas laikas ir klientui perrašomos išlaidos"
 navTitle: "Apmokamas laikas ir išlaidos"
 description: "Dirbtas valandas ir kliento vardu apmokėtas išlaidas registruokite iš karto, o sąskaitą faktūrą už jas vėliau išrašykite vienu veiksmu."
+sourceHash: "ae06c467bf8b"
 ---
 Jei už darbą imate valandinį mokestį arba apmokate išlaidas už klientą ir vėliau jas perrašote jam, reikia vietos, kur šios sumos kauptųsi, kol išrašysite sąskaitą faktūrą. Manager turi po vieną tokią vietą kiekvienam atvejui.
 

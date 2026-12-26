@@ -2,6 +2,7 @@
 title: "Təşkilatı köçürün və məlumatlarınız harada saxlanılır"
 navTitle: "Təşkilatı köçürün"
 description: "Manager məlumatlarınızı harada saxlayır, təşkilatı başqa kompüterə və ya başqa nəşrə necə köçürməli və onu mühasibinizlə necə paylaşmalı."
+sourceHash: "5a6219c20207"
 ---
 ## Məlumatlarınız haradadır
 

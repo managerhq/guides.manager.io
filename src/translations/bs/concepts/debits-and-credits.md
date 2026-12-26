@@ -1,6 +1,7 @@
 ---
 title: "Duguje i potražuje"
 description: "Šta te dvije riječi znače, jedno pravilo koje pokriva svaki slučaj i kviz da ga zapamtite."
+sourceHash: "a68ec4320b0d"
 ---
 Duguje i potražuje su dvije strane svakog knjiženja. Ljude zbunjuju jer ih svakodnevni govor koristi drugačije („odobrili smo vaš račun“ zvuči kao dobra vijest). U knjigovodstvu one ne nose ni dobro ni loše značenje. One su samo **lijevo** i **desno**.
 

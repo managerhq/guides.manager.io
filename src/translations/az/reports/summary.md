@@ -1,12 +1,13 @@
 ---
 title: "Xülasə tabı"
-description: "Hər müəssisənin ilk ekranını necə oxumalı, əhatə etdiyi dövrü necə təyin etməli və ondan problemləri tapmaq üçün necə istifadə etməli."
+description: "Hər təşkilatın ilk ekranını necə oxumalı, əhatə etdiyi dövrü necə təyin etməli və ondan problemləri tapmaq üçün necə istifadə etməli."
+sourceHash: "8e867a6b164a"
 ---
-`Summary` hər müəssisənin ilk tabıdır. O, iki əsas maliyyə hesabatınızı yan-yana və həmişə aktual vəziyyətdə göstərir:
+`Summary` hər təşkilatın ilk tabıdır. O, iki əsas maliyyə hesabatınızı yan-yana və həmişə aktual vəziyyətdə göstərir:
 
 | Solda: `Balance Sheet` | Sağda: `Profit and Loss Statement` |
 |---|---|
-| Müəssisənin nəyi var və nə qədər borcu var | Nə qazanıb və nə xərcləyib |
+| Təşkilatın nəyi var və nə qədər borcu var | Nə qazanıb və nə xərcləyib |
 | `Assets`, `Liabilities`, `Equity` | Gəlir, xərclər, `Net profit (loss)` |
 | Müəyyən tarixə vəziyyət | Dövr üzrə yekun |
 
@@ -18,7 +19,7 @@ Beş rəqəmdən başlayın.
 
 | Nəyə baxmalı | Nəyi bildirir |
 |---|---|
-| `Net profit (loss)` | Müəssisənin dövr ərzində pul qazandığını, yoxsa itirdiyini |
+| `Net profit (loss)` | Təşkilatın dövr ərzində pul qazandığını, yoxsa itirdiyini |
 | `Cash & cash equivalents` | Nə qədər pulunuz olduğunu |
 | `Accounts receivable` | Alıcıların sizə nə qədər borclu olduğunu |
 | `Accounts payable` | Təchizatçılara nə qədər borclu olduğunuzu |
@@ -27,9 +28,9 @@ Beş rəqəmdən başlayın.
 Uçotun qaydasında olduğunu göstərən iki yoxlama:
 
 - Aktivlər = Öhdəliklər + Kapital. Manager-də bu həmişə doğrudur.
-- `Suspense` sətri yoxdur. Varsa, nəsə tamamlanmayıb: bax [“Müxbirləşmələrə daxil olmayan Məbləğlər” hesabı](/accountants/suspense/).
+- `Suspense` sətri yoxdur. Varsa, nəsə tamamlanmayıb: bax [Aralıq hesab](/accountants/suspense/).
 
-Bu sözlər sizin üçün yenidirsə, [On dəqiqəyə mühasibat uçotu](/concepts/the-big-picture/) bələdçisini oxuyun.
+Bu sözlər sizin üçün yenidirsə, [On dəqiqəyə mühasibat uçotu](/concepts/the-big-picture/) təlimatını oxuyun.
 
 ## Hər rəqəm bir keçiddir
 
@@ -39,11 +40,11 @@ Nədən ibarət olduğunu görmək üçün istənilən qalığı klikləyin.
 - Xərc hesabı → ona yazılmış hər əməliyyat.
 - `Retained earnings` → onun arxasında duran gəlir və xərc yazılışları.
 
-`Transactions` düyməsi müəssisədəki bütün yazılışları sadalayır.
+`Transactions` düyməsi təşkilatdakı bütün yazılışları sadalayır.
 
 ## Dövrün təyin edilməsi
 
-Yeni müəssisə indiyədək daxil edilmiş hər şeyi göstərir. İlk il üçün bu, normaldır. Bundan sonra isə mənfəət və zərər tərəfi bütün illəri cəmlənmiş halda göstərərdi, ona görə də dövrü təyin edirsiniz.
+Yeni təşkilat indiyədək daxil edilmiş hər şeyi göstərir. İlk il üçün bu, normaldır. Bundan sonra isə mənfəət və zərər tərəfi bütün illəri cəmlənmiş halda göstərərdi, ona görə də dövrü təyin edirsiniz.
 
 1. `Summary` tabında başlığın yanındakı `Edit` düyməsini klikləyin.
 2. `Show balances for specified period` seçimini işarələyin.
@@ -70,7 +71,7 @@ Tarixi başlanğıc tarixinizdən əvvəl olan köhnə ödənilməmiş fakturala
 
 ## Bölüşdürülməmiş mənfəət və xalis mənfəət
 
-Soldakı `Retained earnings` sətrinə sağda göstərilən `Net profit (loss)` artıq daxildir. Mənfəət sahiblərə məxsusdur, ona görə də qazanıldığı andan kapitalın bir hissəsidir. Manager-də onu ilin sonunda “köçürən” addım yoxdur.
+Soldakı `Retained earnings` sətrinə sağda göstərilən `Net profit (loss)` artıq daxildir. Mənfəət sahiblərə məxsusdur, ona görə də qazanıldığı andan kapitalın bir hissəsidir. Manager-də onu ilin sonunda «köçürən» addım yoxdur.
 
 ## Xülasə göndərilən hesabat deyil
 

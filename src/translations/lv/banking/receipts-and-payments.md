@@ -1,6 +1,7 @@
 ---
 title: "Kvītis un maksājumi"
 description: "Reģistrējiet ienākošo un izejošo naudu. Visi veidlapu lauki un izskaidroti biežākie gadījumi."
+sourceHash: "1afc8d0c0824"
 ---
 **Kvīts** reģistrē naudu, kas ienāk bankas vai skaidras naudas kontā; ekrānā kvīšu cilni sauc „Ieņēmumi”. **Maksājums** reģistrē naudu, kas no konta aiziet. Kopā tie aptver lielāko daļu no tā, ko reģistrē mazs uzņēmums.
 

@@ -2,6 +2,7 @@
 title: "Onbetaalde en teruggeskrewe betalings"
 navTitle: "Onbetaalde betalings"
 description: "Wat om te doen wanneer 'n kliënt se tjek onbetaal teruggestuur word of die bank 'n deposito terugneem wat jy reeds aangeteken het."
+sourceHash: "15e4fd83a520"
 ---
 Jy het 'n kwitansie van 'n kliënt aangeteken. Toe word die tjek onbetaal teruggestuur, of die bank skryf die deposito terug. Die kliënt skuld jou steeds, en jou boeke moet dit wys.
 

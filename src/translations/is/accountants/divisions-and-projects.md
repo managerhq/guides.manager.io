@@ -1,6 +1,7 @@
 ---
 title: "Víddir og verkefni"
 description: "Tvær leiðir til að sjá afkomu hluta af rekstrinum. Víddir fyrir varanlega hluta eins og útibú, verkefni fyrir verk sem eiga sér upphaf og endi."
+sourceHash: "bb71ad9292a0"
 ---
 Eitt og sama bókhaldið getur samt svarað „hvernig gengur útibúinu í Sydney?“ eða „græddum við á endurbótunum hjá Smith?“. Manager er með tvö tól til þess.
 

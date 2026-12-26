@@ -1,6 +1,7 @@
 ---
 title: "Voer bankstate in"
 description: "Laai 'n staatlêer van jou bank af, voer dit in, en verander die inskrywings in gekategoriseerde kwitansies en betalings."
+sourceHash: "620e975c6a2b"
 ---
 In plaas daarvan om elke kwitansie en betaling te tik, kan jy 'n lêer van jou bank aflaai en Manager hulle laat skep. Daarna sê jy vir Manager waarvoor elkeen was.
 
@@ -101,4 +102,4 @@ Nadat jy gekategoriseer het, vergelyk `Cleared balance` vir die rekening met die
 
 ## Maak 'n invoer ongedaan
 
-As jy die verkeerde lêer ingevoer het, of in die verkeerde rekening, maak `History` regs bo in die onderneming oop en maak die invoer van daar af ongedaan. Of gebruik `Batch Delete` op die oortjies `Receipts` en `Payments` om die transaksies wat dit geskep het, te verwyder.
+As jy die verkeerde lêer ingevoer het, of in die verkeerde rekening, maak `History` regs bo in die besigheid oop en maak die invoer van daar af ongedaan. Of gebruik `Batch Delete` op die oortjies `Receipts` en `Payments` om die transaksies wat dit geskep het, te verwyder.

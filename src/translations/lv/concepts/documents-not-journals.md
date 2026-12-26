@@ -2,6 +2,7 @@
 title: "Kā Manager kārto grāmatvedību jūsu vietā"
 navTitle: "Kā Manager kārto grāmatvedību"
 description: "Notikušo jūs reģistrējat kā kvīti, maksājumu vai rēķinu. Manager to pārvērš divkāršajā ierakstā. Lūk, kā abi ir saistīti."
+sourceHash: "1e9c951303ec"
 ---
 Vecākas grāmatvedības sistēmas un vairums mācību grāmatu sāk ar žurnālu: jūs uzrakstāt grāmatojumu un pēc tam to pārnesat uz virsgrāmatu (ekrānā „Galvenā grāmata”). Manager darbojas otrādi. Jūs reģistrējat to, **kas noticis**, izmantojot tādus dokumentus, kādi uzņēmumā jau ir, un Manager no tiem izveido grāmatojumu.
 

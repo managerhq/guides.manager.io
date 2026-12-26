@@ -1,10 +1,11 @@
 ---
 title: "Beleggings"
-description: "Teken aandele en ander effekte aan wat die onderneming hou, en wys hulle teen markwaarde."
+description: "Teken aandele en ander effekte aan wat die besigheid hou, en wys hulle teen markwaarde."
+sourceHash: "7a347889c95d"
 ---
-Die oortjie `Investments` is vir effekte wat die onderneming besit: aandele, eenhede in fondse, obligasies. Manager hou die hoeveelheid van elkeen by en wys hulle teen hul markwaarde op die balansstaat.
+Die oortjie `Investments` is vir effekte wat die besigheid besit: aandele, eenhede in fondse, obligasies. Manager hou die hoeveelheid van elkeen by en wys hulle teen hul markwaarde op die balansstaat.
 
-Dit is nie vir termyndeposito's of spaarrekeninge nie, wat [bankrekeninge](/banking/bank-accounts/) is, en ook nie vir die onderneming se eie toerusting nie, wat 'n [vaste bate](/assets/fixed-assets/) is.
+Dit is nie vir termyndeposito's of spaarrekeninge nie, wat [bankrekeninge](/banking/bank-accounts/) is, en ook nie vir die besigheid se eie toerusting nie, wat 'n [vaste bate](/assets/fixed-assets/) is.
 
 ## Opstelling
 

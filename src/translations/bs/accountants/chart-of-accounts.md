@@ -1,6 +1,7 @@
 ---
 title: "Kontni plan"
 description: "Kako izgraditi svoju listu konta. Grupe, međuzbirovi, konta koja Manager dodaje sam i kako raspored određuje vaše izvještaje."
+sourceHash: "ec0c81c82ef0"
 ---
 Kontni plan je lista konta na koja se razvrstavaju vaše transakcije. U Manageru je to ujedno i raspored vaše kartice `Summary`, bilansa stanja i bilansa uspjeha: redoslijed koji ovdje postavite je redoslijed kojim se oni prikazuju.
 

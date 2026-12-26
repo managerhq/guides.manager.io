@@ -1,6 +1,7 @@
 ---
 title: "Klientai"
 description: "Įtraukite asmenis ir įmones, kuriems parduodate skolon, sužinokite, kiek kiekvienas iš jų skolingas, ir siųskite ataskaitas klientams."
+sourceHash: "66e975dfe4be"
 ---
 Klientas programoje Manager yra tas, kuriam išrašote sąskaitas faktūras ir kuris sumoka vėliau. Tam, kas sumoka iš karto, kliento kortelės nereikia: užregistruokite [įplauką](/banking/receipts-and-payments/) ir įrašykite mokėtojo vardą.
 

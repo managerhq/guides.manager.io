@@ -1,16 +1,17 @@
 ---
 title: "Alış fakturaları"
 description: "Təchizatçıların sizə göndərdiyi fakturaları daxil edin ki, xərc düzgün tarixdə nəzərə alınsın və nə qədər borcunuz olduğunu biləsiniz."
+sourceHash: "27d4f869ecb0"
 ---
 Alış fakturası təchizatçının sizə göndərdiyi və sonradan ödəyəcəyiniz hesabdır. Onu siz tərtib etmirsiniz: təchizatçı tərtib edir. Siz onu Manager-ə daxil edirsiniz ki, uçotunuzda həm xərc, həm də borc görünsün.
 
-`Customize` vasitəsilə `Suppliers` və `Purchase Invoices` vərəqlərini aktivləşdirin.
+`Customize` vasitəsilə `Suppliers` və `Purchase Invoices` tablarını aktivləşdirin.
 
 ## Alış fakturasını daxil edin
 
-`Purchase Invoices` vərəqini açın və `New Purchase Invoice` düyməsini klikləyin.
+`Purchase Invoices` tabını açın və `New Purchase Invoice` düyməsini klikləyin.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Issue date` | Təchizatçının fakturasında çap edilmiş tarix |
 | `Due date` | `Immediate`, günlərin sayı ilə `Net` və ya müəyyən tarixlə `By` |
@@ -36,7 +37,7 @@ Sətirlərin altındakı seçimlər:
 | Seçim | Nə edir |
 |---|---|
 | `Amounts are tax inclusive` | Yazdığınız qiymətlərə vergi daxildir |
-| `Freight-in` | Daşınma və oxşar xərcləri fakturadakı mal-materialların maya dəyərinə əlavə edir. Bax: [Ehtiyatların maya dəyəri](/inventory/costing/). Daşınmanın hesabını malların təchizatçısı deyil, başqası yazırsa, bax: [Başqasının hesabladığı daşınma](/inventory/costing/#freight-billed-by-someone-else) |
+| `Freight-in` | Daşınma və oxşar xərcləri fakturadakı mal-materialların maya dəyərinə əlavə edir. Bax: [Mal-materialların maya dəyərinin hesablanması](/inventory/costing/). Daşınmanın hesabını malların təchizatçısı deyil, başqası yazırsa, bax: [Başqasının hesabladığı daşınma](/inventory/costing/#freight-billed-by-someone-else) |
 | `Withholding tax` | Bu təchizatçıya ödəyərkən ödəmə mənbəyində vergi tutmalısınızsa |
 | `Also acts as goods receipt` | Mal-materiallar üçün: mallar bu faktura ilə birlikdə gəlib. Bax: [Manager-in izlədiyi miqdarlar](/inventory/quantities/) |
 | `Closed invoice` | Fakturanı faktura seçdiyiniz siyahılardan gizlədir |
@@ -44,7 +45,7 @@ Sətirlərin altındakı seçimlər:
 `Create` düyməsini klikləyin.
 
 ::: warning Ya təchizatçının nömrələri, ya da öz nömrələriniz; ikisi birlikdə olmaz
-`Reference` sahəsinə təchizatçının faktura nömrəsini yaza bilərsiniz və ya `Automatic reference` xanasını işarələyib fakturaların nömrələnməsini Manager-ə həvalə edə bilərsiniz. Avtomatik nömrələmə artıq istifadə edilmiş ən böyük nömrəni götürür və üzərinə bir əlavə edir, ona görə də 884213 kimi tək bir təchizatçı faktura nömrəsi növbəti avtomatik nömrəni 884214 edir. Bir üsul seçin və ona sadiq qalın.
+`Reference` xanasına təchizatçının faktura nömrəsini yaza bilərsiniz və ya `Automatic reference` xanasını işarələyib fakturaların nömrələnməsini Manager-ə həvalə edə bilərsiniz. Avtomatik nömrələmə artıq istifadə edilmiş ən böyük nömrəni götürür və üzərinə bir əlavə edir, ona görə də 884213 kimi tək bir təchizatçı faktura nömrəsi növbəti avtomatik nömrəni 884214 edir. Bir üsul seçin və ona sadiq qalın.
 :::
 
 Əvvəl daxil etdiyinizə bənzər faktura üçün əvvəlki fakturanı açın və `Clone` düyməsini klikləyin. Alış sifarişi vermisinizsə, onu açın və `Copy to` → `New Purchase Invoice` seçin. Bax: [Alış təklifləri, sifarişlər və mal-material mədaxilləri](/purchases/purchase-orders/).
@@ -57,7 +58,7 @@ Yadda saxladıqdan sonra baxış ekranından təchizatçının fakturasının sk
 
 500 məbləğində təmir, üstəgəl 10% vergi üzrə faktura:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Təmir və cari baxım üzrə xərclər | 500.00 | |
 | Ödənilməli vergi | 50.00 | |
@@ -73,9 +74,9 @@ Sətirdə mal-material varsa, məbləğ xərcə deyil, `Inventory on hand` hesab
 |---|---|
 | Cari xərc: icarə, elektrik enerjisi, telefon, təmir | Xərc hesabı |
 | Anbar ehtiyatı kimi uçotunu apardığınız, yenidən satış üçün mallar | Sətirdə mal-materialı seçin |
-| Avadanlıq, nəqliyyat vasitələri, mebel | `Fixed assets, at cost`, sonra isə aktivin özü. Əvvəlcə aktivi `Fixed Assets` vərəqində yaradın |
-| Sonradan alıcının hesabına yazacağınız bir şey | `Billable expenses`, sonra isə alıcı. Bax: [Alıcıya hesablanan vaxt və xərclər](/sales/billable-time/) |
-| Gələcək ayları əhatə edən xərc, məsələn illik sığorta | “Gələcək dövrlərin xərcləri” adlı aktiv hesabı; o, [jurnal yazılışı](/accountants/journal-entries/) (Manager-də “Birbaşa Müxabirləşmə”) ilə aybaay xərcə silinir |
+| Avadanlıq, nəqliyyat vasitələri, mebel | `Fixed assets, at cost`, sonra isə aktivin özü. Əvvəlcə aktivi `Fixed Assets` tabında yaradın |
+| Sonradan alıcının hesabına yazacağınız bir şey | `Billable expenses`, sonra isə alıcı. Bax: [Ödənişli iş vaxtı və xərclər](/sales/billable-time/) |
+| Gələcək ayları əhatə edən xərc, məsələn illik sığorta | «Gələcək dövrlərin xərcləri» adlı aktiv hesabı; o, [jurnal yazılışı](/accountants/journal-entries/) (Manager-də «Birbaşa Müxabirləşmə») ilə aybaay xərcə silinir |
 
 ## Statuslar
 
@@ -88,7 +89,7 @@ Satış fakturalarındakı ilə eynidir, yalnız sizin tərəfinizdən:
 | `Paid in full` | Ödəniləcək heç nə qalmayıb |
 | `Overpaid` | Fakturanın cəmindən artıq ödəmisiniz |
 
-Ödəmə barədə [Təchizatçılara ödəmə](/purchases/paying-suppliers/) bələdçisində danışılır.
+Ödəmə barədə [Təchizatçılara ödəmə](/purchases/paying-suppliers/) təlimatında danışılır.
 
 ### Artıq ödəmə göstərən faktura
 
@@ -98,8 +99,8 @@ Fakturadakı `Overpaid` statusu o deməkdir ki, ona fakturanın cəmindən çox 
 |---|---|
 | Ödəmə səhv məbləğlə yazılıb | Ödəməni redaktə edin |
 | Ödəmə səhv fakturaya tətbiq edilib | Ödəməni redaktə edin və düzgün fakturanı seçin |
-| Həqiqətən artıq ödəmisiniz | Ödəməni redaktə edin və onu iki sətrə bölün: biri fakturanın cəmi üçün, faktura seçilməklə; digəri artıq məbləğ üçün, `Invoice` sahəsi `Automatic` vəziyyətində saxlanmaqla. Artıq məbləğ təchizatçının digər ödənilməmiş fakturalarına, ödəmə tarixi ən köhnə olandan başlayaraq yönəldilir və ya növbəti faktura üçün kredit kimi gözləyir |
-| Faktura ödənildikdən sonra debit not gəlib | Ya pulu geri alın və mədaxili həmin fakturaya qarşı qeydə alın, ya da debit notu redaktə edib onun `Purchase Invoice` sahəsini təmizləyin ki, kredit növbəti faktura üçün saxlansın |
+| Həqiqətən artıq ödəmisiniz | Ödəməni redaktə edin və onu iki sətrə bölün: biri fakturanın cəmi üçün, faktura seçilməklə; digəri artıq məbləğ üçün, `Invoice` xanası `Automatic` vəziyyətində saxlanmaqla. Artıq məbləğ təchizatçının digər ödənilməmiş fakturalarına, ödəmə tarixi ən köhnə olandan başlayaraq yönəldilir və ya növbəti faktura üçün kredit kimi gözləyir |
+| Faktura ödənildikdən sonra debit not gəlib | Ya pulu geri alın və mədaxili həmin fakturaya qarşı qeydə alın, ya da debit notu redaktə edib onun `Purchase Invoice` xanasını təmizləyin ki, kredit növbəti faktura üçün saxlansın |
 
 Təchizatçıya hansını istədiyinizi bildirin: pulun qaytarılmasını, yoxsa kreditin hesabınızda saxlanmasını.
 
@@ -116,7 +117,7 @@ Manager endirimi və vergini sətir-sətir hesablayır və hər sətri yuvarlaql
 
 Fakturanız təchizatçınınkı ilə üst-üstə düşməlidir, yoxsa onun hesabatı ilə sizin `Accounts payable` hesabınız heç vaxt uyğun gəlməyəcək. Belə halda faizlə endirimdən istifadə etməyin. Bunun əvəzinə:
 
-- ya endirimli qiymətləri `Unit price` sahəsinə yazın və çatışmayan senti onlardan birinə əlavə edin,
+- ya endirimli qiymətləri `Unit price` xanasına yazın və çatışmayan senti onlardan birinə əlavə edin,
 - ya da `Discount` sütununu `Exact amount` vəziyyətinə keçirin və cəmi təchizatçının rəqəminə bərabər olan endirimlər daxil edin.
 
 Sentin hansı sətrə düşməsinin əhəmiyyəti yoxdur.
@@ -129,4 +130,4 @@ Fərq vergidən yaranırsa, `Amounts are tax inclusive` xanasını işarələyin
 
 ## Çoxlu fakturanın sürətli daxil edilməsi
 
-`Purchase Invoices` vərəqindəki `Batch Create` elektron cədvəldən sətirləri yapışdırmağa imkan verir. Bax: [Siyahılar və toplu alətlər](/customize/lists-and-bulk-tools/).
+`Purchase Invoices` tabındakı `Batch Create` elektron cədvəldən sətirləri yapışdırmağa imkan verir. Bax: [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/).

@@ -1,6 +1,7 @@
 ---
 title: "Darbinieki"
 description: "Pievienojiet cilvēkus, kuriem maksājat algu, un izprotiet atlikumu, ko Manager uztur katram no viņiem."
+sourceHash: "8b2e4ff1237c"
 ---
 Cilnē `Employees` ir cilvēki, kuriem aprēķināt algu. Katram no viņiem Manager uztur tekošo atlikumu: cik uzņēmums ir parādā viņam vai cik viņš ir parādā uzņēmumam.
 

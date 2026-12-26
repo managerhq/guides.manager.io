@@ -1,6 +1,7 @@
 ---
 title: "Mokėjimai tiekėjams"
 description: "Užregistruokite tiekėjų sąskaitų faktūrų apmokėjimą, dalinius mokėjimus, išankstinius mokėjimus ir užskaitas."
+sourceHash: "f6985db32757"
 ---
 Apmokėdami tiekėjo sąskaitą faktūrą, registruojate mokėjimą į sąskaitą `Accounts payable`. Išlaidos buvo pripažintos tada, kai įvedėte pirkimo sąskaitą faktūrą, todėl mokėjimo negalima dar kartą priskirti išlaidų sąskaitai.
 

@@ -1,6 +1,7 @@
 ---
 title: "Knjižna odobrenja i povrat novca"
 description: "Umanjite dug kupca zbog povrata robe, grešaka ili popusta i vratite novac."
+sourceHash: "d6652e82c708"
 ---
 Knjižno odobrenje je suprotno od fakture. Ono umanjuje iznos koji vam kupac duguje i za isti iznos umanjuje vaš prihod. Koristite ga kada:
 

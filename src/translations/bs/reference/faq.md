@@ -2,12 +2,13 @@
 title: "Česta pitanja i problemi"
 navTitle: "Česta pitanja"
 description: "Kratki odgovori na pitanja koja se najčešće postavljaju, svaki s linkom na cijeli vodič."
+sourceHash: "2faf14128f93"
 ---
 ## Prvi koraci
 
 **Je li desktop izdanje zaista besplatno?** Da. Ima sve funkcije, bez vremenskog ograničenja i bez registracije. Pogledajte [Šta je Manager?](/start/what-is-manager/).
 
-**Gdje su moji podaci?** U datoteci za svako poslovanje, u fascikli `Manager.io` unutar vaše fascikle Dokumenti. Pogledajte [Premještanje poslovanja](/admin/moving-data/).
+**Gdje su moji podaci?** U datoteci za svako poslovanje, u mapi `Manager.io` unutar vaše mape Documents. Pogledajte [Premještanje poslovanja](/admin/moving-data/).
 
 **Gdje je dugme za spremanje?** Za poslovanje ga nema. Svaki obrazac se sprema kada kliknete `Create` ili `Update`.
 
@@ -21,7 +22,7 @@ description: "Kratki odgovori na pitanja koja se najčešće postavljaju, svaki 
 
 **Postoji konto s nazivom „Blokiraj nalog“.** Nešto je nepotpuno. Kliknite na saldo i ispravite svaku transakciju. Pogledajte [Prolazni konto](/accountants/suspense/).
 
-**Dobit izgleda daleko previsoka.** Provjerite, ovim redom: obuhvata li period na kartici „Sažetak“ više od jedne godine ([Kartica „Sažetak“](/reports/summary/)); jesu li krediti ili novac vlasnika evidentirani kao prihod ([Ni prihod ni rashod](/concepts/not-income-not-expense/)); jesu li uplate kupaca evidentirane kao prodaja pored samog računa ([Naplata](/sales/getting-paid/)); postoje li artikli zaliha bez cijene po jedinici ([Obračun troška zaliha](/inventory/costing/)).
+**Dobit izgleda daleko previsoka.** Provjerite, ovim redom: obuhvata li period na kartici „Sažetak“ više od jedne godine ([Kartica „Sažetak“](/reports/summary/)); jesu li krediti ili novac vlasnika evidentirani kao prihod ([Ni prihod ni rashod](/concepts/not-income-not-expense/)); jesu li uplate kupaca evidentirane kao prodaja pored same fakture ([Naplata](/sales/getting-paid/)); postoje li artikli zaliha bez cijene po jedinici ([Obračun troška zaliha](/inventory/costing/)).
 
 **Dobit izgleda daleko preniska.** Oprema ili zalihe evidentirani su kao rashod; plaćanja dobavljačima evidentirana su kao rashod pored samog računa nabavke; isplate plata evidentirane su kao rashod pored same platne liste.
 
@@ -45,19 +46,19 @@ description: "Kratki odgovori na pitanja koja se najčešće postavljaju, svaki 
 
 ## Prodaja i nabavka
 
-**Račun se i dalje prikazuje kao neplaćen iako sam evidentirao uplatu.** Priznanica je vjerovatno proknjižena na konto prihoda. Treba ići na `Accounts receivable` → kupac. Pogledajte [Naplata](/sales/getting-paid/).
+**Faktura se i dalje prikazuje kao neplaćena iako sam evidentirao uplatu.** Priznanica je vjerovatno proknjižena na konto prihoda. Treba ići na `Accounts receivable` → kupac. Pogledajte [Naplata](/sales/getting-paid/).
 
-**Kupac je platio unaprijed.** Priznanicu proknjižite na `Accounts receivable` → kupac. Primijenit će se na njegov sljedeći račun. Pogledajte [Naplata](/sales/getting-paid/).
+**Kupac je platio unaprijed.** Priznanicu proknjižite na `Accounts receivable` → kupac. Primijenit će se na njegovu sljedeću fakturu. Pogledajte [Naplata](/sales/getting-paid/).
 
 **Kako da kupcu vratim novac?** Za fakturisanu prodaju: knjižno odobrenje, a zatim isplata na `Accounts receivable`. Za gotovinsku prodaju evidentiranu kao priznanica: negativna priznanica. Pogledajte [Knjižna odobrenja i povrat novca](/sales/credit-notes/).
 
-**Kako da dobijem automatske brojeve računa?** Označite `Automatic reference` i postavite to u `Form Defaults` kako bi uvijek bilo uključeno. Pogledajte [Prodajne fakture](/sales/sales-invoices/).
+**Kako da dobijem automatske brojeve faktura?** Označite `Automatic reference` i postavite to u `Form Defaults` kako bi uvijek bilo uključeno. Pogledajte [Prodajne fakture](/sales/sales-invoices/).
 
-**Automatski broj računa skočio je na ogroman broj.** Neki raniji račun ima referencu sa slovima ili interpunkcijom, na primjer „INV2018-45“. Manager čita samo cifre, pa je računa kao 201845. Promijenite tu referencu u običan broj. Pogledajte [Liste i skupni alati](/customize/lists-and-bulk-tools/).
+**Automatski broj fakture skočio je na ogroman broj.** Neka ranija faktura ima referencu sa slovima ili interpunkcijom, na primjer „INV2018-45“. Manager čita samo cifre, pa je računa kao 201845. Promijenite tu referencu u običan broj. Pogledajte [Liste i skupni alati](/customize/lists-and-bulk-tools/).
 
-**Kako da na račune stavim podatke o svom bankovnom računu?** Pomoću podnožja. Pogledajte [Teme i podnožja](/customize/themes-and-footers/).
+**Kako da na fakture stavim podatke o svom bankovnom računu?** Pomoću podnožja. Pogledajte [Teme i podnožja](/customize/themes-and-footers/).
 
-**Mogu li uz račun poslan emailom poslati i druge datoteke?** Da. Prvo ih priložite računu, a zatim ih označite na ekranu za slanje emaila. Pogledajte [Email](/customize/email/).
+**Mogu li uz fakturu poslanu emailom poslati i druge datoteke?** Da. Prvo ih priložite fakturi, a zatim ih označite na ekranu za slanje emaila. Pogledajte [Email](/customize/email/).
 
 **Mogu li vidjeti je li kupac otvorio moj email?** Ne. `Emails` prikazuje šta je poslano, kome i kada.
 
@@ -65,7 +66,7 @@ description: "Kratki odgovori na pitanja koja se najčešće postavljaju, svaki 
 
 **Kako da otpišem nenaplativo potraživanje?** Pogledajte [Unosi u dnevnik](/accountants/journal-entries/).
 
-**Kako da evidentiram popust?** Na računu uključite kolonu za popust. Nakon fakturisanja izdajte knjižno odobrenje.
+**Kako da evidentiram popust?** Na fakturi uključite kolonu za popust. Nakon fakturisanja izdajte knjižno odobrenje.
 
 ## Zalihe
 
@@ -79,7 +80,7 @@ description: "Kratki odgovori na pitanja koja se najčešće postavljaju, svaki 
 
 ## Porez
 
-**Porez se dodaje iako ga moje cijene već sadrže.** Na računu označite `Amounts are tax inclusive`. Pogledajte [Porez na transakcijama](/tax/tax-on-transactions/).
+**Porez se dodaje iako ga moje cijene već sadrže.** Na fakturi označite `Amounts are tax inclusive`. Pogledajte [Porez na transakcijama](/tax/tax-on-transactions/).
 
 **Kako da evidentiram plaćanje svoje porezne obaveze?** Isplata na `Tax payable`, bez šifre poreza. Pogledajte [Porezni izvještaji](/tax/tax-reports/).
 

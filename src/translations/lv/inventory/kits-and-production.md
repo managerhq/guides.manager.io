@@ -1,6 +1,7 @@
 ---
 title: "Komplekti un ražošanas pasūtījumi"
 description: "Pārdodiet vairākas preces kā vienu komplektu un pārvērtiet materiālus gatavā produkcijā."
+sourceHash: "874ed90b192b"
 ---
 Precēm, kas sastāv no citām precēm, ir paredzētas divas funkcijas. Tās atšķiras ar vienu: **komplekts** pats nekad nav krājumā, bet **ražošanas pasūtījums** izveido jaunu preci, kas ir krājumā.
 

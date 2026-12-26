@@ -1,6 +1,7 @@
 ---
 title: "O beneficio non é efectivo"
 description: "Por que unha empresa rendible pode quedar sen diñeiro, que significan o criterio de devindicación e o criterio de caixa, e como che deixa Manager ver os dous."
+sourceHash: "eaab2c916b02"
 ---
 Os propietarios de empresas novas miran a miúdo o saldo do banco para xulgar como vai a empresa. Non é o número axeitado para iso. Unha empresa pode ser rendible e andar escasa de efectivo, ou estar perdendo diñeiro cun saldo bancario saneado.
 

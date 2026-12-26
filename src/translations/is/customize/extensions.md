@@ -1,6 +1,7 @@
 ---
 title: "Viðbætur"
 description: "Viðbætur sem setja upp skatta landsins þíns, byggja upp lyklaramma, útvega útlitsþemu fyrir skjöl og fleira."
+sourceHash: "388f8d754fd8"
 ---
 Viðbætur bæta við Manager því sem er ekki innbyggt fyrir alla: skattauppsetningu og skattskýrslum fyrir einstök lönd, tilbúnum lyklarömmum, útliti skjala og verkfærum fyrir tiltekin verk.
 

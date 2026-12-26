@@ -1,6 +1,7 @@
 ---
-title: "收款與付款"
+title: "收款及付款"
 description: "記錄收到和付出的款項。逐一說明表格上的每個欄位，並示範常見情況的做法。"
+sourceHash: "1afc8d0c0824"
 ---
 **收款**記錄存入銀行或現金賬戶的款項。**付款**記錄由賬戶付出的款項。小型企業要記錄的事情，大部分都由這兩者包辦。
 
@@ -21,14 +22,14 @@ description: "記錄收到和付出的款項。逐一說明表格上的每個欄
 
 接着是各行。每一行說明其中一部分款項的用途。
 
-| 欄目 | 填寫內容 |
+| 欄 | 填寫內容 |
 |---|---|
 | `Item` | 可不填。存貨項目或非存貨項目。選擇後會自動填好該行其餘部分 |
 | `Account` | 款項的用途 |
 | `Description` | 補充說明，可不填 |
-| `Qty`、`Unit price` | 開啟這些欄目後才顯示。否則只有一個`Amount` |
+| `Qty`、`Unit price` | 開啟這些欄後才顯示。否則只有一個`Amount` |
 | `Tax Code` | 設有稅務編碼後才顯示 |
-| `Project`、`Division` | 如果你有使用，而該賬目又容許，便會顯示 |
+| `Project`、`Division` | 如果你有使用，而該賬目又容許，便會顯示（前者指工作項目：Manager 把它和行上選擇貨品的欄同樣顯示為「項目」） |
 
 按`Add line`可把一筆收款拆分到多個賬目。完成後按`Create`。
 
@@ -61,15 +62,15 @@ description: "記錄收到和付出的款項。逐一說明表格上的每個欄
 
 如果你輸入的是未連稅的金額，請剔選`Amounts are tax exclusive`。
 
-這與發票剛好相反：發票上的金額不包括稅項，除非你剔選`Amounts are tax inclusive`。請參閱[交易的稅項](/tax/tax-on-transactions/)。
+這與發票剛好相反：發票上的金額不包括稅項，除非你剔選`Amounts are tax inclusive`。請參閱[交易中的稅項](/tax/tax-on-transactions/)。
 
 ## 各行下方的選項
 
 | 選項 | 作用 |
 |---|---|
-| `Column` → `Line number`、`Description`、`Qty`、`Unit price`、`Discount` | 在各行加入這些欄目 |
+| `Column` → `Line number`、`Description`、`Qty`、`Unit price`、`Discount` | 在各行加入這些欄 |
 | `Amounts are tax exclusive` | 稅項會在金額之上另外加上 |
-| `Fixed total` | 由你輸入銀行實際進出的總數。如果各行加起來是另一個數目，差額會記入`Suspense`。適合已知道總數、但還未算好如何拆分的時候使用 |
+| `Fixed total` | 由你輸入銀行實際進出的總數。如果各行加起來是另一個金額，差額會記入`Suspense`。適合已知道總數、但還未算好如何拆分的時候使用 |
 | `Custom title` | 更改列印文件上的標題 |
 | `Footers` | 在列印文件的底部加入文字 |
 
@@ -92,7 +93,7 @@ Manager 會記錄 50.00 的銷售和 5.00 的應繳稅項。
 
 ### 客戶支付發票
 
-快捷的方法：開啟發票，按`Copy to` → `New Receipt`，選擇銀行賬戶，再按`Create`。請參閱[收取貨款](/sales/getting-paid/)。
+快捷的方法：開啟發票，按`Copy to` → `New Receipt`，選擇銀行賬戶，再按`Create`。請參閱[收取款項](/sales/getting-paid/)。
 
 ### 一筆付款包括多項開支
 
@@ -107,7 +108,7 @@ Manager 會記錄 50.00 的銷售和 5.00 的應繳稅項。
 - `Paid by`：`Supplier`，然後選擇供應商。
 - 行：原先購貨時記入的同一個開支賬目。退款會減少該項開支。
 
-如果原先的購貨是一張附有應收折讓通知書的購貨發票，則應改用`Accounts payable`和該供應商。請參閱[應收折讓通知書](/purchases/debit-notes/)。
+如果原先的購貨是一張附有應收折讓通知書（即發給供應商的借項通知單）的購貨發票，則應改用`Accounts payable`和該供應商。請參閱[應收折讓通知書](/purchases/debit-notes/)。
 
 ### 被退回的付款
 
@@ -117,11 +118,11 @@ Manager 會記錄 50.00 的銷售和 5.00 的應繳稅項。
 
 `Receipts`和`Payments`清單顯示日期、交易的結算時間、參考編號、付款人或收款人、銀行賬戶、敘述、所用的賬目和金額。用`Search`可按金額、名稱或參考編號尋找交易。
 
-轉戶不在這些清單內，它有自己的標籤。在`Bank and Cash Accounts`標籤按一下某個賬戶的結餘，三類交易便會一併顯示。
+轉戶不在這些清單內，它有自己的標籤頁。在`Bank and Cash Accounts`標籤頁按一下某個賬戶的結餘，三類交易便會一併顯示。
 
 ## 把多行移到另一個賬目
 
-`Find & recode`位於`Receipts`和`Payments`標籤的底部，可一次過更改多行的賬目或稅務編碼。
+`Find & recode`位於`Receipts`和`Payments`標籤頁的底部，可一次過更改多行的賬目或稅務編碼。
 
 1. 按`Find & recode`。Manager 會列出收款的各行（或付款的各行），每行佔一列，所以拆分交易的其中一行可以單獨更改，不影響其餘各行。
 2. 在搜尋方格輸入文字以縮小清單範圍。搜尋範圍包括日期、銀行賬戶、敘述、賬目和稅務編碼。

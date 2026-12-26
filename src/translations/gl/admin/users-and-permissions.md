@@ -1,6 +1,7 @@
 ---
 title: "Usuarios e permisos"
 description: "Nas edicións de servidor e na nube, dálle a cada persoa o seu propio inicio de sesión e decide que pode ver e facer."
+sourceHash: "51271923cc98"
 ---
 A edición de escritorio ten un só usuario, que pode facelo todo, e non ten inicio de sesión. Alí, a pestana `Users` só che indica que o acceso multiusuario require a edición de servidor ou a edición na nube.
 
@@ -23,8 +24,8 @@ Se levas a contabilidade de varios clientes sen relación entre si nun mesmo ser
 
 ## Engadir un usuario
 
-1. Preme en `Users` na barra superior.
-2. Preme en `New User`.
+1. Fai clic en `Users` na barra superior.
+2. Fai clic en `New User`.
 
 | Campo | Que introducir |
 |---|---|
@@ -36,7 +37,7 @@ Se levas a contabilidade de varios clientes sen relación entre si nun mesmo ser
 | `Businesses` | Para un usuario restrinxido: que empresas pode abrir |
 | `Enforce multi-factor authentication` | Esixe un código dunha aplicación de autenticación ao iniciar a sesión |
 
-3. Preme en `Create`.
+3. Fai clic en `Create`.
 
 Un usuario restrinxido ao que se lle asignou unha empresa pode abrila, pero non ve nada dentro ata que establezas os seus permisos.
 
@@ -44,7 +45,7 @@ Un usuario non ten por que ser unha soa persoa. Un equipo que comparte tarefas p
 
 ## Establecer os permisos
 
-Na pantalla `Users`, preme nunha empresa debaixo do nome do usuario. Ou, dentro da empresa, vai a `Settings` → `User Permissions`.
+Na pantalla `Users`, fai clic nunha empresa debaixo do nome do usuario. Ou, dentro da empresa, vai a `Settings` → `User Permissions`.
 
 Escolle o `Access type`:
 
@@ -66,7 +67,7 @@ Se dás acceso a `Bank and Cash Accounts`, tamén podes limitar o usuario a dete
 
 ### Quen pode establecer os permisos
 
-Os administradores, e calquera usuario restrinxido con `Full access` á empresa. Un usuario así xestiona a empresa por completo, incluídos os permisos dos seus outros usuarios, en `Settings` → `User Permissions`: preme en `New User Permissions` e escribe exactamente o `Username` da persoa. O que non pode facer é crear usuarios nin asignarlles empresas. Iso só o pode facer un administrador.
+Os administradores, e calquera usuario restrinxido con `Full access` á empresa. Un usuario así xestiona a empresa por completo, incluídos os permisos dos seus outros usuarios, en `Settings` → `User Permissions`: fai clic en `New User Permissions` e escribe exactamente o `Username` da persoa. O que non pode facer é crear usuarios nin asignarlles empresas. Iso só o pode facer un administrador.
 
 Os permisos gárdanse dentro da empresa, asociados ao nome de usuario. Podes preparalos antes de que ao usuario se lle asigne a empresa. Teñen efecto cando un administrador lla asigna.
 
@@ -76,7 +77,7 @@ Un usuario con `Custom access` non pode abrir `User Permissions`. Se un usuario 
 
 | Persoa | Permisos |
 |---|---|
-| Un auxiliar de vendas que emite facturas | `Customers`: Ver, Crear, Actualizar. `Sales Invoices` e `Sales Quotes`: Ver, Crear, Actualizar. Nada máis |
+| Un auxiliar de vendas que emite facturas | `Customers`: Ver, Crear, Actualizar. `Sales Invoices` e `Sales Quotes` (os orzamentos de venda): Ver, Crear, Actualizar. Nada máis |
 | Un traballador do almacén | `Inventory Items`: Ver. `Delivery Notes`, `Goods Receipts`, `Inventory Transfers`: Ver, Crear |
 | Un xefe de produción | `Inventory Items`: Ver. `Production Orders`: Ver, Crear |
 | Un xestor de cobramentos que reclama os pagamentos | `Customers` e `Sales Invoices`: Ver. `Receipts`: Ver, Crear. `Credit Notes` e `Late Payment Fees`: Ver, Crear, Actualizar. O informe de antigüidade das contas a cobrar («Recebíveis antigos» en Manager). Sen `Summary` |
@@ -95,7 +96,7 @@ Na pantalla `Users`, `Impersonate` inicia a sesión como ese usuario, para que v
 
 ## Iniciar a sesión
 
-Os usuarios van ao enderezo do teu servidor ou da túa conta na nube, introducen o seu nome de usuario, premen en `Next`, despois introducen o seu contrasinal e premen en `Login`.
+Os usuarios van ao enderezo do teu servidor ou da túa conta na nube, introducen o seu nome de usuario, fan clic en `Next`, despois introducen o seu contrasinal e fan clic en `Login`.
 
 ### Autenticación de múltiples factores
 
@@ -105,7 +106,7 @@ Actívaa polo menos para os administradores.
 
 ### Contrasinais
 
-- Os usuarios cambian o seu propio contrasinal premendo no seu nome na barra superior.
+- Os usuarios cambian o seu propio contrasinal facendo clic no seu nome na barra superior.
 - Un administrador pode poñerlle un contrasinal novo a calquera na pantalla `Users`.
 - Na edición de servidor, aparece unha ligazón `Forgot password?` na pantalla de inicio de sesión se o servidor se configurou para enviar correo electrónico. Consulta [Edición de servidor](/admin/server-edition/).
 

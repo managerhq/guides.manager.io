@@ -1,8 +1,9 @@
 ---
 title: "Uitbreidings"
-description: "Byvoegings wat jou land se belasting opstel, 'n rekeningplan bou, dokumenttemas verskaf, en meer."
+description: "Byvoegings wat jou land se belasting opstel, 'n tabel van rekeninge bou, dokumenttemas verskaf, en meer."
+sourceHash: "388f8d754fd8"
 ---
-Uitbreidings (op die skerm “Verlengings”) voeg dinge by Manager wat nie vir almal ingebou is nie: belastingopstellings en -opgawes vir spesifieke lande, klaargemaakte rekeningplanne, dokumentontwerpe en gereedskap vir bepaalde take.
+Uitbreidings (op die skerm “Verlengings”) voeg dinge by Manager wat nie vir almal ingebou is nie: belastingopstellings en -opgawes vir spesifieke lande, klaargemaakte tabelle van rekeninge, dokumentontwerpe en gereedskap vir bepaalde take.
 
 ## Vind en open 'n uitbreiding
 
@@ -12,7 +13,7 @@ Wat jy daar kry, sluit in:
 
 | Soort | Voorbeelde |
 |---|---|
-| Opstelgereedskap | 'n Bouer vir 'n rekeningplan; 'n hulpmiddel wat die opstelling van een besigheid na 'n ander kopieer |
+| Opstelgereedskap | 'n Bouer vir 'n tabel van rekeninge; 'n hulpmiddel wat die opstelling van een besigheid na 'n ander kopieer |
 | Voorkoms | Dokumenttemas |
 | Landpakkette | Belastingkodes, belastingopgawes en hulpmiddels vir salarisse vir bepaalde lande, onder meer Australië, die Verenigde Koninkryk, Ierland, Nieu-Seeland, Nederland, Suid-Afrika, die Verenigde Arabiese Emirate, Saoedi-Arabië, Bahrein, Oman en Ghana |
 | Gemeenskap | Uitbreidings wat deur ander gebruikers geskryf is |
@@ -39,7 +40,7 @@ Gaan na `Settings` → `Custom Buttons` en klik `New Custom Button`.
 |---|---|
 | `Name` | Die byskrif op die knoppie |
 | Bron | Óf 'n eksterne webadres wat met https begin, óf die HTML van die bladsy self |
-| `Placement` | Die skerm waarop die knoppie verskyn, byvoorbeeld die besigtigingskerm van 'n verkoopsfaktuur |
+| `Placement` | Die skerm waarop die knoppie verskyn, byvoorbeeld die aansigskerm van 'n verkoopsfaktuur |
 
 ## Skryf jou eie
 

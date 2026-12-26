@@ -1,6 +1,7 @@
 ---
 title: "Notas de crédito e reembolsos"
 description: "Reduce o que che debe un cliente por devolucións, erros ou descontos, e devólvelle cartos."
+sourceHash: "d6652e82c708"
 ---
 Unha nota de crédito é o contrario dunha factura. Reduce o que che debe o cliente e reduce os teus ingresos no mesmo importe. Úsaa cando:
 
@@ -15,14 +16,14 @@ Activa `Credit Notes` con `Customize`.
 
 O xeito máis rápido é partir da factura: ábrea e usa `Copy to` → `New Credit Note`. Manager copia o cliente e as liñas e vincula a nota de crédito coa factura. Elimina as liñas que non se van aboar e axusta as cantidades ou os prezos.
 
-Ou preme en `New Credit Note` na pestana `Credit Notes`.
+Ou fai clic en `New Credit Note` na pestana `Credit Notes`.
 
 | Campo | Que indicar |
 |---|---|
-| `Issue date` | A data do abono |
+| `Issue date` | A data do aboamento |
 | `Reference` | O número da nota de crédito |
-| `Customer` | A quen se lle fai o abono |
-| `Sales Invoice` | A factura á que corresponde. Déixao en `Automatic` para que Manager aplique o abono ás facturas máis antigas do cliente |
+| `Customer` | A quen se lle fai o aboamento |
+| `Sales Invoice` | A factura á que corresponde. Déixao en `Automatic` para que Manager aplique o aboamento ás facturas máis antigas do cliente |
 | Liñas | O que se aboa: o mesmo artigo ou conta, a mesma cantidade e o mesmo prezo que na factura |
 | `Amounts are tax inclusive` | Igual que na factura |
 | `Also acts as delivery note` | Para artigos de inventario devoltos: a mercadoría volve ás existencias con esta nota de crédito |
@@ -39,7 +40,7 @@ Se usas notas de entrega e non marcas `Also acts as delivery note`, rexistra a m
 
 Unha nota de crédito de 200 máis un 10% de imposto:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Ventas | 200.00 | |
 | Impostos por pagar | 20.00 | |
@@ -69,7 +70,7 @@ Un pagamento de reembolso a `Accounts receivable` non reduce os teus ingresos ni
 
 Unha venda rexistrada cun recibo e sen factura nunca pasou por `Accounts receivable`, así que unha nota de crédito non ten nada que reducir. Reverte a venda do mesmo xeito no que se rexistrou: cun recibo, usando números negativos.
 
-1. Abre o recibo orixinal e preme en `Clone`, ou comeza cun `New Receipt`.
+1. Abre o recibo orixinal e fai clic en `Clone`, ou comeza cun `New Receipt`.
 2. Conserva unha liña por cada cousa que se reembolsa, co mesmo valor en `Item` ou `Account` e o mesmo `Tax Code` que na venda.
 3. Pon en negativo `Qty` para a mercadoría que volve. Se non hai columna `Qty`, marca `Column` → `Qty`. Para unha rebaixa sen devolución, deixa `Qty` baleiro e indica o importe como un número negativo.
 4. `Create`. O recibo ten un total negativo: saen cartos da conta bancaria, e os ingresos e os impostos baixan.

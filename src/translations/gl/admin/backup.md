@@ -1,6 +1,7 @@
 ---
 title: "Copias de seguridade e restauración"
 description: "Fai unha copia dunha empresa que poidas restaurar despois dun erro, dunha avaría do ordenador ou dun roubo. Con que frecuencia, onde gardala e como recuperala."
+sourceHash: "2274e2bbb696"
 ---
 Unha copia de seguridade é unha copia dunha empresa nun único ficheiro. Con ela podes recuperar a túa contabilidade despois dun fallo do disco, do roubo dun portátil ou dun erro que non se pode desfacer. Sen ela podes perdelo todo.
 
@@ -9,7 +10,7 @@ Nas edicións de escritorio e de servidor, **as copias de seguridade son respons
 ## Facer unha copia de seguridade
 
 1. Abre a empresa.
-2. Preme en `Backup`, arriba á dereita.
+2. Fai clic en `Backup`, arriba á dereita.
 3. Escolle as opcións:
 
 | Opción | Que fai |
@@ -53,9 +54,9 @@ Unha rutina sinxela: marca `Timestamp` e fai unha copia ao final de cada xornada
 Restaurar significa importar a copia como unha empresa.
 
 1. Vai á pantalla `Businesses`.
-2. Preme en `Add Business` → `Import Business`.
+2. Fai clic en `Add Business` → `Import Business`.
 3. Escolle o ficheiro da copia: un ficheiro `.manager`, ou un ficheiro `.tar` se inclúe anexos.
-4. Preme en `Import Business`.
+4. Fai clic en `Import Business`.
 
 A importación **nunca sobrescribe** unha empresa existente. Se xa existe unha empresa co mesmo nome, a importada engádese cun número despois do nome, como «Northwind(1)». Comproba que é a que queres; despois elimina a vella e cámbialle o nome á nova.
 
@@ -77,9 +78,9 @@ Para un erro illado pode que non necesites ningunha copia:
 
 ## Eliminar unha empresa
 
-Na pantalla `Businesses`, preme en `Remove Business`, escolle a empresa e confirma. Pasa á papeleira.
+Na pantalla `Businesses`, fai clic en `Remove Business`, escolle a empresa e confirma. Pasa á papeleira.
 
-Preme na icona da papeleira para ver as empresas eliminadas. Desde alí podes usar `Restore Business`. O borrado definitivo só é posible cando unha empresa leva máis de 30 días na papeleira.
+Fai clic na icona da papeleira para ver as empresas eliminadas. Desde alí podes usar `Restore Business`. O borrado definitivo só é posible cando unha empresa leva máis de 30 días na papeleira.
 
 ## A edición na nube
 

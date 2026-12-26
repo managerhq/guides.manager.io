@@ -2,6 +2,7 @@
 title: "Kaip Manager tvarko apskaitą už jus"
 navTitle: "Kaip Manager tvarko apskaitą"
 description: "Tai, kas įvyko, užregistruojate kaip įplauką, mokėjimą ar sąskaitą faktūrą. Manager tai paverčia dvejybiniu įrašu. Štai kaip šie du dalykai susiję."
+sourceHash: "1e9c951303ec"
 ---
 Senesnės apskaitos sistemos ir dauguma vadovėlių pradeda nuo žurnalo: parašote įrašą, tada perkeliate jį į didžiąją knygą. Manager veikia atvirkščiai. Jūs užregistruojate, **kas įvyko**, naudodami tokį dokumentą, kokį įmonė ir taip turi, o Manager iš jo išveda įrašą.
 

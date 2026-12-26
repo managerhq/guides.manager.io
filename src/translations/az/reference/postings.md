@@ -1,6 +1,7 @@
 ---
 title: "Hər əməliyyatın yaratdığı yazılışlar"
 description: "Məlumat: Manager-in hər sənəd növündən törətdiyi debet və kredit yazılışları, o cümlədən vergi, ehtiyatlar və xarici valyuta üzrə təsirlər."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager sənədləri saxlayır və baş kitabı onlardan törədir. Bu səhifədə hər sənədin hansı yazılışları yaratdığı göstərilir. Ondan sənədin təsirini qabaqcadan bilmək, hansısa rəqəmi izah etmək üçün, yaxud [API](/admin/api/) vasitəsilə sənəd yaradan proqram yazarkən istifadə edin.
 
@@ -8,7 +9,7 @@ Manager sənədləri saxlayır və baş kitabı onlardan törədir. Bu səhifəd
 
 - **Dt** debet, **Kt** kreditdir.
 - Başqa cür göstərilməyibsə, yazılışlar sənədin tarixi ilə aparılır.
-- “Sətrin hesabı” sətirdə seçilmiş hesab və ya sətirdəki maddədən irəli gələn hesab deməkdir.
+- «Sətrin hesabı» sətirdə seçilmiş hesab və ya sətirdəki maddədən irəli gələn hesab deməkdir.
 - Nəzarət hesabları həmişə öz subhesabı ilə birlikdə yazılır: alıcı, təchizatçı, işçi, aktiv və s.
 - Məbləğlər sənədin məzənnəsi ilə əsas valyutaya çevrilir.
 
@@ -39,7 +40,7 @@ Bax: [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
 
 Əlavə təsirlər:
 
-- Mal-material olan sətir nağd satışdır: o, həmçinin “Satış fakturası” başlığı altında göstərilən satışların maya dəyəri üzrə qoşa yazılışı yaradır, `Qty on hand` və `Qty owned` göstəricilərini azaldır.
+- Mal-material olan sətir nağd satışdır: o, həmçinin «Satış fakturası» başlığı altında göstərilən satışların maya dəyəri üzrə qoşa yazılışı yaradır, `Qty on hand` və `Qty owned` göstəricilərini azaldır.
 - Hesabı olmayan sətir `Suspense` hesabına yazılır.
 - `Fixed total` seçimi ilə yekun məbləğlə sətirlər arasındakı istənilən fərq `Suspense` hesabına yazılır.
 
@@ -60,9 +61,9 @@ Mal-material olan sətir `Inventory on hand` hesabını debetləşdirir, `Qty on
 | Dt | Pulun daxil olduğu bank hesabı |
 | Kt | Pulun ödənildiyi bank hesabı |
 
-Yazılış birbaşa iki bank hesabı arasında aparılır. `Inter Account Transfers` hesabı yalnız köçürmə hər biri bu hesaba aid edilmiş ayrıca ödəmə və mədaxil kimi qeyd edildikdə istifadə olunur: bax [Hesablar arasında köçürmələr](/banking/transfers/).
+Yazılış birbaşa iki bank hesabı arasında aparılır. `Inter Account Transfers` hesabı yalnız köçürmə hər biri bu hesaba aid edilmiş ayrıca ödəmə və mədaxil kimi qeyd edildikdə istifadə olunur: bax [Hesablararası köçürmələr](/banking/transfers/).
 
-### Bank çıxarışları ilə tutuşdurma
+### Bank üzləşdirməsi
 
 Heç bir yazılış yaratmır. Çıxarışdakı qalığı təsdiqlənmiş əməliyyatlarla müqayisə edir.
 
@@ -150,7 +151,7 @@ Miqdarlar: `Qty owned` artır. `Qty to receive` artır, yaxud `Also acts as good
 
 Alış fakturasının əksidir: Dt `Accounts payable`; Kt sətrin hesabı və ya `Inventory on hand`; Kt vergi.
 
-### Təhtəlhesab şəxsin hesabatı
+### Xərc iddiası
 
 | | Hesab |
 |---|---|
@@ -160,7 +161,7 @@ Alış fakturasının əksidir: Dt `Accounts payable`; Kt sətrin hesabı və ya
 
 ## Əmək haqqı
 
-### Hesablanmış əmək haqqı
+### Əmək haqqı vərəqəsi
 
 | | Hesab | Məbləğ |
 |---|---|---|
@@ -196,7 +197,7 @@ Bu, sənəd deyil: aktivdə uçotdan çıxarılma qutusunun işarələnməsində
 | Dt | `Fixed assets - loss on disposal` və ya seçilmiş hesab | Balans dəyəri |
 | Kt | `Fixed assets, at cost` (aktiv) | İlkin dəyər |
 
-Aktivin ilkin dəyəri hesabına yazılmış, tarixi uçotdan çıxarılma günü və ya ondan əvvəl olan satış gəliri silinmədən yaranan zərərə gedən məbləği azaldır. Bax: [Əsas vəsaitlər](/assets/fixed-assets/).
+Aktivin ilkin dəyəri hesabına yazılmış, tarixi uçotdan çıxarılma günü və ya ondan əvvəl olan satış gəliri silinmədən yaranan zərərə gedən məbləği azaldır. Bax: [Əsas vəsaitlər və köhnəlmə](/assets/fixed-assets/).
 
 ## Mal-material ehtiyatları
 
@@ -217,11 +218,11 @@ Aktivin ilkin dəyəri hesabına yazılmış, tarixi uçotdan çıxarılma gün�
 
 ### Vahidin maya dəyəri
 
-Yuxarıda adı çəkilən hər “vahidin maya dəyəri” həmin malın `Settings` → `Inventory Unit Costs` bölməsindəki, tarixi əməliyyat günü və ya ondan əvvəl olan ən son qeydidir. Qeyd yoxdursa, maya dəyəri sıfırdır. Bax: [Ehtiyatların maya dəyərinin hesablanması](/inventory/costing/).
+Yuxarıda adı çəkilən hər «vahidin maya dəyəri» həmin malın `Settings` → `Inventory Unit Costs` bölməsindəki, tarixi əməliyyat günü və ya ondan əvvəl olan ən son qeydidir. Qeyd yoxdursa, maya dəyəri sıfırdır. Bax: [Mal-materialların maya dəyərinin hesablanması](/inventory/costing/).
 
-## Birbaşa müxabirləşmə
+## Jurnal yazılışı
 
-Məhz daxil edilmiş debet və kreditlər, üstəgəl vergi kodu istifadə edildiyi yerlərdə vergi sətirləri. Tarazlaşmayan fərq `Suspense` hesabına yazılır.
+Manager-də «Birbaşa Müxabirləşmə» adlanır. Məhz daxil edilmiş debet və kreditlər, üstəgəl vergi kodu istifadə edildiyi yerlərdə vergi sətirləri. Tarazlaşmayan fərq `Suspense` hesabına yazılır.
 
 ## İlkin qalıqlar
 
@@ -244,9 +245,9 @@ Bunlar saxlanılmır və heç bir sənədə bağlı deyil. Hesabat hər dəfə a
 | Yazılış | Nə edir | Bax |
 |---|---|---|
 | Mənfəətin kapitala aid edilməsi | Gəlir və ya xərc hesabına edilən hər yazılış balansda `Retained earnings` hesabında da nəzərə alınır | [İlin sonu](/accountants/year-end/) |
-| Xarici valyutanın yenidən qiymətləndirilməsi | Xarici valyutadakı hər qalığı hesabat tarixinə və ya ondan əvvəlki ən son məzənnə ilə yenidən hesablayır; fərq `Foreign exchange gains (losses)` hesabına | [Məzənnə mənfəətləri və zərərləri](/currencies/gains-and-losses/) |
+| Xarici valyutanın yenidən qiymətləndirilməsi | Xarici valyutadakı hər qalığı hesabat tarixinə və ya ondan əvvəlki ən son məzənnə ilə yenidən hesablayır; fərq `Foreign exchange gains (losses)` hesabına | [Məzənnə fərqindən qazanc və zərərlər](/currencies/gains-and-losses/) |
 | İnvestisiyaların yenidən qiymətləndirilməsi | Hər investisiyanı miqdar × ən son bazar qiyməti ilə yenidən hesablayır; fərq `Investment gains (losses)` hesabına | [İnvestisiyalar](/assets/investments/) |
-| Mənfi ehtiyat | Sizə məxsus miqdarı sıfır və ya mənfi olan malların dəyərini `Inventory on hand` hesabından `Negative inventory clearing` hesabına keçirir | [Ehtiyatlarla bağlı problemlər](/inventory/troubleshooting/) |
+| Mənfi ehtiyat | Sizə məxsus miqdarı sıfır və ya mənfi olan malların dəyərini `Inventory on hand` hesabından `Negative inventory clearing` hesabına keçirir | [Mal-materiallarla bağlı problemlər](/inventory/troubleshooting/) |
 | Fakturaların avtomatik uyğunlaşdırılması | Faktura göstərilməyən mədaxilləri, ödəmələri və kredit notları ödəmə müddəti sırası ilə fakturalara aid edir | [Ödənişin alınması](/sales/getting-paid/) |
 | Kassa metodu | Hesabatda `Cash basis` istifadə edildikdə: hər fakturanın gəlir, xərc və vergisinin ödənilməmiş hissəsini çıxarır | [Mənfəət pul deyil](/concepts/profit-vs-cash/) |
 | Bölmələrarası kredit | Əməliyyat bir neçə bölməyə aid olduqda hər bölməni tarazlaşdırır | [Bölmələr və layihələr](/accountants/divisions-and-projects/) |

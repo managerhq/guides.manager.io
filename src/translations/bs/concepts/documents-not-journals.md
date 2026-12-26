@@ -1,7 +1,8 @@
 ---
 title: "Kako Manager vodi knjige umjesto vas"
 navTitle: "Kako Manager vodi knjige"
-description: "Ono što se desilo evidentirate kao priznanicu, isplatu ili račun. Manager to pretvara u dvojno knjiženje. Evo kako je to dvoje povezano."
+description: "Ono što se desilo evidentirate kao priznanicu, isplatu ili fakturu. Manager to pretvara u dvojno knjiženje. Evo kako je to dvoje povezano."
+sourceHash: "1e9c951303ec"
 ---
 Stariji računovodstveni sistemi, kao i većina udžbenika, polaze od dnevnika: napišete knjiženje, a zatim ga prenesete u glavnu knjigu. Manager radi obrnuto. Vi evidentirate **ono što se desilo**, koristeći vrstu dokumenta koju firma ionako ima, a Manager iz toga izvodi knjiženje.
 
@@ -40,7 +41,7 @@ Svaki dokument ima utvrđen obrazac knjiženja. Nekoliko primjera, svaki na izno
 | Potraživanja | 100.00 | |
 | Prihod od konsultantskih usluga | | 100.00 |
 
-**Priznanica od tog kupca, kojom plaća račun**
+**Priznanica od tog kupca, kojom plaća fakturu**
 
 | Konto | Duguje | Potražuje |
 |---|--:|--:|
@@ -56,14 +57,14 @@ Potpun spisak nalazi se u pregledu [Šta knjiži svaka transakcija](/reference/p
 Manager ne sprema stavke glavne knjige. On ih izvodi iz vaših dokumenata svaki put kad prikazuje neki iznos. Iz toga slijede tri korisne stvari:
 
 - **Nema koraka „proknjiži“.** Dokument utiče na izvještaje čim ga spremite.
-- **Izmjena ispravlja sve.** Ako na starom računu promijenite iznos, datum ili konto, svaki izvještaj odražava tu izmjenu. Nema ničega što treba stornirati i ponovo unositi.
+- **Izmjena ispravlja sve.** Ako na staroj fakturi promijenite iznos, datum ili konto, svaki izvještaj odražava tu izmjenu. Nema ničega što treba stornirati i ponovo unositi.
 - **Brisanje ga zaista uklanja.** Izbrisani dokument ne ostavlja nikakav trag na kontima.
 
 Zbog te slobode Manager ima i [datum zaključavanja](/accountants/lock-date/): kad je neki period konačan, zaključate ga da ga niko ne bi slučajno izmijenio.
 
 ## Pogledajte knjiženja iza svakog broja
 
-Na kartici `Summary` svaki saldo je link. Kliknite iznos pored stavke `Accounts receivable` i Manager će prikazati ko duguje taj novac. Kliknite saldo nekog kupca i navest će račune i priznanice od kojih se sastoji. Kliknite iznos pored nekog konta rashoda i vidjet ćete svaku transakciju na njemu, s kolonama `Debit` i `Credit`.
+Na kartici `Summary` svaki saldo je link. Kliknite iznos pored stavke `Accounts receivable` i Manager će prikazati ko duguje taj novac. Kliknite saldo nekog kupca i navest će fakture i priznanice od kojih se sastoji. Kliknite iznos pored nekog konta rashoda i vidjet ćete svaku transakciju na njemu, s kolonama `Debit` i `Credit`.
 
 Kad neki broj izgleda pogrešno, ovako ćete saznati zašto: kliknite ga i nastavite klikati dok ne dođete do dokumenta.
 

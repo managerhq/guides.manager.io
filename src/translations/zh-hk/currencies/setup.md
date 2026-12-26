@@ -1,6 +1,7 @@
 ---
 title: "設定貨幣"
 description: "設定基礎貨幣、加入外幣並輸入匯率。"
+sourceHash: "679d68fe80f9"
 ---
 貨幣設定位於`Settings` → `Currencies`。共有三部分：`Base Currency`、`Foreign Currencies`和`Exchange Rates`。
 
@@ -68,7 +69,7 @@ description: "設定基礎貨幣、加入外幣並輸入匯率。"
 
 ### 檢查文件上的匯率
 
-每份文件都會保留儲存時所用的匯率。`Exchange Rates`清單有一個`Transactions`欄目，顯示每個匯率的適用期內有多少筆交易。按一下它，可以把每筆交易本身的匯率與匯率表內的匯率比較；如果你遲了輸入匯率，也可以在這裏批量更新。
+每份文件都會保留儲存時所用的匯率。`Exchange Rates`清單有一個`Transactions`欄，顯示每個匯率的適用期內有多少筆交易。按一下它，可以把每筆交易本身的匯率與匯率表內的匯率比較；如果你遲了輸入匯率，也可以在這裏批量更新。
 
 ## 標明哪些人和哪些項目採用外幣
 

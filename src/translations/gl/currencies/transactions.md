@@ -1,6 +1,7 @@
 ---
 title: "Transaccións en moeda estranxeira"
 description: "Facturas, recibos, pagamentos e transferencias nos que intervén unha moeda estranxeira, incluído o pagamento dunha factura estranxeira desde unha conta bancaria en moeda base."
+sourceHash: "0b6732fe6993"
 ---
 Introducir unha transacción en moeda estranxeira é igual ca introducir calquera outra, cun ou dous campos máis. Que campos aparecen depende das moedas dos elementos que interveñen.
 

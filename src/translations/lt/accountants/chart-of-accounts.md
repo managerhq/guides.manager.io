@@ -1,6 +1,7 @@
 ---
 title: "Sąskaitų planas"
 description: "Kaip susikurti sąskaitų planą. Grupės, tarpinės sumos, sąskaitos, kurias Manager prideda pati, ir kaip išdėstymas lemia jūsų ataskaitas."
+sourceHash: "ec0c81c82ef0"
 ---
 Sąskaitų planas yra sąrašas sąskaitų, į kurias skirstomos jūsų operacijos. Programoje Manager jis kartu yra ir skirtuko `Summary`, balanso bei pelno (nuostolių) ataskaitos išdėstymas: kokią tvarką nustatote čia, tokia tvarka jie ir rodomi.
 

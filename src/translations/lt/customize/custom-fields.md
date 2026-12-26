@@ -1,6 +1,7 @@
 ---
 title: "Pasirinktiniai laukai"
 description: "Papildykite formas savo laukais: užsakymo numeriu sąskaitose faktūrose, mokesčių mokėtojo kodu klientų kortelėse, serijos numeriu eilutėse."
+sourceHash: "5227818c96b7"
 ---
 Manager formose yra laukai, kurių reikia kiekvienai įmonei. Pasirinktiniai laukai (programoje jie vadinami ir naudotojo sukurtais laukais) leidžia pridėti tuos, kurių reikia tik jums.
 

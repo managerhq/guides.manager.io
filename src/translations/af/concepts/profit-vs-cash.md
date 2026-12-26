@@ -1,6 +1,7 @@
 ---
 title: "Wins is nie kontant nie"
 description: "Waarom 'n winsgewende besigheid se geld kan opraak, wat die toevallings- en die kontantgrondslag beteken, en hoe Manager jou albei laat sien."
+sourceHash: "eaab2c916b02"
 ---
 Nuwe besigheidseienaars kyk dikwels na die banksaldo om te oordeel hoe dit met die besigheid gaan. Dit is die verkeerde getal daarvoor. 'n Besigheid kan winsgewend wees en 'n tekort aan kontant hê, of geld verloor met 'n gesonde banksaldo.
 

@@ -2,6 +2,7 @@
 title: "Magntölurnar sem Manager heldur utan um"
 navTitle: "Tegundir magns"
 description: "Magn til staðar, Magn til ráðstöfunar, Magn afhenda, Magn til móttöku, Magn frátekið og hinar tölurnar. Hvað hver þeirra þýðir, hvað breytir henni og hermir til að prófa það."
+sourceHash: "7a78d14c9cc2"
 ---
 Flest birgðakerfi halda eina tölu fyrir hverja vöru: hversu margar einingar eru til. Manager heldur nokkrar, því spurningin „hversu mikið eigum við?“ á sér fleiri en eitt rétt svar.
 

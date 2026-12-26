@@ -2,17 +2,18 @@
 title: "Satış təklifləri və satış sifarişləri"
 navTitle: "Təkliflər və sifarişlər"
 description: "Təklif göndərin, onu sifarişə, sonra isə fakturaya çevirin. Hər sənəd nə üçündür və vəziyyəti nə deməkdir."
+sourceHash: "a3e31f9e1ec4"
 ---
 Təkliflər və sifarişlər fakturadan əvvəl gəlir. Heç biri hesablarınıza təsir etmir: onlar satışı yox, niyyəti qeyd edir.
 
 | Sənəd | Nə deyir | Hesablara təsir edir | Anbar miqdarlarına təsir edir |
 |---|---|---|---|
-| Satış təklifi | “Bu, bu qədərə başa gələr” | Xeyr | Xeyr |
-| Satış sifarişi | “Alıcı almağa razılaşıb” | Xeyr | Malı ehtiyata götürür |
-| Satış fakturası | “Alıcı bizə borcludur” | Bəli | Bəli |
-| Qaimə-faktura | “Mallar təhvil verilib” | Xeyr | Bəli |
+| Satış təklifi | «Bu, bu qədərə başa gələr» | Xeyr | Xeyr |
+| Satış sifarişi | «Alıcı almağa razılaşıb» | Xeyr | Malı ehtiyata götürür |
+| Satış fakturası | «Alıcı bizə borcludur» | Bəli | Bəli |
+| Qaimə-faktura | «Mallar təhvil verilib» | Xeyr | Bəli |
 
-Yalnız sizə lazım olanlardan istifadə edin. Bir çox müəssisə birbaşa fakturadan başlayır.
+Yalnız sizə lazım olanlardan istifadə edin. Bir çox təşkilat birbaşa fakturadan başlayır.
 
 ## Zəncir
 
@@ -27,11 +28,11 @@ Tarixlər və sənəd nömrələri köçürülmür, ona görə də hər sənəd 
 
 ## Satış təklifləri
 
-`Sales Quotes` vərəqini aktivləşdirin. `New Sales Quote` düyməsini basın.
+`Sales Quotes` tabını aktivləşdirin. `New Sales Quote` düyməsini basın.
 
 Forma fakturanınkı kimidir, fərqlər bunlardır:
 
-| Sahə | Mənası |
+| Xana | Mənası |
 |---|---|
 | `Valid for` … `Days` | Təklifin nə qədər qüvvədə qaldığı. Bundan sonra təklif müddəti bitmiş kimi göstərilir |
 | `Cancelled` | Alıcının rədd etdiyi və ya sizin geri götürdüyünüz təklifi qeyd etmək üçün işarələyin |
@@ -39,7 +40,7 @@ Forma fakturanınkı kimidir, fərqlər bunlardır:
 
 Adi qiymət təklifindən başqa istifadə yolları:
 
-- **Hələ alıcı olmayan şəxs üçün təklif.** `Customer` sahəsini boş saxlayın, adı və ünvanı `Billing address` sahəsinə yazın. Onlar adi yerində çap olunur. Təklif işə çevrilsə, alıcını o zaman yaradın. Yaradana qədər təklifi sifarişə və ya fakturaya köçürəndə ad köçürülmür.
+- **Hələ alıcı olmayan şəxs üçün təklif.** `Customer` xanasını boş saxlayın, adı və ünvanı `Billing address` xanasına yazın. Onlar adi yerində çap olunur. Təklif işə çevrilsə, alıcını o zaman yaradın. Yaradana qədər təklifi sifarişə və ya fakturaya köçürəndə ad köçürülmür.
 - **Variantlar arasında seçim.** Hər variantı ayrıca sətirdə göstərin və `Hide total amount` xanasını işarələyin ki, təklif alıcının yalnız birini seçəcəyi alternativləri cəmləməsin.
 - **Proforma faktura, kommersiya təklifi və ya qiymət siyahısı.** `Custom title` xanasını işarələyin və sənədin daşımalı olduğu adı yazın.
 - **Təkrar sifariş üçün yenilənmiş qiymətlər.** Əvvəlki fakturanı açın və `Copy to` → `New Sales Quote`.
@@ -55,13 +56,13 @@ Vəziyyəti Manager özü müəyyən edir. Siz onu təyin etmirsiniz.
 | `Expired` | Qüvvədə olma müddəti sifariş və ya faktura olmadan bitib |
 | `Cancelled` | Siz `Cancelled` xanasını işarələmisiniz |
 
-Təklif yalnız sifariş və ya faktura ilə əlaqəsi vasitəsilə `Accepted` olur. Əlaqəni `Copy to` yaradır. Sifarişi və ya fakturanı özünüz yazırsınızsa, təklifi onun `Sales Quote` sahəsində seçin.
+Təklif yalnız sifariş və ya faktura ilə əlaqəsi vasitəsilə `Accepted` olur. Əlaqəni `Copy to` yaradır. Sifarişi və ya fakturanı özünüz yazırsınızsa, təklifi onun `Sales Quote` xanasında seçin.
 
-`Active` və `Expired` vəziyyətindəki təkliflər qərar gözləyənlərdir. Siyahı gerçəyi əks etdirsin: alıcı “yox” deyəndə təklifi silmək əvəzinə `Cancelled` xanasını işarələyin ki, nə təklif etdiyinizin qeydi qalsın.
+`Active` və `Expired` vəziyyətindəki təkliflər qərar gözləyənlərdir. Siyahı gerçəyi əks etdirsin: alıcı «yox» deyəndə təklifi silmək əvəzinə `Cancelled` xanasını işarələyin ki, nə təklif etdiyinizin qeydi qalsın.
 
 ## Satış sifarişləri
 
-`Sales Orders` vərəqini aktivləşdirin. `New Sales Order` düyməsini basın və ya təklifdən köçürün.
+`Sales Orders` tabını aktivləşdirin. `New Sales Order` düyməsini basın və ya təklifdən köçürün.
 
 Satış sifarişi alıcının öhdəlik götürdüyünü qeyd edir. O, sifarişlə faktura arasında fasilə olanda ən faydalıdır: mallar hazırlanmalı və ya alınmalıdır, yaxud çatdırılma mərhələlərlə aparılır.
 
@@ -84,7 +85,7 @@ Mal-materiallar üçün satış sifarişi onları ehtiyata götürür. Malın `Q
 
 ### Sifarişin bir hissəsinə faktura yazmaq
 
-Sifarişi fakturaya köçürün və hələ faktura yazmadığınız sətirləri silin və ya azaldın. Sifariş `Partially Invoiced` göstərir. Qalanı üçün sonra təkrarlayın. Hər faktura sifarişlə əlaqəsini saxlamalıdır: bu, fakturadakı `Sales Order` sahəsidir.
+Sifarişi fakturaya köçürün və hələ faktura yazmadığınız sətirləri silin və ya azaldın. Sifariş `Partially Invoiced` göstərir. Qalanı üçün sonra təkrarlayın. Hər faktura sifarişlə əlaqəsini saxlamalıdır: bu, fakturadakı `Sales Order` xanasıdır.
 
 `Invoice Status` sətirləri yox, məbləğləri müqayisə edir. Əlaqələndirilmiş fakturaların cəmi ən azı `Order Amount` qədər olan kimi sifariş `Invoiced` olur. Sonda sifarişdə göstəriləndən az məbləğə faktura yazsanız, məsələn, qiymət dəyişdikdən sonra, sifarişi uyğunlaşdırmaq üçün redaktə edənə qədər o, `Partially Invoiced` olaraq qalır. Sıfırdan yazılmış və sifarişlə əlaqələndirilməmiş faktura ümumiyyətlə nəzərə alınmır.
 
@@ -94,6 +95,6 @@ Sifarişi fakturaya köçürün və hələ faktura yazmadığınız sətirləri 
 
 ## Məsləhətlər
 
-- Təkliflərə, sifarişlərə və fakturalara ayrı-ayrı nömrə ardıcıllığı verin. Hər vərəqdə `Form Defaults` bölməsində `Automatic reference` seçimini aktivləşdirin.
+- Təkliflərə, sifarişlərə və fakturalara ayrı-ayrı nömrə ardıcıllığı verin. Hər tabda `Form Defaults` bölməsində `Automatic reference` seçimini aktivləşdirin.
 - Yenidən baxmaq istədiyiniz təklif: `Clone` ilə surətini çıxarın, surəti dəyişin və orijinalda `Cancelled` xanasını işarələyin.
 - Təkliflər və sifarişlər təkrarlana bilər. Bax [Təkrarlanan əməliyyatlar](/customize/recurring-transactions/).

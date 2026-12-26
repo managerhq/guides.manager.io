@@ -1,6 +1,7 @@
 ---
 title: "Zaposlenici"
 description: "Dodajte ljude kojima isplaćujete platu i shvatite saldo koji Manager vodi za svakog od njih."
+sourceHash: "8b2e4ff1237c"
 ---
 Kartica `Employees` sadrži ljude kojima obračunavate platu. Za svakog od njih Manager vodi tekući saldo: koliko im firma duguje, ili koliko oni duguju firmi.
 

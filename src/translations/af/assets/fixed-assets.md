@@ -1,8 +1,9 @@
 ---
 title: "Vaste bates en waardevermindering"
 description: "Teken toerusting, voertuie en geboue aan, versprei hul koste oor die jare wat jy hulle gebruik, en hanteer die verkoop of afdanking daarvan."
+sourceHash: "60f9b8881bfa"
 ---
-'n Vaste bate is iets wat die onderneming koop om etlike jare lank te gebruik: 'n voertuig, 'n masjien, 'n rekenaar, meubels, 'n gebou. Die koste daarvan is nie 'n uitgawe van die jaar waarin jy dit koop nie. Dit word oor die nuttige lewensduur daarvan versprei. Die deel wat elke jaar afgeskryf word, word **waardevermindering** genoem.
+'n Vaste bate is iets wat die besigheid koop om etlike jare lank te gebruik: 'n voertuig, 'n masjien, 'n rekenaar, meubels, 'n gebou. Die koste daarvan is nie 'n uitgawe van die jaar waarin jy dit koop nie. Dit word oor die nuttige lewensduur daarvan versprei. Die deel wat elke jaar afgeskryf word, word **waardevermindering** genoem.
 
 ::: owner
 Jy koop 'n bakkie vir 20,000 en verwag om dit vyf jaar lank te gebruik. As die hele 20,000 teen vanjaar se wins getel word, sou vanjaar verskriklik lyk en die volgende vier te goed, hoewel die bakkie in elke jaar ewe hard gewerk het. Waardevermindering ken 'n deel aan elke jaar toe.
@@ -95,7 +96,7 @@ Manager tel op wat jy invoer. Klik op die oortjie `Fixed Assets` op 'n bate se s
 
 1. Klik op `New Report` en voer die tydperk in.
 2. Vir elke bate wys dit die waardevermindering wat dit bereken, die waardevermindering wat jy reeds vir die tydperk ingevoer het, en die verskil.
-3. Klik op `New Depreciation Entry` op die verslag. Manager vul 'n waarde�verminderingsinskrywing met die verskille in, gedateer op die laaste dag van die tydperk. Gaan die syfers na, verander dié wat jy moet, en klik op `Create`.
+3. Klik op `New Depreciation Entry` op die verslag. Manager vul 'n waarde�verminderingsinskrywing met die verskille in, gedateer op die laaste dag van die tydperk. Gaan die syfers na, verander dié wat jy moet, en klik op `Create`.
 
 Die werkblad gebruik die **verminderdesaldo-metode**: elke tydperk pas dit die bate se `Depreciation rate` toe op die boekwaarde aan die begin, in verhouding tot die aantal dae. Bates wat gedurende die tydperk gekoop is, word afgeskryf vanaf die dag waarop jy hulle gekoop het.
 
@@ -134,7 +135,7 @@ Doen dit in hierdie volgorde:
 
 1. **Skryf waardevermindering af** tot op die vervreemdingsdatum, as dit jou beleid is om dit te doen.
 2. **As jy dit verkoop het, teken eers die verkoop aan.** Voer 'n kwitansie in (of 'n verkoopsfaktuur, as die koper later betaal) wat op of voor die vervreemdingsdatum gedateer is. Kies op die lyn die rekening `Fixed assets, at cost` en dan die bate, en voer die verkoopprys in. Dit verminder die bedrag waarteen die bate in jou boeke staan.
-3. **Merk dit as vervreem.** Wysig die bate, merk `Disposed fixed asset`, voer die `Date of disposal` in en klik op `Update`.
+3. **Merk dit as vervreem.** Wysig die bate, merk `Disposed fixed asset`, voer die `Date of disposal` (die vervreemdingsdatum) in en klik op `Update`.
 
 Op die vervreemdingsdatum verwyder Manager wat ook al vir die bate oor is in `Fixed assets, at cost` en in `Fixed assets, accumulated depreciation`, en plaas die verskil in die uitgawerekening `Fixed assets - loss on disposal`. Om 'n ander rekening te gebruik, kies dit in die veld `Account` wat langs die datum verskyn.
 
@@ -161,7 +162,7 @@ Die vervreemding, deur Manager gedoen:
 'n Krediet van 1,500 in 'n uitgawerekening: 'n wins van 1,500 op die verkoop.
 :::
 
-::: warning Teken die verkoop aan voordat jy die blokkie merk
+::: warning Teken die verkoop aan voordat jy die merkblokkie merk
 'n Vervreemde bate kan nie meer op nuwe transaksies gekies word nie, en net bedrae wat op of voor die vervreemdingsdatum gedateer is, word by die vervreemding ingesluit. As jy die bate reeds vervreem het, verwyder óf die merk, voer die verkoop in en merk dit weer, óf teken die kwitansie regstreeks teen `Fixed assets - loss on disposal` aan. Die winssyfer is in albei gevalle dieselfde.
 :::
 
@@ -177,4 +178,4 @@ As sulke reëls vereis dat die bate 'n aantal jare in gebruik moet bly, hou tred
 
 ## Items van lae waarde
 
-Die meeste ondernemings stel 'n drempel waaronder 'n aankoop bloot 'n uitgawe is, selfs al hou dit jare lank: 'n krammasjien, 'n stoel. Jou belastingreëls stel dalk hierdie drempel vir jou vas.
+Die meeste besighede stel 'n drempel waaronder 'n aankoop bloot 'n uitgawe is, selfs al hou dit jare lank: 'n krammasjien, 'n stoel. Jou belastingreëls stel dalk hierdie drempel vir jou vas.

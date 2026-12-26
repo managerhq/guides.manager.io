@@ -2,6 +2,7 @@
 title: "Voorraadprobleme en hoe om hulle reg te stel"
 navTitle: "Voorraadprobleme"
 description: "Negatiewe hoeveelhede, koste van verkope wat nul is, 'n saldo in Negatiewe voorraad skoonmaak, en hoeveelhede wat nooit afgaan nie."
+sourceHash: "2d39c5898243"
 ---
 Die meeste voorraadprobleme kom van een van drie oorsake: dokumente wat in die verkeerde volgorde ingevoer is, die “dien ook as”-merkblokkie, of eenheidskoste wat verouderd is. Hierdie bladsy lys die simptome en die oplossing vir elkeen.
 
@@ -13,8 +14,8 @@ Die meeste voorraadprobleme kom van een van drie oorsake: dokumente wat in die v
 
 **Oplossing.**
 
-1. Vir die toekoms, merk die blokkie in `Form Defaults` op die oortjies `Sales Invoices` en `Purchase Invoices`.
-2. Vir bestaande fakture, gebruik `Batch Update` op daardie oortjies om die blokkie op almal gelyk te merk. Sien [Lyste en grootmaatgereedskap](/customize/lists-and-bulk-tools/).
+1. Vir die toekoms, merk die merkblokkie in `Form Defaults` op die oortjies `Sales Invoices` en `Purchase Invoices`.
+2. Vir bestaande fakture, gebruik `Batch Update` op daardie oortjies om die merkblokkie op almal gelyk te merk. Sien [Lyste en grootmaatgereedskap](/customize/lists-and-bulk-tools/).
 
 Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
 

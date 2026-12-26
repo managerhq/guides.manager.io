@@ -1,6 +1,7 @@
 ---
 title: "Kavējuma maksas un atlaides par agrīnu apmaksu"
 description: "Piemērojiet maksu klientiem, kas maksā ar kavēšanos, un atalgojiet tos, kas samaksā agrāk."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Kavējuma maksas
 

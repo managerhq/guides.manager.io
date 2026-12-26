@@ -1,6 +1,7 @@
 ---
 title: "Stalna sredstva i amortizacija"
 description: "Evidentirajte opremu, vozila i zgrade, rasporedite njihov trošak na godine u kojima ih koristite i knjižite njihovu prodaju ili rashodovanje."
+sourceHash: "60f9b8881bfa"
 ---
 Stalno sredstvo je nešto što firma kupuje da bi ga koristila više godina: vozilo, mašina, računar, namještaj, zgrada. Njegov trošak nije rashod godine u kojoj ste ga kupili. Raspoređuje se na vijek upotrebe sredstva. Dio koji se obračunava svake godine zove se **amortizacija**.
 
@@ -30,7 +31,7 @@ Uključite `Fixed Assets` preko opcije `Customize`. Kliknite `New Fixed Asset`.
 | `Depreciation rate` | Procenat godišnje. Koristi ga radni list za obračun amortizacije |
 | `Division` | Ako koristite divizije |
 | Kontrolni računi | Ako ste izradili vlastite, za nabavnu vrijednost i za akumuliranu amortizaciju |
-| `Custom depreciation expense account` | Da amortizaciju ovog sredstva knjižite na drugi konto troškova |
+| `Custom depreciation expense account` | Da amortizaciju ovog sredstva knjižite na drugi konto rashoda |
 
 Polje za nabavnu vrijednost ne postoji. Nabavna vrijednost dolazi iz transakcije kojom ste sredstvo kupili.
 
@@ -59,7 +60,7 @@ Izradom sredstva ništa se ne knjiži na vašim kontima. Dok ne unesete kupovinu
 | Kreditom koji je isplaćen direktno prodavcu | [Unos u dnevnik](/accountants/journal-entries/): duguje `Fixed assets, at cost` → sredstvo, potražuje konto kredita |
 
 ::: note Otplate kredita nisu dio sredstva
-Kada se sredstvo plaća kreditom, prvo izradite konto obaveza za taj kredit. Otplate idu na taj konto kredita, a kamata na konto troškova. One ne mijenjaju nabavnu vrijednost sredstva, njegovu amortizaciju ni knjigovodstvenu vrijednost.
+Kada se sredstvo plaća kreditom, prvo izradite konto obaveza za taj kredit. Otplate idu na taj konto kredita, a kamata na konto rashoda. One ne mijenjaju nabavnu vrijednost sredstva, njegovu amortizaciju ni knjigovodstvenu vrijednost.
 :::
 
 Kasniji izdaci koji poboljšavaju sredstvo, na primjer novi motor, dodaju se na isti način. Popravke i servisiranje su obični troškovi.
@@ -136,7 +137,7 @@ Uradite to ovim redom:
 2. **Ako ste ga prodali, prvo evidentirajte prodaju.** Unesite priznanicu (ili prodajnu fakturu, ako kupac plaća kasnije) s datumom rashoda ili ranijim. U redu izaberite konto `Fixed assets, at cost`, a zatim sredstvo, i unesite prodajnu cijenu. Time se smanjuje iznos po kojem se sredstvo vodi u vašim knjigama.
 3. **Označite ga kao rashodovano.** Uredite sredstvo, označite `Disposed fixed asset`, unesite `Date of disposal` i kliknite `Update`.
 
-Na datum rashoda Manager uklanja sve što je za to sredstvo preostalo na kontima `Fixed assets, at cost` i `Fixed assets, accumulated depreciation`, a razliku knjiži na konto troškova `Fixed assets - loss on disposal`. Da koristite drugi konto, izaberite ga u polju `Account` koje se pojavi pored datuma.
+Na datum rashoda Manager uklanja sve što je za to sredstvo preostalo na kontima `Fixed assets, at cost` i `Fixed assets, accumulated depreciation`, a razliku knjiži na konto rashoda `Fixed assets - loss on disposal`. Da koristite drugi konto, izaberite ga u polju `Account` koje se pojavi pored datuma.
 
 Pošto je prodajna cijena već skinuta sa sredstva, iznos koji dođe na `Fixed assets - loss on disposal` jednak je knjigovodstvenoj vrijednosti umanjenoj za prodajnu cijenu: to je vaš gubitak od prodaje. Ako ste prodali za više od knjigovodstvene vrijednosti, to je negativan rashod, dakle dobitak. Ako ste sredstvo rashodovali i niste ništa dobili, to je cijela knjigovodstvena vrijednost.
 
@@ -158,7 +159,7 @@ Rashod, koji knjiži Manager:
 | Fiksna imovina, po cijeni (Dostavni kombi) | | 10,500.00 |
 | Stalna sredstva - gubitak pri rashodu | | 1,500.00 |
 
-Potražni iznos od 1,500 na kontu troškova: dobitak od prodaje od 1,500.
+Potražni iznos od 1,500 na kontu rashoda: dobitak od prodaje od 1,500.
 :::
 
 ::: warning Evidentirajte prodaju prije nego što označite polje

@@ -1,6 +1,7 @@
 ---
 title: "Atsarginės kopijos ir atkūrimas"
 description: "Pasidarykite įmonės kopiją, kurią galėsite atkurti po klaidos, kompiuterio gedimo ar vagystės. Kaip dažnai ją daryti, kur laikyti ir kaip atkurti."
+sourceHash: "2274e2bbb696"
 ---
 Atsarginė kopija yra vienos įmonės kopija viename faile. Turėdami ją, apskaitą susigrąžinsite sugedus diskui, pavogus nešiojamąjį kompiuterį arba padarę klaidą, kurios nebegalite atšaukti. Be jos galite prarasti viską.
 

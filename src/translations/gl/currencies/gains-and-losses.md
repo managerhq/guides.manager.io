@@ -1,6 +1,7 @@
 ---
 title: "Ganancias e perdas por diferenzas de cambio"
 description: "De onde sae a cifra de «Gañancias (perdas) de cambio de moeda estranxeira», a diferenza entre realizadas e non realizadas, e como comprobala."
+sourceHash: "4ab156596423"
 ---
 Se tes saldos en moeda estranxeira, a túa conta de perdas e ganancias ten unha liña chamada `Foreign exchange gains (losses)`. Nunca fas asentos nela. Esta páxina explica como chega Manager a esa cifra.
 
@@ -13,14 +14,14 @@ Cada vez que se xera un informe para unha data, Manager fai isto con cada conta 
 3. Converte o saldo estranxeiro ao **tipo de cambio de peche**: o último tipo de cambio con data igual ou anterior á do informe.
 4. A diferenza entre 3 e 2 é a ganancia ou a perda.
 
-O balance mostra o saldo polo seu valor ao tipo de cambio de peche. A ganancia ou a perda vai a `Foreign exchange gains (losses)`.
+O balance de situación mostra o saldo polo seu valor ao tipo de cambio de peche. A ganancia ou a perda vai a `Foreign exchange gains (losses)`.
 
 Para un período, a conta de perdas e ganancias mostra a **variación** desa cifra entre o día anterior ao comezo do período e o día en que remata.
 
 ::: example
 Unha conta bancaria en euros ten 5,000 EUR. Os euros chegaron cando o tipo de cambio era 1.08, así que os libros téñenos rexistrados por 5,400 USD.
 
-| Data do informe | Tipo de cambio de peche | Valor no balance | Ganancia (perda) acumulada |
+| Data do informe | Tipo de cambio de peche | Valor no balance de situación | Ganancia (perda) acumulada |
 |---|--:|--:|--:|
 | 31 de marzo | 1.10 | 5,500 | 100 |
 | 30 de abril | 1.07 | 5,350 | (50) |
@@ -45,7 +46,7 @@ O informe de ganancias realizadas agrupa todos os saldos **por moeda**, non por 
 
 ## O tipo de cambio que máis importa: o de peche
 
-O valor no balance de cada saldo estranxeiro depende do último tipo de cambio con data igual ou anterior á do informe. Se o teu último tipo de cambio do euro é de xaneiro e sacas un balance de xuño, os euros valóranse ao tipo de cambio de xaneiro.
+O valor no balance de situación de cada saldo estranxeiro depende do último tipo de cambio con data igual ou anterior á do informe. Se o teu último tipo de cambio do euro é de xaneiro e sacas un balance de situación de xuño, os euros valóranse ao tipo de cambio de xaneiro.
 
 Antes de xerar os informes de peche de período, introduce o tipo de cambio da data de peche do período. Consulta [Configurar as moedas](/currencies/setup/).
 

@@ -1,6 +1,7 @@
 ---
 title: "Tabel van rekeninge"
 description: "Hoe om jou lys van rekeninge op te bou. Groepe, subtotale, die rekeninge wat Manager self byvoeg, en hoe die uitleg jou verslae bepaal."
+sourceHash: "ec0c81c82ef0"
 ---
 Die tabel van rekeninge is die lys van rekeninge waarin jou transaksies gesorteer word. In Manager is dit ook die uitleg van jou oortjie `Summary`, jou balansstaat en jou inkomstestaat: die volgorde wat jy hier stel, is die volgorde waarin hulle getoon word.
 
@@ -50,10 +51,10 @@ Skep 'n tweede besigheid, bou die tabel van rekeninge daar en voer 'n handvol ti
 | `Inactive` | Versteek die rekening uit lyste sonder om aan sy geskiedenis te raak |
 
 ::: tip Begin met min rekeninge
-Skep 'n rekening wanneer jy die totaal daarvan op 'n verslag sou wou sien. “Motorvoertuiguitgawes” is nuttig. 'n Afsonderlike rekening vir elke voertuig is selde nuttig: gebruik [projekte of afdelings](/accountants/divisions-and-projects/) of 'n pasgemaakte veld daarvoor.
+Skep 'n rekening wanneer jy die totaal daarvan op 'n verslag sou wou sien. “Motorvoertuig uitgawes” is nuttig. 'n Afsonderlike rekening vir elke voertuig is selde nuttig: gebruik [projekte of afdelings](/accountants/divisions-and-projects/) of 'n pasgemaakte veld daarvoor.
 :::
 
-## Groepe en totale aan die wins-en-verlieskant
+## Groepe en totale aan die inkomstestaatkant
 
 Groepe versamel rekeninge onder 'n opskrif met 'n subtotaal. Wanneer jy 'n groep skep, sê jy of dit 'n `Income group`, 'n `Expense group` of 'n `Subgroup of` 'n ander groep is.
 
@@ -124,7 +125,7 @@ Gebruik die pyltjies op elke ry om rekeninge en groepe te skuif. Die volgorde hi
 
 ## Om die tabel van rekeninge later te verander
 
-- **Om 'n rekening te herbenoem of te skuif** is te eniger tyd veilig. Verslae vir vroeër periodes gebruik die nuwe naam en plek, want die grootboek word elke keer van voor af uitgewerk.
+- **Om 'n rekening te herbenoem of te skuif** is te eniger tyd veilig. Verslae vir vroeër tydperke gebruik die nuwe naam en plek, want die grootboek word elke keer van voor af uitgewerk.
 - **Om twee rekeninge saam te voeg**: daar is geen saamvoegknoppie nie. Gebruik `Batch Recode` op die oortjies wat transaksies bevat, of soek-en-herkodeer, om transaksies van die een rekening na die ander te skuif, en skrap dan die leë een. Sien [Lyste en grootmaatgereedskap](/customize/lists-and-bulk-tools/).
 - **Om 'n rekening te skrap** werk net wanneer niks dit gebruik nie. Andersins merk dit as `Inactive`.
 

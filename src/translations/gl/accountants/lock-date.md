@@ -1,6 +1,7 @@
 ---
 title: "Data de bloqueo"
 description: "Impide que se engadan, cambien ou eliminen transaccións dun período xa rematado."
+sourceHash: "39a4e0c0ca23"
 ---
 Como Manager calcula os informes a partir dos teus documentos, cambiar un documento antigo cambia os informes antigos. Iso é útil mentres un período está aberto e perigoso cando xa se informou del. A data de bloqueo protexe os períodos rematados.
 
@@ -11,7 +12,7 @@ Como Manager calcula os informes a partir dos teus documentos, cambiar un docume
 3. Introduce en `Until` o último día do período que queres protexer.
 4. Fai clic en `Update`.
 
-Mentres hai unha data de bloqueo fixada, aparece un cadeado na parte superior do negocio. Pasa o punteiro por riba para ver a data. Fai clic nel para ir directamente ao formulario `Lock Date`.
+Mentres hai unha data de bloqueo fixada, aparece un cadeado na parte superior da empresa. Pasa o punteiro por riba para ver a data. Fai clic nel para ir directamente ao formulario `Lock Date`.
 
 ## Que bloquea
 
@@ -25,7 +26,7 @@ Nunha transacción bloqueada aínda podes corrixir cousas que non afectan ás ci
 
 Tamén bloquea:
 
-- os tipos de cambio e os custos por unidade do inventario con data dentro do período bloqueado,
+- os tipos de cambio e os custos unitarios do inventario con data dentro do período bloqueado,
 - o uso de `Batch Delete` con transaccións bloqueadas,
 - as liñas de extractos bancarios importados con data igual ou anterior á data de bloqueo, que se omiten.
 

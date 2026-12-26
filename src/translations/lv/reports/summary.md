@@ -1,6 +1,7 @@
 ---
 title: "Cilne „Kopsavilkums”"
 description: "Kā lasīt katra uzņēmuma pirmo ekrānu, iestatīt periodu, ko tas aptver, un izmantot to problēmu atrašanai."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` ir katra uzņēmuma pirmā cilne. Tā rāda jūsu divus galvenos finanšu pārskatus blakus, vienmēr ar jaunākajiem datiem:
 

@@ -1,6 +1,7 @@
 ---
 title: "Skyriai ir projektai"
 description: "Du būdai pamatyti įmonės dalies pelną. Skyriai – nuolatinėms dalims, pavyzdžiui, filialams, projektai – darbams, kurie turi pradžią ir pabaigą."
+sourceHash: "bb71ad9292a0"
 ---
 Viena apskaita vis tiek gali atsakyti į klausimus „kaip sekasi Sidnėjaus filialui?“ arba „ar uždirbome iš Smitų namo remonto?“. Manager tam turi du įrankius.
 

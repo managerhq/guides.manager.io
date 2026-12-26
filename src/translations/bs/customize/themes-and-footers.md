@@ -1,6 +1,7 @@
 ---
 title: "Teme i podnožja"
-description: "Promijenite izgled računa i drugih dokumenata i dodajte na dno tekst kao što su bankovni podaci i uslovi."
+description: "Promijenite izgled faktura i drugih dokumenata i dodajte na dno tekst kao što su bankovni podaci i uslovi."
+sourceHash: "6bffc3093548"
 ---
 Tri stvari određuju kako izgleda odštampani dokument:
 
@@ -23,7 +24,7 @@ Podnožje je blok teksta koji se štampa na dnu dokumenta. Tipična podnožja:
 - Podaci o bankovnom računu za plaćanje
 - Uslovi plaćanja i pravila o naknadi za kašnjenje
 - Poruka zahvale
-- Pravni tekst koji vaša zemlja propisuje na računima
+- Pravni tekst koji vaša zemlja propisuje na fakturama
 
 ### Kreiranje podnožja
 
@@ -32,7 +33,7 @@ Podnožje je blok teksta koji se štampa na dnu dokumenta. Tipična podnožja:
 3. Kliknite na `New Footer`.
 4. U polje `Name` unesite naziv za vlastitu evidenciju, a u polje `Content` sadržaj.
 
-`Content` može biti običan tekst ili HTML. Formular navodi oznake za spajanje koje možete umetnuti: zamjenske oznake koje se pri štampanju dokumenta zamjenjuju vrijednostima iz njega.
+`Content` može biti običan tekst ili HTML. Obrazac navodi oznake za spajanje koje možete umetnuti: zamjenske oznake koje se pri štampanju dokumenta zamjenjuju vrijednostima iz njega.
 
 Običan tekst zadržava prijelome redova. HTML vam daje kontrolu nad izgledom:
 
@@ -56,7 +57,7 @@ Da biste uključili sliku, na primjer potpis ili QR kod za plaćanje, ona mora b
 
 ## Naslovi
 
-Svaka vrsta dokumenta ima polje za potvrdu `Custom title`. Označite ga da zamijenite podrazumijevani naslov: „Porezni račun“ umjesto „Račun“, „Predračun“ za ponudu.
+Svaka vrsta dokumenta ima polje za potvrdu `Custom title`. Označite ga da zamijenite podrazumijevani naslov: „Porezna faktura“ umjesto „Račun“, „Predračun“ za ponudu.
 
 ## Teme
 
@@ -93,7 +94,7 @@ Mnogo toga na odštampanom dokumentu određuju polja za potvrdu na samom dokumen
 | `Show tax amount column` | Prikazuje porez po redu |
 | `Show item images` | Prikazuje sliku artikla na svakom redu |
 | `Hide` → `Due date`, `Balance due` | Izostavlja te podatke |
-| `Total amount in base currency` | Dodaje ukupan iznos u vašoj valuti na računima u stranoj valuti |
+| `Total amount in base currency` | Dodaje ukupan iznos u vašoj valuti na fakturama u stranoj valuti |
 | `Hide item name on printed documents` (na artiklu) | Štampa samo šifru artikla |
 
 Ona koja uvijek želite postavite u `Form Defaults`.

@@ -2,6 +2,7 @@
 title: "Útseldur tími og endurrukkaður kostnaður"
 navTitle: "Útseldur tími og kostnaður"
 description: "Skráðu jafnóðum unnar stundir og kostnað sem þú greiðir fyrir viðskiptamann og reikningsfærðu hvort tveggja síðar í einu skrefi."
+sourceHash: "ae06c467bf8b"
 ---
 Ef þú selur vinnu á tímagjaldi, eða leggur út fyrir kostnaði fyrir viðskiptamann og rukkar hann áfram, þarftu stað til að safna þessum fjárhæðum saman þar til þú gerir reikning. Manager er með einn slíkan fyrir hvort um sig.
 
@@ -121,7 +122,7 @@ Ef neikvæð fjárhæð vegna debetreiknings er á listanum skaltu haka við han
 Reikningslínan byrjar á kostnaðarverðinu. Breyttu verðinu á reikningnum ef þú leggur á kostnaðinn eða ákveður að bera hluta hans sjálfur. Aðeins fjárhæðin sem fer á `Billable expenses - invoiced` breytist. Fjárhæðin sem færist á `Billable expenses - cost` er alltaf það sem þú greiddir, svo mismunurinn á lyklunum tveimur er hagnaður þinn eða tap af endurrukkun.
 
 ::: example
-Þú greiddir 350 fyrir efni fyrir viðskiptamann og reikningsfærir það á 400. `Billable expenses - invoiced` sýnir 400, `Billable expenses - cost` sýnir 350 og hagnaðurinn er 50.
+Þú greiddir 350 fyrir efni fyrir viðskiptamann og reikningsfærir það á 400. `Billable expenses - invoiced` sýnir 400, `Billable expenses - cost` (gjaldalykillinn, sem ber sama heiti á skjánum og eignalykillinn) sýnir 350 og hagnaðurinn er 50.
 :::
 
 ### Kostnaður sem þú færð ekki endurgreiddan

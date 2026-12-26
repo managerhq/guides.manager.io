@@ -1,8 +1,9 @@
 ---
 title: "Debe e haber"
 description: "O que significan as dúas palabras, unha regra que cobre todos os casos e un cuestionario para que che quede gravada."
+sourceHash: "a68ec4320b0d"
 ---
-O debe e o haber son os dous lados de todo asento. A xente atópaos confusos porque a linguaxe de cada día usa palabras parecidas doutra maneira («aboámosche un importe na conta» soa a boa noticia). En contabilidade non teñen ningún sentido de bo ou malo. Son só **esquerda** e **dereita**.
+O debe e o haber son os dous lados de todo asento. A xente atópaos confusos porque a linguaxe de cada día usa palabras parecidas doutra maneira («aboámosche un importe na conta» soa a boa noticia). En contabilidade non teñen ningún sentido de bo ou malo. Son só **esquerda** e **dereita**. Nas pantallas de Manager, e nas táboas destas guías, as dúas columnas chámanse «Cargo» (o debe) e «Crédito» (o haber).
 
 ## A regra
 
@@ -42,7 +43,7 @@ Os tipos de conta da esquerda aumentan cunha anotación no debe, que significa �
 
 Aquí tes unha venda a crédito de 1,200, en forma de asento:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar | 1,200.00 | |
 | Ventas | | 1,200.00 |
@@ -51,7 +52,7 @@ Lese así: «O cliente débenos 1,200 máis (un activo aumentou, así que vai ao
 
 E o pagamento do cliente:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Efectivo e equivalentes de efectivo | 1,200.00 | |
 | Contas a cobrar | | 1,200.00 |
@@ -76,7 +77,7 @@ Si o necesitas en tres sitios:
 
 - **Asentos de diario**, onde escribes ti mesmo os importes do debe e do haber. Consulta [Asentos de diario](/accountants/journal-entries/).
 - **Saldos iniciais** dalgunhas contas, onde Manager pregunta se o saldo é debedor ou acredor. Os activos teñen saldo debedor. O pasivo e o patrimonio neto teñen saldo acredor.
-- **Ler o libro maior.** Preme calquera cifra da pestana `Summary` e Manager amosa a lista das transaccións que hai detrás, coas columnas `Debit` e `Credit`, que é como Manager lles chama ao debe e ao haber.
+- **Ler o libro maior.** Fai clic en calquera cifra da pestana `Summary` e Manager amosa a lista das transaccións que hai detrás, coas columnas `Debit` e `Credit`, que é como Manager lles chama ao debe e ao haber.
 
 ::: tip Unha comprobación rápida
 Se non sabes en que lado vai un importe, pregúntate que lle pasou á conta bancaria, porque esa é fácil: o diñeiro que entra vai ao debe, o diñeiro que sae vai ao haber. A outra conta leva o lado contrario.

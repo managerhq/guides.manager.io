@@ -2,6 +2,7 @@
 title: "Skuif 'n besigheid, en waar jou data is"
 navTitle: "Skuif 'n besigheid"
 description: "Waar Manager jou data stoor, hoe om 'n besigheid na 'n ander rekenaar of 'n ander edisie te skuif, en hoe om dit met jou rekenmeester te deel."
+sourceHash: "5a6219c20207"
 ---
 ## Waar jou data is
 
@@ -85,5 +86,5 @@ Dit verander net die naam in die lys `Businesses`. Die naam wat op fakture en ve
 
 | Boodskap | Betekenis | Wat om te doen |
 |---|---|---|
-| 'n Nuwer weergawe word vereis | Die lêer is laas gestoor deur 'n nuwer Manager as die een wat jy gebruik | Werk Manager by |
+| 'n Nuwer weergawe word vereis | Die lêer is laas gestoor deur 'n nuwer Manager as die een wat jy gebruik | Dateer Manager op |
 | Die databasis is korrup | Die lêer is beskadig, gewoonlik deur 'n skyfprobleem of 'n onderbroke sinchronisasie | Herstel jou jongste rugsteun. Die boodskap verduidelik ook 'n herwinningsprosedure vir tegniese gebruikers |

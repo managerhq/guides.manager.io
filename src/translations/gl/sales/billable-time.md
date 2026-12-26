@@ -2,6 +2,7 @@
 title: "Tempo facturable e gastos facturables"
 navTitle: "Tempo e gastos facturables"
 description: "Rexistra sobre a marcha as horas traballadas e os custos pagados por conta dun cliente, e factúraos máis adiante nun só paso."
+sourceHash: "ae06c467bf8b"
 ---
 Se cobras por horas, ou se pagas custos por conta dun cliente e despois llos repercutes, precisas un lugar onde ir xuntando eses importes ata que os factures. Manager ten un para cada caso.
 
@@ -13,7 +14,7 @@ Activa `Billable Time` con `Customize`. Se un cliente ten unha tarifa por hora h
 
 ### Rexistrar o tempo
 
-Abre `Billable Time` e preme en `New Billable Time`.
+Abre `Billable Time` e fai clic en `New Billable Time`.
 
 | Campo | Que indicar |
 |---|---|
@@ -31,8 +32,8 @@ Para rexistrar quen fixo o traballo ou de que tipo de traballo se trataba, engad
 ### Facturalo
 
 1. Abre a pestana `Customers`. A columna `Uninvoiced` amosa, para cada cliente, o valor do tempo que aínda non se facturou.
-2. Preme no importe. Manager amosa a lista dos rexistros.
-3. Marca os que queiras facturar e preme en `New Sales Invoice`.
+2. Fai clic no importe. Manager amosa a lista dos rexistros.
+3. Marca os que queiras facturar e fai clic en `New Sales Invoice`.
 
 Manager crea unha factura cunha liña por cada rexistro e cambia o estado deses rexistros a `Invoiced`. Cada rexistro amosa agora a factura na que se incluíu.
 
@@ -62,14 +63,14 @@ O tempo facturable recoñécese como ingreso cando se fai o traballo, non cando 
 
 Cando se rexistra un traballo de 300:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Tempo facturable (activo) | 300.00 | |
 | Tempo Facturable - movemento (ingreso) | | 300.00 |
 
 Cando se factura, ese asento revértese na data da factura e a liña da factura abóase en `Billable time - invoiced`:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar | 300.00 | |
 | Tempo facturable - facturado (ingreso) | | 300.00 |
@@ -108,13 +109,13 @@ Podes facer o mesmo nunha liña dun asento de diario. Unha [nota de débito](/pu
 
 ### Facturalo
 
-Aparece na mesma columna `Uninvoiced` da pestana `Customers`, xunto co tempo facturable. Preme no importe, marca os gastos e preme en `New Sales Invoice`.
+Aparece na mesma columna `Uninvoiced` da pestana `Customers`, xunto co tempo facturable. Fai clic no importe, marca os gastos e fai clic en `New Sales Invoice`.
 
 ::: accountant
 Ao facturar, a liña da factura abóase en `Billable expenses - invoiced` (ingreso) e o custo orixinal pasa do activo `Billable expenses` a `Billable expenses - cost` (gasto). A conta de perdas e ganancias amosa así en liñas separadas o importe refacturado e o seu custo.
 :::
 
-Se a lista inclúe un importe negativo procedente dunha nota de débito, márcao xunto co custo ao que corresponde. Se non, facturaraslle ao cliente o custo completo e quedarás co abono do provedor.
+Se a lista inclúe un importe negativo procedente dunha nota de débito, márcao xunto co custo ao que corresponde. Se non, facturaraslle ao cliente o custo completo e quedarás co aboamento do provedor.
 
 ### Marxe e rebaixa
 

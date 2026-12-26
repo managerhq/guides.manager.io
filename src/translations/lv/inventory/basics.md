@@ -1,6 +1,7 @@
 ---
 title: "Krājumu uzskaites pamati"
 description: "Kas ir inventāra vienība, kā to izveidot un kas notiek, kad jūs to pērkat un pārdodat."
+sourceHash: "8b1343ea0c40"
 ---
 Inventāra vienība ir kaut kas fizisks, ko jūs pērkat vai ražojat, glabājat un pārdodat. Manager par to uzskaita divas lietas: **cik daudz** jums ir un **cik tas jums izmaksāja**.
 

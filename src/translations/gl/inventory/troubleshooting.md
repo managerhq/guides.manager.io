@@ -2,10 +2,11 @@
 title: "Problemas de inventario e como resolvelos"
 navTitle: "Problemas de inventario"
 description: "Cantidades negativas, custo das vendas a cero, un saldo en «Liquidación negativa de inventario» e cantidades que nunca baixan."
+sourceHash: "2d39c5898243"
 ---
 A maioría dos problemas de inventario veñen dunha destas tres causas: documentos introducidos na orde equivocada, a caixa de verificación «Tamén actúa como…» ou custos unitarios desactualizados. Esta páxina enumera os síntomas e a solución de cada un.
 
-## A «Cantidade dispoñible» nunca baixa (ou nunca sobe)
+## A «Cantidade dispoñible» (en existencia) nunca baixa (ou nunca sobe)
 
 **Síntoma.** Levas meses vendendo e a `Qty on hand` non cambia. A `Qty to deliver` é grande.
 
@@ -26,7 +27,7 @@ Consulta [As cantidades que controla Manager](/inventory/quantities/).
 
 **Solución.** Executa `Inventory Cost Correction`: `Settings` → `Inventory Unit Costs` → `Inventory Cost Correction` e despois `Apply Changes`. Consulta [Cálculo do custo do inventario](/inventory/costing/).
 
-## A «Cantidade en propiedade» ou a «Cantidade dispoñible» é negativa
+## A «Cantidade en propiedade» ou a «Cantidade dispoñible» (en existencia) é negativa
 
 **Síntoma.** Unha cantidade está por debaixo de cero e móstrase en vermello.
 
@@ -63,15 +64,15 @@ Un saldo aí significa: estes artigos teñen unha cantidade de cero ou menos, e 
 
 Cando o artigo volve ter existencias e os seus custos se recalculan, o saldo desaparece só.
 
-Se queda un importe pequeno dun artigo que xa non tes en existencias, a mesma pantalla ten un botón `New Journal Entry`. Prepara un asento que traslada os saldos seleccionados a `Inventory - cost`.
+Se queda un importe pequeno dun artigo que xa non tes en existencias, a mesma pantalla ten un botón `New Journal Entry`. Prepara un asento de diario que traslada os saldos seleccionados a `Inventory - cost`.
 
-## O «Custo total» da pestana «Artigos de inventario» non coincide co balance
+## O «Custo total» da pestana «Artigos de inventario» non coincide co balance de situación
 
 **Comproba.**
 
 - `Negative inventory clearing`: os importes que hai aí non están en `Inventory on hand`.
-- Contas de control personalizadas: os artigos asignados a outra conta de control están nunha liña distinta do balance.
-- Datas: a pestana mostra a situación de hoxe; o teu balance pode ser doutra data.
+- Contas de control personalizadas: os artigos asignados a outra conta de control están nunha liña distinta do balance de situación.
+- Datas: a pestana mostra a situación de hoxe; o teu balance de situación pode ser doutra data.
 
 `Reports` → `Inventory Value Summary` concilia o valor inicial, os movementos e o valor final de cada artigo.
 
@@ -82,7 +83,7 @@ Fai clic no `Total cost` ou na `Qty owned` do artigo para ver todas as transacci
 | O que ves | Significado |
 |---|---|
 | Unha compra con cantidade e sen importe, ou con importe e sen cantidade | Unha liña mal introducida. Edita o documento |
-| Unha compra en moeda estranxeira cun valor estraño | A taxa de cambio desa factura é incorrecta |
+| Unha compra en moeda estranxeira cun valor estraño | A tipo de cambio desa factura é incorrecta |
 | Unha factura de compra con prezos con impostos incluídos e sen código de imposto | O imposto incluíuse no custo |
 | Vendas valoradas a custos unitarios moi distintos en datas próximas | Os custos unitarios introducíronse á man, ou hai unha corrección pendente. Executa `Inventory Cost Correction` |
 

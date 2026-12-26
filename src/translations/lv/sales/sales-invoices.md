@@ -1,6 +1,7 @@
 ---
 title: "Pārdošanas rēķini"
 description: "Izveidojiet rēķinu, izprotiet katru veidlapas iespēju un lasiet rēķinu statusus."
+sourceHash: "16e51014e493"
 ---
 Pārdošanas rēķins pasaka klientam, cik viņš jums ir parādā un līdz kuram datumam. Jūsu grāmatvedībā tas izdošanas datumā izdara divas lietas: reģistrē ieņēmumus un reģistrē, ka klients ir jums parādā.
 

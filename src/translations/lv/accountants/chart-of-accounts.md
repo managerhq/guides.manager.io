@@ -1,6 +1,7 @@
 ---
 title: "Kontu plāns"
 description: "Kā izveidot savu kontu sarakstu. Grupas, starpsummas, konti, ko Manager pievieno pats, un kā izkārtojums nosaka jūsu pārskatus."
+sourceHash: "ec0c81c82ef0"
 ---
 Kontu plāns ir kontu saraksts, pa kuriem tiek sakārtoti jūsu darījumi. Programmā Manager tas ir arī cilnes `Summary`, bilances un peļņas vai zaudējumu aprēķina izkārtojums: secība, ko iestatāt šeit, ir secība, kādā tie tiek rādīti.
 

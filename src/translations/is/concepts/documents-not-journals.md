@@ -2,6 +2,7 @@
 title: "Svona færir Manager bókhaldið fyrir þig"
 navTitle: "Svona færir Manager bókhaldið"
 description: "Þú skráir það sem gerðist sem innborgun, greiðslu eða reikning. Manager breytir því í tvíhliða bókhald. Hér sérðu hvernig þetta tvennt tengist."
+sourceHash: "1e9c951303ec"
 ---
 Eldri bókhaldskerfi, og flestar kennslubækur, byrja á dagbókinni: þú skrifar færslu og bókar hana síðan í aðalbók. Manager fer öfugt að. Þú skráir **það sem gerðist**, með þeirri tegund skjals sem fyrirtæki notar hvort eð er, og Manager leiðir færsluna af því.
 

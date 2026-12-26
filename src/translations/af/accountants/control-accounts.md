@@ -1,6 +1,7 @@
 ---
 title: "Kontrolerekeninge"
 description: "Die balansstaatlyne wat jou kliënte, verskaffers, bankrekeninge en ander hulpgrootboeke saamtel, en hoe om hulle te verdeel."
+sourceHash: "9ddcd3f29660"
 ---
 'n Kontrolerekening is een lyn op die balansstaat wat vir baie individuele saldo's staan.
 
@@ -89,4 +90,4 @@ Die kaart se saldo verskyn nou onder laste.
 
 ## Wanneer jy een nie meer nodig het nie
 
-Maak die kontrolerekening met `Edit` oop en merk `Inactive`. Dit word uit keuselyste versteek en behou sy geskiedenis. Net kontrolerekeninge wat jy self geskep het, kan onaktief gemaak word, nie die ingeboudes nie.
+Maak die kontrolerekening met `Edit` oop en merk `Inactive`. Dit word uit aftreklyste versteek en behou sy geskiedenis. Net kontrolerekeninge wat jy self geskep het, kan onaktief gemaak word, nie die ingeboudes nie.

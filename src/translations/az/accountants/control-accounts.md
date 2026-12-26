@@ -1,16 +1,17 @@
 ---
 title: "Nəzarət hesabları"
 description: "Alıcılarınızı, təchizatçılarınızı, bank hesablarınızı və digər köməkçi kitabları cəmləyən balans sətirləri və onları necə bölmək olar."
+sourceHash: "9ddcd3f29660"
 ---
-Nəzarət hesabı balans hesabatında çoxlu ayrı-ayrı qalıqları təmsil edən bir sətirdir. Manager ekranda nəzarət hesabını «Müxabirləşmə üçün Xüsusi Hesab» adlandırır.
+Nəzarət hesabı mühasibat balansında çoxlu ayrı-ayrı qalıqları təmsil edən bir sətirdir. Manager ekranda nəzarət hesabını «Müxabirləşmə üçün Xüsusi Hesab» adlandırır.
 
 ::: owner
-Balans hesabatınızdakı `Accounts receivable` deyir ki, alıcılar sizə cəmi 12,400 borcludur. Kimin borclu olduğunu isə demir. Bunu `Customers` vərəqi deyir: hər alıcının öz qalığı var və qalıqların cəmi 12,400 edir. Balans hesabatındakı sətir nəzarət hesabıdır. Onun arxasındakı alıcılar siyahısı isə köməkçi kitab adlanır.
+Mühasibat balansınızdakı `Accounts receivable` deyir ki, alıcılar sizə cəmi 12,400 borcludur. Kimin borclu olduğunu isə demir. Bunu `Customers` tabı deyir: hər alıcının öz qalığı var və qalıqların cəmi 12,400 edir. Mühasibat balansındakı sətir nəzarət hesabıdır. Onun arxasındakı alıcılar siyahısı isə köməkçi kitab adlanır.
 :::
 
 ## Manager-in yaratdığı nəzarət hesabları
 
-| Köməkçi kitab (vərəq) | Standart nəzarət hesabı | Harada yerləşir |
+| Köməkçi kitab (tab) | Standart nəzarət hesabı | Harada yerləşir |
 |---|---|---|
 | `Bank and Cash Accounts` | `Cash & cash equivalents` | Aktivlər |
 | `Customers` | `Accounts receivable` | Aktivlər |
@@ -23,7 +24,7 @@ Balans hesabatınızdakı `Accounts receivable` deyir ki, alıcılar sizə cəmi
 | `Capital Accounts` | `Capital Accounts` | Kapital |
 | `Special Accounts` | `Special Accounts` | Aktivlər |
 
-Hər biri öz vərəqində ilk qeydi əlavə edəndə yaranır.
+Hər biri öz tabında ilk qeydi əlavə edəndə yaranır.
 
 ## Əməliyyatda nəzarət hesabından istifadə
 
@@ -56,7 +57,7 @@ Standart halda hər köməkçi kitab üçün bir sətir alırsınız. Bəzən bu
 1. `Settings` → `Control Accounts` bölümünə keçin.
 2. Hesabın hansı növ köməkçi kitab üçün olduğunu seçin.
 3. `New Control Account` düyməsini basın.
-4. `Name` xanasını, istəyə görə `Code` xanasını doldurun və balans hesabatında hesabın aid olduğu qrupu `Group` xanasında seçin. `Create` düyməsini basın.
+4. `Name` xanasını, istəyə görə `Code` xanasını doldurun və mühasibat balansında hesabın aid olduğu qrupu `Group` xanasında seçin. `Create` düyməsini basın.
 
 ## Qeydləri ona təyin edin
 
@@ -71,12 +72,12 @@ Xananı boş qoysanız, qeyd standart nəzarət hesabında qalır. Əsas vəsait
 Qeydin keçmiş və gələcək bütün əməliyyatları dərhal yeni nəzarət hesabına keçir. Standart nəzarət hesabından daha heç bir qeyd istifadə etmirsə, o, hesablar planından yox olur. Yenə də standart olaraq qalır: `Control account` xanası boş olan yeni qeyd onu geri qaytarır.
 
 ::: example Kateqoriyalar üzrə əsas vəsaitlər
-Bir müəssisə torpaq və binaların, avtomobillərin və mebelin ayrı-ayrı sətirlərdə, hər birinin öz toplanmış köhnəlməsi ilə göstərilməsini istəyir.
+Bir təşkilat torpaq və binaların, avtomobillərin və mebelin ayrı-ayrı sətirlərdə, hər birinin öz toplanmış köhnəlməsi ilə göstərilməsini istəyir.
 
 1. `Settings` → `Control Accounts` altında ilkin dəyəri ilə əsas vəsaitlər üçün üç nəzarət hesabı yaradın: «Torpaq və binalar», «Avtomobillər» və «Mebel».
 2. Toplanmış köhnəlmə üçün daha üçünü yaradın: «Torpaq və binalar, toplanmış köhnəlmə» və digər ikisi üçün eyni qaydada.
 3. Altısını da eyni balans qrupuna qoyun ki, hər ilkin dəyər sətri öz köhnəlmə sətri ilə yanaşı dursun.
-4. `Fixed Assets` vərəqində hər aktivi redaktə edin və onun iki nəzarət hesabını seçin.
+4. `Fixed Assets` tabında hər aktivi redaktə edin və onun iki nəzarət hesabını seçin.
 :::
 
 ::: example Kredit kartı

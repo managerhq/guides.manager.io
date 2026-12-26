@@ -2,6 +2,7 @@
 title: "Vēsture, atjauninājumi un uzturēšana"
 navTitle: "Vēsture un atjauninājumi"
 description: "Uzziniet, kas, ko un kad mainījis, uzturiet Manager atjauninātu un izprotiet versiju numurus."
+sourceHash: "0a3f02673854"
 ---
 ## Vēsture
 

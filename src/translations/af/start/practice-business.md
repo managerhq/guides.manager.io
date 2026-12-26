@@ -2,6 +2,7 @@
 title: "Oefen in 'n toetsbesigheid"
 navTitle: "Oefen in 'n toetsbesigheid"
 description: "Skep 'n tweede besigheid om in te eksperimenteer, sodat foute niks kos nie. Wat om te probeer, en hoe om op 'n kopie van jou werklike boeke te oefen."
+sourceHash: "08933ee0bd37"
 ---
 Die veiligste manier om Manager te leer ken, of om 'n funksie te probeer wat jy nog nie gebruik het nie, is in 'n besigheid wat nie saak maak nie. Jy kan in elke uitgawe soveel besighede hou as wat jy wil, en elkeen is 'n afsonderlike lêer. Niks wat jy in een doen, raak 'n ander nie.
 
@@ -20,10 +21,10 @@ Die naam links bo op die skerm is die besigheid waarin jy werk. Gaan dit na voor
 - Skakel 'n oortjie aan waaroor jy onseker is en kyk wat dit byvoeg, voordat jy dit in jou werklike besigheid aanskakel. Sien [Kies jou oortjies](/start/tabs/).
 - Voer een transaksie in en kyk na `Summary` om te sien watter rekeninge beweeg het. Maak dan die syfer oop om die inskrywing daaragter te sien.
 - Kyk wanneer ingeboude rekeninge verskyn. Skep 'n vaste bate, teken faktureerbare tyd aan, of voeg 'n belastingkode by, en hou die [tabel van rekeninge](/accountants/chart-of-accounts/) dop.
-- Merk `Show balances on cash basis` op `Summary` en vergelyk. Sien [Die oortjie Opsomming](/reports/summary/).
+- Merk `Show balances on cash basis` op `Summary` en vergelyk. Sien [Die Opsomming-oortjie](/reports/summary/).
 - Bou 'n tabel van rekeninge met groepe voordat jy daarop besluit.
 - Ontwerp 'n [pasgemaakte veld](/customize/custom-fields/) of 'n [tema](/customize/themes-and-footers/) en kyk na die dokumente wat dit lewer.
-- Oefen 'n [grootmaatbewerking](/customize/lists-and-bulk-tools/) of die invoer van 'n bankstaat voordat jy dit op werklike data uitvoer.
+- Oefen 'n [bondelbewerking](/customize/lists-and-bulk-tools/) of die invoer van 'n bankstaat voordat jy dit op werklike data uitvoer.
 - Oefen om 'n rugsteun te maak en dit te herstel.
 
 ## Wenke

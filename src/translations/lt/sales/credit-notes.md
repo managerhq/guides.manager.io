@@ -1,6 +1,7 @@
 ---
 title: "Kreditinės sąskaitos ir pinigų grąžinimas"
 description: "Sumažinkite kliento skolą dėl grąžintų prekių, klaidų ar nuolaidų ir grąžinkite pinigus."
+sourceHash: "d6652e82c708"
 ---
 Kreditinė sąskaita yra sąskaitos faktūros priešingybė. Ji sumažina kliento skolą jums ir ta pačia suma sumažina jūsų pajamas. Naudokite ją, kai:
 

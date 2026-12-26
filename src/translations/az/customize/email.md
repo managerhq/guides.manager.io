@@ -1,6 +1,7 @@
 ---
 title: "E-poçt"
-description: "Fakturaları, alıcı üzrə hesabatları və hesablanmış əmək haqlarını birbaşa Manager-dən göndərin. Poçt serverinin sazlanması və şablonların yazılması."
+description: "Fakturaları, alıcı üzrə hesabatları və əmək haqqı vərəqələrini birbaşa Manager-dən göndərin. Poçt serverinin sazlanması və şablonların yazılması."
+sourceHash: "ade6c2793dca"
 ---
 E-poçt sazlandıqdan sonra sənədlərdə və hesabatlarda `Email` düyməsi görünür. Onu klikləyəndə sənədin PDF kimi qoşulduğu, göndərilməyə hazır məktub açılır.
 
@@ -8,13 +9,13 @@ E-poçt sazlandıqdan sonra sənədlərdə və hesabatlarda `Email` düyməsi g�
 
 `Settings` → `Email Settings` → `SMTP server` bölməsinə keçin.
 
-`Protocol` sahəsində protokolu seçin:
+`Protocol` xanasında protokolu seçin:
 
 ### SMTP
 
 Öz e-poçt provayderinizin göndərən poçt serverindən istifadə edin. Məktublar sizin öz ünvanınızdan gedir.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | Server | Provayderinizin göndərən poçt serveri, məsələn `smtp.gmail.com` |
 | `Port` | Provayderinizin göstərdiyinə uyğun olaraq 465, 587 və ya 25 |
@@ -48,8 +49,8 @@ Məktubları öz poçt serverinizlə deyil, veb üzərindən ötürmə xidməti 
 
 1. Sənədi və ya hesabatı `View` düyməsi ilə açın.
 2. `Email` düyməsini klikləyin.
-3. `To` sahəsi alıcının, təchizatçının və ya işçinin `Email` sahəsindən doldurulur. Bir neçə nəfərə göndərmək üçün ünvanları vergül və ya nöqtəli vergüllə ayırın.
-4. `Subject` sahəsini və məktubun mətnini yoxlayın. Hər ikisini yalnız bu məktub üçün dəyişə bilərsiniz.
+3. `To` xanası alıcının, təchizatçının və ya işçinin `Email` xanasından doldurulur. Bir neçə nəfərə göndərmək üçün ünvanları vergül və ya nöqtəli vergüllə ayırın.
+4. `Subject` xanasını və məktubun mətnini yoxlayın. Hər ikisini yalnız bu məktub üçün dəyişə bilərsiniz.
 5. `Send` düyməsini klikləyin.
 
 Sənəd PDF kimi qoşulur. PDF-in önbaxışı məktubun yanında göstərilir, beləliklə, ünvan sahibinin nə alacağını dəqiq görürsünüz.
@@ -68,7 +69,7 @@ Qeydə qoşulmuş fayllar eyni məktubla göndərilə bilər. Əvvəlcə onları
 
 Hər dəfə eyni məktubu yazmamaq üçün hər sənəd növü üçün standart mövzu və mətn təyin edin.
 
-`Settings` → `Email Settings` → `Email Templates` bölməsinə keçin. Satış təklifləri, sifarişləri və fakturaları, kredit notlar, qaimə-fakturalar, alıcı üzrə hesabatlar, alış təklifləri, sifarişləri və fakturaları, debit notlar, mədaxillər, ödəmələr və hesablanmış əmək haqları üçün şablon var. Hər şablon onun vərəqi aktivləşdirildikdən sonra siyahıda görünür.
+`Settings` → `Email Settings` → `Email Templates` bölməsinə keçin. Satış təklifləri, sifarişləri və fakturaları, kredit notlar, qaimə-fakturalar, alıcı üzrə hesabatlar, alış təklifləri, sifarişləri və fakturaları, debit notlar, mədaxillər, ödəmələr və əmək haqqı vərəqələri üçün şablon var. Hər şablon onun tabı aktivləşdirildikdən sonra siyahıda görünür.
 
 Hər şablonda `Subject` və `Message body` var. Hər ikisini göndərməzdən əvvəl hər məktubda yenə də dəyişə bilərsiniz.
 

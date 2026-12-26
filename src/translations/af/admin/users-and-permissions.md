@@ -1,6 +1,7 @@
 ---
 title: "Gebruikers en toestemmings"
 description: "Gee op die bediener- en wolk-edisie elke persoon hul eie aanmelding en besluit wat hulle kan sien en doen."
+sourceHash: "51271923cc98"
 ---
 Die lessenaar-edisie het een gebruiker, wat alles kan doen, en geen aanmelding nie. Die oortjie `Users` sê daar net vir jou dat toegang vir meer as een gebruiker die bediener- of wolk-edisie vereis.
 
@@ -115,7 +116,7 @@ Skrap hul gebruiker op die skerm `Users`, of verander hul wagwoord. Wat hulle in
 
 ## Wie het wat gedoen
 
-`History`, regs bo in elke besigheid, teken elke skepping, verandering en skrapping aan met die gebruiker se naam en die tyd. Sien [Geskiedenis, bywerkings en instandhouding](/admin/history-and-updates/).
+`History`, regs bo in elke besigheid, teken elke skepping, verandering en skrapping aan met die gebruiker se naam en die tyd. Sien [Geskiedenis, opdaterings en instandhouding](/admin/history-and-updates/).
 
 ## Jou logo op die aanmeldskerm
 

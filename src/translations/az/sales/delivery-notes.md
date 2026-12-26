@@ -1,6 +1,7 @@
 ---
 title: "Qaimə-fakturalar"
 description: "Malların anbarınızdan çıxmasını onlara faktura yazılmasından ayrı qeyd edin."
+sourceHash: "59d324a9d52e"
 ---
 Qaimə-faktura alıcıya təhvil verilən malları sadalayır. Orada miqdarlar var, qiymətlər yoxdur. O, malla birlikdə gedir və alıcı onu imzalayır.
 
@@ -23,9 +24,9 @@ Heç birini etməsəniz, `Qty on hand` heç vaxt azalmır. Qaimə-fakturalardan 
 
 ## Qaimə-faktura yaradın
 
-`Delivery Notes` vərəqini aktivləşdirin. Adi yol fakturadan və ya satış sifarişindən başlamaqdır: onu açın və `Copy to` → `New Delivery Note`.
+`Delivery Notes` tabını aktivləşdirin. Adi yol fakturadan və ya satış sifarişindən başlamaqdır: onu açın və `Copy to` → `New Delivery Note`.
 
-| Sahə | Nə daxil etməli |
+| Xana | Nə daxil etməli |
 |---|---|
 | `Delivery date` | Malların çıxdığı tarix |
 | `Reference` | Qaimə-fakturanın nömrəsi |
@@ -37,11 +38,11 @@ Heç birini etməsəniz, `Qty on hand` heç vaxt azalmır. Qaimə-fakturalardan 
 
 Forma haqqında bilməli olduqlarınız:
 
-- `Delivery address` yalnız alıcının kartında `Delivery address` olduqda doldurulur. Manager onun əvəzinə faktura ünvanını götürmür, ona görə də sahə boşdursa, ünvanı özünüz yazın.
+- `Delivery address` yalnız alıcının kartında `Delivery address` olduqda doldurulur. Manager onun əvəzinə faktura ünvanını götürmür, ona görə də xana boşdursa, ünvanı özünüz yazın.
 - Qaimə-faktura malları bir anbardan çıxarır. İki anbardan çıxan mallar üçün iki qaimə-faktura lazımdır.
 - Manager sifarişin `Delivery Status` göstəricisini məhz satış sifarişi ilə əlaqəyə əsasən müəyyən edir. `Copy to` əlaqələri sizin əvəzinizə doldurur. Qaimə-fakturanı sıfırdan yazırsınızsa, sifarişi və fakturanı özünüz seçin.
-- `Custom title` sənədin adını dəyişir, məsələn, “Qablaşdırma vərəqi” edir.
-- Alıcıdan qayıdan mallar: [kredit notla](/sales/credit-notes/) yanaşı `Qty` sahəsi mənfi olan qaimə-faktura daxil edin; kredit notda `Also acts as delivery note` işarələnibsə, buna ehtiyac yoxdur.
+- `Custom title` sənədin adını dəyişir, məsələn, «Qablaşdırma tabı» edir.
+- Alıcıdan qayıdan mallar: [kredit notla](/sales/credit-notes/) yanaşı `Qty` xanası mənfi olan qaimə-faktura daxil edin; kredit notda `Also acts as delivery note` işarələnibsə, buna ehtiyac yoxdur.
 
 ## Nə baş verir
 
@@ -50,10 +51,10 @@ Qaimə-fakturadakı hər mal-material üçün:
 - `Qty on hand` azalır.
 - `Qty to deliver` azalır.
 
-`Qty owned` dəyişmir: mülkiyyət hüququ alıcıya faktura ilə keçib. Bu, [Manager-in izlədiyi miqdarlar](/inventory/quantities/) bələdçisində özünüz sınaya biləcəyiniz nümunə ilə izah olunur.
+`Qty owned` dəyişmir: mülkiyyət hüququ alıcıya faktura ilə keçib. Bu, [Manager-in izlədiyi miqdarlar](/inventory/quantities/) təlimatında özünüz sınaya biləcəyiniz nümunə ilə izah olunur.
 
 ## Hələ nəyin çatdırılmalı olduğuna baxın
 
-- `Customers` vərəqi, `Qty to deliver` sütunu: malları görmək üçün rəqəmə klikləyin.
-- `Inventory Items` vərəqi, `Qty to deliver` sütunu: alıcıları görmək üçün rəqəmə klikləyin.
-- `Sales Orders` vərəqi, `Delivery Status` sütunu.
+- `Customers` tabı, `Qty to deliver` sütunu: malları görmək üçün rəqəmə klikləyin.
+- `Inventory Items` tabı, `Qty to deliver` sütunu: alıcıları görmək üçün rəqəmə klikləyin.
+- `Sales Orders` tabı, `Delivery Status` sütunu.

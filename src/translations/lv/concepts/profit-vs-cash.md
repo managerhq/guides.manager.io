@@ -1,6 +1,7 @@
 ---
 title: "Peļņa nav nauda"
 description: "Kāpēc rentablam uzņēmumam var pietrūkt naudas, ko nozīmē uzkrāšanas princips un kases princips un kā Manager ļauj redzēt abus."
+sourceHash: "eaab2c916b02"
 ---
 Jauni uzņēmēji bieži skatās uz bankas konta atlikumu, lai spriestu, kā uzņēmumam klājas. Šim nolūkam tas ir nepareizais skaitlis. Uzņēmums var būt rentabls, bet tam var trūkt naudas, vai arī tas var strādāt ar zaudējumiem, kaut gan bankas kontā naudas ir pietiekami.
 

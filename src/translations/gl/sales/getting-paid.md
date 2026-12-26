@@ -1,15 +1,16 @@
 ---
 title: "Cobrar"
 description: "Rexistra o pagamento dun cliente contra unha factura. Pagamentos parciais, un pagamento para varias facturas, anticipos e como Manager asigna os pagamentos por si só."
+sourceHash: "1d26f8855b38"
 ---
 Cando un cliente paga unha factura, rexistras un recibo. O recibo vai a `Accounts receivable`, non a unha conta de vendas: a venda xa se contou cando emitiches a factura. Rexistralo outra vez como venda sería contala dúas veces.
 
 ## O xeito rápido
 
 1. Abre a factura con `View`.
-2. Preme en `Copy to` → `New Receipt`.
+2. Fai clic en `Copy to` → `New Receipt`.
 3. Manager enche o cliente, a conta, a factura e o saldo pendente. Indica a data en `Date`, escolle a conta en `Received in` e cambia o importe se é un pagamento parcial.
-4. Preme en `Create`.
+4. Fai clic en `Create`.
 
 ## O xeito longo
 
@@ -22,7 +23,7 @@ Nun recibo novo:
 
 ## Que efecto ten nas túas contas
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Efectivo e equivalentes de efectivo (a conta bancaria) | 1,100.00 | |
 | Contas a cobrar (o cliente) | | 1,100.00 |
@@ -106,8 +107,8 @@ Creas unha factura e o seu `Balance due` é desde o primeiro momento menor ca o 
 
 Se non esperabas ese saldo a favor, busca de onde veu:
 
-1. Preme no `Balance due` da factura. A lista amosa que recibo ou nota de crédito se aplicou.
-2. Para ver o conxunto, preme na cifra de `Accounts receivable` do cliente na pestana `Customers`, ou crea para el un informe `Customer Statements (Transactions)`.
+1. Fai clic no `Balance due` da factura. A lista amosa que recibo ou nota de crédito se aplicou.
+2. Para ver o conxunto, fai clic na cifra de `Accounts receivable` do cliente na pestana `Customers`, ou crea para el un informe `Customer Statements (Transactions)`.
 
 As causas habituais:
 
@@ -119,13 +120,13 @@ As causas habituais:
 
 ### Unha factura amosa `Overpaid`
 
-Aplicóuselle á factura máis ca o seu total, así que o seu `Balance due` é negativo. Preme no `Balance due` para ver todo o que se lle aplicou e despois edita a transacción que está mal.
+Aplicóuselle á factura máis ca o seu total, así que o seu `Balance due` é negativo. Fai clic no `Balance due` para ver todo o que se lle aplicou e despois edita a transacción que está mal.
 
 | Causa | Solución |
 |---|---|
 | O cliente pagou máis ca o importe da factura | Edita o recibo e divídeo en dúas liñas: o importe da factura coa factura escollida, e o resto con `Invoice` en `Automatic`. O resto vai ás súas outras facturas sen pagar ou queda como saldo ao seu favor |
 | Un recibo indica a factura equivocada | Edita o recibo e escolle a correcta |
-| Unha nota de crédito indica unha factura que xa estaba pagada | O saldo do cliente está ben. Para que o abono poida pasar a outras facturas, edita a nota de crédito e baleira `Sales Invoice` |
+| Unha nota de crédito indica unha factura que xa estaba pagada | O saldo do cliente está ben. Para que o aboamento poida pasar a outras facturas, edita a nota de crédito e baleira `Sales Invoice` |
 | Indicaches unha factura nun recibo e o cliente referíase a outra | Mira o exemplo |
 
 ::: example Indicar a factura equivocada
@@ -137,15 +138,15 @@ Un cliente ten dúas facturas sen pagar: unha máis antiga de 5,000 e outra mái
 A factura máis antiga está agora en `Overpaid` por 150 e a máis recente segue amosando 150 pendentes, aínda que o cliente non debe nada. O erro foi o primeiro recibo. Edítao e baleira o campo `Invoice`. Manager leva os 150 á factura que aínda os precisa, e as dúas amosan `Paid in full`.
 :::
 
-Unha factura en `Overpaid` non significa que o total do cliente estea mal. O valor de `Accounts receivable` do cliente é o mesmo nos dous casos. Significa que os cartos están asignados ao documento equivocado. Aclara estes casos antes de enviar estados de conta.
+Unha factura en `Overpaid` non significa que o total do cliente estea mal. O valor de `Accounts receivable` do cliente é o mesmo nos dous casos. Significa que os cartos están asignados ao documento equivocado. Aclara estes casos antes de enviar extractos de conta.
 
 ## Pagamento con algo que non son cartos
 
 | Situación | Como rexistralo |
 |---|---|
 | O cliente devolveu mercadoría ou acordastes unha rebaixa | Unha [nota de crédito](/sales/credit-notes/) |
-| O cliente reteu impostos no pagamento | [Retención de impostos](/tax/withholding-tax/) |
-| Débeslle cartos á mesma parte como provedor e acordades compensalos | Un asento de diario (que Manager chama «Entrada do xornal»): cargo en `Accounts payable` → provedor, abono en `Accounts receivable` → cliente |
+| O cliente reteu impostos no pagamento | [Retencións fiscais](/tax/withholding-tax/) |
+| Débeslle cartos á mesma parte como provedor e acordades compensalos | Un asento de diario (que Manager chama «Entrada do xornal»): cargo en `Accounts payable` → provedor, aboamento en `Accounts receivable` → cliente |
 | A débeda non se vai pagar nunca | Dála de baixa: consulta [Asentos de diario](/accountants/journal-entries/) |
 | O banco descontou unha comisión do pagamento | Dúas liñas no recibo: `Accounts receivable` polo importe total da factura, e unha liña negativa a unha conta de gastos por comisións bancarias pola comisión |
 

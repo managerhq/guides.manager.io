@@ -1,6 +1,7 @@
 ---
 title: "Sölureikningar"
 description: "Stofnaðu reikning, kynntu þér alla valkosti á spjaldinu og lærðu að lesa stöður reikninga."
+sourceHash: "16e51014e493"
 ---
 Sölureikningur segir viðskiptamanni hvað hann skuldar þér og hvenær á að greiða. Í bókhaldinu þínu gerir hann tvennt á útgáfudegi sínum: hann skráir tekjurnar og hann skráir að viðskiptamaðurinn skuldi þér.
 

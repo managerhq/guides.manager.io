@@ -1,6 +1,7 @@
 ---
 title: "Mənfəət pul deyil"
 description: "Mənfəətlə işləyən biznesin pulu niyə tükənə bilər, hesablama metodu və kassa metodu nə deməkdir və Manager hər ikisini görməyə necə imkan verir."
+sourceHash: "eaab2c916b02"
 ---
 Yeni sahibkarlar işlərin necə getdiyini çox vaxt bank qalığına baxıb qiymətləndirirlər. Bunun üçün bu, yanlış rəqəmdir. Biznes mənfəətlə işləyib pul çatışmazlığı çəkə bilər, yaxud bank qalığı yaxşı ola-ola zərərlə işləyə bilər.
 
@@ -21,7 +22,7 @@ Dörd şey mənfəətə toxunmadan pulu, yaxud pula toxunmadan mənfəəti dəyi
 
 **Kassa metodu** gəliri pul daxil olanda, xərcləri isə pul çıxanda nəzərə alır. Bəzi vergi orqanları kiçik bizneslərə bu qaydada hesabat verməyə icazə verir.
 
-Aşağıdakı nümunə hər iki üsulla hesablanmış eyni təşkilatdır. O, bir faktura ilə başlayır: onun yazıldığı ayı və ödənildiyi ayı dəyişin. Sonra yuxarıdakı “+ Əlavə et” düyməsi ilə hissə-hissə ödənişləri, ondan sonra isə təchizatçı fakturasını və icarə haqqını əlavə edin.
+Aşağıdakı nümunə hər iki üsulla hesablanmış eyni təşkilatdır. O, bir faktura ilə başlayır: onun yazıldığı ayı və ödənildiyi ayı dəyişin. Sonra yuxarıdakı «+ Əlavə et» düyməsi ilə hissə-hissə ödənişləri, ondan sonra isə təchizatçı fakturasını və icarə haqqını əlavə edin.
 
 <div data-widget="cash-accrual"></div>
 
@@ -41,7 +42,7 @@ Yekunlar üst-üstə düşür. Fərq yalnız vaxtdadır.
 
 ## Manager-də seçimi hər hesabat üçün ayrıca edirsiniz
 
-Manager-ə heç vaxt “bu təşkilat kassa metodu ilə işləyir” demirsiniz. Fakturaları həmişə yazıldıqları tarixlə, mədaxilləri isə pulun daxil olduğu tarixlə daxil edirsiniz. Sonra hər hesabatda `Accounting method` seçirsiniz: `Accrual basis` və ya `Cash basis`.
+Manager-ə heç vaxt «bu təşkilat kassa metodu ilə işləyir» demirsiniz. Fakturaları həmişə yazıldıqları tarixlə, mədaxilləri isə pulun daxil olduğu tarixlə daxil edirsiniz. Sonra hər hesabatda `Accounting method` seçirsiniz: `Accrual basis` və ya `Cash basis`.
 
 - `Profit and Loss Statement`, `Balance Sheet`, `Trial Balance` və vergi hesabatlarının hamısında bu seçim var.
 - `Summary` tabının `Edit` formasında `Show balances on cash basis` adlı işarə xanası var.

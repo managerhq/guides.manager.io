@@ -1,6 +1,7 @@
 ---
 title: "銀行規則"
 description: "讓 Manager 按交易敘述中的字詞，替你為匯入的銀行交易分類。"
+sourceHash: "aab639849be3"
 ---
 銀行規則的意思是：「匯入的交易如果是這個樣子，就這樣分類」。累積幾個月的規則之後，每次匯入的交易大部分都會自動分類。
 
@@ -58,7 +59,7 @@ description: "讓 Manager 按交易敘述中的字詞，替你為匯入的銀行
 - 付款人：客戶 Blue Harbour Café
 - 行：賬目`Accounts receivable` → Blue Harbour Café
 
-Manager 隨後會把款項用於抵銷該客戶最早的未付發票。請參閱[收取貨款](/sales/getting-paid/)。
+Manager 隨後會把款項用於抵銷該客戶最早的未付發票。請參閱[收取款項](/sales/getting-paid/)。
 
 ## 多於一條規則相符時
 

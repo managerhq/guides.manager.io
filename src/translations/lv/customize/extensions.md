@@ -1,6 +1,7 @@
 ---
 title: "Paplašinājumi"
 description: "Papildinājumi, kas iestata jūsu valsts nodokļus, izveido kontu plānu, piedāvā dokumentu tēmas un vēl daudz ko citu."
+sourceHash: "388f8d754fd8"
 ---
 Paplašinājumi papildina Manager ar to, kas nav iebūvēts visiem: konkrētu valstu nodokļu iestatījumiem un deklarācijām, gataviem kontu plāniem, dokumentu noformējumiem un rīkiem īpašiem uzdevumiem.
 

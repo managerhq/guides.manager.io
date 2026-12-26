@@ -1,6 +1,7 @@
 ---
 title: "Eigendareikningar"
 description: "Fylgstu með því hvað hver eigandi hefur lagt inn í reksturinn, tekið út og unnið sér inn."
+sourceHash: "7187821dab87"
 ---
 Eigendareikningur skráir hlut eins eiganda í rekstrinum. Notaðu hann fyrir einstaklinga í eigin rekstri, sameigendur og aðila að sambærilegum rekstri sem eigendurnir reka sjálfir.
 

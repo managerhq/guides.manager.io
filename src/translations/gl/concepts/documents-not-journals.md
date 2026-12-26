@@ -2,6 +2,7 @@
 title: "Como leva Manager a contabilidade por ti"
 navTitle: "Como leva Manager a contabilidade"
 description: "Ti rexistras o que pasou como un recibo, un pagamento ou unha factura. Manager convérteo en partida dobre. Aquí vese como se conectan as dúas cousas."
+sourceHash: "1e9c951303ec"
 ---
 Os sistemas de contabilidade antigos, e a maioría dos manuais, parten do libro diario: escribes un asento e despois pásalo ao libro maior. Manager funciona ao revés. Ti rexistras **o que pasou**, co tipo de documento que unha empresa xa ten, e Manager deduce o asento.
 
@@ -18,7 +19,7 @@ Os sistemas de contabilidade antigos, e a maioría dos manuais, parten do libro 
 | Un provedor reduciu o que lle debes | Unha nota de débito | `Debit Notes` |
 | Alguén pagou un gasto da empresa do seu peto | Unha reclamación de gastos | `Expense Claims` |
 | Calculaches a paga dun empregado | Unha nómina | `Payslips` |
-| Calquera cousa que non encaixa en ningún outro sitio | Un asento de diario | `Journal Entries` |
+| Calquera cousa que non encaixa en ningún outro sitio | Un asento de diario (en Manager, «Entrada do xornal») | `Journal Entries` |
 
 Cada pestana actívase só cando a necesitas. Unha empresa que vende ao contado e non ten existencias podería usar `Bank and Cash Accounts`, `Receipts` e `Payments` e nada máis. Consulta [Escolle as túas pestanas](/start/tabs/).
 
@@ -28,28 +29,28 @@ Cada documento ten un patrón fixo. Uns poucos exemplos, cada un por un importe 
 
 **Un pagamento de alugueiro desde a conta bancaria**
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Alquiler | 100.00 | |
 | Efectivo e equivalentes de efectivo | | 100.00 |
 
 **Unha factura de venda por consultoría**
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar | 100.00 | |
 | Ingresos por consultoría | | 100.00 |
 
 **Un recibo dese cliente, que paga a factura**
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Efectivo e equivalentes de efectivo | 100.00 | |
 | Contas a cobrar | | 100.00 |
 
 Nos documentos só escolliches «que conta bancaria», «que cliente» e «que conta de ingresos ou de gastos». O outro lado viña dado polo tipo de documento.
 
-A lista completa está en [O que contabiliza cada transacción](/reference/postings/).
+A lista completa está en [Que contabiliza cada transacción](/reference/postings/).
 
 ## O libro maior está sempre ao día
 
@@ -63,9 +64,9 @@ Por esa liberdade Manager ten tamén unha [data de bloqueo](/accountants/lock-da
 
 ## Ver os asentos que hai detrás de calquera número
 
-Na pestana `Summary`, cada saldo é unha ligazón. Preme a cifra que hai á beira de `Accounts receivable` e Manager amosa quen debe o diñeiro. Preme o saldo dun cliente e amosa a lista das facturas e dos recibos que o compoñen. Preme a cifra que hai á beira dunha conta de gastos e ves todas as transaccións que contén, coas columnas `Debit` e `Credit`.
+Na pestana `Summary`, cada saldo é unha ligazón. Fai clic na cifra que hai á beira de `Accounts receivable` e Manager amosa quen debe o diñeiro. Fai clic no saldo dun cliente e amosa a lista das facturas e dos recibos que o compoñen. Fai clic na cifra que hai á beira dunha conta de gastos e ves todas as transaccións que contén, coas columnas `Debit` e `Credit`.
 
-Cando un número parece incorrecto, esta é a maneira de descubrir por que: prémeo, e segue premendo ata chegares ao documento.
+Cando un número parece incorrecto, esta é a maneira de descubrir por que: fai clic nel, e segue facendo clic ata chegares ao documento.
 
 ## Contas que nunca tes que crear
 
@@ -87,4 +88,4 @@ As contas de ingresos e de gastos deséñalas ti. Consulta [Plan de contas](/acc
 
 ## Cando Manager non sabe onde poñer algo
 
-Se gardas unha liña sen escoller unha conta, o importe vai a unha conta chamada `Suspense`. Aparece na pestana `Summary` só cando contén algo. Trátaa como unha lista de tarefas pendentes: preme o saldo, abre cada transacción e escolle a conta correcta. Unha contabilidade rematada non ten saldo en `Suspense`. Consulta [A conta «Temporal»](/accountants/suspense/).
+Se gardas unha liña sen escoller unha conta, o importe vai a unha conta chamada `Suspense`. Aparece na pestana `Summary` só cando contén algo. Trátaa como unha lista de tarefas pendentes: fai clic no saldo, abre cada transacción e escolle a conta correcta. Unha contabilidade rematada non ten saldo en `Suspense`. Consulta [A conta «Temporal»](/accountants/suspense/).

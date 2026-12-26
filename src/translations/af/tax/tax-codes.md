@@ -1,6 +1,7 @@
 ---
 title: "Belastingkodes"
 description: "Stel verkoopsbelasting, BTW of GST op. Koerse, saamgestelde belastings, omgekeerde heffing, en die rekening waarin belasting versamel."
+sourceHash: "c373a0837853"
 ---
 As jy verkoopsbelasting, BTW of GST hef, of die belasting op wat jy koop kan terugeis, vertel jy Manager daarvan met belastingkodes. 'n Belastingkode is 'n koers met 'n naam wat jy op 'n lyn van 'n transaksie plaas. Manager bereken dan die belasting en hou 'n lopende totaal van wat jy die belastingowerheid skuld.
 
@@ -110,7 +111,7 @@ Albei komponente word op die bedrag voor belasting bereken. As jou skema sy pers
 
 ## Afsonderlike belastingrekeninge
 
-By verstek boek elke kode na `Tax payable`. As jy afsonderlike saldo's nodig het, byvoorbeeld vir twee verskillende belastings wat aan twee owerhede betaal word, skep lasterekeninge in jou [rekeningplan](/accountants/chart-of-accounts/) en kies hulle in `Account` op die belastingkode.
+By verstek boek elke kode na `Tax payable`. As jy afsonderlike saldo's nodig het, byvoorbeeld vir twee verskillende belastings wat aan twee owerhede betaal word, skep lasterekeninge in jou [tabel van rekeninge](/accountants/chart-of-accounts/) en kies hulle in `Account` op die belastingkode.
 
 ## Laat belastingkodes hulself invul
 

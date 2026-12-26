@@ -2,6 +2,7 @@
 title: "Hoe Manager die boeke vir jou hou"
 navTitle: "Hoe Manager die boeke hou"
 description: "Jy teken aan wat gebeur het as 'n kwitansie, betaling of faktuur. Manager omskep dit in dubbelinskrywing. Hier is hoe die twee verband hou."
+sourceHash: "1e9c951303ec"
 ---
 Ouer rekeningkundige stelsels, en die meeste handboeke, begin by die joernaal: jy skryf 'n inskrywing en boek dit dan na die grootboek oor. Manager werk andersom. Jy teken aan **wat gebeur het**, met die soort dokument wat 'n besigheid reeds het, en Manager lei die inskrywing daaruit af.
 
@@ -87,4 +88,4 @@ Die inkomste- en uitgawerekeninge ontwerp jy self. Sien [Tabel van rekeninge](/a
 
 ## Wanneer Manager nie weet waar om iets te plaas nie
 
-As jy 'n lyn stoor sonder om 'n rekening te kies, gaan die bedrag na 'n rekening met die naam `Suspense`. Dit verskyn net op die oortjie `Summary` wanneer daar iets in is. Behandel dit as 'n doenlysie: klik op die saldo, maak elke transaksie oop en kies die regte rekening. 'n Voltooide stel boeke het geen saldo in `Suspense` nie. Sien [Die rekening Opskort](/accountants/suspense/).
+As jy 'n lyn stoor sonder om 'n rekening te kies, gaan die bedrag na 'n rekening met die naam `Suspense`. Dit verskyn net op die oortjie `Summary` wanneer daar iets in is. Behandel dit as 'n doenlysie: klik op die saldo, maak elke transaksie oop en kies die regte rekening. 'n Voltooide stel boeke het geen saldo in `Suspense` nie. Sien [Die Opskort-rekening](/accountants/suspense/).

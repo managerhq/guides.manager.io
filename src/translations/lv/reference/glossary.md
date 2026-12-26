@@ -1,6 +1,7 @@
 ---
 title: "Vārdnīca"
 description: "Grāmatvedības jēdzieni un Manager lietotie termini, katrs izskaidrots vienā vai divos teikumos."
+sourceHash: "d3977723109e"
 ---
 Termini, kas noformēti šādi: `this style`, ir nosaukumi, ko redzat Manager ekrānā.
 

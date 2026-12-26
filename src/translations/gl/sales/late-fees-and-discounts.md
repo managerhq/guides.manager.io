@@ -1,6 +1,7 @@
 ---
 title: "Recargas por atraso e descontos por pronto pagamento"
 description: "Cóbralles unha recarga aos clientes que pagan tarde e recompensa os que pagan cedo."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Recargas por pagamento atrasado
 
@@ -17,7 +18,7 @@ Manager non engade recargas ás agachadas. Calcula cales corresponden e pregúnt
 
 1. Abre a pestana `Late Payment Fees`. Se hai recargas que cobrar, Manager amosa un aviso co número de pendentes.
 2. Abre a lista de pendentes. Cada fila é unha factura vencida coa recarga que Manager calculou.
-3. Marca as que queiras cobrar e preme en `New Late Payment Fee`.
+3. Marca as que queiras cobrar e fai clic en `New Late Payment Fee`.
 
 Como se calcula a recarga:
 
@@ -45,7 +46,7 @@ Tamén podes introducir unha recarga á man: `New Late Payment Fee` e despois `D
 
 ### Que efecto ten
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar (o cliente, nesa factura) | 15.00 | |
 | Taxas de pago atrasado (ingreso) | | 15.00 |
@@ -70,7 +71,7 @@ Isto non é o mesmo que a columna `Discount` das liñas. Un desconto de liña ba
 
 O cliente paga o importe reducido dentro do prazo. Rexistra o recibo polo que realmente recibiches.
 
-A factura ten agora un pequeno saldo pendente: o desconto. Manager detecta que a factura se pagou dentro do prazo do desconto e inclúea como desconto pendente na pestana `Credit Notes`. Abre a lista de pendentes, marca a factura e preme en `New Credit Note`. A nota de crédito salda o importe restante e reduce os teus ingresos no importe do desconto.
+A factura ten agora un pequeno saldo pendente: o desconto. Manager detecta que a factura se pagou dentro do prazo do desconto e inclúea como desconto pendente na pestana `Credit Notes`. Abre a lista de pendentes, marca a factura e fai clic en `New Credit Note`. A nota de crédito salda o importe restante e reduce os teus ingresos no importe do desconto.
 
 Para ter dereito ao desconto, o cliente ten que ter pagado todo agás o desconto antes da data límite. Un pagamento parcial menor non dá dereito a el.
 
@@ -79,7 +80,7 @@ Unha factura de 300.00 máis un 10% de imposto suma 330.00 e ofrece un 5% se se 
 
 O cliente paga 313.50 o día 8. Rexistras un recibo de 313.50 contra a factura, co que quedan 16.50 pendentes. Manager inclúe a factura como desconto pendente. `New Credit Note` crea isto:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Ventas | 15.00 | |
 | Impostos por pagar | 1.50 | |

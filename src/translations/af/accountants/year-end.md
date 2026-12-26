@@ -2,6 +2,7 @@
 title: "Jaareinde en teruggehoue verdienste"
 description: "Manager het geen afsluitingsinskrywing nie. Hoe teruggehoue verdienste werk, wat om aan die einde van 'n finansiële jaar te doen, en 'n kontrolelys."
 navTitle: "Jaareinde"
+sourceHash: "44fa56712d7b"
 ---
 In baie rekeningkundige stelsels “sluit jy die jaar af”: 'n proses skuif die jaar se wins na teruggehoue verdienste en stel inkomste- en uitgawerekeninge terug op nul. Manager het nie so 'n proses nie, want dit het dit nie nodig nie.
 
@@ -33,7 +34,7 @@ Vir verslae skep jy 'n nuwe verslag, of kloon verlede jaar s'n en verander die d
 
 ## Om die jaar se wins afsonderlik van vroeër jare te sien
 
-Die balansstaat toon een syfer vir `Retained earnings`. Om te sien hoe dit saamgestel is, gebruik `Reports` → `Statement of Changes in Equity`. Vir teruggehoue verdienste toon dit die saldo aan die begin van die periode, die wins of verlies vir die periode, ander bewegings, en die saldo aan die einde.
+Die balansstaat toon een syfer vir `Retained earnings`. Om te sien hoe dit saamgestel is, gebruik `Reports` → `Statement of Changes in Equity`. Vir teruggehoue verdienste toon dit die saldo aan die begin van die tydperk, die wins of verlies vir die tydperk, ander bewegings, en die saldo aan die einde.
 
 ## Om wins na die eienaars te skuif
 
@@ -53,9 +54,9 @@ As jy die enigste eienaar is, is al die wins joune, en so ook alles in `Retained
 
 1. Gaan na `Settings` → `Chart of Accounts`, klik op `Edit` langs `Retained earnings` en herbenoem dit, byvoorbeeld na “Eienaarsekwiteit”.
 2. Wanneer jy geld in die besigheid sit, teken die kwitansie teen daardie rekening aan. Wanneer jy geld uithaal, teken die betaling daarteen aan.
-3. Gee daardie lyne 'n konsekwente beskrywing, soos “Onttrekkings” en “Fondse ingebring”.
+3. Gee daardie lyne 'n konsekwente beskrywing, soos “Onttrekkings” en “Fondse bygedrae”.
 
-Die balansstaat het dan 'n enkele ekwiteitslyn. Om te sien hoeveel jy vanjaar onttrek het, skep 'n `Statement of Changes in Equity` vir die jaar: bewegings op die rekening word volgens beskrywing getotaliseer, dus verskyn al die lyne met die beskrywing “Onttrekkings” as een syfer langs die jaar se wins.
+Die balansstaat het dan 'n enkele lyn onder eienaarsbelang. Om te sien hoeveel jy vanjaar onttrek het, skep 'n `Statement of Changes in Equity` vir die jaar: bewegings op die rekening word volgens beskrywing getotaliseer, dus verskyn al die lyne met die beskrywing “Onttrekkings” as een syfer langs die jaar se wins.
 
 Dit pas net by 'n besigheid met een eienaar. Met vennote of aandeelhouers moet jy elke persoon se deel ken, en dit is waarvoor [kapitaalrekeninge](/assets/capital-accounts/) is.
 
@@ -75,4 +76,4 @@ Dit pas net by 'n besigheid met een eienaar. Met vennote of aandeelhouers moet j
 | Stel die inkomstestaat, balansstaat en proefbalans op | [Finansiële state](/reports/financial-statements/) |
 | Maak 'n rugsteun en bewaar dit | [Rugsteun en herstel](/admin/backup/) |
 | Stel die sluitdatum op die jaareinddatum | [Sluitdatum](/accountants/lock-date/) |
-| Skuif die periode van `Summary` na die nuwe jaar | Hierbo |
+| Skuif die tydperk van `Summary` na die nuwe jaar | Hierbo |

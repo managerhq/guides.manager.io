@@ -1,11 +1,12 @@
 ---
 title: "Escolle as túas pestanas"
 description: "Unha empresa nova ten catro pestanas. Activa as demais a medida que as necesites. Cales escoller para os tipos de empresa máis habituais."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager pode facer moitas cousas, e a maioría das empresas só necesitan unha parte. Por iso unha empresa nova amosa catro pestanas que están sempre presentes:
 
 - `Summary`: a túa situación financeira e o teu beneficio dunha ollada.
-- `Journal Entries`: para os axustes contables.
+- `Journal Entries`: os asentos de diario, para os axustes contables.
 - `Reports`: todos os informes.
 - `Settings`: como está configurada a empresa.
 
@@ -13,9 +14,9 @@ Todo o demais actívase con `Customize`.
 
 ## Activar e desactivar pestanas
 
-1. Preme `Customize` debaixo das pestanas, á esquerda.
+1. Fai clic en `Customize` debaixo das pestanas, á esquerda.
 2. Marca as pestanas que queres.
-3. Preme `Update`.
+3. Fai clic en `Update`.
 
 Algunhas pestanas aparecen na lista só despois de marcares aquela da que dependen. `Receipts` e `Payments` necesitan `Bank and Cash Accounts`. `Sales Invoices` necesita `Customers`. `Credit Notes` necesita `Sales Invoices`.
 
@@ -61,7 +62,7 @@ Menos pestanas significa tamén un programa máis sinxelo en todo o demais. As c
 | `Bank Reconciliations` | Comprobar os teus rexistros cos extractos bancarios | `Bank and Cash Accounts` |
 | `Expense Claims` | Gastos da empresa que alguén pagou do seu peto | |
 | `Customers` | Persoas e empresas ás que lles vendes a crédito | |
-| `Sales Quotes` | Ofertas que lles envías aos clientes | `Customers` |
+| `Sales Quotes` | Orzamentos de venda: ofertas que lles envías aos clientes | `Customers` |
 | `Sales Orders` | Pedidos que fixeron os clientes | `Customers` |
 | `Sales Invoices` | Facturas que lles envías aos clientes | `Customers` |
 | `Credit Notes` | Reducións do que debe un cliente | `Sales Invoices` |

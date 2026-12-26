@@ -1,6 +1,7 @@
 ---
 title: "Finansinės ataskaitos"
 description: "Sukurkite pelno (nuostolių) ataskaitą, balansą, pinigų srautų ataskaitą ir nuosavo kapitalo pokyčių ataskaitą su palyginamaisiais stulpeliais."
+sourceHash: "3a6493047119"
 ---
 Finansinės ataskaitos yra ataskaitos, kurias teikiate savininkams, bankams ir mokesčių administratoriams. Jos yra skirtuke `Reports`, po antrašte `Financial Statements`.
 

@@ -1,8 +1,9 @@
 ---
 title: "Nóminas"
 description: "Configura os elementos de nómina, crea unha nómina, paga ao empregado e ingresa o que deduciches. Cun exemplo práctico."
+sourceHash: "594e5123bd7a"
 ---
-Unha nómina indica o que gañou un empregado nun período de pago, o que se lle descontou e o que cobra. Nos teus libros rexistra o custo salarial e o que lles debes ao empregado, á administración tributaria e a outros.
+Unha nómina indica o que gañou un empregado nun período de pagamento, o que se lle descontou e o que cobra. Nos teus libros rexistra o custo salarial e o que lles debes ao empregado, á administración tributaria e a outros.
 
 Unha nómina non move diñeiro. Pagar ao empregado é un paso á parte.
 
@@ -12,7 +13,7 @@ Manager non coñece as táboas do imposto sobre a renda nin os tipos da segurida
 
 ## 1. Configura os elementos de nómina
 
-Os elementos de nómina son as pezas básicas: os tipos de ganancias, deducións e contribucións que aparecen nas túas nóminas. Configúraos unha soa vez en `Settings` → `Payslip Items`.
+Os elementos de nómina son as pezas básicas: os tipos de retribucións (en Manager, «Gañancias»), deducións e contribucións que aparecen nas túas nóminas. Configúraos unha soa vez en `Settings` → `Payslip Items`.
 
 | Tipo | Que é | Exemplos | Ti escolles |
 |---|---|---|---|
@@ -40,7 +41,7 @@ Activa `Payslips` con `Customize`. Fai clic en `New Payslip`.
 
 | Campo | Que introducir |
 |---|---|
-| `Date` | A data de pago, ou o último día do período de pago |
+| `Date` | A data de pagamento, ou o último día do período de pagamento |
 | `Reference` | Opcional |
 | `Employee` | Para quen é |
 | `Description` | Por exemplo «Salario de marzo» |
@@ -51,9 +52,9 @@ Activa `Payslips` con `Customize`. Fai clic en `New Payslip`.
 
 Fai clic en `Create`. A nómina mostra `Gross pay`, `Deduction`, `Net pay` e `Contribution`.
 
-- **Salario bruto** = total de ganancias
-- **Pago neto** = salario bruto − deducións. É o que cobra o empregado.
-- **As contribucións** non cambian o pago neto.
+- **Salario bruto** = total de retribucións
+- **Salario neto** (en Manager, «Pago Neto») = salario bruto − deducións. É o que cobra o empregado.
+- **As contribucións** non cambian o salario neto.
 
 ## 3. Exemplo práctico
 
@@ -64,12 +65,12 @@ Maria gaña 3,000 ao mes. Reteslle 450 de imposto sobre a renda e 150 para a sú
 | Gañancias: Salario | 3,000.00 |
 | Dedución: Imposto sobre a renda | 450.00 |
 | Dedución: Pensión (empregado) | 150.00 |
-| **Pago neto** | **2,400.00** |
+| **Salario neto** | **2,400.00** |
 | Contribución: Pensión (empresa) | 240.00 |
 
 O que lles fai a nómina ás túas contas:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Soldos e salarios | 3,000.00 | |
 | Achegas da empresa a pensións | 240.00 | |
@@ -81,19 +82,19 @@ O teu custo salarial do mes é 3,240. Débeslle 2,400 a Maria, 450 á administra
 
 ## 4. Paga ao empregado
 
-Hai tres maneiras de iniciar o pago. Todas rematan no mesmo asento.
+Hai tres maneiras de iniciar o pagamento. Todas rematan no mesmo asento.
 
 | Situación | Fai isto |
 |---|---|
-| Unha nómina dun empregado | Abre a nómina e fai clic en `Copy to` → `New Payment`. A liña énchese con `Employee clearing account`, o empregado e o pago neto. Escolle a conta bancaria en `Paid from` |
-| Todos á vez, o día de pago | Na pestana `Employees` abre `Amount to pay` e fai clic en `New Payment`. O pago ten unha liña por cada empregado ao que lle debes, co importe debido. En `Payee`, introduce algo como «Nóminas» |
+| Unha nómina dun empregado | Abre a nómina e fai clic en `Copy to` → `New Payment`. A liña énchese con `Employee clearing account`, o empregado e o salario neto. Escolle a conta bancaria en `Paid from` |
+| Todos á vez, o día de pagamento | Na pestana `Employees` abre `Amount to pay` e fai clic en `New Payment`. O pagamento ten unha liña por cada empregado ao que lle debes, co importe debido. En `Payee`, introduce algo como «Nóminas» |
 | Á man | `Payments` → `New Payment`. `Paid from`: a túa conta bancaria. Liña: `Account` `Employee clearing account` e despois o empregado. Importe: o que pagas |
 
 Se lle debes a un empregado máis dunha nómina, ou tamén reclamacións de gastos, paga todo o seu saldo nunha soa liña. Fai clic no saldo na pestana `Employees` para ver de que se compón.
 
-Rexistrar un pago non envía diñeiro. Fai ademais as transferencias bancarias, escribe os cheques ou enche os sobres da paga.
+Rexistrar un pagamento non envía diñeiro. Fai ademais as transferencias bancarias, escribe os cheques ou enche os sobres da paga.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Conta de compensación de empregado (Maria) | 2,400.00 | |
 | Efectivo e equivalentes de efectivo | | 2,400.00 |
@@ -101,12 +102,12 @@ Rexistrar un pago non envía diñeiro. Fai ademais as transferencias bancarias, 
 O saldo de Maria volve estar a cero.
 
 ::: warning Non rexistres os salarios pagados como gasto
-O gasto xa o rexistrou a nómina. Se o pago tamén vai a «Salarios», o teu custo salarial duplícase e `Employee clearing account` non para de medrar. Os pagos ao persoal van a `Employee clearing account`.
+O gasto xa o rexistrou a nómina. Se o pagamento tamén vai a «Salarios», o teu custo salarial duplícase e `Employee clearing account` non para de medrar. Os pagamentos ao persoal van a `Employee clearing account`.
 :::
 
 ## 5. Ingresa as deducións
 
-Cando pagues á administración tributaria, rexistra un pago a «Retencións fiscais a pagar». Cando pagues ao fondo de pensións, rexistra un pago a «Pensións a pagar». Esas contas deberían volver a cero despois de cada pago.
+Cando pagues á administración tributaria, rexistra un pagamento a «Retencións fiscais a pagar». Cando pagues ao fondo de pensións, rexistra un pagamento a «Pensións a pagar». Esas contas deberían volver a cero despois de cada pagamento.
 
 ## Nóminas que se repiten
 
@@ -114,18 +115,18 @@ Para o persoal con salario fixo, que ten a mesma nómina cada mes, configura unh
 
 ## Enviar as nóminas
 
-Desde a pantalla de visualización dunha nómina usa `Print`, `PDF` ou `Email`. Para imprimir dunha vez todas as nóminas dun período de pago, usa `Batch View` na pestana `Payslips`.
+Desde a pantalla de visualización dunha nómina usa `Print`, `PDF` ou `Email`. Para imprimir dunha vez todas as nóminas dun período de pagamento, usa `Batch View` na pestana `Payslips`.
 
 ## Proxectos e divisións
 
-As liñas de ganancias poden levar un `Project` e unha `Division`, de modo que o custo salarial se poida imputar a un traballo ou a un departamento.
+As liñas de retribucións poden levar un `Project` e unha `Division`, de modo que o custo salarial se poida imputar a un traballo ou a un departamento.
 
 ## Preguntas frecuentes
 
-**A un empregado pagóuselle un importe incorrecto.** Edita a nómina. O seu saldo mostra a diferenza, que liquidas co seguinte pago.
+**A un empregado pagóuselle un importe incorrecto.** Edita a nómina. O seu saldo mostra a diferenza, que liquidas co seguinte pagamento.
 
-**Paga de vacacións, baixa por enfermidade, complementos.** Crea un elemento de ganancias para cada tipo que queiras ver por separado nas nóminas e en `Payslip Summary`.
+**Paga de vacacións, baixa por enfermidade, complementos.** Crea un elemento de retribución para cada tipo que queiras ver por separado nas nóminas e en `Payslip Summary`.
 
-**Retribucións en especie que tributan pero non se pagan en diñeiro.** Engádeas como un elemento de ganancias e desconta o mesmo importe cun elemento de dedución, de modo que o pago neto non cambie e os totais para os impostos sexan correctos.
+**Retribucións en especie que tributan pero non se pagan en diñeiro.** Engádeas como un elemento de retribución e desconta o mesmo importe cun elemento de dedución, de modo que o salario neto non cambie e os totais para os impostos sexan correctos.
 
 **Contratistas.** Un contratista que che factura é un provedor, non un empregado.

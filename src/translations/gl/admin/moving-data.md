@@ -2,12 +2,13 @@
 title: "Mover unha empresa, e onde están os teus datos"
 navTitle: "Mover unha empresa"
 description: "Onde garda Manager os teus datos, como mover unha empresa a outro ordenador ou a outra edición e como compartila co teu contable."
+sourceHash: "5a6219c20207"
 ---
 ## Onde están os teus datos
 
 Cada empresa é un ficheiro coa extensión `.manager`, que leva o nome da empresa. Todas as edicións usan o mesmo formato.
 
-Nas edicións de escritorio e de servidor os ficheiros están nun **cartafol de datos**. Por defecto é un cartafol chamado `Manager.io` dentro do teu cartafol Documentos.
+Nas edicións de escritorio e de servidor os ficheiros están nun **cartafol de datos**. De forma predeterminada é un cartafol chamado `Manager.io` dentro do teu cartafol Documentos.
 
 | Dentro do cartafol de datos | Contén |
 |---|---|
@@ -22,7 +23,7 @@ As instalacións de versións anteriores poden ter os datos no cartafol de datos
 
 ### Cambiar o cartafol de datos (escritorio)
 
-Usa o menú: `File` → `Change Data Folder...`. Escolle o cartafol e reinicia Manager. `File` → `Reset Data Folder` volve ao cartafol por defecto.
+Usa o menú: `File` → `Change Data Folder...`. Escolle o cartafol e reinicia Manager. `File` → `Reset Data Folder` volve ao cartafol predeterminado.
 
 Cambiar o cartafol non move os teus ficheiros. Copia ti mesmo o contido do cartafol antigo ao novo, con Manager pechado.
 
@@ -34,7 +35,7 @@ Sincronizar o cartafol de datos dáche unha copia noutro lugar. Non converte Man
 
 ## Mover unha empresa a outro ordenador
 
-1. No ordenador antigo: abre a empresa, preme en `Backup`, marca `Attachments` se os usas e garda o ficheiro.
+1. No ordenador antigo: abre a empresa, fai clic en `Backup`, marca `Attachments` se os usas e garda o ficheiro.
 2. Leva o ficheiro ao ordenador novo.
 3. No ordenador novo: instala Manager, despois vai a `Add Business` → `Import Business` e escolle o ficheiro.
 
@@ -71,13 +72,13 @@ Para probar algo arriscado, ou para comezar unha empresa nova coa mesma configur
 
 1. Fai unha copia de seguridade.
 2. Impórtaa. Chega como unha segunda empresa cun número despois do nome.
-3. Cámbialle o nome: ábrea e preme en `Rename`, ao lado do nome, na parte superior.
+3. Cámbialle o nome: ábrea e fai clic en `Rename`, ao lado do nome, na parte superior.
 
 En `Extensions` hai tamén unha ferramenta para copiar a configuración, sen as transaccións, dunha empresa a outra.
 
 ## Cambiar o nome dunha empresa
 
-Ábrea e preme en `Rename`, ao lado do seu nome. O ficheiro do disco tamén cambia de nome.
+Ábrea e fai clic en `Rename`, ao lado do seu nome. O ficheiro do disco tamén cambia de nome.
 
 Isto só cambia o nome na lista `Businesses`. O nome que se imprime nas facturas e nos informes é `Business Name`, en `Settings` → `Business Details`, e cámbiase alí. Ningún dos dous cambios toca os teus datos contables nin as copias de seguridade que fixeches antes.
 

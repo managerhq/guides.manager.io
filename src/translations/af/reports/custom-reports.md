@@ -2,6 +2,7 @@
 title: "Pasgemaakte verslae en gevorderde navrae"
 navTitle: "Pasgemaakte verslae"
 description: "Bou jou eie verslag uit die grootboek, of jou eie aansig van enige lys, deur kolomme, filters, sortering en groepering te kies."
+sourceHash: "1ab2f21e90d6"
 ---
 Wanneer geen ingeboude verslag jou vraag beantwoord nie, het Manager twee gereedskapstukke waarmee jy jou eie kan ontwerp. Hulle gebruik dieselfde vier boublokke:
 
@@ -17,7 +18,7 @@ Wanneer geen ingeboude verslag jou vraag beantwoord nie, het Manager twee gereed
 | | Pasgemaakte verslae | Gevorderde navrae |
 |---|---|---|
 | Werk met | Grootboektransaksies: elke boeking in die besigheid | Die rye van een oortjie, soos verkoopsfakture of kliënte |
-| Te vinde by | `Reports` → `Custom Reports` | Die afrollys langs `Search` op enige lys |
+| Te vinde by | `Reports` → `Custom Reports` | Die aftreklys langs `Search` op enige lys |
 | Goed vir | “Uitgawes per verskaffer”, “verkope per projek en maand” | “Onbetaalde fakture bo 1,000”, “kliënte in een stad” |
 
 ## Gevorderde navrae
@@ -27,13 +28,13 @@ Wanneer geen ingeboude verslag jou vraag beantwoord nie, het Manager twee gereed
 ### Skep een
 
 1. Maak die oortjie oop, byvoorbeeld `Sales Invoices`.
-2. Maak die afrollys langs die blokkie `Search` oop en klik op `New Advanced Query`.
+2. Maak die aftreklys langs die blokkie `Search` oop en klik op `New Advanced Query`.
 3. Gee dit 'n naam in `Name`.
 4. Kies die kolomme in `Select`.
 5. Voeg opsioneel voorwaardes, sortering en groepering by.
 6. Klik op `Create`.
 
-Die navraag word vir daardie oortjie gestoor. Kies dit uit dieselfde afrollys wanneer jy dit ook al nodig het.
+Die navraag word vir daardie oortjie gestoor. Kies dit uit dieselfde aftreklys wanneer jy dit ook al nodig het.
 
 ### Voorwaardes
 

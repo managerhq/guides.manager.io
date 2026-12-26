@@ -2,6 +2,7 @@
 title: "Nematerijalna imovina i amortizacija"
 navTitle: "Nematerijalna imovina"
 description: "Softver, licence, patenti i goodwill. Ista ideja kao kod stalnih sredstava, za ono što se ne može dotaknuti."
+sourceHash: "d767ff305c8a"
 ---
 Nematerijalna imovina je nešto vrijedno što nema fizički oblik i traje duže od godinu dana: kupljeni softver, licenca, patent, zaštitni znak, naknada za franšizu, goodwill nastao kupovinom firme.
 
@@ -10,7 +11,7 @@ Kao i kod stalnog sredstva, njen trošak se raspoređuje na vijek upotrebe. To s
 | Stalna sredstva | Nematerijalna imovina |
 |---|---|
 | Kartica `Fixed Assets` | Kartica `Intangible Assets` |
-| Kartica `Depreciation Entries` | Kartica `Amortization Entries` |
+| Kartica `Depreciation Entries` (za stalna sredstva) | Kartica `Amortization Entries` (za nematerijalnu imovinu; Manager obje zove isto) |
 | `Fixed assets, at cost` | `Intangible assets, at cost` |
 | `Fixed assets, accumulated depreciation` | `Intangible assets, accumulated amortization` |
 | `Fixed assets - depreciation` | `Intangible assets - amortization` |

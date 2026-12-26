@@ -1,6 +1,7 @@
 ---
 title: "Skattkóðar"
 description: "Settu upp söluskatt, virðisaukaskatt (VSK) eða GST. Skatthlutföll, samsettir skattar, öfug skattskylda og lykillinn sem skatturinn safnast á."
+sourceHash: "c373a0837853"
 ---
 Ef þú innheimtir söluskatt, virðisaukaskatt (VSK) eða GST, eða getur fengið skattinn af því sem þú kaupir endurgreiddan, lætur þú Manager vita af því með skattkóðum (á skjánum í Manager heita þeir „VSK%“). Skattkóði er skatthlutfall með heiti sem þú setur á línu í færslu. Manager reiknar þá skattinn og heldur utan um hvað þú skuldar skattyfirvöldum hverju sinni.
 

@@ -2,6 +2,7 @@
 title: "Kiekiai, kuriuos seka Manager"
 navTitle: "Kiekių rūšys"
 description: "„Turimas kiekis“, „Priklausantis kiekis“, „Kiekis pristatyti“, „Reikalingas kiekis“, „Rezervuotas kiekis“ ir kiti. Ką kiekvienas reiškia, kas jį keičia, ir simuliatorius, kuriuo galite tai išbandyti."
+sourceHash: "7a78d14c9cc2"
 ---
 Dauguma atsargų apskaitos sistemų kiekvienai prekei saugo vieną skaičių: kiek jos yra. Manager saugo kelis, nes į klausimą „kiek turime?“ galima sąžiningai atsakyti ne vienaip.
 

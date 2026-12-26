@@ -1,6 +1,7 @@
 ---
 title: "Visi nustatymai"
 description: "Žinynas: viskas, kas yra skirtuke „Nustatymai“, rodoma tvarka, su paaiškinimu, ką tai daro, ir vadovu, kuriame tai aprašyta."
+sourceHash: "6cd77df801e3"
 ---
 Skirtuke `Settings` plytelės rodomos abėcėlės tvarka. Naudojamos yra viršuje; tos, kurių dar nenaudojote, rodomos blankiau po linija. Kai kurios atsiranda tik tada, kai įjungtas skirtukas, nuo kurio jos priklauso.
 

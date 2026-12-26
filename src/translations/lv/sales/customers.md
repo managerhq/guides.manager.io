@@ -1,6 +1,7 @@
 ---
 title: "Klienti"
 description: "Pievienojiet personas un uzņēmumus, kam pārdodat ar pēcapmaksu, noskaidrojiet, cik katrs ir parādā, un sūtiet izrakstus."
+sourceHash: "66e975dfe4be"
 ---
 Klients programmā Manager ir tas, kam jūs izrakstāt rēķinus un kas maksā vēlāk. Pircējam, kurš samaksā uzreiz, klienta kartīte nav vajadzīga: reģistrējiet [kvīti](/banking/receipts-and-payments/) un ierakstiet viņa vārdu.
 
@@ -15,7 +16,7 @@ Atveriet cilni `Customers`, noklikšķiniet uz `New Customer`, aizpildiet veidla
 | `Name` | Klienta vārds vai nosaukums, ko drukā uz dokumentiem |
 | `Code` | Nav obligāts. Izvēloties klientu, vārda vietā varat ierakstīt kodu |
 | `Credit limit` | Lielākā summa, kādu esat gatavs ļaut klientam būt parādā. Manager rāda, cik liels kredīts vēl atlicis. Tas neliedz izrakstīt rēķinus virs limita |
-| `Currency` | Redzams, ja izmantojat ārvalstu valūtas. Visi šī klienta piedāvājumi, pasūtījumi, rēķini un kredītrēķini (ekrānā „Kredīta piezīmes”) tad ir šajā valūtā |
+| `Currency` | Redzams, ja izmantojat ārvalstu valūtas. Visi šī klienta piedāvājumi, pasūtījumi, rēķini un kredītrēķini (ekrānā „Kredīta Piezīmes”) tad ir šajā valūtā |
 | `Billing address` | Tiek automātiski ierakstīta piedāvājumos, pasūtījumos, rēķinos un kredītrēķinos |
 | `Delivery address` | Tiek ierakstīta piegādes pavadzīmēs (ekrānā „Piegādes piezīme”). Redzama, ja izmantojat cilni `Delivery Notes` |
 | `Email` | Tiek izmantots, kad dokumentu klientam nosūtāt pa e-pastu |

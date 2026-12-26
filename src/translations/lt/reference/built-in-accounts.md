@@ -1,6 +1,7 @@
 ---
 title: "Integruotosios sąskaitos"
 description: "Žinynas: visos sąskaitos, kurias Manager sukuria pati, kur jos yra, dėl ko atsiranda ir kam skirtos."
+sourceHash: "1efad2ad0ded"
 ---
 Kai pradedate naudotis funkcijomis, Manager pati prideda sąskaitų į jūsų [sąskaitų planą](/accountants/chart-of-accounts/). Jas galite pervadinti, suteikti joms kodą ir perkelti į kitą grupę. Ištrinti jų negalite, kol naudojama funkcija, kuriai jų reikia. Kai funkcija nebenaudojama, jos išnyksta.
 

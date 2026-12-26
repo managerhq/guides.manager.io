@@ -1,10 +1,11 @@
 ---
 title: "銀行及現金賬戶"
 description: "加入你的銀行賬戶、收銀機現金和信用卡，並了解 Manager 為每個賬戶顯示的各項結餘。"
+sourceHash: "cf1b30d7cb99"
 ---
 在 Manager 中，銀行或現金賬戶泛指企業存放款項的任何地方：往來賬戶、儲蓄賬戶、收銀機、零用現金、PayPal 之類的支付服務，或者信用卡。Manager 以同一方式處理它們。
 
-如果尚未啟用`Bank and Cash Accounts`標籤，請用`Customize`把它開啟。
+如果尚未啟用`Bank and Cash Accounts`標籤頁，請用`Customize`把它開啟。
 
 ## 新增賬戶
 
@@ -26,26 +27,26 @@ description: "加入你的銀行賬戶、收銀機現金和信用卡，並了解
 新賬戶的結餘為零。要輸入賬戶內原有的款項，請前往`Settings` → `Starting Balances` → `Bank and Cash Accounts`。請參閱[開始結餘](/accountants/starting-balances/)。
 
 ::: note 只加入屬於企業的賬戶
-只是偶爾用於業務的私人銀行賬戶或私人信用卡，不要加入。用它購買的東西，應改為記錄成[開支報銷](/purchases/expense-claims/)。
+只是偶爾用於企業的私人銀行賬戶或私人信用卡，不要加入。用它購買的東西，應改為記錄成[開支報銷](/purchases/expense-claims/)。
 :::
 
 加入第一個賬戶時，賬目表會多出兩個賬目：`Cash & cash equivalents`，它在資產負債表上合計你所有的銀行及現金賬戶；以及`Inter Account Transfers`，說明見[賬戶之間的轉賬](/banking/transfers/)。
 
 ## 款項的收與付
 
-有三個標籤用來記錄銀行或現金賬戶的款項變動：
+有三個標籤頁用來記錄銀行或現金賬戶的款項變動：
 
-| 標籤 | 記錄內容 |
+| 標籤頁 | 記錄內容 |
 |---|---|
 | `Receipts` | 收到的款項 |
 | `Payments` | 付出的款項 |
 | `Inter Account Transfers` | 由你的一個賬戶轉到另一個賬戶的款項 |
 
-請參閱[收款與付款](/banking/receipts-and-payments/)。
+請參閱[收款及付款](/banking/receipts-and-payments/)。
 
-## 各個欄目
+## 各欄
 
-| 欄目 | 含義 |
+| 欄 | 含義 |
 |---|---|
 | `Uncategorized Receipts`、`Uncategorized Payments` | 匯入後仍未選定賬目的交易。按一下數字便可處理 |
 | `Cleared balance` | 銀行已處理的交易的總數。這個數字應與銀行月結單相符 |
@@ -54,7 +55,7 @@ description: "加入你的銀行賬戶、收銀機現金和信用卡，並了解
 | `Actual balance` | `Cleared balance` + `Pending deposits` − `Pending withdrawals`。即所有交易都過賬後賬戶內會有的金額，也就是你賬簿上的結餘 |
 | `Last Bank Reconciliation` | 這個賬戶最近一次對賬的日期 |
 
-用`Edit columns`選擇要顯示哪些欄目。
+用`Edit columns`選擇要顯示哪些欄。
 
 ## 待定與已結算
 
@@ -73,7 +74,7 @@ description: "加入你的銀行賬戶、收銀機現金和信用卡，並了解
 
 ### 待定交易結算之後
 
-在`Bank and Cash Accounts`標籤，按一下該賬戶在`Pending deposits`或`Pending withdrawals`下的數字。Manager 會列出仍在等候的交易。在已到達銀行的那一筆按`Edit`，然後輸入月結單上的日期。
+在`Bank and Cash Accounts`標籤頁，按一下該賬戶在`Pending deposits`或`Pending withdrawals`下的數字。Manager 會列出仍在等候的交易。在已到達銀行的那一筆按`Edit`，然後輸入月結單上的日期。
 
 ## 現金賬戶
 
@@ -98,7 +99,7 @@ description: "加入你的銀行賬戶、收銀機現金和信用卡，並了解
 | 包括在`Cash & cash equivalents`之內，並把它減少 | 甚麼都不用做。這是預設方式 | 一眼看出清還卡數後還剩多少錢 |
 | 列為負債 | 在負債之下為銀行賬戶建立一個自訂統制賬目，例如稱為「信用卡」，然後在信用卡的`Control account`選擇它。請參閱[統制賬目](/accountants/control-accounts/) | 把你擁有的和你欠下的分開來看。如果你不是每月清還卡數，這個方法較好 |
 
-在`Bank and Cash Accounts`標籤，無論採用哪種方法，信用卡的結餘都是負數。在`Summary`標籤的負債之下，同一結餘則顯示為正數的欠款。
+在`Bank and Cash Accounts`標籤頁，無論採用哪種方法，信用卡的結餘都是負數。在`Summary`標籤頁的負債之下，同一結餘則顯示為正數的欠款。
 
 ## 匯入月結單，不必逐筆輸入
 

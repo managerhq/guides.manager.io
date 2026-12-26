@@ -1,6 +1,7 @@
 ---
 title: "Visi iestatījumi"
 description: "Uzziņa: viss, kas atrodas cilnē „Iestatījumi”, tādā secībā, kā tas redzams, ar skaidrojumu, ko katrs iestatījums dara, un ceļvedi, kurā tas aprakstīts."
+sourceHash: "6cd77df801e3"
 ---
 Cilnē `Settings` flīzes ir sakārtotas alfabēta secībā. Tās, kuras tiek izmantotas, atrodas augšā; tās, kuras vēl neesat izmantojis, ir pelēkotas un atrodas zem līnijas. Dažas parādās tikai tad, kad ir ieslēgta cilne, no kuras tās ir atkarīgas.
 

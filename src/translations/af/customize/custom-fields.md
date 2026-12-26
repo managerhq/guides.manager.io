@@ -1,6 +1,7 @@
 ---
 title: "Pasgemaakte velde"
 description: "Voeg jou eie velde by vorms: 'n bestelnommer op fakture, 'n belastingnommer by kliënte, 'n reeksnommer op lynitems."
+sourceHash: "5227818c96b7"
 ---
 Manager se vorms bevat die velde wat elke besigheid nodig het. Met pasgemaakte velde voeg jy dié by wat net jou besigheid nodig het.
 
@@ -28,7 +29,7 @@ Gaan na `Settings` → `Custom Fields`. Die velde is volgens soort gegroepeer:
 
 Maak die soort oop wat jy wil hê en klik `New Custom Field`.
 
-| Instelling | Wat dit doen |
+| Verstelling | Wat dit doen |
 |---|---|
 | `Name` | Die byskrif op die vorm |
 | `Placement` | Op watter vorms die veld verskyn. Een veld kan op verskeie vorms geplaas word: 'n veld “Belastingnommer” by kliënte sowel as verskaffers |

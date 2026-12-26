@@ -2,6 +2,7 @@
 title: "Óefnislegar eignir og afskriftir þeirra"
 navTitle: "Óefnislegar eignir"
 description: "Hugbúnaður, leyfi, einkaleyfi og viðskiptavild. Sama hugmynd og með rekstrarfjármuni, fyrir það sem ekki er hægt að snerta."
+sourceHash: "d767ff305c8a"
 ---
 Óefnisleg eign er eitthvað verðmætt sem hefur ekkert efnislegt form og endist lengur en eitt ár: keyptur hugbúnaður, leyfi, einkaleyfi, vörumerki, sérleyfisgjald, viðskiptavild við kaup á rekstri.
 
@@ -10,7 +11,7 @@ Líkt og með rekstrarfjármuni er kostnaðarverði hennar dreift á nýtingart�
 | Rekstrarfjármunir | Óefnislegar eignir |
 |---|---|
 | Flipinn `Fixed Assets` | Flipinn `Intangible Assets` |
-| Flipinn `Depreciation Entries` | Flipinn `Amortization Entries` |
+| Flipinn `Depreciation Entries` (fyrir rekstrarfjármuni) | Flipinn `Amortization Entries` (fyrir óefnislegar eignir; Manager sýnir sama heiti á báðum) |
 | `Fixed assets, at cost` | `Intangible assets, at cost` |
 | `Fixed assets, accumulated depreciation` | `Intangible assets, accumulated amortization` |
 | `Fixed assets - depreciation` | `Intangible assets - amortization` |

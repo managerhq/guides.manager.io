@@ -1,6 +1,7 @@
 ---
 title: "Cálculo do custo do inventario"
 description: "Como calcula Manager o que che custaron as mercadorías que vendiches. O custo medio, os custos unitarios e a corrección do custo do inventario que tes que executar."
+sourceHash: "88594c6d35e8"
 ---
 Cando vendes un artigo, Manager necesita saber canto che custou, para poder mostrar o beneficio. Se compraches o mesmo artigo a prezos distintos ao longo do tempo, que prezo se aplica?
 
@@ -24,7 +25,7 @@ Cousas nas que fixarse:
 
 ## Onde garda Manager o custo: os custos unitarios
 
-Manager almacena o custo por unidade de cada artigo como unha lista con datas, en `Settings` → `Inventory Unit Costs`. Cada entrada ten unha `Date`, un `Inventory Item` e un `Unit cost` na túa moeda base.
+Manager almacena o custo unitario de cada artigo como unha lista con datas, en `Settings` → `Inventory Unit Costs`. Cada entrada ten unha `Date`, un `Inventory Item` e un `Unit cost` na túa moeda base.
 
 Cando vendes un artigo, o dás de baixa ou o usas en produción, Manager busca o custo unitario do artigo **na data da transacción ou antes dela** e usa o máis recente. Unha entrada segue en vigor ata que a substitúe outra con data posterior.
 
@@ -74,7 +75,7 @@ Respecta a [data de bloqueo](/accountants/lock-date/): os custos unitarios dun p
 
 `Inventory Cost Correction` crea un custo unitario para o artigo: 15 de marzo, 6.00. A venda do 15 de marzo contabilízase entón así:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar | 96.00 | |
 | Inventario - vendas | | 96.00 |
@@ -87,11 +88,11 @@ Ata que a executes, o artigo non ten custo unitario e as dúas últimas liñas s
 
 | Documento | Efecto no custo |
 |---|---|
-| Factura de compra, pago ou reclamación de gastos co artigo | Suma a `Inventory on hand` o importe da liña, convertido á moeda base á taxa de cambio do documento |
+| Factura de compra, pagamento ou reclamación de gastos co artigo | Suma a `Inventory on hand` o importe da liña, convertido á moeda base ao tipo de cambio do documento |
 | `Freight-in` nunha factura de compra | Suma os portes, os aranceis e custos semellantes aos artigos de inventario desa factura, repartidos en proporción ao valor de cada liña |
 | Unha liña de compra co artigo e a `Qty` baleira | Suma o importe ao valor do artigo sen cambiar a cantidade. Consulta [Gastos de envío facturados por un terceiro](#freight-billed-by-someone-else) |
 | Nota de débito | Resta o importe devolto |
-| Orde de produción | O custo do artigo rematado é o dos materiais usados máis calquera outro custo que engadas. Consulta [Kits e produción](/inventory/kits-and-production/) |
+| Orde de produción | O custo do artigo rematado é o dos materiais usados máis calquera outro custo que engadas. Consulta [Kits e ordes de produción](/inventory/kits-and-production/) |
 | Saldo inicial | Cantidade en propiedade × o custo medio que introduzas |
 
 O imposto que podes recuperar non forma parte do custo.
@@ -107,7 +108,7 @@ Unha factura de compra ten dúas liñas: o artigo A por 600 e o artigo B por 400
 
 `Freight-in` só funciona cando os portes están na mesma factura de compra que as mercadorías. Moitas veces non é así: unha empresa de transporte, un axente de alfándegas ou a propia alfándega factúranche por separado, ou págaslles no momento.
 
-Engade ti eses custos aos artigos. Na factura de compra ou no pago do transporte:
+Engade ti eses custos aos artigos. Na factura de compra ou no pagamento do transporte:
 
 1. Engade unha liña e escolle o artigo de inventario ao que corresponde o custo.
 2. Borra o campo `Qty`, de modo que quede baleiro.
@@ -145,5 +146,5 @@ O informe `Inventory Costing Calculation Worksheet` pode valorar as túas existe
 - A corrección percorre cada artigo cronoloxicamente, leva a cantidade e o valor acumulados, fixa o custo unitario de cada día con saídas en valor ÷ cantidade e funde os custos iguais consecutivos. Itera para que as cadeas de ordes de produción converxan.
 - As saídas que deixarían a cantidade por debaixo de cero valóranse cando entradas posteriores restablecen unha cantidade non negativa.
 - No momento de xerar un informe, se un artigo ten unha cantidade en propiedade cero ou negativa e un valor residual, ese valor trasládase a `Negative inventory clearing`. Consulta [Problemas de inventario](/inventory/troubleshooting/).
-- `Inventory Value Summary` debe coincidir coas contas de control do inventario no balance.
+- `Inventory Value Summary` debe coincidir coas contas de control do inventario no balance de situación.
 :::

@@ -1,6 +1,7 @@
 ---
 title: "Setja upp gjaldmiðla"
 description: "Stilltu grunngjaldmiðilinn, bættu við erlendum gjaldmiðlum og skráðu gengi."
+sourceHash: "679d68fe80f9"
 ---
 Stillingar gjaldmiðla eru undir `Settings` → `Currencies`. Þær skiptast í þrjá hluta: `Base Currency`, `Foreign Currencies` og `Exchange Rates`.
 

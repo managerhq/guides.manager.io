@@ -1,6 +1,7 @@
 ---
 title: "Grondbeginsels van voorraad"
 description: "Wat 'n voorraaditem is, hoe om een te skep, en wat gebeur wanneer jy dit koop en verkoop."
+sourceHash: "8b1343ea0c40"
 ---
 'n Voorraaditem is iets fisies wat jy koop of maak, aanhou en verkoop. Manager hou twee dinge daarvan by: **hoeveel** jy het, en **wat dit jou gekos het**.
 

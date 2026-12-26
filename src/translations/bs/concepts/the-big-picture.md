@@ -2,6 +2,7 @@
 title: "Računovodstvo za deset minuta"
 navTitle: "Računovodstvo za deset minuta"
 description: "Cijela ideja knjigovodstva na jednoj stranici, za ljude koji ga nikad nisu učili. Uz malu pekaru koju možete sami voditi."
+sourceHash: "d15c51860822"
 ---
 Ne morate biti računovođa da biste koristili Manager. Ali vam treba gruba slika o tome šta znače brojevi na ekranu, jer vam ih Manager prikazuje od prvog dana. Ova stranica vam daje tu sliku.
 
@@ -86,7 +87,7 @@ Ako više volite čitati nego klikati, evo jednog puta kroz pekarin mjesec.
 | Pozajmica od 5,000 od banke | 15,000 | 5,000 | 10,000 | 0 |
 | Kupovina peći za 3,000 | 15,000 | 5,000 | 10,000 | 0 |
 | Kupovina brašna za 800 na odgodu | 15,800 | 5,800 | 10,000 | 0 |
-| Račun kafiću na 1,200 (kolači koštaju 500) | 16,500 | 5,800 | 10,700 | 700 |
+| Faktura kafiću na 1,200 (kolači koštaju 500) | 16,500 | 5,800 | 10,700 | 700 |
 | Kafić plaća 1,200 | 16,500 | 5,800 | 10,700 | 700 |
 | Plaćanje zakupa od 600 | 15,900 | 5,800 | 10,100 | 100 |
 

@@ -1,6 +1,7 @@
 ---
 title: "Jūsu pirmie darījumi"
 description: "Pusstundas ilgs izmēģinājums soli pa solim. Pievienojiet bankas kontu, reģistrējiet maksājumu un kvīti, izrakstiet klientam rēķinu, saņemiet samaksu un izlasiet rezultātu cilnē „Kopsavilkums”."
+sourceHash: "a1d2e2c4a81c"
 ---
 Šajā izmēģinājumā jauns, tukšs uzņēmums soli pa solim veic to, ko vairums uzņēmumu dara katru nedēļu. Ja vēlaties, izmantojiet testa uzņēmumu: ekrānā `Businesses` izveidojiet uzņēmumu ar nosaukumu „Izmēģinājums” un pēc tam to noņemiet. Skatiet [Vingrinieties testa uzņēmumā](/start/practice-business/).
 

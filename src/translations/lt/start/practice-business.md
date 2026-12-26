@@ -2,6 +2,7 @@
 title: "Pasipraktikuokite bandomojoje įmonėje"
 navTitle: "Praktika bandomojoje įmonėje"
 description: "Sukurkite antrą įmonę eksperimentams, kad klaidos nieko nekainuotų. Ką išbandyti ir kaip praktikuotis su savo tikrosios apskaitos kopija."
+sourceHash: "08933ee0bd37"
 ---
 Saugiausia mokytis dirbti su Manager arba išbandyti dar nenaudotą funkciją įmonėje, kuri nieko nereiškia. Kiekviename leidime galite turėti tiek įmonių, kiek norite, ir kiekviena yra atskiras failas. Tai, ką darote vienoje, neturi jokios įtakos kitai.
 

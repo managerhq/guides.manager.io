@@ -2,6 +2,7 @@
 title: "Vieno žmogaus paslaugų įmonės paruošimas"
 navTitle: "Vieno žmogaus paslaugų įmonė"
 description: "Paruošimas laisvai samdomiems specialistams, konsultantams, amatininkams ir kitiems savarankiškai dirbantiems žmonėms, kurie parduoda savo laiką. Kuriuos skirtukus įjungti, kokias sąskaitas sukurti ir ko atsisakyti."
+sourceHash: "dbb04d141310"
 ---
 Toks paruošimas jums tinka, jei dirbate sau ir parduodate paslaugas: esate buhalteris, teisininkas, konsultantas, santechnikas, stalius, remonto meistras, dizaineris, programuotojas. Nelaikote atsargų, neturite darbuotojų, paprastai už pirkinius sumokate iš karto ir neturite partnerių.
 

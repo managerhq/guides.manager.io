@@ -1,6 +1,7 @@
 ---
 title: "Pelnas nėra pinigai"
 description: "Kodėl pelningai įmonei gali pritrūkti pinigų, ką reiškia kaupimo ir pinigų principai ir kaip Manager leidžia matyti abu."
+sourceHash: "eaab2c916b02"
 ---
 Nauji verslo savininkai dažnai žiūri į banko likutį, norėdami įvertinti, kaip sekasi įmonei. Tam šis skaičius netinka. Įmonė gali būti pelninga ir stokoti pinigų arba dirbti nuostolingai, nors banko likutis geras.
 

@@ -66,7 +66,7 @@
     },
     "sales": {
       "title": "Vendas",
-      "description": "Clientes, orzamentos, pedidos, facturas, notas de crédito e cobramento."
+      "description": "Clientes, orzamentos, pedidos de venda, facturas, notas de crédito e cobramento."
     },
     "purchases": {
       "title": "Compras",
@@ -78,11 +78,11 @@
     },
     "payroll": {
       "title": "Empregados e nóminas",
-      "description": "Empregados, recibos de soldo e elementos da nómina."
+      "description": "Empregados, nóminas e elementos de nómina."
     },
     "assets": {
       "title": "Activos e propietarios",
-      "description": "Activos fixos, amortización, activos intanxibles, investimentos, contas de capital e contas especiais."
+      "description": "Activos fixos, depreciación, activos intanxibles, investimentos, contas de capital e contas especiais."
     },
     "tax": {
       "title": "Impostos",
@@ -94,7 +94,7 @@
     },
     "reports": {
       "title": "Informes",
-      "description": "O Resumen, os estados financeiros e todos os informes predefinidos."
+      "description": "O Resumen, os estados financeiros e todos os informes integrados."
     },
     "customize": {
       "title": "Personalizar",
@@ -106,7 +106,7 @@
     },
     "reference": {
       "title": "Referencia",
-      "description": "Glosario, que asentos xera cada transacción, todas as pestanas e todas as configuracións."
+      "description": "Glosario, que contabiliza cada transacción, todas as pestanas e todas as configuracións."
     }
   }
 }

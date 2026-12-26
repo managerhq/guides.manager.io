@@ -1,8 +1,9 @@
 ---
 title: "İşçilər"
 description: "Əmək haqqı ödədiyiniz şəxsləri əlavə edin və Manager-in hər biri üçün saxladığı qalığı anlayın."
+sourceHash: "8b2e4ff1237c"
 ---
-`Employees` tabında əmək haqqı ödədiyiniz şəxslər saxlanılır. Manager hər biri üçün cari qalıq aparır: müəssisənin onlara nə qədər borclu olduğunu və ya onların müəssisəyə nə qədər borclu olduğunu.
+`Employees` tabında əmək haqqı ödədiyiniz şəxslər saxlanılır. Manager hər biri üçün cari qalıq aparır: təşkilatın onlara nə qədər borclu olduğunu və ya onların təşkilata nə qədər borclu olduğunu.
 
 `Customize` vasitəsilə `Employees` tabını işə salın.
 
@@ -20,7 +21,7 @@ Manager-in əmək haqqı vərəqələri hazırlamasını və hər şəxs üçün
 
 `Employees` tabını açın, `New Employee` düyməsini basın, formanı doldurun və `Create` düyməsini basın.
 
-| Sahə | Nə edir |
+| Xana | Nə edir |
 |---|---|
 | `Name` | Əmək haqqı vərəqələrində çap olunur |
 | `Code` | Məcburi deyil: işçinin tabel nömrəsi |
@@ -75,7 +76,7 @@ Başqa bir yol borcu işçinin qalığından kənarda saxlamaq və qaytarılan m
 3. Hesabı «İşçilərə verilmiş borclar» olan, məsələn, «Borcun qaytarılması» adlı tutulma növündə [əmək haqqı maddəsi](/payroll/payslips/) yaradın.
 4. Borc qaytarılana qədər tutulmanı hər əmək haqqı vərəqəsinə əlavə edin.
 
-Onda hər əmək haqqı vərəqəsi borcu və işçinin xalis ödənişini eyni məbləğ qədər azaldır. Adi hesab bütün işçilər üçün bir ümumi məbləğ saxlayır, ona görə də bu üsul izləməli cəmi bir neçə borcu olan müəssisəyə uyğundur.
+Onda hər əmək haqqı vərəqəsi borcu və işçinin xalis ödənişini eyni məbləğ qədər azaldır. Adi hesab bütün işçilər üçün bir ümumi məbləğ saxlayır, ona görə də bu üsul izləməli cəmi bir neçə borcu olan təşkilata uyğundur.
 
 ## Hesabatlar
 

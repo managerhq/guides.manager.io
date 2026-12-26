@@ -1,6 +1,7 @@
 ---
 title: "Tranzitinė sąskaita"
 description: "Kas yra tranzitinė sąskaita, dėl ko į ją patenka sumos ir kaip ją išvalyti."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` yra vieta, kur Manager padeda sumą, kai nežino, kam ji priklauso. Ji leidžia išsaugoti nebaigtą darbą nesuardant apskaitos balanso.
 

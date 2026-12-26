@@ -1,6 +1,7 @@
 ---
 title: "Çoxvalyutalı uçot necə işləyir"
 description: "Manager-də xarici valyutaların arxasında duran fikirlər və üzərində sınaq apara biləcəyiniz avro ilə faktura."
+sourceHash: "e65e509fb28f"
 ---
 Yalnız bir valyuta ilə işləyirsinizsə, bu bölməni ötürün. Başqa valyutada bank hesabınız, yaxud həmin valyutada faktura yazan və ödəyən alıcılarınız və ya təchizatçılarınız varsa, oxumağa davam edin.
 
@@ -20,7 +21,7 @@ Bunlar xarici valyutada ola bilər:
 - alıcılar
 - təchizatçılar
 - işçilər
-- xüsusi hesablar (Manager-də «Müxabirləşmə üçün Özəl Hesablar»)
+- özəl hesablar (Manager-də «Müxabirləşmə üçün Özəl Hesablar»)
 
 Qalan hər şey həmişə əsas valyutadadır: gəlir və xərc hesablarınız, mal-material ehtiyatları, əsas vəsaitlər, kapital hesabları və digər balans hesabları.
 
@@ -67,10 +68,10 @@ Sənədlərin çoxunda valyutanı siz seçmirsiniz. O, sənədin kim və ya nə 
 | Sənəd | Onun valyutası kimin valyutasıdır |
 |---|---|
 | Satış təklifi, sifarişi, fakturası; kredit notu | Alıcının |
-| Alış təklifi, sifarişi, fakturası; debet notu | Təchizatçının |
+| Alış təklifi, sifarişi, fakturası; debit not | Təchizatçının |
 | Mədaxil, ödəmə | Bank və ya kassa hesabının |
-| Hesablanmış əmək haqqı | İşçinin |
-| Jurnal yazılışı, təhtəlhesab şəxsin xərc hesabatı | Onu formada özünüz seçirsiniz |
+| Əmək haqqı vərəqəsi | İşçinin |
+| Jurnal yazılışı (Manager-də «Birbaşa Müxabirləşmə»), xərc iddiası | Onu formada özünüz seçirsiniz |
 
 Deməli, kiməsə avro ilə faktura yazmaq üçün onu avro alıcısı edin.
 
@@ -85,4 +86,4 @@ Mənfəət və zərər hesabatındakı bir hesaba: `Foreign exchange gains (loss
 3. Bank hesablarında, alıcılarda və təchizatçılarda onların valyutasını göstərin.
 4. Əməliyyatları həmişəki kimi daxil edin. Bax [Xarici valyuta ilə əməliyyatlar](/currencies/transactions/).
 
-Qazanc və zərər rəqəmlərinin necə başa düşülməsi [Məzənnə fərqindən qazanc və zərərlər](/currencies/gains-and-losses/) bələdçisində izah olunur.
+Qazanc və zərər rəqəmlərinin necə başa düşülməsi [Məzənnə fərqindən qazanc və zərərlər](/currencies/gains-and-losses/) təlimatında izah olunur.

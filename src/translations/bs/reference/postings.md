@@ -1,6 +1,7 @@
 ---
 title: "Šta knjiži svaka transakcija"
 description: "Pregled: dugovna i potražna knjiženja koja Manager izvodi iz svake vrste dokumenta, uključujući učinke poreza, zaliha i stranih valuta."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager čuva dokumente i iz njih izvodi glavnu knjigu. Ova stranica navodi šta svaki dokument knjiži. Koristite je da predvidite učinak dokumenta, da objasnite neki iznos ili kada pišete softver koji izrađuje dokumente putem [API-ja](/admin/api/).
 
@@ -72,7 +73,7 @@ Ne knjiži ništa. Upoređuje saldo na izvodu s transakcijama koje je banka obra
 
 | | Konto |
 |---|---|
-| D | `Accounts receivable` (kupac, ovaj račun), za ukupan iznos |
+| D | `Accounts receivable` (kupac, ova faktura), za ukupan iznos |
 | P | Konto reda, za neto iznos svakog reda. Za artikal zalihe: `Inventory - sales` ili prilagođeni konto prihoda tog artikla |
 | P | Konto šifre poreza, za porez |
 
@@ -80,7 +81,7 @@ Za svaki red s artiklom zalihe još i:
 
 | | Konto | Iznos |
 |---|---|---|
-| D | `Inventory - cost` ili prilagođeni konto rashoda tog artikla | Količina × cijena po jedinici artikla na datum računa |
+| D | `Inventory - cost` ili prilagođeni konto rashoda tog artikla | Količina × cijena po jedinici artikla na datum fakture |
 | P | `Inventory on hand` | Isti iznos |
 
 Opcije:
@@ -100,7 +101,7 @@ Suprotno od prodajne fakture.
 |---|---|
 | D | Konto reda, neto |
 | D | Konto šifre poreza, porez |
-| P | `Accounts receivable` (kupac; odabrani račun ili automatski upareni) |
+| P | `Accounts receivable` (kupac; odabrana faktura ili automatski uparena) |
 
 Za artikle zaliha: D `Inventory on hand`, P `Inventory - cost`, po cijeni po jedinici na datum knjižnog odobrenja.
 
@@ -108,7 +109,7 @@ Za artikle zaliha: D `Inventory on hand`, P `Inventory - cost`, po cijeni po jed
 
 | | Konto |
 |---|---|
-| D | `Accounts receivable` (kupac, taj račun) |
+| D | `Accounts receivable` (kupac, ta faktura) |
 | P | `Late payment fees` |
 
 ### Naplativo vrijeme
@@ -116,8 +117,8 @@ Za artikle zaliha: D `Inventory on hand`, P `Inventory - cost`, po cijeni po jed
 | Kada | D | P |
 |---|---|---|
 | Uneseno | `Billable time` (kupac) | `Billable time - movement` |
-| Fakturisano, na datum računa | `Billable time - movement` | `Billable time` (kupac) |
-| | (a red računa knjiži se na potražnu stranu konta `Billable time - invoiced`) | |
+| Fakturisano, na datum fakture | `Billable time - movement` | `Billable time` (kupac) |
+| | (a red fakture knjiži se na potražnu stranu konta `Billable time - invoiced`) | |
 | Otpisano, na datum otpisa | `Billable time - movement` | `Billable time` (kupac) |
 
 ### Potvrda o porezu po odbitku
@@ -156,7 +157,7 @@ Suprotno od računa nabavke: D `Accounts payable`; P konto reda ili `Inventory o
 |---|---|
 | D | Konto reda, neto |
 | D | Konto šifre poreza, porez |
-| P | Zavisi od polja `Paid by`: zaposlenik → `Employee clearing account`; konto kapitala → `Capital Accounts` (konta kapitala); platiša zahtjeva za nadoknadu troškova → `Expense claims` |
+| P | Zavisi od polja `Paid by`: zaposlenik → `Employee clearing account`; konto kapitala → `Capital Accounts` (konta kapitala); platilac zahtjeva za nadoknadu troškova → `Expense claims` |
 
 ## Plate
 
@@ -247,6 +248,6 @@ Ona se ne čuvaju i nisu vezana za dokument. Izračunavaju se svaki put kada se 
 | Revalorizacija strane valute | Ponovo iskazuje svaki saldo u stranoj valuti po posljednjem kursu na datum izvještaja ili prije njega; razlika ide na `Foreign exchange gains (losses)` | [Kursni dobici i gubici](/currencies/gains-and-losses/) |
 | Revalorizacija investicija | Ponovo iskazuje svaku investiciju kao količina × posljednja tržišna cijena; razlika ide na `Investment gains (losses)` | [Investicije](/assets/investments/) |
 | Negativne zalihe | Premješta vrijednost artikala čija je količina u vlasništvu nula ili negativna s konta `Inventory on hand` na `Negative inventory clearing` | [Problemi sa zalihama](/inventory/troubleshooting/) |
-| Automatsko uparivanje računa | Priznanice, isplate i odobrenja koji ne navode račun primjenjuje na račune po redoslijedu datuma dospijeća | [Naplata](/sales/getting-paid/) |
-| Gotovinska osnova | Kada izvještaj koristi `Cash basis`: uklanja neplaćeni dio prihoda, rashoda i poreza svakog računa | [Dobit nije novac](/concepts/profit-vs-cash/) |
+| Automatsko uparivanje faktura | Priznanice, isplate i odobrenja koji ne navode fakturu primjenjuje na fakture po redoslijedu datuma dospijeća | [Naplata](/sales/getting-paid/) |
+| Gotovinska osnova | Kada izvještaj koristi `Cash basis`: uklanja neplaćeni dio prihoda, rashoda i poreza svake fakture | [Dobit nije novac](/concepts/profit-vs-cash/) |
 | Interdivizionijski zajam | Uravnotežuje svaku diviziju kada transakcija obuhvata više divizija | [Divizije i projekti](/accountants/divisions-and-projects/) |

@@ -1,6 +1,7 @@
 ---
 title: "Osnove zaliha"
 description: "Šta je artikal na zalihi, kako ga napraviti i šta se dešava kada ga kupite i prodate."
+sourceHash: "8b1343ea0c40"
 ---
 Artikal na zalihi je nešto fizičko što kupujete ili proizvodite, držite i prodajete. Manager o njemu prati dvije stvari: **koliko** ga imate i **koliko vas je koštao**.
 
@@ -74,16 +75,16 @@ Prodaja 4 komada po 12.00, koji su koštali po 5.00:
 Bruto dobit: 28.00. Drugi par redova nikada ne unosite sami. Dodaje ih Manager, na osnovu jediničnog troška artikla na datum prodaje.
 
 ::: warning Dvije stvari koje morate raditi da bi ovo funkcionisalo
-**1. Recite Manageru kada roba fizički stigne i ode.** Račun mijenja vlasnika robe. On robu ne stavlja na vašu policu niti je s nje skida, osim ako označite `Also acts as goods receipt` (računi nabavke) ili `Also acts as delivery note` (prodajne fakture), ili unesete zasebne primke robe i dostavnice. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
+**1. Recite Manageru kada roba fizički stigne i ode.** Faktura mijenja vlasnika robe. Ona robu ne stavlja na vašu policu niti je s nje skida, osim ako označite `Also acts as goods receipt` (računi nabavke) ili `Also acts as delivery note` (prodajne fakture), ili unesete zasebne primke robe i dostavnice. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
 **2. Održavajte jedinične troškove ažurnim.** Trošak prodaje dolazi iz jediničnog troška artikla, a jedinični troškovi se ažuriraju kada pokrenete `Inventory Cost Correction`. Ako artikal nema jedinični trošak, njegove prodaje se knjiže s troškom nula. Pogledajte [Obračun troška zaliha](/inventory/costing/).
 :::
 
 ## Povrati i zamjene
 
-Roba koju vam vrati kupac kojem ste izdali račun evidentira se [knjižnim odobrenjem](/sales/credit-notes/). Roba koju vratite dobavljaču koji vam je izdao račun evidentira se [knjižnim terećenjem](/purchases/debit-notes/).
+Roba koju vam vrati kupac kojem ste izdali fakturu evidentira se [knjižnim odobrenjem](/sales/credit-notes/). Roba koju vratite dobavljaču koji vam je izdao račun evidentira se [knjižnim terećenjem](/purchases/debit-notes/).
 
-Kada nema računa, jer je roba plaćena odmah, zamjenu možete evidentirati jednim dokumentom. Svakom artiklu dajte poseban red, a za artikal koji se vraća unesite **negativnu** količinu.
+Kada nema fakture, jer je roba plaćena odmah, zamjenu možete evidentirati jednim dokumentom. Svakom artiklu dajte poseban red, a za artikal koji se vraća unesite **negativnu** količinu.
 
 | Ko | Dokument | Pozitivna količina | Negativna količina |
 |---|---|---|---|
@@ -128,8 +129,8 @@ Za malu prodavnicu ili trgovca kojem ne trebaju dostavnice ni primke robe:
 
 | Izvještaj | Šta prikazuje |
 |---|---|
-| `Inventory Value Summary` | Za svaki artikal u periodu: početnu vrijednost, nabavke, proizvodnju, korekcije, trošak prodaje, završnu vrijednost |
-| `Inventory Quantity Summary` | Isto to u komadima |
+| `Inventory Value Summary` (vrijednost) | Za svaki artikal u periodu: početnu vrijednost, nabavke, proizvodnju, korekcije, trošak prodaje, završnu vrijednost |
+| `Inventory Quantity Summary` (količine) | Isto to u komadima. Manager oba izvještaja prikazuje pod istim nazivom |
 | `Inventory Profit Margin` | Prodaju, trošak prodaje, dobit i maržu za svaki artikal |
 | `Inventory Price List` | Vaše prodajne cijene |
 | `Inventory Quantity by Location` | Količinu na stanju na svakoj lokaciji |

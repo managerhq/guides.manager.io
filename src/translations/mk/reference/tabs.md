@@ -1,6 +1,7 @@
 ---
 title: "Сите јазичиња"
 description: "Преглед: сите јазичиња по редоследот по кој се појавуваат, за што служи секое, што му е потребно и водичот што го објаснува."
+sourceHash: "befda6fa3c38"
 ---
 Јазичињата се вклучуваат и исклучуваат со `Customize`, под списокот со јазичиња. Четири се секогаш вклучени. Јазиче што содржи записи останува видливо дури и кога не е штиклирано. Видете [Изберете ги вашите јазичиња](/start/tabs/).
 
@@ -24,7 +25,7 @@ description: "Преглед: сите јазичиња по редоследо�
 | `Withholding Tax Receipts` | Даночни потврди од купувачи | Да | `Sales Invoices` | [Задржан данок](/tax/withholding-tax/) |
 | `Suppliers` | Лица од кои купувате на одложено плаќање | – | | [Добавувачи](/purchases/suppliers/) |
 | `Purchase Quotes` | Понуди од добавувачи | Не | `Suppliers` | [Нарачки и приемници](/purchases/purchase-orders/) |
-| `Purchase Orders` | Вашите нарачки до добавувачи | Не | `Suppliers` | [Нарачки и приемници](/purchases/purchase-orders/) |
+| `Purchase Orders` | Вашите нарачки за набавка | Не | `Suppliers` | [Нарачки и приемници](/purchases/purchase-orders/) |
 | `Purchase Invoices` | Фактури од добавувачи | Да | `Suppliers` | [Влезни фактури](/purchases/purchase-invoices/) |
 | `Debit Notes` | Намалувања на она што го должите | Да | `Purchase Invoices` | [Книжни задолжувања](/purchases/debit-notes/) |
 | `Goods Receipts` | Пристигнати стоки | Не | `Suppliers` | [Нарачки и приемници](/purchases/purchase-orders/) |

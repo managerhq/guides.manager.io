@@ -1,6 +1,7 @@
 ---
 title: "Contas integradas"
 description: "Referencia: todas as contas que Manager crea por si mesmo, onde se sitúan, que fai que aparezan e para que serven."
+sourceHash: "1efad2ad0ded"
 ---
 Manager engade contas ao teu [plan de contas](/accountants/chart-of-accounts/) a medida que comezas a usar as funcións. Podes cambiarlles o nome, asignarlles un código e movelas a outro grupo. Non podes eliminalas mentres estea en uso a función que as necesita. Desaparecen cando esa función deixa de usarse.
 
@@ -21,14 +22,14 @@ Manager engade contas ao teu [plan de contas](/accountants/chart-of-accounts/) a
 | `Billable time` | Rexistras tempo facturable | O traballo feito e aínda non facturado |
 | `Billable expenses` | Activas os gastos facturables | Os custos que se van repercutir aos clientes |
 | `Withholding tax receivable` | Actívala en `Settings` → `Withholding tax` | O imposto que retiveron os clientes, á espera dos certificados |
-| `Withholding tax` | Rexistras un recibo de retención de impostos | O imposto retido e certificado que podes deducir |
+| `Withholding tax` | Rexistras un recibo de retención | O imposto retido e certificado que podes deducir |
 
 ## Balance de situación: pasivo
 
 | Conta | Aparece cando | Recolle |
 |---|---|---|
 | `Accounts payable` | Engades un provedor | O que lles debes aos provedores |
-| `Tax payable` | Engades un código de imposto cunha taxa, na conta predeterminada | O imposto cobrado menos o imposto pagado: o que lle debes á administración tributaria |
+| `Tax payable` | Engades un código de imposto cun tipo, na conta predeterminada | O imposto cobrado menos o imposto pagado: o que lle debes á administración tributaria |
 | `Employee clearing account` | Engades un empregado | O que lles debes aos empregados, ou o que eles che deben a ti |
 | `Expense claims` | Engades un pagador de reclamacións de gastos | O que lles debes ás persoas que pagaron custos da empresa |
 | `Withholding tax payable` | Actívala en `Settings` → `Withholding tax` | O imposto que lles retiveches aos provedores e que lle debes á administración tributaria |
@@ -51,7 +52,7 @@ Manager engade contas ao teu [plan de contas](/accountants/chart-of-accounts/) a
 | `Billable time - invoiced` | Rexistras tempo facturable | O tempo facturado |
 | `Billable time - movement` | Rexistras tempo facturable | O tempo rexistrado menos o tempo facturado ou dado de baixa |
 | `Billable expenses - invoiced` | Activas os gastos facturables | Os gastos repercutidos |
-| `Late payment fees` | Rexistras unha taxa por pagamento atrasado | As taxas cobradas aos clientes |
+| `Late payment fees` | Rexistras unha recarga por pagamento atrasado | As taxas cobradas aos clientes |
 | `Investment gains (losses)` | Engades un investimento | A variación do valor de mercado dos investimentos |
 
 ## Perdas e ganancias: gastos

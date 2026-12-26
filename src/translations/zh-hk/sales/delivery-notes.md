@@ -1,6 +1,7 @@
 ---
 title: "送貨單"
 description: "把貨品離開你處所的記錄與開出發票分開處理。"
+sourceHash: "59d324a9d52e"
 ---
 送貨單列出交給客戶的貨品。上面有數量，沒有價格。它隨貨品一併送出，由客戶簽收。
 
@@ -13,7 +14,7 @@ description: "把貨品離開你處所的記錄與開出發票分開處理。"
 | 你銷售的是服務 | 不用 |
 | 貨品在開出發票時送出，或時間相差無幾 | 不用。改為在發票上剔選`Also acts as delivery note` |
 | 你在開出發票之前或之後才付運，並需要知道還有甚麼尚未送出 | 要 |
-| 你有多個倉庫，並需要記錄貨品由哪一個倉庫送出 | 要 |
+| 你有多個貨倉，並需要記錄貨品由哪一個貨倉送出 | 要 |
 
 ::: warning 如果你銷售存貨項目，兩者必須選其一
 在 Manager 中，存貨項目的發票本身不會把貨品從你的貨架上扣除。它記錄的是你欠客戶貨品（`Qty to deliver`）。當你輸入送貨單，或發票已剔選`Also acts as delivery note`時，貨品才會從`Qty on hand`中扣除。
@@ -41,7 +42,7 @@ description: "把貨品離開你處所的記錄與開出發票分開處理。"
 - 一張送貨單只能從一個存貨位置取貨。貨品由兩個位置送出，便需要兩張送貨單。
 - Manager 是靠與銷售訂單的連結來得出訂單的`Delivery Status`的。`Copy to`會替你填好這些連結。如果你從頭輸入一張送貨單，請自行選擇訂單和發票。
 - `Custom title`可為文件改名，例如改為「裝箱單」。
-- 客戶退回貨品時：輸入一張`Qty`為負數的送貨單，配合[應付折讓通知書](/sales/credit-notes/)使用；如果應付折讓通知書已剔選`Also acts as delivery note`，則不用這樣做。
+- 客戶退回貨品時：輸入一張`Qty`為負數的送貨單，配合[應付折讓通知書](/sales/credit-notes/)（即發給客戶的貸項通知單）使用；如果應付折讓通知書已剔選`Also acts as delivery note`，則不用這樣做。
 
 ## 它的作用
 
@@ -50,10 +51,10 @@ description: "把貨品離開你處所的記錄與開出發票分開處理。"
 - `Qty on hand`減少。
 - `Qty to deliver`減少。
 
-`Qty owned`不變：擁有權已隨發票轉移給客戶。[Manager 追蹤的數量](/inventory/quantities/)用一個可以親手試用的例子解釋了這一點。
+`Qty owned`不變：擁有權已隨發票轉移給客戶。[Manager 記錄的各種數量](/inventory/quantities/)用一個可以親手試用的例子解釋了這一點。
 
 ## 查看還有甚麼尚未送出
 
-- `Customers`標籤的`Qty to deliver`欄：按一下數字可查看有關項目。
-- `Inventory Items`標籤的`Qty to deliver`欄：按一下數字可查看有關客戶。
-- `Sales Orders`標籤的`Delivery Status`欄。
+- `Customers`標籤頁的`Qty to deliver`欄：按一下數字可查看有關項目。
+- `Inventory Items`標籤頁的`Qty to deliver`欄：按一下數字可查看有關客戶。
+- `Sales Orders`標籤頁的`Delivery Status`欄。

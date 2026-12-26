@@ -1,6 +1,7 @@
 ---
 title: "Delspinigiai ir ankstyvo mokėjimo nuolaidos"
 description: "Skaičiuokite delspinigius vėluojantiems klientams ir atsidėkokite tiems, kurie sumoka anksčiau."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Delspinigiai
 

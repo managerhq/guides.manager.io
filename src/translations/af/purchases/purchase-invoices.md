@@ -1,6 +1,7 @@
 ---
 title: "Aankoopsfakture"
 description: "Voer die fakture in wat verskaffers vir jou stuur, sodat die uitgawe op die regte datum tel en jy weet wat jy skuld."
+sourceHash: "27d4f869ecb0"
 ---
 'n Aankoopsfaktuur is 'n faktuur van 'n verskaffer wat jy later sal betaal. Jy skep dit nie: die verskaffer doen dit. Jy voer dit in Manager in sodat jou boeke die uitgawe en die skuld wys.
 
@@ -50,7 +51,7 @@ Klik op `Create`.
 Vir 'n faktuur wat lyk soos een wat jy voorheen ingevoer het, maak die vroeëre faktuur oop en klik op `Clone`. As jy 'n aankoopsbestelling uitgereik het, maak dit oop en gebruik `Copy to` → `New Purchase Invoice`. Sien [Aankoopkwotasies, bestellings en goedere-ontvangste](/purchases/purchase-orders/).
 
 ::: tip Heg die oorspronklike aan
-Nadat jy gestoor het, heg 'n skandering of foto van die verskaffer se faktuur aan vanaf die vertoonskerm. Jy sal dit altyd kan vind, en jou rekenmeester kan dit sien sonder om te vra.
+Nadat jy gestoor het, heg 'n skandering of foto van die verskaffer se faktuur aan vanaf die aansigskerm. Jy sal dit altyd kan vind, en jou rekenmeester kan dit sien sonder om te vra.
 :::
 
 ## Wat dit aan jou rekeninge doen

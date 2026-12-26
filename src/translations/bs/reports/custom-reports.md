@@ -2,6 +2,7 @@
 title: "Prilagođeni izvještaji i napredni upiti"
 navTitle: "Prilagođeni izvještaji"
 description: "Napravite vlastiti izvještaj iz glavne knjige ili vlastiti prikaz bilo koje liste, birajući kolone, filtere, sortiranje i grupisanje."
+sourceHash: "1ab2f21e90d6"
 ---
 Kada nijedan ugrađeni izvještaj ne odgovara na vaše pitanje, Manager ima dva alata pomoću kojih možete osmisliti vlastiti. Oba koriste ista četiri gradivna bloka:
 
@@ -18,7 +19,7 @@ Kada nijedan ugrađeni izvještaj ne odgovara na vaše pitanje, Manager ima dva 
 |---|---|---|
 | Rade nad | Transakcijama glavne knjige: svakim knjiženjem u poslovanju | Redovima jedne kartice, na primjer prodajnim fakturama ili kupcima |
 | Nalaze se | `Reports` → `Custom Reports` | U padajućem meniju pored `Search` na bilo kojoj listi |
-| Dobri su za | „Rashodi po dobavljaču“, „prodaja po projektu i mjesecu“ | „Neplaćeni računi iznad 1,000“, „kupci u jednom gradu“ |
+| Dobri su za | „Rashodi po dobavljaču“, „prodaja po projektu i mjesecu“ | „Neplaćene fakture iznad 1,000“, „kupci u jednom gradu“ |
 
 ## Napredni upiti
 
@@ -48,7 +49,7 @@ Grupišite po koloni da dobijete jedan red za svaku vrijednost. Brojčane kolone
 | Kartica | Upit | Podešavanje |
 |---|---|---|
 | `Sales Invoices` | Dospjelo, po kupcu | Uslov: `Status` je `Overdue`. Grupisanje po `Customer`. Kolone: `Customer`, `Balance due` |
-| `Sales Invoices` | Računi iz ovog mjeseca | Uslov: `Issue date` je unutar mjeseca. Sortiranje po `Issue date` |
+| `Sales Invoices` | Fakture iz ovog mjeseca | Uslov: `Issue date` je unutar mjeseca. Sortiranje po `Issue date` |
 | `Payments` (isplate) | Isplate jednom primaocu | Uslov: `Payee` sadrži ime |
 | `Inventory Items` | Artikli koje treba naručiti | Uslov: `Qty to order` je veće od 0. Kolone: `Item name`, `Qty to be available`, `Qty desired`, `Qty to order` |
 | `Customers` | Kupci iznad svog limita | Uslov: `Available credit` je manje od 0 |

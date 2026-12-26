@@ -1,6 +1,7 @@
 ---
 title: "Korisnici i dozvole"
 description: "U serverskom i cloud izdanju dajte svakoj osobi vlastitu prijavu i odredite šta može vidjeti i raditi."
+sourceHash: "51271923cc98"
 ---
 Desktop izdanje ima jednog korisnika, koji može sve, i nema prijave. Kartica `Users` tamo vas samo obavještava da je za rad više korisnika potrebno serversko ili cloud izdanje.
 
@@ -76,7 +77,7 @@ Korisnik s vrstom pristupa `Custom access` ne može otvoriti `User Permissions`.
 
 | Osoba | Dozvole |
 |---|---|
-| Prodajni referent koji izdaje račune | `Customers`: Pregledaj, Izradi, Ažuriraj. `Sales Invoices` i `Sales Quotes`: Pregledaj, Izradi, Ažuriraj. Ništa drugo |
+| Prodajni referent koji izdaje fakture | `Customers`: Pregledaj, Izradi, Ažuriraj. `Sales Invoices` i `Sales Quotes`: Pregledaj, Izradi, Ažuriraj. Ništa drugo |
 | Skladištar | `Inventory Items`: Pregledaj. `Delivery Notes`, `Goods Receipts`, `Inventory Transfers`: Pregledaj, Izradi |
 | Rukovodilac proizvodnje | `Inventory Items`: Pregledaj. `Production Orders`: Pregledaj, Izradi |
 | Referent naplate koji prati uplate | `Customers` i `Sales Invoices`: Pregledaj. `Receipts` (priznanice): Pregledaj, Izradi. `Credit Notes` i `Late Payment Fees`: Pregledaj, Izradi, Ažuriraj. Izvještaj o starosnoj strukturi potraživanja. Bez `Summary` |
@@ -123,6 +124,6 @@ Na ekranu `Users` dugme sa slikom pored `New User` omogućava vam da otpremite l
 
 Za cijelu instalaciju postoji jedan logo za prijavu. Vidi ga svaki korisnik svakog poslovanja, pa računovodstvena agencija koja hostuje svoje klijente tu može prikazati vlastiti logo. On nema nikakve veze s logom koji se ispisuje na dokumentima poslovanja, a koji se postavlja pod `Settings` → `Business Details`.
 
-## Kupci koji gledaju vlastite račune
+## Kupci koji gledaju vlastite fakture
 
 To je druga funkcija: portal za kupce. Pogledajte [Kupci](/sales/customers/).

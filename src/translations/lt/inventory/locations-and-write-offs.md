@@ -1,6 +1,7 @@
 ---
 title: "Vietos, pervedimai ir nurašymai"
 description: "Sekite atsargas keliose vietose, perkelkite jas iš vienos vietos į kitą ir registruokite prarastas, sugadintas ar sunaudotas atsargas."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Atsargų vietos
 

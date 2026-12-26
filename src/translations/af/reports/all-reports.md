@@ -1,6 +1,7 @@
 ---
 title: "Alle verslae"
 description: "Elke ingeboude verslag, gegroepeer soos op die oortjie Verslae, met wat elkeen wys en wanneer om dit te gebruik."
+sourceHash: "c36742b912e4"
 ---
 Die oortjie `Reports` groepeer verslae onder opskrifte. 'n Verslag verskyn net wanneer die funksie waarby dit hoort, in gebruik is: voorraadverslae verskyn sodra jy die oortjie `Inventory Items` het, belastingverslae sodra jy 'n belastingkode het.
 
@@ -11,7 +12,7 @@ Hoe om 'n verslag te skep, te kloon en te deel, staan in [Finansiële state](/re
 | Verslag | Wys |
 |---|---|
 | `Profit and Loss Statement` | Inkomste, uitgawes en netto wins vir 'n tydperk |
-| `Profit and Loss Statement by Group` | Die besonderhede van een wins-en-verliesgroep |
+| `Profit and Loss Statement by Group` | Die besonderhede van een inkomstestaatgroep |
 | `Balance Sheet` | Bates, laste en eienaarsbelang op 'n datum |
 | `Balance Sheet by Group` | Die besonderhede van een balansstaatgroep |
 | `Cash Flow Statement` | Kontantbewegings volgens bedryfs-, beleggings- en finansieringsaktiwiteite |
@@ -92,7 +93,7 @@ Sien [Belastingverslae](/tax/tax-reports/).
 | `Inventory Costing Calculation Worksheet` | Sluitingshoeveelheid en -waarde volgens 'n gekose waardasiemetode |
 | `Inventory Quantity by Location` | Hoeveelheid voorhande per ligging |
 
-Sien [Voorraad: die grondbeginsels](/inventory/basics/).
+Sien [Grondbeginsels van voorraad](/inventory/basics/).
 
 ## Vaste Bates en Ontasbare Bates
 
@@ -121,7 +122,7 @@ Sien [Voorraad: die grondbeginsels](/inventory/basics/).
 | Aanskryfbare Tyd | `Billable Time Summary` | Tyd per kliënt en status |
 | Afdelings | `Division Exception Report` | Transaksies sonder 'n afdeling |
 | Beleggings | `Realized investment gains (losses)` | Winste wat met die verkoop van beleggings gemaak is |
-| Geldeenhede | `Realized Currency Gains and Losses` | Wisselkoerswinste op saldo's wat vereffen is |
+| Geldeenhede | `Realized Currency Gains and Losses` | Valutawinste op saldo's wat vereffen is |
 | Aangepasde Verslae | `Custom Reports` | Verslae wat jy self ontwerp |
 
 ## Watter verslag beantwoord my vraag?

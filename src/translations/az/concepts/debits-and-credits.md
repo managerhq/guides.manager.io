@@ -1,8 +1,9 @@
 ---
 title: "Debet və kredit"
 description: "Bu iki söz nə deməkdir, bütün halları əhatə edən bir qayda və onu yadda saxlamaq üçün test."
+sourceHash: "a68ec4320b0d"
 ---
-Debet və kredit hər yazılışın iki tərəfidir. İnsanları çaşdıran odur ki, gündəlik dildə bu sözlər başqa cür işlənir (“məbləği hesabınızın kreditinə yazdıq” xoş xəbər kimi səslənir). Mühasibat uçotunda onların nə yaxşı, nə də pis mənası var. Onlar sadəcə **sol** və **sağ** deməkdir.
+Debet və kredit hər yazılışın iki tərəfidir. İnsanları çaşdıran odur ki, gündəlik dildə bu sözlər başqa cür işlənir («məbləği hesabınızın kreditinə yazdıq» xoş xəbər kimi səslənir). Mühasibat uçotunda onların nə yaxşı, nə də pis mənası var. Onlar sadəcə **sol** və **sağ** deməkdir.
 
 ## Qayda
 
@@ -36,27 +37,27 @@ Xərcləri o biri tərəfə keçirin:
 
 **Aktivlər + Xərclər = Öhdəliklər + Kapital + Gəlir**
 
-Soldakı hesab növləri debetlə artır, debet isə “sol” deməkdir. Sağdakı hesab növləri kreditlə artır, kredit isə “sağ” deməkdir. Hər yazılışda debetlər və kreditlər bərabər olduğu üçün iki tərəf hər əməliyyatdan sonra bərabər qalır.
+Soldakı hesab növləri debetlə artır, debet isə «sol» deməkdir. Sağdakı hesab növləri kreditlə artır, kredit isə «sağ» deməkdir. Hər yazılışda debetlər və kreditlər bərabər olduğu üçün iki tərəf hər əməliyyatdan sonra bərabər qalır.
 
 ## Yazılışı oxumaq
 
 Budur 1,200 məbləğində nisyə satış yazılış şəklində:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları | 1,200.00 | |
 | Satış | | 1,200.00 |
 
-Onu belə oxuyun: “Alıcının bizə borcu 1,200 artdı (aktiv artdı, deməli, debet). Biz 1,200 qazandıq (gəlir artdı, deməli, kredit).”
+Onu belə oxuyun: «Alıcının bizə borcu 1,200 artdı (aktiv artdı, deməli, debet). Biz 1,200 qazandıq (gəlir artdı, deməli, kredit).»
 
 Alıcı ödəyəndə isə:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Pul vəsaitləri və onların ekvivalentləri | 1,200.00 | |
 | Debtor borcları | | 1,200.00 |
 
-“Bank qalığı artdı (aktiv debetləşdirilir). Alıcının artıq bizə borcu yoxdur (aktivi azaltmaq üçün o, kreditləşdirilir).”
+«Bank qalığı artdı (aktiv debetləşdirilir). Alıcının artıq bizə borcu yoxdur (aktivi azaltmaq üçün o, kreditləşdirilir).»
 
 ## Bank çıxarışınız niyə tərsinə görünür
 
@@ -74,7 +75,7 @@ Gündəlik iş üçün yox. İcarə haqqı üzrə ödəmə qeydə alanda Manager
 
 Bu sizə üç yerdə lazım olur:
 
-- **Birbaşa müxabirləşmələr**: burada debet və kreditləri özünüz daxil edirsiniz. Bax: [Birbaşa müxabirləşmələr](/accountants/journal-entries/).
+- **Jurnal yazılışları** (Manager-də «Birbaşa Müxabirləşmələr»): burada debet və kreditləri özünüz daxil edirsiniz. Bax: [Jurnal yazılışları](/accountants/journal-entries/).
 - Bəzi hesabların **ilkin qalıqları**: burada Manager qalığın debet, yoxsa kredit olduğunu soruşur. Aktivlər debetdir. Öhdəliklər və kapital kreditdir.
 - **Baş kitabı oxumaq.** `Summary` tabında istənilən rəqəmə klikləyin və Manager arxasındakı əməliyyatları `Debit` və `Credit` sütunları ilə sadalayacaq.
 

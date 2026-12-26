@@ -1,6 +1,7 @@
 ---
 title: "Kies jou oortjies"
 description: "'n Nuwe besigheid het vier oortjies. Skakel die ander aan soos jy hulle nodig kry. Watter om te kies vir algemene soorte besighede."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager kan baie doen, en die meeste besighede het net 'n deel daarvan nodig. Daarom wys 'n nuwe besigheid vier oortjies wat altyd daar is:
 

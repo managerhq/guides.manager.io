@@ -1,6 +1,7 @@
 ---
 title: "Atsargų savikainos skaičiavimas"
 description: "Kaip Manager apskaičiuoja, kiek jums kainavo parduotos prekės. Vidutinė savikaina, vieneto savikainos ir „Inventoriaus sąnaudų koregavimas“, kurį turite paleisti."
+sourceHash: "88594c6d35e8"
 ---
 Kai parduodate prekę, Manager turi žinoti, kiek ta prekė jums kainavo, kad galėtų parodyti pelną. Jei tą pačią prekę skirtingu metu pirkote skirtingomis kainomis, kuri kaina taikoma?
 

@@ -1,6 +1,7 @@
 ---
 title: "Knjižna terećenja"
 description: "Evidentirajte smanjenje onoga što dugujete dobavljaču zbog povrata robe, previsoko obračunatih iznosa i naknadnih rabata."
+sourceHash: "c7f8e7cf32bd"
 ---
 Knjižno terećenje je na strani nabavke ono što je knjižno odobrenje na strani prodaje. Smanjuje ono što dugujete dobavljaču i smanjuje trošak ili zalihe koje ste evidentirali.
 
@@ -42,7 +43,7 @@ Knjižno terećenje na 100 plus 10% poreza:
 | Konto | Duguje | Potražuje |
 |---|--:|--:|
 | Obaveze (dobavljač) | 110.00 | |
-| Konto troškova ili Lager | | 100.00 |
+| Konto rashoda ili Lager | | 100.00 |
 | Obaveza za porez | | 10.00 |
 
 - Ako račun nije plaćen, njegov saldo se smanjuje.
@@ -51,7 +52,7 @@ Knjižno terećenje na 100 plus 10% poreza:
 Ako ste u polju `Purchase Invoice` izabrali plaćen račun, preplata ostaje na tom računu i sam račun pokazuje `Overpaid`. Ostavite u polju `Automatic` ako želite da preplata pređe na sljedeći račun. Pogledajte [Računi nabavke](/purchases/purchase-invoices/).
 
 ::: note Ako kupovina nije bila unesena kao račun
-Knjižno terećenje smanjuje `Accounts payable`. Ako ste kupili običnom isplatom, ništa nije prošlo kroz `Accounts payable`, pa ga nemojte koristiti. Kada se novac vrati, evidentirajte priznanicu na isti konto troškova ili istu stavku kao i kupovinu.
+Knjižno terećenje smanjuje `Accounts payable`. Ako ste kupili običnom isplatom, ništa nije prošlo kroz `Accounts payable`, pa ga nemojte koristiti. Kada se novac vrati, evidentirajte priznanicu na isti konto rashoda ili istu stavku kao i kupovinu.
 :::
 
 ## Povrat novca

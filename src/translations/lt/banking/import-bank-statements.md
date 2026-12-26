@@ -1,6 +1,7 @@
 ---
 title: "Banko išrašų importavimas"
 description: "Atsisiųskite išrašo failą iš savo banko, importuokite jį ir paverskite eilutes kategorizuotomis įplaukomis ir mokėjimais."
+sourceHash: "620e975c6a2b"
 ---
 Užuot kiekvieną įplauką ir mokėjimą rašę ranka, galite atsisiųsti failą iš savo banko ir leisti Manager juos sukurti. Tada nurodote, kam buvo skirta kiekviena operacija.
 

@@ -1,6 +1,7 @@
 ---
 title: "Əlavələr"
 description: "Ölkənizin vergilərini sazlayan, hesablar planı quran, sənəd mövzuları təqdim edən və başqa işlər görən əlavə modullar."
+sourceHash: "388f8d754fd8"
 ---
 Əlavələr Manager-ə hamı üçün quraşdırılmamış imkanlar gətirir: ölkəyə xas vergi sazlamaları və bəyannamələr, hazır hesablar planları, sənəd dizaynları və konkret işlər üçün alətlər.
 
@@ -35,7 +36,7 @@ Fərdi düymə əlavəni müəyyən bir ekrana yerləşdirir ki, lazım olan yer
 
 `Settings` → `Custom Buttons` bölməsinə keçin və `New Custom Button` düyməsini klikləyin.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Name` | Düymənin üzərindəki yazı |
 | Mənbə | Ya https ilə başlayan xarici veb-ünvan, ya da səhifənin özünün HTML kodu |
@@ -43,7 +44,7 @@ Fərdi düymə əlavəni müəyyən bir ekrana yerləşdirir ki, lazım olan yer
 
 ## Öz əlavənizi yazmaq
 
-Veb-səhifə yaza bilirsinizsə, əlavə də yaza bilərsiniz. O, Manager ilə [API](/admin/api/) bələdçisində təsvir olunan eyni interfeys vasitəsilə əlaqə saxlayır. Tərtibatçılar üçün sənədlər [www.manager.io](https://www.manager.io/extend/) saytındadır.
+Veb-səhifə yaza bilirsinizsə, əlavə də yaza bilərsiniz. O, Manager ilə [API](/admin/api/) təlimatında təsvir olunan eyni interfeys vasitəsilə əlaqə saxlayır. Tərtibatçılar üçün sənədlər [www.manager.io](https://www.manager.io/extend/) saytındadır.
 
 ## Köhnə skript əlavələri
 

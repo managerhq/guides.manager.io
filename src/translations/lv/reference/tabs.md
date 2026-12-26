@@ -1,6 +1,7 @@
 ---
 title: "Visas cilnes"
 description: "Uzziņa: visas cilnes tādā secībā, kā tās redzamas, kam katra paredzēta, kas tai vajadzīgs un ceļvedis, kurā tā aprakstīta."
+sourceHash: "befda6fa3c38"
 ---
 Cilnes ieslēdz un izslēdz ar `Customize`, zem cilņu saraksta. Četras ir ieslēgtas vienmēr. Cilne, kurā ir ieraksti, paliek redzama arī tad, ja tās atzīme ir noņemta. Skatiet [Izvēlieties cilnes](/start/tabs/).
 

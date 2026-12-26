@@ -2,6 +2,7 @@
 title: "Postavite stvarno poslovanje"
 navTitle: "Kontrolna lista za postavljanje"
 description: "Kontrolna lista za postavljanje stvarnog poslovanja u Manageru, redoslijedom koji zahtijeva najmanje naknadnih ispravki."
+sourceHash: "f716d3b98d47"
 ---
 Prođite kroz ovu listu jednom. Većina koraka traje minutu. Svaki vodi do vodiča koji ga objašnjava.
 
@@ -37,7 +38,7 @@ Odaberite početni datum, obično prvi dan poslovne godine ili mjeseca. Zatim un
 | Korak | Gdje |
 |---|---|
 | Stanja u banci | `Settings` → `Starting Balances` → `Bank and Cash Accounts` |
-| Neplaćeni računi kupaca | Unesite svaki na kartici `Sales Invoices` s njegovim izvornim datumom |
+| Neplaćene fakture kupaca | Unesite svaku na kartici `Sales Invoices` s njenim izvornim datumom |
 | Neplaćeni računi dobavljača | Unesite svaki na kartici `Purchase Invoices` s njegovim izvornim datumom |
 | Količine i nabavna vrijednost zaliha | `Settings` → `Starting Balances` → `Inventory Items` |
 | Stalna sredstva: nabavna vrijednost i dosadašnja amortizacija | `Settings` → `Starting Balances` → `Fixed Assets` |
@@ -49,8 +50,8 @@ Potpuna uputstva nalaze se u vodiču [Početna stanja](/accountants/starting-bal
 
 | Korak | Gdje | Vodič |
 |---|---|---|
-| Uključite automatske brojeve računa i zadane uslove plaćanja | `Form Defaults` na kartici `Sales Invoices` | [Liste i skupni alati](/customize/lists-and-bulk-tools/) |
-| Dodajte uputstva za plaćanje na račune | `Settings` → `Footers` | [Teme i podnožja](/customize/themes-and-footers/) |
+| Uključite automatske brojeve faktura i zadane uslove plaćanja | `Form Defaults` na kartici `Sales Invoices` | [Liste i skupni alati](/customize/lists-and-bulk-tools/) |
+| Dodajte uputstva za plaćanje na fakture | `Settings` → `Footers` | [Teme i podnožja](/customize/themes-and-footers/) |
 | Podesite email | `Settings` → `Email Settings` | [Email](/customize/email/) |
 
 ## Zaštitite svoj rad

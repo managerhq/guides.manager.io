@@ -1,6 +1,7 @@
 ---
 title: "Visi pārskati"
 description: "Visi iebūvētie pārskati, sagrupēti tāpat kā cilnē „Pārskati”, ar skaidrojumu, ko katrs rāda un kad to izmantot."
+sourceHash: "c36742b912e4"
 ---
 Cilnē `Reports` pārskati ir sagrupēti zem virsrakstiem. Pārskats parādās tikai tad, ja tiek izmantota funkcija, uz kuru tas attiecas: krājumu pārskati parādās, kad jums ir cilne `Inventory Items`, nodokļu pārskati – kad jums ir kāds nodokļu kods.
 

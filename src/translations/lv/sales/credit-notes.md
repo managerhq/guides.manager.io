@@ -1,6 +1,7 @@
 ---
 title: "Kredītrēķini un naudas atmaksa"
 description: "Samaziniet klienta parādu par atgrieztām precēm, kļūdām vai atlaidēm un atmaksājiet naudu."
+sourceHash: "d6652e82c708"
 ---
 Kredītrēķins ir rēķina pretstats. Tas samazina klienta parādu jums un par tādu pašu summu samazina jūsu ieņēmumus. Manager ekrānos kredītrēķinu sauc par „Kredīta piezīme”. Izmantojiet to, ja:
 

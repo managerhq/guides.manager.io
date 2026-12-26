@@ -1,7 +1,7 @@
 {
   "skip": "Məzmuna keç",
   "search": "Təlimatlarda axtar",
-  "noResults": "Heç bir təlimatda “{query}” sözü yoxdur. Daha qısa söz yoxlayın və ya forumda soruşun.",
+  "noResults": "Heç bir təlimatda «{query}» sözü yoxdur. Daha qısa söz yoxlayın və ya forumda soruşun.",
   "forum": "Forum",
   "download": "Yüklə",
   "language": "Dil",
@@ -78,19 +78,19 @@
     },
     "payroll": {
       "title": "İşçilər və əmək haqqı",
-      "description": "İşçilər, hesablanmış əmək haqları və əmək haqqı maddələri."
+      "description": "İşçilər, əmək haqqı vərəqələri və əmək haqqı maddələri."
     },
     "assets": {
-      "title": "Aktivlər və mülkiyyətçilər",
-      "description": "Əsas vəsaitlər, amortizasiya, qeyri-maddi aktivlər, investisiyalar, kapital hesabları və xüsusi hesablar."
+      "title": "Aktivlər və sahiblər",
+      "description": "Əsas vəsaitlər və köhnəlmə, qeyri-maddi aktivlər və amortizasiya, investisiyalar, kapital hesabları və özəl hesablar."
     },
     "tax": {
       "title": "Vergi",
-      "description": "Vergi kodları, fakturalarda vergi, vergi hesabatları və ödəmə mənbəyində vergi."
+      "description": "Vergi kodları, fakturalarda vergi, vergi hesabatları və ödəmə mənbəyində tutulan vergi."
     },
     "currencies": {
       "title": "Xarici valyutalar",
-      "description": "Xarici valyutalar, məzənnələr və məzənnə fərqindən gəlir və zərərlər."
+      "description": "Xarici valyutalar, məzənnələr və məzənnə fərqindən qazanc və zərərlər."
     },
     "reports": {
       "title": "Hesabatlar",
@@ -98,7 +98,7 @@
     },
     "customize": {
       "title": "Fərdiləşdirmə",
-      "description": "Fərdi xanalar, mövzular, altyazılar, e-poçt, təkrarlanan əməliyyatlar və toplu alətlər."
+      "description": "Fərdi xanalar, mövzular, altyazılar, e-poçt, təkrarlanan əməliyyatlar və kütləvi alətlər."
     },
     "admin": {
       "title": "Məlumatlar, istifadəçilər və nəşrlər",

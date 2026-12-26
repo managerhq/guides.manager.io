@@ -1,6 +1,7 @@
 ---
 title: "Sigurnosna kopija i vraćanje podataka"
 description: "Napravite kopiju poslovanja koju možete vratiti nakon greške, kvara računara ili krađe. Koliko često, gdje je čuvati i kako vratiti podatke."
+sourceHash: "2274e2bbb696"
 ---
 Sigurnosna kopija je kopija jednog poslovanja u jednoj datoteci. Pomoću nje možete vratiti svoje poslovne knjige nakon kvara diska, krađe laptopa ili greške koju ne možete poništiti. Bez nje možete izgubiti sve.
 
@@ -69,7 +70,7 @@ Sigurnosnu kopiju napravljenu novijom verzijom Managera starija verzija ne može
 
 ## Poništavanje bez sigurnosne kopije
 
-Za pojedinačnu grešku sigurnosna kopija vam možda uopće ne treba:
+Za pojedinačnu grešku sigurnosna kopija vam možda uopšte ne treba:
 
 - **Uredite ili izbrišite** pogrešnu transakciju. Izvještaji se sami isprave.
 - **Historija** (na ekranu „Istorija“), gore desno u poslovanju, navodi svaku promjenu, ko ju je napravio i kada, i pokazuje kako je zapis izgledao prije. Pogledajte [Historija, ažuriranja i održavanje](/admin/history-and-updates/).

@@ -2,10 +2,11 @@
 title: "Postavite uslužnu djelatnost jedne osobe"
 navTitle: "Uslužna djelatnost jedne osobe"
 description: "Postavka za freelancere, konsultante, zanatlije i druge samostalne djelatnike koji prodaju svoje vrijeme. Koje kartice uključiti, koja konta kreirati i šta izostaviti."
+sourceHash: "dbb04d141310"
 ---
 Ova postavka vam odgovara ako radite sami za sebe i prodajete usluge: računovođa, advokat, konsultant, vodoinstalater, stolar, serviser, dizajner, programer. Nemate zalihe, nemate zaposlenike, obično plaćate odmah pri kupovini i nemate ortake.
 
-Želite davati ponude, izdavati račune, evidentirati vrijeme i troškove po svakom poslu, obračunavati porez ako morate i vidjeti koliko ste zaradili. Za sve što slijedi treba oko pola sata.
+Želite davati ponude, izdavati fakture, evidentirati vrijeme i troškove po svakom poslu, obračunavati porez ako morate i vidjeti koliko ste zaradili. Za sve što slijedi treba oko pola sata.
 
 ## 1. Kreirajte poslovanje
 
@@ -53,7 +54,7 @@ Idite na `Settings` → `Chart of Accounts` i kreirajte konta prihoda i rashoda 
 Pogledajte kategorije rashoda na poreznoj prijavi koju podnosite kao samostalni djelatnik i nazovite svoja konta rashoda po njima. Na kraju godine brojke samo prepišete.
 :::
 
-Konta koja su potrebna karticama Manager dodaje kad karticu prvi put upotrijebite: `Accounts receivable` s vašim prvim računom, `Billable time` s prvim unosom vremena. Možete ih preimenovati, ali ih ne možete izbrisati dok su u upotrebi. Za jedinog vlasnika `Retained earnings` jednostavno znači dobit koju ste ostavili u firmi. Možete je preimenovati u nešto poput „Vlasnički kapital“. Pogledajte [Kontni plan](/accountants/chart-of-accounts/).
+Konta koja su potrebna karticama Manager dodaje kad karticu prvi put upotrijebite: `Accounts receivable` s vašom prvom fakturom, `Billable time` s prvim unosom vremena. Možete ih preimenovati, ali ih ne možete izbrisati dok su u upotrebi. Za jedinog vlasnika `Retained earnings` jednostavno znači dobit koju ste ostavili u firmi. Možete je preimenovati u nešto poput „Vlasnički kapital“. Pogledajte [Kontni plan](/accountants/chart-of-accounts/).
 
 ## 5. Dodajte sebe kao vlasnika
 
@@ -61,22 +62,22 @@ Otvorite karticu `Capital Accounts` i dodajte jedan konto kapitala na svoje ime.
 
 ## 6. Porez, ako ga obračunavate
 
-Ako na svoje usluge morate obračunavati porez na promet, PDV ili GST, kreirajte šifre poreza pod `Settings` → `Tax Codes` prije prvog računa: pogledajte [Šifre poreza](/tax/tax-codes/). Najprije provjerite `Extensions` na gornjoj traci, za slučaj da postoji postavka za vašu zemlju. Ako vaše usluge nisu oporezive, preskočite ovo i polja za porez neće vam smetati.
+Ako na svoje usluge morate obračunavati porez na promet, PDV ili GST, kreirajte šifre poreza pod `Settings` → `Tax Codes` prije prve fakture: pogledajte [Šifre poreza](/tax/tax-codes/). Najprije provjerite `Extensions` na gornjoj traci, za slučaj da postoji postavka za vašu zemlju. Ako vaše usluge nisu oporezive, preskočite ovo i polja za porez neće vam smetati.
 
-## 7. Uredite izgled računa
+## 7. Uredite izgled faktura
 
-- Postavite automatske brojeve računa i svoje uobičajene uslove plaćanja pomoću dugmeta `Form Defaults` na kartici `Sales Invoices`.
+- Postavite automatske brojeve faktura i svoje uobičajene uslove plaćanja pomoću dugmeta `Form Defaults` na kartici `Sales Invoices`.
 - Podatke o banci i uputstva za plaćanje stavite u podnožje: pogledajte [Teme i podnožja](/customize/themes-and-footers/).
-- Podesite [email](/customize/email/) da biste račune mogli slati iz Managera.
+- Podesite [email](/customize/email/) da biste fakture mogli slati iz Managera.
 
 ## Iz dana u dan
 
 | Šta se dešava | Šta evidentirate |
 |---|---|
-| Klijent traži cijenu | Prodajnu ponudu. Kad je prihvati, pomoću dugmeta `Copy to` napravite račun |
-| Radite po satu | Naplativo vrijeme, kako radite. Fakturišite ga kad klijentu izdajete račun |
+| Klijent traži cijenu | Prodajnu ponudu. Kad je prihvati, pomoću dugmeta `Copy to` napravite fakturu |
+| Radite po satu | Naplativo vrijeme, kako radite. Fakturišite ga kad klijentu izdajete fakturu |
 | Završite posao | Prodajnu fakturu |
-| Klijent plati | Priznanicu povezanu s računom. Pogledajte [Naplata](/sales/getting-paid/) |
+| Klijent plati | Priznanicu povezanu s fakturom. Pogledajte [Naplata](/sales/getting-paid/) |
 | Kupite nešto za firmu s poslovnog računa | Isplatu, na konto rashoda |
 | Kupite nešto za firmu vlastitim novcem | Zahtjev za nadoknadu troškova u kojem ste u polju `Paid by` vi |
 | Kupite materijal za posao jednog klijenta | Isplatu na konto `Billable expenses`, uz odabranog klijenta |
@@ -84,6 +85,6 @@ Ako na svoje usluge morate obračunavati porez na promet, PDV ili GST, kreirajte
 
 ## Neka ostane jednostavno
 
-- Ako svaki klijent plaća odmah i niko ne traži račun, možete izostaviti kartice `Customers` i `Sales Invoices` i svaku prodaju evidentirati kao priznanicu.
+- Ako svaki klijent plaća odmah i niko ne traži fakturu, možete izostaviti kartice `Customers` i `Sales Invoices` i svaku prodaju evidentirati kao priznanicu.
 - Ako počinjete usred godine ili prelazite s drugog programa, unesite svoje početno stanje: pogledajte [Postavite stvarno poslovanje](/start/setup-checklist/).
 - Niste sigurni kako će se nešto ponašati? Najprije to isprobajte u [testnom poslovanju](/start/practice-business/).

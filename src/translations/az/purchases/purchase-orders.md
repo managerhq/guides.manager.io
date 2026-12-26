@@ -2,17 +2,18 @@
 title: "Alış təklifləri, sifarişlər və mal-material mədaxilləri"
 navTitle: "Sifarişlər və mal-material mədaxilləri"
 description: "Təchizatçılardan qiymət soruşun, sifariş verin və malların gəlişini fakturadan ayrı qeydə alın."
+sourceHash: "a1ae255f2e3c"
 ---
 Bu üç sənəd alış fakturasının ətrafında dayanır. Onların heç biri hesablarınıza təsir etmir.
 
 | Sənəd | Nə deyir | Hesablara təsir edir | Ehtiyat miqdarlarına təsir edir |
 |---|---|---|---|
-| Alış təklifi | “Bu neçəyə başa gələr?” və ya “Təchizatçı bunu təklif edib” | Xeyr | Xeyr |
-| Alış sifarişi | “Bunu sifariş edirik” | Xeyr | `Qty on order` |
-| Alış fakturası | “Təchizatçıya borcumuz var” | Bəli | Bəli |
-| Mal-material mədaxili | “Mallar gəlib” | Xeyr | Bəli |
+| Alış təklifi | «Bu neçəyə başa gələr?» və ya «Təchizatçı bunu təklif edib» | Xeyr | Xeyr |
+| Alış sifarişi | «Bunu sifariş edirik» | Xeyr | `Qty on order` |
+| Alış fakturası | «Təchizatçıya borcumuz var» | Bəli | Bəli |
+| Mal-material mədaxili | «Mallar gəlib» | Xeyr | Bəli |
 
-Yalnız sizə lazım olandan istifadə edin. Malı piştaxtadan alıb aparan biznesə bunların heç biri lazım deyil.
+Yalnız sizə lazım olandan istifadə edin. Malı piştaxtadan alıb aparan təşkilata bunların heç biri lazım deyil.
 
 ## Zəncir
 
@@ -28,7 +29,7 @@ Yeni sənəd yarandığı sənədlə əlaqələndirilir.
 
 ## Alış təklifləri
 
-`Purchase Quotes` vərəqini aktivləşdirin. Ondan təchizatçıların təkliflərini qeydə almaq və ya sorğu göndərmək üçün istifadə edin.
+`Purchase Quotes` tabını aktivləşdirin. Ondan təchizatçıların təkliflərini qeydə almaq və ya sorğu göndərmək üçün istifadə edin.
 
 İstədiklərinizi qiymətsiz sadalayan və təchizatçılara göndərilən sənəd hazırlamaq üçün `Request for quotation` xanasını işarələyin.
 
@@ -42,7 +43,7 @@ Təchizatçı cavab verəndə ya sorğunu redaktə edin, `Request for quotation`
 
 ## Alış sifarişləri
 
-`Purchase Orders` vərəqini aktivləşdirin. `New Purchase Order` düyməsini klikləyin, təchizatçını və sətirləri daxil edin, sonra sifarişi `Email`, `PDF` və ya `Print` ilə təchizatçıya göndərin.
+`Purchase Orders` tabını aktivləşdirin. `New Purchase Order` düyməsini klikləyin, təchizatçını və sətirləri daxil edin, sonra sifarişi `Email`, `PDF` və ya `Print` ilə təchizatçıya göndərin.
 
 | Sütun | Mənası |
 |---|---|
@@ -54,7 +55,7 @@ Təchizatçı cavab verəndə ya sorğunu redaktə edin, `Request for quotation`
 
 Mal-materiallar üzrə alış sifarişi həmin mal-materialların `Qty on order` göstəricisini artırır. Beləcə malın yolda olduğunu bilirsiniz və səhvən təkrar sifariş vermirsiniz.
 
-Alış sifarişinin sətirlərində `Project` göstərilə bilər. [Layihələr](/accountants/divisions-and-projects/) vərəqi faktura yazılmamış alış sifarişlərini öhdəlik götürülmüş xərclər kimi göstərir.
+Alış sifarişinin sətirlərində `Project` göstərilə bilər. [Layihələr](/accountants/divisions-and-projects/) tabı faktura yazılmamış alış sifarişlərini öhdəlik götürülmüş xərclər kimi göstərir.
 
 Yerinə yetirilməyəcək sifarişdə `Cancelled` xanasını işarələyin.
 
@@ -79,9 +80,9 @@ Mal-material mədaxillərindən istifadə etmək istəmirsinizsə, alış faktur
 
 ### Mal-material mədaxili yaradın
 
-`Goods Receipts` vərəqini aktivləşdirin. Alış sifarişindən və ya fakturadan kopyalayın, yaxud `New Goods Receipt` düyməsini klikləyin.
+`Goods Receipts` tabını aktivləşdirin. Alış sifarişindən və ya fakturadan kopyalayın, yaxud `New Goods Receipt` düyməsini klikləyin.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Date` | Malların gəldiyi tarix |
 | `Reference` | Öz nömrəniz və ya təchizatçının təhvil-təslim qaiməsinin nömrəsi |

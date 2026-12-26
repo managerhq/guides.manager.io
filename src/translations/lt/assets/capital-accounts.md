@@ -1,6 +1,7 @@
 ---
 title: "Kapitalo sąskaitos"
 description: "Sekite, kiek kiekvienas savininkas įnešė į verslą, kiek iš jo pasiėmė ir kiek uždirbo."
+sourceHash: "7187821dab87"
 ---
 Kapitalo sąskaitoje registruojama vieno savininko dalis versle. Naudokite ją individualių įmonių savininkams, bendrijų partneriams ir panašių savininkų valdomų verslų nariams.
 

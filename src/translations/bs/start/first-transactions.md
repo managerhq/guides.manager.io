@@ -1,6 +1,7 @@
 ---
 title: "Vaše prve transakcije"
-description: "Vodič korak po korak za pola sata. Dodajte bankovni račun, evidentirajte isplatu i priznanicu, izdajte račun kupcu, naplatite ga i pročitajte rezultat na kartici Sažetak."
+description: "Vodič korak po korak za pola sata. Dodajte bankovni račun, evidentirajte isplatu i priznanicu, izdajte fakturu kupcu, naplatite je i pročitajte rezultat na kartici Sažetak."
+sourceHash: "a1d2e2c4a81c"
 ---
 Ovaj vodič provodi novo, prazno poslovanje kroz ono što većina firmi radi svake sedmice. Ako želite, koristite testno poslovanje: kreirajte ga pod nazivom „Vježba“ na ekranu `Businesses` i poslije ga uklonite. Pogledajte [Vježbajte u testnom poslovanju](/start/practice-business/).
 
@@ -32,7 +33,7 @@ Na kartici `Summary` stavka `Cash & cash equivalents` iznosi 5,000.00, a isto to
 
 ## 4. Kreirajte konto rashoda i platite račun
 
-Manager ne dolazi s gotovim spiskom konta prihoda i rashoda. Sami kreirate ona koja su vašoj firmi potrebna.
+Manager ne dolazi s gotovom listom konta prihoda i rashoda. Sami kreirate ona koja su vašoj firmi potrebna.
 
 1. Idite na `Settings` → `Chart of Accounts`.
 2. Na strani `Profit and Loss Statement` kliknite `New Account`.
@@ -48,7 +49,7 @@ Sada platite zakup:
 
 Kartica `Summary` sada prikazuje `Rent` 800.00 među rashodima, neto gubitak od 800.00 i 4,200.00 u banci.
 
-## 5. Izdajte račun kupcu
+## 5. Izdajte fakturu kupcu
 
 1. Otvorite karticu `Customers`, kliknite `New Customer`, unesite naziv i kliknite `Create`.
 2. Otvorite karticu `Sales Invoices` i kliknite `New Sales Invoice`.
@@ -56,20 +57,20 @@ Kartica `Summary` sada prikazuje `Rent` 800.00 među rashodima, neto gubitak od 
 4. U redu upišite `Description`, u polju `Account` odaberite `Sales`, u polje `Qty` unesite 1, a u polje `Unit price` 1,500.
 5. Kliknite `Create`.
 
-Sada vidite račun onako kako će ga vidjeti kupac. Pošaljite ga pomoću dugmadi `Print`, `PDF` ili `Email`.
+Sada vidite fakturu onako kako će je vidjeti kupac. Pošaljite je pomoću dugmadi `Print`, `PDF` ili `Email`.
 
-Provjerite karticu `Summary`: `Accounts receivable` iznosi 1,500.00, a `Sales` 1,500.00. Imate dobit od 700.00, a stanje u banci nije se promijenilo. Prodaja se računa od datuma računa, bez obzira na to da li vam je plaćeno.
+Provjerite karticu `Summary`: `Accounts receivable` iznosi 1,500.00, a `Sales` 1,500.00. Imate dobit od 700.00, a stanje u banci nije se promijenilo. Prodaja se računa od datuma fakture, bez obzira na to da li vam je plaćeno.
 
-Na spisku `Sales Invoices` račun u koloni `Balance due` prikazuje 1,500.00.
+Na listi `Sales Invoices` faktura u koloni `Balance due` prikazuje 1,500.00.
 
-## 6. Naplatite račun
+## 6. Naplatite fakturu
 
-1. Otvorite račun pomoću dugmeta `View`.
+1. Otvorite fakturu pomoću dugmeta `View`.
 2. Kliknite `Copy to`, zatim `New Receipt`.
-3. Manager popunjava kupca, konto `Accounts receivable`, račun i iznos koji se još duguje. U polju `Received in` odaberite bankovni račun i postavite `Date`.
+3. Manager popunjava kupca, konto `Accounts receivable`, fakturu i iznos koji se još duguje. U polju `Received in` odaberite bankovni račun i postavite `Date`.
 4. Kliknite `Create`.
 
-Status računa sada je `Paid in full`. Na kartici `Summary` stavka `Accounts receivable` vratila se na nulu, a u banci je 5,700.00. Dobit je i dalje 700.00, jer je naplata samo pretvorila jednu imovinu (dug prema vama) u drugu (novac).
+Status fakture sada je `Paid in full`. Na kartici `Summary` stavka `Accounts receivable` vratila se na nulu, a u banci je 5,700.00. Dobit je i dalje 700.00, jer je naplata samo pretvorila jednu imovinu (dug prema vama) u drugu (novac).
 
 ## 7. Pročitajte rezultat
 

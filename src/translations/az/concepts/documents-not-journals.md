@@ -2,6 +2,7 @@
 title: "Manager uçotu sizin əvəzinizə necə aparır"
 navTitle: "Manager uçotu necə aparır"
 description: "Siz baş verənləri mədaxil, ödəmə və ya faktura kimi qeydə alırsınız. Manager bunu ikili yazılışa çevirir. Bu ikisinin necə bağlandığı burada izah olunur."
+sourceHash: "1e9c951303ec"
 ---
 Köhnə mühasibat sistemləri və əksər dərsliklər jurnaldan başlayır: yazılış tərtib edirsiniz, sonra onu baş kitaba köçürürsünüz. Manager əksinə işləyir. Siz təşkilatda onsuz da mövcud olan sənəd növündən istifadə edərək **nə baş verdiyini** qeydə alırsınız, yazılışı isə Manager özü çıxarır.
 
@@ -17,8 +18,8 @@ Köhnə mühasibat sistemləri və əksər dərsliklər jurnaldan başlayır: ya
 | Alıcıya pul qaytardınız və ya onun borcunu azaltdınız | Kredit not | `Credit Notes` |
 | Təchizatçı sizin borcunuzu azaltdı | Debit not | `Debit Notes` |
 | Kimsə təşkilatın xərcini öz cibindən ödədi | Xərc iddiası | `Expense Claims` |
-| İşçinin əmək haqqını hesabladınız | Hesablanmış əmək haqqı | `Payslips` |
-| Başqa heç yerə uyğun gəlməyən hər şey | Birbaşa müxabirləşmə | `Journal Entries` |
+| İşçinin əmək haqqını hesabladınız | Əmək haqqı vərəqəsi | `Payslips` |
+| Başqa heç yerə uyğun gəlməyən hər şey | Jurnal yazılışı | `Journal Entries` |
 
 Hər tab yalnız sizə lazım olanda aktivləşdirilir. Nağd satış edən və mal ehtiyatı olmayan təşkilat `Bank and Cash Accounts`, `Receipts` və `Payments` tablarından başqa heç nədən istifadə etməyə bilər. Bax: [Tablarınızı seçin](/start/tabs/).
 
@@ -28,34 +29,34 @@ Hər sənədin sabit bir sxemi var. Bir neçə nümunə, hər biri vergisiz 100 
 
 **Bank hesabından icarə haqqı üzrə ödəmə**
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | İcarə | 100.00 | |
 | Pul vəsaitləri və onların ekvivalentləri | | 100.00 |
 
 **Məsləhət xidməti üzrə satış fakturası**
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları | 100.00 | |
 | Məsləhət xidmətlərindən gəlir | | 100.00 |
 
 **Həmin alıcıdan fakturanı ödəyən mədaxil**
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Pul vəsaitləri və onların ekvivalentləri | 100.00 | |
 | Debtor borcları | | 100.00 |
 
-Sənədlərdə siz yalnız “hansı bank hesabı”, “hansı alıcı” və “hansı gəlir və ya xərc hesabı” olduğunu seçdiniz. Digər tərəf sənədin növündən özü məlum oldu.
+Sənədlərdə siz yalnız «hansı bank hesabı», «hansı alıcı» və «hansı gəlir və ya xərc hesabı» olduğunu seçdiniz. Digər tərəf sənədin növündən özü məlum oldu.
 
-Tam siyahı [Hər əməliyyat hansı yazılışları yaradır](/reference/postings/) bələdçisindədir.
+Tam siyahı [Hər əməliyyatın yaratdığı yazılışlar](/reference/postings/) təlimatındadır.
 
 ## Baş kitab həmişə aktualdır
 
 Manager baş kitab yazılışlarını saxlamır. Hər dəfə rəqəm göstərəndə onları sənədlərinizdən yenidən hesablayır. Bundan üç faydalı nəticə çıxır:
 
-- **“Köçürmə” addımı yoxdur.** Sənəd yadda saxladığınız andan hesabatlara təsir edir.
+- **«Köçürmə» addımı yoxdur.** Sənəd yadda saxladığınız andan hesabatlara təsir edir.
 - **Redaktə hər şeyi düzəldir.** Köhnə fakturada məbləği, tarixi və ya hesabı dəyişsəniz, bütün hesabatlar bu dəyişikliyi əks etdirir. Nəyi isə ləğv edib yenidən daxil etməyə ehtiyac yoxdur.
 - **Silmək həqiqətən silir.** Silinmiş sənəd hesablarda heç bir iz qoymur.
 
@@ -87,4 +88,4 @@ Gəlir və xərc hesablarını isə özünüz qurursunuz. Bax: [Hesablar planı]
 
 ## Manager nəyi hara yazacağını bilməyəndə
 
-Sətri hesab seçmədən yadda saxlasanız, məbləğ `Suspense` adlı hesaba düşür. O, `Summary` tabında yalnız içində nə isə olanda görünür. Ona görüləcək işlərin siyahısı kimi baxın: qalığa klikləyin, hər əməliyyatı açın və düzgün hesabı seçin. Tamamlanmış uçotda `Suspense` hesabının qalığı olmur. Bax: [“Müxbirləşmələrə daxil olmayan Məbləğlər” hesabı](/accountants/suspense/).
+Sətri hesab seçmədən yadda saxlasanız, məbləğ `Suspense` adlı hesaba düşür. O, `Summary` tabında yalnız içində nə isə olanda görünür. Ona görüləcək işlərin siyahısı kimi baxın: qalığa klikləyin, hər əməliyyatı açın və düzgün hesabı seçin. Tamamlanmış uçotda `Suspense` hesabının qalığı olmur. Bax: [Aralıq hesab](/accountants/suspense/).

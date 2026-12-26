@@ -57,7 +57,9 @@ function label(english, lang) {
     managerStrings.set(lang, fs.existsSync(file) ? json(file).strings : {});
   }
   // Some of Manager's strings carry invisible direction marks or stray spaces; they are not part of the label.
-  const translated = managerStrings.get(lang)[labelKeys[english]]?.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, "").trim();
+  const translated = managerStrings.get(lang)[labelKeys[english]]?.replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g, "").replace(/\s+/g, " ").trim();
+  // A string with control characters in it is corrupted in Manager itself; the English label is clearer than garbage.
+  if (translated && /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(translated)) return null;
   return translated && translated !== english ? translated : null;
 }
 const localizeLabels = (source, lang) => (!lang || lang === "en" ? source : source.split(/(^```[\s\S]*?^```)/m)

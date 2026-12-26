@@ -1,6 +1,7 @@
 ---
 title: "Contas especiais"
 description: "Un lugar flexible para préstamos, depósitos, retencións e calquera outra cousa para a que necesites moitos saldos separados."
+sourceHash: "d98f10bb54f2"
 ---
 Ás veces necesitas moitas contas do mesmo tipo, cada unha co seu propio saldo, que non son nin clientes, nin provedores, nin empregados, nin contas bancarias. Crear para cada unha unha conta separada no plan de contas enchería de máis o teu balance de situación. As contas especiais resolven isto.
 
@@ -24,7 +25,7 @@ As contas especiais son só contas de balance. Non se poden usar para ingresos n
 ## Configuración
 
 1. Activa `Special Accounts` con `Customize`.
-2. Decide onde van no balance de situación. De maneira predeterminada, todas as contas especiais se agrupan nunha liña chamada `Special Accounts` dentro do activo. Para o pasivo, ou para separar tipos distintos, crea contas de control personalizadas: `Settings` → `Control Accounts`, para contas especiais, `New Control Account`, cun nome como «Préstamos a pagar» e o grupo do balance que corresponda. Consulta [Contas de control](/accountants/control-accounts/).
+2. Decide onde van no balance de situación. De forma predeterminada, todas as contas especiais se agrupan nunha liña chamada `Special Accounts` dentro do activo. Para o pasivo, ou para separar tipos distintos, crea contas de control personalizadas: `Settings` → `Control Accounts`, para contas especiais, `New Control Account`, cun nome como «Préstamos a pagar» e o grupo do balance de situación que corresponda. Consulta [Contas de control](/accountants/control-accounts/).
 3. Fai clic en `New Special Account`.
 
 | Campo | Que introducir |

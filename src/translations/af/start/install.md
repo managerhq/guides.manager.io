@@ -1,9 +1,10 @@
 ---
 title: "Installeer Manager en skep 'n besigheid"
 navTitle: "Installeer en skep 'n besigheid"
-description: "Laai die desktop-uitgawe af, installeer dit, skep jou eerste besigheid en voer sy besonderhede in."
+description: "Laai die lessenaar-edisie af, installeer dit, skep jou eerste besigheid en voer sy besonderhede in."
+sourceHash: "33e4dbfb909d"
 ---
-Hierdie gids gebruik die gratis desktop-uitgawe. As jy die wolk- of bedieneruitgawe gebruik, slaan oor na [Skep 'n besigheid](#create-a-business): alles van daar af is dieselfde.
+Hierdie gids gebruik die gratis lessenaar-edisie. As jy die wolk- of bediener-edisie gebruik, slaan oor na [Skep 'n besigheid](#create-a-business): alles van daar af is dieselfde.
 
 ## Laai af en installeer
 
@@ -59,7 +60,7 @@ As jy met meer as een geldeenheid werk, lees later [Veelvuldige geldeenhede](/cu
 
 Daar is geen Stoor-knoppie vir die besigheid as geheel nie. Elke keer as jy op 'n vorm op `Create` of `Update` klik, word die verandering na die skyf geskryf.
 
-Elke besigheid is een lêer, wat na die besigheid genoem is en die uitbreiding `.manager` het. In die desktop-uitgawe is hierdie lêers in 'n vouer met die naam `Manager.io` binne jou Dokumente-vouer. Maak rugsteune om hulle veilig te hou: sien [Rugsteun en herstel](/admin/backup/).
+Elke besigheid is een lêer, wat na die besigheid genoem is en die uitbreiding `.manager` het. In die lessenaar-edisie is hierdie lêers in 'n vouer met die naam `Manager.io` binne jou Dokumente-vouer. Maak rugsteune om hulle veilig te hou: sien [Rugsteun en herstel](/admin/backup/).
 
 ## Volgende
 

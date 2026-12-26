@@ -1,6 +1,7 @@
 ---
 title: "Iebūvētie konti"
 description: "Uzziņa: visi konti, ko Manager izveido pats, kur tie atrodas, kāpēc tie parādās un kam tie paredzēti."
+sourceHash: "1efad2ad0ded"
 ---
 Manager pievieno kontus jūsu [kontu plānam](/accountants/chart-of-accounts/), kad sākat izmantot attiecīgās funkcijas. Šos kontus varat pārdēvēt, piešķirt tiem kodu un pārvietot uz citu grupu. Tos nevar izdzēst, kamēr tiek izmantota funkcija, kurai tie vajadzīgi. Kad funkcija vairs netiek izmantota, konti pazūd.
 

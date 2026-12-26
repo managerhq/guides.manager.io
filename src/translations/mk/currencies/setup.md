@@ -1,6 +1,7 @@
 ---
 title: "Поставување валути"
 description: "Поставете ја основната валута, додајте странски валути и внесете девизни курсеви."
+sourceHash: "679d68fe80f9"
 ---
 Поставките за валутите се наоѓаат во `Settings` → `Currencies`. Има три дела: `Base Currency`, `Foreign Currencies` и `Exchange Rates`.
 

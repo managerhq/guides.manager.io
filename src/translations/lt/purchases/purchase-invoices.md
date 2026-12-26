@@ -1,6 +1,7 @@
 ---
 title: "Pirkimo sąskaitos faktūros"
 description: "Įveskite tiekėjų atsiųstas sąskaitas faktūras, kad išlaidos būtų pripažintos tinkamą dieną ir žinotumėte, kiek esate skolingi."
+sourceHash: "27d4f869ecb0"
 ---
 Pirkimo sąskaita faktūra yra tiekėjo sąskaita faktūra, kurią apmokėsite vėliau. Ją sukuriate ne jūs, o tiekėjas. Į programą Manager ją įvedate tam, kad jūsų apskaitoje būtų matomos išlaidos ir skola.
 

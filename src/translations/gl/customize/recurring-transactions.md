@@ -1,12 +1,13 @@
 ---
 title: "Transaccións recorrentes"
-description: "Configura facturas de venda e de compra, recibos de salario e asentos de diario que se repiten, e créaos cada período cuns poucos clics."
+description: "Configura facturas de venda e de compra, nóminas e asentos de diario que se repiten, e créaos cada período cuns poucos clics."
+sourceHash: "1a0ba54e5fab"
 ---
 Algunhas transaccións son iguais todos os meses: o alugueiro, a factura dunha iguala, un salario, a cota dun préstamo. Unha transacción recorrente é un modelo cun calendario. Cando lle chega a data a unha, Manager avísate e crea o documento por ti.
 
 ## Que pode ser recorrente
 
-Orzamentos de venda (que Manager chama «Notas de venta»), pedidos de venda, facturas de venda, ordes de compra, facturas de compra, recibos, pagamentos, transferencias entre contas, recibos de salario e asentos de diario (en Manager, «Entrada do xornal»). Cada un está dispoñible cando a súa pestana está activada.
+Orzamentos de venda (que Manager chama «Notas de venta»), pedidos de venda, facturas de venda, ordes de compra, facturas de compra, recibos, pagamentos, transferencias entre contas, nóminas e asentos de diario (en Manager, «Entrada do xornal»). Cada un está dispoñible cando a súa pestana está activada.
 
 ## Crear unha
 
@@ -64,6 +65,6 @@ Se o importe cambia cada vez, como nunha factura da electricidade, unha transacc
 | Factura de venda | Alugueiros cobrados a inquilinos, igualas, subscricións, contratos de mantemento |
 | Factura de compra | Alugueiros, arrendamentos, prazos de seguros, subscricións de software |
 | Pagamento | Cotas de préstamos, ordes permanentes |
-| Recibo de salario | Persoal con salario fixo |
+| Nómina | Persoal con salario fixo |
 | Asento de diario | Imputar mes a mes un gasto anticipado, unha periodificación mensual |
 | Transferencia entre contas | Unha transferencia periódica a unha conta de aforro ou de reserva para impostos |

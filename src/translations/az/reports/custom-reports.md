@@ -2,6 +2,7 @@
 title: "Xüsusi hesabatlar və genişləndirilmiş sorğular"
 description: "Sütunları, süzgəcləri, sıralamanı və qruplaşdırmanı seçməklə baş kitabdan öz hesabatınızı və ya istənilən siyahının öz görünüşünü qurun."
 navTitle: "Xüsusi hesabatlar"
+sourceHash: "1ab2f21e90d6"
 ---
 Daxili hesabatların heç biri sualınıza cavab vermədikdə Manager-də öz hesabatınızı tərtib etməyə imkan verən iki alət var. Hər ikisi eyni dörd tikinti blokundan istifadə edir:
 
@@ -16,13 +17,13 @@ Daxili hesabatların heç biri sualınıza cavab vermədikdə Manager-də öz he
 
 | | Xüsusi hesabatlar | Genişləndirilmiş sorğular |
 |---|---|---|
-| Nə ilə işləyir | Baş kitab əməliyyatları: müəssisədəki bütün yazılışlar | Bir tabın sətirləri, məsələn satış fakturaları və ya alıcılar |
+| Nə ilə işləyir | Baş kitab əməliyyatları: təşkilatdakı bütün yazılışlar | Bir tabın sətirləri, məsələn satış fakturaları və ya alıcılar |
 | Harada tapılır | `Reports` → `Custom Reports` | İstənilən siyahıda `Search` xanasının yanındakı açılan menyu |
-| Nə üçün əlverişlidir | “Təchizatçılar üzrə xərclər”, “layihə və aylar üzrə satışlar” | “1,000-dən yuxarı ödənilməmiş fakturalar”, “bir şəhərdəki alıcılar” |
+| Nə üçün əlverişlidir | «Təchizatçılar üzrə xərclər», «layihə və aylar üzrə satışlar» | «1,000-dən yuxarı ödənilməmiş fakturalar», «bir şəhərdəki alıcılar» |
 
 ## Genişləndirilmiş sorğular
 
-Genişləndirilmiş sorğu siyahının yadda saxlanılmış görünüşüdür. Manager ekranda bunu “Əlavə Göstəricilər” adlandırır.
+Genişləndirilmiş sorğu siyahının yadda saxlanılmış görünüşüdür. Manager ekranda bunu «Əlavə Göstəricilər» adlandırır.
 
 ### Sorğunun yaradılması
 
@@ -86,7 +87,7 @@ Kiçik seçim və qısa dövrlə başlayın, nəticəyə baxın, sonra dəqiqlə
 İki məqam insanları çaşdırır:
 
 - **Sətirlər sənəd deyil, yazılışdır.** Mal-material üzrə bir satış fakturası debitor borclarına, satışa, vergiyə, ehtiyatlara və satışların maya dəyərinə yazılış yaradır, ona görə də şərt olmadıqda bir neçə dəfə görünür. İstədiyiniz yazılışları saxlamaq üçün hesab üzrə `Where` şərti əlavə edin.
-- **Şərtlər “və” ilə birləşdirilir.** Yazılış onların hər birini ödəməlidir. “Və ya” yoxdur: “bu və ya o” nəticəsini almaq üçün bunun əvəzinə qalan hər şeyi istisna edin.
+- **Şərtlər «və» ilə birləşdirilir.** Yazılış onların hər birini ödəməlidir. «Və ya» yoxdur: «bu və ya o» nəticəsini almaq üçün bunun əvəzinə qalan hər şeyi istisna edin.
 
 Hesabatın başqa variantını düzəltmək üçün onu `View` ilə açın, `Clone` düyməsini klikləyin və surəti dəyişin.
 
@@ -94,7 +95,7 @@ Hesabatın başqa variantını düzəltmək üçün onu `View` ilə açın, `Clo
 
 | Nə istəyirsiniz | Nədən istifadə edin |
 |---|---|
-| Siyahıda başqa sütunlar toplusu | `Edit columns`: bax [Siyahılar və toplu alətlər](/customize/lists-and-bulk-tools/) |
+| Siyahıda başqa sütunlar toplusu | `Edit columns`: bax [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/) |
 | Sənədlərin süzgəcdən keçirilmiş və ya cəmlənmiş siyahısı | Genişləndirilmiş sorğu |
 | Hesab hərəkətlərinin hansısa ölçü üzrə yekunları | Xüsusi hesabat |
-| Standart hesabatlar | [Daxili hesabatlar](/reports/all-reports/) |
+| Standart hesabatlar | [Bütün hesabatlar](/reports/all-reports/) |

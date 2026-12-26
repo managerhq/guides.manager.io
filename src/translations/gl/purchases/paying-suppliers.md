@@ -1,6 +1,7 @@
 ---
 title: "Pagar aos provedores"
 description: "Rexistra o pagamento das facturas dos provedores, os pagamentos parciais, os pagamentos por adiantado e as compensacións."
+sourceHash: "f6985db32757"
 ---
 Cando pagas a factura dun provedor, rexistras un pagamento a `Accounts payable`. O gasto xa se contou cando introduciches a factura de compra, así que o pagamento non debe ir outra vez a unha conta de gastos.
 
@@ -21,7 +22,7 @@ Nun pagamento novo:
 
 ## Que fai
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a pagar (o provedor) | 550.00 | |
 | Efectivo e equivalentes de efectivo (a conta bancaria) | | 550.00 |
@@ -63,7 +64,7 @@ Unha factura por 300.00 máis un 10% de imposto son 330.00. Pagas 313.50. O desc
 
 O saldo da factura baixa a 313.50. Paga ese importe.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a pagar (o provedor) | 16.50 | |
 | A conta de gastos | | 15.00 |
@@ -92,7 +93,7 @@ Se o provedor reduce o que lle debes, introduce unha [nota de débito](/purchase
 
 Cando a mesma parte é á vez cliente e provedor e acordades compensar os dous saldos, usa un asento de diario (en Manager, «Entrada do xornal»):
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a pagar → o provedor | 300.00 | |
 | Contas a cobrar → o cliente | | 300.00 |

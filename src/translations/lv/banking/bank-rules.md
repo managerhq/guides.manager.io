@@ -1,6 +1,7 @@
 ---
 title: "Bankas noteikumi"
 description: "Iemāciet programmai Manager kategorizēt importētos bankas darījumus jūsu vietā, meklējot vārdus to aprakstos."
+sourceHash: "aab639849be3"
 ---
 Bankas noteikums nosaka: „ja importēts darījums izskatās šādi, kategorizē to šādi”. Pēc dažiem mēnešiem, kuru laikā veidojat noteikumus, lielākā daļa katra importa kategorizējas pati.
 

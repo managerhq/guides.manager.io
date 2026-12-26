@@ -1,6 +1,7 @@
 ---
 title: "Hagnaður er ekki það sama og handbært fé"
 description: "Hvers vegna fyrirtæki sem skilar hagnaði getur orðið peningalaust, hvað rekstrargrunnur og greiðslugrunnur þýða og hvernig Manager leyfir þér að sjá hvort tveggja."
+sourceHash: "eaab2c916b02"
 ---
 Nýir fyrirtækjaeigendur horfa oft á stöðuna í bankanum til að meta hvernig reksturinn gengur. Það er röng tala til þess. Fyrirtæki getur skilað hagnaði og verið peningalítið, eða tapað peningum og átt góða stöðu í bankanum.
 

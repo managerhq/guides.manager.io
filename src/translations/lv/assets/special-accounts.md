@@ -1,6 +1,7 @@
 ---
 title: "Īpašie konti"
 description: "Elastīga vieta aizdevumiem, drošības naudām, ieturējumiem un visam citam, kam vajadzīgi daudzi atsevišķi atlikumi."
+sourceHash: "d98f10bb54f2"
 ---
 Dažkārt vajadzīgi daudzi viena veida konti, katrs ar savu atlikumu, kas nav ne klienti, ne piegādātāji, ne darbinieki, ne bankas konti. Ja katram kontu plānā veidotu atsevišķu kontu, bilance kļūtu nepārskatāma. Īpašie konti to atrisina.
 

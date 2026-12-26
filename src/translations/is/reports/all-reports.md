@@ -1,6 +1,7 @@
 ---
 title: "Allar skýrslur"
 description: "Allar innbyggðar skýrslur, flokkaðar eins og á flipanum Skýrslur, með því sem hver þeirra sýnir og hvenær á að nota hana."
+sourceHash: "c36742b912e4"
 ---
 Flipinn `Reports` flokkar skýrslur undir fyrirsagnir. Skýrsla birtist aðeins þegar eiginleikinn sem hún tilheyrir er í notkun: birgðaskýrslur birtast þegar þú ert með flipann `Inventory Items` og skattskýrslur þegar þú ert með skattkóða (á skjánum „VSK%“).
 

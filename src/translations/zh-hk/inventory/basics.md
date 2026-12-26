@@ -1,10 +1,11 @@
 ---
 title: "存貨基礎"
 description: "甚麼是存貨項目、如何建立，以及買入和賣出時會發生甚麼事。"
+sourceHash: "8b1343ea0c40"
 ---
 存貨項目是你買入或自行製造、存放然後出售的實物。Manager 會記錄它的兩件事：你有**多少**，以及它們**花了你多少成本**。
 
-如果你需要知道數量或每種產品的利潤，就應使用存貨項目。如果你只銷售服務，或者買入貨品後立即用掉，就不需要存貨項目。至於經常重複開發票的服務和收費，請使用非存貨項目：參閱[銷售發票](/sales/sales-invoices/)。
+如果你需要知道數量或每種產品的盈利，就應使用存貨項目。如果你只銷售服務，或者買入貨品後立即用掉，就不需要存貨項目。至於經常重複開發票的服務和收費，請使用非存貨項目：參閱[銷售發票](/sales/sales-invoices/)。
 
 ## 一段文字說明原理
 
@@ -21,10 +22,10 @@ description: "甚麼是存貨項目、如何建立，以及買入和賣出時會
 | `Unit Name` | 可選填：個、箱、公斤、米。列印在數量之後。一個項目只有一個單位，所以買入、賣出和盤點都要用這個單位 |
 | `Valuation method` | 一個標記，用來記錄你採用的方法。Manager 如何計算成本，請參閱[存貨成本計算](/inventory/costing/) |
 | `Division` | 如果你使用部門 |
-| `Control account` | 如果你為存貨建立了自訂統制賬戶 |
+| `Control account` | 如果你為存貨建立了自訂統制賬目 |
 | `Reorder point` | 剔選後可設定`Qty desired`，即你想維持的存貨水平。Manager 之後會告訴你要訂購多少 |
-| `Custom income account` | 剔選後，此項目的銷售會記入`Inventory - sales`以外的賬戶 |
-| `Custom expense account` | 剔選後，此項目的銷售成本會記入`Inventory - cost`以外的賬戶 |
+| `Custom income account` | 剔選後，此項目的銷售會記入`Inventory - sales`以外的賬目 |
+| `Custom expense account` | 剔選後，此項目的銷售成本會記入`Inventory - cost`以外的賬目 |
 | `Autofill` → `Line description` | 選擇此項目時填入該行的文字 |
 | `Autofill` → `Purchases` → `Unit price` | 你平常的買入價 |
 | `Autofill` → `Sales` → `Unit price` | 你平常的售價 |
@@ -36,9 +37,9 @@ description: "甚麼是存貨項目、如何建立，以及買入和賣出時會
 
 新項目沒有數量。如果你手上已有存貨，請輸入開始結餘：參閱[開始結餘](/accountants/starting-balances/)。
 
-新增第一個項目時，賬目表內會出現四個賬戶：
+新增第一個項目時，賬目表內會出現四個賬目：
 
-| 賬戶 | 類別 | 記錄甚麼 |
+| 賬目 | 類別 | 記錄甚麼 |
 |---|---|---|
 | `Inventory on hand` | 資產 | 你擁有的存貨的成本 |
 | `Inventory - sales` | 收入 | 存貨項目的銷售 |
@@ -51,7 +52,7 @@ description: "甚麼是存貨項目、如何建立，以及買入和賣出時會
 
 以 5.00 買入 10 件：
 
-| 賬戶 | 借方 | 貸方 |
+| 賬目 | 借方 | 貸方 |
 |---|--:|--:|
 | 現有存貨 | 50.00 | |
 | 應付賬款 | | 50.00 |
@@ -64,7 +65,7 @@ description: "甚麼是存貨項目、如何建立，以及買入和賣出時會
 
 以 12.00 賣出 4 件，每件成本 5.00：
 
-| 賬戶 | 借方 | 貸方 |
+| 賬目 | 借方 | 貸方 |
 |---|--:|--:|
 | 應收賬款 | 48.00 | |
 | 存貨 - 銷售 | | 48.00 |
@@ -81,7 +82,7 @@ description: "甚麼是存貨項目、如何建立，以及買入和賣出時會
 
 ## 退貨和換貨
 
-你已開發票的客戶把貨品退回時，以[應付折讓通知書](/sales/credit-notes/)記錄。你把貨品退回已向你開發票的供應商時，以[應收折讓通知書](/purchases/debit-notes/)記錄。
+你已開發票的客戶把貨品退回時，以[應付折讓通知書](/sales/credit-notes/)（即發給客戶的貸項通知單）記錄。你把貨品退回已向你開發票的供應商時，以[應收折讓通知書](/purchases/debit-notes/)（即發給供應商的借項通知單）記錄。
 
 如果因為貨款是即場付清而不涉及發票，你可以用一份文件記錄換貨。每個項目各佔一行，並為退回的項目輸入**負數**數量。
 
@@ -98,9 +99,9 @@ description: "甚麼是存貨項目、如何建立，以及買入和賣出時會
 
 客戶用收款，供應商用付款，不要反過來用。收款會把各行視為銷售，所以退回的項目會沖銷收入和銷售成本。付款會把各行視為購貨，所以退回的項目會按你輸入的價格從`Inventory on hand`扣除。
 
-## 閱讀「存貨品項」標籤
+## 閱讀「存貨品項」標籤頁
 
-列表一開始有以下各欄：
+清單一開始有以下各欄：
 
 | 欄 | 意思 |
 |---|---|
@@ -121,8 +122,8 @@ description: "甚麼是存貨項目、如何建立，以及買入和賣出時會
 2. 在購貨發票的`Form Defaults`中剔選`Also acts as goods receipt`。在銷售發票的`Form Defaults`中剔選`Also acts as delivery note`。
 3. 建立你的項目並設定售價。
 4. 買賣發生時隨即輸入。
-5. 每月一次，或在查看利潤之前，執行`Inventory Cost Correction`。
-6. 不時盤點存貨，並把差額銷賬。參閱[地點、轉移和銷賬](/inventory/locations-and-write-offs/)。
+5. 每月一次，或在查看盈利之前，執行`Inventory Cost Correction`。
+6. 不時盤點存貨，並把差額銷賬。參閱[地點、轉移及銷賬](/inventory/locations-and-write-offs/)。
 
 ## 報告
 
@@ -130,6 +131,6 @@ description: "甚麼是存貨項目、如何建立，以及買入和賣出時會
 |---|---|
 | `Inventory Value Summary` | 每個項目在一段期間內的：期初價值、購貨、生產、調整、銷售成本、期末價值 |
 | `Inventory Quantity Summary` | 同樣的內容，以數量計 |
-| `Inventory Profit Margin` | 每個項目的銷售、銷售成本、利潤和毛利率 |
+| `Inventory Profit Margin` | 每個項目的銷售、銷售成本、盈利和毛利率 |
 | `Inventory Price List` | 你的售價 |
 | `Inventory Quantity by Location` | 每個地點的現有數量 |

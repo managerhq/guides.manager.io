@@ -1,6 +1,7 @@
 ---
 title: "Žurnalo įrašai"
 description: "Kada naudoti žurnalo įrašą, o kada ne, kaip užpildyti formą, ir dažni koregavimai su pavyzdžiais."
+sourceHash: "f523927e0799"
 ---
 Žurnalo įrašas yra vienintelė vieta programoje Manager, kur debetą ir kreditą įvedate patys. Jis skirtas koregavimams, kurių neapima joks kitas dokumentas.
 
@@ -70,7 +71,7 @@ Naujam sunkvežimiui skirtas krovinių laikiklis kainavo 100.00 su 10% mokesčiu
 
 | Sąskaita | Mokesčio kodas | Debetas | Kreditas |
 |---|---|--:|--:|
-| Ilgalaikiai turto vienetai, įsigijimo kaina → sunkvežimis | | 100.00 | |
+| Ilgalaikiai turto objektai, įsigijimo kaina → sunkvežimis | | 100.00 | |
 | Transporto išlaidos | 10% | | 100.00 |
 
 `For tax purposes, this is` → `purchase or purchase adjustment`. Sunkvežimio įsigijimo kaina padidėja 100.00. Išlaidos sumažėja 90.91, tai yra tiek, kiek iš pradžių į jas ir buvo užregistruota, o 9.09 atskaityto mokesčio anuliuojama.

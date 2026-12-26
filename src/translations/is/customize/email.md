@@ -1,6 +1,7 @@
 ---
 title: "Tölvupóstur"
 description: "Sendu reikninga, yfirlit og launaseðla beint úr Manager. Uppsetning póstþjóns og gerð sniðmáta."
+sourceHash: "ade6c2793dca"
 ---
 Þegar tölvupóstur hefur verið settur upp birtist hnappurinn `Email` á skjölum og skýrslum. Þegar þú smellir á hann opnast skeyti með skjalinu í viðhengi sem PDF, tilbúið til sendingar.
 

@@ -2,6 +2,7 @@
 title: "Krājumu problēmas un to novēršana"
 navTitle: "Krājumu problēmas"
 description: "Negatīvi daudzumi, nulles pārdošanas pašizmaksa, atlikums kontā „Negatīvās krājumu tīrīšana” un daudzumi, kas nekad nesamazinās."
+sourceHash: "2d39c5898243"
 ---
 Lielākā daļa krājumu problēmu rodas viena no trim cēloņiem dēļ: dokumenti ievadīti nepareizā secībā, izvēles rūtiņa „darbojas arī kā” vai novecojušas vienības izmaksas. Šajā lapā uzskaitītas pazīmes un risinājums katrai no tām.
 

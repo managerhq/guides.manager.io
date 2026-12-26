@@ -1,6 +1,7 @@
 ---
 title: "Grunnatriði birgða"
 description: "Hvað birgðavara er, hvernig þú stofnar hana og hvað gerist þegar þú kaupir hana og selur."
+sourceHash: "8b1343ea0c40"
 ---
 Birgðavara er áþreifanlegur hlutur sem þú kaupir eða framleiðir, geymir og selur. Manager heldur utan um tvennt varðandi hana: **hversu margar einingar** þú átt og **hvað þær kostuðu þig**.
 

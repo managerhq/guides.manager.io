@@ -1,6 +1,7 @@
 ---
 title: "Hvað er Manager?"
 description: "Hvað Manager gerir, útgáfurnar þrjár sem það kemur í og hverja þeirra þú ættir að velja."
+sourceHash: "f8ae63982c3d"
 ---
 Manager er bókhaldskerfi fyrir lítil fyrirtæki. Þú notar það til að senda reikninga, skrá það sem þú eyðir, fylgjast með því hverjir skulda þér og hverjum þú skuldar, halda utan um birgðir og laun og útbúa þær skýrslur sem bókarinn þinn og skattyfirvöld biðja um.
 

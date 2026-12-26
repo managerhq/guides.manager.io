@@ -1,6 +1,7 @@
 ---
 title: "Konta kapitala"
 description: "Pratite koliko je svaki vlasnik uložio u firmu, koliko je iz nje povukao i koliko je zaradio."
+sourceHash: "7187821dab87"
 ---
 Konto kapitala evidentira udio jednog vlasnika u firmi. Koristite ga za samostalne poduzetnike, partnere i članove sličnih firmi koje vode sami vlasnici.
 
@@ -28,9 +29,9 @@ Kada vlasnik napusti firmu, njegov konto kapitala ne može se obrisati, jer se t
 | Vlasnik ulaže novac u firmu | Priznanica | `Capital Accounts` → vlasnik |
 | Vlasnik povlači novac | Isplata | `Capital Accounts` → vlasnik |
 | Firma plaća privatni račun vlasnika | Isplata | `Capital Accounts` → vlasnik |
-| Vlasnik plaća poslovni trošak iz vlastitog džepa | [Zahtjev za nadoknadu troškova](/purchases/expense-claims/) u kojem je vlasnik izabran u polju `Paid by` | Konto troškova |
+| Vlasnik plaća poslovni trošak iz vlastitog džepa | [Zahtjev za nadoknadu troškova](/purchases/expense-claims/) u kojem je vlasnik izabran u polju `Paid by` | Konto rashoda |
 | Vlasnik uzima zalihe za sebe | [Otpis zaliha](/inventory/locations-and-write-offs/) | Konto: `Capital Accounts` → vlasnik |
-| Isplata je djelimično privatna, na primjer račun za telefon | Isplata s dva reda | Konto troškova za poslovni dio, `Capital Accounts` → vlasnik za ostatak |
+| Isplata je djelimično privatna, na primjer račun za telefon | Isplata s dva reda | Konto rashoda za poslovni dio, `Capital Accounts` → vlasnik za ostatak |
 
 Ništa od ovoga nije ni prihod ni rashod, pa ništa od toga ne mijenja dobit.
 

@@ -2,6 +2,7 @@
 title: "Tilboð og sölupantanir"
 navTitle: "Tilboð og pantanir"
 description: "Sendu tilboð, breyttu því í pöntun og síðan í reikning. Til hvers hvert skjal er og hvað staða þess þýðir."
+sourceHash: "a3e31f9e1ec4"
 ---
 Tilboð og pantanir koma á undan reikningnum. Hvorugt hefur áhrif á bókhaldið: þau skrá fyrirætlanir, ekki sölu.
 

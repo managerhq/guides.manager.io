@@ -1,0 +1,112 @@
+{
+  "skip": "Zum Inhalt springen",
+  "search": "Anleitungen durchsuchen",
+  "noResults": "Keine Anleitung erwähnt «{query}». Versuchen Sie es mit einem kürzeren Wort oder fragen Sie im Forum.",
+  "forum": "Forum",
+  "download": "Download",
+  "language": "Sprache",
+  "operatedBy": "{name} wird von {legalName} betrieben",
+  "forAi": "Für KI-Agenten",
+  "privacy": "Datenschutzerklärung",
+  "guides": "Anleitungen",
+  "allGuides": "Alle Anleitungen",
+  "previous": "Zurück",
+  "next": "Weiter",
+  "onThisPage": "Auf dieser Seite",
+  "feedback": "Etwas unklar oder falsch? Fragen Sie im Forum.",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Enthält ein interaktives Beispiel",
+  "translated": "Diese Seite wurde automatisch aus dem Englischen übersetzt.",
+  "suggest": "Korrektur vorschlagen",
+  "labelHint": "Namen von Schaltflächen, Reitern und Feldern werden so angezeigt, wie sie in Manager in dieser Sprache erscheinen. Fahren Sie mit der Maus darüber, um die englische Bezeichnung zu sehen.",
+  "inEnglish": "auf Englisch",
+  "home": {
+    "description": "Lernen Sie die Buchhaltungssoftware Manager.io kennen, von der ersten Rechnung bis zu den Berichten zum Jahresabschluss. Verständliche Anleitungen mit interaktiven Beispielen für Unternehmer und Buchhalter.",
+    "title": "Manager lernen, Schritt für Schritt",
+    "intro": "Alles, was Sie für Ihre Buchhaltung in Manager.io brauchen: von der Installation und der ersten Rechnung bis zu Lager, Fremdwährungen und Jahresabschluss. Viele Anleitungen enthalten Beispiele, die Sie verändern können, um zu sehen, wie die Konten darauf reagieren.",
+    "card1Label": "Neu bei Manager",
+    "card1Title": "Erste Schritte",
+    "card1Text": "Installieren Sie Manager, legen Sie ein Unternehmen an und erfassen Sie in etwa einer halben Stunde einen Verkauf und eine Ausgabe.",
+    "card2Label": "Ich führe ein Unternehmen",
+    "card2Title": "Grundlagen der Buchhaltung",
+    "card2Text": "Keine Vorkenntnisse nötig. Lernen Sie, was die Zahlen bedeuten, indem Sie mit ihnen spielen.",
+    "card3Label": "Ich bin Buchhalter",
+    "card3Title": "Manager für Buchhalter",
+    "card3Text": "Soll und Haben kennen Sie. Sehen Sie, wie Hauptbuch, Kontrollkonten und Jahresabschluss in Manager funktionieren."
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "text": "Die gesuchte Seite konnten wir leider nicht finden."
+  },
+  "boxes": {
+    "note": "Hinweis",
+    "tip": "Tipp",
+    "warning": "Achtung",
+    "example": "Beispiel",
+    "accountant": "Für Buchhalter",
+    "owner": "Einfach gesagt",
+    "manager": "In Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Erste Schritte",
+      "description": "Manager installieren, ein Unternehmen anlegen und sich auf dem Bildschirm zurechtfinden."
+    },
+    "concepts": {
+      "title": "Grundlagen der Buchhaltung",
+      "description": "Für Unternehmer: was die Zahlen bedeuten und wie die doppelte Buchhaltung funktioniert, mit Beispielen zum Ausprobieren."
+    },
+    "accountants": {
+      "title": "Für Buchhalter",
+      "description": "Worin sich Hauptbuch, Kontrollkonten, Eröffnungsbilanzen und Jahresabschluss in Manager von den Systemen unterscheiden, die Sie kennen."
+    },
+    "banking": {
+      "title": "Bank und Kasse",
+      "description": "Bankkonten, Quittungen, Zahlungen, Import von Kontoauszügen, Bankregeln und Bankabstimmung."
+    },
+    "sales": {
+      "title": "Verkäufe",
+      "description": "Kunden, Offerten, Verkaufsaufträge, Debitorenrechnungen, Gutschriften und Zahlungseingang."
+    },
+    "purchases": {
+      "title": "Einkäufe",
+      "description": "Lieferanten, Kaufaufträge, Kreditorenrechnungen, Belastungsanzeigen und Spesenabrechnungen."
+    },
+    "inventory": {
+      "title": "Inventar",
+      "description": "Inventarartikel, die Mengen, die Manager verfolgt, Bewertung, Lagerorte, Sets und Produktion."
+    },
+    "payroll": {
+      "title": "Angestellte und Löhne",
+      "description": "Angestellte, Lohnabrechnungen und Lohnzahlungsposten."
+    },
+    "assets": {
+      "title": "Anlagen und Inhaber",
+      "description": "Anlagevermögen, Abschreibungen, immaterielle Vermögenswerte, Investitionen, Kapitalkonten und Spezialkonten."
+    },
+    "tax": {
+      "title": "Steuer",
+      "description": "Steuersätze, Steuer auf Rechnungen, Steuerberichte und Quellensteuer."
+    },
+    "currencies": {
+      "title": "Fremdwährungen",
+      "description": "Fremdwährungen, Wechselkurse sowie Kursgewinne und Kursverluste."
+    },
+    "reports": {
+      "title": "Rapporte",
+      "description": "Die Zusammenfassung, die Jahresrechnung und alle integrierten Berichte."
+    },
+    "customize": {
+      "title": "Anpassen",
+      "description": "Benutzerdefinierte Felder, Gestaltungen, Fusszeilen, E-Mail, wiederkehrende Transaktionen und Stapelwerkzeuge."
+    },
+    "admin": {
+      "title": "Daten, Benutzer und Editionen",
+      "description": "Backups, Datenumzug, Benutzer, Berechtigungen, die Server-Edition und die API."
+    },
+    "reference": {
+      "title": "Referenz",
+      "description": "Glossar, was jede Transaktion bucht, jeder Reiter und jede Einstellung."
+    }
+  }
+}

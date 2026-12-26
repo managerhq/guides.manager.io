@@ -1,0 +1,112 @@
+{
+  "skip": "Asosiy mazmunga o'tish",
+  "search": "Qo'llanmalardan izlash",
+  "noResults": "«{query}» hech bir qo'llanmada uchramaydi. Qisqaroq so'z bilan urinib ko'ring yoki forumda so'rang.",
+  "forum": "Forum",
+  "download": "Yuklab olish",
+  "language": "Til",
+  "operatedBy": "{name} saytini {legalName} yuritadi",
+  "forAi": "Sun'iy intellekt agentlari uchun",
+  "privacy": "Maxfiylik siyosati",
+  "guides": "Qo'llanmalar",
+  "allGuides": "Barcha qo'llanmalar",
+  "previous": "Oldingi",
+  "next": "Keyingi",
+  "onThisPage": "Ushbu sahifada",
+  "feedback": "Biror narsa tushunarsiz yoki noto'g'rimi? Forumda so'rang.",
+  "interactive": "Interaktiv",
+  "interactiveTitle": "Interaktiv misoli bor",
+  "translated": "Bu sahifa ingliz tilidan avtomatik tarjima qilingan.",
+  "suggest": "Tuzatish taklif qilish",
+  "labelHint": "Tugmalar, yorliqlar va maydonlarning nomlari Manager'da shu tilda qanday ko'rinsa, shunday ko'rsatilgan. Inglizchasini ko'rish uchun kursorni nom ustiga olib boring.",
+  "inEnglish": "ingliz tilida",
+  "home": {
+    "description": "Manager.io buxgalteriya dasturini birinchi hisob-fakturadan yillik hisobotlargacha o'rganing. Biznes egalari va buxgalterlar uchun sodda tilda yozilgan, interaktiv misolli qo'llanmalar.",
+    "title": "Manager'ni qadam-baqadam, tushunarli tarzda o'rganing",
+    "intro": "Manager.io'da buxgalteriya hisobini yuritish uchun kerak bo'lgan hamma narsa: dasturni o'rnatish va birinchi hisob-fakturani yuborishdan tortib, inventar, chet el valyutalari va yil yakunigacha. Ko'p qo'llanmalarda misollar bor: ularni o'zgartirib, hisobvaraqlar qanday o'zgarishini kuzatishingiz mumkin.",
+    "card1Label": "Manager bilan endi tanishyapman",
+    "card1Title": "Shu yerdan boshlang",
+    "card1Text": "Dasturni o'rnating, biznes yarating hamda yarim soatcha vaqt ichida bitta sotuv va bitta xarajatni qayd eting.",
+    "card2Label": "Men biznes yuritaman",
+    "card2Title": "Buxgalteriya asoslari",
+    "card2Text": "Buxgalteriya bilimi talab qilinmaydi. Raqamlar nimani anglatishini ular bilan o'ynab ko'rib o'rganing.",
+    "card3Label": "Men buxgalterman",
+    "card3Title": "Buxgalterlar uchun Manager",
+    "card3Text": "Debet va kreditni bilasiz. Manager'da bosh kitob, nazorat hisobvaraqlari va yil yakuni qanday ishlashini ko'ring."
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "text": "Kechirasiz, siz izlayotgan sahifani topa olmadik."
+  },
+  "boxes": {
+    "note": "Eslatma",
+    "tip": "Maslahat",
+    "warning": "Diqqat",
+    "example": "Misol",
+    "accountant": "Buxgalterlar uchun",
+    "owner": "Sodda qilib aytganda",
+    "manager": "Manager'da"
+  },
+  "sections": {
+    "start": {
+      "title": "Shu yerdan boshlang",
+      "description": "Manager'ni o'rnating, biznes yarating va ekran bilan tanishib chiqing."
+    },
+    "concepts": {
+      "title": "Buxgalteriya asoslari",
+      "description": "Biznes egalari uchun: raqamlar nimani anglatadi va ikki yoqlama yozuv qanday ishlaydi, o'zingiz sinab ko'rishingiz mumkin bo'lgan misollar bilan."
+    },
+    "accountants": {
+      "title": "Buxgalterlar uchun",
+      "description": "Manager'ning bosh kitobi, nazorat hisobvaraqlari, boshlang'ich qoldiqlari va yil yakuni siz bilgan tizimlardan nimasi bilan farq qiladi."
+    },
+    "banking": {
+      "title": "Bank va naqd pul",
+      "description": "Bank hisobvaraqlari, kirim kvitansiyalari, to'lovlar, bank ko'chirmalarini import qilish, bank qoidalari va bank solishtiruvi."
+    },
+    "sales": {
+      "title": "Sotish",
+      "description": "Mijozlar, sotish takliflari, buyurtmalar, hisob-fakturalar, kredit eslatmalari va to'lovni qabul qilish."
+    },
+    "purchases": {
+      "title": "Xaridlar",
+      "description": "Ta'minotchilar, xarid buyurtmalari, xarid hisob-fakturalari, debet eslatmalari va xarajat da'volari."
+    },
+    "inventory": {
+      "title": "Inventar",
+      "description": "Inventar buyumlari, Manager kuzatadigan miqdorlar, tannarxni hisoblash, ombor joylari, to'plamlar va ishlab chiqarish."
+    },
+    "payroll": {
+      "title": "Xodimlar va ish haqi",
+      "description": "Xodimlar, ish haqi varaqalari va ularning bandlari."
+    },
+    "assets": {
+      "title": "Aktivlar va egalar",
+      "description": "Asosiy vositalar, amortizatsiya, nomoddiy aktivlar, investitsiyalar, kapital hisobvaraqlari va maxsus hisobvaraqlar."
+    },
+    "tax": {
+      "title": "Soliq",
+      "description": "Soliq kodlari, hisob-fakturalardagi soliq, soliq hisobotlari va manbada ushlab qolinadigan soliq."
+    },
+    "currencies": {
+      "title": "Ko'p valyutali hisob",
+      "description": "Chet el valyutalari, valyuta kurslari hamda kurs farqidan foyda va zararlar."
+    },
+    "reports": {
+      "title": "Hisobotlar",
+      "description": "«Hulosa» yorlig'i, moliyaviy hisobotlar va barcha o'rnatilgan hisobotlar."
+    },
+    "customize": {
+      "title": "Sozlash",
+      "description": "Maxsus maydonlar, mavzular, pastki kolontitullar, elektron pochta, takroriy operatsiyalar va ommaviy amallar."
+    },
+    "admin": {
+      "title": "Ma'lumotlar, foydalanuvchilar va nashrlar",
+      "description": "Zaxira nusxalar, ma'lumotlarni ko'chirish, foydalanuvchilar, ruxsatlar, server nashri va API."
+    },
+    "reference": {
+      "title": "Ma'lumotnoma",
+      "description": "Atamalar lug'ati, har bir operatsiyaning provodkalari, har bir yorliq va har bir sozlama."
+    }
+  }
+}

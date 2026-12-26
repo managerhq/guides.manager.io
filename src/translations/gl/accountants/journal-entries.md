@@ -1,6 +1,7 @@
 ---
 title: "Asentos de diario"
 description: "Cando usar un asento de diario, cando non, como cubrir o formulario e axustes habituais con exemplos prácticos."
+sourceHash: "f523927e0799"
 ---
 Un asento de diario (nas pantallas de Manager, «Entrada do xornal») é o único lugar de Manager onde escribes ti mesmo os importes do debe e do haber. É para os axustes que ningún outro documento cobre.
 
@@ -14,9 +15,9 @@ Usa a pestana específica sempre que haxa unha. Dáche numeración, estados, ext
 | Mover diñeiro entre as túas contas | `Inter Account Transfers` |
 | Vendas e compras a crédito | `Sales Invoices`, `Purchase Invoices` |
 | Salarios | `Payslips` |
-| Amortización | `Depreciation Entries` |
+| Depreciación | `Depreciation Entries` |
 | Perdas de existencias | `Inventory Write-offs` |
-| Saldos de apertura | `Settings` → `Starting Balances` |
+| Saldos iniciais | `Settings` → `Starting Balances` |
 
 Usa un asento de diario para:
 
@@ -24,7 +25,7 @@ Usa un asento de diario para:
 - Corrixir un importe que se puxo na conta equivocada, cando non podes editar o orixinal
 - Asignar o beneficio ás contas de capital dos socios
 - Acordar un dividendo
-- Rexistrar os intereses engadidos a un préstamo
+- Rexistrar os xuros engadidos a un préstamo
 - Dar de baixa un crédito incobrable
 - Reclasificar entre contas de balance
 
@@ -68,7 +69,7 @@ Cando algunha liña ten código de imposto, aparece `For tax purposes, this is`.
 ::: example Pasar un gasto con imposto a un activo fixo
 Un soporte para un camión novo custou 100.00 cun 10% de imposto incluído e rexistrouse como gasto de vehículos de motor, co imposto deducido. O teu contable decide que os 100.00 enteiros, imposto incluído, pertencen ao custo do camión e que o imposto non se pode deducir.
 
-| Conta | Código de imposto | Debe | Haber |
+| Conta | Código de imposto | Cargo | Crédito |
 |---|---|--:|--:|
 | Activos fixos, a custo → o camión | | 100.00 | |
 | Costos dos vehículos de motor | 10% | | 100.00 |
@@ -84,7 +85,7 @@ Os importes son exemplos. Os nomes de contas que non son as integradas de Manage
 
 A electricidade consumida en decembro, 400, facturarase en xaneiro.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Electricidade | 400.00 | |
 | Gastos devindicados | | 400.00 |
@@ -93,9 +94,9 @@ Con data do 31 de decembro. Cando chegue a factura en xaneiro, introduce a factu
 
 ### Rexistrar un gasto anticipado
 
-O 1 de outubro pagaches 1,200 polo seguro dun ano e rexistraches o pago contra «Gastos anticipados». O 31 de decembro xa se consumiron tres meses.
+O 1 de outubro pagaches 1,200 polo seguro dun ano e rexistraches o pagamento contra «Gastos anticipados». O 31 de decembro xa se consumiron tres meses.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Seguros | 300.00 | |
 | Gastos anticipados | | 300.00 |
@@ -104,7 +105,7 @@ O 1 de outubro pagaches 1,200 polo seguro dun ano e rexistraches o pago contra �
 
 Un cliente nunca vai pagar a factura 1042, de 950.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Créditos incobrables | 950.00 | |
 | Contas a cobrar → o cliente → factura 1042 | | 950.00 |
@@ -117,25 +118,25 @@ Unha baixa é para o diñeiro que non podes cobrar. As devolucións de mercador�
 
 *O imposto segue debéndose aínda que nunca cobraches.* Dá de baixa os 385.00 enteiros sen código de imposto. Os 35.00 de imposto pasan a formar parte da túa perda.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Créditos incobrables | 385.00 | |
 | Contas a cobrar → o cliente → a factura | | 385.00 |
 
 *O imposto pódese recuperar.* Introduce os mesmos importes, pon o código de imposto da factura na liña de «Créditos incobrables» e fixa `For tax purposes, this is` en `sale or sale adjustment`. Manager leva 350.00 a «Créditos incobrables» e quita 35.00 de `Tax payable`.
 
-| Conta | Código de imposto | Debe | Haber |
+| Conta | Código de imposto | Cargo | Crédito |
 |---|---|--:|--:|
 | Créditos incobrables | 10% | 385.00 | |
 | Contas a cobrar → o cliente → a factura | | | 385.00 |
 
-**Se o cliente acaba pagando**, non elimines a baixa. Fai o asento contrario o día que o saibas: cargo en `Accounts receivable` para o cliente e a factura, abono en «Créditos incobrables», co mesmo código de imposto se usaches un. A factura volve estar sen pagar e rexistras o recibo contra ela do modo habitual.
+**Se o cliente acaba pagando**, non elimines a baixa. Fai o asento contrario o día que o saibas: cargo en `Accounts receivable` para o cliente e a factura, aboamento en «Créditos incobrables», co mesmo código de imposto se usaches un. A factura volve estar sen pagar e rexistras o recibo contra ela do modo habitual.
 
 ### Compensar o que che debe un cliente co que ti lle debes
 
-Un negocio é á vez o teu cliente e o teu provedor. Débeche 1,000 por unha factura de venda e ti débeslle 200 por unha factura de compra. Acordades compensar unha coa outra.
+Unha empresa é á vez o teu cliente e o teu provedor. Débeche 1,000 por unha factura de venda e ti débeslle 200 por unha factura de compra. Acordades compensar unha coa outra.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a pagar → o provedor → a factura de compra | 200.00 | |
 | Contas a cobrar → o cliente → a factura de venda | | 200.00 |
@@ -146,20 +147,20 @@ Se hai varias facturas implicadas, deixa `Invoice` en `Automatic` nas dúas liñ
 
 Un asento de diario é un rexistro interno, sen nada que enviarlle á outra parte, así que acorda a compensación con ela por escrito. Se prefires intercambiar documentos, emítelle unha [nota de crédito](/sales/credit-notes/) como cliente e introduce unha [nota de débito](/purchases/debit-notes/) dela como provedor, cada unha polo importe que se compensa.
 
-### Engadir intereses a un préstamo
+### Engadir xuros a un préstamo
 
-O banco engadiu 85 de intereses ao saldo do teu préstamo.
+O banco engadiu 85 de xuros ao saldo do teu préstamo.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
-| Gastos por intereses | 85.00 | |
+| Gastos por xuros | 85.00 | |
 | Préstamo bancario | | 85.00 |
 
 ### Repartir o beneficio entre os socios
 
 O beneficio do ano, 60,000, repártese a partes iguais entre dous socios.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Beneficios retidos | 60,000.00 | |
 | Contas de capital → Socio A → Distribución de beneficios | | 30,000.00 |
@@ -169,12 +170,12 @@ Consulta [Contas de capital](/assets/capital-accounts/).
 
 ### Acordar un dividendo
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Beneficios retidos | 10,000.00 | |
 | Dividendos a pagar | | 10,000.00 |
 
-Pagalo máis adiante é un pago contra «Dividendos a pagar».
+Pagalo máis adiante é un pagamento contra «Dividendos a pagar».
 
 ## Asentos de diario recorrentes
 

@@ -2,6 +2,7 @@
 title: "On dəqiqəyə mühasibat uçotu"
 navTitle: "On dəqiqəyə mühasibat uçotu"
 description: "Mühasibat uçotunun bütün ideyası bir səhifədə, onu heç vaxt öyrənməmiş insanlar üçün. Özünüz idarə edə biləcəyiniz kiçik bir çörəkxana ilə."
+sourceHash: "d15c51860822"
 ---
 Manager-dən istifadə etmək üçün mühasib olmaq lazım deyil. Amma ekrandakı rəqəmlərin nə demək olduğunu ümumi şəkildə təsəvvür etməlisiniz, çünki Manager onları sizə ilk gündən göstərir. Bu səhifə sizə həmin təsəvvürü verir.
 
@@ -16,7 +17,7 @@ Hər sualın öz hesabatı var. Birincisi **mühasibat balansıdır**. İkincisi
 
 ## Beş növ hesab
 
-Qeydə aldığınız hər şey **hesablar** üzrə bölüşdürülür. Hesab sadəcə adı olan bir topadır, məsələn, “bankdakı pul” və ya “icarə”. Hər hesab beş növdən birinə aiddir:
+Qeydə aldığınız hər şey **hesablar** üzrə bölüşdürülür. Hesab sadəcə adı olan bir topadır, məsələn, «bankdakı pul» və ya «icarə». Hər hesab beş növdən birinə aiddir:
 
 | Növ | Nəyi əks etdirir | Nümunələr | Hesabat |
 |---|---|---|---|
@@ -32,7 +33,7 @@ Təşkilatın sahib olduğu hər şey haradansa gəlib. Onu ya kimsə borc verib
 
 **Aktivlər = Öhdəliklər + Kapital**
 
-Bu cümlə mühasibat tənliyi adlanır. Balansın “tarazlaşmasının” səbəbi də budur. Onu doğru etmək üçün sizin nə isə etməyiniz lazım deyil: hər hadisə düzgün qeydə alınırsa, o, yanlış ola bilməz.
+Bu cümlə mühasibat tənliyi adlanır. Balansın «tarazlaşmasının» səbəbi də budur. Onu doğru etmək üçün sizin nə isə etməyiniz lazım deyil: hər hadisə düzgün qeydə alınırsa, o, yanlış ola bilməz.
 
 Mənfəət sahiblərə məxsusdur, deməli, **mənfəət kapitalın bir hissəsidir**. Təşkilat 100 qazananda aktivləri 100 artır, kapital da həmçinin. İki hesabat arasındakı əlaqə budur.
 
@@ -40,13 +41,13 @@ Mənfəət sahiblərə məxsusdur, deməli, **mənfəət kapitalın bir hissəsi
 
 Tənlik doğru qalmalı olduğu üçün heç nə yalnız bir yerdə dəyişə bilməz. Banka pul daxil olursa, bunun həmişə bir səbəbi var: alıcı ödəyib, kredit alınıb, sahib vəsait qoyub. Hər hadisənin hər iki tərəfinin qeydə alınması **ikili yazılış üsulu** adlanır.
 
-Bu iki tərəfin qəribə adları var: **debet** və **kredit**. Hələlik onları “sol tərəf” və “sağ tərəf” kimi qəbul edin. Növbəti bələdçi, [Debet və kredit](/concepts/debits-and-credits/), onları ətraflı izah edir.
+Bu iki tərəfin qəribə adları var: **debet** və **kredit**. Hələlik onları «sol tərəf» və «sağ tərəf» kimi qəbul edin. Növbəti təlimat, [Debet və kredit](/concepts/debits-and-credits/), onları ətraflı izah edir.
 
 ## Sınayın: çörəkxana idarə edin
 
 Aşağıdakı hadisələrə istənilən ardıcıllıqla klikləyin. İki şeyi izləyin: qeydə alınan yazılışı və həmişə eyni uzunluqda qalan iki zolağı.
 
-Nümunə kiçik başlayır, beş hadisə ilə. Bu aydın olanda nümunənin yuxarısındakı “+ Əlavə et” düyməsi ilə əvvəlcə iki hesabatı, sonra nisyə satışı və borc almağı, daha sonra mal ehtiyatlarını əlavə edin.
+Nümunə kiçik başlayır, beş hadisə ilə. Bu aydın olanda nümunənin yuxarısındakı «+ Əlavə et» düyməsi ilə əvvəlcə iki hesabatı, sonra nisyə satışı və borc almağı, daha sonra mal ehtiyatlarını əlavə edin.
 
 <div data-widget="ledger"></div>
 
@@ -97,4 +98,4 @@ Hər sətirdə aktivlər öhdəliklərlə kapitalın cəminə bərabərdir.
 - **Mühasibat balansı** müəyyən bir tarixdə çəkilmiş fotoşəkildir. **Mənfəət və zərər hesabatı** isə bir dövrün filmidir.
 - Aktivlər = Öhdəliklər + Kapital, həmişə.
 - Mənfəət kapitalın təşkilatın özünün qazandığı artımıdır.
-- Pul və mənfəət fərqli şeylərdir. Bunun səbəbini [Mənfəət pul deyil](/concepts/profit-vs-cash/) bələdçisi izah edir.
+- Pul və mənfəət fərqli şeylərdir. Bunun səbəbini [Mənfəət pul deyil](/concepts/profit-vs-cash/) təlimatı izah edir.

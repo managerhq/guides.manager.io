@@ -1,6 +1,7 @@
 ---
 title: "Como funciona a multimoeda"
 description: "As ideas que hai detrás das moedas estranxeiras en Manager, cunha factura en euros coa que podes experimentar."
+sourceHash: "e65e509fb28f"
 ---
 Se só traballas cunha moeda, salta esta sección. Se tes unha conta bancaria noutra moeda, ou clientes ou provedores que facturan e pagan noutra, segue lendo.
 
@@ -22,7 +23,7 @@ Poden estar nunha moeda estranxeira:
 - os empregados
 - as contas especiais
 
-Todo o demais está sempre en moeda base: as túas contas de ingresos e de gastos, o inventario, os activos fixos, as contas de capital e as outras contas do balance.
+Todo o demais está sempre en moeda base: as túas contas de ingresos e de gastos, o inventario, os activos fixos, as contas de capital e as outras contas do balance de situación.
 
 ### 3. Os tipos de cambio cambian, así que os valores cambian
 
@@ -69,7 +70,7 @@ Na maioría dos documentos non escolles a moeda. Depende de para quen ou para qu
 | Orzamento, pedido e factura de venda; nota de crédito | O cliente |
 | Orzamento, pedido e factura de compra; nota de débito | O provedor |
 | Recibo, pagamento | A conta bancaria ou de efectivo |
-| Recibo de salario | O empregado |
+| Nómina | O empregado |
 | Asento de diario, reclamación de gastos | Escóllela ti no formulario |
 
 Así que, para facturarlle a alguén en euros, dáo de alta como cliente en euros.

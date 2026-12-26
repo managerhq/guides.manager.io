@@ -1,6 +1,7 @@
 ---
 title: "Códigos de imposto"
 description: "Configura o imposto sobre as vendas, o IVE ou o GST. Tipos, impostos compostos, inversión do suxeito pasivo e a conta na que se acumula o imposto."
+sourceHash: "c373a0837853"
 ---
 Se cobras imposto sobre as vendas, IVE ou GST, ou podes deducir o imposto do que compras, indícasllo a Manager cos códigos de imposto. Un código de imposto é un tipo impositivo cun nome, que pos nunha liña dunha transacción. Manager calcula entón o imposto e leva a conta do que lle debes á administración tributaria.
 
@@ -12,7 +13,7 @@ Abre `Extensions` na barra superior. Moitos países teñen un paquete que crea p
 
 ## Como funciona o imposto nos teus libros
 
-O imposto que lles cobras aos clientes non é un ingreso teu. Recádalo para o Estado. O imposto que lles pagas aos provedores, se o podes deducir, non é un gasto teu. Os dous van a unha única conta do balance, `Tax payable`:
+O imposto que lles cobras aos clientes non é un ingreso teu. Recádalo para o Estado. O imposto que lles pagas aos provedores, se o podes deducir, non é un gasto teu. Os dous van a unha única conta do balance de situación, `Tax payable`:
 
 - O imposto das vendas aumenta o que debes.
 - O imposto das compras redúceo.
@@ -73,7 +74,7 @@ Coa inversión do suxeito pasivo compras algo sen que che cobren o imposto e tes
 Marca `Reverse charged` nun código `Custom %`. Manager calcula entón o imposto e contabilízao dúas veces, unha como imposto debido e outra como imposto deducible. Os dous importes anúlanse en `Tax payable`, o que lle pagas ao provedor non cambia, e as dúas cifras aparecen nos teus informes de impostos.
 
 ::: example Software comprado no estranxeiro por 1,000, cunha inversión do suxeito pasivo do 5%
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Gastos informáticos | 1,000.00 | |
 | Impostos por pagar | 50.00 | |
@@ -99,7 +100,7 @@ Configúrao como un código `Multiple rates` con dous compoñentes:
 Ao cliente cóbraselle o 10%. Na conta de impostos só queda o 7%. O outro 3% súmase á conta de ingresos da liña.
 
 ::: example Unha venda de 100 con este código
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar | 110.00 | |
 | Ventas | | 103.00 |

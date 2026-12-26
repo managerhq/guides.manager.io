@@ -1,6 +1,7 @@
 ---
 title: "Skattur á færslum"
 description: "Að setja skattkóða á línu, fjárhæðir með og án skatts, og hvernig gátreiturinn er ólíkur eftir skjölum."
+sourceHash: "faf4d62d41a2"
 ---
 Þegar þú átt að minnsta kosti einn [skattkóða](/tax/tax-codes/) (á skjánum „VSK%“) birtist dálkurinn `Tax Code` á línum færslnanna þinna (þannig merkir Manager skattkóða á skjánum). Veldu kóða á línu og Manager reiknar skattinn fyrir þá línu.
 

@@ -1,6 +1,7 @@
 ---
 title: "Öryggisafritun og endurheimt"
 description: "Taktu afrit af fyrirtæki sem þú getur endurheimt eftir mistök, tölvubilun eða þjófnað. Hversu oft, hvar á að geyma það og hvernig þú nærð gögnunum aftur."
+sourceHash: "2274e2bbb696"
 ---
 Öryggisafrit er afrit af einu fyrirtæki í einni skrá. Með því getur þú náð bókhaldinu þínu aftur eftir diskbilun, stolna fartölvu eða mistök sem ekki er hægt að afturkalla. Án þess gætir þú tapað öllu.
 

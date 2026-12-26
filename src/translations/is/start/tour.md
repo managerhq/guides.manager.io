@@ -1,6 +1,7 @@
 ---
 title: "Að rata um Manager"
 description: "Hlutar skjásins og hnapparnir sem virka eins á öllum flipum."
+sourceHash: "026399421cb0"
 ---
 Manager lítur eins út á öllum skjám. Þegar þú veist hvernig einn flipi virkar kanntu á þá alla.
 

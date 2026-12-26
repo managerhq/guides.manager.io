@@ -1,6 +1,7 @@
 ---
 title: "Innkaupareikningar"
 description: "Skráðu reikningana sem birgjar senda þér, svo að kostnaðurinn teljist á réttum degi og þú vitir hvað þú skuldar."
+sourceHash: "27d4f869ecb0"
 ---
 Innkaupareikningur er reikningur frá birgi sem þú greiðir síðar. Þú býrð hann ekki til: það gerir birgirinn. Þú skráir hann í Manager svo að bókhaldið sýni kostnaðinn og skuldina.
 

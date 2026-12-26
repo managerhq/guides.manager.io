@@ -2,6 +2,7 @@
 title: "Instalirajte Manager i kreirajte poslovanje"
 navTitle: "Instalacija i kreiranje poslovanja"
 description: "Preuzmite desktop izdanje, instalirajte ga, kreirajte svoje prvo poslovanje i unesite njegove podatke."
+sourceHash: "33e4dbfb909d"
 ---
 Ovaj vodič koristi besplatno desktop izdanje. Ako koristite cloud ili serversko izdanje, pređite na [Kreirajte poslovanje](#create-a-business): odatle nadalje sve je isto.
 
@@ -36,14 +37,14 @@ Manager otvara novo poslovanje. Ono ima četiri kartice niz lijevu stranu: `Summ
 
 1. Idite na karticu `Settings`.
 2. Kliknite `Business Details`.
-3. Unesite naziv i adresu. Oni se štampaju na vrhu vaših računa i drugih dokumenata.
+3. Unesite naziv i adresu. Oni se štampaju na vrhu vaših faktura i drugih dokumenata.
 4. Da dodate logo, koristite polje `Image`.
 5. Kliknite `Update`.
 
 `Address` je jedno polje i štampa se onako kako ga upišete. U njega stavite sve što kupcima treba od vas: poštansku adresu, broj telefona, email adresu. Tu može stajati i porezni ili registarski broj firme, a možete ga unijeti i u [dodatno polje](/customize/custom-fields/) postavljeno na obrazac `Business Details`.
 
 ::: note Dva naziva
-Poslovanje ima dva naziva. Naziv koji ste upisali kad ste ga kreirali naziv je njegove datoteke i ono što prikazuje ekran `Businesses`. `Business Name` u okviru postavke `Business Details` ono je što se štampa na računima i izvještajima. Mogu se razlikovati: kratak naziv na spisku, puni poslovni naziv na dokumentima. Ako polje `Business Name` ostavite praznim, dokumenti prikazuju prvi naziv.
+Poslovanje ima dva naziva. Naziv koji ste upisali kad ste ga kreirali naziv je njegove datoteke i ono što prikazuje ekran `Businesses`. `Business Name` u okviru postavke `Business Details` ono je što se štampa na fakturama i izvještajima. Mogu se razlikovati: kratak naziv na listi, puni poslovni naziv na dokumentima. Ako polje `Business Name` ostavite praznim, dokumenti prikazuju prvi naziv.
 :::
 
 ## Postavite valutu i formate

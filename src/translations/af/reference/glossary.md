@@ -1,6 +1,7 @@
 ---
 title: "Woordelys"
 description: "Rekeningkundige woorde en Manager se eie terme, elkeen in 'n sin of twee verduidelik."
+sourceHash: "d3977723109e"
 ---
 Terme in `this style` is name wat jy op die skerm in Manager sien.
 
@@ -46,7 +47,7 @@ Terme in `this style` is name wat jy op die skerm in Manager sien.
 
 **Kontantgrondslag.** Inkomste en uitgawes tel wanneer die geld beweeg. 'n Verslagopsie in Manager.
 
-**Rekeningplan.** Die volledige lys rekeninge, met die groepe daarvan. Op die skerm heet dit “Tabel van Rekeninge”. Sien [Rekeningplan](/accountants/chart-of-accounts/).
+**Tabel van rekeninge.** Die volledige lys rekeninge, met die groepe daarvan. Sien [Tabel van rekeninge](/accountants/chart-of-accounts/).
 
 **`Cleared balance`.** Die totaal van 'n bankrekening se transaksies wat die bank reeds verwerk het. Behoort gelyk te wees aan die bankstaat.
 
@@ -110,7 +111,7 @@ Terme in `this style` is name wat jy op die skerm in Manager sien.
 
 **Grootboek.** Elke debiet en krediet, per rekening georden. In Manager word dit uit jou dokumente afgelei.
 
-**Goedere-ontvangsnota.** 'n Dokument wat aanteken dat goedere van 'n verskaffer aangekom het. Verander hoeveelhede, nie rekeninge nie.
+**Goedere-ontvangs.** 'n Dokument wat aanteken dat goedere van 'n verskaffer aangekom het. Verander hoeveelhede, nie rekeninge nie.
 
 **Bruto wins.** Verkope min die koste van die goedere wat verkoop is.
 
@@ -152,7 +153,7 @@ Terme in `this style` is name wat jy op die skerm in Manager sien.
 
 **Hangende.** In jou boeke aangeteken en nog nie deur die bank verwerk nie.
 
-**Wins-en-verliesstaat.** 'n Verslag van inkomste en uitgawes oor 'n tydperk. Word ook 'n inkomstestaat genoem.
+**Inkomstestaat.** 'n Verslag van inkomste en uitgawes oor 'n tydperk. Word ook 'n wins-en-verliesstaat genoem.
 
 **Projek.** 'n Taak met 'n begin en 'n einde waarvan jy die inkomste en koste wil sien.
 

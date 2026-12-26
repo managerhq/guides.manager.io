@@ -1,6 +1,7 @@
 ---
 title: "Bloķēšanas datums"
 description: "Neļaujiet pabeigtā periodā pievienot, mainīt vai dzēst darījumus."
+sourceHash: "39a4e0c0ca23"
 ---
 Tā kā Manager pārskatus aprēķina no jūsu dokumentiem, veca dokumenta maiņa maina vecos pārskatus. Tas ir noderīgi, kamēr periods ir atvērts, un bīstami, kad par to jau ir iesniegti pārskati. Bloķēšanas datums aizsargā pabeigtos periodus.
 

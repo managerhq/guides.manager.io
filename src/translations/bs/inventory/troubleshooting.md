@@ -2,6 +2,7 @@
 title: "Problemi sa zalihama i kako ih riješiti"
 navTitle: "Problemi sa zalihama"
 description: "Negativne količine, trošak prodaje nula, saldo na kontu Negativno razduživanje zaliha i količine koje se nikad ne smanjuju."
+sourceHash: "2d39c5898243"
 ---
 Većina problema sa zalihama potiče od jednog od tri uzroka: dokumenata unesenih pogrešnim redoslijedom, polja za potvrdu „također služi kao“ ili jediničnih troškova koji nisu ažurni. Ova stranica navodi simptome i rješenje za svaki od njih.
 
@@ -14,7 +15,7 @@ Većina problema sa zalihama potiče od jednog od tri uzroka: dokumenata uneseni
 **Rješenje.**
 
 1. Za ubuduće, označite polje u `Form Defaults` na karticama `Sales Invoices` i `Purchase Invoices`.
-2. Za postojeće račune, na tim karticama koristite `Batch Update` da polje označite na svima odjednom. Pogledajte [Liste i skupni alati](/customize/lists-and-bulk-tools/).
+2. Za postojeće fakture, na tim karticama koristite `Batch Update` da polje označite na svima odjednom. Pogledajte [Liste i skupni alati](/customize/lists-and-bulk-tools/).
 
 Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 

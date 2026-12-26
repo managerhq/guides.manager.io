@@ -1,6 +1,7 @@
 ---
 title: "Bankrekonsiliasie"
 description: "Bewys dat jou rekords met die bankstaat ooreenstem, en vind die verskil wanneer hulle nie ooreenstem nie."
+sourceHash: "27eb22e19144"
 ---
 Rekonsilieer beteken om na te gaan dat die saldo in Manager op dieselfde datum met die saldo op jou bankstaat ooreenstem. Dit vang ontbrekende transaksies, duplikate, verkeerde bedrae en transaksies in die verkeerde rekening uit. Doen dit vir elke rekening, elke keer wanneer 'n bankstaat aankom.
 
@@ -39,10 +40,10 @@ Individuele inskrywings word nie afgemerk nie. As die totale op die bankstaat se
 
 Klik `View` by 'n rekonsiliasie om die berekening te sien, wat jy vir jou rekords kan druk:
 
-| Reël | Betekenis |
+| Lyn | Betekenis |
 |---|---|
 | `Closing balance as per bank statement` | Die bedrag wat jy ingevul het |
-| `Pending deposit`, `Pending withdrawal` | Een reël vir elke transaksie wat teen daardie datum in jou boeke was, maar wat die bank nog nie verwerk het nie |
+| `Pending deposit`, `Pending withdrawal` | Een lyn vir elke transaksie wat teen daardie datum in jou boeke was, maar wat die bank nog nie verwerk het nie |
 | `Adjusted closing balance as per bank statement` | Die saldo van die bankstaat ná daardie hangende items |
 | `Closing balance as per balance sheet` | Die saldo van die rekening in jou boeke op daardie datum |
 | `Discrepancy` | Die verskil tussen die laaste twee. Nul wanneer dit gerekonsilieer is |

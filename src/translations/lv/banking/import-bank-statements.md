@@ -1,6 +1,7 @@
 ---
 title: "Bankas izrakstu imports"
 description: "Lejupielādējiet izraksta failu no savas bankas, importējiet to un pārvērtiet rindas kategorizētās kvītīs un maksājumos."
+sourceHash: "620e975c6a2b"
 ---
 Tā vietā, lai katru kvīti (cilne „Ieņēmumi”) un maksājumu ievadītu ar roku, varat lejupielādēt failu no savas bankas un ļaut programmai Manager tos izveidot. Pēc tam jūs norādāt, par ko katrs no tiem bija.
 

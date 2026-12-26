@@ -1,6 +1,7 @@
 ---
 title: "Birgjar"
 description: "Bættu við fyrirtækjunum sem þú kaupir af í reikning og fylgstu með því hvað þú skuldar hverju þeirra."
+sourceHash: "a8b1b4b19487"
 ---
 Birgir í Manager er aðili sem sendir þér reikninga sem þú greiðir síðar. Þú þarft ekki að skrá birgi fyrir það sem þú staðgreiðir: skráðu [greiðslu](/banking/receipts-and-payments/) og sláðu inn nafnið.
 

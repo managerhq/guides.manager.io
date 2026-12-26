@@ -1,6 +1,7 @@
 ---
 title: "Valūtas kursa peļņa un zaudējumi"
 description: "No kurienes rodas skaitlis kontā „Valūtas maiņas ieguvumi (zaudējumi)”, ar ko realizētā peļņa atšķiras no nerealizētās un kā to pārbaudīt."
+sourceHash: "4ab156596423"
 ---
 Ja jums ir atlikumi ārvalstu valūtā, jūsu peļņas vai zaudējumu aprēķinā ir rinda `Foreign exchange gains (losses)`. Jūs tajā nekad neko negrāmatojat. Šajā lapā izskaidrots, kā Manager šo skaitli iegūst.
 

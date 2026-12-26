@@ -1,6 +1,7 @@
 ---
 title: "Correo electrónico"
-description: "Envía facturas, extractos e recibos de salario directamente desde Manager. Como configurar o servidor de correo e redactar os modelos."
+description: "Envía facturas, extractos e nóminas directamente desde Manager. Como configurar o servidor de correo e redactar os modelos."
+sourceHash: "ade6c2793dca"
 ---
 Unha vez configurado o correo electrónico, nos documentos e informes aparece un botón `Email`. Ao facer clic nel ábrese unha mensaxe co documento anexado en PDF, lista para enviar.
 
@@ -68,7 +69,7 @@ Envías por correo un orzamento de venda (que Manager chama «Nota de venta») d
 
 Para non teres que escribir a mesma mensaxe cada vez, define un asunto e unha mensaxe predeterminados para cada clase de documento.
 
-Vai a `Settings` → `Email Settings` → `Email Templates`. Hai un modelo para os orzamentos, pedidos e facturas de venda, notas de crédito, notas de entrega, extractos de clientes, orzamentos, pedidos e facturas de compra, notas de débito, recibos, pagamentos e recibos de salario. Cada un aparece na lista cando a súa pestana está activada.
+Vai a `Settings` → `Email Settings` → `Email Templates`. Hai un modelo para os orzamentos, pedidos e facturas de venda, notas de crédito, notas de entrega, extractos de clientes, orzamentos, pedidos e facturas de compra, notas de débito, recibos, pagamentos e nóminas. Cada un aparece na lista cando a súa pestana está activada.
 
 Cada modelo ten un `Subject` e un `Message body`. Aínda podes cambiar os dous en cada correo antes de envialo.
 

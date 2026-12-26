@@ -1,6 +1,7 @@
 ---
 title: "Užrakinimo data"
 description: "Neleiskite pridėti, keisti ar trinti užbaigto laikotarpio operacijų."
+sourceHash: "39a4e0c0ca23"
 ---
 Kadangi Manager ataskaitas sudaro iš jūsų dokumentų, pakeitus seną dokumentą pasikeičia ir senos ataskaitos. Tai naudinga, kol laikotarpis atviras, ir pavojinga, kai jo ataskaitos jau pateiktos. Užrakinimo data apsaugo užbaigtus laikotarpius. Manager ekrane ji vadinama „Fiksuota data“.
 

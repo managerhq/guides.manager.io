@@ -1,6 +1,7 @@
 ---
 title: "Contas bancarias e de efectivo"
 description: "Engade as túas contas bancarias, caixas de efectivo e tarxetas de crédito, e entende os saldos que Manager mostra para cada unha."
+sourceHash: "cf1b30d7cb99"
 ---
 En Manager, unha conta bancaria ou de efectivo é calquera lugar onde a empresa garda diñeiro: unha conta corrente, unha conta de aforro, unha caixa rexistradora, a caixa pequena, un servizo de pagamento como PayPal ou unha tarxeta de crédito. Manager trátaas todas do mesmo xeito.
 
@@ -29,7 +30,7 @@ Unha conta nova ten saldo cero. Para introducir o diñeiro que xa hai nela, vai 
 Non engadas unha conta bancaria persoal nin unha tarxeta persoal que só se use para a empresa de cando en vez. O que se comprou con ela rexístrao como unha [reclamación de gastos](/purchases/expense-claims/).
 :::
 
-Ao engadir a túa primeira conta créanse dúas contas no teu plan de contas: `Cash & cash equivalents`, que suma todas as túas contas bancarias e de efectivo no balance, e `Inter Account Transfers`, que se explica en [Transferencias entre contas](/banking/transfers/).
+Ao engadir a túa primeira conta créanse dúas contas no teu plan de contas: `Cash & cash equivalents`, que suma todas as túas contas bancarias e de efectivo no balance de situación, e `Inter Account Transfers`, que se explica en [Transferencias entre contas](/banking/transfers/).
 
 ## Diñeiro que entra, diñeiro que sae
 
@@ -91,7 +92,7 @@ Unha tarxeta de crédito que pertence á empresa é unha conta bancaria con sald
 
 Se xa debías diñeiro na tarxeta cando comezaches a usar Manager, introduce o seu saldo inicial como un importe negativo.
 
-Podes mostrar a tarxeta no balance de dúas maneiras. As dúas son correctas.
+Podes mostrar a tarxeta no balance de situación de dúas maneiras. As dúas son correctas.
 
 | Onde aparece a tarxeta | Como | Útil para |
 |---|---|---|

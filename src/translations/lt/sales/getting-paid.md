@@ -1,6 +1,7 @@
 ---
 title: "Klientų apmokėjimai"
 description: "Užregistruokite kliento mokėjimą pagal sąskaitą faktūrą. Daliniai mokėjimai, vienas mokėjimas už kelias sąskaitas faktūras, avansai ir kaip Manager pats priskiria mokėjimus."
+sourceHash: "1d26f8855b38"
 ---
 Kai klientas apmoka sąskaitą faktūrą, užregistruojate įplauką. Įplauka registruojama į sąskaitą `Accounts receivable`, o ne į pardavimų sąskaitą: pardavimas jau buvo įskaičiuotas, kai išrašėte sąskaitą faktūrą. Užregistravus jį kaip pardavimą dar kartą, jis būtų įskaičiuotas dukart.
 
@@ -74,7 +75,7 @@ Iki tol šie pinigai nėra pajamos. Jie yra jūsų banko sąskaitoje, bet už ju
 
 Į ką atkreipti dėmesį:
 
-- **Avanso eilutėje nesirinkite lauko `Item`**, net jei avansas mokamas už prekes. Pasirinkus elementą būtų užregistruotas pardavimas. Pardavimą vėliau užregistruos sąskaita faktūra.
+- **Avanso eilutėje nesirinkite lauko `Item`**, net jei avansas mokamas už prekes. Pasirinkus prekę būtų užregistruotas pardavimas. Pardavimą vėliau užregistruos sąskaita faktūra.
 - **Mokestis.** Avansui paprastai nenurodomas `Tax Code`, nes dar niekas nepatiekta. Kai kurios mokesčių administravimo institucijos avansus apmokestina juos gavus. Pasitikrinkite, kokia taisyklė galioja jūsų šalyje.
 - **Avansą sumoka kas nors kitas.** Lauke `Paid by` nustatykite `Other` ir įrašykite mokėtojo vardą. Tada eilutėje `Accounts receivable` galėsite pasirinkti bet kurį klientą.
 - **Avansą panaudoja tik sąskaita faktūra.** Jei vėliau pardavimą užregistruosite kaip paprastą įplauką į pajamų sąskaitą, avansas liks kliento sąskaitoje nepaliestas. Išrašykite už pardavimą sąskaitą faktūrą ir užregistruokite jai įplauką tai daliai, kurios avansas nepadengė.

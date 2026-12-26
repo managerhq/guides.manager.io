@@ -2,6 +2,7 @@
 title: "Atgriezti un atcelti maksājumi"
 navTitle: "Atgriezti maksājumi"
 description: "Kā rīkoties, ja klienta čeks tiek atgriezts neapmaksāts vai banka atsauc iemaksu, kuru jau bijāt reģistrējis."
+sourceHash: "15e4fd83a520"
 ---
 Jūs reģistrējāt kvīti (cilne „Ieņēmumi”) par klienta maksājumu. Pēc tam čeks tiek atgriezts neapmaksāts vai banka atceļ iemaksu. Klients jums joprojām ir parādā, un jūsu grāmatvedībai tas jāparāda.
 

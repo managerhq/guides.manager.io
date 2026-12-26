@@ -2,6 +2,7 @@
 title: "Uzņēmuma pārvietošana un jūsu datu atrašanās vieta"
 navTitle: "Uzņēmuma pārvietošana"
 description: "Kur Manager glabā jūsu datus, kā pārvietot uzņēmumu uz citu datoru vai citu izdevumu un kā to nodot savam grāmatvedim."
+sourceHash: "5a6219c20207"
 ---
 ## Kur atrodas jūsu dati
 

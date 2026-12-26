@@ -2,6 +2,7 @@
 title: "Vježbajte u testnom poslovanju"
 navTitle: "Vježbajte u testnom poslovanju"
 description: "Kreirajte drugo poslovanje za eksperimentisanje, tako da greške ništa ne koštaju. Šta isprobati i kako vježbati na kopiji svojih stvarnih knjiga."
+sourceHash: "08933ee0bd37"
 ---
 Najsigurniji način da naučite Manager, ili da isprobate funkciju koju dosad niste koristili, jeste poslovanje koje nije važno. U svakom izdanju možete voditi koliko god poslovanja želite, a svako je zasebna datoteka. Ništa što uradite u jednom ne utiče na drugo.
 
@@ -29,7 +30,7 @@ Naziv u gornjem lijevom uglu ekrana je poslovanje u kojem radite. Provjerite ga 
 ## Savjeti
 
 - Poslije svakog koraka pogledajte karticu `Summary`. To je najbrži način da naučite šta radi koja vrsta transakcije.
-- Neka broj transakcija bude mali. Jedan račun i jedna priznanica jasno pokazuju učinak. Pedeset ga sakrije.
+- Neka broj transakcija bude mali. Jedna faktura i jedna priznanica jasno pokazuju učinak. Pedeset ga sakrije.
 - Ponovo izbrišite transakciju i gledajte kako se brojke vraćaju.
 
 ## Kad završite

@@ -1,6 +1,7 @@
 ---
 title: "Banko sąskaitos suderinimas"
 description: "Įsitikinkite, kad jūsų įrašai sutampa su banko išrašu, o jei nesutampa, raskite skirtumą."
+sourceHash: "27eb22e19144"
 ---
 Suderinti reiškia patikrinti, ar likutis programoje Manager sutampa su tos pačios datos likučiu jūsų banko išraše. Taip aptinkamos trūkstamos operacijos, dublikatai, neteisingos sumos ir operacijos ne toje sąskaitoje. Derinkite kiekvieną sąskaitą kiekvieną kartą, kai gaunate išrašą.
 

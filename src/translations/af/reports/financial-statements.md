@@ -1,6 +1,7 @@
 ---
 title: "Finansiële state"
 description: "Skep 'n inkomstestaat, balansstaat, kontantvloeistaat en staat van verandering in eienaarsbelang, met vergelykende kolomme."
+sourceHash: "3a6493047119"
 ---
 Die finansiële state is die verslae wat jy aan eienaars, banke en belastingowerhede gee. Hulle is op die oortjie `Reports` onder `Financial Statements`.
 
@@ -16,7 +17,7 @@ Die verslag word van voor af bereken elke keer wanneer jy dit oopmaak, dus weers
 
 Wat Manager stoor, is die verslag se definisie: die datums, titel, kolomme en opsies daarvan. Die syfers word nie gestoor nie. Twee dinge volg daaruit:
 
-- As jy 'n gestoorde verslag uitvee, gaan niks verlore nie. Jy kan dit weer skep en dieselfde syfers kry, want die transaksies is onaangeraak.
+- As jy 'n gestoorde verslag skrap, gaan niks verlore nie. Jy kan dit weer skep en dieselfde syfers kry, want die transaksies is onaangeraak.
 - Jy kan 'n verslag op die eerste dag van die jaar vir die hele jaar opstel. Elke keer wanneer jy dit oopmaak, wys dit die jaar tot op datum.
 
 Jy kan op elke syfer in 'n verslag klik om die transaksies daaragter te sien. Vanuit 'n verslag kan jy dit met `Print` druk, 'n `PDF` maak, dit met `Email` stuur, of `Copy to clipboard` gebruik om dit in 'n sigblad te plak.
@@ -51,7 +52,7 @@ Klik op `Add comparative column` om een by te voeg. Gebruike:
 
 Inkomste min uitgawes vir 'n tydperk. Elke kolom het die datums `From` en `To`, 'n opsionele naam en 'n opsionele afdeling.
 
-Die uitleg, met subtotale soos bruto wins, kom uit die wins-en-verlieskant van jou [rekeningplan](/accountants/chart-of-accounts/).
+Die uitleg, met subtotale soos bruto wins, kom uit die inkomstestaatkant van jou [tabel van rekeninge](/accountants/chart-of-accounts/).
 
 Hoe om dit te lees:
 
@@ -133,7 +134,7 @@ Onder `Forecasts` op die oortjie `Reports` is daar twee verslae. Hulle werk vers
 
 Die verslag wys die werklike en die begrote syfers langs mekaar vir daardie tydperk. Een verslag bevat een begroting. Vir 'n begroting per maand skep jy die eerste een, gebruik dan `Clone` vir elke volgende maand en verander die datums en bedrae.
 
-Bou eers jou [rekeningplan](/accountants/chart-of-accounts/): jy kan net begroot vir rekeninge wat bestaan.
+Bou eers jou [tabel van rekeninge](/accountants/chart-of-accounts/): jy kan net begroot vir rekeninge wat bestaan.
 
 ### Voorspelling
 

@@ -1,6 +1,7 @@
 ---
 title: "Listas e ferramentas en lote"
 description: "Escolle columnas, define valores predeterminados para os rexistros novos, exporta a unha folla de cálculo e crea, cambia ou elimina moitos rexistros á vez."
+sourceHash: "38eaa623057d"
 ---
 Catro botóns pequenos na parte inferior dereita de cada lista fan moito traballo: `Edit columns`, `Form Defaults`, `Batch Operations` e `Copy to clipboard`.
 
@@ -58,7 +59,7 @@ Os valores predeterminados máis útiles:
 |---|---|
 | `Sales Invoices` | `Automatic reference` marcada; o teu prazo habitual en `Due date`; un pé de páxina cos datos de pagamento; `Also acts as delivery note` se non usas notas de entrega |
 | `Purchase Invoices` | `Also acts as goods receipt` se non usas recibos de mercadorías |
-| `Sales Quotes` | `Automatic reference`; os días de `Valid for` |
+| `Sales Quotes` (orzamentos de venda) | `Automatic reference`; os días de `Valid for` |
 | `Receipts`, `Payments` | A túa conta bancaria principal |
 | Calquera documento | Un `Custom theme`; valores para os campos personalizados |
 
@@ -149,7 +150,7 @@ Usos típicos: quitar un extracto bancario que se importou dúas veces ou na con
 
 ### Vista en lote
 
-Amosa os documentos seleccionados un tras outro nunha soa páxina. Imprime a páxina para imprimilos todos: as facturas dun mes, os recibos de salario dunha quenda de nóminas, as notas de entrega do día. Para obter un único PDF con todo, imprime e escolle a impresora «Gardar como PDF» do teu ordenador.
+Amosa os documentos seleccionados un tras outro nunha soa páxina. Imprime a páxina para imprimilos todos: as facturas dun mes, as nóminas dun período de pagamento, as notas de entrega do día. Para obter un único PDF con todo, imprime e escolle a impresora «Gardar como PDF» do teu ordenador.
 
 ::: example
 Un cliente deixou de pagar. En `Sales Invoices`, busca o seu nome, escolle `Batch View`, marca as facturas vencidas e imprime un xogo de copias para envialo co teu recordatorio.
@@ -172,7 +173,7 @@ Os informes tamén teñen `Clone`. Copia a configuración do informe, non as sú
 
 ## Operacións aritméticas nos campos numéricos
 
-Os campos numéricos dos formularios, como `Qty`, `Unit price` e `Amount`, aceptan un cálculo no lugar dun número. Escribe `3*12.5`, `1200/12` ou `(40+25)*2` e Manager usa o resultado. Usa `+`, `-`, `*`, `/` e parénteses, sen signo igual.
+Os campos numéricos dos formularios, como `Qty` (unidades), `Unit price` e `Amount` (importe; Manager chámalles «Cantidade» ás dúas), aceptan un cálculo no lugar dun número. Escribe `3*12.5`, `1200/12` ou `(40+25)*2` e Manager usa o resultado. Usa `+`, `-`, `*`, `/` e parénteses, sen signo igual.
 
 Os totais do formulario actualízanse mentres escribes. Se o cálculo non está completo ou non é válido, o campo márcase como erro ata que o corrixes. Só se garda o resultado: cando máis adiante editas o rexistro ves o número, non o cálculo.
 

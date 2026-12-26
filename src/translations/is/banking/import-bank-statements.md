@@ -1,6 +1,7 @@
 ---
 title: "Lesa inn bankayfirlit"
 description: "Sæktu yfirlitsskrá hjá bankanum þínum, lestu hana inn og breyttu línunum í flokkaðar innborganir og greiðslur."
+sourceHash: "620e975c6a2b"
 ---
 Í stað þess að slá inn hverja innborgun og greiðslu geturðu sótt skrá hjá bankanum þínum og látið Manager stofna þær. Síðan segirðu Manager fyrir hvað hver þeirra var.
 

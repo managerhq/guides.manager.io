@@ -1,6 +1,7 @@
 ---
 title: "給會計師的 Manager 簡介"
 description: "如果你已熟悉複式簿記，Manager 有哪些不同之處：分類賬、統制賬目、年結，以及會令你意外的地方。"
+sourceHash: "4dc3ee6ed1d7"
 ---
 如果你用過其他會計軟件，Manager 的大部分功能都會似曾相識。但有幾項設計上的取捨與別不同，值得在開始之前先了解。本頁逐一列出，並附上詳細說明的連結。
 
@@ -26,7 +27,7 @@ Manager 儲存的是單據：收款、付款、發票、糧單、日記分錄。
 客戶、供應商、銀行賬戶、員工、存貨項目、固定資產、投資、資本賬戶和特別賬戶都是明細分類賬。每一類都會彙總到一個統制賬目，由 Manager 在加入第一筆記錄時建立：`Accounts receivable`、`Accounts payable`、`Cash & cash equivalents`、`Employee clearing account`、`Inventory on hand`等等。
 
 - 不指明明細賬目，就不能過賬到統制賬目。記入`Accounts receivable`的一行會要求你選擇客戶。如果沒有明細賬目，金額會記入`Suspense`。
-- 明細分類賬與其統制賬目必定相符，因為兩者是同一份數據。
+- 明細分類賬與其統制賬目必定相符，因為兩者是同一份資料。
 - 你可以另外建立統制賬目，並把個別客戶、銀行賬戶或資產撥歸其下，例如把信用卡列為負債。見[統制賬目](/accountants/control-accounts/)。
 
 ## 賬目表一開始幾乎是空的
@@ -37,7 +38,7 @@ Manager 沒有範本賬目表，也沒有賬目「類型」欄位。賬目的性
 
 ## 以暫記賬取代驗證錯誤
 
-Manager 寧可把未完成的單據儲存下來並加以標示，也不會拒絕儲存。沒有賬目的一行、借貸不平衡的日記分錄，或未分類的銀行匯入交易，都會把未能說明的金額記入`Suspense`；這個賬目只有在有結餘時才會出現在`Summary`標籤上。見[暫記賬](/accountants/suspense/)。
+Manager 寧可把未完成的單據儲存下來並加以標示，也不會拒絕儲存。沒有賬目的一行、借貸不平衡的日記分錄，或未分類的銀行匯入交易，都會把未能說明的金額記入`Suspense`；這個賬目只有在有結餘時才會出現在`Summary`標籤頁上。見[暫記賬](/accountants/suspense/)。
 
 ## 賬簿按應計準則記錄，現金準則隨時可用
 
@@ -49,27 +50,27 @@ Manager 寧可把未完成的單據儲存下來並加以標示，也不會拒絕
 
 ## 外幣在報告中重估，從不以分錄處理
 
-每次產生報告時，外幣結餘（銀行賬戶、客戶、供應商、員工、特別賬戶）都會按報告日期當日或之前的最新匯率重新換算。差額記入`Foreign exchange gains (losses)`。你從來不用做重估的日記分錄。收益表不會把已變現和未變現的金額分開；已變現部分另有一份報告列出。見[匯兌損益](/currencies/gains-and-losses/)。
+每次產生報告時，外幣結餘（銀行賬戶、客戶、供應商、員工、特別賬戶）都會按報告日期當日或之前的最新匯率重新換算。差額記入`Foreign exchange gains (losses)`。你從來不用做重估的日記分錄。收益表不會把已變現和未變現的金額分開；已變現部分另有一份報告列出。見[貨幣收益及虧損](/currencies/gains-and-losses/)。
 
 ## 存貨：永續盤存，但成本計算要由你執行
 
 存貨採用永續盤存制。購貨時借記`Inventory on hand`。銷售時按註明日期的單位成本，在發票日期記入銷售成本。這些單位成本不會自動維護：你要執行`Inventory Cost Correction`，它會根據交易記錄計算移動加權平均成本，並更新單位成本。在你執行之前，沒有單位成本的項目售出時，記入的成本為零。見[存貨成本計算](/inventory/costing/)。
 
-數量從兩個維度追蹤，即擁有權和實際存放位置，因此已開發票但未送貨的貨品一目了然。見[Manager 追蹤的數量](/inventory/quantities/)。
+數量從兩個維度追蹤，即擁有權和實際存放位置，因此已開發票但未送貨的貨品一目了然。見[Manager 記錄的各種數量](/inventory/quantities/)。
 
 ## 折舊要自行輸入，沒有預設時間表
 
-Manager 不會自動計提折舊。有一份工作表報告會按餘額遞減法計算金額，並可替你建立分錄；其他情況則由你按金額輸入。見[固定資產與折舊](/assets/fixed-assets/)。
+Manager 不會自動計提折舊。有一份工作表報告會按餘額遞減法計算金額，並可替你建立分錄；其他情況則由你按金額輸入。見[固定資產及折舊](/assets/fixed-assets/)。
 
 ## 開始結餘沒有日期
 
-期初結餘在`Settings` → `Starting Balances`之下輸入。它們排在所有註明日期的交易之前，而且每一筆都以`Retained earnings`作為對應方，因此不需要編製期初日記分錄來令賬目平衡。應收和應付款項則以逐張未付發票的形式帶入。見[開始結餘](/accountants/starting-balances/)。
+開始結餘在`Settings` → `Starting Balances`之下輸入。它們排在所有註明日期的交易之前，而且每一筆都以`Retained earnings`作為對應方，因此不需要編製期初日記分錄來令賬目平衡。應收和應付款項則以逐張未付發票的形式帶入。見[開始結餘](/accountants/starting-balances/)。
 
 ## 與客戶合作
 
 - 使用桌面版的客戶可以把備份檔案傳給你。你匯入檔案、處理賬目，然後把備份傳回去。同一時間只應有一方輸入資料。
-- 在伺服器版或雲端版上，客戶把你加為用戶。見[用戶與權限](/admin/users-and-permissions/)。
-- 大量修改的做法，是把清單複製到試算表，編輯後再貼回去。見[清單與批次工具](/customize/lists-and-bulk-tools/)。
+- 在伺服器版或雲端版上，客戶把你加為用戶。見[用戶及權限](/admin/users-and-permissions/)。
+- 大量修改的做法，是把清單複製到電子試算表，編輯後再貼回去。見[清單及批次工具](/customize/lists-and-bulk-tools/)。
 
 ## 速查表
 
@@ -78,6 +79,6 @@ Manager 不會自動計提折舊。有一份工作表報告會按餘額遞減法
 | 查看試算表 | `Reports` → `Trial Balance` |
 | 查看某個賬目的分類賬 | 在`Summary`上按該賬目的結餘，或`Reports` → `General Ledger Transactions` |
 | 記入調整 | `Journal Entries` |
-| 查看某張單據記入了甚麼 | [每種交易的過賬方式](/reference/postings/) |
+| 查看某張單據記入了甚麼 | [每種交易的過賬內容](/reference/postings/) |
 | 鎖定某個期間 | `Settings` → `Lock Date` |
 | 查看誰改了甚麼 | `History`，在業務內的右上角 |

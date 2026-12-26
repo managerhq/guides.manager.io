@@ -2,8 +2,9 @@
 title: "API i pristupni tokeni"
 navTitle: "API"
 description: "Omogućite drugim programima da čitaju i upisuju vaše podatke u Manageru. Šta API može, kako dobiti pristupni token i gdje se nalazi referenca."
+sourceHash: "c3dd9efe36f1"
 ---
-Manager ima programski interfejs, API, preko kojeg drugi programi mogu raditi s vašim podacima: internet prodavnica koja izrađuje račune, skripta koja uvozi transakcije, alat za izvještavanje koji čita stanja.
+Manager ima programski interfejs, API, preko kojeg drugi programi mogu raditi s vašim podacima: internet prodavnica koja izrađuje fakture, skripta koja uvozi transakcije, alat za izvještavanje koji čita stanja.
 
 API vam treba samo ako vi, ili programer koji radi za vas, povezujete Manager s nečim drugim. Najkorisniji je u serverskom i cloud izdanju, do kojih drugi programi mogu doći preko mreže.
 
@@ -11,7 +12,7 @@ API vam treba samo ako vi, ili programer koji radi za vas, povezujete Manager s 
 
 Gotovo sve što mogu i obrasci:
 
-- **Čitati** liste i pojedinačne zapise: kupce, račune, priznanice, artikle zaliha, postavke.
+- **Čitati** liste i pojedinačne zapise: kupce, fakture, priznanice, artikle zaliha, postavke.
 - **Izrađivati, mijenjati i brisati** zapise.
 - **Čitati izvještaje** i prikaze.
 - **Otpremati priloge.**
@@ -40,7 +41,7 @@ Specifikacije su objavljene i na [www.manager.io](https://www.manager.io/extend/
 
 ## Kako izgledaju zahtjevi
 
-Zahtjevi su obični HTTPS zahtjevi koji šalju i primaju JSON. Tajni ključ pristupnog tokena šalje se uz svaki zahtjev u zaglavlju `X-API-KEY`. Zapisi se prepoznaju po ključu, a polja koja upućuju na druge zapise, kao što je kupac na računu, sadrže ključ tog zapisa.
+Zahtjevi su obični HTTPS zahtjevi koji šalju i primaju JSON. Tajni ključ pristupnog tokena šalje se uz svaki zahtjev u zaglavlju `X-API-KEY`. Zapisi se prepoznaju po ključu, a polja koja upućuju na druge zapise, kao što je kupac na fakturi, sadrže ključ tog zapisa.
 
 U osnovnim crtama:
 

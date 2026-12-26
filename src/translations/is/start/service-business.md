@@ -2,6 +2,7 @@
 title: "Settu upp þjónustufyrirtæki einyrkja"
 navTitle: "Þjónustufyrirtæki einyrkja"
 description: "Uppsetning fyrir verktaka, ráðgjafa, iðnaðarmenn og aðra sjálfstætt starfandi sem selja tíma sinn. Á hvaða flipum á að kveikja, hvaða lykla á að stofna og hverju má sleppa."
+sourceHash: "dbb04d141310"
 ---
 Þessi uppsetning hentar þér ef þú vinnur sjálfstætt og selur þjónustu: bókari, lögmaður, ráðgjafi, pípulagningamaður, smiður, viðgerðarmaður, hönnuður, forritari. Þú ert ekki með vörubirgðir og enga starfsmenn, greiðir yfirleitt fyrir hluti um leið og þú kaupir þá og átt enga meðeigendur.
 

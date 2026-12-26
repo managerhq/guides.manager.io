@@ -2,6 +2,7 @@
 title: "Mokesčių ataskaitos ir mokesčio sumokėjimas"
 navTitle: "Mokesčių ataskaitos"
 description: "Gaukite skaičius mokesčių deklaracijai, patikrinkite juos ir užregistruokite mokėjimą mokesčių administratoriui."
+sourceHash: "b35b156167b0"
 ---
 Kiekvieno mokestinio laikotarpio pabaigoje jums reikia dviejų dalykų: skaičių, kuriuos įrašysite į deklaraciją, ir mokėjimo arba grąžinimo įrašo.
 

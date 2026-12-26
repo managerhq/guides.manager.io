@@ -1,6 +1,7 @@
 ---
 title: "Verskaffers"
-description: "Voeg die ondernemings by van wie jy op krediet koop en hou tred met wat jy elkeen skuld."
+description: "Voeg die besighede by van wie jy op krediet koop en hou tred met wat jy elkeen skuld."
+sourceHash: "a8b1b4b19487"
 ---
 'n Verskaffer in Manager is iemand wat vir jou fakture stuur wat jy later betaal. Jy het nie 'n verskafferrekord nodig vir dinge waarvoor jy dadelik betaal nie: teken 'n [betaling](/banking/receipts-and-payments/) aan en tik die naam in.
 

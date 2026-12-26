@@ -1,12 +1,13 @@
 ---
 title: "Retencións fiscais"
 description: "Cando os clientes teñen que reter unha parte do que che deben e pagarlla ao Estado, ou cando ti tes que facer o mesmo cos provedores."
+sourceHash: "342a3184fd9f"
 ---
 Nalgúns países, quen paga unha factura ten que reter unha porcentaxe e ingresala na administración tributaria por conta do provedor. O provedor cobra menos diñeiro e recibe un certificado para deducir ese imposto como crédito fiscal.
 
 Isto é distinto do imposto sobre as vendas, do IVE ou do GST, que se xestionan cos [códigos de imposto](/tax/tax-codes/). Se onde ti estás non existen as retencións, sáltate esta páxina.
 
-Tamén é distinto do imposto que se desconta do salario dos empregados, que é unha dedución no [recibo de salario](/payroll/payslips/).
+Tamén é distinto do imposto que se desconta do salario dos empregados, que é unha dedución na [nómina](/payroll/payslips/).
 
 Manager xestiona os dous sentidos.
 
@@ -17,7 +18,7 @@ Manager xestiona os dous sentidos.
 
 ## Activalo
 
-Vai a `Settings` → `Withholding tax` e marca unha ou as dúas. Cada unha engade a súa conta do balance e unha caixa de verificación `Withholding tax` nas facturas.
+Vai a `Settings` → `Withholding tax` e marca unha ou as dúas. Cada unha engade a súa conta do balance de situación e unha caixa de verificación `Withholding tax` nas facturas.
 
 As retencións só se rexistran nas facturas. Un recibo ou un pagamento non ten esa caixa de verificación, así que unha venda con retención ten que introducirse como factura de venda, aínda que se pague no momento.
 
@@ -34,7 +35,7 @@ O total da factura non cambia. A parte retida réstase do que che debe o cliente
 ::: example
 Factura de 1,000. O cliente ten que reter o 10%.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar (cliente) | 900.00 | |
 | Imposto retido a cobrar (cliente) | 100.00 | |
@@ -55,7 +56,7 @@ O máis rápido é facelo desde a pestana `Customers`: fai clic na cifra do clie
 
 Ou activa a pestana `Withholding Tax Receipts` con `Customize` e fai clic en `New Withholding Tax Receipt`. A pestana amosa todos os certificados que rexistraches.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Imposto de retención | 100.00 | |
 | Imposto retido a cobrar (cliente) | | 100.00 |
@@ -71,7 +72,7 @@ O crédito dedúcese na declaración, non en Manager. Despois, elimina o importe
 | Un imposto da empresa, como o imposto de sociedades | A conta de gasto por impostos ou de pasivo por impostos que reduce |
 | O imposto persoal sobre a renda do propietario, como nun autónomo ou nunha sociedade de persoas | A conta de capital do propietario, como retiradas |
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Gasto polo imposto sobre beneficios | 100.00 | |
 | Imposto de retención | | 100.00 |
@@ -87,7 +88,7 @@ Introduce a factura de compra polo seu custo completo, coas contas e os códigos
 ::: example
 Factura dun provedor de 2,000. Tes que reter o 5%.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Honorarios de consultoría | 2,000.00 | |
 | Contas a pagar (provedor) | | 1,900.00 |
@@ -104,7 +105,7 @@ Na pestana `Suppliers`, fai clic na cifra do provedor na columna `Withholding ta
 
 Tamén podes partir de `Payments`: na liña, escolle a conta `Withholding tax payable` e despois o provedor.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Retención de impostos a pagar (provedor) | 100.00 | |
 | Efectivo e equivalentes de efectivo | | 100.00 |

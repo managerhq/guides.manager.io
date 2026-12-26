@@ -1,0 +1,112 @@
+{
+  "skip": "Ruka hadi kwenye maudhui",
+  "search": "Tafuta katika miongozo",
+  "noResults": "Hakuna mwongozo unaotaja “{query}”. Jaribu neno fupi zaidi, au uliza kwenye jukwaa.",
+  "forum": "Jukwaa",
+  "download": "Pakua",
+  "language": "Lugha",
+  "operatedBy": "{name} inaendeshwa na {legalName}",
+  "forAi": "Kwa mawakala wa AI",
+  "privacy": "Sera ya Faragha",
+  "guides": "Miongozo",
+  "allGuides": "Miongozo yote",
+  "previous": "Uliotangulia",
+  "next": "Unaofuata",
+  "onThisPage": "Kwenye ukurasa huu",
+  "feedback": "Kuna jambo lisiloeleweka au lisilo sahihi? Uliza kwenye jukwaa.",
+  "interactive": "Shirikishi",
+  "interactiveTitle": "Una mfano shirikishi",
+  "translated": "Ukurasa huu umetafsiriwa kiotomatiki kutoka Kiingereza.",
+  "suggest": "Pendekeza marekebisho",
+  "labelHint": "Majina ya vitufe, vichupo na sehemu yanaonyeshwa jinsi yanavyoonekana katika Manager kwa lugha hii. Weka kipanya juu ya jina ili kuliona kwa Kiingereza.",
+  "inEnglish": "kwa Kiingereza",
+  "home": {
+    "description": "Jifunze programu ya uhasibu ya Manager.io, kuanzia ankara ya kwanza hadi ripoti za mwisho wa mwaka. Miongozo ya lugha rahisi, yenye mifano shirikishi, kwa wamiliki wa biashara na wahasibu.",
+    "title": "Jifunze Manager, hatua moja iliyo wazi baada ya nyingine",
+    "intro": "Kila unachohitaji ili kutunza vitabu vyako vya hesabu katika Manager.io: kuanzia kuisakinisha na kutuma ankara yako ya kwanza hadi bidhaa ghalani, sarafu za kigeni na mwisho wa mwaka. Miongozo mingi ina mifano unayoweza kuibadilisha na kuona akaunti zinavyoitikia.",
+    "card1Label": "Mimi ni mgeni kwa Manager",
+    "card1Title": "Anzia hapa",
+    "card1Text": "Isakinishe, tengeneza biashara, kisha rekodi mauzo na gharama moja kwa takriban nusu saa.",
+    "card2Label": "Ninaendesha biashara",
+    "card2Title": "Misingi ya uhasibu",
+    "card2Text": "Huhitaji ujuzi wowote wa uhasibu. Jifunze maana ya namba kwa kuzichezea.",
+    "card3Label": "Mimi ni mhasibu",
+    "card3Title": "Manager kwa wahasibu",
+    "card3Text": "Unazijua debiti na krediti. Ona jinsi leja ya Manager, akaunti za udhibiti na mwisho wa mwaka zinavyofanya kazi."
+  },
+  "notFound": {
+    "title": "Ukurasa haujapatikana",
+    "text": "Samahani, hatukuweza kupata ukurasa unaoutafuta."
+  },
+  "boxes": {
+    "note": "Zingatia",
+    "tip": "Kidokezo",
+    "warning": "Tahadhari",
+    "example": "Mfano",
+    "accountant": "Kwa wahasibu",
+    "owner": "Kwa lugha rahisi",
+    "manager": "Katika Manager"
+  },
+  "sections": {
+    "start": {
+      "title": "Anzia hapa",
+      "description": "Sakinisha Manager, tengeneza biashara na uizoee skrini."
+    },
+    "concepts": {
+      "title": "Misingi ya uhasibu",
+      "description": "Kwa wamiliki wa biashara: maana ya namba na jinsi uingizaji wa pande mbili unavyofanya kazi, kwa mifano unayoweza kuichezea."
+    },
+    "accountants": {
+      "title": "Kwa wahasibu",
+      "description": "Jinsi leja ya Manager, akaunti za udhibiti, masalio ya mwanzo na mwisho wa mwaka zinavyotofautiana na mifumo unayoifahamu."
+    },
+    "banking": {
+      "title": "Benki na taslimu",
+      "description": "Akaunti za benki, stakabadhi, malipo, uingizaji wa taarifa za benki, kanuni za benki na malinganisho ya benki."
+    },
+    "sales": {
+      "title": "Mauzo",
+      "description": "Wateja, makadirio, maombi ya kuuza bidhaa, ankara, hati za krediti na kulipwa."
+    },
+    "purchases": {
+      "title": "Manunuzi",
+      "description": "Wasambazaji, maagizo ya manunuzi, ankara za manunuzi, hati za debiti na madai ya matumizi."
+    },
+    "inventory": {
+      "title": "Bidhaa ghalani",
+      "description": "Bidhaa, idadi ambazo Manager hufuatilia, ukokotoaji wa gharama, mahali bidhaa zilipo, vifungashio vya bidhaa na uzalishaji."
+    },
+    "payroll": {
+      "title": "Waajiriwa na mishahara",
+      "description": "Waajiriwa, hati za mishahara na vipengele vyake."
+    },
+    "assets": {
+      "title": "Rasilimali na wamiliki",
+      "description": "Rasilimali za kudumu, uchakavu, mali isiyoshikika, uwekezaji, akaunti za mtaji na akaunti maalum."
+    },
+    "tax": {
+      "title": "Kodi",
+      "description": "Kasma za kodi, kodi kwenye ankara, ripoti za kodi na kodi ya zuio."
+    },
+    "currencies": {
+      "title": "Sarafu nyingi",
+      "description": "Sarafu za kigeni, viwango vya kubadilishia fedha, na faida na hasara za sarafu."
+    },
+    "reports": {
+      "title": "Ripoti",
+      "description": "Muhtasari, taarifa za fedha na kila ripoti iliyojengwa ndani."
+    },
+    "customize": {
+      "title": "Rekebisha upendavyo",
+      "description": "Sehemu maalum, mandhari, vijachini, barua pepe, miamala inayojirudia na zana za mkupuo."
+    },
+    "admin": {
+      "title": "Data, watumiaji na matoleo",
+      "description": "Nakala rudufu, kuhamisha data, watumiaji, ruhusa, toleo la seva na API."
+    },
+    "reference": {
+      "title": "Rejea",
+      "description": "Faharasa ya istilahi, kila muamala huingiza nini, kila kichupo na kila mpangilio."
+    }
+  }
+}

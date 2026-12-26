@@ -1,6 +1,7 @@
 ---
 title: "Mal-materialların maya dəyərinin hesablanması"
 description: "Manager satdığınız malların sizə neçəyə başa gəldiyini necə hesablayır. Orta maya dəyəri, vahid maya dəyərləri və işə salmalı olduğunuz «İnventar Xərclərinin Korreksiyası»."
+sourceHash: "88594c6d35e8"
 ---
 Mal-materialı satanda Manager mənfəəti göstərə bilmək üçün onun sizə neçəyə başa gəldiyini bilməlidir. Eyni mal-materialı müxtəlif vaxtlarda müxtəlif qiymətlərlə almısınızsa, hansı qiymət tətbiq olunur?
 
@@ -58,7 +59,7 @@ Hesabatlarınız dərhal dəyişir: satışın maya dəyəri, mənfəət və eht
 
 Bir alışdakı dəyişiklik həmin mal-materialın sonrakı bütün satışlarının və ondan istehsal olunmuş hər şeyin maya dəyərini dəyişə bilər. Bunu hər dəfə sənədi yadda saxlayanda səssizcə etmək keçmiş rəqəmlərin xəbərdarlıqsız dəyişməsinə səbəb olardı. Onu özünüz işə salanda rəqəmlərin nə vaxt dəyişəcəyinə siz nəzarət edirsiniz.
 
-O, [kilid tarixinə](/accountants/lock-date/) əməl edir: bağlanmış dövrdəki vahid maya dəyərlərinə toxunulmur.
+O, [qadağa tarixinə](/accountants/lock-date/) əməl edir: bağlanmış dövrdəki vahid maya dəyərlərinə toxunulmur.
 
 ### Vahid maya dəyərlərini əl ilə də təyin edə bilərsiniz
 
@@ -74,7 +75,7 @@ O, [kilid tarixinə](/accountants/lock-date/) əməl edir: bağlanmış dövrdə
 
 `Inventory Cost Correction` mal-material üçün bir vahid maya dəyəri yaradır: 15 mart, 6.00. Onda 15 martdakı satış belə müxabirləşir:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları | 96.00 | |
 | Mal-Materillar - satış | | 96.00 |
@@ -87,11 +88,11 @@ Onu işə salana qədər mal-materialın vahid maya dəyəri olmur və son iki s
 
 | Sənəd | Maya dəyərinə təsiri |
 |---|---|
-| Mal-materialın olduğu alış fakturası, ödəmə və ya təhtəlhesab şəxsin hesabatı | Sənədin məzənnəsi ilə əsas valyutaya çevrilmiş sətir məbləğini `Inventory on hand` hesabına əlavə edir |
+| Mal-materialın olduğu alış fakturası, ödəmə və ya xərc iddiası | Sənədin məzənnəsi ilə əsas valyutaya çevrilmiş sətir məbləğini `Inventory on hand` hesabına əlavə edir |
 | Alış fakturasında `Freight-in` | Daşınma, gömrük rüsumu və oxşar xərcləri hər sətrin dəyərinə mütənasib bölərək həmin fakturadakı mal-materiallara əlavə edir |
-| Mal-materialın olduğu və `Qty` sahəsi boş olan alış sətri | Miqdarı dəyişmədən məbləği mal-materialın dəyərinə əlavə edir. [Başqasının faktura yazdığı daşınma](#freight-billed-by-someone-else) bölməsinə baxın |
+| Mal-materialın olduğu və `Qty` xanası boş olan alış sətri | Miqdarı dəyişmədən məbləği mal-materialın dəyərinə əlavə edir. [Başqasının faktura yazdığı daşınma](#freight-billed-by-someone-else) bölməsinə baxın |
 | Debit notu | Qaytarılan məbləği çıxır |
-| İstehsal sifarişi | Hazır məhsulun maya dəyəri istifadə olunmuş materiallarla əlavə etdiyiniz digər xərclərin cəmidir. [Dəstlər və istehsal](/inventory/kits-and-production/) bölməsinə baxın |
+| İstehsal sifarişi | Hazır məhsulun maya dəyəri istifadə olunmuş materiallarla əlavə etdiyiniz digər xərclərin cəmidir. [Dəstlər və istehsal sifarişləri](/inventory/kits-and-production/) bölməsinə baxın |
 | İlkin qalıq | Əldə olan miqdar × daxil etdiyiniz orta maya dəyəri |
 
 Geri ala biləcəyiniz vergi maya dəyərinə daxil deyil.
@@ -110,7 +111,7 @@ Alış fakturasında iki sətir var: 600-lük A mal-materialı və 400-lük B ma
 Bu xərcləri mal-materiallara özünüz əlavə edin. Daşınma üçün alış fakturasında və ya ödəmədə:
 
 1. Sətir əlavə edin və xərcin aid olduğu mal-materialı seçin.
-2. `Qty` sahəsini təmizləyin ki, boş qalsın.
+2. `Qty` xanasını təmizləyin ki, boş qalsın.
 3. Xərci məbləğ kimi daxil edin və təsvirdə onun nə olduğunu yazın.
 
 Məbləğ mal-materialın `Inventory on hand` hesabındakı dəyərinə əlavə olunur. Miqdar dəyişmir, ona görə də mal-materialın orta maya dəyəri artır. Xərcin bölündüyü hər mal-material üçün bir sətir əlavə edin.
@@ -131,9 +132,9 @@ Satışın maya dəyəri çatdırılma tarixində yox, **faktura tarixində** (n
 
 İlkin qalıq başladığınız miqdarı və dəyəri təyin edir. O, vahid maya dəyəri yaratmır. İlkin qalıqları daxil etdikdən sonra ya bir neçə əməliyyatınız olanda `Inventory Cost Correction` əməliyyatını işə salın, ya da hər mal-material üçün başlanğıc tarixinizlə, onun ilkin orta maya dəyərinə bərabər vahid maya dəyəri əlavə edin.
 
-## «Orta dəyər hesablama üsulu» sahəsi
+## «Orta dəyər hesablama üsulu» xanası
 
-Hər mal-materialda `Valuation method` sahəsi var, seçimləri bunlardır: `First in, first out`, `Weighted average cost` və `Manual`. O, mal-material üçün hansı üsuldan istifadə etdiyinizi qeyd edir və sütun kimi göstərilə bilər. `Inventory Cost Correction` sürüşən orta çəkili dəyəri hesablayır.
+Hər mal-materialda `Valuation method` xanası var, seçimləri bunlardır: `First in, first out`, `Weighted average cost` və `Manual`. O, mal-material üçün hansı üsuldan istifadə etdiyinizi qeyd edir və sütun kimi göstərilə bilər. `Inventory Cost Correction` sürüşən orta çəkili dəyəri hesablayır.
 
 `Inventory Costing Calculation Worksheet` hesabatı son ehtiyatınızı müəyyən tarixə ya FIFO (ilk daxil olan ilk çıxır), ya da orta çəkili dəyər üsulu ilə qiymətləndirə bilər. Bu, hesablama üçün köməkçi vasitədir və hesablarınızı dəyişmir.
 

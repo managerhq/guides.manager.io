@@ -1,8 +1,9 @@
 ---
 title: "所有報告"
-description: "所有內置報告，按「報告」標籤上的分組排列，並說明每份報告顯示甚麼、何時使用。"
+description: "所有內置報告，按「報告」標籤頁上的分組排列，並說明每份報告顯示甚麼、何時使用。"
+sourceHash: "c36742b912e4"
 ---
-`Reports`標籤把報告歸入不同的標題之下。報告只在其所屬的功能正在使用時才會出現：有了`Inventory Items`標籤，存貨報告便會出現；有了稅務編碼，稅務報告便會出現。
+`Reports`標籤頁把報告歸入不同的標題之下。報告只在其所屬的功能正在使用時才會出現：有了`Inventory Items`標籤頁，存貨報告便會出現；有了稅務編碼，稅務報告便會出現。
 
 有關如何建立、複製及分享報告，請參閱[財務報表](/reports/financial-statements/)。
 
@@ -87,14 +88,14 @@ description: "所有內置報告，按「報告」標籤上的分組排列，並
 |---|---|
 | `Inventory Value Summary` | 每個項目的期初價值、購貨、生產、調整、銷售成本及期末價值 |
 | `Inventory Quantity Summary` | 同上，但以單位數量顯示 |
-| `Inventory Profit Margin` | 每個項目的銷售額、銷售成本、盈利及利潤率 |
+| `Inventory Profit Margin` | 每個項目的銷售額、銷售成本、盈利及毛利率 |
 | `Inventory Price List` | 售價 |
 | `Inventory Costing Calculation Worksheet` | 按所選估值方法計算的期末數量及價值 |
 | `Inventory Quantity by Location` | 每個地點的現有數量 |
 
 請參閱[存貨基礎](/inventory/basics/)。
 
-## 固定資産及無形資產
+## 固定資產及無形資產
 
 | 報告 | 顯示 |
 |---|---|

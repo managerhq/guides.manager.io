@@ -1,12 +1,13 @@
 ---
 title: "Lüğət"
 description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir-iki cümlə ilə izah olunur."
+sourceHash: "d3977723109e"
 ---
 `this style` nümunəsindəki kimi, bu üslubda yazılmış terminlər Manager-də ekranda gördüyünüz adlardır.
 
 ## A
 
-**Hesab.** Məbləğlərin bölüşdürüldüyü adlı kateqoriya, məsələn “İcarə” və ya `Accounts receivable`. Bax: [On dəqiqəyə mühasibat uçotu](/concepts/the-big-picture/).
+**Hesab.** Məbləğlərin bölüşdürüldüyü adlı kateqoriya, məsələn «İcarə» və ya `Accounts receivable`. Bax: [On dəqiqəyə mühasibat uçotu](/concepts/the-big-picture/).
 
 **Mühasibat tənliyi.** Aktivlər = Öhdəliklər + Kapital. Həmişə doğrudur.
 
@@ -20,19 +21,19 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 **`Actual balance`.** Bank hesabının sizin uçotunuzdakı qalığı: təsdiqlənmiş qalıq, üstəgəl gözlənilən mədaxillər, çıxılsın gözlənilən məxariclər.
 
-**Genişləndirilmiş sorğu.** Siyahının yadda saxlanılmış, süzgəcdən keçirilmiş görünüşü. Manager ekranda bunu “Əlavə Göstəricilər” adlandırır. Bax: [Xüsusi hesabatlar](/reports/custom-reports/).
+**Genişləndirilmiş sorğu.** Siyahının yadda saxlanılmış, süzgəcdən keçirilmiş görünüşü. Manager ekranda bunu «Əlavə Göstəricilər» adlandırır. Bax: [Xüsusi hesabatlar](/reports/custom-reports/).
 
 **Amortizasiya.** Qeyri-maddi aktivlər üçün köhnəlmə.
 
-**Aktiv.** Müəssisənin malik olduğu və pul dəyəri olan hər şey: pul vəsaitləri, ona olan borclar, ehtiyatlar, avadanlıq.
+**Aktiv.** Təşkilatın malik olduğu və pul dəyəri olan hər şey: pul vəsaitləri, ona olan borclar, ehtiyatlar, avadanlıq.
 
-**Qoşma.** Qeydlə birlikdə saxlanılan fayl, məsələn skan edilmiş hesab. Bax: [Siyahılar və toplu alətlər](/customize/lists-and-bulk-tools/).
+**Qoşma.** Qeydlə birlikdə saxlanılan fayl, məsələn skan edilmiş hesab. Bax: [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/).
 
-**Orta maya dəyəri.** Əlinizdəki ehtiyatların maya dəyərinin onların miqdarına nisbəti. Bax: [Ehtiyatların maya dəyərinin hesablanması](/inventory/costing/).
+**Orta maya dəyəri.** Əlinizdəki ehtiyatların maya dəyərinin onların miqdarına nisbəti. Bax: [Mal-materialların maya dəyərinin hesablanması](/inventory/costing/).
 
 ## B
 
-**Mühasibat balansı.** Müəyyən tarixə aktivlər, öhdəliklər və kapital haqqında hesabat. Manager-də “Balans Hesabı” adlanır.
+**Mühasibat balansı.** Müəyyən tarixə aktivlər, öhdəliklər və kapital haqqında hesabat. Manager-də «Balans Hesabı» adlanır.
 
 **Əsas valyuta.** Uçotunuzun və hesabatlarınızın aparıldığı valyuta.
 
@@ -42,7 +43,7 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 ## C
 
-**Kapital hesabı.** Bir sahibin müəssisədəki payının uçotu. Bax: [Kapital hesabları](/assets/capital-accounts/).
+**Kapital hesabı.** Bir sahibin təşkilatdakı payının uçotu. Bax: [Kapital hesabları](/assets/capital-accounts/).
 
 **Kassa metodu.** Gəlir və xərclərin pul hərəkət etdiyi anda tanınması. Manager-də hesabat seçimidir.
 
@@ -52,7 +53,7 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 **Tranzit hesab.** Məbləğlərin içindən keçib getdiyi və sonda sıfıra bərabər olmalı olan hesab, məsələn `Inter Account Transfers`.
 
-**Nəzarət hesabı.** Çoxlu fərdi qalığın, məsələn bütün alıcıların cəmini göstərən bir balans sətri. Manager ekranda bunu “Müxabirləşmə üçün Xüsusi Hesab” adlandırır. Bax: [Nəzarət hesabları](/accountants/control-accounts/).
+**Nəzarət hesabı.** Çoxlu fərdi qalığın, məsələn bütün alıcıların cəmini göstərən bir balans sətri. Manager ekranda bunu «Müxabirləşmə üçün Xüsusi Hesab» adlandırır. Bax: [Nəzarət hesabları](/accountants/control-accounts/).
 
 **Satılmış malların maya dəyəri (satışların maya dəyəri).** Satdığınız malların sizə başa gəldiyi məbləğ. Manager-də: `Inventory - cost`.
 
@@ -72,17 +73,17 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 **Köhnəlmə.** Əsas vəsaitin dəyərinin bir dövr ərzində xərcə silinən hissəsi.
 
-**Bölmə.** Müəssisənin ayrıca hesabat verilən daimi hissəsi. Bax: [Bölmələr və layihələr](/accountants/divisions-and-projects/).
+**Bölmə.** Təşkilatın ayrıca hesabat verilən daimi hissəsi. Bax: [Bölmələr və layihələr](/accountants/divisions-and-projects/).
 
 **İkili yazılış.** Hər hadisənin ən azı iki hesabda, debetlər kreditlərə bərabər olmaqla qeyd edilməsi.
 
-**Sahibin götürdüyü vəsait.** Sahibin müəssisədən öz şəxsi ehtiyacları üçün götürdüyü pul və ya mallar.
+**Sahibin götürdüyü vəsait.** Sahibin təşkilatdan öz şəxsi ehtiyacları üçün götürdüyü pul və ya mallar.
 
-**Təfsilata keçid.** Cəmin nədən ibarət olduğunu görmək üçün onun kliklənməsi.
+**Təfərrüata keçid.** Cəmin nədən ibarət olduğunu görmək üçün onun kliklənməsi.
 
 ## E
 
-**`Employee clearing account`.** Müəssisənin hər işçiyə, yaxud işçinin müəssisəyə olan borcunu göstərən hesab.
+**`Employee clearing account`.** Təşkilatın hər işçiyə, yaxud işçinin təşkilata olan borcunu göstərən hesab.
 
 **Kapital.** Sahiblərə qalan hissə: aktivlər çıxılsın öhdəliklər.
 
@@ -90,11 +91,11 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 **Xərc.** Gəlir əldə etmək üçün sərf olunmuş məsrəf.
 
-**Təhtəlhesab şəxsin hesabatı.** Bir şəxsin öz pulu ilə ödədiyi müəssisə xərcinin qeydi.
+**Xərc iddiası.** Bir şəxsin öz pulu ilə ödədiyi təşkilat xərcinin qeydi.
 
 ## F
 
-**Əsas vəsait.** Bir neçə il istifadə etmək üçün alınmış əşya. Bax: [Əsas vəsaitlər](/assets/fixed-assets/).
+**Əsas vəsait.** Bir neçə il istifadə etmək üçün alınmış əşya. Bax: [Əsas vəsaitlər və köhnəlmə](/assets/fixed-assets/).
 
 **Sabit dərəcə sxemi.** Elə bir vergi sxemidir ki, satışda standart dərəcə ilə vergi hesablayır, vergi orqanına daha aşağı faiz ödəyir və alışlar üzrə vergini əvəzləşdirmirsiniz. Bax: [Vergi kodları](/tax/tax-codes/).
 
@@ -116,7 +117,7 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 ## I
 
-**Gəlir.** Müəssisənin qazandığı vəsait.
+**Gəlir.** Təşkilatın qazandığı vəsait.
 
 **Qeyri-maddi aktiv.** Fiziki forması olmayan uzunmüddətli aktiv, məsələn proqram təminatı və ya lisenziya.
 
@@ -128,11 +129,11 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 ## J
 
-**Birbaşa müxabirləşmə (jurnal yazılışı).** Debet və kreditləri birbaşa daxil etdiyiniz sənəd. Bax: [Birbaşa müxabirləşmələr](/accountants/journal-entries/).
+**Jurnal yazılışı.** Debet və kreditləri birbaşa daxil etdiyiniz sənəd. Manager-də «Birbaşa Müxabirləşmə» adlanır. Bax: [Jurnal yazılışları](/accountants/journal-entries/).
 
 ## L
 
-**Öhdəlik.** Müəssisənin borclu olduğu hər şey.
+**Öhdəlik.** Təşkilatın borclu olduğu hər şey.
 
 **Qadağa tarixi.** Həmin gün və ondan əvvəlki əməliyyatların dəyişdirilə bilmədiyi tarix. Bax: [Qadağa tarixi](/accountants/lock-date/).
 
@@ -148,7 +149,7 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 **Ödəmə.** Pulun bank və ya kassa hesabından çıxmasının qeydi.
 
-**Hesablanmış əmək haqqı.** İşçinin bir dövr üzrə qazanclarını, tutulmalarını və xalis ödənişini göstərən sənəd.
+**Əmək haqqı vərəqəsi.** İşçinin bir dövr üzrə qazanclarını, tutulmalarını və xalis ödənişini göstərən sənəd. Manager-də «Hesablanmış Əmək Haqqı» adlanır.
 
 **Gözlənilən.** Uçotunuzda qeyd edilmiş, lakin bank tərəfindən hələ icra edilməmiş.
 
@@ -174,7 +175,7 @@ description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir
 
 **`Qty on order`.** Alış sifarişlərində olan, lakin hələ fakturası yazılmamış və ya qəbul edilməmiş vahidlər.
 
-Bunların hamısı [Manager-in izlədiyi miqdarlar](/inventory/quantities/) bələdçisində izah olunur.
+Bunların hamısı [Manager-in izlədiyi miqdarlar](/inventory/quantities/) təlimatında izah olunur.
 
 ## R
 
@@ -182,9 +183,9 @@ Bunların hamısı [Manager-in izlədiyi miqdarlar](/inventory/quantities/) bəl
 
 **Mədaxil.** Pulun bank və ya kassa hesabına daxil olmasının qeydi.
 
-**Tutuşdurma (üzləşdirmə).** Bank hesabı üzrə qeydlərinizin bankın çıxarışı ilə uyğun gəldiyinin yoxlanılması. Bax: [Bank çıxarışları ilə tutuşdurma](/banking/reconciliation/).
+**Bank üzləşdirməsi.** Bank hesabı üzrə qeydlərinizin bankın çıxarışı ilə uyğun gəldiyinin yoxlanılması. Bax: [Bank üzləşdirməsi](/banking/reconciliation/).
 
-**`Retained earnings`.** Müəssisənin qazandığı və özündə saxladığı bütün mənfəət. Manager-də ona hər zaman cari dövrün mənfəəti də daxildir. Bax: [İlin sonu](/accountants/year-end/).
+**`Retained earnings`.** Təşkilatın qazandığı və özündə saxladığı bütün mənfəət. Manager-də ona hər zaman cari dövrün mənfəəti də daxildir. Bax: [İlin sonu](/accountants/year-end/).
 
 **Əks hesablama.** Bu qaydaya görə alış üzrə vergini alıcı özü hesablayır: eyni vaxtda həm ödənilməli, həm də əvəzləşdirilən vergi kimi. Bax: [Vergi kodları](/tax/tax-codes/).
 
@@ -196,9 +197,9 @@ Bunların hamısı [Manager-in izlədiyi miqdarlar](/inventory/quantities/) bəl
 
 **İlkin qalıq.** Manager-dən istifadəyə başladığınız anda hesabda olan məbləğ. Bax: [İlkin qalıqlar](/accountants/starting-balances/).
 
-**Yardımçı kitab.** Nəzarət hesabının arxasında duran təfsilatlı qeydlər: `Accounts receivable` hesabının arxasındakı ayrı-ayrı alıcılar.
+**Köməkçi kitab.** Nəzarət hesabının arxasında duran təfsilatlı qeydlər: `Accounts receivable` hesabının arxasındakı ayrı-ayrı alıcılar.
 
-**`Suspense`.** Manager-in yerləşdirə bilmədiyi məbləğlərin yazıldığı hesab. Sıfır olmalıdır. Bax: [“Müxbirləşmələrə daxil olmayan Məbləğlər” hesabı](/accountants/suspense/).
+**`Suspense`.** Manager-in yerləşdirə bilmədiyi məbləğlərin yazıldığı hesab. Sıfır olmalıdır. Bax: [Aralıq hesab](/accountants/suspense/).
 
 ## T
 
@@ -208,7 +209,7 @@ Bunların hamısı [Manager-in izlədiyi miqdarlar](/inventory/quantities/) bəl
 
 **Mövzu.** Çap olunan sənədlərin tərtibatı.
 
-**Sınaq balansı.** Hər hesabın debet və ya kredit qalığı ilə birlikdə siyahısı. Manager-də “İlkin Balans Hesabatı” adlanır.
+**Sınaq balansı.** Hər hesabın debet və ya kredit qalığı ilə birlikdə siyahısı. Manager-də «İlkin Balans Hesabatı» adlanır.
 
 ## U
 
@@ -220,7 +221,7 @@ Bunların hamısı [Manager-in izlədiyi miqdarlar](/inventory/quantities/) bəl
 
 ## W
 
-**Mənbədən tutulan vergi.** Fakturanı ödəyənin tutub saxladığı və vergi orqanına ödədiyi vergi. Bax: [Mənbədən tutulan vergi](/tax/withholding-tax/).
+**Ödəmə mənbəyində tutulan vergi.** Fakturanı ödəyənin tutub saxladığı və vergi orqanına ödədiyi vergi. Bax: [Ödəmə mənbəyində tutulan vergi](/tax/withholding-tax/).
 
 **`Withholding tax receivable`.** Alıcılarınızın fakturalardan tutduğu, lakin ödənildiyi hələ arayışla təsdiqlənməmiş vergi. Təsdiqləndikdən sonra o, öz verginizdən çıxılan məbləği göstərən `Withholding tax` hesabına keçir.
 

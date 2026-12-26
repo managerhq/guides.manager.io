@@ -1,6 +1,7 @@
 ---
 title: "Manager nədir?"
-description: "Manager nə iş görür, hansı üç versiyada təqdim olunur və hansını seçmək lazımdır."
+description: "Manager nə iş görür, hansı üç nəşrdə təqdim olunur və hansını seçmək lazımdır."
+sourceHash: "f8ae63982c3d"
 ---
 Manager kiçik biznes üçün mühasibat proqramıdır. Onun köməyi ilə faktura göndərir, xərclərinizi qeydə alır, kimin sizə, sizin isə kimə borclu olduğunuzu izləyir, mal-material ehtiyatlarını və əmək haqqını idarə edir, mühasibinizin və vergi orqanının tələb etdiyi hesabatları hazırlayırsınız.
 
@@ -12,7 +13,7 @@ Daxilində bu, ikili yazılış üsuluna əsaslanan tam mühasibat uçotu sistem
 - **Satış**: təkliflər, sifarişlər, fakturalar, kredit notlar, qaimə-fakturalar, alıcılar üzrə hesabatlar.
 - **Alış**: alış sifarişləri, təchizatçı fakturaları, debit notlar, xərc iddiaları.
 - **Mal-material**: anbarda olan, sifariş edilmiş və rezerv edilmiş miqdarlar, maya dəyərinin hesablanması, bir neçə anbar, dəstlər, istehsal.
-- **Əmək haqqı**: işçilər və hesablanmış əmək haqqı sənədləri.
+- **Əmək haqqı**: işçilər və əmək haqqı vərəqələri.
 - **Aktivlər və sahiblər**: əsas vəsaitlər və köhnəlmə (amortizasiya), investisiyalar, sahiblərin kapital hesabları.
 - **Vergi**: satış vergisi, ƏDV və ya GST üçün vergi kodları, vergi hesabatları, ödəmə mənbəyində tutulan vergi.
 - **Çoxvalyutalı uçot**: xarici valyutada bank hesabları, alıcılar və təchizatçılar.
@@ -20,9 +21,9 @@ Daxilində bu, ikili yazılış üsuluna əsaslanan tam mühasibat uçotu sistem
 
 Bunların hamısını birdən görmürsünüz. Yeni təşkilat dörd tabla başlayır. Yalnız sizə lazım olanları aktivləşdirirsiniz. Bax: [Tablarınızı seçin](/start/tabs/).
 
-## Üç versiya, bir proqram
+## Üç nəşr, bir proqram
 
-Hər üç versiyanın imkanları eynidir və hamısı eyni fayl formatından istifadə edir. Fərq proqramın harada işləməsində və ondan neçə nəfərin istifadə edə bilməsindədir.
+Hər üç nəşrin imkanları eynidir və hamısı eyni fayl formatından istifadə edir. Fərq proqramın harada işləməsində və ondan neçə nəfərin istifadə edə bilməsindədir.
 
 | | Masaüstü | Server | Bulud |
 |---|---|---|---|
@@ -33,15 +34,15 @@ Hər üç versiyanın imkanları eynidir və hamısı eyni fayl formatından ist
 | Qiymət | Pulsuzdur. Sınaq müddəti, reklam və qeydiyyat yoxdur | Aylıq ödəniş yoxdur. Bax: [www.manager.io](https://www.manager.io/server-edition/) | Aylıq abunə, pulsuz sınaq müddəti ilə |
 | Sizin öhdənizdə qalır | Ehtiyat nüsxələr və yeniləmələr | Server, ehtiyat nüsxələr və yeniləmələr | Heç nə |
 
-Bulud versiyasının cari qiymətləri üçün bax: [manager.cloud](https://www.manager.cloud).
+Bulud nəşrinin cari qiymətləri üçün bax: [manager.cloud](https://www.manager.cloud).
 
 ### Hansını seçim?
 
 - **Bir kompüterdə təkbaşına işləyirsiniz:** Masaüstü.
 - **Bir neçə nəfərə giriş lazımdır və ya uçotunuza istənilən yerdən daxil olmaq istəyirsiniz, amma server saxlamaq istəmirsiniz:** Bulud.
-- **Bir neçə nəfərə giriş lazımdır və məlumatların öz avadanlığınızda qalmasını istəyirsiniz:** Server. Bax: [Server versiyası](/admin/server-edition/).
+- **Bir neçə nəfərə giriş lazımdır və məlumatların öz avadanlığınızda qalmasını istəyirsiniz:** Server. Bax: [Server nəşri](/admin/server-edition/).
 
-Seçiminizə bağlı qalmırsınız. Təşkilatı istənilən versiyadan istənilən başqasına köçürmək olar: birində ehtiyat nüsxə çıxarıb o birində idxal etmək kifayətdir. Bax: [Təşkilatın köçürülməsi](/admin/moving-data/).
+Seçiminizə bağlı qalmırsınız. Təşkilatı istənilən nəşrdən istənilən başqasına köçürmək olar: birində ehtiyat nüsxə çıxarıb o birində idxal etmək kifayətdir. Bax: [Təşkilatı köçürün](/admin/moving-data/).
 
 ## Manager nə deyil
 
@@ -52,5 +53,5 @@ Seçiminizə bağlı qalmırsınız. Təşkilatı istənilən versiyadan istəni
 ## Bundan sonra hara
 
 - [Manager-i quraşdırın və təşkilat yaradın](/start/install/)
-- Mühasibat uçotu ilə yeni tanış olursunuz? Əvvəlcə [On dəqiqəyə mühasibat uçotu](/concepts/the-big-picture/) bələdçisini oxuyun.
-- Artıq mühasibsiniz? [Mühasiblər üçün Manager](/accountants/manager-for-accountants/) bələdçisinə keçin.
+- Mühasibat uçotu ilə yeni tanış olursunuz? Əvvəlcə [On dəqiqəyə mühasibat uçotu](/concepts/the-big-picture/) təlimatını oxuyun.
+- Artıq mühasibsiniz? [Mühasiblər üçün Manager](/accountants/manager-for-accountants/) təlimatına keçin.

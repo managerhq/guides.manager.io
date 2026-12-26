@@ -1,6 +1,7 @@
 ---
 title: "Kokius įrašus sukuria kiekviena operacija"
 description: "Žinynas: debeto ir kredito įrašai, kuriuos Manager išveda iš kiekvienos rūšies dokumento, įskaitant mokesčių, atsargų ir užsienio valiutos poveikį."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager saugo dokumentus ir iš jų išveda didžiąją knygą. Šiame puslapyje išvardyta, kokius įrašus sukuria kiekvienas dokumentas. Naudokitės juo, kai norite numatyti dokumento poveikį, paaiškinti kokį nors skaičių arba kai rašote programinę įrangą, kuri kuria dokumentus per [API](/admin/api/).
 

@@ -1,6 +1,7 @@
 ---
 title: "Rinkiniai ir gamybos užsakymai"
 description: "Parduokite kelias prekes kaip vieną komplektą ir paverskite medžiagas gatava produkcija."
+sourceHash: "874ed90b192b"
 ---
 Prekėms, sudarytoms iš kitų prekių, skirtos dvi funkcijos. Jos skiriasi vienu dalyku: paties **rinkinio** atsargose niekada nebūna, o **gamybos užsakymas** sukuria naują prekę, kuri atsargose yra.
 

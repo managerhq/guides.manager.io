@@ -1,6 +1,7 @@
 ---
 title: "Innbyggðir lyklar"
 description: "Uppflettiefni: allir lyklar sem Manager stofnar sjálft, hvar þeir eru, hvað kallar þá fram og til hvers þeir eru."
+sourceHash: "1efad2ad0ded"
 ---
 Manager bætir lyklum við [lyklarammann](/accountants/chart-of-accounts/) þinn eftir því sem þú tekur eiginleika í notkun. Þú getur endurnefnt þá, gefið þeim númer og fært þá í annan flokk. Þú getur ekki eytt þeim á meðan eiginleikinn sem þarf á þeim að halda er í notkun. Þeir hverfa þegar hann er það ekki lengur.
 

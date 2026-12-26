@@ -1,8 +1,9 @@
 ---
 title: "開始結餘"
-description: "如何把現有的業務帶入 Manager：選定開始日期，並輸入當日你擁有和欠下的一切。"
+description: "如何把現有的企業帶入 Manager：選定開始日期，並輸入當日你擁有和欠下的一切。"
+sourceHash: "54928ee58f72"
 ---
-全新的業務沒有甚麼要帶入：可以略過本指南。已經存在的業務，在開始使用 Manager 當日，會有銀行結餘、未付發票、存貨、設備和債務。這些就是它的開始結餘。
+全新的企業沒有甚麼要帶入：可以略過本指南。已經存在的企業，在開始使用 Manager 當日，會有銀行結餘、未付發票、存貨、設備和債務。這些就是它的開始結餘。
 
 ## 選定開始日期
 
@@ -43,21 +44,21 @@ Manager 沒有開始日期的欄位。開始結餘只是排在所有註明日期
 
 如果你已開出的支票或已存入的款項當時尚未出現在月結單上，請把每一筆輸入為一般的付款或收款，日期為開出或存入當日，並保留為待定狀態。見[銀行對賬](/banking/reconciliation/)。
 
-如要核對，請查看`Bank and Cash Accounts`標籤。`Cleared balance`應與月結單相同，而`Actual balance`應與舊賬簿上的結餘相同，兩者的差額由`Pending deposits`和`Pending withdrawals`組成。
+如要核對，請查看`Bank and Cash Accounts`標籤頁。`Cleared balance`應與月結單相同，而`Actual balance`應與舊賬簿上的結餘相同，兩者的差額由`Pending deposits`和`Pending withdrawals`組成。
 
 ## 客戶和供應商
 
 客戶並沒有單一個「期初結餘」。Manager 需要知道哪些發票尚未付清，才能把付款與發票配對，月結單和賬齡分析報告才會正確。
 
-1. 每張在開始時尚未付清的發票，都要在`Sales Invoices`標籤中建立，並使用它**原來**的發出日期、到期日和參考編號。
+1. 每張在開始時尚未付清的發票，都要在`Sales Invoices`標籤頁中建立，並使用它**原來**的發出日期、到期日和參考編號。
 2. 如果某張發票已收到部分款項，請前往`Settings` → `Starting Balances` → `Sales Invoices`，按`New Starting Balance`，選擇該發票，並在`Partial payment`中輸入已收到的金額。
 
 供應商也用`Purchase Invoices`照樣處理。
 
-曾預先付款給你的客戶，或你尚欠其退款的客戶，則輸入為應付折讓通知書。
+曾預先付款給你的客戶，或你尚欠其退款的客戶，則輸入為應付折讓通知書（即發給客戶的貸項通知單）。
 
 ::: warning 舊發票與今年的盈利
-日期早於開始日期的發票，其收入會記在那個較早的日期。如果你的`Summary`標籤顯示的是所有時間，這筆收入就會計入盈利數字。把「總結」的期間設為當前的財政年度，便可把它剔除：在`Summary`標籤上按`Edit`，剔選`Show balances for specified period`，然後設定日期。見[「總結」標籤](/reports/summary/)。
+日期早於開始日期的發票，其收入會記在那個較早的日期。如果你的`Summary`標籤頁顯示的是所有時間，這筆收入就會計入盈利數字。把「總結」的期間設為當前的財政年度，便可把它剔除：在`Summary`標籤頁上按`Edit`，剔選`Show balances for specified period`，然後設定日期。見[「總結」標籤頁](/reports/summary/)。
 :::
 
 ## 存貨
@@ -77,12 +78,12 @@ Manager 沒有開始日期的欄位。開始結餘只是排在所有註明日期
 - 把未付的舊銷售發票上的數量，加到你點算所得的數量上，以及
 - 剔除未付的舊購貨發票上的數量。
 
-如果貨品當時已經交付或收妥，請在舊發票上剔選`Also acts as delivery note`或`Also acts as goods receipt`。然後核對`Inventory Items`標籤上的`Qty on hand`，是否等於開始日期當日貨架上的實際數量。
+如果貨品當時已經交付或收妥，請在舊發票上剔選`Also acts as delivery note`或`Also acts as goods receipt`。然後核對`Inventory Items`標籤頁上的`Qty on hand`，是否等於開始日期當日貨架上的實際數量。
 :::
 
 ## 固定資產
 
-先在`Fixed Assets`標籤上建立每項資產。然後在`Starting Balances` → `Fixed Assets`之下，輸入它原來的`Acquisition cost`，以及截至開始日期的`Accumulated depreciation`。兩者之差就是它的賬面值。
+先在`Fixed Assets`標籤頁上建立每項資產。然後在`Starting Balances` → `Fixed Assets`之下，輸入它原來的`Acquisition cost`，以及截至開始日期的`Accumulated depreciation`。兩者之差就是它的賬面值。
 
 ## 資產負債表上的其他項目
 

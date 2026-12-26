@@ -1,6 +1,7 @@
 ---
 title: "Debetas ir kreditas"
 description: "Ką reiškia šie du žodžiai, viena taisyklė, tinkanti visiems atvejams, ir testas, padedantis ją įsiminti."
+sourceHash: "a68ec4320b0d"
 ---
 Debetas ir kreditas yra dvi kiekvieno įrašo pusės. Žmones jie painioja, nes kasdienėje kalboje šie žodžiai vartojami kitaip („kreditavome jūsų sąskaitą“ skamba kaip gera žinia). Apskaitoje jie nereiškia nei gero, nei blogo. Jie tėra **kairė** ir **dešinė**.
 

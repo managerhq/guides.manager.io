@@ -1,6 +1,7 @@
 ---
 title: "Manager buhalteriams"
 description: "Kuo Manager skiriasi, jei dvejybinį įrašą jau išmanote. Didžioji knyga, suminės sąskaitos, metų pabaiga ir tai, kas jus nustebins."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Jei esate dirbę su kitomis apskaitos programomis, didžioji Manager dalis atrodys pažįstama. Tačiau keli sprendimai skiriasi tiek, kad apie juos verta žinoti prieš pradedant. Šiame puslapyje jie išvardyti ir pateiktos nuorodos į išsamesnius aprašymus.
 

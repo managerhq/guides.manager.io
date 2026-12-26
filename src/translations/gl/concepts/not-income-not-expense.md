@@ -2,6 +2,7 @@
 title: "Cousas que non son ingresos nin gastos"
 navTitle: "Nin ingreso nin gasto"
 description: "Préstamos, diñeiro do propietario, equipamento, existencias, impostos que cobras e transferencias entre contas. Onde vai cada cousa e como rexistrala en Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 A maioría dos erros na contabilidade dunha pequena empresa veñen de poñer na conta de perdas e ganancias algo que corresponde ao balance de situación. O diñeiro que entra parece un ingreso. O diñeiro que sae parece un gasto. A miúdo non é nin unha cousa nin a outra.
 

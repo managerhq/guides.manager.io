@@ -1,6 +1,7 @@
 ---
 title: "Prodajne fakture"
 description: "Kreirajte fakturu, upoznajte svaku opciju na obrascu i naučite čitati statuse faktura."
+sourceHash: "16e51014e493"
 ---
 Prodajna faktura, koju Manager na ekranu zove „Prodajni račun“, govori kupcu koliko vam duguje i do kada. U vašim knjigama ona na datum izdavanja radi dvije stvari: evidentira prihod i evidentira da vam kupac duguje.
 
@@ -77,7 +78,7 @@ Fakturu rijetko morate kucati od početka.
 |---|---|
 | Ranija faktura za istu stvar | Otvorite je i kliknite na `Clone` |
 | Ponuda, narudžba ili dostavnica | Otvorite je, pa `Copy to` → `New Sales Invoice`. Pogledajte [Ponude i narudžbe](/sales/quotes-and-orders/) |
-| Faktura nabavke za robu koju prodajete dalje | Otvorite je, pa `Copy to` → `New Sales Invoice`. Redovi se prenose s vašim prodajnim cijenama. Odaberite kupca |
+| Račun nabavke za robu koju prodajete dalje | Otvorite ga, pa `Copy to` → `New Sales Invoice`. Redovi se prenose s vašim prodajnim cijenama. Odaberite kupca |
 | Naplativo vrijeme i troškovi | Iz kolone `Uninvoiced` u kartici `Customers`. Pogledajte [Naplativo vrijeme i troškovi](/sales/billable-time/) |
 
 ::: tip Ažuriranje stare cijene

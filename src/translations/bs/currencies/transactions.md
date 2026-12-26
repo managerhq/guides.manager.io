@@ -1,6 +1,7 @@
 ---
 title: "Transakcije u stranoj valuti"
 description: "Fakture, priznanice, isplate i prijenosi u kojima učestvuje strana valuta, uključujući plaćanje fakture u stranoj valuti s bankovnog računa u osnovnoj valuti."
+sourceHash: "0b6732fe6993"
 ---
 Transakcija u stranoj valuti unosi se isto kao i svaka druga, uz jedno ili dva dodatna polja. Koja će se polja pojaviti zavisi od valuta onoga što u transakciji učestvuje.
 
@@ -54,7 +55,7 @@ Faktura dobavljača glasi na 2,000 EUR. Vaša banka vam tereti 2,240 USD.
 Na isplati:
 
 - `Paid from`: bankovni račun u USD.
-- Red: `Accounts payable` → dobavljač → faktura.
+- Red: `Accounts payable` → dobavljač → račun.
 - Iznos: 2,240.00.
 - Iznos u valuti (EUR): 2,000.00.
 

@@ -1,6 +1,7 @@
 ---
 title: "Bókunarreglur banka"
 description: "Kenndu Manager að flokka innlesnar bankafærslur fyrir þig með því að þekkja orð í lýsingum þeirra."
+sourceHash: "aab639849be3"
 ---
 Bókunarregla banka segir: „þegar innlesin færsla lítur svona út á að flokka hana svona“. Eftir að þú hefur byggt upp reglur í nokkra mánuði flokkast mestur hluti hvers innlesturs af sjálfu sér.
 

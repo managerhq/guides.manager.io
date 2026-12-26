@@ -1,6 +1,7 @@
 ---
 title: "Kostnaðarverð birgða"
 description: "Hvernig Manager reiknar út hvað vörurnar sem þú seldir kostuðu þig. Meðalkostnaður, einingakostnaður og leiðréttingin á birgðakostnaði sem þú þarft að keyra."
+sourceHash: "88594c6d35e8"
 ---
 Þegar þú selur vöru þarf Manager að vita hvað varan kostaði þig til að geta sýnt hagnaðinn. Ef þú hefur keypt sömu vöruna á mismunandi verði í gegnum tíðina, hvaða verð gildir þá?
 

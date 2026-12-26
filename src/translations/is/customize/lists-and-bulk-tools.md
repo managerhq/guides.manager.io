@@ -1,6 +1,7 @@
 ---
 title: "Listar og lotuaðgerðir"
 description: "Veldu dálka, settu sjálfgefin gildi fyrir nýjar færslur, fluttu gögn út í töflureikni og stofnaðu, breyttu eða eyddu mörgum færslum í einu."
+sourceHash: "38eaa623057d"
 ---
 Fjórir litlir hnappar neðst til hægri í hverjum lista gera heilmikið gagn: `Edit columns`, `Form Defaults`, `Batch Operations` og `Copy to clipboard`.
 

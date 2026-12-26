@@ -2,6 +2,7 @@
 title: "Stel regtig op"
 navTitle: "Opstellingskontrolelys"
 description: "'n Kontrolelys om 'n werklike besigheid in Manager op te stel, in die volgorde wat die minste oordoenwerk veroorsaak."
+sourceHash: "f716d3b98d47"
 ---
 Werk een keer deur hierdie lys. Die meeste stappe neem 'n minuut. Elkeen skakel na die gids wat dit verduidelik.
 
@@ -58,7 +59,7 @@ Volledige instruksies is in [Beginsaldo's](/accountants/starting-balances/).
 | Stap | Gids |
 |---|---|
 | Maak 'n rugsteun, en besluit hoe gereeld jy een gaan maak | [Rugsteun en herstel](/admin/backup/) |
-| Voeg in die bediener- of wolkuitgawe gebruikers by en stel wat elkeen mag doen | [Gebruikers en toestemmings](/admin/users-and-permissions/) |
+| Voeg in die bediener- of wolk-edisie gebruikers by en stel wat elkeen mag doen | [Gebruikers en toestemmings](/admin/users-and-permissions/) |
 
 ## Gaan dit na
 
@@ -66,4 +67,4 @@ Maak die oortjie `Summary` oop.
 
 - Is `Cash & cash equivalents` gelyk aan die totaal van jou werklike banksaldo's op die begindatum, plus of minus wat jy sedertdien ingevoer het?
 - Stem `Accounts receivable` en `Accounts payable` ooreen met wat kliënte jou skuld en wat jy verskaffers skuld?
-- Is daar 'n lyn `Suspense`? Indien wel, klik daarop en maak reg wat daarin is. Sien [Die rekening Opskort](/accountants/suspense/).
+- Is daar 'n lyn `Suspense`? Indien wel, klik daarop en maak reg wat daarin is. Sien [Die Opskort-rekening](/accountants/suspense/).

@@ -2,6 +2,7 @@
 title: "Iestatiet viena cilvēka pakalpojumu uzņēmumu"
 navTitle: "Viena cilvēka pakalpojumu uzņēmums"
 description: "Iestatījumi pašnodarbinātajiem, konsultantiem, amatniekiem un citiem, kas strādā paši sev un pārdod savu laiku. Kuras cilnes ieslēgt, kādus kontus izveidot un ko izlaist."
+sourceHash: "dbb04d141310"
 ---
 Šie iestatījumi jums der, ja strādājat pats sev un pārdodat pakalpojumus: esat grāmatvedis, jurists, konsultants, santehniķis, galdnieks, remonta meistars, dizainers, programmētājs. Jums nav krājumu, nav darbinieku, par pirkumiem parasti maksājat uzreiz, un jums nav partneru.
 

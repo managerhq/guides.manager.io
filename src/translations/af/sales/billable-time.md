@@ -2,6 +2,7 @@
 title: "Faktureerbare tyd en faktureerbare uitgawes"
 navTitle: "Faktureerbare tyd en uitgawes"
 description: "Teken ure gewerk en koste wat jy namens 'n kliënt betaal het aan soos jy vorder, en faktureer dit later in een stap."
+sourceHash: "ae06c467bf8b"
 ---
 As jy per uur hef, of koste vir 'n kliënt betaal en dit aan hulle deurfaktureer, het jy 'n plek nodig om daardie bedrae te versamel totdat jy faktureer. Manager het een vir elk.
 
@@ -26,7 +27,7 @@ Maak `Billable Time` oop en klik op `New Billable Time`.
 
 Faktureerbare tyd is 'n rekord van werk waarvoor jy gaan hef. Dit is nie 'n tydklok nie: dit het geen begin- en eindtye nie en voer nie betaalstrokies nie.
 
-Om aan te teken wie die werk gedoen het of watter soort werk dit was, voeg [aangepasde velde](/customize/custom-fields/) by faktureerbare tyd, byvoorbeeld 'n personeellid se naam of 'n lys van dienssoorte. Hulle kan as kolomme op die oortjie gewys word, waar jy daarvolgens kan soek en sorteer.
+Om aan te teken wie die werk gedoen het of watter soort werk dit was, voeg [pasgemaakte velde](/customize/custom-fields/) by faktureerbare tyd, byvoorbeeld 'n personeellid se naam of 'n lys van dienssoorte. Hulle kan as kolomme op die oortjie gewys word, waar jy daarvolgens kan soek en sorteer.
 
 ### Faktureer dit
 

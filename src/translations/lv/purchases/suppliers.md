@@ -1,6 +1,7 @@
 ---
 title: "Piegādātāji"
 description: "Pievienojiet uzņēmumus, no kuriem pērkat ar pēcapmaksu, un sekojiet tam, cik katram esat parādā."
+sourceHash: "a8b1b4b19487"
 ---
 Piegādātājs programmā Manager ir tas, kurš jums sūta rēķinus, ko apmaksājat vēlāk. Par to, ko apmaksājat uzreiz, piegādātāja ieraksts nav vajadzīgs: reģistrējiet [maksājumu](/banking/receipts-and-payments/) un ierakstiet nosaukumu.
 

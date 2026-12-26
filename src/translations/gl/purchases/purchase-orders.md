@@ -2,6 +2,7 @@
 title: "Orzamentos de compra, ordes de compra e recibos de mercadorías"
 navTitle: "Ordes e recibos de mercadorías"
 description: "Pídelles prezos aos provedores, fai pedidos e rexistra a chegada das mercadorías por separado da factura."
+sourceHash: "a1ae255f2e3c"
 ---
 Estes tres documentos rodean a factura de compra. Ningún deles afecta ás túas contas.
 
@@ -12,7 +13,7 @@ Estes tres documentos rodean a factura de compra. Ningún deles afecta ás túas
 | Factura de compra | «Debémoslle ao provedor» | Si | Si |
 | Recibo de mercadorías | «As mercadorías chegaron» | Non | Si |
 
-Usa só o que necesites. Un negocio que compra no mostrador non necesita ningún.
+Usa só o que necesites. Unha empresa que compra no mostrador non necesita ningún.
 
 ## A cadea
 
@@ -24,7 +25,7 @@ Cada un pódese copiar ao seguinte con `Copy to`:
 
 O documento novo queda ligado a aquel do que procede.
 
-`Copy to` tamén permite pasar das vendas ás compras. Se só compras as mercadorías cando un cliente xa as pediu, abre o orzamento de venda, a orde de venda ou a factura de venda e usa `Copy to` → `New Purchase Order`. As liñas cópianse e ti escolles o provedor. Cando as liñas son de varios provedores, copia unha vez para cada un e elimina as liñas que non correspondan.
+`Copy to` tamén permite pasar das vendas ás compras. Se só compras as mercadorías cando un cliente xa as pediu, abre o orzamento de venda, o pedido de venda ou a factura de venda e usa `Copy to` → `New Purchase Order`. As liñas cópianse e ti escolles o provedor. Cando as liñas son de varios provedores, copia unha vez para cada un e elimina as liñas que non correspondan.
 
 ## Orzamentos de compra
 

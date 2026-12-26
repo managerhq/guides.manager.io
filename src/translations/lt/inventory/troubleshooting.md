@@ -2,6 +2,7 @@
 title: "Atsargų problemos ir kaip jas išspręsti"
 navTitle: "Atsargų problemos"
 description: "Neigiami kiekiai, nulinė pardavimo savikaina, likutis sąskaitoje „Neigiamos atsargos išvalymas“ ir kiekiai, kurie niekada nemažėja."
+sourceHash: "2d39c5898243"
 ---
 Dauguma atsargų problemų kyla dėl vienos iš trijų priežasčių: dokumentai įvesti netinkama tvarka, žymimasis langelis „taip pat veikia kaip“ arba pasenusios vieneto savikainos. Šiame puslapyje išvardyti požymiai ir kiekvieno jų sprendimas.
 

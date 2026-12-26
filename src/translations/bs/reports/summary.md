@@ -1,6 +1,7 @@
 ---
 title: "Kartica „Sažetak“"
 description: "Kako čitati prvi ekran svakog poslovanja, postaviti period koji obuhvata i koristiti ga za pronalaženje problema."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` je prva kartica svakog poslovanja. Prikazuje vaša dva glavna finansijska izvještaja jedan pored drugog, uvijek ažurna:
 
@@ -35,7 +36,7 @@ Ako su vam ovi izrazi novi, pročitajte [Računovodstvo za deset minuta](/concep
 
 Kliknite na bilo koji saldo da vidite od čega se sastoji.
 
-- `Accounts receivable` → lista kupaca sa saldom → računi i uplate jednog kupca → dokument.
+- `Accounts receivable` → lista kupaca sa saldom → fakture i uplate jednog kupca → dokument.
 - Konto rashoda → svaka transakcija proknjižena na njega.
 - `Retained earnings` → knjiženja prihoda i rashoda koja stoje iza tog iznosa.
 
@@ -56,14 +57,14 @@ Bilans stanja se tada prikazuje na datum iz polja `To`, a bilans uspjeha obuhvat
 Na početku svake poslovne godine vratite se i pomjerite datum `From` unaprijed. To je sve što je potrebno za početak nove godine u Manageru: pogledajte [Kraj godine](/accountants/year-end/).
 
 ::: tip Prešli ste s drugog sistema?
-Ako ste unijeli stare neplaćene račune s datumom prije vašeg datuma početka, odmah postavite period. U suprotnom je prihod s tih starih računa uključen u prikazanu dobit.
+Ako ste unijeli stare neplaćene fakture s datumom prije vašeg datuma početka, odmah postavite period. U suprotnom je prihod s tih starih faktura uključen u prikazanu dobit.
 :::
 
 ## Ostale opcije na obrascu „Uredi“
 
 | Opcija | Čemu služi |
 |---|---|
-| `Show balances on cash basis` | Izostavlja neplaćene račune, pa se prihodi i rashodi računaju kada su plaćeni. Samo za prikaz. Pogledajte [Dobit nije novac](/concepts/profit-vs-cash/) |
+| `Show balances on cash basis` | Izostavlja neplaćene fakture, pa se prihodi i rashodi računaju kada su plaćeni. Samo za prikaz. Pogledajte [Dobit nije novac](/concepts/profit-vs-cash/) |
 | `Show account codes` | Prikazuje šifru svakog konta pored njegovog naziva |
 | `Exclude zero balances` | Sakriva konta na kojima nema ničega |
 | `Groups to collapse` | Prikazuje odabrane grupe kao po jedan red, za kraći ekran |

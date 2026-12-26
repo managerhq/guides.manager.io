@@ -1,8 +1,9 @@
 ---
 title: "Bank və kassa hesabları"
 description: "Bank hesablarınızı, kassalarınızı və kredit kartlarınızı əlavə edin və Manager-in hər biri üzrə göstərdiyi qalıqları anlayın."
+sourceHash: "cf1b30d7cb99"
 ---
-Manager-də bank və ya kassa hesabı müəssisənin pul saxladığı istənilən yerdir: cari hesab, əmanət hesabı, kassa, xırda xərclər kassası, PayPal kimi ödəniş xidməti və ya kredit kartı. Manager onların hamısı ilə eyni qaydada işləyir.
+Manager-də bank və ya kassa hesabı təşkilatın pul saxladığı istənilən yerdir: cari hesab, əmanət hesabı, kassa, xırda xərclər kassası, PayPal kimi ödəniş xidməti və ya kredit kartı. Manager onların hamısı ilə eyni qaydada işləyir.
 
 `Bank and Cash Accounts` tabını hələ aktiv etməmisinizsə, onu `Customize` vasitəsilə aktiv edin.
 
@@ -11,7 +12,7 @@ Manager-də bank və ya kassa hesabı müəssisənin pul saxladığı istənilə
 1. `Bank and Cash Accounts` tabını açın və `New Bank or Cash Account` düyməsini basın.
 2. Formanı doldurun və `Create` düyməsini basın.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Name` | Hesabı necə adlandırdığınız, məsələn, «ANZ biznes hesabı» və ya «Mağaza kassası» |
 | `Code` | İstəyə bağlı qısa kod |
@@ -25,11 +26,11 @@ Manager-də bank və ya kassa hesabı müəssisənin pul saxladığı istənilə
 
 Yeni hesabın qalığı sıfırdır. Hesabda artıq olan pulu daxil etmək üçün `Settings` → `Starting Balances` → `Bank and Cash Accounts` bölməsinə keçin. Bax [İlkin qalıqlar](/accountants/starting-balances/).
 
-::: note Yalnız müəssisəyə məxsus hesabları əlavə edin
-Müəssisə üçün yalnız hərdənbir istifadə olunan şəxsi bank hesabını və ya şəxsi kartı əlavə etməyin. Onunla alınanları bunun əvəzinə [təhtəlhesab şəxsin xərc hesabatı](/purchases/expense-claims/) kimi qeydə alın.
+::: note Yalnız təşkilata məxsus hesabları əlavə edin
+Təşkilat üçün yalnız hərdənbir istifadə olunan şəxsi bank hesabını və ya şəxsi kartı əlavə etməyin. Onunla alınanları bunun əvəzinə [xərc iddiası](/purchases/expense-claims/) kimi qeydə alın.
 :::
 
-İlk hesabınızı əlavə etdikdə hesablar planınızda iki hesab yaranır: balans hesabatında bütün bank və kassa hesablarınızın cəmini göstərən `Cash & cash equivalents` və [Hesablar arasında köçürmələr](/banking/transfers/) bələdçisində izah olunan `Inter Account Transfers`.
+İlk hesabınızı əlavə etdikdə hesablar planınızda iki hesab yaranır: mühasibat balansında bütün bank və kassa hesablarınızın cəmini göstərən `Cash & cash equivalents` və [Hesablararası köçürmələr](/banking/transfers/) təlimatında izah olunan `Inter Account Transfers`.
 
 ## Pul daxil olur, pul çıxır
 
@@ -60,7 +61,7 @@ Hansı sütunların göstəriləcəyini seçmək üçün `Edit columns` düyməs
 
 Bəzi əməliyyatlar vaxt aparır. Ayın 28-də çek yazırsınız, təchizatçı isə onu ayın 4-də banka təqdim edir. Cümə günü kartla ödənişlər qəbul edirsiniz, pul isə hesabınıza bazar ertəsi çatır.
 
-Hesabda `Can have pending transactions` işarələnibsə, həmin hesab üzrə hər mədaxilin, ödəmənin və köçürmənin `Cleared` sahəsi olur:
+Hesabda `Can have pending transactions` işarələnibsə, həmin hesab üzrə hər mədaxilin, ödəmənin və köçürmənin `Cleared` xanası olur:
 
 | Seçim | Mənası |
 |---|---|
@@ -83,7 +84,7 @@ Nağd pulu müntəzəm sayın və Manager-dəki qalıqla müqayisə edin. Fərq 
 
 ## Kredit kartları
 
-Müəssisəyə məxsus kredit kartı mənfi qalıqlı bank hesabıdır. Alışlar kartdan ödəmələrdir, buna görə qalıq azalır. Geri qaytarılan məbləğlər və kart borcunun ödənilməsi onu yenidən artırır.
+Təşkilata məxsus kredit kartı mənfi qalıqlı bank hesabıdır. Alışlar kartdan ödəmələrdir, buna görə qalıq azalır. Geri qaytarılan məbləğlər və kart borcunun ödənilməsi onu yenidən artırır.
 
 1. Kartı bank hesabı kimi əlavə edin. Kartın limitini qeyd etmək üçün `Credit limit` seçimini işarələyin.
 2. Hər alışı kartdan ödəmə kimi qeydə alın.
@@ -91,12 +92,12 @@ Müəssisəyə məxsus kredit kartı mənfi qalıqlı bank hesabıdır. Alışla
 
 Manager-dən istifadəyə başladığınız vaxt kart üzrə artıq borcunuz var idisə, onun ilkin qalığını mənfi məbləğ kimi daxil edin.
 
-Kartı balans hesabatında iki üsulla göstərə bilərsiniz. Hər ikisi düzgündür.
+Kartı mühasibat balansında iki üsulla göstərə bilərsiniz. Hər ikisi düzgündür.
 
 | Kart harada göstərilir | Necə | Nə üçün əlverişlidir |
 |---|---|---|
 | `Cash & cash equivalents` daxilində, onu azaldaraq | Heç nə etməyin. Bu, standart variantdır | Kart borcu ödənildikdən sonra nə qədər pulunuzun qalacağını bir baxışda görmək üçün |
-| Öhdəlik kimi | Öhdəliklər altında bank hesabları üçün, məsələn, «Kredit kartları» adlı xüsusi nəzarət hesabı yaradın və onu kartın `Control account` sahəsində seçin. Bax [Nəzarət hesabları](/accountants/control-accounts/) | Nəyiniz olduğunu və nə qədər borcunuz olduğunu ayrı-ayrı görmək üçün. Kart borcunu hər ay tam ödəmirsinizsə, daha yaxşıdır |
+| Öhdəlik kimi | Öhdəliklər altında bank hesabları üçün, məsələn, «Kredit kartları» adlı xüsusi nəzarət hesabı yaradın və onu kartın `Control account` xanasında seçin. Bax [Nəzarət hesabları](/accountants/control-accounts/) | Nəyiniz olduğunu və nə qədər borcunuz olduğunu ayrı-ayrı görmək üçün. Kart borcunu hər ay tam ödəmirsinizsə, daha yaxşıdır |
 
 `Bank and Cash Accounts` tabında kartın qalığı hər iki halda mənfidir. `Summary` tabında öhdəliklər altında eyni qalıq müsbət borc məbləği kimi göstərilir.
 

@@ -2,6 +2,7 @@
 title: "Prodajne ponude i prodajne narudžbe"
 navTitle: "Ponude i narudžbe"
 description: "Pošaljite ponudu, pretvorite je u narudžbu, a zatim u fakturu. Čemu služi svaki dokument i šta znači njegov status."
+sourceHash: "a3e31f9e1ec4"
 ---
 Ponude i narudžbe dolaze prije fakture. Nijedna od njih ne utiče na vaše knjige: one bilježe namjere, a ne prodaje.
 
@@ -80,7 +81,7 @@ Na narudžbi koja se neće realizovati označite `Cancelled`.
 
 ### Narudžbe i zaliha
 
-Prodajna narudžba za artikle na zalihi rezerviše te artikle. `Qty reserved` za artikal raste, a `Qty available` pada, pa vidite da je zaliha na polici već obećana. Kada po narudžbi fakturišete ili isporučite, rezervacija se oslobađa. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
+Prodajna narudžba za artikle na zalihi rezerviše te artikle. `Qty reserved` za artikal raste, a `Qty available` (količina slobodna za prodaju) pada, pa vidite da je zaliha na polici već obećana. Kada po narudžbi fakturišete ili isporučite, rezervacija se oslobađa. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
 ### Fakturisanje dijela narudžbe
 

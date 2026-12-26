@@ -1,6 +1,7 @@
 ---
 title: "Visos ataskaitos"
 description: "Visos integruotosios ataskaitos, sugrupuotos taip, kaip skirtuke „Ataskaitos“, su paaiškinimu, ką kiekviena rodo ir kada ją naudoti."
+sourceHash: "c36742b912e4"
 ---
 Skirtuke `Reports` ataskaitos sugrupuotos po antraštėmis. Ataskaita atsiranda tik tada, kai naudojama funkcija, kuriai ji priklauso: atsargų ataskaitos atsiranda, kai turite skirtuką `Inventory Items`, mokesčių ataskaitos, kai turite mokesčio kodą.
 

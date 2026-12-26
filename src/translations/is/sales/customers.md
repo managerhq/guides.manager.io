@@ -1,6 +1,7 @@
 ---
 title: "Viðskiptamenn"
 description: "Skráðu einstaklinga og fyrirtæki sem þú selur í reikning, sjáðu hvað hver og einn skuldar og sendu reikningsyfirlit."
+sourceHash: "66e975dfe4be"
 ---
 Viðskiptamaður í Manager er sá sem þú sendir reikninga og greiðir síðar. Þú þarft ekki að stofna viðskiptamann fyrir þann sem staðgreiðir: skráðu [innborgun](/banking/receipts-and-payments/) og sláðu inn nafnið.
 

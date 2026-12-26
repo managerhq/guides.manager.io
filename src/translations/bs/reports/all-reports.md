@@ -1,6 +1,7 @@
 ---
 title: "Svi izvještaji"
 description: "Svaki ugrađeni izvještaj, grupisan kao na kartici Izvještaji, uz opis šta prikazuje i kada ga koristiti."
+sourceHash: "c36742b912e4"
 ---
 Kartica `Reports` grupiše izvještaje pod naslovima. Izvještaj se pojavljuje samo kada se koristi funkcija kojoj pripada: izvještaji o zalihama pojavljuju se kada imate karticu `Inventory Items`, a porezni izvještaji kada imate šifru poreza.
 
@@ -59,9 +60,9 @@ Pogledajte [Porezni izvještaji](/tax/tax-reports/).
 
 | Izvještaj | Prikazuje | Koristite ga da |
 |---|---|---|
-| `Aged Receivables` | Neplaćene račune grupisane prema tome koliko kasne | Tražite naplatu |
+| `Aged Receivables` | Neplaćene fakture grupisane prema tome koliko kasne | Tražite naplatu |
 | `Customer Summary` | Početno stanje, fakturisano, naplaćeno i završno stanje po kupcu | Pregledate period |
-| `Customer Statements (Unpaid Invoices)` | Otvorene račune jednog kupca | Pošaljete opomenu |
+| `Customer Statements (Unpaid Invoices)` | Otvorene fakture jednog kupca | Pošaljete opomenu |
 | `Customer Statements (Transactions)` | Promet jednog kupca s tekućim saldom | Usaglasite saldo s kupcem |
 
 ## Dobavljači
@@ -85,8 +86,8 @@ Pogledajte [Porezni izvještaji](/tax/tax-reports/).
 
 | Izvještaj | Prikazuje |
 |---|---|
-| `Inventory Value Summary` | Početnu vrijednost, nabavke, proizvodnju, korekcije, trošak prodaje i završnu vrijednost po artiklu |
-| `Inventory Quantity Summary` | Isto to u jedinicama |
+| `Inventory Value Summary` (vrijednost) | Početnu vrijednost, nabavke, proizvodnju, korekcije, trošak prodaje i završnu vrijednost po artiklu |
+| `Inventory Quantity Summary` (količine) | Isto to u jedinicama. Manager oba izvještaja prikazuje pod istim nazivom |
 | `Inventory Profit Margin` | Prodaju, trošak prodaje, dobit i maržu po artiklu |
 | `Inventory Price List` | Prodajne cijene |
 | `Inventory Costing Calculation Worksheet` | Završnu količinu i vrijednost prema odabranoj metodi vrednovanja |
@@ -116,7 +117,7 @@ Pogledajte [Osnove zaliha](/inventory/basics/).
 
 | Naslov | Izvještaj | Prikazuje |
 |---|---|---|
-| Potraživanje troškova | `Expense Claims Summary` | Zahtjeve koje su platili platiše zahtjeva za nadoknadu troškova, po platiši. Zahtjevi koje su platili zaposlenici i vlasnici nisu uključeni |
+| Potraživanje troškova | `Expense Claims Summary` | Zahtjeve koje su platili platioci zahtjeva za nadoknadu troškova, po platiocu. Zahtjevi koje su platili zaposlenici i vlasnici nisu uključeni |
 | Kapitalni troškovi (konta kapitala) | `Capital Accounts Summary` | Promet na kontu svakog vlasnika |
 | Naplativo vrijeme | `Billable Time Summary` | Vrijeme po kupcu i statusu |
 | Podjele (divizije) | `Division Exception Report` | Transakcije bez divizije |

@@ -1,6 +1,7 @@
 ---
 title: "Vind jou pad"
 description: "Die dele van die skerm, en die knoppies wat op elke oortjie op dieselfde manier werk."
+sourceHash: "026399421cb0"
 ---
 Manager lyk op elke skerm dieselfde. As jy eers weet hoe een oortjie werk, ken jy hulle almal.
 
@@ -13,11 +14,11 @@ Bo-oor die skerm:
 | Item | Waarvoor dit is |
 |---|---|
 | `Businesses` | Terug na die lys van besighede |
-| `Users` | Mense wat kan aanmeld (bediener- en wolkuitgawe) |
+| `Users` | Mense wat kan aanmeld (bediener- en wolk-edisie) |
 | `Extensions` | Uitbreidings, insluitend belastingopstellings vir spesifieke lande |
 | `Support` | Waar om hulp te kry |
 
-Die boonste balk het ook 'n taalskakelaar en 'n skakelaar vir donker modus. In die bediener- en wolkuitgawe wys dit jou naam en `Logout`.
+Die boonste balk het ook 'n taalskakelaar en 'n skakelaar vir donker modus. In die bediener- en wolk-edisie wys dit jou naam en `Logout`.
 
 ## Binne 'n besigheid
 
@@ -91,7 +92,7 @@ Klik op `View` in 'n ry om die dokument te sien soos jou kliënt dit sal sien. D
 
 Manager hou die dokument so eenvoudig soos dit wat jy ingevoer het. 'n Kolom wat geen lyn gebruik nie, word weggelaat: 'n faktuur waarvan die lyne geen `Qty` het nie, word sonder die kolomme vir hoeveelheid en eenheidsprys gedruk.
 
-Jy kan lêers, soos 'n skandering van 'n verskaffer se faktuur, vanaf enige rekord se aansigskerm daaraan heg. Die klein knoppie `History` onderaan 'n aansig lys elke verandering wat aan daardie rekord gemaak is. Sien [Geskiedenis](/admin/history-and-updates/).
+Jy kan lêers, soos 'n skandering van 'n verskaffer se faktuur, vanaf enige rekord se aansigskerm daaraan heg. Die klein knoppie `History` onderaan 'n aansig lys elke verandering wat aan daardie rekord gemaak is. Sien [Geskiedenis en opdaterings](/admin/history-and-updates/).
 
 ## Blou getalle is skakels
 

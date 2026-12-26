@@ -1,6 +1,7 @@
 ---
 title: "Sākuma atlikumi"
 description: "Kā pārcelt jau strādājošu uzņēmumu uz Manager. Sākuma datuma izvēle un tā ievadīšana, kas jums tajā dienā piederēja un ko bijāt parādā."
+sourceHash: "54928ee58f72"
 ---
 Pavisam jaunam uzņēmumam nav ko pārcelt: šo ceļvedi varat izlaist. Uzņēmumam, kas jau darbojas, dienā, kad tas sāk lietot Manager, ir bankas kontu atlikumi, neapmaksāti rēķini, krājumi, iekārtas un parādi. Tie ir tā sākuma atlikumi.
 

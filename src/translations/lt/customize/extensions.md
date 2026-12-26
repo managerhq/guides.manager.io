@@ -1,6 +1,7 @@
 ---
 title: "Plėtiniai"
 description: "Priedai, kurie nustato jūsų šalies mokesčius, sudaro sąskaitų planą, pateikia dokumentų temas ir dar daugiau."
+sourceHash: "388f8d754fd8"
 ---
 Plėtiniai papildo Manager tuo, kas nėra įdiegta visiems: konkrečių šalių mokesčių nustatymais ir deklaracijomis, paruoštais sąskaitų planais, dokumentų dizainais ir įrankiais tam tikriems darbams.
 

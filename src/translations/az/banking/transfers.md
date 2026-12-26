@@ -1,8 +1,9 @@
 ---
-title: "Hesablar arasında köçürmələr"
+title: "Hesablararası köçürmələr"
 description: "Pulu öz bank və kassa hesablarınız arasında elə köçürün ki, o, gəlir və ya xərc kimi görünməsin."
+sourceHash: "5e8de1d3eefe"
 ---
-Pulu hesablarınızın birindən digərinə köçürmək müəssisəni nə varlandırır, nə də kasıblaşdırır. O, bir hesabda gəlir, digərində isə xərc kimi görünməməlidir. Manager-də bunun üçün ayrıca sənəd var: hesablararası köçürmə.
+Pulu hesablarınızın birindən digərinə köçürmək təşkilatı nə varlandırır, nə də kasıblaşdırır. O, bir hesabda gəlir, digərində isə xərc kimi görünməməlidir. Manager-də bunun üçün ayrıca sənəd var: hesablararası köçürmə.
 
 Tipik köçürmələr:
 
@@ -16,7 +17,7 @@ Tipik köçürmələr:
 
 `Inter Account Transfers` tabını `Customize` vasitəsilə aktiv edin. Onu açın və `New Inter Account Transfer` düyməsini basın.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Date` | Pulun köçürüldüyü gün |
 | `Reference` | İstəyə bağlı |
@@ -25,7 +26,7 @@ Tipik köçürmələr:
 | `Amount` | Nə qədər |
 | `Received in` | Pulun daxil olduğu hesab |
 
-Hesablardan hər hansı birinin gözləmədə olan əməliyyatları ola bilirsə, hər tərəfin öz `Cleared` sahəsi olur, çünki pul bir bankdan bazar ertəsi çıxıb digərinə çərşənbə günü çata bilər.
+Hesablardan hər hansı birinin gözləmədə olan əməliyyatları ola bilirsə, hər tərəfin öz `Cleared` xanası olur, çünki pul bir bankdan bazar ertəsi çıxıb digərinə çərşənbə günü çata bilər.
 
 `Create` düyməsini basın. Bir hesab eyni məbləğ qədər azalır, digəri isə artır.
 
@@ -35,9 +36,9 @@ Köçürmənin qeydə alınması heç bir pulu hərəkət etdirmir. Köçürmən
 
 ## Valyutalar arasında köçürmələr
 
-İki hesab müxtəlif valyutalardadırsa, `Received in` sahəsinin yanında ikinci `Amount` sahəsi görünür. Birinci hesabdan nə qədər çıxdığını və ikinciyə nə qədər daxil olduğunu yazın. Bankın sizə verdiyi məzənnə bu iki məbləğdən məlum olur.
+İki hesab müxtəlif valyutalardadırsa, `Received in` xanasının yanında ikinci `Amount` xanası görünür. Birinci hesabdan nə qədər çıxdığını və ikinciyə nə qədər daxil olduğunu yazın. Bankın sizə verdiyi məzənnə bu iki məbləğdən məlum olur.
 
-Hər iki hesab bir-birindən fərqli xarici valyutalardadırsa, Manager-in köçürməni əsas valyutanızda qiymətləndirə bilməsi üçün `Exchange rate` sahəsi də görünür. Bax [Xarici valyuta ilə əməliyyatlar](/currencies/transactions/).
+Hər iki hesab bir-birindən fərqli xarici valyutalardadırsa, Manager-in köçürməni əsas valyutanızda qiymətləndirə bilməsi üçün `Exchange rate` xanası da görünür. Bax [Xarici valyuta ilə əməliyyatlar](/currencies/transactions/).
 
 ## Köçürmələr və idxal edilmiş bank çıxarışları
 

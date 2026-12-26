@@ -1,20 +1,21 @@
 ---
 title: "Uitgawe-eise"
 description: "Teken sakekoste aan wat iemand met hul eie geld betaal het, en betaal hulle terug."
+sourceHash: "c3de8b983313"
 ---
-'n Werknemer koop drukkerpapier met hul eie kaart. Die eienaar betaal kontant uit hul eie beursie vir 'n sake-ete. Die onderneming het nie betaal nie, dus is daar geen betaling om aan te teken nie, maar daar is 'n uitgawe, en die onderneming skuld nou daardie persoon.
+'n Werknemer koop drukkerpapier met hul eie kaart. Die eienaar betaal kontant uit hul eie beursie vir 'n sake-ete. Die besigheid het nie betaal nie, dus is daar geen betaling om aan te teken nie, maar daar is 'n uitgawe, en die besigheid skuld nou daardie persoon.
 
 'n Uitgawe-eis teken albei aan.
 
 Gebruik een ook vir 'n sakekoste wat op 'n persoonlike kredietkaart gehef is. Moenie die persoonlike kaart as 'n bankrekening opstel nie.
 
-Uitgawe-eise werk ook vir toelaes: 'n tarief per kilometer vir die gebruik van 'n private motor, of 'n daaglikse etetoelaag. Geen winkel is betaal nie, maar die onderneming het 'n koste en skuld die persoon. Beskryf die toelaag in `Payee` of `Description`, byvoorbeeld “Kilometertoelaag”, en voer die hoeveelheid en tarief op die lyn in.
+Uitgawe-eise werk ook vir toelaes: 'n tarief per kilometer vir die gebruik van 'n private motor, of 'n daaglikse etetoelaag. Geen winkel is betaal nie, maar die besigheid het 'n koste en skuld die persoon. Beskryf die toelaag in `Payee` of `Description`, byvoorbeeld “Kilometertoelaag”, en voer die hoeveelheid en tarief op die lyn in.
 
 Skakel `Expense Claims` aan met `Customize`.
 
 ## Wie die betaler kan wees
 
-| Betaler | Opgestel by | Die onderneming skuld hulle dan deur |
+| Betaler | Opgestel by | Die besigheid skuld hulle dan deur |
 |---|---|---|
 | 'n Werknemer | Die oortjie `Employees` | `Employee clearing account` |
 | 'n Eienaar | Die oortjie `Capital Accounts` | Hul kapitaalrekening |
@@ -57,16 +58,16 @@ Teken 'n betaling aan teen dieselfde rekening wat deur die eis gekrediteer is:
 | Betaler was | Betalingslyn |
 |---|---|
 | 'n Werknemer | `Employee clearing account` → die werknemer. Of tel die bedrag by hul volgende loonbetaling: die eis is reeds in hul saldo |
-| 'n Eienaar | Dikwels niks. Die eis het vermeerder wat die onderneming die eienaar skuld, net soos 'n bydrae. As jy dit wel uitbetaal: `Capital Accounts` → die eienaar |
+| 'n Eienaar | Dikwels niks. Die eis het vermeerder wat die besigheid die eienaar skuld, net soos 'n bydrae. As jy dit wel uitbetaal: `Capital Accounts` → die eienaar |
 | 'n Uitgawe-eisbetaler | `Expense claims` → die betaler |
 
-'n Direkteur of alleeneienaar wat as 'n uitgawe-eisbetaler opgestel is, wil dalk nie die geld terughê nie. Vereffen die eis dan met 'n [joernaalinskrywing](/accountants/journal-entries/): debiteer `Expense claims` → die betaler, krediteer die direkteur se leningsrekening of die eienaar se ekwiteitsrekening.
+'n Direkteur of alleeneienaar wat as 'n uitgawe-eisbetaler opgestel is, wil dalk nie die geld terughê nie. Vereffen die eis dan met 'n [joernaalinskrywing](/accountants/journal-entries/): debiteer `Expense claims` → die betaler, krediteer die direkteur se leningsrekening of die eienaar se eienaarsbelangrekening.
 
 ## Uitgawe-eis of betaling?
 
 | Wie het betaal | Gebruik |
 |---|---|
-| Die onderneming, uit sy bankrekening, kaart of kasregister | 'n Betaling |
+| Die besigheid, uit sy bankrekening, kaart of kasregister | 'n Betaling |
 | 'n Persoon, met hul eie geld | 'n Uitgawe-eis |
 | 'n Verskaffer op krediet | 'n Aankoopsfaktuur |
 

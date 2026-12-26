@@ -1,6 +1,7 @@
 ---
 title: "Bankas konta saskaņošana"
 description: "Pārliecinieties, ka jūsu ieraksti sakrīt ar bankas izrakstu, un atrodiet starpību, ja tie nesakrīt."
+sourceHash: "27eb22e19144"
 ---
 Saskaņošana nozīmē pārbaudīt, vai atlikums programmā Manager sakrīt ar atlikumu jūsu bankas izrakstā tajā pašā datumā. Tā atklāj trūkstošus darījumus, dublikātus, nepareizas summas un darījumus nepareizajā kontā. Veiciet to katram kontam katru reizi, kad saņemat izrakstu.
 

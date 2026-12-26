@@ -1,6 +1,7 @@
 ---
 title: "Debietnotas"
-description: "Teken 'n vermindering aan in wat jy 'n verskaffer skuld, vir terugsendings, te hoë heffings en kortings."
+description: "Teken 'n vermindering aan in wat jy 'n verskaffer skuld, vir terugsendings, te hoë heffings en afslag."
+sourceHash: "c7f8e7cf32bd"
 ---
 'n Debietnota is aan die aankoopskant wat 'n kredietnota aan die verkoopskant is. Dit verminder wat jy 'n verskaffer skuld en verminder die uitgawe of voorraad wat jy aangeteken het.
 
@@ -10,7 +11,7 @@ Gebruik een wanneer:
 
 - jy goedere aan die verskaffer terugstuur,
 - die verskaffer jou te veel gehef het en dit regstel, of
-- die verskaffer jou ná fakturering 'n korting gee.
+- die verskaffer jou ná fakturering 'n afslag gee.
 
 Skakel `Debit Notes` aan met `Customize`.
 

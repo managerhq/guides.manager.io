@@ -1,6 +1,7 @@
 ---
 title: "Biðreikningurinn"
 description: "Hvað biðreikningurinn er, hvað setur fjárhæðir á hann og hvernig þú tæmir hann."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` er þar sem Manager setur fjárhæð þegar það veit ekki hvar hún á heima. Hann gerir þér kleift að vista ókláraða vinnu án þess að bókhaldið fari úr jafnvægi.
 

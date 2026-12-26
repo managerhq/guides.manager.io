@@ -1,6 +1,7 @@
 ---
 title: "Zahtjevi za nadoknadu troškova"
 description: "Evidentirajte poslovne troškove koje je neko platio vlastitim novcem i vratite mu taj novac."
+sourceHash: "c3de8b983313"
 ---
 Zaposlenik kupi papir za štampač svojom karticom. Vlasnik plati poslovni ručak gotovinom iz svog novčanika. Firma nije platila, pa nema isplate koju biste evidentirali, ali trošak postoji i firma sada duguje toj osobi.
 

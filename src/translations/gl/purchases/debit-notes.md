@@ -1,6 +1,7 @@
 ---
 title: "Notas de débito"
 description: "Rexistra unha redución do que lle debes a un provedor por devolucións, cobros de máis e rappels."
+sourceHash: "c7f8e7cf32bd"
 ---
 Unha nota de débito é, no lado das compras, a xemelga da nota de crédito. Reduce o que lle debes a un provedor e reduce o gasto ou as existencias que rexistraches.
 
@@ -39,7 +40,7 @@ Unha nota de débito é para os teus propios rexistros. Normalmente non se lle e
 
 Unha nota de débito por 100 máis un 10% de imposto:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a pagar (o provedor) | 110.00 | |
 | A conta de gastos, ou Inventario | | 100.00 |

@@ -1,6 +1,7 @@
 ---
 title: "Sérreitir"
 description: "Bættu þínum eigin reitum við spjöldin: pöntunarnúmeri á reikninga, skattnúmeri á viðskiptamenn, raðnúmeri á línur."
+sourceHash: "5227818c96b7"
 ---
 Spjöldin í Manager innihalda þá reiti sem öll fyrirtæki þurfa. Með sérreitum bætir þú við þeim sem aðeins þitt fyrirtæki þarf.
 

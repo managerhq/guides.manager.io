@@ -1,6 +1,7 @@
 ---
 title: "Bediener-edisie"
 description: "Laat Manager op jou eie rekenaar loop sodat jou hele span dit vanuit hul blaaiers kan gebruik. Installasie, opsies en instandhouding."
+sourceHash: "6dc7d03bb100"
 ---
 Die bediener-edisie is Manager as 'n private webwerf op 'n rekenaar wat jy beheer. Almal in jou span maak dit in 'n webblaaier oop en werk terselfdertyd in dieselfde besighede.
 
@@ -53,7 +54,7 @@ Daar is 'n houerbeeld.
 docker run -d -p 5000:8080 -v manager-data:/data public.ecr.aws/manager/manager
 ```
 
-Die data is in `/data` binne die houer: hou dit op 'n volume, soos hierbo, sodat dit bywerkings oorleef. Binne die houer luister die bediener op poort 8080.
+Die data is in `/data` binne die houer: hou dit op 'n volume, soos hierbo, sodat dit opdaterings oorleef. Binne die houer luister die bediener op poort 8080.
 
 ## Toegang van buite jou kantoor
 

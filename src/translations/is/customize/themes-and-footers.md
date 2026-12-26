@@ -1,6 +1,7 @@
 ---
 title: "Útlitsþemu og síðufætur"
 description: "Breyttu útliti reikninga og annarra skjala og bættu texta á borð við bankaupplýsingar og skilmála neðst á þau."
+sourceHash: "6bffc3093548"
 ---
 Þrennt ræður því hvernig prentað skjal lítur út:
 

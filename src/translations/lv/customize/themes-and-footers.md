@@ -1,6 +1,7 @@
 ---
 title: "Tēmas un kājenes"
 description: "Mainiet rēķinu un citu dokumentu izskatu un pievienojiet apakšā tekstu, piemēram, bankas rekvizītus un noteikumus."
+sourceHash: "6bffc3093548"
 ---
 Drukāta dokumenta izskatu nosaka trīs lietas:
 

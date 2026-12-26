@@ -2,6 +2,7 @@
 title: "Mal-materiallarla bağlı problemlər və onların həlli"
 navTitle: "Mal-materiallarla bağlı problemlər"
 description: "Mənfi miqdarlar, sıfır satış maya dəyəri, «Mənfı qalıq malların dəyəri» hesabında qalıq və heç vaxt azalmayan miqdarlar."
+sourceHash: "2d39c5898243"
 ---
 Mal-materiallarla bağlı problemlərin çoxu üç səbəbdən birindən yaranır: səhv ardıcıllıqla daxil edilmiş sənədlər, «həmçinin … kimi daxil edilsin» işarə xanası və ya köhnəlmiş vahid maya dəyərləri. Bu səhifədə əlamətlər və hər birinin həlli sadalanır.
 
@@ -14,7 +15,7 @@ Mal-materiallarla bağlı problemlərin çoxu üç səbəbdən birindən yaranı
 **Həll.**
 
 1. Gələcək üçün `Sales Invoices` və `Purchase Invoices` tablarında `Form Defaults` bölməsində xananı işarələyin.
-2. Mövcud fakturalar üçün həmin tablarda `Batch Update` funksiyası ilə xananı hamısında birdən işarələyin. [Siyahılar və toplu alətlər](/customize/lists-and-bulk-tools/) bölməsinə baxın.
+2. Mövcud fakturalar üçün həmin tablarda `Batch Update` funksiyası ilə xananı hamısında birdən işarələyin. [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/) bölməsinə baxın.
 
 [Manager-in izlədiyi miqdarlar](/inventory/quantities/) bölməsinə baxın.
 
@@ -90,7 +91,7 @@ Hər əməliyyatı məbləği ilə birlikdə sadalamaq üçün mal-materialın `
 
 Vahid maya dəyərləri yalnız `Inventory Cost Correction` əməliyyatını işə salanda yenilənir. Onu işə salın.
 
-Dövr bağlanıbsa, oradakı vahid maya dəyərləri dəyişdirilməyəcək. [Kilid tarixi](/accountants/lock-date/) bölməsinə baxın.
+Dövr bağlanıbsa, oradakı vahid maya dəyərləri dəyişdirilməyəcək. [Qadağa tarixi](/accountants/lock-date/) bölməsinə baxın.
 
 ## Mal-materialı silə bilmirəm
 

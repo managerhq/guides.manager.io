@@ -1,6 +1,7 @@
 ---
 title: "Prijenosi između računa"
 description: "Prebacujte novac između vlastitih bankovnih i gotovinskih računa, a da to ne izgleda kao prihod ili rashod."
+sourceHash: "5e8de1d3eefe"
 ---
 Prebacivanjem novca s jednog vašeg računa na drugi firma ne postaje ni bogatija ni siromašnija. To se ne smije pojaviti kao prihod na jednom računu i rashod na drugom. Manager za to ima poseban dokument: prijenos između računa.
 

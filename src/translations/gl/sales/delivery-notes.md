@@ -1,6 +1,7 @@
 ---
 title: "Notas de entrega"
 description: "Rexistra a mercadoría que sae das túas instalacións por separado da súa facturación."
+sourceHash: "59d324a9d52e"
 ---
 Unha nota de entrega enumera a mercadoría entregada a un cliente. Ten cantidades e non ten prezos. Acompaña a mercadoría, e o cliente asínaa.
 
@@ -54,6 +55,6 @@ Para cada artigo de inventario da nota:
 
 ## Ver o que queda por entregar
 
-- Pestana `Customers`, columna `Qty to deliver`: preme nunha cifra para ver os artigos.
-- Pestana `Inventory Items`, columna `Qty to deliver`: preme nunha cifra para ver os clientes.
+- Pestana `Customers`, columna `Qty to deliver`: fai clic nunha cifra para ver os artigos.
+- Pestana `Inventory Items`, columna `Qty to deliver`: fai clic nunha cifra para ver os clientes.
 - Pestana `Sales Orders`, columna `Delivery Status`.

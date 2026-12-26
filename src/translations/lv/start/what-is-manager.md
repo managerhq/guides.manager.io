@@ -1,6 +1,7 @@
 ---
 title: "Kas ir Manager?"
 description: "Ko Manager dara, kādos trijos izdevumos tas ir pieejams un kuru no tiem izvēlēties."
+sourceHash: "f8ae63982c3d"
 ---
 Manager ir grāmatvedības programma maziem uzņēmumiem. Ar to jūs izrakstāt rēķinus, reģistrējat izdevumus, sekojat līdzi tam, kas ir parādā jums un kam esat parādā jūs, pārvaldāt krājumus un algas, kā arī sagatavojat pārskatus, ko prasa jūsu grāmatvedis un nodokļu administrācija.
 
@@ -9,7 +10,7 @@ Pamatā tā ir pilnvērtīga divkāršā ieraksta grāmatvedības sistēma. Tač
 ## Ko ar to var darīt
 
 - **Banka un kase**: reģistrēt ienākošo un izejošo naudu, importēt bankas izrakstus, saskaņot kontus.
-- **Pārdošana**: piedāvājumi, pasūtījumi, rēķini, kredītrēķini (ekrānā „Kredīta piezīmes”), piegādes pavadzīmes (ekrānā „Piegādes Piezīmes”), klientu izraksti.
+- **Pārdošana**: piedāvājumi, pasūtījumi, rēķini, kredītrēķini (ekrānā „Kredīta Piezīmes”), piegādes pavadzīmes (ekrānā „Piegādes Piezīmes”), klientu izraksti.
 - **Pirkumi**: pirkuma pasūtījumi, piegādātāju rēķini, debeta piezīmes, izdevumu prasības.
 - **Krājumi**: daudzumi noliktavā, pasūtījumā un rezervē, pašizmaksas aprēķins, vairākas atrašanās vietas, komplekti, ražošana.
 - **Algas**: darbinieki un algas lapas.

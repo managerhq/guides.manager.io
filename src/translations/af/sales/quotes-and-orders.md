@@ -2,6 +2,7 @@
 title: "Verkoopskwotasies en verkoopsbestellings"
 navTitle: "Kwotasies en bestellings"
 description: "Stuur 'n kwotasie, omskep dit in 'n bestelling en dan in 'n faktuur. Waarvoor elke dokument is en wat sy status beteken."
+sourceHash: "a3e31f9e1ec4"
 ---
 Kwotasies en bestellings kom voor die faktuur. Nie een van die twee raak jou rekeninge nie: hulle teken voornemens aan, nie verkope nie.
 
@@ -12,11 +13,11 @@ Kwotasies en bestellings kom voor die faktuur. Nie een van die twee raak jou rek
 | Verkoopsfaktuur | “Die kliënt skuld ons” | Ja | Ja |
 | Afleweringsnota | “Die goedere is oorhandig” | Nee | Ja |
 
-Gebruik net dié wat jy nodig het. Baie ondernemings gaan reguit na die faktuur.
+Gebruik net dié wat jy nodig het. Baie besighede gaan reguit na die faktuur.
 
 ## Die ketting
 
-Elke dokument kan in die volgende een omskep word met `Copy to` op sy vertoonskerm. Manager kopieer die kliënt en die lyne, en koppel die nuwe dokument aan die oue.
+Elke dokument kan in die volgende een omskep word met `Copy to` op sy aansigskerm. Manager kopieer die kliënt en die lyne, en koppel die nuwe dokument aan die oue.
 
 1. Skep 'n kwotasie. Stuur dit.
 2. Die kliënt aanvaar: maak die kwotasie oop, `Copy to` → `New Sales Order`.

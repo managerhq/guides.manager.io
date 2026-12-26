@@ -1,6 +1,7 @@
 ---
 title: "Iepazīstieties ar programmu"
 description: "Ekrāna daļas un pogas, kas visās cilnēs darbojas vienādi."
+sourceHash: "026399421cb0"
 ---
 Manager visos ekrānos izskatās vienādi. Kad zināt, kā darbojas viena cilne, jūs zināt, kā darbojas visas.
 

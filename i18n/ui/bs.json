@@ -21,12 +21,12 @@
   "labelHint": "Nazivi dugmadi, kartica i polja prikazani su onako kako se pojavljuju u Manageru na ovom jeziku. Zadržite pokazivač iznad naziva da ga vidite na engleskom.",
   "inEnglish": "na engleskom",
   "home": {
-    "description": "Naučite raditi u računovodstvenom programu Manager.io, od prvog računa do godišnjih izvještaja. Vodiči pisani jednostavnim jezikom, s interaktivnim primjerima, za vlasnike firmi i računovođe.",
+    "description": "Naučite raditi u računovodstvenom programu Manager.io, od prve fakture do godišnjih izvještaja. Vodiči pisani jednostavnim jezikom, s interaktivnim primjerima, za vlasnike firmi i računovođe.",
     "title": "Naučite Manager, korak po korak",
-    "intro": "Sve što vam treba za vođenje poslovnih knjiga u Manager.io: od instalacije i slanja prvog računa do zaliha, stranih valuta i kraja godine. Mnogi vodiči imaju primjere koje možete mijenjati i gledati kako konta reaguju.",
+    "intro": "Sve što vam treba za vođenje poslovnih knjiga u Manager.io: od instalacije i slanja prve fakture do zaliha, stranih valuta i kraja godine. Mnogi vodiči imaju primjere koje možete mijenjati i gledati kako konta reaguju.",
     "card1Label": "Novi ste u Manageru",
     "card1Title": "Počnite ovdje",
-    "card1Text": "Instalirajte program, izradite poslovanje i evidentirajte jednu prodaju i jedan trošak za otprilike pola sata.",
+    "card1Text": "Instalirajte program, kreirajte poslovanje i evidentirajte jednu prodaju i jedan trošak za otprilike pola sata.",
     "card2Label": "Vodim firmu",
     "card2Title": "Osnove računovodstva",
     "card2Text": "Nije potrebno predznanje iz računovodstva. Naučite šta brojevi znače tako što ćete se igrati njima.",
@@ -50,7 +50,7 @@
   "sections": {
     "start": {
       "title": "Počnite ovdje",
-      "description": "Instalirajte Manager, izradite poslovanje i upoznajte se s ekranom."
+      "description": "Instalirajte Manager, kreirajte poslovanje i upoznajte se s ekranom."
     },
     "concepts": {
       "title": "Osnove računovodstva",
@@ -62,19 +62,19 @@
     },
     "banking": {
       "title": "Banka i gotovina",
-      "description": "Bankovni računi, priznanice, isplate, uvoz izvoda, pravila banke i usklađivanje s bankom."
+      "description": "Bankovni računi, priznanice, isplate, uvoz izvoda, pravila banke i usaglašavanje s bankom."
     },
     "sales": {
       "title": "Prodaja",
-      "description": "Kupci, ponude, narudžbe, računi, knjižna odobrenja i naplata."
+      "description": "Kupci, ponude, narudžbe, fakture, knjižna odobrenja i naplata."
     },
     "purchases": {
       "title": "Nabavke",
-      "description": "Dobavljači, narudžbenice, računi nabavke, knjižna terećenja i potraživanja troškova."
+      "description": "Dobavljači, narudžbenice, računi nabavke, knjižna terećenja i zahtjevi za nadoknadu troškova."
     },
     "inventory": {
       "title": "Zalihe",
-      "description": "Artikli, količine koje Manager prati, obračun troškova, lokacije, setovi i proizvodnja."
+      "description": "Artikli, količine koje Manager prati, obračun troška, lokacije, setovi i proizvodnja."
     },
     "payroll": {
       "title": "Zaposlenici i plate",
@@ -82,7 +82,7 @@
     },
     "assets": {
       "title": "Imovina i vlasnici",
-      "description": "Stalna sredstva, amortizacija, nematerijalna imovina, investicije, kapitalni računi i posebni računi."
+      "description": "Stalna sredstva, amortizacija, nematerijalna imovina, investicije, konta kapitala i posebni računi."
     },
     "tax": {
       "title": "Porez",
@@ -98,7 +98,7 @@
     },
     "customize": {
       "title": "Prilagođavanje",
-      "description": "Dodatna polja, teme, podnožja, email, ponavljajuće transakcije i grupni alati."
+      "description": "Dodatna polja, teme, podnožja, email, ponavljajuće transakcije i skupni alati."
     },
     "admin": {
       "title": "Podaci, korisnici i izdanja",

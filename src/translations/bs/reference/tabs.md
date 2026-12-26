@@ -1,6 +1,7 @@
 ---
 title: "Sve kartice"
 description: "Pregled: sve kartice redom kojim se pojavljuju, čemu svaka služi, šta joj je potrebno i vodič koji je objašnjava."
+sourceHash: "befda6fa3c38"
 ---
 Kartice se uključuju i isključuju pomoću `Customize`, ispod liste kartica. Četiri su uvijek uključene. Kartica koja sadrži zapise ostaje vidljiva i kada nije označena. Pogledajte [Odaberite svoje kartice](/start/tabs/).
 
@@ -18,7 +19,7 @@ Kartice se uključuju i isključuju pomoću `Customize`, ispod liste kartica. Č
 | `Sales Orders` | Narudžbe kupaca | Ne | `Customers` | [Ponude i narudžbe](/sales/quotes-and-orders/) |
 | `Sales Invoices` | Fakture izdate kupcima | Da | `Customers` | [Prodajne fakture](/sales/sales-invoices/) |
 | `Credit Notes` | Umanjenja dugova kupaca | Da | `Sales Invoices` | [Knjižna odobrenja i povrat novca](/sales/credit-notes/) |
-| `Late Payment Fees` | Naknade na dospjele neplaćene račune | Da | `Sales Invoices` | [Naknade za kašnjenje i popusti za rano plaćanje](/sales/late-fees-and-discounts/) |
+| `Late Payment Fees` | Naknade na dospjele neplaćene fakture | Da | `Sales Invoices` | [Naknade za kašnjenje i popusti za rano plaćanje](/sales/late-fees-and-discounts/) |
 | `Delivery Notes` | Robu predatu kupcima | Ne | `Customers` | [Dostavnice](/sales/delivery-notes/) |
 | `Billable Time` | Sate koje treba fakturisati | Da | `Sales Invoices` | [Naplativo vrijeme i troškovi](/sales/billable-time/) |
 | `Withholding Tax Receipts` | Porezne potvrde od kupaca | Da | `Sales Invoices` | [Porez po odbitku](/tax/withholding-tax/) |

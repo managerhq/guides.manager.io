@@ -1,6 +1,7 @@
 ---
 title: "Pasirinkite skirtukus"
 description: "Nauja įmonė turi keturis skirtukus. Kitus įjunkite tada, kai jų prireikia. Kuriuos rinktis dažniausiai pasitaikančių rūšių įmonėms."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager gali labai daug, o daugumai įmonių reikia tik dalies to. Todėl naujoje įmonėje rodomi keturi skirtukai, kurie yra visada:
 

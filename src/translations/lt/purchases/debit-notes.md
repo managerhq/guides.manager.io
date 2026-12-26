@@ -1,6 +1,7 @@
 ---
 title: "Debetiniai dokumentai"
 description: "Užregistruokite tiekėjui mokėtinos sumos sumažėjimą dėl grąžintų prekių, per didelės kainos ar nuolaidų."
+sourceHash: "c7f8e7cf32bd"
 ---
 Debetinis dokumentas pirkimų pusėje atitinka kreditinę sąskaitą. Jis sumažina jūsų skolą tiekėjui ir sumažina užregistruotas išlaidas arba atsargas.
 

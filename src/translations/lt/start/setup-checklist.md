@@ -2,6 +2,7 @@
 title: "Tikrosios įmonės paruošimas"
 navTitle: "Paruošimo kontrolinis sąrašas"
 description: "Kontrolinis sąrašas tikrai įmonei paruošti programoje Manager – tokia tvarka, kad kuo mažiau tektų perdaryti."
+sourceHash: "f716d3b98d47"
 ---
 Pereikite šį sąrašą vieną kartą. Dauguma žingsnių užtrunka minutę. Prie kiekvieno yra nuoroda į jį paaiškinantį vadovą.
 

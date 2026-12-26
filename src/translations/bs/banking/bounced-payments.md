@@ -2,6 +2,7 @@
 title: "Vraćene i stornirane uplate"
 description: "Šta učiniti kada se ček kupca vrati nenaplaćen ili kada banka povuče polog koji ste već evidentirali."
 navTitle: "Vraćene uplate"
+sourceHash: "15e4fd83a520"
 ---
 Evidentirali ste priznanicu od kupca. Zatim se ček vrati nenaplaćen ili banka stornira polog. Kupac vam i dalje duguje, a vaše knjige to moraju pokazati.
 

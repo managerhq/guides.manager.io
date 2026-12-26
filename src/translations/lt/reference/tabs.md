@@ -1,6 +1,7 @@
 ---
 title: "Visi skirtukai"
 description: "Žinynas: visi skirtukai ta tvarka, kuria jie rodomi, kam kiekvienas skirtas, ko jam reikia ir kuriame vadove jis aprašytas."
+sourceHash: "befda6fa3c38"
 ---
 Skirtukai įjungiami ir išjungiami mygtuku `Customize`, esančiu po skirtukų sąrašu. Keturi yra įjungti visada. Skirtukas, kuriame yra įrašų, lieka matomas net ir nuėmus jo žymėjimą. Žr. [Pasirinkite skirtukus](/start/tabs/).
 

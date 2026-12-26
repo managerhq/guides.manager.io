@@ -1,8 +1,9 @@
 ---
 title: "Plaćanje dobavljačima"
 description: "Evidentirajte plaćanje računa dobavljača, djelimična plaćanja, avanse i prebijanje."
+sourceHash: "f6985db32757"
 ---
-Kada platite račun dobavljača, evidentirate isplatu na konto `Accounts payable`. Trošak je uračunat kada ste unijeli račun nabavke, pa isplata ne smije ponovo ići na konto troškova.
+Kada platite račun dobavljača, evidentirate isplatu na konto `Accounts payable`. Trošak je uračunat kada ste unijeli račun nabavke, pa isplata ne smije ponovo ići na konto rashoda.
 
 ## Brži način
 
@@ -49,7 +50,7 @@ Na avansu:
 - Nemojte birati `Item`, čak ni kada je avans za zalihe. Još ništa nije kupljeno. Robu evidentira račun nabavke.
 - Polje `Tax Code` ostavite prazno, osim ako po vašim poreznim propisima i sam avans podliježe porezu. Ako niste sigurni, pitajte svog računovođu.
 
-Isti postupak odgovara i za depozit hotelu, avans komunalnom preduzeću ili kauciju koju zakupac plaća zakupodavcu, pod uslovom da će vam dobavljač kasnije ispostaviti račun. Avans se može iskoristiti samo računom nabavke. Obična isplata na konto troškova ostavlja ga neiskorištenim.
+Isti postupak odgovara i za depozit hotelu, avans komunalnom preduzeću ili kauciju koju zakupac plaća zakupodavcu, pod uslovom da će vam dobavljač kasnije ispostaviti račun. Avans se može iskoristiti samo računom nabavke. Obična isplata na konto rashoda ostavlja ga neiskorištenim.
 
 ## Popusti za prijevremeno plaćanje
 
@@ -59,14 +60,14 @@ Račun na 300.00 plus 10% poreza iznosi 330.00. Vi platite 313.50. Popust je 16.
 
 **Uz knjižno terećenje.** Unesite [knjižno terećenje](/purchases/debit-notes/) za tog dobavljača, s računom izabranim u polju `Purchase Invoice`:
 
-- Red: isti konto troškova kao na računu, ili zaseban konto kao što je „Primljeni popusti“ ako želite vidjeti koliko uštedite. `Unit price` 16.50, ista `Tax Code` i označeno `Amounts are tax inclusive`.
+- Red: isti konto rashoda kao na računu, ili zaseban konto kao što je „Primljeni popusti“ ako želite vidjeti koliko uštedite. `Unit price` 16.50, ista `Tax Code` i označeno `Amounts are tax inclusive`.
 
 Saldo računa pada na 313.50. Platite taj iznos.
 
 | Konto | Duguje | Potražuje |
 |---|--:|--:|
 | Obaveze (dobavljač) | 16.50 | |
-| Konto troškova | | 15.00 |
+| Konto rashoda | | 15.00 |
 | Obaveza za porez | | 1.50 |
 
 **Bez knjižnog terećenja.** Unesite popust na samu isplatu, kao drugi red s negativnim iznosom:
@@ -74,7 +75,7 @@ Saldo računa pada na 313.50. Platite taj iznos.
 | Red | Konto | Šifra poreza | Iznos |
 |---|---|---|--:|
 | 1 | `Accounts payable` → dobavljač → račun | | 330.00 |
-| 2 | Konto troškova | 10% | −16.50 |
+| 2 | Konto rashoda | 10% | −16.50 |
 
 Isplata ukupno iznosi 313.50, račun je plaćen u cijelosti, a knjiženja su ista.
 

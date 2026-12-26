@@ -1,6 +1,7 @@
 ---
 title: "Útgjaldakröfur"
 description: "Skráðu kostnað rekstrarins sem einhver greiddi úr eigin vasa og endurgreiddu viðkomandi."
+sourceHash: "c3de8b983313"
 ---
 Starfsmaður kaupir prentarapappír með eigin korti. Eigandinn borgar viðskiptahádegisverð með reiðufé úr eigin veski. Fyrirtækið greiddi ekki, svo það er engin greiðsla til að skrá, en kostnaðurinn er til staðar og fyrirtækið skuldar nú viðkomandi.
 

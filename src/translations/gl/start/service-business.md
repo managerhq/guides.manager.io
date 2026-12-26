@@ -2,6 +2,7 @@
 title: "Configurar unha empresa de servizos dunha soa persoa"
 navTitle: "Unha empresa de servizos dunha soa persoa"
 description: "Unha configuración para autónomos, consultores, profesionais de oficios e outras persoas que traballan pola súa conta e venden o seu tempo. Que pestanas activar, que contas crear e que deixar fóra."
+sourceHash: "dbb04d141310"
 ---
 Esta configuración convénche se traballas pola túa conta e vendes servizos: un contable, un avogado, un consultor, un fontaneiro, un carpinteiro, un técnico de reparacións, un deseñador, un programador. Non tes existencias nin empregados, normalmente pagas as cousas no momento de compralas e non tes socios.
 
@@ -13,7 +14,7 @@ Créaa e introduce os teus datos e o teu logotipo: consulta [Instalar e crear un
 
 ## 2. Activar as pestanas
 
-Preme `Customize` e marca estas.
+Fai clic en `Customize` e marca estas.
 
 | Pestana | Por que |
 |---|---|
@@ -26,7 +27,7 @@ Engade estas só se che corresponden.
 
 | Pestana ou opción | Engádea se |
 |---|---|
-| `Sales Quotes` | Os clientes esperan un orzamento, unha estimación ou unha proposta antes de que empeces |
+| `Sales Quotes` (orzamentos de venda) | Os clientes esperan un orzamento, unha estimación ou unha proposta antes de que empeces |
 | `Billable Time` | Cobras por horas. Consulta [Tempo facturable e gastos facturables](/sales/billable-time/) |
 | `Settings` → `Billable Expenses` | Pagas materiais ou outros custos por conta dun cliente e despois repercútesllos |
 | `Expense Claims` | Pagas a miúdo gastos da empresa con diñeiro persoal. Consulta [Reclamacións de gastos](/purchases/expense-claims/) |

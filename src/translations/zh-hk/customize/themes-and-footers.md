@@ -1,6 +1,7 @@
 ---
 title: "主題及頁腳"
 description: "更改發票及其他文件的外觀，並在底部加入銀行資料、條款等文字。"
+sourceHash: "6bffc3093548"
 ---
 列印文件的外觀由三樣東西決定：
 
@@ -52,11 +53,11 @@ description: "更改發票及其他文件的外觀，並在底部加入銀行資
 
 ### 頁腳中的圖片
 
-如要加入圖片，例如簽名或付款二維碼，必須以 Base64 `<img>`標籤的形式把它嵌入頁腳的 HTML 中。
+如要加入圖片，例如簽名或付款二維碼，必須以 Base64 `<img>`標籤頁的形式把它嵌入頁腳的 HTML 中。
 
 ## 標題
 
-每類文件都有`Custom title`選擇框。勾選它便可取代預設的標題：以「稅務發票」取代「發票」，或把報價單稱為「形式發票」。
+每類文件都有`Custom title`方格。剔選它便可取代預設的標題：以「稅務發票」取代「發票」，或把報價單稱為「形式發票」。
 
 ## 主題
 
@@ -78,23 +79,23 @@ description: "更改發票及其他文件的外觀，並在底部加入銀行資
 
 ### 套用主題
 
-- 套用到一份文件：勾選`Custom theme`，然後選擇主題。
+- 套用到一份文件：剔選`Custom theme`，然後選擇主題。
 - 套用到某類別的每份新文件：在該標籤頁的`Form Defaults`中設定。
 
 主題本身沒有預覽。請在瀏覽器的另一個分頁中打開一份使用該主題的文件，每次更改後重新整理。
 
 ## 文件上顯示甚麼
 
-列印文件上的很多內容是由文件本身的選擇框控制的，而不是由主題控制：
+列印文件上的很多內容是由文件本身的方格控制的，而不是由主題控制：
 
-| 選擇框 | 效果 |
+| 方格 | 效果 |
 |---|---|
 | `Column` → `Line number`、`Description`、`Discount` | 顯示這幾欄 |
 | `Show tax amount column` | 顯示每行的稅款 |
-| `Show item images` | 在每一行顯示品項的圖片 |
+| `Show item images` | 在每一行顯示項目的圖片 |
 | `Hide` → `Due date`、`Balance due` | 不顯示這兩項 |
 | `Total amount in base currency` | 在外幣發票上加上以你本身貨幣計算的總額 |
-| `Hide item name on printed documents`（設於品項上） | 只列印品項的編號 |
+| `Hide item name on printed documents`（設於項目上） | 只列印項目的編號 |
 
 你每次都想要的選項，可在`Form Defaults`中設定。
 

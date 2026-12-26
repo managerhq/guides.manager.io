@@ -2,10 +2,11 @@
 title: "Algemene vrae en probleme"
 navTitle: "Algemene vrae"
 description: "Kort antwoorde op die vrae wat mense die meeste vra, elkeen met 'n skakel na die volledige gids."
+sourceHash: "2faf14128f93"
 ---
 ## Om te begin
 
-**Is die desktop-uitgawe regtig gratis?** Ja. Dit het elke funksie, sonder 'n tydsbeperking en sonder registrasie. Sien [Wat is Manager?](/start/what-is-manager/).
+**Is die lessenaar-edisie regtig gratis?** Ja. Dit het elke funksie, sonder 'n tydsbeperking en sonder registrasie. Sien [Wat is Manager?](/start/what-is-manager/).
 
 **Waar is my data?** In een lêer per besigheid, in die vouer `Manager.io` binne jou Dokumente-vouer. Sien [Skuif 'n besigheid](/admin/moving-data/).
 
@@ -15,7 +16,7 @@ description: "Kort antwoorde op die vrae wat mense die meeste vra, elkeen met 'n
 
 **Ek kry nie 'n veld wat 'n gids noem nie.** Velde verskyn wanneer hulle gebruik kan word. `Tax Code` verskyn eers as daar 'n belastingkode bestaan; `Currency` as daar 'n buitelandse geldeenheid is; `Division` as daar 'n afdeling is; `Control account` as daar 'n pasgemaakte kontrolerekening is. Ander sit agter 'n merkblokkie op die vorm.
 
-**Kan twee mense die desktop-uitgawe gelyktydig gebruik?** Nee. Gebruik die bediener- of wolk-uitgawe. Sien [Gebruikers en toestemmings](/admin/users-and-permissions/).
+**Kan twee mense die lessenaar-edisie gelyktydig gebruik?** Nee. Gebruik die bediener- of wolk-edisie. Sien [Gebruikers en toestemmings](/admin/users-and-permissions/).
 
 ## Die Opsomming-oortjie
 
@@ -69,7 +70,7 @@ description: "Kort antwoorde op die vrae wat mense die meeste vra, elkeen met 'n
 
 ## Voorraad
 
-**Aantal voorhande verander nooit.** Merk `Also acts as delivery note` op verkoopsfakture en `Also acts as goods receipt` op aankoopsfakture, of gebruik afleweringsnotas en goedere-ontvangsnotas. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
+**Aantal voorhande verander nooit.** Merk `Also acts as delivery note` op verkoopsfakture en `Also acts as goods receipt` op aankoopsfakture, of gebruik afleweringsnotas en goedere-ontvangste. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
 
 **Koste van verkope is nul.** Laat `Inventory Cost Correction` loop. Sien [Voorraadkosteberekening](/inventory/costing/).
 
@@ -107,7 +108,7 @@ description: "Kort antwoorde op die vrae wat mense die meeste vra, elkeen met 'n
 
 **Hoe maak ek 'n rugsteun?** `Backup`, regs bo in die besigheid. Sien [Rugsteun en herstel](/admin/backup/).
 
-**Ek het iets per ongeluk uitgevee.** Kyk in `History`. Sien [Geskiedenis en opdaterings](/admin/history-and-updates/).
+**Ek het iets per ongeluk geskrap.** Kyk in `History`. Sien [Geskiedenis en opdaterings](/admin/history-and-updates/).
 
 **Hoe stuur ek my boeke vir my rekenmeester?** Met 'n rugsteunlêer, of voeg jou rekenmeester as gebruiker by. Sien [Skuif 'n besigheid](/admin/moving-data/).
 

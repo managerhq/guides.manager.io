@@ -1,6 +1,7 @@
 ---
 title: "Dublēšana un atjaunošana"
 description: "Izveidojiet uzņēmuma kopiju, ko var atjaunot pēc kļūdas, datora bojājuma vai zādzības. Cik bieži to darīt, kur glabāt un kā datus atgūt."
+sourceHash: "2274e2bbb696"
 ---
 Dublējums ir viena uzņēmuma kopija vienā failā. Ar to varat atgūt savu grāmatvedību pēc diska bojājuma, klēpjdatora zādzības vai kļūdas, ko nevar atsaukt. Bez tā varat zaudēt visu.
 

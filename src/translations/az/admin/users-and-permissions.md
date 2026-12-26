@@ -1,6 +1,7 @@
 ---
 title: "İstifadəçilər və hüquqlar"
 description: "Server və bulud nəşrlərində hər şəxsə öz giriş məlumatlarını verin və onun nəyi görə və nə edə biləcəyini müəyyən edin."
+sourceHash: "51271923cc98"
 ---
 Masaüstü nəşrdə hər şeyi edə bilən bir istifadəçi var və sistemə giriş tələb olunmur. Orada `Users` tabı yalnız çoxistifadəçili giriş üçün server və ya bulud nəşrinin lazım olduğunu bildirir.
 
@@ -15,7 +16,7 @@ Masaüstü nəşrdə hər şeyi edə bilən bir istifadəçi var və sistemə gi
 
 Administratorların sayını az saxlayın.
 
-İstifadəçi adı “administrator” olan istifadəçi proqrama daxili olaraq qurulub. O, həmişə mövcuddur və həmişə administratordur. Özünüz əlavə etdiyiniz digər administratorların da səlahiyyətləri eynidir.
+İstifadəçi adı «administrator» olan istifadəçi proqrama daxili olaraq qurulub. O, həmişə mövcuddur və həmişə administratordur. Özünüz əlavə etdiyiniz digər administratorların da səlahiyyətləri eynidir.
 
 ::: warning Administratorlar bütün təşkilatları görür
 Bir serverdə və ya bulud hesabında bir-biri ilə əlaqəsi olmayan bir neçə müştərinin uçotunu aparırsınızsa, müştərinin əməkdaşlarını administrator etməyin: onlar digər müştərilərinizi də görərlər. Təşkilata cavabdeh şəxsə `Restricted user` rolunu verin, ona yalnız həmin təşkilatı təyin edin və bu təşkilat üçün `Full access` seçin.
@@ -79,13 +80,13 @@ Hüquqlar təşkilatın içində, istifadəçi adına bağlı saxlanılır. Onla
 | Faktura yazan satış köməkçisi | `Customers`: Baxmaq, Yarat, Yenilə. `Sales Invoices` və `Sales Quotes`: Baxmaq, Yarat, Yenilə. Başqa heç nə |
 | Anbar işçisi | `Inventory Items`: Baxmaq. `Delivery Notes`, `Goods Receipts`, `Inventory Transfers`: Baxmaq, Yarat |
 | İstehsalat rəhbəri | `Inventory Items`: Baxmaq. `Production Orders`: Baxmaq, Yarat |
-| Ödənişlərin dalınca düşən debitor borclarına nəzarətçi | `Customers` və `Sales Invoices`: Baxmaq. `Receipts`: Baxmaq, Yarat. `Credit Notes` və `Late Payment Fees`: Baxmaq, Yarat, Yenilə. “Ödəmə Müddətinə görə Debitor Borcları” hesabatı. `Summary` yoxdur |
+| Ödənişlərin dalınca düşən debitor borclarına nəzarətçi | `Customers` və `Sales Invoices`: Baxmaq. `Receipts`: Baxmaq, Yarat. `Credit Notes` və `Late Payment Fees`: Baxmaq, Yarat, Yenilə. «Ödəmə Müddətinə görə Debitor Borcları» hesabatı. `Summary` yoxdur |
 | İşçilərin qeydlərini aparan şəxs | Yalnız `Employees` |
 | Mühasib-uçotçu | Tabların əksəriyyəti: Baxmaq, Yarat, Yenilə, Sil. Hesabatlar. `Settings` → `Lock Date` yoxdur |
 | Mühasibiniz | `Full access` |
-| Yalnız baxmaq istəyən mülkiyyətçi | `Summary` və hesabatlar: Baxmaq |
+| Yalnız baxmaq istəyən sahib | `Summary` və hesabatlar: Baxmaq |
 
-`Update` olmadan `View, Create` səviyyəsi daxil edildikdən sonra dəyişdirilməməli olan qeydlərə, məsələn mədaxillərə uyğundur: şəxs qeyd əlavə edə bilir, lakin onu düzəltmək üçün başqasına müraciət etməlidir. `Capital Accounts` və `Payslips` kimi həssas tabları mülkiyyətçilərin ixtiyarında saxlamaq olar.
+`Update` olmadan `View, Create` səviyyəsi daxil edildikdən sonra dəyişdirilməməli olan qeydlərə, məsələn mədaxillərə uyğundur: şəxs qeyd əlavə edə bilir, lakin onu düzəltmək üçün başqasına müraciət etməlidir. `Capital Accounts` və `Payslips` kimi həssas tabları sahiblərin ixtiyarında saxlamaq olar.
 
 Taba girişi olmayan şəxs həmin tabı görmür. `Summary` tabına və hesabatlara girişi olmayan şəxs mənfəətinizi görə bilmir.
 

@@ -2,6 +2,7 @@
 title: "Iestatiet īstu uzņēmumu"
 navTitle: "Iestatīšanas kontrolsaraksts"
 description: "Kontrolsaraksts īsta uzņēmuma iestatīšanai programmā Manager tādā secībā, kas prasa vismazāk pārtaisīšanas."
+sourceHash: "f716d3b98d47"
 ---
 Izejiet šo sarakstu cauri vienu reizi. Vairums soļu aizņem minūti. Pie katra ir saite uz ceļvedi, kas to izskaidro.
 

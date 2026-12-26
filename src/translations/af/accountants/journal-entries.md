@@ -1,6 +1,7 @@
 ---
 title: "Joernaalinskrywings"
 description: "Wanneer om 'n joernaalinskrywing te gebruik, wanneer nie, hoe om die vorm in te vul, en algemene aansuiwerings met uitgewerkte voorbeelde."
+sourceHash: "f523927e0799"
 ---
 'n Joernaalinskrywing is die enigste plek in Manager waar jy self debiete en krediete intik. Dit is vir aansuiwerings wat geen ander dokument dek nie.
 
@@ -20,7 +21,7 @@ Gebruik die oortjie wat vir die doel gemaak is wanneer daar een is. Dit gee jou 
 
 Gebruik 'n joernaalinskrywing vir:
 
-- Toevallings en vooruitbetalings aan die einde van 'n periode
+- Toevallings en vooruitbetalings aan die einde van 'n tydperk
 - Die regstelling van 'n bedrag wat in die verkeerde rekening geplaas is, wanneer jy nie die oorspronklike kan wysig nie
 - Die toewysing van wins aan vennote se kapitaalrekeninge
 - Die verklaring van 'n dividend
@@ -71,7 +72,7 @@ Wanneer enige lyn 'n belastingkode het, verskyn `For tax purposes, this is`. Kie
 | Rekening | Belastingkode | Debiet | Krediet |
 |---|---|--:|--:|
 | Vaste bates teen kosprys → die vragmotor | | 100.00 | |
-| Motorvoertuiguitgawes | 10% | | 100.00 |
+| Motorvoertuig uitgawes | 10% | | 100.00 |
 
 `For tax purposes, this is` → `purchase or purchase adjustment`. Die vragmotor se koste styg met 100.00. Die uitgawe daal met 90.91, wat in die eerste plek daarna geboek is, en die 9.09 belasting wat teruggeëis is, word omgekeer.
 :::
@@ -142,7 +143,7 @@ Die faktuur word dan as betaal getoon. Die inkomste bly waar dit eerste aangetek
 
 Die bedrag is die kleinste van die twee saldo's. Die aankoopsfaktuur word as betaal getoon en op die verkoopsfaktuur is daar nog 800 om in te vorder.
 
-As verskeie fakture betrokke is, laat `Invoice` op albei lyne op `Automatic`. Manager pas die bedrag eerste toe op die fakture met die vroegste betaaldatums.
+As verskeie fakture betrokke is, laat `Invoice` op albei lyne op `Automatic`. Manager pas die bedrag eerste toe op die fakture met die vroegste vervaldatums.
 
 'n Joernaalinskrywing is 'n interne rekord met niks om aan die ander party te stuur nie, dus kom skriftelik met hulle oor die verrekening ooreen. As julle eerder dokumente wil uitruil, reik 'n [kredietnota](/sales/credit-notes/) aan hulle as kliënt uit en voer 'n [debietnota](/purchases/debit-notes/) vir hulle as verskaffer in, elk vir die bedrag wat verreken word.
 
@@ -162,8 +163,8 @@ Die bank het 85 rente by jou leningsaldo gevoeg.
 | Rekening | Debiet | Krediet |
 |---|--:|--:|
 | Teruggehoue verdienste | 60,000.00 | |
-| Kapitaalrekeninge → Vennoot A → Aandeel in wins | | 30,000.00 |
-| Kapitaalrekeninge → Vennoot B → Aandeel in wins | | 30,000.00 |
+| Kapitaalrekeninge → Vennoot A → Winsaandeel | | 30,000.00 |
+| Kapitaalrekeninge → Vennoot B → Winsaandeel | | 30,000.00 |
 
 Sien [Kapitaalrekeninge](/assets/capital-accounts/).
 
@@ -182,4 +183,4 @@ Vir 'n inskrywing wat jy elke maand maak, soos die vrystelling van 'n vooruitbet
 
 ## Om 'n inskrywing om te keer
 
-Manager het geen “keer om”-knoppie nie. Om 'n toevalling in die volgende periode om te keer, maak die inskrywing met `View` oop, klik op `Clone`, verander die datum en ruil die debiet- en kredietbedrae om.
+Manager het geen “keer om”-knoppie nie. Om 'n toevalling in die volgende tydperk om te keer, maak die inskrywing met `View` oop, klik op `Clone`, verander die datum en ruil die debiet- en kredietbedrae om.

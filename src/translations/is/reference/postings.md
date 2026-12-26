@@ -1,6 +1,7 @@
 ---
 title: "Hvað hver færsla bókar"
 description: "Uppflettiefni: debet- og kreditfærslurnar sem Manager leiðir af hverri gerð skjals, þar með talin áhrif skatts, birgða og erlendra gjaldmiðla."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager geymir skjöl og leiðir aðalbókina af þeim. Þessi síða sýnir hvað hvert skjal bókar. Notaðu hana til að sjá fyrir áhrif skjals, til að skýra tölu eða þegar þú skrifar hugbúnað sem stofnar skjöl í gegnum [Forritaskilin (API)](/admin/api/).
 

@@ -1,6 +1,7 @@
 ---
 title: "Que contabiliza cada transacción"
 description: "Referencia: os cargos e aboamentos que Manager deduce de cada tipo de documento, incluídos os efectos dos impostos, do inventario e da moeda estranxeira."
+sourceHash: "be4b4cc8dec2"
 ---
 Manager garda documentos e deduce deles o libro maior. Esta páxina enumera o que contabiliza cada documento. Úsaa para prever o efecto dun documento, para explicar unha cifra ou cando escribas software que cree documentos a través da [API](/admin/api/).
 
@@ -62,7 +63,7 @@ Unha liña cun artigo de inventario carga `Inventory on hand` e aumenta `Qty on 
 
 As dúas contas bancarias contabilízanse directamente. A conta `Inter Account Transfers` só se usa cando unha transferencia se rexistra como un pagamento e un recibo separados, cada un imputado a ela: consulta [Transferencias entre contas](/banking/transfers/).
 
-### Reconciliación bancaria
+### Conciliación bancaria
 
 Non contabiliza nada. Compara o saldo dun extracto coas transaccións liquidadas.
 
@@ -104,7 +105,7 @@ O inverso dunha factura de venda.
 
 Para os artigos de inventario: Debe `Inventory on hand`, Haber `Inventory - cost`, ao custo unitario da data da nota de crédito.
 
-### Taxa por pagamento atrasado
+### Recarga por pagamento atrasado
 
 | | Conta |
 |---|---|
@@ -113,14 +114,14 @@ Para os artigos de inventario: Debe `Inventory on hand`, Haber `Inventory - cost
 
 ### Tempo facturable
 
-| Cando | Debe | Haber |
+| Cando | Cargo | Crédito |
 |---|---|---|
 | Ao introducilo | `Billable time` (cliente) | `Billable time - movement` |
 | Ao facturalo, na data da factura | `Billable time - movement` | `Billable time` (cliente) |
 | | (e a liña da factura abóase en `Billable time - invoiced`) | |
 | Ao dalo de baixa, na data da baixa | `Billable time - movement` | `Billable time` (cliente) |
 
-### Recibo de retención de impostos
+### Recibo de retención
 
 | | Conta |
 |---|---|
@@ -204,7 +205,7 @@ O importe da venda rexistrado contra o activo a custo, con data igual ou anterio
 
 | | Conta | Importe |
 |---|---|---|
-| Debe | A conta de baixas escollida (por defecto: a conta de gastos de baixas de inventario) | Cantidade × custo unitario nesa data |
+| Debe | A conta de baixas escollida (de forma predeterminada: a conta de gastos de baixas de inventario) | Cantidade × custo unitario nesa data |
 | Haber | `Inventory on hand` | O mesmo |
 
 ### Orde de produción
@@ -217,7 +218,7 @@ O importe da venda rexistrado contra o activo a custo, con data igual ou anterio
 
 ### Custo unitario
 
-Cada «custo unitario» mencionado arriba é a entrada do artigo en `Settings` → `Inventory Unit Costs` coa data máis recente que sexa igual ou anterior á data da transacción. Se non hai ningunha entrada, o custo é cero. Consulta [Cálculo de custos do inventario](/inventory/costing/).
+Cada «custo unitario» mencionado arriba é a entrada do artigo en `Settings` → `Inventory Unit Costs` coa data máis recente que sexa igual ou anterior á data da transacción. Se non hai ningunha entrada, o custo é cero. Consulta [Cálculo do custo do inventario](/inventory/costing/).
 
 ## Asento de diario
 
@@ -232,10 +233,10 @@ Cada saldo inicial contabilízase na súa propia conta e toma a contrapartida de
 | Na liña | Apuntamento |
 |---|---|
 | Importe sen imposto | O neto, á conta da liña; o imposto súmase e contabilízase na conta do código de imposto |
-| Importe con imposto incluído | Imposto = importe ÷ (100 + taxa) × taxa, que se separa do importe; o resto, á conta da liña |
+| Importe con imposto incluído | Imposto = importe ÷ (100 + tipo) × tipo, que se separa do importe; o resto, á conta da liña |
 | Código `Reverse charged` | O imposto contabilízase dúas veces, como cargo e como aboamento, cun efecto neto de cero |
 | Código `Pass-through (100%)` | Todo o importe da liña, á conta do código de imposto |
-| Un código con varias taxas | Cada compoñente, á súa propia conta |
+| Un código con varios tipos | Cada compoñente, á súa propia conta |
 
 ## Apuntamentos que Manager engade ao xerar os informes
 
@@ -244,7 +245,7 @@ Non se gardan nin están ligados a ningún documento. Calcúlanse cada vez que s
 | Apuntamento | Que fai | Consulta |
 |---|---|---|
 | Resultado ao patrimonio neto | Cada apuntamento nunha conta de ingresos ou de gastos cóntase tamén en `Retained earnings` no balance de situación | [Peche do exercicio](/accountants/year-end/) |
-| Revalorización de moeda estranxeira | Recalcula cada saldo en moeda estranxeira ao tipo de cambio máis recente que sexa igual ou anterior á data do informe; a diferenza, a `Foreign exchange gains (losses)` | [Ganancias e perdas por tipo de cambio](/currencies/gains-and-losses/) |
+| Revalorización de moeda estranxeira | Recalcula cada saldo en moeda estranxeira ao tipo de cambio máis recente que sexa igual ou anterior á data do informe; a diferenza, a `Foreign exchange gains (losses)` | [Ganancias e perdas por diferenzas de cambio](/currencies/gains-and-losses/) |
 | Revalorización de investimentos | Recalcula cada investimento como cantidade × o prezo de mercado máis recente; a diferenza, a `Investment gains (losses)` | [Investimentos](/assets/investments/) |
 | Inventario negativo | Move o valor dos artigos con cantidade en propiedade igual a cero ou negativa de `Inventory on hand` a `Negative inventory clearing` | [Problemas de inventario](/inventory/troubleshooting/) |
 | Asignación automática de facturas | Aplica os recibos, pagamentos e aboamentos que non indican ningunha factura ás facturas por orde de data de vencemento | [Cobrar](/sales/getting-paid/) |

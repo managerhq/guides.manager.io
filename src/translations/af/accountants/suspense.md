@@ -1,6 +1,7 @@
 ---
 title: "Die Opskort-rekening"
 description: "Wat Opskort is, die dinge wat bedrae daarin plaas, en hoe om dit skoon te maak."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` is waar Manager 'n bedrag plaas wanneer dit nie weet waar die bedrag hoort nie. Dit laat jou toe om onvoltooide werk te stoor sonder dat die boeke uit balans raak.
 

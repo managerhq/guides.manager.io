@@ -1,6 +1,7 @@
 ---
 title: "Divizije i projekti"
 description: "Dva načina da vidite dobit jednog dijela firme. Divizije za trajne dijelove kao što su poslovnice, projekti za poslove koji imaju početak i kraj."
+sourceHash: "bb71ad9292a0"
 ---
 I jedne knjige mogu odgovoriti na pitanje „kako posluje poslovnica u Sydneyju?“ ili „jesmo li zaradili na renoviranju za Smitha?“. Manager za to ima dva alata.
 
@@ -65,7 +66,7 @@ Uključite karticu `Projects` pomoću `Customize`. Kliknite `New Project` i unes
 
 ### Označavanje transakcija
 
-Polje `Project` pojavljuje se u redovima priznanica, isplata, prodajnih faktura i računa nabavke, knjižnih odobrenja i terećenja, unosa u dnevnik, zahtjeva za nadoknadu troškova, platnih lista, otpisa zaliha i narudžbenica. Nudi se kada je red prihod ili rashod. Redovi koji samo prenose novac između konta bilansa stanja, kao što je plaćanje računa, ne označavaju se. Prihod ili rashod već je označen na računu, a označavanjem plaćanja računao bi se dva puta.
+Polje `Project` pojavljuje se u redovima priznanica, isplata, prodajnih faktura i računa nabavke, knjižnih odobrenja i terećenja, unosa u dnevnik, zahtjeva za nadoknadu troškova, platnih lista, otpisa zaliha i narudžbenica. Nudi se kada je red prihod ili rashod. Redovi koji samo prenose novac između konta bilansa stanja, kao što je plaćanje fakture, ne označavaju se. Prihod ili rashod već je označen na fakturi, a označavanjem plaćanja računao bi se dva puta.
 
 Nemojte zbog projekta dodavati konta u kontni plan. Projekti se završavaju, a konta zauvijek ostaju u vašim izvještajima.
 

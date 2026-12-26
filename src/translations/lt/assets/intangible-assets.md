@@ -2,6 +2,7 @@
 title: "Nematerialusis turtas ir amortizacija"
 navTitle: "Nematerialusis turtas"
 description: "Programinė įranga, licencijos, patentai ir prestižas. Ta pati idėja kaip ir ilgalaikio turto, tik taikoma tam, ko negalima paliesti."
+sourceHash: "d767ff305c8a"
 ---
 Nematerialusis turtas yra vertingas dalykas, kuris neturi fizinio pavidalo ir tarnauja ilgiau nei metus: įsigyta programinė įranga, licencija, patentas, prekių ženklas, franšizės mokestis, prestižas, atsiradęs perkant verslą.
 

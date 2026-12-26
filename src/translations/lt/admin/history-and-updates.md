@@ -2,6 +2,7 @@
 title: "Istorija, naujinimai ir priežiūra"
 navTitle: "Istorija ir naujinimai"
 description: "Sužinokite, kas, ką ir kada pakeitė, laiku atnaujinkite Manager ir supraskite versijų numerius."
+sourceHash: "0a3f02673854"
 ---
 ## Istorija
 

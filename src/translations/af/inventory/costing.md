@@ -1,6 +1,7 @@
 ---
 title: "Voorraadkosteberekening"
 description: "Hoe Manager uitwerk wat die goedere wat jy verkoop het jou gekos het. Gemiddelde koste, eenheidskoste, en die Koste Korreksie vir Voorraad wat jy moet laat loop."
+sourceHash: "88594c6d35e8"
 ---
 Wanneer jy 'n item verkoop, moet Manager weet wat daardie item jou gekos het, sodat dit die wins kan wys. As jy dieselfde item met verloop van tyd teen verskillende pryse gekoop het, watter prys geld dan?
 
@@ -91,14 +92,14 @@ Totdat jy dit laat loop, het die item geen eenheidskoste nie en is die laaste tw
 | `Freight-in` op 'n aankoopsfaktuur | Voeg vrag, invoerreg en soortgelyke koste by die voorraaditems op daardie faktuur, verdeel in verhouding tot elke lyn se waarde |
 | 'n Aankooplyn met die item en 'n leë `Qty` | Voeg die bedrag by die item se waarde sonder om die hoeveelheid te verander. Sien [Vrag wat deur iemand anders gefaktureer word](#freight-billed-by-someone-else) |
 | Debietnota | Haal die teruggestuurde bedrag uit |
-| Produksiebestelling | Die voltooide item se koste is die materiaal wat gebruik is plus enige ander koste wat jy byvoeg. Sien [Stelle en produksie](/inventory/kits-and-production/) |
+| Produksiebestelling | Die voltooide item se koste is die materiaal wat gebruik is plus enige ander koste wat jy byvoeg. Sien [Stelle en produksiebestellings](/inventory/kits-and-production/) |
 | Beginsaldo | Aantal besit × die gemiddelde koste wat jy invoer |
 
 Belasting wat jy kan terugeis, is nie deel van koste nie.
 
 ### Voorbeeld van inkomende vrag
 
-'n Aankoopsfaktuur het twee lyne: item A vir 600 en item B vir 400. Vrag is 100. Merk `Freight-in` en voeg 'n lyn van 100 by.
+'n Aankoopsfaktuur het twee lyne: item A vir 600 en item B vir 400. Vrag is 100. Merk `Freight-in` (Manager se naam vir inkomende vrag) en voeg 'n lyn van 100 by.
 
 - Item A se koste word 600 + 60 = 660.
 - Item B se koste word 400 + 40 = 440.
@@ -133,7 +134,7 @@ Koste van verkope word op die **faktuurdatum** aangeteken (of die kwitansiedatum
 
 ## Die veld Waarderingsmetode
 
-Elke item het 'n `Valuation method` met die keuses `First in, first out`, `Weighted average cost` en `Manual`. Dit teken aan watter metode jy vir die item gebruik en kan as 'n kolom gewys word. `Inventory Cost Correction` bereken 'n bewegende geweegde gemiddelde.
+Elke item het 'n `Valuation method` met die keuses `First in, first out`, `Weighted average cost` en `Manual` (die skerm wys “Handleiding”; bedoel word “met die hand”). Dit teken aan watter metode jy vir die item gebruik en kan as 'n kolom gewys word. `Inventory Cost Correction` bereken 'n bewegende geweegde gemiddelde.
 
 Die verslag `Inventory Costing Calculation Worksheet` kan jou eindvoorraad op 'n datum waardeer volgens óf eerste in, eerste uit óf geweegde gemiddelde. Dit is 'n berekeningshulpmiddel en verander nie jou rekeninge nie.
 

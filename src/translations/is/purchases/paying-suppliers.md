@@ -1,6 +1,7 @@
 ---
 title: "Greiðslur til birgja"
 description: "Skráðu greiðslu reikninga frá birgjum, hlutagreiðslur, fyrirframgreiðslur og jöfnun á móti kröfum."
+sourceHash: "f6985db32757"
 ---
 Þegar þú greiðir reikning frá birgi skráir þú greiðslu á lykilinn `Accounts payable`. Kostnaðurinn var talinn þegar þú skráðir innkaupareikninginn, svo greiðslan má ekki fara aftur á gjaldalykil.
 
@@ -8,7 +9,7 @@ description: "Skráðu greiðslu reikninga frá birgjum, hlutagreiðslur, fyrirf
 
 1. Opnaðu innkaupareikninginn með `View`.
 2. Smelltu á `Copy to` → `New Payment`.
-3. Manager fyllir út birginn, lykilinn, reikninginn og ógreiddu stöðuna. Stilltu reitinn `Date` og veldu í reitnum `Paid from` bankareikninginn eða sjóðinn sem greitt er af.
+3. Manager fyllir út birginn, lykilinn, reikninginn og eftirstöðvarnar. Stilltu reitinn `Date` og veldu í reitnum `Paid from` bankareikninginn eða sjóðinn sem greitt er af.
 4. Smelltu á `Create`.
 
 ## Lengri leiðin

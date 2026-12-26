@@ -2,6 +2,7 @@
 title: "Pasirinktinės ataskaitos ir išplėstinės užklausos"
 navTitle: "Pasirinktinės ataskaitos"
 description: "Susikurkite savo ataskaitą iš didžiosios knygos arba savo bet kurio sąrašo rodinį, pasirinkdami stulpelius, filtrus, rikiavimą ir grupavimą."
+sourceHash: "1ab2f21e90d6"
 ---
 Kai į jūsų klausimą neatsako nė viena integruotoji ataskaita, Manager turi du įrankius, kuriais galite susikurti savo. Abu sudaryti iš tų pačių keturių blokų:
 

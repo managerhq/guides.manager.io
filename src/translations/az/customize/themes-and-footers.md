@@ -1,6 +1,7 @@
 ---
 title: "Mövzular və altyazılar"
 description: "Fakturaların və digər sənədlərin görünüşünü dəyişin, aşağı hissəyə bank rekvizitləri və şərtlər kimi mətn əlavə edin."
+sourceHash: "6bffc3093548"
 ---
 Çap olunmuş sənədin görünüşünü üç şey müəyyən edir:
 
@@ -14,7 +15,7 @@ description: "Fakturaların və digər sənədlərin görünüşünü dəyişin,
 
 ## Təşkilat haqqında məlumatlar
 
-`Settings` → `Business Details`. Adınızı və ünvanınızı daxil edin, `Image` sahəsinə loqonuzu əlavə edin. Onlar hər sənəddə görünür.
+`Settings` → `Business Details`. Adınızı və ünvanınızı daxil edin, `Image` xanasına loqonuzu əlavə edin. Onlar hər sənəddə görünür.
 
 ## Altyazılar
 
@@ -28,9 +29,9 @@ Altyazı sənədin aşağısında çap olunan mətn blokudur. Tipik altyazılar:
 ### Altyazı yaratmaq
 
 1. `Settings` → `Footers` bölməsinə keçin.
-2. Sənəd növünü seçin: satış fakturaları, satış təklifləri, alış sifarişləri, hesablanmış əmək haqları və s. Hər növün öz siyahısı var.
+2. Sənəd növünü seçin: satış fakturaları, satış təklifləri, alış sifarişləri, əmək haqqı vərəqələri və s. Hər növün öz siyahısı var.
 3. `New Footer` düyməsini klikləyin.
-4. Özünüz üçün `Name` sahəsində ad yazın və `Content` sahəsini doldurun.
+4. Özünüz üçün `Name` xanasında ad yazın və `Content` xanasını doldurun.
 
 `Content` sadə mətn və ya HTML ola bilər. Formada daxil edə biləcəyiniz birləşdirmə teqləri sadalanır: bunlar sənəd çap olunanda sənəddəki dəyərlərlə əvəz olunan yertutanlardır.
 
@@ -41,14 +42,14 @@ Sadə mətndə sətir keçidləri saxlanılır. HTML isə görünüşü idarə e
 | Kiçik boz şriftlə şərtlər | `<span style="font-size: 8px; color: #999999">Payment is due upon presentation of invoice.</span>` |
 | İmza üçün boş çərçivə | `<div style="border: 1px solid #000; width: 200px; height: 40px"></div>` |
 
-Bank rekvizitləri və şərtlər kimi hər sənəddə eyni olan mətn üçün altyazıdan istifadə edin. Sənəddən sənədə dəyişən məlumat üçün [fərdi xənadan](/customize/custom-fields/) istifadə edin. Formatlaşdırılmış mətni təsvirə və ya mətn tipli fərdi xənaya deyil, altyazıya yazın: təsvir və xəna yazıldığı kimi çap olunur, ona görə oradakı HTML kod kimi görünür.
+Bank rekvizitləri və şərtlər kimi hər sənəddə eyni olan mətn üçün altyazıdan istifadə edin. Sənəddən sənədə dəyişən məlumat üçün [fərdi xanadan](/customize/custom-fields/) istifadə edin. Formatlaşdırılmış mətni təsvirə və ya mətn tipli fərdi xanaya deyil, altyazıya yazın: təsvir və xana yazıldığı kimi çap olunur, ona görə oradakı HTML kod kimi görünür.
 
 ### Altyazıdan istifadə etmək
 
-Sənəddə onu `Footers` sahəsində seçin. Birdən çox altyazı seçə bilərsiniz: onlar ardıcıl çap olunur.
+Sənəddə onu `Footers` xanasında seçin. Birdən çox altyazı seçə bilərsiniz: onlar ardıcıl çap olunur.
 
 
-Altyazının həmin növdən olan hər yeni sənəddə olması üçün onu vərəqdəki `Form Defaults` vasitəsilə təyin edin: `Sales Invoices` vərəqini açın, `Form Defaults` düyməsini klikləyin, altyazını seçin və `Update` düyməsini klikləyin.
+Altyazının həmin növdən olan hər yeni sənəddə olması üçün onu tabdakı `Form Defaults` vasitəsilə təyin edin: `Sales Invoices` tabını açın, `Form Defaults` düyməsini klikləyin, altyazını seçin və `Update` düyməsini klikləyin.
 
 ### Altyazılarda şəkillər
 
@@ -69,8 +70,8 @@ Yuxarı paneldə `Extensions` bölməsini açın və mövzular əlavəsini tapı
 ### Öz mövzunuzu yaratmaq
 
 1. `Settings` → `Themes` bölməsinə keçin və `New Theme` düyməsini klikləyin.
-2. `Name` sahəsində ona ad verin.
-3. `Template` sahəsində dizayn saxlanılır. Yeni mövzu işlək bir karkasla başlayır.
+2. `Name` xanasında ona ad verin.
+3. `Template` xanasında dizayn saxlanılır. Yeni mövzu işlək bir karkasla başlayır.
 
 Mövzu öz üslubları və skripti olan tam bir HTML səhifəsidir. Sənəd göstəriləndə səhifə sənədin məlumatlarını yükləyir və onları yerləşdirir. Karkasdakı şərhlər məlumatları təsvir edir və karkası istədiyiniz dizaynın təsviri ilə birlikdə süni intellekt köməkçisinə verməyi təklif edir; bu, HTML öyrənmədən mövzu əldə etməyin praktik yoludur.
 
@@ -79,9 +80,9 @@ Köhnə versiyalarda Liquid şablon dilində yazılmış mövzular (onları `{{ 
 ### Mövzunu tətbiq etmək
 
 - Bir sənəddə: `Custom theme` seçimini işarələyin və mövzunu seçin.
-- Bir növdən olan hər yeni sənəddə: onu həmin vərəqdəki `Form Defaults` vasitəsilə təyin edin.
+- Bir növdən olan hər yeni sənəddə: onu həmin tabdakı `Form Defaults` vasitəsilə təyin edin.
 
-Mövzunun öz önbaxışı yoxdur. Həmin mövzudan istifadə edən bir sənədi brauzerin ikinci vərəqində açıq saxlayın və hər dəyişiklikdən sonra onu yeniləyin.
+Mövzunun öz önbaxışı yoxdur. Həmin mövzudan istifadə edən bir sənədi brauzerin ikinci tabında açıq saxlayın və hər dəyişiklikdən sonra onu yeniləyin.
 
 ## Sənəddə nə görünür
 

@@ -1,6 +1,7 @@
 ---
 title: "Bank üzləşdirməsi"
 description: "Qeydlərinizin bank çıxarışı ilə üst-üstə düşdüyünü sübut edin, düşmədikdə isə fərqi tapın."
+sourceHash: "27eb22e19144"
 ---
 Üzləşdirmə Manager-dəki qalığın eyni tarixə bank çıxarışınızdakı qalıqla üst-üstə düşdüyünü yoxlamaq deməkdir; Manager ekranda bunu «tutuşdurma» adlandırır. O, çatışmayan əməliyyatları, təkrar yazıları, səhv məbləğləri və səhv hesaba yazılmış əməliyyatları üzə çıxarır. Bunu hər hesab üçün, hər dəfə çıxarış gəldikdə edin.
 
@@ -60,7 +61,7 @@ Siyahını çıxarışla müqayisə edin.
 | Nə tapırsınız | Düzəliş |
 |---|---|
 | Çıxarışda olan, lakin Manager-də olmayan sətir | Çatışmayan mədaxili və ya ödəməni daxil edin. Adətən bunlar bank haqları və faizlər olur |
-| Manager-də olan, lakin çıxarışda olmayan əməliyyat | Hələ banka çatmayıbsa, onu redaktə edin və `Cleared` sahəsində tarixsiz `On a later date` seçin ki, gözləmədə olsun. Ümumiyyətlə olmamalıdırsa, silin |
+| Manager-də olan, lakin çıxarışda olmayan əməliyyat | Hələ banka çatmayıbsa, onu redaktə edin və `Cleared` xanasında tarixsiz `On a later date` seçin ki, gözləmədə olsun. Ümumiyyətlə olmamalıdırsa, silin |
 | Eyni əməliyyat iki dəfə | Birini silin |
 | Fərqli məbləğ | Manager-dəki məbləği düzəldin |
 | Məbləğ düzgün, hesab səhv | Əməliyyatı redaktə edin və düzgün bank hesabını seçin |
@@ -80,7 +81,7 @@ Səbəbi aradan qaldırdıqdan sonra vəziyyət özü `Reconciled` olur. Üzlə�
 
 28 iyunda yazılmış və bankın 3 iyulda icra etdiyi çek hər iki yerdə düzgündür:
 
-- Uçotunuzda pul 28 iyunda çıxıb. İyunun mənfəət və zərər hesabatı və 30 iyun tarixinə balans hesabatı onu əhatə edir.
+- Uçotunuzda pul 28 iyunda çıxıb. İyunun mənfəət və zərər hesabatı və 30 iyun tarixinə mühasibat balansı onu əhatə edir.
 - 30 iyun tarixli çıxarışda o görünmür. Onun bankdan keçmə tarixi 3 iyuldur, buna görə 30 iyun üzləşdirməsi onu nəzərə almır.
 
 Məhz buna görə hesabda `Can have pending transactions` işarələnməlidir: bu, hər əməliyyata öz tarixindən ayrı bankdan keçmə tarixi verir.
@@ -91,4 +92,4 @@ Məhz buna görə hesabda `Can have pending transactions` işarələnməlidir: b
 
 ## Üzləşdirmədən sonra
 
-`Bank and Cash Accounts` tabında tarix `Last Bank Reconciliation` sütununda göstərilir. Bütöv bir dövr üzləşdirilib yoxlanıldıqdan sonra [kilidləmə tarixini](/accountants/lock-date/) təyin etməyi nəzərdən keçirin.
+`Bank and Cash Accounts` tabında tarix `Last Bank Reconciliation` sütununda göstərilir. Bütöv bir dövr üzləşdirilib yoxlanıldıqdan sonra [qadağa tarixini](/accountants/lock-date/) təyin etməyi nəzərdən keçirin.

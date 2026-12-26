@@ -1,6 +1,7 @@
 ---
 title: "Stelle en produksiebestellings"
 description: "Verkoop verskeie items as een bondel, en omskep materiaal in voltooide goedere."
+sourceHash: "874ed90b192b"
 ---
 Twee funksies hanteer items wat uit ander items bestaan. Hulle verskil op een manier: 'n **stel** is nooit self in voorraad nie, en 'n **produksiebestelling** maak 'n nuwe item wat wel in voorraad is.
 

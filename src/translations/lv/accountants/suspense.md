@@ -1,6 +1,7 @@
 ---
 title: "Pagaidu konts „Aizkavēšanās”"
 description: "Kas ir pagaidu konts „Aizkavēšanās”, kas tajā ieliek summas un kā to iztukšot."
+sourceHash: "a7119c5a9774"
 ---
 `Suspense` ir pagaidu konts, kurā Manager ieliek summu, ja nezina, kur tā pieder. Tas ļauj saglabāt nepabeigtu darbu, grāmatvedībai nezaudējot līdzsvaru.
 

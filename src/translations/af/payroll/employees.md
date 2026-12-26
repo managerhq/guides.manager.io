@@ -1,6 +1,7 @@
 ---
 title: "Werknemers"
 description: "Voeg die mense by wat jy betaal, en verstaan die saldo wat Manager vir elkeen hou."
+sourceHash: "8b2e4ff1237c"
 ---
 Die oortjie `Employees` bevat die mense op jou betaalstaat. Vir elkeen hou Manager 'n lopende saldo: wat die besigheid aan hulle skuld, of wat hulle aan die besigheid skuld.
 

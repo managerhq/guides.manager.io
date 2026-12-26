@@ -1,6 +1,7 @@
 ---
 title: "Bütün hesabatlar"
 description: "Bütün daxili hesabatlar, Hesabatlar tabındakı kimi qruplaşdırılmış halda; hər birinin nə göstərdiyi və nə vaxt istifadə edilməli olduğu."
+sourceHash: "c36742b912e4"
 ---
 `Reports` tabı hesabatları başlıqlar altında qruplaşdırır. Hesabat yalnız aid olduğu funksiya istifadə edildikdə görünür: ehtiyat hesabatları `Inventory Items` tabı aktiv olduqda, vergi hesabatları isə vergi kodunuz olduqda görünür.
 
@@ -45,7 +46,7 @@ Bax: [Büdcələr və təxminlər](/reports/financial-statements/#budgets-and-fo
 
 | Hesabat | Nə göstərir |
 |---|---|
-| `Tax Audit` | Hər vergi kodu üzrə xalis məbləğlər və vergi, təfsilata keçidlə |
+| `Tax Audit` | Hər vergi kodu üzrə xalis məbləğlər və vergi, təfərrüata keçidlə |
 | `Tax Summary` | Hər kod üzrə yığılmış və ödənilmiş vergi və onların fərqi |
 | `Tax Totals` | Hər kod üzrə vergisiz yekun, vergi və vergi daxil yekun |
 | `Tax Reconciliation` | Vergi hesabları üzrə hərəkət |
@@ -92,7 +93,7 @@ Bax: [Vergi hesabatları](/tax/tax-reports/).
 | `Inventory Costing Calculation Worksheet` | Seçilmiş qiymətləndirmə metodu ilə son miqdar və dəyər |
 | `Inventory Quantity by Location` | Hər anbar üzrə anbarda olan miqdar |
 
-Bax: [Ehtiyatların əsasları](/inventory/basics/).
+Bax: [Mal-materialların əsasları](/inventory/basics/).
 
 ## Əsas Vəsaitlər və Qeyri-Maddi Aktivlər
 
@@ -107,8 +108,8 @@ Bax: [Ehtiyatların əsasları](/inventory/basics/).
 
 | Hesabat | Nə göstərir |
 |---|---|
-| `Employee Summary` | Hər işçi üzrə hesablanmış əmək haqqı yekunları |
-| `Employee Statements (Transactions)` | Bir işçi üzrə hesablanmış əmək haqları və ödəmələr |
+| `Employee Summary` | Hər işçi üzrə əmək haqqı vərəqələrinin yekunları |
+| `Employee Statements (Transactions)` | Bir işçi üzrə əmək haqqı vərəqələri və ödəmələr |
 | `Payslip Summary` | Hər əmək haqqı maddəsi üzrə yekunlar |
 | `Payslip Totals per Item and Employee` | Hər maddə üzrə yekunlar, işçilər üzrə bölünməklə |
 

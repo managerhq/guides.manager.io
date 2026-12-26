@@ -2,6 +2,7 @@
 title: "Kas nav ne ieņēmumi, ne izdevumi"
 navTitle: "Ne ieņēmumi, ne izdevumi"
 description: "Aizdevumi, īpašnieka nauda, iekārtas, krājumi, iekasētais nodoklis un pārskaitījumi starp kontiem. Kur katram ir vieta un kā to reģistrēt programmā Manager."
+sourceHash: "e14ef41f7fbe"
 ---
 Vairums kļūdu maza uzņēmuma grāmatvedībā rodas tāpēc, ka peļņas vai zaudējumu aprēķinā tiek ierakstīts kaut kas, kam jābūt bilancē. Ienākoša nauda izskatās pēc ieņēmumiem. Izejoša nauda izskatās pēc izdevumiem. Bieži tā nav ne viens, ne otrs.
 

@@ -1,8 +1,9 @@
 ---
 title: "Activos fixos e depreciación"
 description: "Rexistra equipos, vehículos e edificios, reparte o seu custo entre os anos en que os usas e ocúpate de vendelos ou desbotalos."
+sourceHash: "60f9b8881bfa"
 ---
-Un activo fixo é algo que o negocio compra para usalo durante varios anos: un vehículo, unha máquina, un ordenador, mobles, un edificio. O seu custo non é un gasto do ano en que o compras. Repártese ao longo da súa vida útil. A parte que se imputa cada ano chámase **depreciación**.
+Un activo fixo é algo que a empresa compra para usalo durante varios anos: un vehículo, unha máquina, un ordenador, mobles, un edificio. O seu custo non é un gasto do ano en que o compras. Repártese ao longo da súa vida útil. A parte que se imputa cada ano chámase **depreciación**.
 
 ::: owner
 Compras unha furgoneta por 20,000 e esperas usala cinco anos. Se os 20,000 enteiros fosen contra o beneficio deste ano, este ano parecería pésimo e os catro seguintes parecerían demasiado bos, aínda que a furgoneta traballou igual en todos. A depreciación impútalle unha parte a cada ano.
@@ -42,7 +43,7 @@ No pagamento ou na factura de compra do activo:
 2. Escolle o activo no campo `Fixed asset` que aparece.
 3. Introduce o importe.
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Activos fixos, a custo (Furgoneta de repartición) | 20,000.00 | |
 | Efectivo e equivalentes de efectivo | | 20,000.00 |
@@ -78,7 +79,7 @@ Activa `Depreciation Entries`. Fai clic en `New Depreciation Entry`.
 | `Reference`, `Description` | Opcionais |
 | Liñas | `Fixed asset` e `Amount` para cada activo |
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Activos fixos - depreciación | 4,000.00 | |
 | Activos fixos, depreciación acumulada (Furgoneta de repartición) | | 4,000.00 |
@@ -145,14 +146,14 @@ A furgoneta custou 20,000 e ten 12,000 de depreciación acumulada, así que o se
 
 O recibo:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Efectivo e equivalentes de efectivo | 9,500.00 | |
 | Activos fixos, a custo (Furgoneta de repartición) | | 9,500.00 |
 
 A baixa, feita por Manager:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Activos fixos, depreciación acumulada (Furgoneta de repartición) | 12,000.00 | |
 | Activos fixos, a custo (Furgoneta de repartición) | | 10,500.00 |
@@ -177,4 +178,4 @@ Se esas normas esixen que o activo siga en uso durante un número de anos, léva
 
 ## Elementos de pouco valor
 
-A maioría dos negocios fixan un limiar por debaixo do cal unha compra é simplemente un gasto, aínda que dure anos: unha grampadora, unha cadeira. As túas normas fiscais poden fixar ese limiar por ti.
+A maioría das empresas fixan un limiar por debaixo do cal unha compra é simplemente un gasto, aínda que dure anos: unha grampadora, unha cadeira. As túas normas fiscais poden fixar ese limiar por ti.

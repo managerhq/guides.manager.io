@@ -1,6 +1,7 @@
 ---
 title: "Računi nabavke"
 description: "Unesite račune koje vam šalju dobavljači, kako bi trošak bio uračunat na pravi datum i kako biste znali koliko dugujete."
+sourceHash: "27d4f869ecb0"
 ---
 Račun nabavke je račun dobavljača koji ćete platiti kasnije. Ne izrađujete ga vi, nego dobavljač. Unosite ga u Manager kako bi vaše knjige pokazivale trošak i dug.
 
@@ -24,7 +25,7 @@ Redovi:
 | Kolona | Šta unijeti |
 |---|---|
 | `Item` | Artikal zaliha ili stavka izvan inventara, ako ih koristite. Stavke izvan inventara služe i za nabavku: za nešto što redovno kupujete dodijelite stavci konto nabavke i cijenu pod `Settings` → `Non-inventory Items`, pa se njenim izborom red sam popuni |
-| `Account` | Šta je kupljeno: konto troškova ili imovina kao što je `Fixed assets, at cost` |
+| `Account` | Šta je kupljeno: konto rashoda ili imovina kao što je `Fixed assets, at cost` |
 | `Description` | Pojedinosti, nije obavezno |
 | `Qty`, `Unit price` | Količina i cijena po komadu |
 | `Discount` | Ako je kolona za popust uključena |
@@ -71,7 +72,7 @@ Ako red sadrži artikal zaliha, iznos ide na `Inventory on hand` umjesto na tro�
 
 | Račun je za | Konto |
 |---|---|
-| Tekući trošak: zakup, struja, telefon, popravke | Konto troškova |
+| Tekući trošak: zakup, struja, telefon, popravke | Konto rashoda |
 | Robu za daljnju prodaju koju vodite kao zalihe | Izaberite artikal zaliha u redu |
 | Opremu, vozila, namještaj | `Fixed assets, at cost`, a zatim sredstvo. Sredstvo prvo izradite na kartici `Fixed Assets` |
 | Nešto što ćete prefakturisati kupcu | `Billable expenses`, a zatim kupac. Pogledajte [Naplativo vrijeme i troškovi](/sales/billable-time/) |

@@ -1,6 +1,7 @@
 ---
 title: "Nodoklis darījumos"
 description: "Nodokļu koda piešķiršana rindai, summas ar nodokli un bez nodokļa un tas, kā izvēles rūtiņa atšķiras dažādos dokumentos."
+sourceHash: "faf4d62d41a2"
 ---
 Tiklīdz jums ir vismaz viens [nodokļu kods](/tax/tax-codes/), darījumu rindās parādās kolonna `Tax Code`. Izvēlieties rindā kodu, un Manager aprēķinās šīs rindas nodokli.
 
@@ -25,7 +26,7 @@ Te daudzi kļūdās.
 
 | Dokuments | Summas tiek uzskatītas par | Lai to mainītu, atzīmējiet |
 |---|---|---|
-| Pārdošanas piedāvājumi, pasūtījumi un rēķini; kredītrēķini (ekrānā „Kredīta piezīmes”) | Summām **bez** nodokļa | `Amounts are tax inclusive` |
+| Pārdošanas piedāvājumi, pasūtījumi un rēķini; kredītrēķini (ekrānā „Kredīta Piezīmes”) | Summām **bez** nodokļa | `Amounts are tax inclusive` |
 | Pirkuma piedāvājumi, pasūtījumi un rēķini; debeta piezīmes | Summām **bez** nodokļa | `Amounts are tax inclusive` |
 | Izdevumu prasības | Summām **bez** nodokļa | `Amounts are tax inclusive` |
 | Kvītis (cilne „Ieņēmumi”) un maksājumi | Summām **ar** nodokli | `Amounts are tax exclusive` |

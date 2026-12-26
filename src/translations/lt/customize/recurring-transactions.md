@@ -1,6 +1,7 @@
 ---
 title: "Pasikartojančios operacijos"
 description: "Nustatykite pasikartojančias pardavimo ir pirkimo sąskaitas faktūras, algalapius ir žurnalo įrašus ir kiekvieną laikotarpį sukurkite juos keliais spustelėjimais."
+sourceHash: "1a0ba54e5fab"
 ---
 Kai kurios operacijos kiekvieną mėnesį būna tos pačios: nuoma, sąskaita faktūra už nuolatines paslaugas, atlyginimas, paskolos įmoka. Pasikartojanti operacija (Manager ekrane – „Pasikartojančios transakcijos“) yra šablonas su tvarkaraščiu. Kai ateina jos terminas, Manager jums primena ir sukuria dokumentą už jus.
 

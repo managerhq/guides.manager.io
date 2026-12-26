@@ -1,8 +1,9 @@
 ---
 title: "Hesablar planı"
 description: "Hesablarınızın siyahısını necə qurmaq olar. Qruplar, aralıq yekunlar, Manager-in özü əlavə etdiyi hesablar və planın quruluşunun hesabatlarınızı necə müəyyən etdiyi."
+sourceHash: "ec0c81c82ef0"
 ---
-Hesablar planı əməliyyatlarınızın bölüşdürüldüyü hesabların siyahısıdır. Manager-də o, həm də `Summary` vərəqinizin, balans hesabatınızın və mənfəət və zərər hesabatınızın quruluşudur: burada təyin etdiyiniz ardıcıllıq onların göstərildiyi ardıcıllıqdır.
+Hesablar planı əməliyyatlarınızın bölüşdürüldüyü hesabların siyahısıdır. Manager-də o, həm də `Summary` tabınızın, mühasibat balansınızın və mənfəət və zərər hesabatınızın quruluşudur: burada təyin etdiyiniz ardıcıllıq onların göstərildiyi ardıcıllıqdır.
 
 Onu `Settings` → `Chart of Accounts` altında açın.
 
@@ -31,7 +32,7 @@ Hesabatlarınızın sizə nə deyə biləcəyini hesablar planı müəyyən edir
 - **Nəyin hara getdiyini yazın.** Hər hesab üçün ona hansı əməliyyatların aid olduğunu deyən bir sətir sizdən sonra uçotu aparacaq şəxsə kömək edir.
 
 ::: tip Sınaq təşkilatında yoxlayın
-İkinci bir təşkilat yaradın, hesablar planını orada qurun və bir neçə tipik əməliyyat daxil edin. `Summary` vərəqinə və hesabatlara baxın. Sınaq təşkilatını atmaq real uçotu yenidən qurmaqdan asandır.
+İkinci bir təşkilat yaradın, hesablar planını orada qurun və bir neçə tipik əməliyyat daxil edin. `Summary` tabına və hesabatlara baxın. Sınaq təşkilatını atmaq real uçotu yenidən qurmaqdan asandır.
 :::
 
 ## Gəlir və ya xərc hesabı əlavə edin
@@ -80,7 +81,7 @@ Balans hesabı yaratmazdan əvvəl yoxlayın ki, Manager-də bunun üçün artı
 
 | Nə üçün | Adi hesab əvəzinə bundan istifadə edin |
 |---|---|
-| Bank hesabları, nağd pul, kredit kartları | `Bank and Cash Accounts` vərəqi |
+| Bank hesabları, nağd pul, kredit kartları | `Bank and Cash Accounts` tabı |
 | Alıcıların sizə borclu olduğu pul | `Customers` və `Sales Invoices` |
 | Təchizatçılara borclu olduğunuz pul | `Suppliers` və `Purchase Invoices` |
 | Avadanlıq və nəqliyyat vasitələri | `Fixed Assets` |
@@ -120,12 +121,12 @@ Daxili hesab yalnız onun funksiyasında bir qeyd olanda yaranır. Onu işə ba�
 
 ## Sıraya düzün
 
-Hesabları və qrupları yerdəyişmək üçün hər sətirdəki oxlardan istifadə edin. Buradakı ardıcıllıq `Summary` vərəqindəki və maliyyə hesabatlarındakı ardıcıllıqdır. Adətən aktivlər ən likviddən ən az likvidə doğru (bank, debitor borcları, mal-materiallar, əsas vəsaitlər), öhdəliklər isə ödəmə müddəti ən yaxın olandan ən uzaq olana doğru düzülür.
+Hesabları və qrupları yerdəyişmək üçün hər sətirdəki oxlardan istifadə edin. Buradakı ardıcıllıq `Summary` tabındakı və maliyyə hesabatlarındakı ardıcıllıqdır. Adətən aktivlər ən likviddən ən az likvidə doğru (bank, debitor borcları, mal-materiallar, əsas vəsaitlər), öhdəliklər isə ödəmə müddəti ən yaxın olandan ən uzaq olana doğru düzülür.
 
 ## Planı sonradan dəyişmək
 
 - Hesabın **adını dəyişmək və ya onu köçürmək** istənilən vaxt təhlükəsizdir. Əvvəlki dövrlərin hesabatları yeni adı və yeri istifadə edir, çünki baş kitab hər dəfə yenidən hesablanır.
-- İki hesabı **birləşdirmək**: birləşdirmə düyməsi yoxdur. Əməliyyatları bir hesabdan digərinə köçürmək üçün əməliyyatların olduğu vərəqlərdə `Batch Recode` funksiyasından və ya axtarıb yenidən kodlaşdırmadan istifadə edin, sonra boş qalan hesabı silin. Bax: [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/).
+- İki hesabı **birləşdirmək**: birləşdirmə düyməsi yoxdur. Əməliyyatları bir hesabdan digərinə köçürmək üçün əməliyyatların olduğu tablarda `Batch Recode` funksiyasından və ya axtarıb yenidən kodlaşdırmadan istifadə edin, sonra boş qalan hesabı silin. Bax: [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/).
 - Hesabı **silmək** yalnız ondan heç nə istifadə etmədikdə mümkündür. Əks halda onu `Inactive` kimi işarələyin.
 
 ## Hazır hesablar planları

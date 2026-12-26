@@ -1,6 +1,7 @@
 ---
 title: "Transaksies in buitelandse geldeenhede"
 description: "Fakture, kwitansies, betalings en oorplasings waarby 'n buitelandse geldeenheid betrokke is, insluitend die betaling van 'n buitelandse faktuur uit 'n bankrekening in die basisgeldeenheid."
+sourceHash: "0b6732fe6993"
 ---
 Om 'n transaksie in 'n buitelandse geldeenheid in te voer is dieselfde as om enige ander een in te voer, met een of twee ekstra velde. Watter velde verskyn, hang af van die geldeenhede van die betrokke partye en rekeninge.
 

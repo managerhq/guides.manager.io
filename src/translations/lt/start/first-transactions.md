@@ -1,6 +1,7 @@
 ---
 title: "Pirmosios operacijos"
 description: "Pusvalandžio apžvalga žingsnis po žingsnio. Pridėkite banko sąskaitą, užregistruokite mokėjimą ir įplauką, išrašykite sąskaitą faktūrą klientui, gaukite apmokėjimą ir perskaitykite rezultatą skirtuke „Santrauka“."
+sourceHash: "a1d2e2c4a81c"
 ---
 Šioje apžvalgoje su nauja, tuščia įmone atliekami veiksmai, kuriuos dauguma įmonių atlieka kiekvieną savaitę. Jei norite, naudokite bandomąją įmonę: ekrane `Businesses` sukurkite įmonę pavadinimu „Praktika“, o vėliau ją pašalinkite. Žr. [Pasipraktikuokite bandomojoje įmonėje](/start/practice-business/).
 

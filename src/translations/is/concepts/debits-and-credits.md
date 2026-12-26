@@ -1,6 +1,7 @@
 ---
 title: "Debet og kredit"
 description: "Hvað orðin tvö þýða, ein regla sem nær yfir öll tilvik og spurningaleikur til að festa hana í minni."
+sourceHash: "a68ec4320b0d"
 ---
 Debet og kredit eru tvær hliðar hverrar færslu. Fólki finnst þau ruglingsleg vegna þess að í daglegu tali eru orðin notuð öðruvísi („við kreditfærðum reikninginn þinn“ hljómar eins og góðar fréttir). Í bókhaldi merkja þau hvorki gott né slæmt. Þau eru aðeins **vinstri** og **hægri**.
 

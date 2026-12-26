@@ -1,6 +1,7 @@
 ---
 title: "Email"
-description: "Šaljite račune, izvode kupaca i platne liste direktno iz Managera. Podešavanje email servera i pisanje predložaka."
+description: "Šaljite fakture, izvode kupaca i platne liste direktno iz Managera. Podešavanje email servera i pisanje predložaka."
+sourceHash: "ade6c2793dca"
 ---
 Kada je email podešen, na dokumentima i izvještajima pojavljuje se dugme `Email`. Klikom na njega otvara se poruka s dokumentom u prilogu kao PDF, spremna za slanje.
 
@@ -30,7 +31,7 @@ Opcije:
 - `Receive email replies at a different address than you send from`.
 - `Do not verify TLS certificate`: samo za vlastiti email server sa samopotpisanim certifikatom. Za Gmail, Outlook i druge pružaoce usluga ostavite neoznačeno.
 
-Vaš pružalac usluge može ograničiti broj poruka koje možete poslati dnevno. Ako šaljete mnogo poruka ili želite račune držati odvojeno od lične pošte, za Manager koristite poseban sandučić ili servis za prosljeđivanje pošte.
+Vaš pružalac usluge može ograničiti broj poruka koje možete poslati dnevno. Ako šaljete mnogo poruka ili želite fakture držati odvojeno od lične pošte, za Manager koristite poseban sandučić ili servis za prosljeđivanje pošte.
 
 ::: warning Gmail, Yahoo, Outlook i prijava u dva koraka
 Pružaoci usluga koji koriste potvrdu u dva koraka ovdje neće prihvatiti vašu uobičajenu lozinku. U sigurnosnim postavkama svog email naloga kreirajte **lozinku za aplikaciju** i upotrijebite nju.
@@ -75,12 +76,12 @@ Svaki predložak ima `Subject` i `Message body`. Oboje i dalje možete promijeni
 Jedna zamjenska oznaka zamjenjuje se pri kreiranju poruke: `{{reference}}`, referentni broj dokumenta. Ukucajte je tačno tako, bez razmaka unutar vitičastih zagrada. Radi i u naslovu i u tekstu poruke.
 
 ::: example Predložak za prodajnu fakturu
-**Naslov poruke:** Račun {{reference}} od Northwind Traders
+**Naslov poruke:** Faktura {{reference}} od Northwind Traders
 
 **Poruka:**
 Poštovani,
 
-u prilogu vam šaljemo račun. Podaci za plaćanje nalaze se na dnu računa.
+u prilogu vam šaljemo fakturu. Podaci za plaćanje nalaze se na dnu fakture.
 
 Hvala vam na saradnji.
 :::
@@ -97,7 +98,7 @@ Evidencija pokazuje da je Manager predao poruku email serveru. Ne govori vam da 
 
 ## Slanje više poruka odjednom
 
-Ne postoji dugme za skupno slanje svih računa emailom. Da biste poslali izvode svim kupcima, otvorite svaki izvod i pošaljite ga. Za skupno štampanje `Batch View` prikazuje više dokumenata na jednoj stranici: pogledajte [Liste i skupni alati](/customize/lists-and-bulk-tools/).
+Ne postoji dugme za skupno slanje svih faktura emailom. Da biste poslali izvode svim kupcima, otvorite svaki izvod i pošaljite ga. Za skupno štampanje `Batch View` prikazuje više dokumenata na jednoj stranici: pogledajte [Liste i skupni alati](/customize/lists-and-bulk-tools/).
 
 ## Ako poruke ne stižu
 

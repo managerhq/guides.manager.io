@@ -1,12 +1,13 @@
 ---
 title: "Təkrarlanan əməliyyatlar"
-description: "Təkrarlanan satış və alış fakturalarını, hesablanmış əmək haqlarını və birbaşa müxabirləşmələri sazlayın və hər dövr onları bir neçə kliklə yaradın."
+description: "Təkrarlanan satış və alış fakturalarını, əmək haqqı vərəqələrini və jurnal yazılışlarını sazlayın və hər dövr onları bir neçə kliklə yaradın."
+sourceHash: "1a0ba54e5fab"
 ---
 Bəzi əməliyyatlar hər ay eyni olur: icarə haqqı, abunə xidməti üzrə faktura, əmək haqqı, kredit üzrə ödəniş. Təkrarlanan əməliyyat qrafiki olan şablondur. Vaxtı çatanda Manager sizə xatırladır və sənədi sizin üçün yaradır.
 
 ## Nə təkrarlana bilər
 
-Satış təklifləri, satış sifarişləri, satış fakturaları, alış sifarişləri, alış fakturaları, mədaxillər, ödəmələr, hesablararası köçürmələr, hesablanmış əmək haqları və birbaşa müxabirləşmələr. Hər biri öz vərəqi aktivləşdirildikdən sonra əlçatan olur.
+Satış təklifləri, satış sifarişləri, satış fakturaları, alış sifarişləri, alış fakturaları, mədaxillər, ödəmələr, hesablararası köçürmələr, əmək haqqı vərəqələri və jurnal yazılışları (Manager-də «Birbaşa Müxabirləşmələr»). Hər biri öz tabı aktivləşdirildikdən sonra əlçatan olur.
 
 ## Yaratmaq
 
@@ -16,7 +17,7 @@ Satış təklifləri, satış sifarişləri, satış fakturaları, alış sifari
 
 ### Qrafik
 
-| Sahə | Mənası |
+| Xana | Mənası |
 |---|---|
 | Növbəti yazılma tarixi | Növbəti sənədin hansı tarixlə yazılacağı |
 | `Every` | Nə qədər tez-tez: ayların, həftələrin və ya günlərin sayı. İllik üçün 12 ay göstərin |
@@ -29,7 +30,7 @@ Formanın qalan hissəsi adi sənəddəki kimidir: alıcı və ya təchizatçı,
 
 Təkrarlanan əməliyyatlar **xəbərsiz yaradılmır**. Manager sizin təsdiqinizi gözləyir ki, xəbəriniz olmadan heç nə uçota yazılmasın və ya alıcıya göndərilməsin.
 
-1. Şablonun növbəti tarixi çatanda müvafiq vərəqin yanında say görünür, vərəqin özündə isə gözləyən təkrarlanan əməliyyatların olduğu barədə bildiriş çıxır.
+1. Şablonun növbəti tarixi çatanda müvafiq tabın yanında say görünür, tabın özündə isə gözləyən təkrarlanan əməliyyatların olduğu barədə bildiriş çıxır.
 2. Gözləyənlərin siyahısını görmək üçün bildirişi klikləyin.
 3. Yaradılmalı olanları işarələyin və `Batch Create` düyməsini klikləyin.
 
@@ -64,6 +65,6 @@ Məbləğ hər dəfə dəyişirsə, məsələn elektrik enerjisi hesabında oldu
 | Satış fakturası | İcarəçilərdən alınan icarə haqqı, abunə xidmətləri, abunəliklər, texniki xidmət müqavilələri |
 | Alış fakturası | İcarə haqqı, lizinq, sığorta haqqının hissələri, proqram təminatı abunəlikləri |
 | Ödəmə | Kredit üzrə ödənişlər, daimi ödəniş tapşırıqları |
-| Hesablanmış əmək haqqı | Sabit maaşlı işçilər |
-| Birbaşa müxabirləşmə | Avans ödənişinin aybaay xərcə silinməsi, aylıq hesablama |
+| Əmək haqqı vərəqəsi | Sabit maaşlı işçilər |
+| Jurnal yazılışı | Avans ödənişinin aybaay xərcə silinməsi, aylıq hesablama |
 | Hesablararası köçürmə | Əmanət hesabına və ya vergi ehtiyatı hesabına müntəzəm köçürmə |

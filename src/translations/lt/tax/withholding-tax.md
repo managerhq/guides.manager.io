@@ -1,6 +1,7 @@
 ---
 title: "Išskaičiuojamasis mokestis"
 description: "Kai klientai privalo išskaičiuoti dalį jums mokėtinos sumos ir sumokėti ją valstybei arba kai jūs privalote tą patį daryti su tiekėjais."
+sourceHash: "342a3184fd9f"
 ---
 Kai kuriose šalyse sąskaitos faktūros mokėtojas privalo išskaičiuoti tam tikrą procentą ir tiekėjo vardu sumokėti jį mokesčių administratoriui. Tiekėjas gauna mažiau pinigų ir pažymą, pagal kurią šį mokestį gali įskaityti.
 

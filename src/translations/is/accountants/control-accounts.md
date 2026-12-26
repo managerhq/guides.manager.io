@@ -1,6 +1,7 @@
 ---
 title: "Safnlyklar"
 description: "Línurnar á efnahagsreikningi sem leggja saman viðskiptamenn, birgja, bankareikninga og aðrar undirbækur, og hvernig þú skiptir þeim upp."
+sourceHash: "9ddcd3f29660"
 ---
 Safnlykill er ein lína á efnahagsreikningi sem stendur fyrir margar einstakar stöður.
 

@@ -1,6 +1,7 @@
 ---
 title: "Pervedimai tarp sąskaitų"
 description: "Perkelkite pinigus tarp savo banko ir grynųjų pinigų sąskaitų taip, kad tai neatrodytų kaip pajamos ar išlaidos."
+sourceHash: "5e8de1d3eefe"
 ---
 Perkėlus pinigus iš vienos savo sąskaitos į kitą, įmonė netampa nei turtingesnė, nei neturtingesnė. Tai neturi būti rodoma kaip pajamos vienoje sąskaitoje ir išlaidos kitoje. Manager tam turi atskirą dokumentą: pervedimą tarp sąskaitų.
 

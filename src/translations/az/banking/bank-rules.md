@@ -1,6 +1,7 @@
 ---
 title: "Bank qaydaları"
 description: "Manager-ə idxal edilmiş bank əməliyyatlarını təsvirlərindəki sözlərə görə sizin əvəzinizə kateqoriyalaşdırmağı öyrədin."
+sourceHash: "aab639849be3"
 ---
 Bank qaydası belə deyir: «idxal edilmiş əməliyyat bu cür görünürsə, onu belə kateqoriyalaşdır». Bir neçə ay qayda yaratdıqdan sonra hər idxalın böyük hissəsi öz-özünə kateqoriyalaşır.
 
@@ -26,7 +27,7 @@ Qaydada ən azı bir təsvir sözü olmalıdır. Heç bir sözü olmayan qayda h
 
 ### Nəticə
 
-| Sahə | Mənası |
+| Xana | Mənası |
 |---|---|
 | `Paid by` və ya `Payee` | Əməliyyata yazılacaq alıcı, təchizatçı və ya başqa ad |
 | Sətirlər | Bir və ya bir neçə sətir; hər birində `Account` və ya `Item`, istəyə görə isə `Description`, `Tax Code` və `Division` |
@@ -78,7 +79,7 @@ Manager ən konkret olanını seçir: təsvir sözlərinin ümumi uzunluğu ən 
 
 - **Unikal olan ən qısa mətndən istifadə edin.** Bank təsvirlərində çox vaxt dəyişən tarixlər və istinad nömrələri olur. `NETFLIX.COM 0412 REF 88213` deyil, `NETFLIX` yazın.
 - **Fərqləndirmək üçün məbləğ şərtindən istifadə edin:** onunla eyni vəsait alana gedən iki fərqli ödənişi, məsələn, aylıq və illik abunəni ayırmaq olar.
-- **Adı qaydaya yazın.** İdxal edilmiş əməliyyatlar alıcı və ya təchizatçı göstərilmədən gəlir. `Paid by` və ya `Payee` sahəsini doldurmağın ən asan yolu qaydadır.
+- **Adı qaydaya yazın.** İdxal edilmiş əməliyyatlar alıcı və ya təchizatçı göstərilmədən gəlir. `Paid by` və ya `Payee` xanasını doldurmağın ən asan yolu qaydadır.
 - **Birdəfəlik əməliyyatlar üçün qayda yaratmayın.** Bir daha təkrarlanmayacaq əməliyyatı `Edit` ilə kateqoriyalaşdırmaq heç vaxt ikinci dəfə istifadə etməyəcəyiniz qayda yaratmaqdan tezdir.
 - **Təklifləri tətbiq etməzdən əvvəl yoxlayın.** `SHELL` sözünə uyğun gələn qayda «SHELLEY CONSULTING» üçün də uyğun gələcək.
 - **Təmizlik aparın.** Artıq işləmədiyiniz təchizatçılar üçün qaydaları qeyri-aktiv kimi işarələyin.

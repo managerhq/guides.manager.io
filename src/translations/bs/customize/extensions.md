@@ -1,6 +1,7 @@
 ---
 title: "Ekstenzije"
 description: "Dodaci koji podešavaju poreze vaše zemlje, grade kontni plan, donose teme za dokumente i još mnogo toga."
+sourceHash: "388f8d754fd8"
 ---
 Ekstenzije dodaju Manageru ono što nije ugrađeno za sve: porezne postavke i prijave za pojedine zemlje, gotove kontne planove, dizajne dokumenata i alate za posebne poslove.
 

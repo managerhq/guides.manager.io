@@ -2,6 +2,7 @@
 title: "Informes de impostos e pagamento do imposto"
 description: "Obtén as cifras para a túa declaración, compróbaas e rexistra o pagamento á administración tributaria."
 navTitle: "Informes de impostos"
+sourceHash: "b35b156167b0"
 ---
 Ao remate de cada período impositivo precisas dúas cousas: as cifras que van na declaración e un rexistro do pagamento ou da devolución.
 
@@ -15,7 +16,7 @@ Están na pestana `Reports`, baixo o título `Tax Codes`, en canto tes un códig
 | `Tax Audit` | Para cada código de imposto: as vendas e compras netas e o imposto, con acceso ao detalle de cada transacción | Comprobar as cifras e responder a preguntas sobre elas |
 | `Tax Totals` | Para cada código de imposto e compoñente: total antes de impostos, imposto, total con impostos incluídos | Declaracións que piden o volume de operacións suxeitas |
 | `Tax Transactions` | Todas as liñas con imposto do período | Unha relación completa, para revisala ou exportala |
-| `Tax Reconciliation` | As contas de impostos: saldo inicial, imposto xerado polos códigos de imposto, pagamentos e devolucións, saldo final | Demostrar que o balance cadra coas túas declaracións |
+| `Tax Reconciliation` | As contas de impostos: saldo inicial, imposto xerado polos códigos de imposto, pagamentos e devolucións, saldo final | Demostrar que o balance de situación cadra coas túas declaracións |
 | `Taxable Sales per Customer` | As vendas suxeitas agrupadas por cliente | Declaracións que relacionan os clientes |
 | `Taxable Purchases per Supplier` | As compras suxeitas agrupadas por provedor | Declaracións que relacionan os provedores |
 
@@ -24,7 +25,7 @@ Están na pestana `Reports`, baixo o título `Tax Codes`, en canto tes un códig
 1. Fai clic no nome do informe e despois en `New Report`.
 2. Introduce o período en `From` e `To`.
 3. Escolle o `Accounting method`:
-   - `Accrual basis`: o imposto conta na data da factura.
+   - `Accrual basis` (criterio de devindicación): o imposto conta na data da factura.
    - `Cash basis`: o imposto conta cando se paga a factura, en proporción ao que se paga.
 4. Fai clic en `Create`.
 
@@ -45,7 +46,7 @@ Cando lle pagas á administración tributaria:
 2. `Paid from`: a túa conta bancaria. `Payee`: `Other`, a administración tributaria.
 3. Liña: `Account` `Tax payable`. Importe: o que pagaches. **Sen código de imposto.**
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Impostos por pagar | 1,850.00 | |
 | Efectivo e equivalentes de efectivo | | 1,850.00 |

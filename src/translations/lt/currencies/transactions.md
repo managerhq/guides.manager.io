@@ -1,6 +1,7 @@
 ---
 title: "Operacijos užsienio valiuta"
 description: "Sąskaitos faktūros, įplaukos, mokėjimai ir pervedimai užsienio valiuta, taip pat užsienio valiuta išrašytos sąskaitos faktūros apmokėjimas iš banko sąskaitos pagrindine valiuta."
+sourceHash: "0b6732fe6993"
 ---
 Operacija užsienio valiuta įvedama taip pat kaip bet kuri kita, tik atsiranda vienas ar du papildomi laukai. Kurie laukai atsiranda, priklauso nuo operacijos dalyvių ir sąskaitų valiutų.
 

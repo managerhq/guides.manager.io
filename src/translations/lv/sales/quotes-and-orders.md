@@ -2,6 +2,7 @@
 title: "Pārdošanas piedāvājumi un pārdošanas pasūtījumi"
 navTitle: "Piedāvājumi un pasūtījumi"
 description: "Nosūtiet piedāvājumu, pārvērtiet to pasūtījumā un pēc tam rēķinā. Kam katrs dokuments paredzēts un ko nozīmē tā statuss."
+sourceHash: "a3e31f9e1ec4"
 ---
 Piedāvājumi un pasūtījumi ir pirms rēķina. Neviens no tiem neietekmē jūsu kontus: tie reģistrē nodomus, nevis pārdošanu.
 

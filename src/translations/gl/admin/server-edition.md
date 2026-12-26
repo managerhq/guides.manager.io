@@ -1,6 +1,7 @@
 ---
 title: "Edición de servidor"
 description: "Executa Manager no teu propio ordenador para que todo o teu equipo poida usalo desde o navegador. Instalación, opcións e mantemento."
+sourceHash: "6dc7d03bb100"
 ---
 A edición de servidor é Manager como un sitio web privado nun ordenador que controlas ti. Todas as persoas do teu equipo ábreno nun navegador web e traballan nas mesmas empresas ao mesmo tempo.
 
@@ -63,7 +64,7 @@ Activa tamén a autenticación de múltiples factores para todos os usuarios.
 
 ## Onde están os datos
 
-No cartafol de datos, que o servidor indica ao arrancar. Por defecto é `Manager.io`, dentro do cartafol Documentos da conta que executa o servidor. Consulta [Mover unha empresa](/admin/moving-data/) para saber que hai dentro.
+No cartafol de datos, que o servidor indica ao arrancar. De forma predeterminada é `Manager.io`, dentro do cartafol Documentos da conta que executa o servidor. Consulta [Mover unha empresa](/admin/moving-data/) para saber que hai dentro.
 
 ## Facer copias de seguridade
 

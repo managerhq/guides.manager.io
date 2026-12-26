@@ -1,6 +1,7 @@
 ---
 title: "Lietotāji un atļaujas"
 description: "Servera un mākoņa izdevumā piešķiriet katram cilvēkam savu pieteikšanās kontu un nosakiet, ko viņš drīkst redzēt un darīt."
+sourceHash: "51271923cc98"
 ---
 Darbvirsmas izdevumā ir viens lietotājs, kurš var darīt visu, un pieteikšanās nav vajadzīga. Cilne `Users` tur tikai paziņo, ka daudzlietotāju piekļuvei vajadzīgs servera vai mākoņa izdevums.
 

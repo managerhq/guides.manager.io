@@ -1,6 +1,7 @@
 ---
 title: "Hvernig fleiri gjaldmiðlar virka"
 description: "Hugmyndirnar að baki erlendum gjaldmiðlum í Manager, með reikningi í evrum sem þú getur gert tilraunir með."
+sourceHash: "e65e509fb28f"
 ---
 Ef þú átt aðeins viðskipti í einum gjaldmiðli geturðu sleppt þessum kafla. Ef þú ert með bankareikning í öðrum gjaldmiðli, eða viðskiptamenn eða birgja þar sem reikningar og greiðslur eru í öðrum gjaldmiðli, skaltu lesa áfram.
 

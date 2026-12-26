@@ -1,6 +1,7 @@
 ---
 title: "Lyklarammi"
 description: "Hvernig þú byggir upp listann yfir bókhaldslyklana þína. Flokkar, millisamtölur, lyklarnir sem Manager bætir við sjálft og hvernig uppsetningin stýrir skýrslunum þínum."
+sourceHash: "ec0c81c82ef0"
 ---
 Lyklaramminn er listinn yfir bókhaldslyklana sem færslurnar þínar eru flokkaðar á. Í Manager er hann líka uppsetningin á flipanum `Summary`, efnahagsreikningnum og rekstrarreikningnum: röðin sem þú ákveður hér er röðin sem þeir birtast í.
 

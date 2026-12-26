@@ -1,8 +1,9 @@
 ---
 title: "Oorplasings tussen rekeninge"
 description: "Skuif geld tussen jou eie bank- en kontantrekeninge sonder dat dit soos inkomste of 'n uitgawe lyk."
+sourceHash: "5e8de1d3eefe"
 ---
-Wanneer jy geld van een van jou rekeninge na 'n ander skuif, word die onderneming nie ryker of armer nie. Dit mag nie as inkomste in die een rekening en as 'n uitgawe in die ander verskyn nie. Manager het 'n dokument daarvoor: die tussenrekening-oorplasing.
+Wanneer jy geld van een van jou rekeninge na 'n ander skuif, word die besigheid nie ryker of armer nie. Dit mag nie as inkomste in die een rekening en as 'n uitgawe in die ander verskyn nie. Manager het 'n dokument daarvoor: die tussenrekening-oorplasing.
 
 Tipiese oorplasings:
 

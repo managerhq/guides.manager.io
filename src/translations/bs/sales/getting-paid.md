@@ -1,6 +1,7 @@
 ---
 title: "Naplata"
 description: "Evidentirajte uplatu kupca po fakturi. Djelimične uplate, jedna uplata za više faktura, avansi i kako Manager sam povezuje uplate s fakturama."
+sourceHash: "1d26f8855b38"
 ---
 Kada kupac plati fakturu, evidentirate priznanicu. Priznanica ide na konto `Accounts receivable`, a ne na konto prodaje: prodaja je već uračunata kada ste izdali fakturu. Ako biste je ponovo evidentirali kao prodaju, bila bi uračunata dva puta.
 

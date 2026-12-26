@@ -2,6 +2,7 @@
 title: "Pagamentos devoltos e anulados"
 description: "Que facer cando o cheque dun cliente se devolve sen pagar ou o banco retira un ingreso que xa tiñas rexistrado."
 navTitle: "Pagamentos devoltos"
+sourceHash: "15e4fd83a520"
 ---
 Rexistraches un recibo dun cliente. Despois o cheque devólvese sen pagar, ou o banco anula o ingreso. O cliente segue debéndoche o diñeiro, e os teus libros teñen que reflectilo.
 
@@ -44,7 +45,7 @@ Conserva o recibo orixinal. Rexistra un pagamento polo diñeiro que saíu:
 | Importe | O importe do cheque |
 | `Description` | Por exemplo «Cheque 1234 devolto sen pagar» |
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar (o cliente) | 550.00 | |
 | Efectivo e equivalentes de efectivo (a conta bancaria) | | 550.00 |

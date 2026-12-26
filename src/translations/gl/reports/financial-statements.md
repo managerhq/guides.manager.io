@@ -1,6 +1,7 @@
 ---
 title: "Estados financeiros"
 description: "Crea unha conta de perdas e ganancias, un balance de situación, un estado de fluxos de efectivo e un estado de cambios no patrimonio neto, con columnas comparativas."
+sourceHash: "3a6493047119"
 ---
 Os estados financeiros son os informes que lles entregas aos propietarios, aos bancos e ás administracións tributarias. Están na pestana `Reports`, baixo `Financial Statements`.
 
@@ -8,18 +9,18 @@ Os estados financeiros son os informes que lles entregas aos propietarios, aos b
 
 Os informes gárdanse, igual que os documentos.
 
-1. Preme no nome dun informe. Verás os informes dese tipo que creaches antes.
-2. Preme `New Report`.
-3. Enche o formulario e preme `Create`.
+1. Fai clic no nome dun informe. Verás os informes dese tipo que creaches antes.
+2. Fai clic en `New Report`.
+3. Enche o formulario e fai clic en `Create`.
 
-O informe calcúlase de novo cada vez que o abres, así que sempre reflicte os teus datos actuais. Para facer a versión deste ano, abre a do ano pasado, preme `Clone` e cambia as datas.
+O informe calcúlase de novo cada vez que o abres, así que sempre reflicte os teus datos actuais. Para facer a versión deste ano, abre a do ano pasado, fai clic en `Clone` e cambia as datas.
 
 O que garda Manager é a definición do informe: as datas, o título, as columnas e as opcións. Non garda as cifras. Diso despréndense dúas cousas:
 
 - Ao eliminar un informe gardado non se perde nada. Podes crealo de novo e obter as mesmas cifras, porque as transaccións seguen intactas.
 - Podes preparar un informe para todo o ano o primeiro día do ano. Cada vez que o abras, mostrará o que vai de ano.
 
-Podes premer en calquera cifra dun informe para ver as transaccións que hai detrás. Desde un informe podes usar `Print`, facer un `PDF`, envialo con `Email` ou usar `Copy to clipboard` para pegalo nunha folla de cálculo.
+Podes facer clic en calquera cifra dun informe para ver as transaccións que hai detrás. Desde un informe podes usar `Print`, facer un `PDF`, envialo con `Email` ou usar `Copy to clipboard` para pegalo nunha folla de cálculo.
 
 ## Opcións que comparten a maioría dos informes
 
@@ -27,7 +28,7 @@ Podes premer en calquera cifra dun informe para ver as transaccións que hai det
 |---|---|
 | `Title`, `Description` | O encabezamento do informe |
 | Columnas | Un ou varios períodos. Mira máis abaixo |
-| `Accounting method` | `Accrual basis` ou `Cash basis`. Consulta [O beneficio non é efectivo](/concepts/profit-vs-cash/) |
+| `Accounting method` | `Accrual basis` (criterio de devindicación) ou `Cash basis` (criterio de caixa). Consulta [O beneficio non é efectivo](/concepts/profit-vs-cash/) |
 | `Rounding` | Arredonda as cifras, por exemplo a unidades enteiras ou a miles |
 | `Groups to collapse` | Mostra un grupo de contas como unha soa liña |
 | `Show account codes` | Mostra os códigos ao lado dos nomes das contas |
@@ -38,7 +39,7 @@ Podes premer en calquera cifra dun informe para ver as transaccións que hai det
 
 Un informe pode ter varias columnas. Cada columna ten as súas propias datas e, nalgúns informes, a súa propia división.
 
-Preme `Add comparative column` para engadir unha. Usos:
+Fai clic en `Add comparative column` para engadir unha. Usos:
 
 | Queres | Columnas |
 |---|---|
@@ -97,7 +98,7 @@ Para cada conta de patrimonio neto ao longo dun período: saldo ao comezo, movem
 
 ## Balance de comprobación e libro maior
 
-Baixo `General Ledger`:
+Baixo `General Ledger` (o libro maior):
 
 | Informe | Mostra |
 |---|---|
@@ -105,7 +106,7 @@ Baixo `General Ledger`:
 | `General Ledger Summary` | Para cada conta: saldo inicial, cargos, aboamentos, saldo final |
 | `General Ledger Transactions` | Todos os apuntamentos, de todas as contas ou dunha soa |
 
-Isto é o que che vai pedir un asesor contable ou un auditor.
+Isto é o que che vai pedir un contable ou un auditor.
 
 ## Estados a partir de cifras que xa tes
 
@@ -126,10 +127,10 @@ Baixo `Forecasts`, na pestana `Reports`, hai dous informes. Funcionan de xeito d
 
 Un orzamento é un plan para un período que comparas co que pasou de verdade. Escríbese no propio informe.
 
-1. Preme `Profit and Loss Statement (Actual vs Budget)` e despois `New Report`.
+1. Fai clic en `Profit and Loss Statement (Actual vs Budget)` e despois `New Report`.
 2. Introduce `From` e `To`, escolle a opción de `Accounting method` e, se o orzamento é para unha soa división, unha `Division`.
 3. Engade unha liña por cada conta de ingresos e de gastos que vaias orzar, co seu importe para o período en `Amount`. Introduce os ingresos como números positivos e os gastos como números negativos.
-4. Se queres, marca `Exclude zero balances` e `Round decimals`. Preme `Create`.
+4. Se queres, marca `Exclude zero balances` e `Round decimals`. Fai clic en `Create`.
 
 O informe mostra as cifras reais e as orzadas, unhas ao lado das outras, para ese período. Un informe contén un único orzamento. Para ter un orzamento por mes, crea o primeiro, despois usa `Clone` para cada mes seguinte e cambia as datas e os importes.
 
@@ -139,7 +140,7 @@ Constrúe primeiro o teu [plan de contas](/accountants/chart-of-accounts/): só 
 
 Unha previsión proxecta os ingresos e os gastos cara ao futuro a partir dun importe inicial e dunha taxa de crecemento.
 
-1. Vai a `Settings` → `Forecasts` e preme `New Forecast`.
+1. Vai a `Settings` → `Forecasts` e fai clic en `New Forecast`.
 2. Introduce en `Date` a data do primeiro importe previsto e escolle en `Repeat` cada canto se repite, desde `Every day` ata `Every year`, ou `Never` para un importe único.
 3. Se se repite, introduce `Growth`: a porcentaxe na que cada importe é maior que o anterior. Usa unha cifra negativa para unha baixada.
 4. Engade unha liña por cada conta co seu importe inicial en `Amount`. Os ingresos son positivos e os gastos, negativos.

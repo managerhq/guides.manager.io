@@ -1,6 +1,7 @@
 ---
 title: "Bankreëls"
 description: "Leer Manager om ingevoerde banktransaksies vir jou te kategoriseer deur woorde in hul beskrywings te herken."
+sourceHash: "aab639849be3"
 ---
 'n Bankreël sê: “wanneer 'n ingevoerde transaksie só lyk, kategoriseer dit só”. Nadat jy 'n paar maande lank reëls opgebou het, kategoriseer die grootste deel van elke invoer homself.
 

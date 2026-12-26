@@ -1,6 +1,7 @@
 ---
 title: "Kapitāla konti"
 description: "Sekojiet tam, cik katrs īpašnieks ir ieguldījis uzņēmumā, izņēmis no tā un nopelnījis."
+sourceHash: "7187821dab87"
 ---
 Kapitāla konts uzskaita viena īpašnieka daļu uzņēmumā. Izmantojiet to individuālajiem komersantiem, personālsabiedrību biedriem un līdzīgu īpašnieku vadītu uzņēmumu dalībniekiem.
 

@@ -2,6 +2,7 @@
 title: "Endursendar og bakfærðar greiðslur"
 description: "Hvað á að gera þegar ávísun viðskiptamanns er endursend ógreidd eða bankinn tekur til baka innlögn sem þú hafðir þegar skráð."
 navTitle: "Endursendar greiðslur"
+sourceHash: "15e4fd83a520"
 ---
 Þú skráðir innborgun frá viðskiptamanni. Síðan er ávísunin endursend ógreidd, eða bankinn bakfærir innlögnina. Viðskiptamaðurinn skuldar þér enn og bókhaldið þitt verður að sýna það.
 

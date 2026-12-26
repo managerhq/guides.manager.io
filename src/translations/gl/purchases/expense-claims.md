@@ -1,20 +1,21 @@
 ---
 title: "Reclamacións de gastos"
-description: "Rexistra os custos do negocio que alguén pagou co seu propio diñeiro e devólvellos."
+description: "Rexistra os custos da empresa que alguén pagou co seu propio diñeiro e devólvellos."
+sourceHash: "c3de8b983313"
 ---
-Un empregado compra papel para a impresora coa súa propia tarxeta. O propietario paga en efectivo, da súa carteira, un xantar de negocios. O negocio non pagou, así que non hai ningún pagamento que rexistrar, pero si hai un gasto, e o negocio débelle agora cartos a esa persoa.
+Un empregado compra papel para a impresora coa súa propia tarxeta. O propietario paga en efectivo, da súa carteira, un xantar de negocios. A empresa non pagou, así que non hai ningún pagamento que rexistrar, pero si hai un gasto, e a empresa débelle agora cartos a esa persoa.
 
 Unha reclamación de gastos rexistra as dúas cousas.
 
-Úsaa tamén para un custo do negocio cargado nunha tarxeta de crédito persoal. Non configures a tarxeta persoal como conta bancaria.
+Úsaa tamén para un custo da empresa cargado nunha tarxeta de crédito persoal. Non configures a tarxeta persoal como conta bancaria.
 
-As reclamacións de gastos serven tamén para as axudas de custo: unha tarifa por quilómetro por usar un coche particular, ou unha axuda diaria para comidas. Non se lle pagou a ningunha tenda, pero o negocio ten un custo e débelle cartos á persoa. Describe a axuda en `Payee` ou en `Description`, por exemplo «Axuda por quilometraxe», e introduce a cantidade e a tarifa na liña.
+As reclamacións de gastos serven tamén para as axudas de custo: unha tarifa por quilómetro por usar un coche particular, ou unha axuda diaria para comidas. Non se lle pagou a ningunha tenda, pero a empresa ten un custo e débelle cartos á persoa. Describe a axuda en `Payee` ou en `Description`, por exemplo «Axuda por quilometraxe», e introduce a cantidade e a tarifa na liña.
 
 Activa `Expense Claims` con `Customize`.
 
 ## Quen pode ser o pagador
 
-| Pagador | Configúrase en | O negocio débelle entón a través de |
+| Pagador | Configúrase en | A empresa débelle entón a través de |
 |---|---|---|
 | Un empregado | Pestana `Employees` | `Employee clearing account` |
 | Un propietario | Pestana `Capital Accounts` | A súa conta de capital |
@@ -44,7 +45,7 @@ Se o custo se lle vai repercutir a un cliente, escolle `Billable expenses` como 
 
 Unha reclamación dun empregado por 66.00 de material de oficina, cun 10% de imposto incluído:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Material de oficina | 60.00 | |
 | Impostos por pagar | 6.00 | |
@@ -57,7 +58,7 @@ Rexistra un pagamento contra a mesma conta na que a reclamación fixo o aboament
 | O pagador era | Liña do pagamento |
 |---|---|
 | Un empregado | `Employee clearing account` → o empregado. Ou engade o importe ao seu seguinte pagamento de salario: a reclamación xa está no seu saldo |
-| Un propietario | Moitas veces, nada. A reclamación aumentou o que o negocio lle debe ao propietario, igual ca unha achega. Se finalmente lla pagas: `Capital Accounts` → o propietario |
+| Un propietario | Moitas veces, nada. A reclamación aumentou o que a empresa lle debe ao propietario, igual ca unha achega. Se finalmente lla pagas: `Capital Accounts` → o propietario |
 | Un pagador de reclamacións de gastos | `Expense claims` → o pagador |
 
 Un administrador ou un autónomo configurado como pagador de reclamacións de gastos pode non querer que lle devolvan os cartos. Nese caso salda a reclamación cun [asento de diario](/accountants/journal-entries/), que Manager chama «Entrada do xornal»: cargo en `Expense claims` → o pagador, aboamento na conta de préstamo do administrador ou na conta de patrimonio do propietario.
@@ -66,7 +67,7 @@ Un administrador ou un autónomo configurado como pagador de reclamacións de ga
 
 | Quen pagou | Usa |
 |---|---|
-| O negocio, desde a súa conta bancaria, a súa tarxeta ou a súa caixa | Un pagamento |
+| A empresa, desde a súa conta bancaria, a súa tarxeta ou a súa caixa | Un pagamento |
 | Unha persoa, co seu propio diñeiro | Unha reclamación de gastos |
 | Un provedor a crédito | Unha factura de compra |
 

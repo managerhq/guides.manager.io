@@ -1,8 +1,9 @@
 ---
 title: "İlk əməliyyatlarınız"
 description: "Yarım saatlıq addım-addım təlimat. Bank hesabı əlavə edin, bir ödəmə və bir mədaxil qeydə alın, alıcıya faktura yazın, ödənişi alın və nəticəni Xülasə tabında oxuyun."
+sourceHash: "a1d2e2c4a81c"
 ---
-Bu təlimat yeni, boş təşkilatda əksər bizneslərin hər həftə gördüyü işləri addım-addım keçir. İstəsəniz, test təşkilatından istifadə edin: `Businesses` ekranında “Məşq” adlı təşkilat yaradın və sonra onu silin. Bax: [Test təşkilatında məşq edin](/start/practice-business/).
+Bu təlimat yeni, boş təşkilatda əksər bizneslərin hər həftə gördüyü işləri addım-addım keçir. İstəsəniz, test təşkilatından istifadə edin: `Businesses` ekranında «Məşq» adlı təşkilat yaradın və sonra onu silin. Bax: [Test təşkilatında məşq edin](/start/practice-business/).
 
 ## 1. Tabları aktivləşdirin
 
@@ -11,7 +12,7 @@ Bu təlimat yeni, boş təşkilatda əksər bizneslərin hər həftə gördüyü
 ## 2. Bank hesabı əlavə edin
 
 1. `Bank and Cash Accounts` tabını açın və `New Bank or Cash Account` düyməsini basın.
-2. `Name` xanasına hesabı necə adlandırdığınızı yazın, məsələn, “Təşkilatın cari hesabı”.
+2. `Name` xanasına hesabı necə adlandırdığınızı yazın, məsələn, «Təşkilatın cari hesabı».
 3. `Create` düyməsini basın.
 
 Hesab sıfırdan başlayır. Real hesabınızda artıq pul varsa, bunu Manager-ə `Settings` → `Starting Balances` altında bildirirsiniz. Bax: [İlkin qalıqlar](/accountants/starting-balances/). Bu təlimat üçün qalığı sıfır saxlayın.
@@ -36,7 +37,7 @@ Manager hazır gəlir və xərc hesabları siyahısı ilə gəlmir. Təşkilatı
 
 1. `Settings` → `Chart of Accounts` bölümünə keçin.
 2. `Profit and Loss Statement` tərəfində `New Account` düyməsini basın.
-3. Hesaba “İcarə” adını verin və `Create` düyməsini basın. Eyni qaydada “Satış” və “Dəftərxana ləvazimatı” hesablarını yaradın.
+3. Hesaba «İcarə» adını verin və `Create` düyməsini basın. Eyni qaydada «Satış» və «Dəftərxana ləvazimatı» hesablarını yaradın.
 
 İndi icarə haqqını ödəyin:
 

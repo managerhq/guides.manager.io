@@ -1,6 +1,7 @@
 ---
 title: "Allir flipar"
 description: "Uppflettiefni: allir flipar í þeirri röð sem þeir birtast, til hvers hver þeirra er, hvað hann þarf og leiðbeiningarnar sem útskýra hann."
+sourceHash: "befda6fa3c38"
 ---
 Kveikt og slökkt er á flipum með `Customize`, fyrir neðan flipalistann. Fjórir eru alltaf virkir. Flipi sem geymir færslur sést áfram þótt hakið sé tekið af honum. Sjá [Veldu flipana þína](/start/tabs/).
 

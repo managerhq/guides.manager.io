@@ -1,6 +1,7 @@
 ---
 title: "Maksājumu saņemšana"
 description: "Reģistrējiet klienta maksājumu pret rēķinu. Daļēji maksājumi, viens maksājums par vairākiem rēķiniem, avansi un tas, kā Manager pats piesaista maksājumus rēķiniem."
+sourceHash: "1d26f8855b38"
 ---
 Kad klients apmaksā rēķinu, jūs reģistrējat kvīti (cilne „Ieņēmumi”). Kvīts tiek grāmatota uz kontu `Accounts receivable`, nevis uz pārdošanas kontu: pārdošana jau tika uzskaitīta, kad izrakstījāt rēķinu. Ja to vēlreiz reģistrētu kā pārdošanu, tā tiktu uzskaitīta divreiz.
 
@@ -56,7 +57,7 @@ Izmēģiniet. Tālāk redzamajam klientam ir trīs neapmaksāti rēķini. Ievadi
 
 <div data-widget="allocation"></div>
 
-Tāda pati piesaiste attiecas uz kredītrēķiniem (ekrānā „Kredīta piezīmes”), kuros rēķins nav izvēlēts, un pirkumu pusē uz maksājumiem, ko veicat piegādātājiem.
+Tāda pati piesaiste attiecas uz kredītrēķiniem (ekrānā „Kredīta Piezīmes”), kuros rēķins nav izvēlēts, un pirkumu pusē uz maksājumiem, ko veicat piegādātājiem.
 
 ::: tip Kad norādīt rēķinu
 Atstājiet automātisko piesaisti, ja klients vienkārši maksā to, ko ir parādā, sākot ar vecāko rēķinu. Norādiet rēķinu, ja klients pasaka, kuru rēķinu apmaksā, it īpaši, ja viņš apstrīd kādu vecāku rēķinu.

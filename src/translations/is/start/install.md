@@ -2,6 +2,7 @@
 title: "Settu upp Manager og stofnaðu fyrirtæki"
 navTitle: "Uppsetning og stofnun fyrirtækis"
 description: "Sæktu skjáborðsútgáfuna, settu hana upp, stofnaðu fyrsta fyrirtækið þitt og skráðu upplýsingar um það."
+sourceHash: "33e4dbfb909d"
 ---
 Þessar leiðbeiningar miðast við ókeypis skjáborðsútgáfuna. Ef þú notar skýja- eða netþjónsútgáfuna skaltu fara beint í [Stofnaðu fyrirtæki](#create-a-business): allt þaðan í frá er eins.
 

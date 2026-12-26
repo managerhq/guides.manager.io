@@ -2,6 +2,7 @@
 title: "Orzamentos e pedidos de venda"
 navTitle: "Orzamentos e pedidos"
 description: "Envía un orzamento, convérteo nun pedido e despois nunha factura. Para que serve cada documento e que significa o seu estado."
+sourceHash: "a3e31f9e1ec4"
 ---
 Os orzamentos e os pedidos van antes da factura. Ningún dos dous afecta ás túas contas: rexistran intencións, non vendas.
 
@@ -27,7 +28,7 @@ As datas e os números de referencia non se copian, así que cada documento ten 
 
 ## Orzamentos
 
-Activa `Sales Quotes`. Preme en `New Sales Quote`.
+Activa `Sales Quotes`. Fai clic en `New Sales Quote`.
 
 O formulario é coma o dunha factura, con estas diferenzas:
 
@@ -61,7 +62,7 @@ Os orzamentos en `Active` e `Expired` son os que están á espera dunha decisió
 
 ## Pedidos de venda
 
-Activa `Sales Orders`. Preme en `New Sales Order` ou copia desde un orzamento.
+Activa `Sales Orders`. Fai clic en `New Sales Order` ou copia desde un orzamento.
 
 Un pedido de venda rexistra que o cliente se comprometeu. É especialmente útil cando pasa un tempo entre o pedido e a factura: mercadoría que hai que fabricar ou comprar, ou entregas por fases.
 
@@ -80,7 +81,7 @@ Marca `Cancelled` nun pedido que non vaia seguir adiante.
 
 ### Pedidos e existencias
 
-Un pedido de venda con artigos de inventario resérvaos. `Qty reserved` do artigo sobe e `Qty available` baixa, de xeito que podes ver que as existencias do andel xa están comprometidas. Cando facturas ou entregas contra o pedido, a reserva libérase. Consulta [As cantidades que controla Manager](/inventory/quantities/).
+Un pedido de venda con artigos de inventario resérvaos. `Qty reserved` do artigo sobe e `Qty available` (a cantidade que aínda podes vender) baixa, de xeito que podes ver que as existencias do andel xa están comprometidas. Cando facturas ou entregas contra o pedido, a reserva libérase. Consulta [As cantidades que controla Manager](/inventory/quantities/).
 
 ### Facturar parte dun pedido
 

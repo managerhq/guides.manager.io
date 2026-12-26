@@ -1,6 +1,7 @@
 ---
 title: "Betaling van verskaffers"
 description: "Teken die betaling van verskaffersfakture, gedeeltelike betalings, vooruitbetalings en verrekening aan."
+sourceHash: "f6985db32757"
 ---
 Wanneer jy 'n verskaffer se faktuur betaal, teken jy 'n betaling teen `Accounts payable` aan. Die uitgawe is getel toe jy die aankoopsfaktuur ingevoer het, dus mag die betaling nie weer na 'n uitgawerekening gaan nie.
 

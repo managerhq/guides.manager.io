@@ -1,8 +1,9 @@
 ---
 title: "Spesiale rekeninge"
 description: "'n Buigsame plek vir lenings, deposito's, retensiegeld en enigiets anders waarvoor jy baie afsonderlike saldo's nodig het."
+sourceHash: "d98f10bb54f2"
 ---
-Soms het jy baie rekeninge van dieselfde soort nodig, elk met sy eie saldo, wat nie kliënte, verskaffers, werknemers of bankrekeninge is nie. As jy vir elkeen 'n afsonderlike rekening in die rekeningkaart skep, raak jou balansstaat oorlaai. Spesiale rekeninge los dit op.
+Soms het jy baie rekeninge van dieselfde soort nodig, elk met sy eie saldo, wat nie kliënte, verskaffers, werknemers of bankrekeninge is nie. As jy vir elkeen 'n afsonderlike rekening in die tabel van rekeninge skep, raak jou balansstaat oorlaai. Spesiale rekeninge los dit op.
 
 'n Spesiale rekening werk soos 'n kliënt of verskaffer: dit het sy eie saldo, en alle spesiale rekeninge van een soort tel op tot een lyn op die balansstaat.
 
@@ -72,7 +73,7 @@ Wanneer 'n spesiale rekening afgehandel is, soos 'n lening wat terugbetaal is, w
 
 | Jy het nodig | Gebruik |
 |---|---|
-| Een of twee lenings | 'n Gewone lasterekening in die rekeningkaart is genoeg |
+| Een of twee lenings | 'n Gewone lasterekening in die tabel van rekeninge is genoeg |
 | Baie saldo's van dieselfde soort | Spesiale rekeninge |
 | 'n Saldo per eienaar | [Kapitaalrekeninge](/assets/capital-accounts/) |
 | 'n Saldo per kliënt vir goedere en dienste | [Kliënte](/sales/customers/) |

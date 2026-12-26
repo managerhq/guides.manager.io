@@ -2,6 +2,7 @@
 title: "Geri qaytarılmış və ləğv edilmiş ödənişlər"
 navTitle: "Geri qaytarılmış ödənişlər"
 description: "Alıcının çeki ödənilmədən geri qaytarıldıqda və ya bank artıq qeydə aldığınız mədaxili geri götürdükdə nə etməli."
+sourceHash: "15e4fd83a520"
 ---
 Alıcıdan mədaxili qeydə aldınız. Sonra çek ödənilmədən geri qaytarılır və ya bank pulun hesaba daxil olmasını ləğv edir. Alıcının sizə borcu hələ də qalır və uçotunuz bunu göstərməlidir.
 
@@ -17,7 +18,7 @@ Alıcıdan mədaxili qeydə aldınız. Sonra çek ödənilmədən geri qaytarıl
 
 Problem müvəqqəti olduqda və bank çeki yenidən qəbul edəcəksə, bu üsuldan istifadə edin.
 
-Mədaxili redaktə edin, `Cleared` sahəsində `On a later date` seçin və tarixi boş saxlayın. İndi mədaxilin vəziyyəti `Pending` olur. Çek nəhayət bankdan keçdikdə tarixi daxil edin.
+Mədaxili redaktə edin, `Cleared` xanasında `On a later date` seçin və tarixi boş saxlayın. İndi mədaxilin vəziyyəti `Pending` olur. Çek nəhayət bankdan keçdikdə tarixi daxil edin.
 
 Bu üsul yalnız `Can have pending transactions` işarələnmiş bank hesabı üçün işləyir. Bax [Bank və kassa hesabları](/banking/bank-accounts/).
 
@@ -35,7 +36,7 @@ Bank pulun daxil olmasını qeydə alıb sonra onu geri götürübsə, çıxarı
 
 İlkin mədaxili saxlayın. Çıxan pul üçün ödəmə qeydə alın:
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Date` | Bankın pulun daxil olmasını ləğv etdiyi tarix |
 | `Paid from` | Bank hesabı |
@@ -44,7 +45,7 @@ Bank pulun daxil olmasını qeydə alıb sonra onu geri götürübsə, çıxarı
 | Məbləğ | Çekin məbləği |
 | `Description` | Məsələn, «1234 nömrəli çek ödənilmədən geri qaytarılıb» |
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları (alıcı) | 550.00 | |
 | Pul vəsaitləri və onların ekvivalentləri (bank hesabı) | | 550.00 |

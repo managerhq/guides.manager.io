@@ -1,6 +1,7 @@
 ---
 title: "Dagbókarfærslur"
 description: "Hvenær á að nota dagbókarfærslu, hvenær ekki, hvernig spjaldið er fyllt út og algengar leiðréttingar með útfærðum dæmum."
+sourceHash: "f523927e0799"
 ---
 Dagbókarfærsla er eini staðurinn í Manager þar sem þú slærð sjálfur inn debet og kredit. Hún er fyrir leiðréttingar sem ekkert annað skjal nær yfir.
 

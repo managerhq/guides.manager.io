@@ -2,6 +2,7 @@
 title: "在測試業務中練習"
 navTitle: "在測試業務中練習"
 description: "另外建立一個業務來做試驗，這樣出錯也毫無代價。可以試些甚麼，以及怎樣在真實賬簿的副本上練習。"
+sourceHash: "08933ee0bd37"
 ---
 要學習 Manager，或者試用一項從未用過的功能，最安全的方法是在一個無關痛癢的業務中進行。每個版本都可以保存任意數目的業務，而每個業務都是獨立的檔案。你在一個業務中做的任何事，都不會影響另一個業務。
 
@@ -17,13 +18,13 @@ description: "另外建立一個業務來做試驗，這樣出錯也毫無代價
 
 ## 值得一試的事
 
-- 啟用一個你沒有把握的標籤，先看看它會帶來甚麼，才在真實業務中啟用。參閱[選擇標籤](/start/tabs/)。
-- 輸入一筆交易，然後看看`Summary`，留意哪些賬戶有變動。再開啟有關數字，查看背後的分錄。
-- 觀察內置賬戶在甚麼時候出現。建立一項固定資產、記錄計費時間，或者加入一個稅務編碼，然後留意[賬目表](/accountants/chart-of-accounts/)的變化。
-- 在`Summary`剔選`Show balances on cash basis`，然後比較一下。參閱[「總結」標籤](/reports/summary/)。
+- 啟用一個你沒有把握的標籤頁，先看看它會帶來甚麼，才在真實業務中啟用。參閱[選擇標籤頁](/start/tabs/)。
+- 輸入一筆交易，然後看看`Summary`，留意哪些賬目有變動。再開啟有關數字，查看背後的分錄。
+- 觀察內置賬目在甚麼時候出現。建立一項固定資產、記錄計費時間，或者加入一個稅務編碼，然後留意[賬目表](/accountants/chart-of-accounts/)的變化。
+- 在`Summary`剔選`Show balances on cash basis`，然後比較一下。參閱[「總結」標籤頁](/reports/summary/)。
 - 先建立一份設有組別的賬目表，才決定是否正式採用。
 - 設計一個[自定項目](/customize/custom-fields/)或[主題](/customize/themes-and-footers/)，然後看看它產生的文件。
-- 預先演練一次[批次運作](/customize/lists-and-bulk-tools/)或銀行月結單匯入，才在真實數據上執行。
+- 預先演練一次[批次運作](/customize/lists-and-bulk-tools/)或銀行月結單匯入，才在真實資料上執行。
 - 練習製作備份並把它還原。
 
 ## 提示
@@ -34,4 +35,4 @@ description: "另外建立一個業務來做試驗，這樣出錯也毫無代價
 
 ## 完成之後
 
-在`Businesses`畫面用`Remove Business`把測試業務移除，或者留待下次再用。參閱[刪除業務](/admin/backup/#removing-a-business)。
+在`Businesses`畫面用`Remove Business`把測試業務移除，或者留待下次再用。參閱[移除業務](/admin/backup/#removing-a-business)。

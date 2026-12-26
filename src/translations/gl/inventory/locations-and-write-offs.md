@@ -1,6 +1,7 @@
 ---
 title: "Localizacións, transferencias e baixas"
 description: "Controla as existencias en máis dun lugar, móveas entre eles e rexistra as que se perden, se danan ou se consomen."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Localizacións de inventario
 
@@ -24,7 +25,7 @@ En canto tes máis dunha localización, os documentos que moven fisicamente merc
 | Nota de entrega | `From` |
 | Factura de venda con `Also acts as delivery note` | `Inventory Location` |
 | Factura de compra con `Also acts as goods receipt` | `Inventory Location` |
-| Recibo, pago ou reclamación de gastos cun artigo de inventario | `Inventory Location` |
+| Recibo, pagamento ou reclamación de gastos cun artigo de inventario | `Inventory Location` |
 | Baixa de inventario, orde de produción | `Inventory Location` |
 
 Se o deixas baleiro, úsase a localización predeterminada.
@@ -81,7 +82,7 @@ A `Qty on hand` e a `Qty owned` baixan. O custo dos artigos, ao seu custo unitar
 
 Dar de baixa 3 unidades cun custo unitario de 6.00:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Baixas de inventario | 18.00 | |
 | Inventario | | 18.00 |
@@ -99,7 +100,7 @@ Dar de baixa 3 unidades cun custo unitario de 6.00:
 
 Ás veces tes máis do que din os teus rexistros: un reconto atopa unidades de máis, un provedor entregou máis do que facturou, ou aparecen de novo mercadorías que deras de baixa. Non hai ningunha pestana para dar de alta. Usa un asento de diario.
 
-1. `Journal Entries` → `New Journal Entry`.
+1. `Journal Entries` → `New Journal Entry` (un asento de diario).
 2. Marca `Column` → `Item` e `Column` → `Qty`.
 3. Na primeira liña escolle o artigo de inventario. A conta pasa a ser `Inventory on hand`. Introduce a `Qty` atopada e, como `Debit`, o valor desas unidades.
 4. Na segunda liña, abona o mesmo importe na conta que usas para os axustes de existencias. O habitual é escoller a conta á que van as túas baixas, para que as ganancias e as perdas dos recontos se compensen nun só lugar.
@@ -114,7 +115,7 @@ Manager non calcula o valor por ti. Escólleo ti:
 
 Dar de alta 2 lámpadas a un custo medio de 196.06:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Inventario (Lámpada de mesa, Cantidade 2) | 392.12 | |
 | Baixas de inventario | | 392.12 |

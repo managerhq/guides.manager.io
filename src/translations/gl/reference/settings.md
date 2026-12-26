@@ -1,6 +1,7 @@
 ---
 title: "Todas as opcións de configuración"
 description: "Referencia: todo o que hai na pestana Configuracións, na orde en que se mostra, co que fai e a guía que o explica."
+sourceHash: "6cd77df801e3"
 ---
 A pestana `Settings` mostra mosaicos en orde alfabética. Os que están en uso aparecen arriba; os que non usaches aparecen atenuados debaixo dunha liña. Algúns só aparecen cando está activada unha pestana da que dependen.
 
@@ -24,21 +25,21 @@ A pestana `Settings` mostra mosaicos en orde alfabética. Os que están en uso a
 | `Expense Claim Payers` | Persoas, distintas dos empregados e dos propietarios, que pagan custos do seu peto | `Expense Claims` | [Reclamacións de gastos](/purchases/expense-claims/) |
 | `Footers` | Bloques de texto para a parte inferior dos documentos | | [Temas e pés de páxina](/customize/themes-and-footers/) |
 | `Forecasts` | Ingresos e gastos previstos cun intervalo de repetición e unha taxa de crecemento, para o informe `Forecast Profit & Loss Statement` | | [Estados financeiros](/reports/financial-statements/#budgets-and-forecasts) |
-| `Inventory Kits` | Conxuntos de artigos que se venden nunha soa liña | `Inventory Items` | [Kits e produción](/inventory/kits-and-production/) |
+| `Inventory Kits` | Conxuntos de artigos que se venden nunha soa liña | `Inventory Items` | [Kits e ordes de produción](/inventory/kits-and-production/) |
 | `Inventory Locations` | Lugares onde se gardan as existencias | | [Localizacións, transferencias e baixas](/inventory/locations-and-write-offs/) |
-| `Inventory Unit Costs` | Custos unitarios con data que se usan para calcular o custo das vendas; `Inventory Cost Correction` | `Inventory Items` | [Cálculo de custos do inventario](/inventory/costing/) |
+| `Inventory Unit Costs` | Custos unitarios con data que se usan para calcular o custo das vendas; `Inventory Cost Correction` | `Inventory Items` | [Cálculo do custo do inventario](/inventory/costing/) |
 | `Investment Market Prices` | Prezos con data que se usan para valorar os investimentos | | [Investimentos](/assets/investments/) |
 | `Lock Date` | Protexe os períodos pechados contra os cambios | | [Data de bloqueo](/accountants/lock-date/) |
 | `Non-inventory Items` | Conceptos de liña reutilizables para servizos e taxas | | [Facturas de venda](/sales/sales-invoices/) |
 | `Obsolete Features` | Funcións que se manteñen só para que as empresas antigas sigan funcionando | | – |
 | `Payslip Items` | Retribucións, deducións e contribucións | `Payslips` | [Nóminas](/payroll/payslips/) |
 | `Recurring Transactions` | Modelos para documentos que se repiten | | [Transaccións recorrentes](/customize/recurring-transactions/) |
-| `Starting Balances` | Saldos de apertura cando vés doutro sistema | | [Saldos iniciais](/accountants/starting-balances/) |
-| `Tax Codes` | Taxas de imposto que se aplican ás liñas | | [Códigos de imposto](/tax/tax-codes/) |
+| `Starting Balances` | Saldos iniciais cando vés doutro sistema | | [Saldos iniciais](/accountants/starting-balances/) |
+| `Tax Codes` | Tipos impositivos que se aplican ás liñas | | [Códigos de imposto](/tax/tax-codes/) |
 | `Themes` | Deseños para os documentos impresos | | [Temas e pés de páxina](/customize/themes-and-footers/) |
 | `User Permissions` | O que pode facer cada usuario restrinxido nesta empresa | Edición de servidor ou na nube | [Usuarios e permisos](/admin/users-and-permissions/) |
 | `Web Services` | Obtención de tipos de cambio | | [Configurar as moedas](/currencies/setup/) |
-| `Withholding tax` | Activa as contas de imposto retido a cobrar e a pagar | | [Retención de impostos](/tax/withholding-tax/) |
+| `Withholding tax` | Activa as contas de imposto retido a cobrar e a pagar | | [Retencións fiscais](/tax/withholding-tax/) |
 
 ## Opcións que están noutro lugar
 

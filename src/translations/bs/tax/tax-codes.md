@@ -1,6 +1,7 @@
 ---
 title: "Šifre poreza"
-description: "Podesite porez na promet, PDV ili GST. Stope, složeni porezi, prenos porezne obaveze i konto na kojem se porez prikuplja."
+description: "Podesite porez na promet, PDV ili GST. Stope, složeni porezi, prijenos porezne obaveze i konto na kojem se porez prikuplja."
+sourceHash: "c373a0837853"
 ---
 Ako zaračunavate porez na promet, PDV ili GST, ili možete odbiti porez na ono što kupujete, Manageru to saopštavate pomoću šifara poreza. Šifra poreza je imenovana stopa koju stavljate na red transakcije. Manager tada izračunava porez i stalno vodi ukupan iznos koji dugujete poreznoj upravi.
 
@@ -30,7 +31,7 @@ Idite na `Settings` → `Tax Codes` i kliknite na `New Tax Code`.
 | `Rate` | Za `Custom %`: procenat |
 | `Account` | Kamo porez ide. Ostavite `Tax payable`, osim ako vam trebaju odvojena konta |
 | `Reverse charged` | Pogledajte u nastavku |
-| `Custom sales invoice title`, `Custom credit note title` | Ako računi s ovom šifrom moraju, na primjer, nositi naslov „Porezni račun“ |
+| `Custom sales invoice title`, `Custom credit note title` | Ako fakture s ovom šifrom moraju, na primjer, nositi naslov „Porezna faktura“ |
 | `Inactive` | Sakriva šifru koju više ne koristite |
 
 ### Koje šifre mi trebaju?
@@ -66,13 +67,13 @@ Kreirajte po jednu šifru za svaku kombinaciju komponenti koja se može primijen
 
 Uz `Pass-through (100%)` cijeli iznos reda je porez. Koristite ga kada plaćate sam porez, bez neto iznosa, na primjer uvozni PDV plaćen carini ili špediteru.
 
-## Prenos porezne obaveze
+## Prijenos porezne obaveze
 
-Kod prenosa porezne obaveze kupujete nešto a da vam porez nije zaračunat i porez morate obračunati sami, kao da ste i prodavač i kupac. To je uobičajeno za usluge kupljene iz inostranstva.
+Kod prijenosa porezne obaveze kupujete nešto a da vam porez nije zaračunat i porez morate obračunati sami, kao da ste i prodavač i kupac. To je uobičajeno za usluge kupljene iz inostranstva.
 
 Označite `Reverse charged` na šifri tipa `Custom %`. Manager tada izračunava porez i knjiži ga dva puta, jednom kao dugovani porez i jednom kao porez koji se može odbiti. Ta dva iznosa se poništavaju na kontu `Tax payable`, iznos koji plaćate dobavljaču ostaje nepromijenjen, a obje brojke pojavljuju se u vašim poreznim izvještajima.
 
-::: example Softver kupljen iz inostranstva za 1,000, uz prenos porezne obaveze od 5%
+::: example Softver kupljen iz inostranstva za 1,000, uz prijenos porezne obaveze od 5%
 | Konto | Duguje | Potražuje |
 |---|--:|--:|
 | Troškovi računara | 1,000.00 | |
@@ -83,7 +84,7 @@ Označite `Reverse charged` na šifri tipa `Custom %`. Manager tada izračunava 
 Dobavljaču plaćate 1,000. Iznos od 50 prijavljuje se za ovu šifru i kao porez na prodaju i kao porez na nabavke.
 :::
 
-Šifra s nultom stopom ostavila bi isti saldo, ali porezne prijave obično traže obje brojke. Tome služi šifra za prenos porezne obaveze.
+Šifra s nultom stopom ostavila bi isti saldo, ali porezne prijave obično traže obje brojke. Tome služi šifra za prijenos porezne obaveze.
 
 ## Paušalni sistemi
 

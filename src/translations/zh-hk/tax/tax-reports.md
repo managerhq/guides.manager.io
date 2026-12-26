@@ -2,6 +2,7 @@
 title: "稅務報告及繳稅"
 navTitle: "稅務報告"
 description: "取得報稅表所需的數字，加以核對，並記錄向稅務機關繳付的款項。"
+sourceHash: "b35b156167b0"
 ---
 每個稅務期結束時，你需要兩樣東西：填寫報稅表的數字，以及繳稅或退稅的記錄。
 
@@ -22,7 +23,7 @@ description: "取得報稅表所需的數字，加以核對，並記錄向稅務
 ## 建立報告
 
 1. 按報告名稱，再按`New Report`。
-2. 在`From`和`To`輸入期間。
+2. 在`From`和`To`輸入期間（後者在畫面上顯示為「致」，即期間的結束日期）。
 3. 選擇`Accounting method`：
    - `Accrual basis`：稅項按發票日期計算。
    - `Cash basis`：稅項在發票獲支付時計算，並按已付金額的比例計算。
@@ -43,7 +44,7 @@ description: "取得報稅表所需的數字，加以核對，並記錄向稅務
 
 1. `Payments` → `New Payment`。
 2. `Paid from`：你的銀行賬戶。`Payee`：選`Other`，填上稅務機關。
-3. 行：`Account`選`Tax payable`。金額：你所繳付的數目。**不用稅務編碼**。
+3. 行：`Account`選`Tax payable`。金額：你所繳付的金額。**不用稅務編碼**。
 
 | 賬目 | 借方 | 貸方 |
 |---|--:|--:|

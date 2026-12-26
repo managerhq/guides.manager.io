@@ -1,6 +1,7 @@
 ---
 title: "Serverio leidimas"
 description: "Paleiskite Manager savo kompiuteryje, kad visa jūsų komanda galėtų juo naudotis per naršyklę. Diegimas, parinktys ir priežiūra."
+sourceHash: "6dc7d03bb100"
 ---
 Serverio leidimas yra Manager, veikiantis kaip privati svetainė jūsų valdomame kompiuteryje. Visi jūsų komandos nariai atveria jį naršyklėje ir vienu metu dirba tose pačiose įmonėse.
 

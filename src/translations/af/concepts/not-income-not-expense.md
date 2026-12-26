@@ -2,6 +2,7 @@
 title: "Dinge wat nie inkomste of uitgawes is nie"
 navTitle: "Nie inkomste nie, nie uitgawe nie"
 description: "Lenings, die eienaar se geld, toerusting, voorraad, belasting wat jy invorder en oorplasings tussen rekeninge. Waar elkeen hoort, en hoe om dit in Manager aan te teken."
+sourceHash: "e14ef41f7fbe"
 ---
 Die meeste foute in 'n klein besigheid se boeke kom daarvan dat iets op die inkomstestaat geplaas word wat op die balansstaat hoort. Geld wat inkom, lyk soos inkomste. Geld wat uitgaan, lyk soos 'n uitgawe. Dikwels is dit nie een van die twee nie.
 

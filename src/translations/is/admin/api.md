@@ -2,6 +2,7 @@
 title: "Forritaskilin (API) og aðgangslyklar"
 navTitle: "Forritaskilin (API)"
 description: "Leyfðu öðrum hugbúnaði að lesa og skrifa gögnin þín í Manager. Hvað forritaskilin geta gert, hvernig þú færð aðgangslykil og hvar tilvísunarskjölin eru."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager er með forritaskil, API, sem gera öðrum hugbúnaði kleift að vinna með gögnin þín: vefverslun sem býr til reikninga, skrifta sem flytur inn færslur, skýrslutól sem les stöður.
 

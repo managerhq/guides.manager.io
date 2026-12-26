@@ -1,6 +1,7 @@
 ---
 title: "Unosi u dnevnik"
 description: "Kada koristiti unos u dnevnik, a kada ne, kako popuniti obrazac i uobičajene korekcije s razrađenim primjerima."
+sourceHash: "f523927e0799"
 ---
 Unos u dnevnik je jedino mjesto u Manageru gdje dugovne i potražne iznose upisujete sami. Namijenjen je korekcijama koje ne pokriva nijedan drugi dokument.
 
@@ -102,34 +103,34 @@ Dana 1. oktobra platili ste 1,200 za godišnje osiguranje i isplatu evidentirali
 
 ### Otpis nenaplativog potraživanja
 
-Kupac nikada neće platiti račun 1042 na iznos od 950.
+Kupac nikada neće platiti fakturu 1042 na iznos od 950.
 
 | Konto | Duguje | Potražuje |
 |---|--:|--:|
 | Nenaplativa potraživanja | 950.00 | |
-| Potraživanja → kupac → račun 1042 | | 950.00 |
+| Potraživanja → kupac → faktura 1042 | | 950.00 |
 
-Račun se zatim prikazuje kao plaćen. Prihod ostaje tamo gdje je prvobitno evidentiran, pa vaši iznosi prodaje i dalje prikazuju tu prodaju, a rashod na kontu „Nenaplativa potraživanja“ je poništava.
+Faktura se zatim prikazuje kao plaćena. Prihod ostaje tamo gdje je prvobitno evidentiran, pa vaši iznosi prodaje i dalje prikazuju tu prodaju, a rashod na kontu „Nenaplativa potraživanja“ je poništava.
 
 Otpis služi za novac koji ne možete naplatiti. Vraćena roba, sniženja cijene i povrati po garanciji su [knjižna odobrenja](/sales/credit-notes/), a ne nenaplativa potraživanja.
 
-**Ako je račun sadržavao porez**, unos zavisi od vaših poreznih propisa. Pitajte svog računovođu šta se primjenjuje. Uzmimo račun na 350.00 plus 10% poreza, ukupno 385.00.
+**Ako je faktura sadržavala porez**, unos zavisi od vaših poreznih propisa. Pitajte svog računovođu šta se primjenjuje. Uzmimo fakturu na 350.00 plus 10% poreza, ukupno 385.00.
 
 *Porez se i dalje mora platiti iako vam nikada nije plaćeno.* Otpišite punih 385.00 bez šifre poreza. Porez od 35.00 postaje dio vašeg gubitka.
 
 | Konto | Duguje | Potražuje |
 |---|--:|--:|
 | Nenaplativa potraživanja | 385.00 | |
-| Potraživanja → kupac → račun | | 385.00 |
+| Potraživanja → kupac → faktura | | 385.00 |
 
-*Porez se može povratiti.* Unesite iste iznose, u red „Nenaplativa potraživanja“ stavite šifru poreza s računa i postavite `For tax purposes, this is` na `sale or sale adjustment`. Manager knjiži 350.00 na „Nenaplativa potraživanja“ i skida 35.00 s konta `Tax payable`.
+*Porez se može povratiti.* Unesite iste iznose, u red „Nenaplativa potraživanja“ stavite šifru poreza s fakture i postavite `For tax purposes, this is` na `sale or sale adjustment`. Manager knjiži 350.00 na „Nenaplativa potraživanja“ i skida 35.00 s konta `Tax payable`.
 
 | Konto | Šifra poreza | Duguje | Potražuje |
 |---|---|--:|--:|
 | Nenaplativa potraživanja | 10% | 385.00 | |
-| Potraživanja → kupac → račun | | | 385.00 |
+| Potraživanja → kupac → faktura | | | 385.00 |
 
-**Ako kupac ipak plati**, nemojte brisati otpis. Onog dana kada to saznate napravite suprotan unos: duguje `Accounts receivable` za tog kupca i račun, potražuje „Nenaplativa potraživanja“, s istom šifrom poreza ako ste je koristili. Račun je ponovo neplaćen i priznanicu na njega evidentirate na uobičajen način.
+**Ako kupac ipak plati**, nemojte brisati otpis. Onog dana kada to saznate napravite suprotan unos: duguje `Accounts receivable` za tog kupca i fakturu, potražuje „Nenaplativa potraživanja“, s istom šifrom poreza ako ste je koristili. Faktura je ponovo neplaćena i priznanicu na nju evidentirate na uobičajen način.
 
 ### Prebijanje onoga što vam kupac duguje s onim što vi dugujete njemu
 
@@ -142,7 +143,7 @@ Jedna firma je istovremeno vaš kupac i vaš dobavljač. Ona vama duguje 1,000 p
 
 Iznos je manji od dva salda. Račun nabavke prikazuje se kao plaćen, a po prodajnoj fakturi ostaje 800 za naplatu.
 
-Ako se radi o više računa, u oba reda ostavite polje `Invoice` na `Automatic`. Manager iznos primjenjuje prvo na račune s najranijim datumima dospijeća.
+Ako se radi o više faktura, u oba reda ostavite polje `Invoice` na `Automatic`. Manager iznos primjenjuje prvo na fakture s najranijim datumima dospijeća.
 
 Unos u dnevnik je interna evidencija i nema šta da se pošalje drugoj strani, zato prebijanje s njom dogovorite pismeno. Ako biste radije razmijenili dokumente, izdajte joj [knjižno odobrenje](/sales/credit-notes/) kao kupcu i unesite [knjižno terećenje](/purchases/debit-notes/) za nju kao dobavljača, svako na iznos koji se prebija.
 

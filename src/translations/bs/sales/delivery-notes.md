@@ -1,6 +1,7 @@
 ---
 title: "Dostavnice"
 description: "Evidentirajte izlazak robe iz vaših prostorija odvojeno od njenog fakturisanja."
+sourceHash: "59d324a9d52e"
 ---
 Dostavnica je popis robe predate kupcu. Manager je na ekranu zove „Bilješka isporuke“. Sadrži količine, a ne sadrži cijene. Ide uz robu i kupac je potpisuje.
 

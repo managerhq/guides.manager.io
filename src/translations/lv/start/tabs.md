@@ -1,6 +1,7 @@
 ---
 title: "Izvēlieties cilnes"
 description: "Jaunā uzņēmumā ir četras cilnes. Pārējās ieslēdziet, kad tās kļūst vajadzīgas. Kuras izvēlēties izplatītākajiem uzņēmumu veidiem."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager spēj daudz, taču lielākajai daļai uzņēmumu vajadzīga tikai daļa no tā. Tāpēc jaunā uzņēmumā ir redzamas četras cilnes, kas ir vienmēr:
 

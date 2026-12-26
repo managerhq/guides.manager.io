@@ -1,9 +1,10 @@
 ---
 title: "Manager-i quraşdırın və təşkilat yaradın"
 navTitle: "Quraşdırma və təşkilatın yaradılması"
-description: "Masaüstü versiyanı endirin, quraşdırın, ilk təşkilatınızı yaradın və onun məlumatlarını daxil edin."
+description: "Masaüstü nəşri endirin, quraşdırın, ilk təşkilatınızı yaradın və onun məlumatlarını daxil edin."
+sourceHash: "33e4dbfb909d"
 ---
-Bu bələdçidə pulsuz masaüstü versiyadan istifadə olunur. Bulud və ya server versiyasından istifadə edirsinizsə, birbaşa [Təşkilat yaradın](#create-a-business) bölümünə keçin: oradan sonra hər şey eynidir.
+Bu təlimatda pulsuz masaüstü nəşrdən istifadə olunur. Bulud və ya server nəşrindən istifadə edirsinizsə, birbaşa [Təşkilat yaradın](#create-a-business) bölümünə keçin: oradan sonra hər şey eynidir.
 
 ## Endirin və quraşdırın
 
@@ -29,7 +30,7 @@ Manager açılanda `Businesses` ekranını görürsünüz. Burada Manager-də sa
 Manager yeni təşkilatı açır. Sol tərəfdə yuxarıdan aşağı dörd tab var: `Summary`, `Journal Entries`, `Reports` və `Settings`.
 
 ::: tip Bir təşkilat, yoxsa bir neçə?
-Manager-də “təşkilat” bir ayrıca uçot dəsti deməkdir. İki ayrı hüquqi şəxs idarə edirsinizsə, iki təşkilat yaradın. Bir neçə filialı və ya fəaliyyət sahəsi olan bir hüquqi şəxs idarə edirsinizsə, bir təşkilat yaradın və [bölmələrdən](/accountants/divisions-and-projects/) istifadə edin.
+Manager-də «təşkilat» bir ayrıca uçot dəsti deməkdir. İki ayrı hüquqi şəxs idarə edirsinizsə, iki təşkilat yaradın. Bir neçə filialı və ya fəaliyyət sahəsi olan bir hüquqi şəxs idarə edirsinizsə, bir təşkilat yaradın və [bölmələrdən](/accountants/divisions-and-projects/) istifadə edin.
 :::
 
 ## Təşkilatınızın məlumatlarını daxil edin
@@ -53,13 +54,13 @@ Yenə `Settings` tabında:
 - `Currencies` → `Base Currency`: kodu (məsələn, USD), adı və simvolu daxil edin. Əsas valyuta hesabatlarınızın tərtib olunduğu valyutadır. Onu əməliyyat daxil etməzdən əvvəl təyin edin.
 - `Date & Number Format`: tarixlərin, vaxtın və rəqəmlərin necə göstəriləcəyini, tarix seçdiyiniz təqvimdə həftənin hansı gündən başlayacağını seçin. Bu formatlar yalnız bu təşkilata aiddir. Başqa təşkilat başqa formatlardan istifadə edə bilər.
 
-Birdən çox valyuta ilə işləyirsinizsə, sonra [Çoxvalyutalı uçot](/currencies/how-it-works/) bələdçisini oxuyun. Hələlik buna ehtiyac yoxdur.
+Birdən çox valyuta ilə işləyirsinizsə, sonra [Çoxvalyutalı uçot necə işləyir](/currencies/how-it-works/) təlimatını oxuyun. Hələlik buna ehtiyac yoxdur.
 
 ## Məlumatlarınız işlədikcə yadda saxlanılır
 
-Bütövlükdə təşkilat üçün “Yadda saxla” düyməsi yoxdur. Formada hər dəfə `Create` və ya `Update` düyməsini basanda dəyişiklik diskə yazılır.
+Bütövlükdə təşkilat üçün «Yadda saxla» düyməsi yoxdur. Formada hər dəfə `Create` və ya `Update` düyməsini basanda dəyişiklik diskə yazılır.
 
-Hər təşkilat bir fayldır; faylın adı təşkilatın adı ilə eynidir, uzantısı isə `.manager`-dir. Masaüstü versiyada bu fayllar Sənədlər qovluğunuzun içindəki `Manager.io` adlı qovluqda saxlanılır. Onları qorumaq üçün ehtiyat nüsxələr çıxarın: bax [Ehtiyat nüsxə və bərpa](/admin/backup/).
+Hər təşkilat bir fayldır; faylın adı təşkilatın adı ilə eynidir, uzantısı isə `.manager`-dir. Masaüstü nəşrdə bu fayllar Sənədlər qovluğunuzun içindəki `Manager.io` adlı qovluqda saxlanılır. Onları qorumaq üçün ehtiyat nüsxələr çıxarın: bax [Ehtiyat nüsxə və bərpa](/admin/backup/).
 
 ## Növbəti addımlar
 

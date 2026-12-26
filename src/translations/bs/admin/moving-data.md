@@ -2,6 +2,7 @@
 title: "Premještanje poslovanja i gdje se nalaze vaši podaci"
 navTitle: "Premještanje poslovanja"
 description: "Gdje Manager čuva vaše podatke, kako premjestiti poslovanje na drugi računar ili u drugo izdanje i kako ga podijeliti sa svojim računovođom."
+sourceHash: "5a6219c20207"
 ---
 ## Gdje su vaši podaci
 
@@ -79,7 +80,7 @@ Pod `Extensions` postoji i alat za kopiranje postavki, bez transakcija, iz jedno
 
 Otvorite ga i kliknite na `Rename` pored njegovog naziva. Preimenuje se i datoteka na disku.
 
-Time se mijenja samo naziv na listi `Businesses`. Naziv koji se ispisuje na računima i izvještajima je `Business Name` pod `Settings` → `Business Details`, i tamo ga mijenjate. Nijedna od tih promjena ne dira vaše računovodstvene podatke niti sigurnosne kopije koje ste ranije napravili.
+Time se mijenja samo naziv na listi `Businesses`. Naziv koji se ispisuje na fakturama i izvještajima je `Business Name` pod `Settings` → `Business Details`, i tamo ga mijenjate. Nijedna od tih promjena ne dira vaše računovodstvene podatke niti sigurnosne kopije koje ste ranije napravili.
 
 ## Datoteka koja se ne otvara
 

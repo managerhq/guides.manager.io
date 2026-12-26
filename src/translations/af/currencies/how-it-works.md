@@ -1,6 +1,7 @@
 ---
 title: "Hoe veelvuldige geldeenhede werk"
 description: "Die idees agter buitelandse geldeenhede in Manager, met 'n faktuur in euro waarmee jy kan eksperimenteer."
+sourceHash: "e65e509fb28f"
 ---
 As jy altyd net in een geldeenheid sake doen, slaan hierdie afdeling oor. As jy 'n bankrekening in 'n ander geldeenheid het, of kliënte of verskaffers wat in 'n ander geldeenheid faktureer en betaal, lees verder.
 
@@ -69,7 +70,7 @@ Op die meeste dokumente kies jy nie 'n geldeenheid nie. Dit volg uit vir wie of 
 | Verkoopskwotasie, -bestelling, -faktuur; kredietnota | Die kliënt |
 | Aankoopskwotasie, -bestelling, -faktuur; debietnota | Die verskaffer |
 | Kwitansie, betaling | Die bank- of kontantrekening |
-| Betaaladviesstrokie | Die werknemer |
+| Betaalstrokie | Die werknemer |
 | Joernaalinskrywing, uitgawe-eis | Jy kies dit op die vorm |
 
 Om iemand dus in euro te faktureer, maak van hulle 'n eurokliënt.

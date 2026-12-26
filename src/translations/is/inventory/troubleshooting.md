@@ -2,6 +2,7 @@
 title: "Vandamál með birgðir og hvernig á að laga þau"
 navTitle: "Vandamál með birgðir"
 description: "Neikvætt magn, kostnaðarverð seldra vara sem er núll, staða á Negative inventory clearing og magn sem lækkar aldrei."
+sourceHash: "2d39c5898243"
 ---
 Flest birgðavandamál eiga sér eina af þremur orsökum: skjöl skráð í rangri röð, gátreitinn sem lætur reikning virka líka sem afhendingarseðil eða móttökuseðil, eða úreltan einingakostnað. Þessi síða telur upp einkennin og lausnina við hverju þeirra.
 

@@ -2,6 +2,7 @@
 title: "Nodokļu pārskati un nodokļa samaksa"
 description: "Iegūstiet skaitļus nodokļu deklarācijai, pārbaudiet tos un reģistrējiet maksājumu nodokļu administrācijai."
 navTitle: "Nodokļu pārskati"
+sourceHash: "b35b156167b0"
 ---
 Katra taksācijas perioda beigās jums vajadzīgas divas lietas: skaitļi, ko ierakstīt deklarācijā, un ieraksts par maksājumu vai atmaksu.
 

@@ -2,6 +2,7 @@
 title: "退票及被撥回的款項"
 navTitle: "退票"
 description: "客戶的支票被退票，或銀行收回一筆你已記錄的存款時，應該怎樣處理。"
+sourceHash: "15e4fd83a520"
 ---
 你記錄了一筆來自客戶的收款。其後支票被退票，或銀行把存款撥回。客戶仍然欠你錢，你的賬簿必須反映這一點。
 
@@ -57,7 +58,7 @@ description: "客戶的支票被退票，或銀行收回一筆你已記錄的存
 
 現金銷售沒有可以重新開啟的發票，也可能沒有客戶記錄。先建立客戶，然後把付款記入`Accounts receivable`和該客戶，不選發票。銷售和存貨變動維持原狀，而客戶現在欠你這筆錢。
 
-客戶正式付款時，記錄一筆記入`Accounts receivable`和該客戶的收款。如果客戶始終沒有付款，就把結餘撇銷為壞賬：請參閱[日記記賬](/accountants/journal-entries/#write-off-a-bad-debt)。
+客戶正式付款時，記錄一筆記入`Accounts receivable`和該客戶的收款。如果客戶始終沒有付款，就把結餘作為壞賬銷賬：請參閱[日記分錄](/accountants/journal-entries/#write-off-a-bad-debt)。
 
 ## 銀行收費
 

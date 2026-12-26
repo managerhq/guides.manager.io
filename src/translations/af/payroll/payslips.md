@@ -1,6 +1,7 @@
 ---
 title: "Betaalstrokies"
 description: "Stel betaalstrokie-items op, skep 'n betaalstrokie, betaal die werknemer, en betaal oor wat jy afgetrek het. Met 'n uitgewerkte voorbeeld."
+sourceHash: "594e5123bd7a"
 ---
 'n Betaalstrokie sê wat 'n werknemer in 'n betaaltydperk verdien het, wat afgetrek is, en wat hulle ontvang. In jou boeke teken dit die loonkoste aan en wat jy aan die werknemer, die belastingowerheid en ander skuld.
 
@@ -114,7 +115,7 @@ Vir gesalarieerde personeel wie se betaalstrokie elke maand dieselfde is, stel '
 
 ## Stuur betaalstrokies
 
-Gebruik `Print`, `PDF` of `Email` vanaf 'n betaalstrokie se bekykskerm. Om 'n hele betaallopie gelyk te druk, gebruik `Batch View` op die oortjie `Payslips`.
+Gebruik `Print`, `PDF` of `Email` vanaf 'n betaalstrokie se aansigskerm. Om 'n hele betaallopie gelyk te druk, gebruik `Batch View` op die oortjie `Payslips`.
 
 ## Projekte en afdelings
 

@@ -2,6 +2,7 @@
 title: "Vingrinieties testa uzņēmumā"
 navTitle: "Vingrinieties testa uzņēmumā"
 description: "Izveidojiet otru uzņēmumu eksperimentiem, lai kļūdas neko nemaksātu. Ko izmēģināt un kā vingrināties ar savas īstās grāmatvedības kopiju."
+sourceHash: "08933ee0bd37"
 ---
 Drošākais veids, kā apgūt Manager vai izmēģināt funkciju, ko vēl neesat lietojis, ir uzņēmums, kuram nav nozīmes. Visos izdevumos varat turēt tik daudz uzņēmumu, cik vēlaties, un katrs no tiem ir atsevišķs fails. Nekas, ko darāt vienā, neietekmē citu.
 

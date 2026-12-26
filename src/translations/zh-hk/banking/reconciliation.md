@@ -1,6 +1,7 @@
 ---
 title: "銀行對賬"
 description: "證明你的記錄與銀行月結單相符；不相符時，找出差異所在。"
+sourceHash: "27eb22e19144"
 ---
 對賬是指核對 Manager 內的結餘與銀行月結單上同一日的結餘是否相符。Manager 的畫面把它稱為「銀行賬平數」。對賬可以找出漏記的交易、重複的交易、錯誤的金額，以及記錯賬戶的交易。每個賬戶都要做，每次收到月結單都要做。
 
@@ -13,13 +14,13 @@ Manager 用每筆交易的結算日期處理這個問題（請參閱[銀行及�
 - **某日的已結算結餘** = 銀行截至該日已處理的所有交易。這個數字必須等於月結單上的數字。
 - **待定**交易已在你的賬簿上，但尚未出現在月結單上。
 
-用下面的例子練習一下。它一開始時賬簿上有一處錯誤。改正之後，用頂部的「+ 加」按鈕試試輸錯金額的情況，然後再試一張銀行尚未處理的支票。
+用下面的例子練習一下。它一開始時賬簿上有一處錯誤。改正之後，用頂部的「+ 新增」按鈕試試輸錯金額的情況，然後再試一張銀行尚未處理的支票。
 
 <div data-widget="reconciliation"></div>
 
 ## 為賬戶對賬
 
-用`Customize`開啟`Bank Reconciliations`標籤。
+用`Customize`開啟`Bank Reconciliations`標籤頁。
 
 1. 開啟`Bank Reconciliations`，然後按`New Bank Reconciliation`。
 2. 輸入：
@@ -33,7 +34,7 @@ Manager 會把月結單結餘，與賬戶內在該日或之前已結算的所有
 | `Status` | 含義 |
 |---|---|
 | `Reconciled` | 兩者相符。對賬完成 |
-| `Not reconciled` | 兩者不符。`Discrepancy`欄目顯示相差多少 |
+| `Not reconciled` | 兩者不符。`Discrepancy`欄顯示相差多少 |
 
 無須逐行剔選。只要總數在月結單日期相符，賬戶便已對好賬。
 
@@ -91,4 +92,4 @@ Manager 會把月結單結餘，與賬戶內在該日或之前已結算的所有
 
 ## 對賬之後
 
-`Bank and Cash Accounts`標籤會在`Last Bank Reconciliation`顯示日期。整個期間都已對賬並檢查妥當後，可考慮設定[鎖定日期](/accountants/lock-date/)。
+`Bank and Cash Accounts`標籤頁會在`Last Bank Reconciliation`顯示日期。整個期間都已對賬並檢查妥當後，可考慮設定[鎖定日期](/accountants/lock-date/)。

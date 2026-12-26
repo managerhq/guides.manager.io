@@ -2,6 +2,7 @@
 title: "Neapmokėti čekiai ir atšaukti mokėjimai"
 navTitle: "Atšaukti mokėjimai"
 description: "Ką daryti, kai kliento čekis grąžinamas neapmokėtas arba bankas atsiima įmoką, kurią jau buvote užregistravę."
+sourceHash: "15e4fd83a520"
 ---
 Užregistravote įplauką iš kliento. Paskui čekis grąžinamas neapmokėtas arba bankas įmoką atšaukia. Klientas vis dar jums skolingas, ir jūsų apskaita turi tai rodyti.
 

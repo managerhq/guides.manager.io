@@ -2,6 +2,7 @@
 title: "Áramót og óráðstafað eigið fé"
 navTitle: "Áramót"
 description: "Manager er ekki með neina lokunarfærslu. Hvernig óráðstafað eigið fé virkar, hvað á að gera í lok reikningsárs og gátlisti."
+sourceHash: "44fa56712d7b"
 ---
 Í mörgum bókhaldskerfum „lokar þú árinu“: keyrsla flytur hagnað ársins yfir á óráðstafað eigið fé og núllstillir tekju- og gjaldalykla. Manager er ekki með neina slíka keyrslu, því það þarf hana ekki.
 

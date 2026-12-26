@@ -1,6 +1,7 @@
 ---
 title: "賬戶之間的轉賬"
 description: "在你自己的銀行及現金賬戶之間調動款項，而不會令它看似收入或開支。"
+sourceHash: "5e8de1d3eefe"
 ---
 把款項由你的一個賬戶轉到另一個賬戶，不會令企業更富有或更貧窮。它不可以在一個賬戶顯示為收入，又在另一個賬戶顯示為開支。Manager 為此設有一種文件：轉戶。
 
@@ -14,7 +15,7 @@ description: "在你自己的銀行及現金賬戶之間調動款項，而不會
 
 ## 記錄轉賬
 
-用`Customize`開啟`Inter Account Transfers`。開啟該標籤，然後按`New Inter Account Transfer`。
+用`Customize`開啟`Inter Account Transfers`。開啟該標籤頁，然後按`New Inter Account Transfer`。
 
 | 欄位 | 填寫內容 |
 |---|---|
@@ -29,7 +30,7 @@ description: "在你自己的銀行及現金賬戶之間調動款項，而不會
 
 按`Create`。一個賬戶減少，另一個賬戶增加，金額相同。
 
-轉賬不會出現在`Receipts`或`Payments`標籤。你會在`Inter Account Transfers`標籤，以及兩個賬戶各自的交易中看到它。
+轉賬不會出現在`Receipts`或`Payments`標籤頁。你會在`Inter Account Transfers`標籤頁，以及兩個賬戶各自的交易中看到它。
 
 記錄轉賬並不會調動任何款項。你仍然要到銀行辦理轉賬，或親自把現金帶過去。
 
@@ -55,7 +56,7 @@ description: "在你自己的銀行及現金賬戶之間調動款項，而不會
 如果兩個賬戶中你只匯入其中一個的月結單，就應改為手動記錄一筆轉戶，並略過匯入的那一行，否則另一個賬戶永遠收不到它那一邊的款項。
 
 ::: warning 「轉戶」賬目出現結餘
-如果`Inter Account Transfers`在`Summary`標籤顯示結餘，即是轉賬缺了其中一邊：一筆付款已分類到這裏，而對應的收款卻沒有，又或者兩邊金額不同。按一下結餘查看交易，找出未能配對的那一筆。
+如果`Inter Account Transfers`在`Summary`標籤頁顯示結餘，即是轉賬缺了其中一邊：一筆付款已分類到這裏，而對應的收款卻沒有，又或者兩邊金額不同。按一下結餘查看交易，找出未能配對的那一筆。
 :::
 
 [銀行規則](/banking/bank-rules/)可以替你做這件事。例如：敘述包含`TRANSFER TO SAVINGS`，賬目`Inter Account Transfers`。

@@ -1,6 +1,7 @@
 ---
 title: "Suminės sąskaitos"
 description: "Balanso eilutės, kuriose susumuojami jūsų klientai, tiekėjai, banko sąskaitos ir kitos pagalbinės knygos, ir kaip jas išskaidyti."
+sourceHash: "9ddcd3f29660"
 ---
 Suminė sąskaita yra viena balanso eilutė, atstovaujanti daugeliui atskirų likučių. Manager ekranuose ji vadinama ir „Suminė sąskaita“, ir „Kontrolės sąskaita“.
 

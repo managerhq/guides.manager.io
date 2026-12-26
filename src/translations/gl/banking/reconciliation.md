@@ -1,6 +1,7 @@
 ---
 title: "Conciliación bancaria"
 description: "Demostra que os teus rexistros coinciden co extracto bancario e atopa a diferenza cando non coinciden."
+sourceHash: "27eb22e19144"
 ---
 Conciliar significa comprobar que o saldo de Manager coincide co saldo do teu extracto bancario na mesma data. Así detéctanse transaccións que faltan, duplicados, importes incorrectos e transaccións na conta equivocada. Faino en todas as contas, cada vez que chegue un extracto.
 
@@ -80,7 +81,7 @@ Cando teñas arranxada a causa, o estado cambia só a `Reconciled`. Non necesita
 
 Un cheque estendido o 28 de xuño que o banco procesa o 3 de xullo é correcto nos dous sitios:
 
-- Nos teus libros o diñeiro saíu o 28 de xuño. A conta de perdas e ganancias de xuño e o balance do 30 de xuño inclúeno.
+- Nos teus libros o diñeiro saíu o 28 de xuño. A conta de perdas e ganancias de xuño e o balance de situación do 30 de xuño inclúeno.
 - No extracto do 30 de xuño non aparece. A súa data de liquidación é o 3 de xullo, así que a conciliación do 30 de xuño déixao fóra.
 
 Por iso a conta necesita ter marcado `Can have pending transactions`: dálle a cada transacción unha data de liquidación distinta da súa propia data.

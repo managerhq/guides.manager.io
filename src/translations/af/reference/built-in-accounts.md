@@ -1,8 +1,9 @@
 ---
 title: "Ingeboude rekeninge"
 description: "Naslaan: elke rekening wat Manager self skep, waar dit staan, wat dit laat verskyn en waarvoor dit dien."
+sourceHash: "1efad2ad0ded"
 ---
-Manager voeg rekeninge by jou [rekeningplan](/accountants/chart-of-accounts/) soos jy funksies begin gebruik. Jy kan hulle hernoem, 'n kode aan hulle gee en hulle na 'n ander groep skuif. Jy kan hulle nie uitvee terwyl die funksie wat hulle nodig het, in gebruik is nie. Hulle verdwyn sodra dit nie meer in gebruik is nie.
+Manager voeg rekeninge by jou [tabel van rekeninge](/accountants/chart-of-accounts/) soos jy funksies begin gebruik. Jy kan hulle hernoem, 'n kode aan hulle gee en hulle na 'n ander groep skuif. Jy kan hulle nie skrap terwyl die funksie wat hulle nodig het, in gebruik is nie. Hulle verdwyn sodra dit nie meer in gebruik is nie.
 
 ## Balansstaat: bates
 
@@ -43,7 +44,7 @@ Manager voeg rekeninge by jou [rekeningplan](/accountants/chart-of-accounts/) so
 | `Inter Account Transfers` | Jy 'n bank- of kontantrekening byvoeg | 'n Verrekeningsrekening vir oorplasings wat as afsonderlike betalings en kwitansies aangeteken is. Behoort nul te wees |
 | `Suspense` | Altyd, maar word net gewys wanneer dit 'n saldo het | Bedrae wat Manager nie kon plaas nie. Behoort nul te wees |
 
-## Wins en verlies: inkomste
+## Inkomstestaat: inkomste
 
 | Rekening | Verskyn wanneer | Bevat |
 |---|---|---|
@@ -54,7 +55,7 @@ Manager voeg rekeninge by jou [rekeningplan](/accountants/chart-of-accounts/) so
 | `Late payment fees` | Jy 'n laatbetalingsfooi aanteken | Fooie wat van kliënte gehef is |
 | `Investment gains (losses)` | Jy 'n belegging byvoeg | Verandering in die markwaarde van beleggings |
 
-## Wins en verlies: uitgawes
+## Inkomstestaat: uitgawes
 
 | Rekening | Verskyn wanneer | Bevat |
 |---|---|---|
@@ -65,7 +66,7 @@ Manager voeg rekeninge by jou [rekeningplan](/accountants/chart-of-accounts/) so
 | `Fixed assets - loss on disposal` | Jy 'n vaste bate vervreem | Boekwaarde van bates wat vervreem is, min die opbrengs |
 | `Intangible assets - amortization` | Jy 'n ontasbare bate byvoeg | Amortisasie vir die tydperk |
 | `Intangible assets - loss on disposal` | Jy 'n ontasbare bate vervreem | Boekwaarde van ontasbare bates wat vervreem is, min die opbrengs |
-| `Foreign exchange gains (losses)` | Jy 'n buitelandse geldeenheid byvoeg | Wisselkoerswinste en -verliese, gerealiseer en ongerealiseer |
+| `Foreign exchange gains (losses)` | Jy 'n buitelandse geldeenheid byvoeg | Valutawinste en -verliese, gerealiseer en ongerealiseer |
 | `Rounding expense` | Jy `Rounding` op 'n verkoopsfaktuur gebruik | Afrondingsverskille |
 
 ## Kontrolerekeninge en hul pasgemaakte weergawes
@@ -74,4 +75,4 @@ Baie van die balansstaatrekeninge hierbo is kontrolerekeninge: een lyn wat 'n hu
 
 ## Rekeninge wat jy self skep
 
-Al die res: jou verkooprekeninge vir dienste, elke gewone uitgawe, lenings, aandelekapitaal, oplopings en vooruitbetalings. Sien [Rekeningplan](/accountants/chart-of-accounts/).
+Al die res: jou verkooprekeninge vir dienste, elke gewone uitgawe, lenings, aandelekapitaal, oplopings en vooruitbetalings. Sien [Tabel van rekeninge](/accountants/chart-of-accounts/).

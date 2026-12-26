@@ -1,6 +1,7 @@
 ---
 title: "O imposto nas transaccións"
 description: "Como poñer un código de imposto nunha liña, importes con impostos incluídos e sen impostos, e en que se diferencia a caixa de verificación dun documento a outro."
+sourceHash: "faf4d62d41a2"
 ---
 En canto tes polo menos un [código de imposto](/tax/tax-codes/), nas liñas das túas transaccións aparece unha columna `Tax Code`. Escolle un código nunha liña e Manager calcula o imposto desa liña.
 
@@ -45,7 +46,7 @@ O importe neto vai á conta da liña. O imposto vai á conta do código de impos
 
 Unha venda de 100 máis un 10% de imposto:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar | 110.00 | |
 | Ventas | | 100.00 |
@@ -53,7 +54,7 @@ Unha venda de 100 máis un 10% de imposto:
 
 Unha compra de 100 máis un 10% de imposto:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Reparacións | 100.00 | |
 | Impostos por pagar | 10.00 | |
@@ -80,7 +81,7 @@ Introducido nun pagamento, onde os importes inclúen o imposto:
 | Parte da empresa | Costos dos vehículos de motor | 55.00 | GST 10% |
 | Parte privada | A conta de capital do propietario, como retiradas | 55.00 | Ningún |
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Costos dos vehículos de motor | 50.00 | |
 | Impostos por pagar | 5.00 | |

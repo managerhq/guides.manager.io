@@ -1,6 +1,7 @@
 ---
 title: "Kontrolni računi"
 description: "Stavke bilansa stanja koje zbrajaju vaše kupce, dobavljače, bankovne račune i druge pomoćne knjige, i kako ih razdvojiti."
+sourceHash: "9ddcd3f29660"
 ---
 Kontrolni račun je jedna stavka u bilansu stanja koja predstavlja mnogo pojedinačnih salda.
 

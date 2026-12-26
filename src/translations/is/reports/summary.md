@@ -1,6 +1,7 @@
 ---
 title: "Flipinn Samantekt"
 description: "Hvernig þú lest fyrsta skjá hvers fyrirtækis, stillir tímabilið sem hann nær yfir og notar hann til að finna vandamál."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` er fyrsti flipi hvers fyrirtækis. Hann sýnir tvö helstu fjárhagsyfirlitin þín hlið við hlið, alltaf uppfærð:
 

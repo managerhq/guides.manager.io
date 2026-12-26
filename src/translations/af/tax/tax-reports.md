@@ -2,6 +2,7 @@
 title: "Belastingverslae en die betaling van belasting"
 description: "Kry die syfers vir jou belastingopgawe, gaan hulle na, en teken die betaling aan die belastingowerheid aan."
 navTitle: "Belastingverslae"
+sourceHash: "b35b156167b0"
 ---
 Aan die einde van elke belastingtydperk het jy twee dinge nodig: die syfers wat op die opgawe moet kom, en 'n rekord van die betaling of terugbetaling.
 

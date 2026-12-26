@@ -1,6 +1,7 @@
 ---
 title: "Algas lapas"
 description: "Izveidojiet algas lapu posteņus, sagatavojiet algas lapu, samaksājiet darbiniekam un pārskaitiet to, ko ieturējāt. Ar piemēru soli pa solim."
+sourceHash: "594e5123bd7a"
 ---
 Algas lapā norādīts, ko darbinieks algas periodā nopelnījis, kas ieturēts un ko viņš saņem. Jūsu grāmatvedībā tā reģistrē algu izmaksas un to, ko esat parādā darbiniekam, nodokļu administrācijai un citiem.
 

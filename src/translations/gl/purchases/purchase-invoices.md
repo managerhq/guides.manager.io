@@ -1,6 +1,7 @@
 ---
 title: "Facturas de compra"
 description: "Introduce as facturas que che envían os provedores, para que o gasto conte na data correcta e saibas o que debes."
+sourceHash: "27d4f869ecb0"
 ---
 Unha factura de compra é unha factura dun provedor que pagarás máis adiante. Non a creas ti: créaa o provedor. Ti introdúcela en Manager para que a túa contabilidade mostre o gasto e a débeda.
 
@@ -36,7 +37,7 @@ Opcións debaixo das liñas:
 | Opción | Que fai |
 |---|---|
 | `Amounts are tax inclusive` | Os prezos que escribiches inclúen o imposto |
-| `Freight-in` | Engade os portes e outros custos semellantes ao custo dos artigos do inventario da factura. Consulta [Cálculo do custo do inventario](/inventory/costing/). Se os portes os factura alguén distinto do provedor das mercadorías, consulta [Portes facturados por outra empresa](/inventory/costing/#freight-billed-by-someone-else) |
+| `Freight-in` | Engade os gastos de envío e outros custos semellantes ao custo dos artigos do inventario da factura. Consulta [Cálculo do custo do inventario](/inventory/costing/). Se os gastos de envío os factura alguén distinto do provedor das mercadorías, consulta [Gastos de envío facturados por un terceiro](/inventory/costing/#freight-billed-by-someone-else) |
 | `Withholding tax` | Se tes que practicar unha retención ao pagarlle a este provedor |
 | `Also acts as goods receipt` | Para artigos do inventario: as mercadorías chegaron con esta factura. Consulta [As cantidades que controla Manager](/inventory/quantities/) |
 | `Closed invoice` | Oculta a factura nas listas onde se escolle unha factura |
@@ -57,7 +58,7 @@ Despois de gardar, anexa desde a pantalla de visualización unha copia escaneada
 
 Unha factura por 500 de reparacións máis un 10% de imposto:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Reparacións e mantemento | 500.00 | |
 | Impostos por pagar | 50.00 | |
@@ -129,4 +130,4 @@ Os alugueiros, as subscricións e os arrendamentos pódense configurar como fact
 
 ## Introducir moitas facturas rapidamente
 
-`Batch Create`, na pestana `Purchase Invoices`, permite pegar filas dunha folla de cálculo. Consulta [Listas e ferramentas masivas](/customize/lists-and-bulk-tools/).
+`Batch Create`, na pestana `Purchase Invoices`, permite pegar filas dunha folla de cálculo. Consulta [Listas e ferramentas en lote](/customize/lists-and-bulk-tools/).

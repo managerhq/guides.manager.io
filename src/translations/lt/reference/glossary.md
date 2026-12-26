@@ -1,6 +1,7 @@
 ---
 title: "Žodynėlis"
 description: "Apskaitos žodžiai ir Manager vartojami terminai, kiekvienas paaiškintas vienu ar dviem sakiniais."
+sourceHash: "d3977723109e"
 ---
 Terminai, pažymėti taip: `this style`, yra pavadinimai, kuriuos matote Manager ekrane.
 

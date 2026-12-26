@@ -1,6 +1,7 @@
 ---
 title: "Regras bancarias"
 description: "Ensínalle a Manager a categorizar por ti as transaccións bancarias importadas, a partir das palabras das súas descricións."
+sourceHash: "aab639849be3"
 ---
 Unha regra bancaria di: «cando unha transacción importada teña este aspecto, categorízaa así». Despois duns meses creando regras, a maior parte de cada importación categorízase soa.
 

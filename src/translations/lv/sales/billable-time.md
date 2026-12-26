@@ -2,6 +2,7 @@
 title: "Apmaksājamais laiks un pārrēķināmie izdevumi"
 navTitle: "Apmaksājamais laiks un izdevumi"
 description: "Reģistrējiet nostrādātās stundas un klienta vārdā segtās izmaksas uzreiz, kad tās rodas, un vēlāk vienā solī izrakstiet par tām rēķinu."
+sourceHash: "ae06c467bf8b"
 ---
 Ja prasāt samaksu par stundām vai sedzat izmaksas klienta vietā un pēc tam tās pārrēķināt klientam, jums vajadzīga vieta, kur šīs summas krāt, līdz izrakstāt rēķinu. Manager ir pa vienai katram gadījumam.
 

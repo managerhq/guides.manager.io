@@ -1,6 +1,7 @@
 ---
 title: "Debets un kredīts"
 description: "Ko šie divi vārdi nozīmē, viens likums, kas aptver visus gadījumus, un tests, lai to nostiprinātu."
+sourceHash: "a68ec4320b0d"
 ---
 Debets un kredīts ir katra grāmatojuma divas puses. Tie cilvēkus mulsina, jo ikdienas valodā šos vārdus lieto citādi („mēs kreditējām jūsu kontu” izklausās pēc labām ziņām). Grāmatvedībā tiem nav ne labas, ne sliktas nozīmes. Tie ir tikai **kreisā** un **labā** puse.
 

@@ -1,6 +1,7 @@
 ---
 title: "Belasting op transaksies"
 description: "Hoe om 'n belastingkode op 'n lyn te plaas, bedrae met en sonder belasting ingesluit, en waar die merkblokkie tussen dokumente verskil."
+sourceHash: "faf4d62d41a2"
 ---
 Sodra jy ten minste een [belastingkode](/tax/tax-codes/) het, verskyn 'n `Tax Code`-kolom op die lyne van jou transaksies. Kies 'n kode op 'n lyn en Manager bereken die belasting vir daardie lyn.
 
@@ -104,6 +105,6 @@ Elke lyn het sy eie belastingkode, dus kan een faktuur lyne teen die standaardko
 
 Merk `Show tax amount column` op 'n dokument om die belasting vir elke lyn te druk. Totale vir elke belastingkode word onderaan gedruk.
 
-## Belasting op kontantbasis
+## Belasting op die kontantgrondslag
 
 As jy belasting rapporteer wanneer jy betaal word, nie wanneer jy faktureer nie, voer jy steeds alles op dieselfde manier in. Kies `Cash basis` as die `Accounting method` op die belastingverslae. Sien [Belastingverslae](/tax/tax-reports/).

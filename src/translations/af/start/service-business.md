@@ -2,6 +2,7 @@
 title: "Stel 'n eenmansdiensbesigheid op"
 navTitle: "'n Eenmansdiensbesigheid"
 description: "'n Opstelling vir vryskutte, konsultante, ambagslui en ander selfstandige mense wat hul tyd verkoop. Watter oortjies om aan te skakel, watter rekeninge om te skep, en wat om uit te laat."
+sourceHash: "dbb04d141310"
 ---
 Hierdie opstelling pas jou as jy vir jouself werk en dienste verkoop: 'n rekenmeester, 'n prokureur, 'n konsultant, 'n loodgieter, 'n skrynwerker, 'n hersteltegnikus, 'n ontwerper, 'n ontwikkelaar. Jy hou geen voorraad nie, het geen werknemers nie, betaal gewoonlik vir dinge wanneer jy hulle koop, en het geen vennote nie.
 
@@ -53,7 +54,7 @@ Gaan na `Settings` → `Chart of Accounts` en skep die inkomste- en uitgawereken
 Kyk na die uitgawekategorieë op die belastingopgawe wat jy as selfstandige persoon indien, en noem jou uitgawerekeninge daarna. Aan die einde van die jaar val die syfers sommer in plek.
 :::
 
-Die rekeninge wat oortjies nodig het, word deur Manager bygevoeg wanneer jy die oortjie die eerste keer gebruik: `Accounts receivable` met jou eerste faktuur, `Billable time` met jou eerste tydinskrywing. Jy kan hulle hernoem, maar nie skrap terwyl hulle in gebruik is nie. Vir 'n alleeneienaar beteken `Retained earnings` bloot die wins wat jy in die besigheid gelos het. Jy kan dit hernoem na iets soos “Eienaar se ekwiteit”. Sien [Tabel van rekeninge](/accountants/chart-of-accounts/).
+Die rekeninge wat oortjies nodig het, word deur Manager bygevoeg wanneer jy die oortjie die eerste keer gebruik: `Accounts receivable` met jou eerste faktuur, `Billable time` met jou eerste tydinskrywing. Jy kan hulle hernoem, maar nie skrap terwyl hulle in gebruik is nie. Vir 'n alleeneienaar beteken `Retained earnings` bloot die wins wat jy in die besigheid gelos het. Jy kan dit hernoem na iets soos “Eienaarsekwiteit”. Sien [Tabel van rekeninge](/accountants/chart-of-accounts/).
 
 ## 5. Voeg jouself as die eienaar by
 

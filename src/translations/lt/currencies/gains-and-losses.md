@@ -1,6 +1,7 @@
 ---
 title: "Valiutos kurso pelnas ir nuostoliai"
 description: "Iš kur atsiranda skaičius eilutėje „Valiutų išlošiai (praradimai)“, kuo realizuotas rezultatas skiriasi nuo nerealizuoto ir kaip jį patikrinti."
+sourceHash: "4ab156596423"
 ---
 Jei turite likučių užsienio valiuta, jūsų pelno (nuostolių) ataskaitoje yra eilutė `Foreign exchange gains (losses)`. Tai valiutos kurso pasikeitimo pelnas arba nuostoliai. Į šią sąskaitą jūs niekada nieko neregistruojate. Šiame puslapyje paaiškinama, kaip Manager gauna šį skaičių.
 

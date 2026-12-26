@@ -1,6 +1,7 @@
 ---
 title: "Fyrstu færslurnar þínar"
 description: "Hálftíma yfirferð. Bættu við bankareikningi, skráðu greiðslu og innborgun, gerðu reikning á viðskiptamann, fáðu greitt og lestu niðurstöðuna á flipanum Samantekt."
+sourceHash: "a1d2e2c4a81c"
 ---
 Þessi yfirferð leiðir nýtt, tómt fyrirtæki í gegnum það sem flest fyrirtæki gera í hverri viku. Notaðu prufufyrirtæki ef þú vilt: stofnaðu eitt sem heitir „Æfing“ á skjánum `Businesses` og fjarlægðu það á eftir. Sjá [Æfðu þig í prufufyrirtæki](/start/practice-business/).
 

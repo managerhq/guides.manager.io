@@ -1,6 +1,7 @@
 ---
 title: "Anbarlar, yerdəyişmələr və silinmələr"
 description: "Ehtiyatı bir neçə yerdə izləyin, onu bir yerdən başqasına keçirin və itmiş, zədələnmiş və ya istifadə olunmuş ehtiyatı qeydə alın."
+sourceHash: "83c1ffe0bb75"
 ---
 ## Mal-material anbarları
 
@@ -8,7 +9,7 @@ Ehtiyatı bir neçə yerdə, məsələn, anbarda və mağazada, iki anbarda və 
 
 ### Anbarları quraşdırın
 
-`Settings` → `Inventory Locations` bölməsinə keçin. Həmişə bir hazır anbar, yəni standart anbar olur və onun adını dəyişə bilərsiniz. Başqalarını əlavə etmək üçün `New Inventory Location` düyməsini basın. Hər birində `Name` və məcburi olmayan `Code` sahəsi var.
+`Settings` → `Inventory Locations` bölməsinə keçin. Həmişə bir hazır anbar, yəni standart anbar olur və onun adını dəyişə bilərsiniz. Başqalarını əlavə etmək üçün `New Inventory Location` düyməsini basın. Hər birində `Name` və məcburi olmayan `Code` xanası var.
 
 İlk anbarlarınızı əlavə edəndə artıq əlinizdə olan hər şey standart anbarda olur. Nəyin harada olduğunu sayın, sonra onu [mal-materialların daxili yerdəyişməsi](#inventory-transfers) ilə keçirin.
 
@@ -18,13 +19,13 @@ Anbardan daha istifadə etmirsinizsə, onu redaktə edin və `Inactive` xanasın
 
 Birdən çox anbarınız olanda malları fiziki olaraq hərəkət etdirən sənədlər yeri soruşur:
 
-| Sənəd | Sahə |
+| Sənəd | Xana |
 |---|---|
 | Mal-material mədaxili | `To` |
 | Qaimə-faktura | `From` |
 | `Also acts as delivery note` işarələnmiş satış fakturası | `Inventory Location` |
 | `Also acts as goods receipt` işarələnmiş alış fakturası | `Inventory Location` |
-| Mal-materialın olduğu mədaxil, ödəmə və ya təhtəlhesab şəxsin hesabatı | `Inventory Location` |
+| Mal-materialın olduğu mədaxil, ödəmə və ya xərc iddiası | `Inventory Location` |
 | Mal-materialın silinməsi, istehsal sifarişi | `Inventory Location` |
 
 Onu boş qoysanız, standart anbardan istifadə olunur.
@@ -42,7 +43,7 @@ Yerdəyişmə ehtiyatı bir anbardan başqasına keçirir. O, sizə nə qədər 
 
 `Customize` vasitəsilə `Inventory Transfers` tabını işə salın. `New Inventory Transfer` düyməsini basın.
 
-| Sahə | Nə daxil etməli |
+| Xana | Nə daxil etməli |
 |---|---|
 | `Date` | Malların yerini dəyişdiyi vaxt |
 | `Reference` | Məcburi deyil |
@@ -60,11 +61,11 @@ Silinmə satışdan başqa səbəbdən yox olmuş ehtiyatı çıxarır:
 
 - zədələnmiş, yararlılıq müddəti bitmiş və ya oğurlanmış mallar,
 - inventarizasiya zamanı aşkar edilmiş əskiklik,
-- müəssisənin özünün istifadə etdiyi və ya nümunə kimi pulsuz payladığı mallar.
+- təşkilatın özünün istifadə etdiyi və ya nümunə kimi pulsuz payladığı mallar.
 
 `Inventory Write-offs` tabını işə salın. `New Write-off` düyməsini basın.
 
-| Sahə | Nə daxil etməli |
+| Xana | Nə daxil etməli |
 |---|---|
 | `Date` | İtkinin baş verdiyi və ya aşkar edildiyi vaxt |
 | `Reference` | Məcburi deyil |
@@ -81,7 +82,7 @@ Silinmə satışdan başqa səbəbdən yox olmuş ehtiyatı çıxarır:
 
 Vahid maya dəyəri 6.00 olan 3 ədədin silinməsi:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Mal-Materialların Silinmələri | 18.00 | |
 | Anbarda olan Mal-Materiallar | | 18.00 |
@@ -92,7 +93,7 @@ Vahid maya dəyəri 6.00 olan 3 ədədin silinməsi:
 |---|---|
 | Pulsuz paylanmış nümunələr | Marketinq xərcləri hesabı |
 | Ofisdə istifadə olunmuş mallar | Müvafiq xərc hesabı |
-| Müəssisə üçün avadanlığa çevrilmiş ehtiyat | `Fixed assets, at cost`, sonra həmin aktiv |
+| Təşkilat üçün avadanlığa çevrilmiş ehtiyat | `Fixed assets, at cost`, sonra həmin aktiv |
 | Sahibin götürdüyü mallar | `Capital Accounts` → sahib, götürülən vəsait kimi |
 
 ## Tapılan ehtiyat: mədaxil edilmə
@@ -101,7 +102,7 @@ Bəzən əlinizdə uçotdakından çox ehtiyat olur: sayım artıq ədədlər a�
 
 1. `Journal Entries` → `New Journal Entry`.
 2. `Column` → `Item` və `Column` → `Qty` xanalarını işarələyin.
-3. Birinci sətirdə mal-materialı seçin. Hesab `Inventory on hand` olur. Tapılmış miqdarı `Qty` sahəsinə, həmin ədədlərin dəyərini isə `Debit` sahəsinə daxil edin.
+3. Birinci sətirdə mal-materialı seçin. Hesab `Inventory on hand` olur. Tapılmış miqdarı `Qty` xanasına, həmin ədədlərin dəyərini isə `Debit` xanasına daxil edin.
 4. İkinci sətirdə eyni məbləği ehtiyat düzəlişləri üçün istifadə etdiyiniz hesabın kreditinə yazın. Adətən silinmələrinizin getdiyi hesab seçilir ki, sayımlardan yaranan artıqlar və əskikliklər bir yerdə qarşılıqlı əvəzləşsin.
 
 Manager dəyəri sizin əvəzinizə hesablamır. Onu siz seçirsiniz:
@@ -114,7 +115,7 @@ Manager dəyəri sizin əvəzinizə hesablamır. Onu siz seçirsiniz:
 
 Orta maya dəyəri 196.06 olan 2 lampanın mədaxil edilməsi:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Anbarda olan Mal-Materiallar (Stolüstü lampa, Miqdar 2) | 392.12 | |
 | Mal-Materialların Silinmələri | | 392.12 |
@@ -125,10 +126,10 @@ Bir jurnal yazılışı ilə bir neçə mal-materialı mədaxil etmək olar: hə
 
 Ehtiyatınızı müntəzəm sayın: ən azı ilin sonunda.
 
-1. `Inventory Items` siyahısına `Qty on hand` sütununu əlavə edin və onu sayım vərəqi kimi elektron cədvələ yapışdırmaq üçün `Copy to clipboard` düyməsini basın.
+1. `Inventory Items` siyahısına `Qty on hand` sütununu əlavə edin və onu sayım tabı kimi elektron cədvələ yapışdırmaq üçün `Copy to clipboard` düyməsini basın.
 2. Sayın.
 3. Sayım nəticəsi Manager-dəki rəqəmdən **az** olan hər mal-material üçün fərq qədər silinmə daxil edin.
 4. Sayım nəticəsi **çox** olan hər mal-material üçün əvvəlcə səbəbini tapın. Adətən alış və ya mal-material mədaxili daxil edilməyib, yaxud satış iki dəfə daxil edilib. Bunu düzəldin. Səbəb tapmasanız, artığı mədaxil edin. [Tapılan ehtiyat: mədaxil edilmə](#stock-you-find-writing-on) bölməsinə baxın.
 5. `Inventory Cost Correction` əməliyyatını işə salın.
 
-Bir dəfəyə çoxlu silinmə sətri daxil etmək üçün `Batch Create` funksiyasından istifadə edin. [Siyahılar və toplu alətlər](/customize/lists-and-bulk-tools/) bölməsinə baxın.
+Bir dəfəyə çoxlu silinmə sətri daxil etmək üçün `Batch Create` funksiyasından istifadə edin. [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/) bölməsinə baxın.

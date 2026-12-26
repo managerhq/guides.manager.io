@@ -1,6 +1,7 @@
 ---
 title: "Orðalisti"
 description: "Bókhaldsorð og heiti sem Manager notar sjálft, hvert útskýrt í einni eða tveimur setningum."
+sourceHash: "d3977723109e"
 ---
 Orð sem eru rituð á þennan hátt, `this style`, eru heiti sem þú sérð á skjánum í Manager.
 

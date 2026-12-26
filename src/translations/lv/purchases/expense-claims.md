@@ -1,6 +1,7 @@
 ---
 title: "Izdevumu prasības"
 description: "Reģistrējiet uzņēmuma izmaksas, ko kāds samaksājis no savas naudas, un atmaksājiet tās."
+sourceHash: "c3de8b983313"
 ---
 Darbinieks ar savu karti nopērk printera papīru. Īpašnieks par darījuma pusdienām samaksā skaidrā naudā no sava maka. Uzņēmums nav maksājis, tāpēc nav maksājuma, ko reģistrēt, taču ir izdevumi, un uzņēmums tagad šai personai ir parādā.
 

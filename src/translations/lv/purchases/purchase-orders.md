@@ -2,6 +2,7 @@
 title: "Pirkuma piedāvājumi, pasūtījumi un preču saņemšana"
 navTitle: "Pasūtījumi un preču saņemšana"
 description: "Pieprasiet piegādātājiem cenas, veiciet pasūtījumus un reģistrējiet preču pienākšanu atsevišķi no rēķina."
+sourceHash: "a1ae255f2e3c"
 ---
 Šie trīs dokumenti papildina pirkuma rēķinu. Neviens no tiem neietekmē jūsu kontus.
 

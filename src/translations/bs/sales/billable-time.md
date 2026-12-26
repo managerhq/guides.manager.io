@@ -2,6 +2,7 @@
 title: "Naplativo vrijeme i naplativi troškovi"
 navTitle: "Naplativo vrijeme i troškovi"
 description: "Bilježite odrađene sate i troškove plaćene u ime kupca kako nastaju i kasnije ih fakturišite u jednom koraku."
+sourceHash: "ae06c467bf8b"
 ---
 Ako naplaćujete po satu ili plaćate troškove za klijenta pa mu ih zatim zaračunavate, treba vam mjesto na kojem ćete te iznose prikupljati dok ih ne fakturišete. Manager ima po jedno za svaku od te dvije stvari.
 
@@ -95,7 +96,7 @@ Idite na `Settings` → `Billable Expenses` i označite `Enabled`. Manager dodaj
 
 ### Bilježenje troška
 
-Kada za taj trošak evidentirate isplatu, fakturu nabavke ili zahtjev za nadoknadu troškova, u redu kao konto odaberite `Billable expenses`, a zatim odaberite kupca u polju `Customer`.
+Kada za taj trošak evidentirate isplatu, račun nabavke ili zahtjev za nadoknadu troškova, u redu kao konto odaberite `Billable expenses`, a zatim odaberite kupca u polju `Customer`.
 
 Taj trošak u ovom trenutku nije vaš rashod. On stoji u bilansu stanja kao iznos koji treba nadoknaditi.
 
@@ -128,7 +129,7 @@ Platili ste 350 za materijal za kupca i fakturišete mu 400. `Billable expenses 
 
 | Kada | Šta uraditi |
 |---|---|
-| Prije fakturisanja | Uredite isplatu ili fakturu nabavke i u redu promijenite konto s `Billable expenses` na običan konto rashoda. Trošak postaje vaš vlastiti rashod |
+| Prije fakturisanja | Uredite isplatu ili račun nabavke i u redu promijenite konto s `Billable expenses` na običan konto rashoda. Trošak postaje vaš vlastiti rashod |
 | Tokom fakturisanja | Snizite cijenu ili u redu fakture unesite `Discount`. Popustom od 100% trošak poklanjate kupcu |
 | Nakon fakturisanja | [Knjižno odobrenje](/sales/credit-notes/) s redom na konto `Billable expenses - invoiced`. Ono umanjuje dug kupca, a trošak ostavlja kakav je bio. Sam konto `Billable expenses` ne možete odabrati na knjižnom odobrenju |
 
@@ -136,7 +137,7 @@ Platili ste 350 za materijal za kupca i fakturišete mu 400. `Billable expenses 
 
 Lista `Uninvoiced` je siguran put. Ako prefakturisani trošak sami upisujete na fakturu, u redu kao konto odaberite `Billable expenses - invoiced`. Zatim Manageru recite kojem trošku pripada:
 
-- **Trošak je već evidentiran.** Uredite isplatu ili fakturu nabavke. U redu s kontom `Billable expenses` promijenite polje `Invoice` s `Uninvoiced` na tu prodajnu fakturu.
+- **Trošak je već evidentiran.** Uredite isplatu ili račun nabavke. U redu s kontom `Billable expenses` promijenite polje `Invoice` s `Uninvoiced` na tu prodajnu fakturu.
 - **Trošak dolazi kasnije.** Kada ga budete evidentirali, odaberite `Billable expenses`, kupca i tu prodajnu fakturu u polju `Invoice`.
 
 ::: warning

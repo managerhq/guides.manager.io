@@ -1,6 +1,7 @@
 ---
 title: "Ieturētais nodoklis"
 description: "Kad klientiem daļa no jums pienākošās summas jāietur un jāsamaksā valstij vai kad jums tāpat jārīkojas ar piegādātājiem."
+sourceHash: "342a3184fd9f"
 ---
 Dažās valstīs rēķina maksātājam ir jāietur noteikts procents un piegādātāja vārdā jāsamaksā tas nodokļu administrācijai. Piegādātājs saņem mazāk naudas un saņem izziņu, lai nodokli varētu ieskaitīt kā jau samaksātu.
 

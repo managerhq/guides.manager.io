@@ -1,6 +1,7 @@
 ---
 title: "Servera izdevums"
 description: "Darbiniet Manager pats savā datorā, lai visa jūsu komanda varētu to lietot pārlūkprogrammā. Instalēšana, parametri un uzturēšana."
+sourceHash: "6dc7d03bb100"
 ---
 Servera izdevums ir Manager kā privāta tīmekļa vietne datorā, ko pārvaldāt jūs. Ikviens jūsu komandā to atver pārlūkprogrammā un strādā tajos pašos uzņēmumos vienlaikus.
 

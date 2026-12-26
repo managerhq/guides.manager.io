@@ -1,6 +1,7 @@
 ---
 title: "Notendur og aðgangsheimildir"
 description: "Í netþjónsútgáfunni og skýjaútgáfunni gefur þú hverjum og einum sína eigin innskráningu og ákveður hvað hann getur séð og gert."
+sourceHash: "51271923cc98"
 ---
 Í skjáborðsútgáfunni er einn notandi sem getur gert allt, og engin innskráning. Flipinn `Users` segir þér þar aðeins að aðgangur fyrir marga notendur krefjist netþjónsútgáfunnar eða skýjaútgáfunnar.
 

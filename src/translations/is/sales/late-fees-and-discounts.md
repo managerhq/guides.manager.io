@@ -1,6 +1,7 @@
 ---
 title: "Dráttarvextir og staðgreiðsluafsláttur"
 description: "Rukkaðu viðskiptamenn sem greiða seint og umbunaðu þeim sem greiða snemma."
+sourceHash: "6f0ed76f5a3a"
 ---
 ## Dráttarvextir
 

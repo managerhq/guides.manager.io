@@ -1,12 +1,13 @@
 ---
-title: "所有標籤"
-description: "參考資料：按出現次序列出所有標籤，說明各自的用途、需要甚麼，以及相關的指南。"
+title: "所有標籤頁"
+description: "參考資料：按出現次序列出所有標籤頁，說明各自的用途、需要甚麼，以及相關的指南。"
+sourceHash: "befda6fa3c38"
 ---
-標籤可用標籤清單下方的`Customize`開啟或關閉。其中四個永遠開啟。存有記錄的標籤即使取消剔選，仍會繼續顯示。請參閱[選擇你的標籤](/start/tabs/)。
+標籤頁可用標籤頁清單下方的`Customize`開啟或關閉。其中四個永遠開啟。存有記錄的標籤頁即使取消剔選，仍會繼續顯示。請參閱[選擇標籤頁](/start/tabs/)。
 
-| 標籤 | 記錄甚麼 | 影響賬目 | 需要 | 指南 |
+| 標籤頁 | 記錄甚麼 | 影響賬目 | 需要 | 指南 |
 |---|---|---|---|---|
-| `Summary` | – | – | 永遠開啟 | [「總結」標籤](/reports/summary/) |
+| `Summary` | – | – | 永遠開啟 | [「總結」標籤頁](/reports/summary/) |
 | `Bank and Cash Accounts` | 銀行賬戶、現金錢箱、信用卡 | – | | [銀行及現金賬戶](/banking/bank-accounts/) |
 | `Receipts` | 收到的款項 | 是 | `Bank and Cash Accounts` | [收款及付款](/banking/receipts-and-payments/) |
 | `Payments` | 付出的款項 | 是 | `Bank and Cash Accounts` | [收款及付款](/banking/receipts-and-payments/) |
@@ -17,7 +18,7 @@ description: "參考資料：按出現次序列出所有標籤，說明各自的
 | `Sales Quotes` | 給客戶的報價 | 否 | `Customers` | [報價單及訂單](/sales/quotes-and-orders/) |
 | `Sales Orders` | 客戶的訂單 | 否 | `Customers` | [報價單及訂單](/sales/quotes-and-orders/) |
 | `Sales Invoices` | 發給客戶的賬單 | 是 | `Customers` | [銷售發票](/sales/sales-invoices/) |
-| `Credit Notes` | 客戶欠款的扣減 | 是 | `Sales Invoices` | [應付折讓通知書及退款](/sales/credit-notes/) |
+| `Credit Notes`（即發給客戶的貸項通知單） | 客戶欠款的扣減 | 是 | `Sales Invoices` | [應付折讓通知書及退款](/sales/credit-notes/) |
 | `Late Payment Fees` | 逾期發票的收費 | 是 | `Sales Invoices` | [過期付款手續費及折扣](/sales/late-fees-and-discounts/) |
 | `Delivery Notes` | 交給客戶的貨物 | 否 | `Customers` | [送貨單](/sales/delivery-notes/) |
 | `Billable Time` | 待開立發票的工時 | 是 | `Sales Invoices` | [計費時間及開支](/sales/billable-time/) |
@@ -26,7 +27,7 @@ description: "參考資料：按出現次序列出所有標籤，說明各自的
 | `Purchase Quotes` | 供應商的報價 | 否 | `Suppliers` | [訂單及貨物收據](/purchases/purchase-orders/) |
 | `Purchase Orders` | 你向供應商發出的訂單 | 否 | `Suppliers` | [訂單及貨物收據](/purchases/purchase-orders/) |
 | `Purchase Invoices` | 供應商發出的賬單 | 是 | `Suppliers` | [購貨發票](/purchases/purchase-invoices/) |
-| `Debit Notes` | 你所欠款項的扣減 | 是 | `Purchase Invoices` | [應收折讓通知書](/purchases/debit-notes/) |
+| `Debit Notes`（即發給供應商的借項通知單） | 你所欠款項的扣減 | 是 | `Purchase Invoices` | [應收折讓通知書](/purchases/debit-notes/) |
 | `Goods Receipts` | 已送抵的貨物 | 否 | `Suppliers` | [訂單及貨物收據](/purchases/purchase-orders/) |
 | `Inventory Items` | 你備存的貨品 | – | | [存貨基礎](/inventory/basics/) |
 | `Inventory Transfers` | 在不同地點之間調動的存貨 | 否 | `Inventory Items` | [地點、轉移及銷賬](/inventory/locations-and-write-offs/) |
@@ -47,11 +48,11 @@ description: "參考資料：按出現次序列出所有標籤，說明各自的
 | `Reports` | 已儲存的報告 | – | 永遠開啟 | [所有報告](/reports/all-reports/) |
 | `Settings` | 設定 | – | 永遠開啟 | [所有設定](/reference/settings/) |
 
-「影響賬目」說明該標籤上的記錄會否改變財務報表上的結餘。標示為「–」的標籤存放的是主檔記錄（客戶、存貨項目、資產）或畫面，而不是交易。
+「影響賬目」說明該標籤頁上的記錄會否改變財務報表上的結餘。標示為「–」的標籤頁存放的是主檔記錄（客戶、存貨項目、資產）或畫面，而不是交易。
 
-## 並非標籤的項目
+## 並非標籤頁的項目
 
-有些東西，人們以為是標籤，其實是設定或賬目：
+有些東西，人們以為是標籤頁，其實是設定或賬目：
 
 | 想找的東西 | 其實是 |
 |---|---|

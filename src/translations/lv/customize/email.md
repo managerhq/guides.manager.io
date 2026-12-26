@@ -1,6 +1,7 @@
 ---
 title: "E-pasts"
 description: "Sūtiet rēķinus, klientu izrakstus un algas lapas tieši no Manager. Pasta servera iestatīšana un veidņu rakstīšana."
+sourceHash: "ade6c2793dca"
 ---
 Kad e-pasts ir iestatīts, dokumentos un pārskatos parādās poga `Email`. Noklikšķinot uz tās, tiek atvērts ziņojums, kuram dokuments pievienots PDF formātā un kurš ir gatavs nosūtīšanai.
 
@@ -68,7 +69,7 @@ Jūs pa e-pastu sūtāt pārdošanas piedāvājumu apgaismojuma ierīkošanai. P
 
 Lai katru reizi nebūtu jāraksta viens un tas pats ziņojums, katram dokumentu veidam iestatiet noklusējuma tēmu un ziņojumu.
 
-Atveriet `Settings` → `Email Settings` → `Email Templates`. Veidnes ir paredzētas pārdošanas piedāvājumiem, pasūtījumiem un rēķiniem, kredītrēķiniem (ekrānā „Kredīta piezīmes”), piegādes pavadzīmēm (ekrānā „Piegādes piezīme”), klientu izrakstiem, pirkuma piedāvājumiem, pasūtījumiem un rēķiniem, debeta piezīmēm, kvītīm (cilne „Ieņēmumi”), maksājumiem un algas lapām. Katra veidne parādās sarakstā, tiklīdz ir ieslēgta attiecīgā cilne.
+Atveriet `Settings` → `Email Settings` → `Email Templates`. Veidnes ir paredzētas pārdošanas piedāvājumiem, pasūtījumiem un rēķiniem, kredītrēķiniem (ekrānā „Kredīta Piezīmes”), piegādes pavadzīmēm (ekrānā „Piegādes piezīme”), klientu izrakstiem, pirkuma piedāvājumiem, pasūtījumiem un rēķiniem, debeta piezīmēm, kvītīm (cilne „Ieņēmumi”), maksājumiem un algas lapām. Katra veidne parādās sarakstā, tiklīdz ir ieslēgta attiecīgā cilne.
 
 Katrai veidnei ir `Subject` un `Message body`. Abus joprojām varat mainīt katrā e-pasta ziņojumā pirms nosūtīšanas.
 

@@ -1,6 +1,7 @@
 ---
 title: "Kreditreikningar og endurgreiðslur"
 description: "Lækkaðu skuld viðskiptamanns vegna vöruskila, villna eða afsláttar og greiddu peninga til baka."
+sourceHash: "d6652e82c708"
 ---
 Kreditreikningur er andstæða sölureiknings. Hann lækkar það sem viðskiptamaðurinn skuldar þér og lækkar tekjur þínar um sömu fjárhæð. Notaðu hann þegar:
 

@@ -2,6 +2,7 @@
 title: "Bókhald á tíu mínútum"
 navTitle: "Bókhald á tíu mínútum"
 description: "Öll hugmyndin að baki bókhaldi á einni síðu, fyrir þá sem hafa aldrei lært það. Með litlu bakaríi sem þú getur rekið á eigin spýtur."
+sourceHash: "d15c51860822"
 ---
 Þú þarft ekki að vera bókari til að nota Manager. Þú þarft hins vegar að hafa grófa mynd af því hvað tölurnar á skjánum þýða, því Manager sýnir þér þær frá fyrsta degi. Þessi síða gefur þér þá mynd.
 

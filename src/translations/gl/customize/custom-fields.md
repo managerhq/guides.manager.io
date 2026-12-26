@@ -1,6 +1,7 @@
 ---
 title: "Campos personalizados"
 description: "Engade os teus propios campos aos formularios: un número de pedido nas facturas, un NIF nos clientes, un número de serie nas liñas."
+sourceHash: "5227818c96b7"
 ---
 Os formularios de Manager teñen os campos que precisa calquera empresa. Os campos personalizados permítenche engadir os que só precisa a túa.
 

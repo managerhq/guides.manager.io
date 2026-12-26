@@ -1,8 +1,9 @@
 ---
 title: "Kwitansies en betalings"
 description: "Teken geld aan wat inkom en uitgaan. Elke veld op die vorms, met die algemeenste gevalle stap vir stap uitgewerk."
+sourceHash: "1afc8d0c0824"
 ---
-'n **Kwitansie** teken geld aan wat in 'n bank- of kontantrekening aankom. 'n **Betaling** teken geld aan wat so 'n rekening verlaat. Saam dek hulle die meeste van wat 'n klein onderneming aanteken.
+'n **Kwitansie** teken geld aan wat in 'n bank- of kontantrekening aankom. 'n **Betaling** teken geld aan wat so 'n rekening verlaat. Saam dek hulle die meeste van wat 'n klein besigheid aanteken.
 
 Die twee vorms is spieëlbeelde van mekaar, dus beskryf hierdie gids die kwitansie en noem waar die betaling verskil.
 

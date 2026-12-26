@@ -1,6 +1,7 @@
 ---
 title: "A pestana Resumen"
 description: "Como ler a primeira pantalla de cada empresa, establecer o período que abrangue e usala para atopar problemas."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` é a primeira pestana de cada empresa. Mostra os teus dous estados financeiros principais, un ao lado do outro e sempre actualizados:
 
@@ -33,7 +34,7 @@ Se estas palabras son novas para ti, le [A contabilidade en dez minutos](/concep
 
 ## Cada número é unha ligazón
 
-Preme en calquera saldo para ver de que está composto.
+Fai clic en calquera saldo para ver de que está composto.
 
 - `Accounts receivable` → a lista de clientes con saldo → as facturas e os pagamentos dun cliente → o documento.
 - Unha conta de gastos → todas as transaccións contabilizadas nela.
@@ -45,11 +46,11 @@ O botón `Transactions` enumera todos os apuntamentos da empresa.
 
 Unha empresa nova mostra todo o que se introduciu ata o momento. Iso está ben durante o primeiro ano. Despois, a parte de perdas e ganancias mostraría todos os anos sumados, así que tes que establecer un período.
 
-1. Na pestana `Summary` preme `Edit`, ao lado do título.
+1. Na pestana `Summary` fai clic en `Edit`, ao lado do título.
 2. Marca `Show balances for specified period`.
 3. Introduce `From`: o primeiro día do teu exercicio actual.
 4. Deixa `To` no día de hoxe, ou escolle unha data. Co día de hoxe, a pantalla está sempre ao día, e as transaccións con data futura quedan fóra ata que chega o seu día.
-5. Preme `Update`.
+5. Fai clic en `Update`.
 
 A partir de aí, o balance de situación móstrase á data de `To`, e a conta de perdas e ganancias abrangue desde `From` ata `To`.
 

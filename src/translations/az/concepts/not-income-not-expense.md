@@ -2,6 +2,7 @@
 title: "Gəlir və ya xərc olmayan məbləğlər"
 navTitle: "Nə gəlir, nə xərc"
 description: "Kreditlər, sahibin pulu, avadanlıq, mal ehtiyatları, yığdığınız vergi və hesablararası köçürmələr. Hər birinin yeri haradır və Manager-də necə qeydə alınır."
+sourceHash: "e14ef41f7fbe"
 ---
 Kiçik biznesin uçotundakı səhvlərin çoxu balansa aid olan bir şeyin mənfəət və zərər hesabatına yazılmasından yaranır. Daxil olan pul gəlirə bənzəyir. Çıxan pul xərcə bənzəyir. Çox vaxt isə o, nə odur, nə də bu.
 
@@ -9,7 +10,7 @@ Kiçik biznesin uçotundakı səhvlərin çoxu balansa aid olan bir şeyin mənf
 
 | Nə daxil oldu | Əslində bu nədir | Mədaxili hansı hesaba yazmalı |
 |---|---|---|
-| Bankdan və ya fiziki şəxsdən alınan kredit | Öhdəlik: onu qaytarmalısınız | Özünüz yaratdığınız öhdəlik hesabı, məsələn, “Bank krediti”, və ya xüsusi hesab. Bax: [Xüsusi hesablar](/assets/special-accounts/). |
+| Bankdan və ya fiziki şəxsdən alınan kredit | Öhdəlik: onu qaytarmalısınız | Özünüz yaratdığınız öhdəlik hesabı, məsələn, «Bank krediti», və ya özəl hesab. Bax: [Özəl hesablar](/assets/special-accounts/). |
 | Sahibin öz pulu | Kapital | Sahibin kapital hesabı. Bax: [Kapital hesabları](/assets/capital-accounts/). |
 | Alıcının faktura üzrə ödənişi | Gəliri artıq faktura yazanda nəzərə almısınız | Alıcı və faktura seçilməklə `Accounts receivable` |
 | Satışa daxil olan satış vergisi, ƏDV və ya GST | Dövlət üçün saxladığınız pul | Sətirdəki vergi kodu bunu özü həll edir. Bax: [Vergi kodları](/tax/tax-codes/). |
@@ -22,12 +23,12 @@ Kiçik biznesin uçotundakı səhvlərin çoxu balansa aid olan bir şeyin mənf
 | Nəyi ödədiniz | Əslində bu nədir | Ödəməni hansı hesaba yazmalı |
 |---|---|---|
 | Avadanlıq, nəqliyyat vasitəsi, kompüter | İllərlə xidmət edən aktiv | Aktiv seçilməklə `Fixed assets, at cost`. O, tədricən xərcə çevrilir. Bax: [Əsas vəsaitlər və köhnəlmə](/assets/fixed-assets/). |
-| Yenidən satacağınız mallar | Satılanadək aktiv | Sətirdəki mal-material. Bax: [Mal-material uçotunun əsasları](/inventory/basics/). |
+| Yenidən satacağınız mallar | Satılanadək aktiv | Sətirdəki mal-material. Bax: [Mal-materialların əsasları](/inventory/basics/). |
 | Əvvəllər daxil etdiyiniz təchizatçı fakturası | Xərci artıq nəzərə almısınız | Təchizatçı və faktura seçilməklə `Accounts payable` |
 | Kreditin qaytarılması | Borcun azalması. Yalnız faiz hissəsi xərcdir | Əsas borc üçün kredit hesabı, faiz üçün faiz xərcləri hesabı |
 | Sahibin özü üçün götürdüyü pul | Kapitalın azalması | Sahibin kapital hesabı |
 | Dövlətə ödədiyiniz vergi | Borcun ödənilməsi | `Tax payable` |
-| İşçiyə ödənilən xalis əmək haqqı | Hesablanmış əmək haqqı sənədinin yaratdığı borcun ödənilməsi | İşçi seçilməklə `Employee clearing account`. Bax: [Hesablanmış əmək haqqı](/payroll/payslips/). |
+| İşçiyə ödənilən xalis əmək haqqı | Əmək haqqı vərəqəsinin yaratdığı borcun ödənilməsi | İşçi seçilməklə `Employee clearing account`. Bax: [Əmək haqqı vərəqələri](/payroll/payslips/). |
 
 ## Sadə bir test
 
@@ -36,7 +37,7 @@ Kiçik biznesin uçotundakı səhvlərin çoxu balansa aid olan bir şeyin mənf
 1. **Təşkilat onu geri qaytarmalıdırmı və ya o, geri qaytarılıbmı?** Onda bu, gəlir və ya xərc deyil, öhdəliyin dəyişməsidir.
 2. **Alınmış şey gələn il də dəyərli olacaqmı?** Onda bu, xərc deyil, aktivdir.
 
-Hər iki cavab “xeyr”dirsə, bu, gəlir və ya xərcdir.
+Hər iki cavab «xeyr»dirsə, bu, gəlir və ya xərcdir.
 
 ## Bu niyə vacibdir
 

@@ -1,6 +1,7 @@
 ---
 title: "Netþjónsútgáfan"
 description: "Keyrðu Manager á þinni eigin tölvu svo að allt samstarfsfólkið þitt geti notað hann í vafranum sínum. Uppsetning, valkostir og viðhald."
+sourceHash: "6dc7d03bb100"
 ---
 Netþjónsútgáfan er Manager sem lokað vefsvæði á tölvu sem þú ræður yfir. Allt samstarfsfólkið þitt opnar hana í vafra og vinnur í sömu fyrirtækjunum á sama tíma.
 

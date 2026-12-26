@@ -2,6 +2,7 @@
 title: "Metų pabaiga ir nepaskirstytasis pelnas"
 description: "Manager neturi uždarymo įrašo. Kaip veikia nepaskirstytasis pelnas, ką daryti finansinių metų pabaigoje, ir kontrolinis sąrašas."
 navTitle: "Metų pabaiga"
+sourceHash: "44fa56712d7b"
 ---
 Daugelyje apskaitos sistemų metai „uždaromi“: tam tikra procedūra perkelia metų pelną į nepaskirstytąjį pelną ir nustato pajamų bei išlaidų sąskaitas į nulį. Manager tokios procedūros neturi, nes jai jos nereikia.
 

@@ -1,6 +1,7 @@
 ---
 title: "Upphafsstöður"
 description: "Hvernig þú flytur starfandi fyrirtæki inn í Manager. Val á upphafsdegi og skráning á því sem þú áttir og skuldaðir þann dag."
+sourceHash: "54928ee58f72"
 ---
 Glænýtt fyrirtæki hefur ekkert að flytja inn: slepptu þessum leiðbeiningum. Fyrirtæki sem er þegar starfandi á bankainnstæður, ógreidda reikninga, vörubirgðir, tæki og skuldir daginn sem það byrjar að nota Manager. Það eru upphafsstöður þess.
 

@@ -1,6 +1,7 @@
 ---
 title: "Pārskaitījumi starp kontiem"
 description: "Pārvietojiet naudu starp saviem bankas un skaidras naudas kontiem tā, lai tas neizskatītos pēc ieņēmumiem vai izdevumiem."
+sourceHash: "5e8de1d3eefe"
 ---
 Naudas pārvietošana no viena jūsu konta uz citu nepadara uzņēmumu ne bagātāku, ne nabagāku. Tā nedrīkst parādīties kā ieņēmumi vienā kontā un izdevumi otrā. Programmā Manager tam ir savs dokuments: pārskaitījums starp kontiem.
 

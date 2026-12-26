@@ -1,6 +1,7 @@
 ---
 title: "Specialios sąskaitos"
 description: "Lanksti vieta paskoloms, užstatams, sulaikytoms sumoms ir viskam kitam, kam reikia daug atskirų likučių."
+sourceHash: "d98f10bb54f2"
 ---
 Kartais reikia daug tos pačios rūšies sąskaitų, kurių kiekviena turi savo likutį ir kurios nėra nei klientai, nei tiekėjai, nei darbuotojai, nei banko sąskaitos. Jei kiekvienai sąskaitų plane kurtumėte atskirą sąskaitą, balansas būtų perkrautas. Šią problemą išsprendžia specialios sąskaitos.
 

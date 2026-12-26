@@ -1,6 +1,7 @@
 ---
 title: "Kas yra Manager?"
 description: "Ką Manager daro, kokie yra trys jo leidimai ir kurį pasirinkti."
+sourceHash: "f8ae63982c3d"
 ---
 Manager yra apskaitos programa mažoms įmonėms. Ja išrašote sąskaitas faktūras, registruojate savo išlaidas, sekate, kas skolingas jums ir kam skolingi jūs, tvarkote atsargas ir darbo užmokestį bei rengiate ataskaitas, kurių prašo jūsų buhalteris ir mokesčių administratorius.
 

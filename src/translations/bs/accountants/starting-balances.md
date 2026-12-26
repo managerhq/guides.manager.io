@@ -1,8 +1,9 @@
 ---
 title: "Početna stanja"
 description: "Kako postojeću firmu prenijeti u Manager. Izbor početnog datuma i unos onoga što ste tog dana imali i dugovali."
+sourceHash: "54928ee58f72"
 ---
-Potpuno nova firma nema šta prenositi: preskočite ovaj vodič. Firma koja već postoji ima salda u banci, neplaćene račune, zalihe, opremu i dugove na dan kada počne koristiti Manager. To su njena početna stanja.
+Potpuno nova firma nema šta prenositi: preskočite ovaj vodič. Firma koja već postoji ima salda u banci, neplaćene fakture, zalihe, opremu i dugove na dan kada počne koristiti Manager. To su njena početna stanja.
 
 ## Odaberite početni datum
 
@@ -19,7 +20,7 @@ Idite na `Settings` → `Starting Balances`. Ekran prikazuje po jedan odjeljak z
 | Odjeljak | Šta unosite |
 |---|---|
 | `Bank and Cash Accounts` | Račun i njegov `Cleared balance`: saldo na bankovnom izvodu na početku |
-| `Sales Invoices` | Za račun koji je prije početka bio djelimično plaćen: račun i `Partial payment` |
+| `Sales Invoices` | Za fakturu koja je prije početka bila djelimično plaćena: faktura i `Partial payment` |
 | `Purchase Invoices` | Isto, za račune dobavljača |
 | `Inventory Items` | Količine i `Average cost` za svaki artikal |
 | `Fixed Assets` | `Acquisition cost` i `Accumulated depreciation` za svako sredstvo |
@@ -47,17 +48,17 @@ Za provjeru pogledajte karticu `Bank and Cash Accounts`. `Cleared balance` treba
 
 ## Kupci i dobavljači
 
-Za kupca ne postoji jedno „početno stanje“. Manager mora znati koji su računi neplaćeni, kako bi se plaćanja mogla povezati s njima i kako bi izvodi kupaca i izvještaji o starosti potraživanja bili tačni.
+Za kupca ne postoji jedno „početno stanje“. Manager mora znati koje su fakture neplaćene, kako bi se plaćanja mogla povezati s njima i kako bi izvodi kupaca i izvještaji o starosti potraživanja bili tačni.
 
-1. Svaki račun koji je na početku bio neplaćen kreirajte na kartici `Sales Invoices` s njegovim **izvornim** datumom izdavanja, datumom dospijeća i referencom.
-2. Ako je račun bio djelimično plaćen, idite na `Settings` → `Starting Balances` → `Sales Invoices`, kliknite `New Starting Balance`, odaberite račun i u polje `Partial payment` unesite već primljeni iznos.
+1. Svaku fakturu koja je na početku bila neplaćena kreirajte na kartici `Sales Invoices` s njenim **izvornim** datumom izdavanja, datumom dospijeća i referencom.
+2. Ako je faktura bila djelimično plaćena, idite na `Settings` → `Starting Balances` → `Sales Invoices`, kliknite `New Starting Balance`, odaberite fakturu i u polje `Partial payment` unesite već primljeni iznos.
 
 Isto uradite za dobavljače pomoću `Purchase Invoices`.
 
 Kupac koji vam je platio unaprijed, ili kojem ste dugovali povrat novca, unosi se kao knjižno odobrenje.
 
-::: warning Stari računi i ovogodišnja dobit
-Račun s datumom prije vašeg početnog datuma nosi svoj prihod na taj raniji datum. Ako vaša kartica `Summary` prikazuje cijelo razdoblje, taj prihod je uključen u iznos dobiti. Da biste ga izostavili, postavite period Sažetka na tekuću finansijsku godinu: na kartici `Summary` kliknite `Edit`, označite `Show balances for specified period` i postavite datume. Pogledajte [Kartica „Sažetak“](/reports/summary/).
+::: warning Stare fakture i ovogodišnja dobit
+Faktura s datumom prije vašeg početnog datuma nosi svoj prihod na taj raniji datum. Ako vaša kartica `Summary` prikazuje cijelo razdoblje, taj prihod je uključen u iznos dobiti. Da biste ga izostavili, postavite period Sažetka na tekuću finansijsku godinu: na kartici `Summary` kliknite `Edit`, označite `Show balances for specified period` i postavite datume. Pogledajte [Kartica „Sažetak“](/reports/summary/).
 :::
 
 ## Zalihe
@@ -71,13 +72,13 @@ Za svaki artikal, pod `Settings` → `Starting Balances` → `Inventory Items`:
 
 Zatim dodajte cijenu po jedinici za artikal, kako bi vaše prve prodaje dobile trošak: pogledajte [Obračun troška zaliha](/inventory/costing/).
 
-::: warning I stari računi pomjeraju zalihe
-Neplaćeni račun koji unesete s izvornim datumom i dalje računa svoje artikle zaliha. Stara prodajna faktura skida svoje jedinice sa zaliha, a stari račun nabavke dodaje svoje jedinice na zalihe, povrh početnog stanja. Zato je početna količina artikla količina **prije** tih računa:
+::: warning I stare fakture pomjeraju zalihe
+Neplaćena faktura koju unesete s izvornim datumom i dalje računa svoje artikle zaliha. Stara prodajna faktura skida svoje jedinice sa zaliha, a stari račun nabavke dodaje svoje jedinice na zalihe, povrh početnog stanja. Zato je početna količina artikla količina **prije** tih faktura:
 
 - onome što ste prebrojali dodajte jedinice sa starih neplaćenih prodajnih faktura, i
 - izostavite jedinice sa starih neplaćenih računa nabavke.
 
-Ako je roba već bila predana ili primljena, na starom računu označite `Also acts as delivery note` ili `Also acts as goods receipt`. Zatim provjerite da li je `Qty on hand` na kartici `Inventory Items` jednak onome što je na vaš početni datum stvarno bilo na polici.
+Ako je roba već bila predana ili primljena, na staroj fakturi označite `Also acts as delivery note` ili `Also acts as goods receipt`. Zatim provjerite da li je `Qty on hand` na kartici `Inventory Items` jednak onome što je na vaš početni datum stvarno bilo na polici.
 :::
 
 ## Stalna sredstva
@@ -100,7 +101,7 @@ Kada sve unesete, konto `Retained earnings` jednak je imovini umanjenoj za obave
 
 1. Otvorite `Reports` → `Balance Sheet` i kreirajte izvještaj s datumom dana koji prethodi vašem početnom datumu.
 2. Uporedite ga red po red sa zaključnim bilansom stanja iz vašeg starog sistema.
-3. Uporedite zbir konta `Accounts receivable` s vašom starom listom neplaćenih računa kupaca, a `Accounts payable` s neplaćenim računima dobavljača.
+3. Uporedite zbir konta `Accounts receivable` s vašom starom listom neplaćenih faktura kupaca, a `Accounts payable` s neplaćenim računima dobavljača.
 
 Ako se konto `Retained earnings` razlikuje od starog sistema, nešto nedostaje ili je uneseno na pogrešnu stranu, ili stari bilans stanja nije bio u ravnoteži. Pronađite uzrok i ispravite to početno stanje. Nemojte knjižiti korekciju na konto `Retained earnings` da biste iznose natjerali da se slože: to prikriva grešku i ostavlja neki drugi konto pogrešnim.
 

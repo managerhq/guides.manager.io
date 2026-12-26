@@ -1,6 +1,7 @@
 ---
 title: "Transferencias entre contas"
 description: "Move diñeiro entre as túas propias contas bancarias e de efectivo sen que pareza un ingreso ou un gasto."
+sourceHash: "5e8de1d3eefe"
 ---
 Pasar diñeiro dunha das túas contas a outra non fai a empresa máis rica nin máis pobre. Non debe aparecer como ingreso nunha conta e como gasto na outra. Manager ten un documento para isto: a transferencia entre contas.
 

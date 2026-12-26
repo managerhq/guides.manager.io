@@ -1,6 +1,7 @@
 ---
 title: "Podešavanje valuta"
 description: "Postavite osnovnu valutu, dodajte strane valute i unesite kurseve."
+sourceHash: "679d68fe80f9"
 ---
 Postavke valuta nalaze se na `Settings` → `Currencies`. Imaju tri dijela: `Base Currency`, `Foreign Currencies` i `Exchange Rates`.
 
@@ -68,7 +69,7 @@ Idite na `Settings` → `Web Services` i omogućite servis za kurseve. Pored pol
 
 ### Provjera kurseva na dokumentima
 
-Svaki dokument čuva kurs s kojim je sačuvan. Spisak `Exchange Rates` ima kolonu `Transactions`, koja pokazuje koliko transakcija pada u period svakog kursa. Kliknite na nju da uporedite vlastiti kurs svake transakcije s kursom u tabeli i da ih zbirno ažurirate ako ste kurseve unijeli sa zakašnjenjem.
+Svaki dokument čuva kurs s kojim je sačuvan. Lista `Exchange Rates` ima kolonu `Transactions`, koja pokazuje koliko transakcija pada u period svakog kursa. Kliknite na nju da uporedite vlastiti kurs svake transakcije s kursom u tabeli i da ih zbirno ažurirate ako ste kurseve unijeli sa zakašnjenjem.
 
 ## Označite ko je i šta je u stranoj valuti
 

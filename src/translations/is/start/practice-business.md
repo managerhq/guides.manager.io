@@ -2,6 +2,7 @@
 title: "Æfðu þig í prufufyrirtæki"
 navTitle: "Æfðu þig í prufufyrirtæki"
 description: "Stofnaðu annað fyrirtæki til að gera tilraunir í, svo að mistök kosti ekkert. Hvað er vert að prófa og hvernig þú æfir þig á afriti af raunverulega bókhaldinu þínu."
+sourceHash: "08933ee0bd37"
 ---
 Öruggasta leiðin til að læra á Manager, eða til að prófa eiginleika sem þú hefur ekki notað áður, er að gera það í fyrirtæki sem skiptir engu máli. Þú getur haft eins mörg fyrirtæki og þú vilt í öllum útgáfum og hvert þeirra er sérstök skrá. Ekkert sem þú gerir í einu hefur áhrif á annað.
 

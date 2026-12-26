@@ -1,6 +1,7 @@
 ---
 title: "Posebni računi"
 description: "Prilagodljivo mjesto za kredite, depozite, zadržane iznose i sve drugo za šta vam treba mnogo zasebnih salda."
+sourceHash: "d98f10bb54f2"
 ---
 Ponekad vam treba mnogo računa iste vrste, svaki sa svojim saldom, a da to nisu ni kupci, ni dobavljači, ni zaposlenici, ni bankovni računi. Kada biste za svaki otvarali zaseban konto u kontnom planu, bilans stanja bi vam postao nepregledan. Posebni računi rješavaju taj problem.
 
@@ -38,7 +39,7 @@ Posebni računi su isključivo računi bilansa stanja. Ne mogu se koristiti za p
 
 ## Korištenje
 
-U redu bilo koje priznanice, isplate, računa ili unosa u dnevnik izaberite kontrolni račun (na primjer „Obaveze po kreditima“), a zatim posebni račun.
+U redu bilo koje priznanice, isplate, fakture ili unosa u dnevnik izaberite kontrolni račun (na primjer „Obaveze po kreditima“), a zatim posebni račun.
 
 ::: example Kredit
 1. Kontrolni račun „Obaveze po kreditima“ u okviru obaveza. U njemu posebni račun „Kredit za opremu, First Bank“.
@@ -76,4 +77,4 @@ Kada posebni račun više nije potreban, na primjer kada je kredit otplaćen, ur
 | Mnogo salda iste vrste | Posebne račune |
 | Saldo po vlasniku | [Konta kapitala](/assets/capital-accounts/) |
 | Saldo po kupcu za robu i usluge | [Kupce](/sales/customers/) |
-| Avans kupca za račun | Vlastiti račun kupca: pogledajte [Naplata](/sales/getting-paid/) |
+| Avans kupca za fakturu | Vlastiti račun kupca: pogledajte [Naplata](/sales/getting-paid/) |

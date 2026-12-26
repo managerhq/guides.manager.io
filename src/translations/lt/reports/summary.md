@@ -1,6 +1,7 @@
 ---
 title: "Skirtukas „Santrauka“"
 description: "Kaip skaityti pirmąjį kiekvienos įmonės ekraną, nustatyti jo apimamą laikotarpį ir naudoti jį problemoms rasti."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` yra pirmasis kiekvienos įmonės skirtukas. Jame greta rodomos dvi pagrindinės jūsų finansinės ataskaitos, visada atnaujintos:
 

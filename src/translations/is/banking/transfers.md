@@ -1,6 +1,7 @@
 ---
 title: "Millifærslur milli reikninga"
 description: "Færðu peninga á milli þinna eigin banka- og reiðufjárreikninga án þess að það líti út eins og tekjur eða gjöld."
+sourceHash: "5e8de1d3eefe"
 ---
 Þegar peningar eru færðir af einum reikningi þínum á annan verður fyrirtækið hvorki ríkara né fátækara. Það má ekki koma fram sem tekjur á öðrum reikningnum og gjöld á hinum. Manager er með sérstakt skjal fyrir þetta: færslu milli bankareikninga.
 

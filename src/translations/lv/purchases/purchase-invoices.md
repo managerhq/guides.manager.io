@@ -1,6 +1,7 @@
 ---
 title: "Pirkuma rēķini"
 description: "Ievadiet rēķinus, ko jums atsūta piegādātāji, lai izdevumi tiktu uzskaitīti pareizajā datumā un jūs zinātu, cik esat parādā."
+sourceHash: "27d4f869ecb0"
 ---
 Pirkuma rēķins ir piegādātāja rēķins, ko apmaksāsiet vēlāk. Jūs to neveidojat: to izraksta piegādātājs. Jūs to ievadāt programmā Manager, lai jūsu grāmatvedībā būtu redzami izdevumi un parāds.
 

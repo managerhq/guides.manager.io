@@ -2,8 +2,9 @@
 title: "Ontasbare bates en amortisasie"
 navTitle: "Ontasbare bates"
 description: "Sagteware, lisensies, patente en klandisiewaarde. Dieselfde idee as vaste bates, vir dinge waaraan jy nie kan vat nie."
+sourceHash: "d767ff305c8a"
 ---
-'n Ontasbare bate is iets waardevols wat geen fisiese vorm het nie en langer as 'n jaar hou: aangekoopte sagteware, 'n lisensie, 'n patent, 'n handelsmerk, 'n franchisefooi, klandisiewaarde uit die koop van 'n onderneming.
+'n Ontasbare bate is iets waardevols wat geen fisiese vorm het nie en langer as 'n jaar hou: aangekoopte sagteware, 'n lisensie, 'n patent, 'n handelsmerk, 'n franchisefooi, klandisiewaarde uit die koop van 'n besigheid.
 
 Soos by 'n vaste bate word die koste daarvan oor die nuttige lewensduur versprei. By ontasbare bates word daardie verspreiding **amortisasie** genoem in plaas van waardevermindering. Al die res werk op dieselfde manier.
 
@@ -32,7 +33,7 @@ Vir die besonderhede van elke stap, lees [Vaste bates en waardevermindering](/as
 As jy die bate reeds gehad het voordat jy met Manager begin het, voer die koste en amortisasie tot op datum in onder `Settings` → `Starting Balances` → `Intangible Assets`.
 
 ::: note 'n Bate wat nie uit 'n aankoop ontstaan het nie
-Nie elke ontasbare bate word in een transaksie gekoop nie. 'n Deel van die prys van 'n onderneming wat jy koop, kan klandisiewaarde of 'n kliëntelys wees. Ontwikkelingskoste wat jy eers as uitgawes geboek het, moet dalk later as 'n bate gedra word, soos 'n patent. In sulke gevalle skuif 'n [joernaalinskrywing](/accountants/journal-entries/) die bedrag: debiteer `Intangible assets, at cost` → die bate, krediteer die rekening waarin die koste nou is. Jou rekeningkundige standaarde bepaal wanneer dit toegelaat word.
+Nie elke ontasbare bate word in een transaksie gekoop nie. 'n Deel van die prys van 'n besigheid wat jy koop, kan klandisiewaarde of 'n kliëntelys wees. Ontwikkelingskoste wat jy eers as uitgawes geboek het, moet dalk later as 'n bate gedra word, soos 'n patent. In sulke gevalle skuif 'n [joernaalinskrywing](/accountants/journal-entries/) die bedrag: debiteer `Intangible assets, at cost` → die bate, krediteer die rekening waarin die koste nou is. Jou rekeningkundige standaarde bepaal wanneer dit toegelaat word.
 :::
 
 ## Wat tel
@@ -42,6 +43,6 @@ Nie elke ontasbare bate word in een transaksie gekoop nie. 'n Deel van die prys 
 | Sagteware wat volledig gekoop is met 'n meerjarige lisensie | Maandelikse sagteware-intekeninge |
 | 'n Patent of handelsmerk wat jy betaal het om te verkry | Hernuwingsfooie |
 | 'n Franchise- of lisensiefooi wat etlike jare dek | Jaarlikse lisensiefooie |
-| Klandisiewaarde wat betaal is by die koop van 'n onderneming | Advertensies, opleiding |
+| Klandisiewaarde wat betaal is by die koop van 'n besigheid | Advertensies, opleiding |
 
 Rekeningkundige en belastingreëls vir ontasbare bates verskil. Vra jou rekenmeester watter van jou koste kwalifiseer.

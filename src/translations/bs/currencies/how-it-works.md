@@ -1,6 +1,7 @@
 ---
 title: "Kako funkcioniše rad s više valuta"
 description: "Ideje na kojima počivaju strane valute u Manageru, uz fakturu u eurima s kojom možete eksperimentisati."
+sourceHash: "e65e509fb28f"
 ---
 Ako uvijek poslujete samo u jednoj valuti, preskočite ovaj odjeljak. Ako imate bankovni račun u drugoj valuti, ili kupce ili dobavljače koji fakturišu i plaćaju u drugoj valuti, čitajte dalje.
 

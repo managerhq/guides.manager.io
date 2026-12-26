@@ -2,6 +2,7 @@
 title: "Porezni izvještaji i plaćanje poreza"
 description: "Dobijte brojke za poreznu prijavu, provjerite ih i evidentirajte plaćanje poreznoj upravi."
 navTitle: "Porezni izvještaji"
+sourceHash: "b35b156167b0"
 ---
 Na kraju svakog poreznog perioda trebaju vam dvije stvari: brojke koje unosite u prijavu i evidencija o plaćanju ili povratu.
 
@@ -24,8 +25,8 @@ Nalaze se na kartici `Reports` pod naslovom `Tax Codes`, čim imate šifru porez
 1. Kliknite na naziv izvještaja, a zatim na `New Report`.
 2. Unesite period u polja `From` i `To` (do).
 3. Odaberite `Accounting method`:
-   - `Accrual basis`: porez se računa na datum računa.
-   - `Cash basis` (gotovinska osnova): porez se računa kada je račun plaćen, srazmjerno plaćenom iznosu.
+   - `Accrual basis`: porez se računa na datum fakture.
+   - `Cash basis` (gotovinska osnova): porez se računa kada je faktura plaćena, srazmjerno plaćenom iznosu.
 4. Kliknite na `Create`.
 
 Izvještaji se čuvaju. U sljedećem periodu otvorite izvještaj za prošli period, kliknite na `Clone` i promijenite datume.

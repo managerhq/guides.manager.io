@@ -1,6 +1,7 @@
 ---
 title: "Verkoopsfakture"
 description: "Skep 'n faktuur, verstaan elke opsie op die vorm, en lees faktuurstatusse."
+sourceHash: "16e51014e493"
 ---
 'n Verkoopsfaktuur sê vir 'n kliënt wat hulle jou skuld en teen wanneer. In jou boeke doen dit twee dinge op sy uitreikdatum: dit teken die inkomste aan, en dit teken aan dat die kliënt jou skuld.
 
@@ -38,9 +39,9 @@ Maak `Sales Invoices` oop en klik op `New Sales Invoice`.
 
 Lyntotaal = `Qty` × `Unit price` − `Discount`. Klik op `Add line` vir nog lyne.
 
-'n Afslag wat in die kolom `Discount` ingevoer word, word nie na 'n rekening van sy eie gepos nie. Dit maak die lyn kleiner, sodat minder inkomste aangeteken word, presies asof jy 'n laer prys ingetik het. As jy toegestane afslag as 'n syfer in jou rekeninge wil sien, voeg eerder 'n afsonderlike lyn by: kies 'n rekening soos “Afslag toegestaan”, beskryf die afslag en voer dit as 'n negatiewe `Unit price` in.
+'n Afslag wat in die kolom `Discount` ingevoer word, word nie na 'n rekening van sy eie geboek nie. Dit maak die lyn kleiner, sodat minder inkomste aangeteken word, presies asof jy 'n laer prys ingetik het. As jy toegestane afslag as 'n syfer in jou rekeninge wil sien, voeg eerder 'n afsonderlike lyn by: kies 'n rekening soos “Afslag toegestaan”, beskryf die afslag en voer dit as 'n negatiewe `Unit price` in.
 
-Jy het nie items nodig nie. Vir 'n eenvoudige onderneming tik jy 'n beskrywing in, kies jou verkooprekening en voer 'n prys in. Items bespaar tikwerk wanneer jy dieselfde dinge herhaaldelik verkoop: sien [Nie-voorraaditems](#non-inventory-items) hieronder.
+Jy het nie items nodig nie. Vir 'n eenvoudige besigheid tik jy 'n beskrywing in, kies jou verkooprekening en voer 'n prys in. Items bespaar tikwerk wanneer jy dieselfde dinge herhaaldelik verkoop: sien [Nie-voorraaditems](#non-inventory-items) hieronder.
 
 ### Die opsies
 
@@ -86,7 +87,7 @@ Jy hoef selde 'n faktuur van voor af in te tik.
 
 ## Stuur dit
 
-Vanaf die faktuur se vertoonskerm:
+Vanaf die faktuur se aansigskerm:
 
 - `Print` druk dit.
 - `PDF` laai dit af.
@@ -148,4 +149,4 @@ Vir 'n kliënt wat jy elke maand dieselfde bedrag faktureer, stel 'n herhalende 
 
 Die drie totaleverslae tel net verkoopsfakture. 'n Verkoop wat as 'n kwitansie sonder 'n faktuur aangeteken is, is nie daarin nie, dus kan hul totale laer as jou verkooprekeninge wees.
 
-`Sales Invoice Totals by Custom Field` kan groepeer volgens 'n aangepasde veld op die faktuur, op die faktuurlyn, op die kliënt, op die voorraaditem of op die nie-voorraaditem. Dit dek die meeste vrae: verkope per verkoopspersoon ('n veld op die faktuur), per land ('n veld op die kliënt), per handelsmerk ('n veld op die item). Verkope waar die veld leeg is, word uit die verslag weggelaat. Sien [Aangepasde velde](/customize/custom-fields/).
+`Sales Invoice Totals by Custom Field` kan groepeer volgens 'n pasgemaakte veld op die faktuur, op die faktuurlyn, op die kliënt, op die voorraaditem of op die nie-voorraaditem. Dit dek die meeste vrae: verkope per verkoopspersoon ('n veld op die faktuur), per land ('n veld op die kliënt), per handelsmerk ('n veld op die item). Verkope waar die veld leeg is, word uit die verslag weggelaat. Sien [Pasgemaakte velde](/customize/custom-fields/).

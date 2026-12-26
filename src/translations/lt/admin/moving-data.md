@@ -2,6 +2,7 @@
 title: "Įmonės perkėlimas ir kur laikomi jūsų duomenys"
 navTitle: "Įmonės perkėlimas"
 description: "Kur Manager laiko jūsų duomenis, kaip perkelti įmonę į kitą kompiuterį ar kitą leidimą ir kaip ja dalytis su savo buhalteriu."
+sourceHash: "5a6219c20207"
 ---
 ## Kur yra jūsų duomenys
 

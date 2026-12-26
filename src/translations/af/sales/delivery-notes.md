@@ -1,6 +1,7 @@
 ---
 title: "Afleweringsnotas"
 description: "Teken goedere wat jou perseel verlaat afsonderlik van die fakturering daarvan aan."
+sourceHash: "59d324a9d52e"
 ---
 'n Afleweringsnota lys goedere wat aan 'n kliënt oorhandig is. Dit het hoeveelhede en geen pryse nie. Dit gaan saam met die goedere, en die kliënt teken dit.
 

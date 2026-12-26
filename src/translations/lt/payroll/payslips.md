@@ -1,6 +1,7 @@
 ---
 title: "Algalapiai"
 description: "Nustatykite algalapio įrašus, sukurkite algalapį, sumokėkite darbuotojui ir pervesdami sumokėkite tai, ką išskaitėte. Su išnagrinėtu pavyzdžiu."
+sourceHash: "594e5123bd7a"
 ---
 Algalapyje nurodoma, kiek darbuotojas uždirbo per atlyginimo laikotarpį, kiek buvo išskaityta ir kiek jis gauna. Jūsų apskaitoje juo užregistruojamos darbo užmokesčio išlaidos ir tai, kiek esate skolingi darbuotojui, mokesčių administratoriui ir kitiems.
 

@@ -1,6 +1,7 @@
 ---
 title: "Launaseðlar"
 description: "Settu upp launaliði, stofnaðu launaseðil, greiddu starfsmanninum og skilaðu því sem þú dróst af. Með sýnidæmi."
+sourceHash: "594e5123bd7a"
 ---
 Launaseðill sýnir hvað starfsmaður vann sér inn á launatímabili, hvað var dregið af og hvað hann fær útborgað. Í bókhaldinu þínu skráir hann launakostnaðinn og það sem þú skuldar starfsmanninum, skattyfirvöldum og öðrum.
 

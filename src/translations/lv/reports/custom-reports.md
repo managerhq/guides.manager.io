@@ -2,6 +2,7 @@
 title: "Pielāgotie pārskati un izvērstie vaicājumi"
 navTitle: "Pielāgotie pārskati"
 description: "Izveidojiet savu pārskatu no virsgrāmatas vai savu skatu jebkuram sarakstam, izvēloties kolonnas, filtrus, kārtošanu un grupēšanu."
+sourceHash: "1ab2f21e90d6"
 ---
 Ja neviens iebūvētais pārskats neatbild uz jūsu jautājumu, programmā Manager ir divi rīki, ar kuriem varat izveidot savu. Abiem ir vieni un tie paši četri pamatelementi:
 

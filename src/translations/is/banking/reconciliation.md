@@ -1,6 +1,7 @@
 ---
 title: "Bankaafstemming"
 description: "Sýndu fram á að bókhaldið þitt stemmi við bankayfirlitið og finndu mismuninn þegar það gerir það ekki."
+sourceHash: "27eb22e19144"
 ---
 Að stemma af þýðir að ganga úr skugga um að staðan í Manager sé sú sama og staðan á bankayfirlitinu þínu á sama degi. Þannig finnast færslur sem vantar, tvítekningar, rangar fjárhæðir og færslur á röngum reikningi. Gerðu þetta fyrir hvern reikning, í hvert sinn sem yfirlit berst.
 

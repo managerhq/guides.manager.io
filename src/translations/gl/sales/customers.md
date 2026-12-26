@@ -1,6 +1,7 @@
 ---
 title: "Clientes"
-description: "Engade as persoas e empresas ás que vendes a crédito, consulta o que debe cada unha e envía estados de conta."
+description: "Engade as persoas e empresas ás que vendes a crédito, consulta o que debe cada unha e envía extractos de conta."
+sourceHash: "66e975dfe4be"
 ---
 Un cliente en Manager é alguén a quen lle envías facturas e que paga máis tarde. Non precisas unha ficha de cliente para quen paga no momento: rexistra un [recibo](/banking/receipts-and-payments/) e escribe o seu nome.
 
@@ -8,7 +9,7 @@ Activa a pestana `Customers` con `Customize`.
 
 ## Engadir un cliente
 
-Abre `Customers`, preme en `New Customer`, enche o formulario e preme en `Create`.
+Abre `Customers`, fai clic en `New Customer`, enche o formulario e fai clic en `Create`.
 
 | Campo | Para que serve |
 |---|---|
@@ -43,13 +44,13 @@ Usa `Edit columns` para escoller as columnas. As máis útiles:
 
 | Columna | Significado |
 |---|---|
-| `Accounts receivable` | O que che debe o cliente agora, na súa moeda. Preme para ver as transaccións que o compoñen |
+| `Accounts receivable` | O que che debe o cliente agora, na súa moeda. Fai clic para ver as transaccións que o compoñen |
 | `Status` | `Paid` cando o saldo é cero, `Unpaid` cando che debe, `Overpaid` cando es ti quen lle debe |
 | `Available credit` | `Credit limit` menos `Accounts receivable`. Baleiro se non hai límite fixado |
-| `Uninvoiced` | O tempo facturable e os gastos facturables do cliente que aínda non facturaches. Preme para facturalos |
+| `Uninvoiced` | O tempo facturable e os gastos facturables do cliente que aínda non facturaches. Fai clic para facturalos |
 | `Qty to deliver` | A mercadoría que lle facturaches ao cliente pero que aínda non entregaches |
 | `Withholding tax receivable` | O imposto que o cliente reteu nos pagamentos e polo que estás á espera dun certificado |
-| `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Cantos documentos de cada tipo ten o cliente. Preme nun número para velos |
+| `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Cantos documentos de cada tipo ten o cliente (as «Notas de venta» son os orzamentos). Fai clic nun número para velos |
 
 O total da columna `Accounts receivable` é a liña `Accounts receivable` do teu balance de situación.
 
@@ -63,21 +64,21 @@ O total da columna `Accounts receivable` é a liña `Accounts receivable` do teu
 
 O saldo a favor consómese automaticamente coa súa seguinte factura. Se prefires devolverlle os cartos, consulta [Notas de crédito e reembolsos](/sales/credit-notes/).
 
-## Estados de conta
+## Extractos de conta
 
-Un estado de conta é un resumo que lle envías a un cliente para lembrarlle o que debe. Hai dous tipos, os dous en `Reports`:
+Un extracto de conta é un resumo que lle envías a un cliente para lembrarlle o que debe. Hai dous tipos, os dous en `Reports`:
 
 | Informe | Amosa | Úsao |
 |---|---|---|
 | `Customer Statements (Unpaid Invoices)` | Cada factura sen pagar, coa súa data de vencemento e o seu saldo | Para reclamar o pagamento |
 | `Customer Statements (Transactions)` | Todas as facturas, notas de crédito e pagamentos dun período, cun saldo acumulado | Cando un cliente quere contrastar os seus rexistros cos teus |
 
-Preme no informe, despois en `New Report`, escolle o cliente e as datas, e preme en `Create`. Desde o estado de conta podes usar `Print`, xerar un `PDF` ou envialo con `Email`.
+Fai clic no informe, despois en `New Report`, escolle o cliente e as datas, e fai clic en `Create`. Desde o extracto de conta podes usar `Print`, xerar un `PDF` ou envialo con `Email`.
 
-Un estado de conta non ten ningún efecto nas túas contas. Nun estado de conta de transaccións, as facturas son cargos (o cliente debe máis) e os pagamentos son abonos (o cliente debe menos).
+Un extracto de conta non ten ningún efecto nas túas contas. Nun extracto de conta de transaccións, as facturas son cargos (o cliente debe máis) e os pagamentos son aboamentos (o cliente debe menos).
 
-::: note As vendas ao contado non aparecen nos estados de conta
-Un estado de conta amosa o que pasou polo saldo de `Accounts receivable` do cliente. Unha venda rexistrada só como un recibo a unha conta de ingresos nunca tocou ese saldo, así que non aparece, aínda que escolleses o cliente en `Paid by`.
+::: note As vendas ao contado non aparecen nos extractos de conta
+Un extracto de conta amosa o que pasou polo saldo de `Accounts receivable` do cliente. Unha venda rexistrada só como un recibo a unha conta de ingresos nunca tocou ese saldo, así que non aparece, aínda que escolleses o cliente en `Paid by`.
 :::
 
 ## Quen che debe e con canto atraso
@@ -90,13 +91,13 @@ Nas edicións de servidor e na nube podes deixar que un cliente consulte en liñ
 
 ### Crear un portal
 
-Vai a `Settings` → `Customer Portals`, preme en `New Customer Portal`, escolle o cliente e marca o que pode ver: orzamentos, pedidos de venda, facturas de venda, notas de crédito, notas de entrega.
+Vai a `Settings` → `Customer Portals`, fai clic en `New Customer Portal`, escolle o cliente e marca o que pode ver: orzamentos, pedidos de venda, facturas de venda, notas de crédito, notas de entrega.
 
 ### Darlle acceso ao cliente
 
 Non hai nome de usuario nin contrasinal. O portal é un enderezo web que contén un identificador longo e aleatorio, e quen teña o enderezo pode abrilo.
 
-1. En `Settings` → `Customer Portals`, preme en `View` no portal.
+1. En `Settings` → `Customer Portals`, fai clic en `View` no portal.
 2. O campo `Customer Portal` amosa unha ligazón, `Go to Customer Portal`. Copia o enderezo da ligazón.
 3. Envíalle o enderezo ao cliente.
 
@@ -106,13 +107,13 @@ Non hai nome de usuario nin contrasinal. O portal é un enderezo web que contén
 - Unha lista por cada tipo de documento que marcaches. A lista de facturas amosa o total de cada factura, o saldo pendente e se está pagada.
 - Cada documento pódese abrir e imprimir.
 
-O portal é só de lectura. O cliente non pode cambiar nada, e non pode ver recibos, estados de conta nin informes. Le os teus datos en tempo real, así que unha factura nova ou editada aparece a próxima vez que o consulte.
+O portal é só de lectura. O cliente non pode cambiar nada, e non pode ver recibos, extractos de conta nin informes. Le os teus datos en tempo real, así que unha factura nova ou editada aparece a próxima vez que o consulte.
 
 ### Cousas que convén saber
 
 - O navegador do cliente ten que poder acceder ao teu Manager. Na edición na nube é sempre así. Na edición de servidor, o teu servidor ten que ser accesible desde internet. Na edición de escritorio, a ligazón só se abre no teu propio ordenador.
 - Para cambiar o que ve o cliente, edita o portal e marca ou desmarca tipos de documento.
-- Para pechar o portal, edítao e preme en `Delete`. O enderezo deixa de funcionar de inmediato.
+- Para pechar o portal, edítao e fai clic en `Delete`. O enderezo deixa de funcionar de inmediato.
 
 ::: warning Trata a ligazón coma unha chave
 Calquera que consiga o enderezo ve os mesmos documentos, cos teus prezos. Non se pode adiviñar, pero pódese reenviar. Marca só os tipos de documento que o cliente precisa e borra o portal se o enderezo acaba en mans equivocadas.

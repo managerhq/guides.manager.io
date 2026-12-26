@@ -2,6 +2,7 @@
 title: "Innkaupatilboð, innkaupapantanir og móttökuseðlar"
 navTitle: "Pantanir og móttökuseðlar"
 description: "Biddu birgja um verð, leggðu inn pantanir og skráðu vörumóttöku aðskilið frá reikningnum."
+sourceHash: "a1ae255f2e3c"
 ---
 Þessi þrjú skjöl standa í kringum innkaupareikninginn. Ekkert þeirra hefur áhrif á bókhaldslyklana þína. Innkaupatilboð heita „Verkbeiðnir“ á skjánum í Manager.
 

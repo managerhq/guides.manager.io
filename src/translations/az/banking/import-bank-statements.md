@@ -1,6 +1,7 @@
 ---
 title: "Bank çıxarışlarının idxalı"
 description: "Bankınızdan çıxarış faylını yükləyin, onu idxal edin və sətirləri kateqoriyalaşdırılmış mədaxillərə və ödəmələrə çevirin."
+sourceHash: "620e975c6a2b"
 ---
 Hər mədaxili və ödəməni əl ilə daxil etmək əvəzinə, bankınızdan fayl yükləyib onların yaradılmasını Manager-ə həvalə edə bilərsiniz. Sonra hər birinin nə üçün olduğunu Manager-ə bildirirsiniz.
 
@@ -44,7 +45,7 @@ Hesabın içindən də başlaya bilərsiniz: onun `Cleared balance` rəqəmini, 
 
 Daxil olan pul mədaxilə çevrilir. Çıxan pul ödəməyə çevrilir. Hər biri hesab göstərilmədən yaradılır, yəni **kateqoriyalaşdırılmamış** olur.
 
-Hər birində çıxarışdakı tarix, təsvir və istinad nömrəsi olur və hər biri öz tarixində bankdan keçmiş sayılır. Kimin ödədiyi və ya kimə ödənildiyi boş qalır, çünki çıxarış adın alıcıya, təchizatçıya, yoxsa heç birinə aid olduğunu demir. `Paid by` və ya `Payee` sahəsini bank qaydası ilə, yaxud əməliyyatı redaktə etməklə doldurun.
+Hər birində çıxarışdakı tarix, təsvir və istinad nömrəsi olur və hər biri öz tarixində bankdan keçmiş sayılır. Kimin ödədiyi və ya kimə ödənildiyi boş qalır, çünki çıxarış adın alıcıya, təchizatçıya, yoxsa heç birinə aid olduğunu demir. `Paid by` və ya `Payee` xanasını bank qaydası ilə, yaxud əməliyyatı redaktə etməklə doldurun.
 
 ### Üst-üstə düşən çıxarışlar təhlükəsizdir
 
@@ -52,9 +53,9 @@ Fayldakı sətrin tarixi və məbləği həmin bank hesabında artıq olan bankd
 
 Eyni yoxlama nadir hallarda təkrar olmayan sətri də ötürə bilər. Eyni məbləğli iki fərqli əməliyyat eyni gündə bankdan keçibsə və siz onlardan birini artıq əl ilə daxil etmisinizsə, Manager fayldakı sətirlərin bu ikisindən hansı olduğunu ayırd edə bilmir. `Import` düyməsini basmazdan əvvəl artıq idxal edilmiş kimi tanınan əməliyyatların sayını yoxlayın, sonra isə `Cleared balance` rəqəmini çıxarışla müqayisə edin.
 
-### Kilidləmə tarixi
+### Qadağa tarixi
 
-Tarixi [kilidləmə tarixində](/accountants/lock-date/) və ya ondan əvvəl olan sətirlər ötürülür.
+Tarixi [qadağa tarixində](/accountants/lock-date/) və ya ondan əvvəl olan sətirlər ötürülür.
 
 ## 3. Kateqoriyalaşdırın
 
@@ -82,7 +83,7 @@ Bəzi sətirlər sadə gəlir və ya xərc deyil.
 |---|---|
 | Alıcı fakturanı ödəyir | `Accounts receivable` → alıcı. Faktura seçimini avtomatik saxlayın və ya fakturanı özünüz seçin |
 | Siz təchizatçının fakturasını ödəyirsiniz | `Accounts payable` → təchizatçı |
-| Başqa bir hesabınıza və ya hesabınızdan köçürmə | `Inter Account Transfers`. Bax [Hesablar arasında köçürmələr](/banking/transfers/) |
+| Başqa bir hesabınıza və ya hesabınızdan köçürmə | `Inter Account Transfers`. Bax [Hesablararası köçürmələr](/banking/transfers/) |
 | Ödənilmiş əmək haqqı | `Employee clearing account` → işçi |
 | Sahibkarın götürdüyü və ya qoyduğu vəsait | `Capital Accounts` → sahibkar |
 | Bir neçə fakturanı əhatə edən bir mədaxil | Mədaxili redaktə edin və hər faktura üçün bir sətir əlavə edin |
@@ -101,4 +102,4 @@ Kateqoriyalaşdırdıqdan sonra hesab üzrə `Cleared balance` rəqəmini bank �
 
 ## İdxalı geri qaytarın
 
-Səhv faylı və ya səhv hesaba idxal etmisinizsə, müəssisənin yuxarı sağ küncündə `History` bölməsini açın və idxalı oradan geri qaytarın. Yaxud onun yaratdığı əməliyyatları silmək üçün `Receipts` və `Payments` tablarında `Batch Delete` düyməsindən istifadə edin.
+Səhv faylı və ya səhv hesaba idxal etmisinizsə, təşkilatın yuxarı sağ küncündə `History` bölməsini açın və idxalı oradan geri qaytarın. Yaxud onun yaratdığı əməliyyatları silmək üçün `Receipts` və `Payments` tablarında `Batch Delete` düyməsindən istifadə edin.

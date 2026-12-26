@@ -1,6 +1,7 @@
 ---
 title: "Investicije"
 description: "Evidentirajte dionice i druge vrijednosne papire koje firma posjeduje i prikažite ih po tržišnoj vrijednosti."
+sourceHash: "7a347889c95d"
 ---
 Kartica `Investments` služi za vrijednosne papire koje firma posjeduje: dionice, udjele u fondovima, obveznice. Manager prati količinu svakog od njih i prikazuje ih u bilansu stanja po tržišnoj vrijednosti.
 
@@ -27,13 +28,13 @@ Evidentirajte priznanicu na isti način: konto `Investments`, investicija, proda
 
 ## Brokerske i druge provizije
 
-Provizija pri prodaji smanjuje novac koji primate. Dodajte je na priznanicu kao drugi red, na konto troškova kao što je „Brokerske provizije“, s **negativnim** iznosom.
+Provizija pri prodaji smanjuje novac koji primate. Dodajte je na priznanicu kao drugi red, na konto rashoda kao što je „Brokerske provizije“, s **negativnim** iznosom.
 
 ::: example
 Prodate 10 dionica po 75.00, a broker zadrži 15.00. Priznanica ima red od 10 dionica po 75.00 na `Investments` i red od −15.00 na „Brokerske provizije“. Ukupan iznos, 735.00, jeste ono što stigne na vaš bankovni račun.
 :::
 
-Provizija pri kupovini je drugi, pozitivan red na isplati. Da li ide na konto troškova ili se dodaje nabavnoj vrijednosti investicije, knjiženjem na `Investments` → investicija, zavisi od vaših poreznih i računovodstvenih propisa. Pitajte svog računovođu.
+Provizija pri kupovini je drugi, pozitivan red na isplati. Da li ide na konto rashoda ili se dodaje nabavnoj vrijednosti investicije, knjiženjem na `Investments` → investicija, zavisi od vaših poreznih i računovodstvenih propisa. Pitajte svog računovođu.
 
 ## Tržišne cijene
 

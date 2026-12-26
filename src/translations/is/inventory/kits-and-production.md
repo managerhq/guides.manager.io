@@ -1,6 +1,7 @@
 ---
 title: "Sett og framleiðslupantanir"
 description: "Seldu nokkrar vörur saman sem einn pakka og breyttu hráefnum í fullunnar vörur."
+sourceHash: "874ed90b192b"
 ---
 Tveir eiginleikar sjá um vörur sem eru settar saman úr öðrum vörum. Á þeim er einn munur: **sett** er aldrei sjálft til á lager, en **framleiðslupöntun** býr til nýja vöru sem er það.
 

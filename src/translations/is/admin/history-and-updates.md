@@ -2,6 +2,7 @@
 title: "Breytingasaga, uppfærslur og viðhald"
 navTitle: "Breytingasaga og uppfærslur"
 description: "Sjáðu hver breytti hverju og hvenær, haltu Manager uppfærðum og lærðu að lesa útgáfunúmer."
+sourceHash: "0a3f02673854"
 ---
 ## Breytingasaga
 

@@ -1,6 +1,7 @@
 ---
 title: "Kontroles konti"
 description: "Bilances rindas, kas summē jūsu klientus, piegādātājus, bankas kontus un citas palīggrāmatas, un kā tās sadalīt."
+sourceHash: "9ddcd3f29660"
 ---
 Kontroles konts ir viena bilances rinda, kas pārstāv daudzus atsevišķus atlikumus.
 

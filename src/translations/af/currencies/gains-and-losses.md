@@ -1,8 +1,9 @@
 ---
 title: "Valutawinste en -verliese"
 description: "Waar die bedrag in Buitelandse valuta verdienste (verliese) vandaan kom, gerealiseer teenoor ongerealiseer, en hoe om dit na te gaan."
+sourceHash: "4ab156596423"
 ---
-As jy buitelandse saldo's hou, het jou inkomstestaat 'n reël met die naam `Foreign exchange gains (losses)`. Jy boek nooit self daarop nie. Hierdie bladsy verduidelik hoe Manager by die bedrag uitkom.
+As jy buitelandse saldo's hou, het jou inkomstestaat 'n lyn met die naam `Foreign exchange gains (losses)`. Jy boek nooit self daarop nie. Hierdie bladsy verduidelik hoe Manager by die bedrag uitkom.
 
 ## Die berekening
 
@@ -61,7 +62,7 @@ Verslae vir 'n vorige tydperk verander nie, tensy jy 'n koers byvoeg of wysig me
 
 1. Klik op `Summary` op die kontrolerekening, byvoorbeeld `Accounts receivable`.
 2. Klik op die buitelandse kliënt se saldo.
-3. Die transaksielys wys elke bedrag in die kliënt se geldeenheid en in die basisgeldeenheid, en die herwaardering as 'n reël op sy eie.
+3. Die transaksielys wys elke bedrag in die kliënt se geldeenheid en in die basisgeldeenheid, en die herwaardering as 'n lyn op sy eie.
 
 'n Buitelandse saldo van nul met 'n basissaldo wat nie nul is nie, is normaal: daardie basisbedrag is die gerealiseerde wins of verlies op die vereffende transaksies.
 

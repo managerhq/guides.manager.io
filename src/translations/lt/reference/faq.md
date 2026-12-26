@@ -2,6 +2,7 @@
 title: "Dažni klausimai ir problemos"
 navTitle: "Dažni klausimai"
 description: "Trumpi atsakymai į dažniausiai užduodamus klausimus, kiekvienas su nuoroda į išsamų vadovą."
+sourceHash: "2faf14128f93"
 ---
 ## Darbo pradžia
 

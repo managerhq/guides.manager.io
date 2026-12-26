@@ -1,6 +1,7 @@
 ---
 title: "Tablarınızı seçin"
 description: "Yeni təşkilatda dörd tab olur. Qalanlarını lazım olduqca aktivləşdirin. Geniş yayılmış biznes növləri üçün hansı tabları seçməli."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager çox şey bacarır, amma əksər təşkilatlara bunun yalnız bir hissəsi lazımdır. Buna görə yeni təşkilatda həmişə yerində olan dörd tab göstərilir:
 
@@ -41,7 +42,7 @@ Tab nə qədər azdırsa, proqramın qalan hissələri də bir o qədər sadədi
 | Tab | Onsuz keçinə bilərsiniz, əgər |
 |---|---|
 | `Customers`, `Sales Invoices` | Hamı sizə yerindəcə ödəyir. Mədaxil qeydə alın və alıcının adını yazın |
-| `Suppliers`, `Purchase Invoices` | Satıcı sizə faktura versə belə, hər şeyin pulunu alan kimi ödəyirsiniz. Ödəmə qeydə alın |
+| `Suppliers`, `Purchase Invoices` | Təchizatçı sizə faktura versə belə, hər şeyin pulunu alan kimi ödəyirsiniz. Ödəmə qeydə alın |
 | `Sales Quotes`, `Sales Orders`, `Purchase Quotes`, `Purchase Orders` | Bu sənədləşməyə ehtiyacınız yoxdur. Onların heç biri hesablarınızı dəyişmir |
 | `Inter Account Transfers` | Cəmi bir bank və ya kassa hesabınız var |
 | `Inventory Transfers` | Bütün mal-material bir yerdədir |
@@ -94,4 +95,4 @@ Tab nə qədər azdırsa, proqramın qalan hissələri də bir o qədər sadədi
 | `Reports` | Bütün hesabatlar | Həmişə aktivdir |
 | `Settings` | Sazlama | Həmişə aktivdir |
 
-Hər tab öz bələdçisində izah olunur. Keçidlər üçün bax: [Bütün tablar](/reference/tabs/).
+Hər tab öz təlimatında izah olunur. Keçidlər üçün bax: [Bütün tablar](/reference/tabs/).

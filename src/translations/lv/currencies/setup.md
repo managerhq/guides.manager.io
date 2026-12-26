@@ -1,6 +1,7 @@
 ---
 title: "Valūtu iestatīšana"
 description: "Iestatiet pamatvalūtu, pievienojiet ārvalstu valūtas un ievadiet valūtas kursus."
+sourceHash: "679d68fe80f9"
 ---
 Valūtu iestatījumi atrodas sadaļā `Settings` → `Currencies`. Tur ir trīs daļas: `Base Currency`, `Foreign Currencies` un `Exchange Rates`.
 

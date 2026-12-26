@@ -1,6 +1,7 @@
 ---
 title: "Naudotojai ir teisės"
 description: "Serverio ir debesijos leidimuose kiekvienam žmogui suteikite atskirą prisijungimą ir nuspręskite, ką jis gali matyti ir daryti."
+sourceHash: "51271923cc98"
 ---
 Darbalaukio leidime yra vienas naudotojas, kuris gali viską, o prisijungti nereikia. Skirtukas `Users` ten tik praneša, kad darbui keliems naudotojams reikia serverio arba debesijos leidimo.
 

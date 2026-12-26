@@ -1,6 +1,7 @@
 ---
 title: "Pradiniai likučiai"
 description: "Kaip perkelti jau veikiančią įmonę į Manager. Pradžios datos pasirinkimas ir to, ką tą dieną turėjote ir buvote skolingi, įvedimas."
+sourceHash: "54928ee58f72"
 ---
 Visiškai nauja įmonė neturi ko perkelti: šį vadovą praleiskite. Jau veikianti įmonė tą dieną, kai pradeda naudoti Manager, turi banko likučių, neapmokėtų sąskaitų faktūrų, atsargų, įrangos ir skolų. Tai jos pradiniai likučiai. Manager ekrane jie vadinami „Pradiniai balansai“.
 

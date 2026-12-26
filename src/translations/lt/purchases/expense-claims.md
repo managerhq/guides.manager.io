@@ -1,6 +1,7 @@
 ---
 title: "Avanso apyskaitos"
 description: "Užregistruokite verslo išlaidas, kurias kas nors apmokėjo savo pinigais, ir grąžinkite jam tuos pinigus."
+sourceHash: "c3de8b983313"
 ---
 Darbuotojas savo kortele nuperka spausdintuvo popieriaus. Savininkas už verslo pietus sumoka grynaisiais iš savo piniginės. Įmonė nemokėjo, todėl mokėjimo registruoti nereikia, tačiau išlaidos yra, ir įmonė dabar skolinga tam žmogui.
 

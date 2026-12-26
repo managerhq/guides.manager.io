@@ -1,6 +1,7 @@
 ---
 title: "Færslur í erlendum gjaldmiðli"
 description: "Reikningar, innborganir, greiðslur og millifærslur þar sem erlendur gjaldmiðill kemur við sögu, þar á meðal greiðsla erlends reiknings af bankareikningi í grunngjaldmiðli."
+sourceHash: "0b6732fe6993"
 ---
 Færsla í erlendum gjaldmiðli er skráð eins og hver önnur, með einum eða tveimur reitum til viðbótar. Hvaða reitir birtast fer eftir gjaldmiðlum þeirra aðila og reikninga sem koma við sögu.
 

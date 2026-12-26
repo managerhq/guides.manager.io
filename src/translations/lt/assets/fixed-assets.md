@@ -1,6 +1,7 @@
 ---
 title: "Ilgalaikis turtas ir nusidėvėjimas"
 description: "Užregistruokite įrangą, transporto priemones ir pastatus, paskirstykite jų kainą per naudojimo metus ir sutvarkykite jų pardavimą ar utilizavimą."
+sourceHash: "60f9b8881bfa"
 ---
 Ilgalaikis turtas yra tai, ką verslas perka, kad naudotų kelerius metus: transporto priemonė, mašina, kompiuteris, baldai, pastatas. Jo kaina nėra tų metų, kuriais jį perkate, išlaidos. Ji paskirstoma per naudingo tarnavimo laiką. Kiekvieniems metams priskiriama dalis vadinama **nusidėvėjimu** (programos ekrane jis vadinamas „Amortizacija“).
 
@@ -44,7 +45,7 @@ Turto mokėjime arba pirkimo sąskaitoje faktūroje:
 
 | Sąskaita | Debetas | Kreditas |
 |---|--:|--:|
-| Ilgalaikiai turto vienetai, įsigijimo kaina (Pristatymo furgonas) | 20,000.00 | |
+| Ilgalaikiai turto objektai, įsigijimo kaina (Pristatymo furgonas) | 20,000.00 | |
 | Pinigų ir pinigų ekvivalentai | | 20,000.00 |
 
 Dabar skirtuke `Fixed Assets` matoma turto `Acquisition cost`.
@@ -148,14 +149,14 @@ Furgonas kainavo 20,000, jo sukauptas nusidėvėjimas yra 12,000, taigi buhalter
 | Sąskaita | Debetas | Kreditas |
 |---|--:|--:|
 | Pinigų ir pinigų ekvivalentai | 9,500.00 | |
-| Ilgalaikiai turto vienetai, įsigijimo kaina (Pristatymo furgonas) | | 9,500.00 |
+| Ilgalaikiai turto objektai, įsigijimo kaina (Pristatymo furgonas) | | 9,500.00 |
 
 Nurašymas, kurį atlieka Manager:
 
 | Sąskaita | Debetas | Kreditas |
 |---|--:|--:|
 | Ilgalaikis turtas, sukauptas nusidėvėjimas (Pristatymo furgonas) | 12,000.00 | |
-| Ilgalaikiai turto vienetai, įsigijimo kaina (Pristatymo furgonas) | | 10,500.00 |
+| Ilgalaikiai turto objektai, įsigijimo kaina (Pristatymo furgonas) | | 10,500.00 |
 | Materialaus turto perleidimo nuostolis | | 1,500.00 |
 
 1,500 kreditas išlaidų sąskaitoje: 1,500 pardavimo pelnas.

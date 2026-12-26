@@ -1,17 +1,18 @@
 ---
 title: "Manager za računovođe"
 description: "Po čemu se Manager razlikuje ako već poznajete dvojno knjigovodstvo. Glavna knjiga, kontrolni računi, kraj godine i stvari koje će vas iznenaditi."
+sourceHash: "4dc3ee6ed1d7"
 ---
 Ako ste koristili druge računovodstvene programe, veći dio Managera bit će vam poznat. Nekoliko rješenja ipak je dovoljno drugačije da ih vrijedi upoznati prije nego što počnete. Ova stranica ih nabraja i upućuje na detalje.
 
 ## Glavna knjiga se izvodi, ne čuva se
 
-Manager čuva dokumente: priznanice, isplate, račune, platne liste, unose u dnevnik. Ne čuva knjiženja u glavnoj knjizi. Glavna knjiga se stvara iz dokumenata svaki put kada je neki iznos potreban.
+Manager čuva dokumente: priznanice, isplate, fakture, platne liste, unose u dnevnik. Ne čuva knjiženja u glavnoj knjizi. Glavna knjiga se stvara iz dokumenata svaki put kada je neki iznos potreban.
 
 Posljedice:
 
 - **Nema koraka knjiženja, nema paketa, nema neproknjiženog stanja.** Sačuvan dokument je u glavnoj knjizi.
-- **Izmjene ponovo knjiže prošlost.** Promjena starog računa, konta na koji je vezan artikal zalihe, kontrolnog računa kupca ili stope neke šifre poreza mijenja glavnu knjigu za svaku transakciju na koju utiče, i to na izvorne datume.
+- **Izmjene ponovo knjiže prošlost.** Promjena stare fakture, konta na koji je vezan artikal zalihe, kontrolnog računa kupca ili stope neke šifre poreza mijenja glavnu knjigu za svaku transakciju na koju utiče, i to na izvorne datume.
 - **Brisanje ne ostavlja storno knjiženje.** Revizorski trag je ekran `History`, koji bilježi svako kreiranje, izmjenu i brisanje s vrijednostima prije i poslije, a ne niz storno knjiženja.
 - **Cjelovitost perioda je vaša briga.** Koristite [datum zaključavanja](/accountants/lock-date/) čim se o periodu izvijesti.
 
@@ -41,11 +42,11 @@ Manager radije sačuva nepotpun dokument i označi ga nego da odbije čuvanje. R
 
 ## Knjige po obračunskoj osnovi, gotovinska osnova na zahtjev
 
-Knjige se uvijek vode po obračunskoj osnovi. Gotovinska osnova je opcija izvještavanja (`Accounting method`) u finansijskim i poreznim izvještajima, a izračunava se u hodu tako što se svaki račun priznaje srazmjerno plaćenom iznosu. Jedne knjige daju oba pogleda. Pogledajte [Dobit nije novac](/concepts/profit-vs-cash/).
+Knjige se uvijek vode po obračunskoj osnovi. Gotovinska osnova je opcija izvještavanja (`Accounting method`) u finansijskim i poreznim izvještajima, a izračunava se u hodu tako što se svaka faktura priznaje srazmjerno plaćenom iznosu. Jedne knjige daju oba pogleda. Pogledajte [Dobit nije novac](/concepts/profit-vs-cash/).
 
 ## Plaćanja se raspoređuju automatski, osim ako odredite drugačije
 
-Priznanica proknjižena na konto `Accounts receivable` za nekog kupca, bez odabranog računa, primjenjuje se na račune tog kupca počevši od najranijeg datuma dospijeća. Isto vrijedi za dobavljače. Da biste to promijenili, odaberite račun u redu. Pogledajte [Naplata](/sales/getting-paid/).
+Priznanica proknjižena na konto `Accounts receivable` za nekog kupca, bez odabrane fakture, primjenjuje se na fakture tog kupca počevši od najranijeg datuma dospijeća. Isto vrijedi za dobavljače. Da biste to promijenili, odaberite fakturu u redu. Pogledajte [Naplata](/sales/getting-paid/).
 
 ## Strana valuta se preračunava u izvještajima, nikada unosom
 
@@ -53,7 +54,7 @@ Salda u stranoj valuti (bankovni računi, kupci, dobavljači, zaposlenici, poseb
 
 ## Zalihe: stalno praćenje, uz korak obračuna troškova koji sami pokrećete
 
-Zalihe se prate stalno. Nabavke duguju konto `Inventory on hand`. Prodaje knjiže trošak prodaje na datum računa po cijeni po jedinici koja vrijedi na taj datum. Te cijene po jedinici ne održavaju se automatski: pokrećete `Inventory Cost Correction`, koja iz historije transakcija izračunava pomični ponderisani prosjek i ažurira ih. Dok to ne uradite, prodaje artikla bez cijene po jedinici knjiže trošak nula. Pogledajte [Obračun troška zaliha](/inventory/costing/).
+Zalihe se prate stalno. Nabavke duguju konto `Inventory on hand`. Prodaje knjiže trošak prodaje na datum fakture po cijeni po jedinici koja vrijedi na taj datum. Te cijene po jedinici ne održavaju se automatski: pokrećete `Inventory Cost Correction`, koja iz historije transakcija izračunava pomični ponderisani prosjek i ažurira ih. Dok to ne uradite, prodaje artikla bez cijene po jedinici knjiže trošak nula. Pogledajte [Obračun troška zaliha](/inventory/costing/).
 
 Količine se prate u dvije dimenzije, vlasništvu i fizičkoj lokaciji, tako da se vidi roba koja je fakturisana, a nije isporučena. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
@@ -63,7 +64,7 @@ Nema automatskog obračuna amortizacije. Radni izvještaj izračunava iznose deg
 
 ## Početna stanja nemaju datum
 
-Početna stanja unose se pod `Settings` → `Starting Balances`. Nalaze se ispred svake datirane transakcije i svako ima protustavku na kontu `Retained earnings`, pa nema početnog unosa u dnevnik koji treba uravnotežiti. Potraživanja i obaveze unose se kao pojedinačni neplaćeni računi. Pogledajte [Početna stanja](/accountants/starting-balances/).
+Početna stanja unose se pod `Settings` → `Starting Balances`. Nalaze se ispred svake datirane transakcije i svako ima protustavku na kontu `Retained earnings`, pa nema početnog unosa u dnevnik koji treba uravnotežiti. Potraživanja i obaveze unose se kao pojedinačne neplaćene fakture. Pogledajte [Početna stanja](/accountants/starting-balances/).
 
 ## Rad s klijentima
 

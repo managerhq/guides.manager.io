@@ -1,11 +1,12 @@
 ---
 title: "Ödəmə mənbəyində tutulan vergi"
 description: "Alıcılar sizə borclu olduqları məbləğin bir hissəsini tutub dövlətə ödəməli olduqda və ya siz təchizatçılara münasibətdə eyni şeyi etməli olduqda."
+sourceHash: "342a3184fd9f"
 ---
 Bəzi ölkələrdə fakturanı ödəyən tərəf məbləğin müəyyən faizini tutmalı və onu təchizatçının adından vergi orqanına ödəməlidir. Təchizatçı daha az pul alır və bu vergini əvəzləşdirmək üçün arayış əldə edir.
 Bu, [vergi kodları](/tax/tax-codes/) ilə uçota alınan satış vergisindən, ƏDV-dən və ya GST-dən fərqlidir. Olduğunuz yerdə ödəmə mənbəyində tutulan vergi (Manager-də «Mənbədən Vergi») yoxdursa, bu səhifəni ötürün.
 
-O həm də işçilərin əmək haqqından tutulan vergidən fərqlidir; həmin vergi [hesablanmış əmək haqqındakı](/payroll/payslips/) tutulmadır.
+O həm də işçilərin əmək haqqından tutulan vergidən fərqlidir; həmin vergi [əmək haqqı vərəqəsindəki](/payroll/payslips/) tutulmadır.
 
 Manager hər iki istiqaməti dəstəkləyir.
 
@@ -33,7 +34,7 @@ Fakturanın yekun məbləği dəyişmir. Tutulan hissə alıcının sizə olan b
 ::: example
 1,000 məbləğində faktura. Alıcı 10% tutmalıdır.
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları (alıcı) | 900.00 | |
 | Mənbədən Vergisi üzrə Debitor Borc (alıcı) | 100.00 | |
@@ -42,7 +43,7 @@ Fakturanın yekun məbləği dəyişmir. Tutulan hissə alıcının sizə olan b
 Alıcı sizə 900 ödəyir və faktura tam ödənilmiş olur.
 :::
 
-`Customers` vərəqində `Withholding tax receivable` sütunu var; o, hər alıcının tutduğu və hələ arayışla təsdiqləmədiyi məbləği göstərir.
+`Customers` tabında `Withholding tax receivable` sütunu var; o, hər alıcının tutduğu və hələ arayışla təsdiqləmədiyi məbləği göstərir.
 
 [Kredit notda](/sales/credit-notes/) da eyni `Withholding tax` işarə qutusu var. Vergi tutulmuş fakturanı kredit notla azaldanda ondan istifadə edin ki, tutulan məbləğ də azalsın.
 
@@ -50,11 +51,11 @@ Alıcı sizə 900 ödəyir və faktura tam ödənilmiş olur.
 
 Alıcı sizə 100-ü vergi orqanına ödədiyini təsdiq edən arayış verir.
 
-Ən sürətli yol `Customers` vərəqindəndir: `Withholding tax receivable` sütununda alıcının rəqəmini, sonra `New Receipt` düyməsini klikləyin. Alıcı artıq doldurulmuş olur. `Date`, `Amount` və `Description` sahələrini doldurun; təsvir kimi, məsələn, arayışın nömrəsini yazın.
+Ən sürətli yol `Customers` tabındandır: `Withholding tax receivable` sütununda alıcının rəqəmini, sonra `New Receipt` düyməsini klikləyin. Alıcı artıq doldurulmuş olur. `Date`, `Amount` və `Description` xanalarını doldurun; təsvir kimi, məsələn, arayışın nömrəsini yazın.
 
-Və ya `Customize` vasitəsilə `Withholding Tax Receipts` vərəqini aktivləşdirin və `New Withholding Tax Receipt` düyməsini klikləyin. Bu vərəqdə qeyd etdiyiniz bütün arayışlar sadalanır.
+Və ya `Customize` vasitəsilə `Withholding Tax Receipts` tabını aktivləşdirin və `New Withholding Tax Receipt` düyməsini klikləyin. Bu tabda qeyd etdiyiniz bütün arayışlar sadalanır.
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Mənbədən Vergi | 100.00 | |
 | Mənbədən Vergisi üzrə Debitor Borc (alıcı) | | 100.00 |
@@ -63,14 +64,14 @@ Və ya `Customize` vasitəsilə `Withholding Tax Receipts` vərəqini aktivləş
 
 ### Əvəzləşdirməni vergi bəyannamənizdə istifadə edəndə
 
-Əvəzləşdirmə Manager-də deyil, vergi bəyannaməsində tələb olunur. Bundan sonra əvəzləşdirdiyiniz məbləği `Withholding tax` hesabını kreditləşdirən [birbaşa müxabirləşmə](/accountants/journal-entries/) ilə silin. Nəyin debetləşdiriləcəyi bu məbləğin kimin vergisini ödədiyindən asılıdır:
+Əvəzləşdirmə Manager-də deyil, vergi bəyannaməsində tələb olunur. Bundan sonra əvəzləşdirdiyiniz məbləği `Withholding tax` hesabını kreditləşdirən [jurnal yazılışı](/accountants/journal-entries/) (Manager-də «Birbaşa Müxabirləşmə») ilə silin. Nəyin debetləşdiriləcəyi bu məbləğin kimin vergisini ödədiyindən asılıdır:
 
 | Vergi | Debet |
 |---|---|
 | Təşkilatın vergisidir, məsələn mənfəət vergisi | Onun azaltdığı vergi xərci və ya vergi öhdəliyi hesabı |
-| Mülkiyyətçinin şəxsi gəlir vergisidir, məsələn fərdi sahibkarda və ya ortaqlıqda | Mülkiyyətçinin kapital hesabı, götürülən vəsait kimi |
+| Sahibin şəxsi gəlir vergisidir, məsələn fərdi sahibkarda və ya ortaqlıqda | Sahibin kapital hesabı, götürülən vəsait kimi |
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Mənfəət vergisi xərci | 100.00 | |
 | Mənbədən Vergi | | 100.00 |
@@ -86,7 +87,7 @@ Alış fakturasını tam dəyəri ilə, adi hesabları və vergi kodları ilə d
 ::: example
 Təchizatçının 2,000 məbləğində fakturası. Siz 5% tutmalısınız.
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Məsləhət xidməti haqları | 2,000.00 | |
 | Kreditor Borcları (təchizatçı) | | 1,900.00 |
@@ -95,15 +96,15 @@ Təchizatçının 2,000 məbləğində fakturası. Siz 5% tutmalısınız.
 Təchizatçıya 1,900 ödəyirsiniz.
 :::
 
-`Suppliers` vərəqində `Withholding tax payable` sütunu var.
+`Suppliers` tabında `Withholding tax payable` sütunu var.
 
 ### Verginin vergi orqanına ödənilməsi
 
-`Suppliers` vərəqində `Withholding tax payable` sütununda təchizatçının rəqəmini, sonra `New Payment` düyməsini klikləyin. Ödəmə `Withholding tax payable` üçün sətirlə açılır, təchizatçı və borc məbləği artıq doldurulmuş olur. Bank hesabını seçin və yadda saxlayın.
+`Suppliers` tabında `Withholding tax payable` sütununda təchizatçının rəqəmini, sonra `New Payment` düyməsini klikləyin. Ödəmə `Withholding tax payable` üçün sətirlə açılır, təchizatçı və borc məbləği artıq doldurulmuş olur. Bank hesabını seçin və yadda saxlayın.
 
-`Payments` vərəqindən də başlaya bilərsiniz: sətirdə `Withholding tax payable` hesabını, sonra təchizatçını seçin.
+`Payments` tabından da başlaya bilərsiniz: sətirdə `Withholding tax payable` hesabını, sonra təchizatçını seçin.
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Ödənilməli Mənbədən Vergi (təchizatçı) | 100.00 | |
 | Pul vəsaitləri və onların ekvivalentləri | | 100.00 |

@@ -1,6 +1,7 @@
 ---
 title: "E-pos"
-description: "Stuur fakture, state en betaaladviesstrokies direk uit Manager. Hoe om die e-posbediener op te stel en sjablone te skryf."
+description: "Stuur fakture, state en betaalstrokies direk uit Manager. Hoe om die e-posbediener op te stel en sjablone te skryf."
+sourceHash: "ade6c2793dca"
 ---
 Sodra e-pos opgestel is, verskyn 'n `Email`-knoppie op dokumente en verslae. As jy daarop klik, maak 'n boodskap oop met die dokument as 'n PDF aangeheg, gereed om te stuur.
 
@@ -58,7 +59,7 @@ Die boodskap word as geformateerde teks gestuur. Reëlbreuke word behou, en eenv
 
 ### Stuur stawende lêers saam
 
-Lêers wat by die rekord aangeheg is, kan in dieselfde e-pos saamgaan. Heg hulle eers aan, op die dokument se besigtigingskerm: sien [Lyste en grootmaatgereedskap](/customize/lists-and-bulk-tools/). Die e-posskerm lys dan elke lêer met 'n merkblokkie langs die PDF. Merk dié wat jy wil insluit.
+Lêers wat by die rekord aangeheg is, kan in dieselfde e-pos saamgaan. Heg hulle eers aan, op die dokument se aansigskerm: sien [Lyste en grootmaatgereedskap](/customize/lists-and-bulk-tools/). Die e-posskerm lys dan elke lêer met 'n merkblokkie langs die PDF. Merk dié wat jy wil insluit.
 
 ::: example
 Jy e-pos 'n verkoopskwotasie vir 'n beligtingsinstallasie. Die tekening en die kontrakvoorwaardes is by die kwotasie aangeheg, dus merk jy albei, en die kliënt kry drie lêers: die kwotasie, die tekening en die voorwaardes.
@@ -68,7 +69,7 @@ Jy e-pos 'n verkoopskwotasie vir 'n beligtingsinstallasie. Die tekening en die k
 
 Sodat jy nie elke keer dieselfde boodskap hoef te tik nie, stel 'n verstekonderwerp en -boodskap vir elke soort dokument.
 
-Gaan na `Settings` → `Email Settings` → `Email Templates`. Daar is 'n sjabloon vir verkoopskwotasies, verkoopsbestellings en verkoopsfakture, kredietnotas, afleweringsnotas, kliëntestate, aankoopkwotasies, aankoopsbestellings en aankoopsfakture, debietnotas, kwitansies, betalings en betaaladviesstrokies. Elkeen word gelys sodra sy oortjie aangeskakel is.
+Gaan na `Settings` → `Email Settings` → `Email Templates`. Daar is 'n sjabloon vir verkoopskwotasies, verkoopsbestellings en verkoopsfakture, kredietnotas, afleweringsnotas, kliëntestate, aankoopkwotasies, aankoopsbestellings en aankoopsfakture, debietnotas, kwitansies, betalings en betaalstrokies. Elkeen word gelys sodra sy oortjie aangeskakel is.
 
 Elke sjabloon het 'n `Subject` en 'n `Message body`. Jy kan albei steeds op elke e-pos verander voordat jy dit stuur.
 
@@ -106,4 +107,4 @@ Daar is geen grootmaatknoppie om alle fakture tegelyk te e-pos nie. Om state aan
 | Die toets misluk met 'n aanmeldfout | Gebruikersnaam, wagwoord, toepassingswagwoord |
 | Die toets misluk met 'n verbindingsfout | Bedienernaam en poort. Jou netwerk of internetverskaffer blokkeer dalk die poort: probeer 587 |
 | Gestuur, maar kliënte ontvang dit nie | Hul gemorsposvouer. Die beste aflewering kry jy as jy van jou eie domein se adres af deur jou eie verskaffer stuur |
-| Geen `Email`-knoppie nie | Die e-posinstellings is nog nie gestoor nie |
+| Geen `Email`-knoppie nie | Die e-posverstellings is nog nie gestoor nie |

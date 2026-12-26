@@ -2,6 +2,7 @@
 title: "Ponude za kupovinu, narudžbenice i primke"
 navTitle: "Narudžbenice i primke"
 description: "Tražite cijene od dobavljača, naručujte i evidentirajte prijem robe odvojeno od računa."
+sourceHash: "a1ae255f2e3c"
 ---
 Ova tri dokumenta prate račun nabavke. Nijedan od njih ne utiče na vaša konta.
 

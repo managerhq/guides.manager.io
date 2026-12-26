@@ -1,6 +1,7 @@
 ---
 title: "Setovi i nalozi za proizvodnju"
 description: "Prodajte više artikala kao jedan paket i pretvorite materijal u gotove proizvode."
+sourceHash: "874ed90b192b"
 ---
 Dvije funkcije služe za artikle koji se sastoje od drugih artikala. Razlikuju se u jednom: **set** nikada sam nije na zalihi, a **nalog za proizvodnju** pravi novi artikal koji jeste.
 

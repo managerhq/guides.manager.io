@@ -1,6 +1,7 @@
 ---
 title: "Ugrađena konta"
 description: "Pregled: svaki konto koji Manager sam otvara, gdje se nalazi, zbog čega se pojavljuje i čemu služi."
+sourceHash: "1efad2ad0ded"
 ---
 Manager dodaje konta u vaš [kontni plan](/accountants/chart-of-accounts/) kako počinjete koristiti pojedine funkcije. Možete ih preimenovati, dodijeliti im šifru i premjestiti ih u drugu grupu. Ne možete ih obrisati dok se koristi funkcija kojoj su potrebna. Nestaju kada se ona više ne koristi.
 
@@ -30,7 +31,7 @@ Manager dodaje konta u vaš [kontni plan](/accountants/chart-of-accounts/) kako 
 | `Accounts payable` | Dodate dobavljača | Ono što dugujete dobavljačima |
 | `Tax payable` | Dodate šifru poreza sa stopom, na zadanom kontu | Naplaćeni porez umanjen za plaćeni porez: ono što dugujete poreznoj upravi |
 | `Employee clearing account` | Dodate zaposlenika | Ono što dugujete zaposlenicima ili oni vama |
-| `Expense claims` | Dodate platišu zahtjeva za nadoknadu troškova | Ono što dugujete osobama koje su platile troškove poslovanja |
+| `Expense claims` | Dodate platioca zahtjeva za nadoknadu troškova | Ono što dugujete osobama koje su platile troškove poslovanja |
 | `Withholding tax payable` | Uključite ga u `Settings` → `Withholding tax` | Porez koji ste odbili dobavljačima i dugujete ga poreznoj upravi |
 | `Interdivisional loan` | Dodate diviziju | Ono što divizije duguju jedna drugoj. Za firmu u cjelini saldo je nula |
 

@@ -1,6 +1,7 @@
 ---
 title: "Die Opsomming-oortjie"
 description: "Hoe om die eerste skerm van elke besigheid te lees, die tydperk te stel wat dit dek, en dit te gebruik om probleme op te spoor."
+sourceHash: "8e867a6b164a"
 ---
 `Summary` is die eerste oortjie van elke besigheid. Dit wys jou twee belangrikste finansiële state langs mekaar, altyd op datum:
 
@@ -10,7 +11,7 @@ description: "Hoe om die eerste skerm van elke besigheid te lees, die tydperk te
 | `Assets`, `Liabilities`, `Equity` | Inkomste, uitgawes, `Net profit (loss)` |
 | 'n Posisie op 'n datum | 'n Totaal oor 'n tydperk |
 
-Die rekeninge en hul volgorde kom uit jou [rekeningplan](/accountants/chart-of-accounts/).
+Die rekeninge en hul volgorde kom uit jou [tabel van rekeninge](/accountants/chart-of-accounts/).
 
 ## Hoe om dit te lees
 
@@ -43,7 +44,7 @@ Die knoppie `Transactions` lys elke boeking in die besigheid.
 
 ## Stel die tydperk
 
-'n Nuwe besigheid wys alles wat ooit ingevoer is. Vir die eerste jaar is dit in orde. Daarna sou die wins-en-verlieskant al die jare bymekaargetel wys, daarom stel jy 'n tydperk.
+'n Nuwe besigheid wys alles wat ooit ingevoer is. Vir die eerste jaar is dit in orde. Daarna sou die inkomstestaatkant al die jare bymekaargetel wys, daarom stel jy 'n tydperk.
 
 1. Klik op die oortjie `Summary` op `Edit`, langs die titel.
 2. Merk `Show balances for specified period`.

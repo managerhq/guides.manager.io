@@ -1,6 +1,7 @@
 ---
 title: "Pamatlīdzekļi un nolietojums"
 description: "Reģistrējiet iekārtas, transportlīdzekļus un ēkas, sadaliet to izmaksas pa lietošanas gadiem un noformējiet to pārdošanu vai norakstīšanu."
+sourceHash: "60f9b8881bfa"
 ---
 Pamatlīdzeklis ir kaut kas, ko uzņēmums nopērk, lai izmantotu vairākus gadus: transportlīdzeklis, iekārta, dators, mēbeles, ēka. Manager ekrānā pamatlīdzekļus sauc „Ilgtermiņa aktīvi”. Pamatlīdzekļa izmaksas nav tā gada izdevumi, kurā to nopērkat. Tās tiek sadalītas pa lietderīgās lietošanas laiku. Daļu, ko attiecina uz katru gadu, sauc par **nolietojumu**.
 

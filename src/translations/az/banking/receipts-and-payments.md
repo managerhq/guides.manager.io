@@ -1,16 +1,17 @@
 ---
 title: "Mədaxillər və ödəmələr"
-description: "Daxil olan və çıxan pulu qeydə alın. Formalardakı hər sahə və ən çox rast gəlinən halların nümunələri."
+description: "Daxil olan və çıxan pulu qeydə alın. Formalardakı hər xana və ən çox rast gəlinən halların nümunələri."
+sourceHash: "1afc8d0c0824"
 ---
-**Mədaxil** bank və ya kassa hesabına daxil olan pulu qeydə alır. **Ödəmə** hesabdan çıxan pulu qeydə alır. Bu ikisi birlikdə kiçik müəssisənin qeydə aldıqlarının çoxunu əhatə edir.
+**Mədaxil** bank və ya kassa hesabına daxil olan pulu qeydə alır. **Ödəmə** hesabdan çıxan pulu qeydə alır. Bu ikisi birlikdə kiçik təşkilatın qeydə aldıqlarının çoxunu əhatə edir.
 
-İki forma bir-birinin güzgü əksidir, buna görə bu bələdçi mədaxili təsvir edir və ödəmənin fərqləndiyi yerləri qeyd edir.
+İki forma bir-birinin güzgü əksidir, buna görə bu təlimat mədaxili təsvir edir və ödəmənin fərqləndiyi yerləri qeyd edir.
 
 ## Mədaxili qeydə alın
 
 `Receipts` tabını açın və `New Receipt` düyməsini basın.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Date` | Pulun alındığı gün |
 | `Reference` | İstəyə bağlı: mədaxil nömrəsi və ya bank çıxarışındakı istinad nömrəsi |
@@ -26,7 +27,7 @@ Sonra sətirlər gəlir. Hər sətir pulun hansı hissəsinin nə üçün olduğ
 | `Item` | İstəyə bağlı. Mal-material və ya qeyri-mal-material maddəsi. Sətrin qalan hissəsini doldurur |
 | `Account` | Pul nə üçün olub |
 | `Description` | İstəyə bağlı təfərrüat |
-| `Qty`, `Unit price` | Bu sütunları aktiv etdikdə göstərilir. Əks halda yalnız bir `Amount` sahəsi olur |
+| `Qty`, `Unit price` | Bu sütunları aktiv etdikdə göstərilir. Əks halda yalnız bir `Amount` xanası olur |
 | `Tax Code` | Vergi kodlarınız olduqda göstərilir |
 | `Project`, `Division` | Onlardan istifadə edirsinizsə və hesab onlara icazə verirsə göstərilir |
 
@@ -51,9 +52,9 @@ Hesab «bu pul nə üçün idi?» sualına cavab verir.
 | Alınmış və ya qaytarılmış kredit | Kredit hesabı |
 | Alınmış bank faizi, ödənilmiş bank haqları | Gəlir hesabı, xərc hesabı |
 
-Bir şeyin ümumiyyətlə gəlir və ya xərc olub-olmadığına əmin deyilsinizsə, [Gəlir və ya xərc olmayan şeylər](/concepts/not-income-not-expense/) bələdçisini oxuyun.
+Bir şeyin ümumiyyətlə gəlir və ya xərc olub-olmadığına əmin deyilsinizsə, [Gəlir və ya xərc olmayan məbləğlər](/concepts/not-income-not-expense/) təlimatını oxuyun.
 
-`Account` sahəsini boş saxlasanız, siz qayıdıb hesabı seçənə qədər məbləğ `Suspense` hesabına gedir.
+`Account` xanasını boş saxlasanız, siz qayıdıb hesabı seçənə qədər məbləğ `Suspense` hesabına gedir.
 
 ## Mədaxillərdə və ödəmələrdə vergi
 
@@ -87,7 +88,7 @@ Manager 50.00 satış və 5.00 ödənilməli vergi qeydə alır.
 Nağd satışın mütləq kağız və metal pulla ödənilməsi şərt deyil. Bu, alıcının yerindəcə ödədiyi və buna görə faktura tələb olunmayan istənilən satışdır. Çoxlu kiçik satışı olan mağaza hər satış üçün ayrıca mədaxil əvəzinə, bütün günün pulu üçün bir mədaxil daxil edə bilər.
 
 ::: note Nağd satış nəyi kənarda qoyur
-Birbaşa gəlir hesabına və ya mal-materiala gedən mədaxil heç vaxt `Accounts receivable` hesabına toxunmur. Buna görə o, alıcının sizdəki artıq ödənişini istifadə etmir və `Paid by` sahəsində alıcını seçsəniz belə, alıcı üzrə hesabatda görünmür. Bunlardan hər hansı biri sizə lazımdırsa, satış fakturası yazın və mədaxili ona aid edin. Eyni şey təchizatçıdan sadə ödəmə ilə alışa da aiddir.
+Birbaşa gəlir hesabına və ya mal-materiala gedən mədaxil heç vaxt `Accounts receivable` hesabına toxunmur. Buna görə o, alıcının sizdəki artıq ödənişini istifadə etmir və `Paid by` xanasında alıcını seçsəniz belə, alıcı üzrə hesabatda görünmür. Bunlardan hər hansı biri sizə lazımdırsa, satış fakturası yazın və mədaxili ona aid edin. Eyni şey təchizatçıdan sadə ödəmə ilə alışa da aiddir.
 :::
 
 ### Alıcı fakturanı ödəyir
@@ -107,7 +108,7 @@ Bank çıxarışında 1,340 məbləğində bir məxaric görünür, Manager-də 
 - `Paid by`: `Supplier`, təchizatçını seçin.
 - Sətir: ilkin alışın aid edildiyi eyni xərc hesabı. Geri qaytarılan pul həmin xərci azaldır.
 
-İlkin alış debet notu olan alış fakturası idisə, bunun əvəzinə `Accounts payable` hesabını və təchizatçını seçin. Bax [Debet notları](/purchases/debit-notes/).
+İlkin alış debit notu olan alış fakturası idisə, bunun əvəzinə `Accounts payable` hesabını və təchizatçını seçin. Bax [Debit notlar](/purchases/debit-notes/).
 
 ### Geri qaytarılan ödəniş
 
@@ -115,7 +116,7 @@ Alıcının çeki ödənilmədən geri qaytarılır və ya bank hesaba daxil olm
 
 ## Siyahılar
 
-`Receipts` və `Payments` siyahılarında tarix, əməliyyatın bankdan keçdiyi vaxt, istinad nömrəsi, kimin ödədiyi və ya kimə ödənildiyi, bank hesabı, təsvir, istifadə olunan hesablar və məbləğ göstərilir. Əməliyyatı məbləğə, ada və ya istinad nömrəsinə görə tapmaq üçün `Search` sahəsindən istifadə edin.
+`Receipts` və `Payments` siyahılarında tarix, əməliyyatın bankdan keçdiyi vaxt, istinad nömrəsi, kimin ödədiyi və ya kimə ödənildiyi, bank hesabı, təsvir, istifadə olunan hesablar və məbləğ göstərilir. Əməliyyatı məbləğə, ada və ya istinad nömrəsinə görə tapmaq üçün `Search` xanasından istifadə edin.
 
 Hesablararası köçürmələr bu siyahılarda yoxdur. Onların öz tabı var. `Bank and Cash Accounts` tabında hesabın qalığını basdıqda hər üç növ birlikdə görünür.
 

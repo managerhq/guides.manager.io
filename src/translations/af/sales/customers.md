@@ -1,6 +1,7 @@
 ---
 title: "Kliënte"
-description: "Voeg die mense en ondernemings by aan wie jy op krediet verkoop, lees wat elkeen skuld, en stuur state."
+description: "Voeg die mense en besighede by aan wie jy op krediet verkoop, lees wat elkeen skuld, en stuur state."
+sourceHash: "66e975dfe4be"
 ---
 'n Kliënt in Manager is iemand aan wie jy fakture stuur en wat later betaal. Jy het nie 'n kliëntrekord nodig vir iemand wat op die plek betaal nie: teken 'n [kwitansie](/banking/receipts-and-payments/) aan en tik hul naam in.
 
@@ -20,7 +21,7 @@ Maak `Customers` oop, klik op `New Customer`, vul die vorm in en klik op `Create
 | `Delivery address` | Word ingevul op afleweringsnotas. Word gewys as jy die oortjie `Delivery Notes` gebruik |
 | `Email` | Word gebruik wanneer jy 'n dokument per e-pos aan die kliënt stuur |
 | `Division` | Word gewys as jy afdelings gebruik |
-| `Control account` | Word gewys as jy aangepasde kontrolerekeninge vir kliënte geskep het |
+| `Control account` | Word gewys as jy pasgemaakte kontrolerekeninge vir kliënte geskep het |
 | `Autofill` → `Sales Invoice` → `Due date` | Jou betalingsvoorwaardes vir hierdie kliënt, byvoorbeeld `Net` 30 `Days`. Nuwe fakture vir die kliënt begin met hierdie voorwaardes |
 | `Autofill` → `Billable Time` → `Hourly rate` | Word gewys as jy faktureerbare tyd gebruik |
 | `Inactive` | Versteek die kliënt in lyste. Die geskiedenis word behou |
@@ -29,7 +30,7 @@ Maak `Customers` oop, klik op `New Customer`, vul die vorm in en klik op `Create
 'n `Code` onderskei twee kliënte met dieselfde naam van mekaar. Dit laat jou ook toe om elke afdeling of tak van een groot kliënt as 'n kliënt op sy eie op te stel, elk met sy eie fakture en saldo.
 :::
 
-Vir enigiets anders wat jy oor 'n kliënt wil byhou, soos 'n afleweringsroete of 'n verkoopstreek, voeg 'n [aangepasde veld](/customize/custom-fields/) by.
+Vir enigiets anders wat jy oor 'n kliënt wil byhou, soos 'n afleweringsroete of 'n verkoopstreek, voeg 'n [pasgemaakte veld](/customize/custom-fields/) by.
 
 'n Nuwe kliënt skuld niks. As 'n kliënt jou reeds geld geskuld het toe jy Manager begin gebruik het, voer hul onbetaalde fakture in: sien [Beginsaldo's](/accountants/starting-balances/).
 
@@ -86,7 +87,7 @@ Klik op die verslag, dan op `New Report`, kies die kliënt en datums, en klik op
 
 ## Kliëntportaal
 
-Op die bediener- en wolkuitgawe kan jy 'n kliënt toelaat om hul eie dokumente aanlyn te bekyk.
+Op die bediener- en wolk-edisie kan jy 'n kliënt toelaat om hul eie dokumente aanlyn te bekyk.
 
 ### Stel een op
 
@@ -110,7 +111,7 @@ Die portaal is leesalleen. Die kliënt kan niks verander nie en kan nie kwitansi
 
 ### Dinge om te weet
 
-- Die kliënt se webblaaier moet jou Manager kan bereik. Op die wolkuitgawe is dit altyd die geval. Op die bedieneruitgawe moet jou bediener vanaf die internet bereikbaar wees. Op die tafelrekenaaruitgawe maak die skakel net op jou eie rekenaar oop.
+- Die kliënt se webblaaier moet jou Manager kan bereik. Op die wolk-edisie is dit altyd die geval. Op die bediener-edisie moet jou bediener vanaf die internet bereikbaar wees. Op die lessenaar-edisie maak die skakel net op jou eie rekenaar oop.
 - Om te verander wat die kliënt sien, wysig die portaal en merk of ontmerk dokumentsoorte.
 - Om die portaal te sluit, wysig dit en klik op `Delete`. Die adres hou dadelik op werk.
 

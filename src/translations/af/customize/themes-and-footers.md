@@ -1,6 +1,7 @@
 ---
 title: "Temas en voetskrifte"
 description: "Verander hoe fakture en ander dokumente lyk, en voeg teks soos bankbesonderhede en voorwaardes onderaan by."
+sourceHash: "6bffc3093548"
 ---
 Drie dinge bepaal hoe 'n gedrukte dokument lyk:
 
@@ -28,7 +29,7 @@ Die meeste besighede het net die eerste twee nodig.
 ### Skep 'n voetskrif
 
 1. Gaan na `Settings` → `Footers`.
-2. Kies die soort dokument: verkoopsfakture, verkoopskwotasies, aankoopsbestellings, betaaladviesstrokies ensovoorts. Elke soort het sy eie lys.
+2. Kies die soort dokument: verkoopsfakture, verkoopskwotasies, aankoopsbestellings, betaalstrokies ensovoorts. Elke soort het sy eie lys.
 3. Klik `New Footer`.
 4. Voer 'n `Name` vir jou eie verwysing in, en die `Content`.
 

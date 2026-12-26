@@ -2,6 +2,7 @@
 title: "Nemateriālie aktīvi un amortizācija"
 navTitle: "Nemateriālie aktīvi"
 description: "Programmatūra, licences, patenti un nemateriālā vērtība. Tā pati doma, kas pamatlīdzekļiem, tikai lietām, kurām nevar pieskarties."
+sourceHash: "d767ff305c8a"
 ---
 Nemateriālais aktīvs ir kaut kas vērtīgs, kam nav fiziskas formas un kas kalpo ilgāk par gadu: nopirkta programmatūra, licence, patents, preču zīme, franšīzes maksa, nemateriālā vērtība, kas radusies, pērkot uzņēmumu.
 

@@ -2,6 +2,7 @@
 title: "Skattskýrslur og greiðsla skatts"
 description: "Fáðu tölurnar fyrir skattskýrsluna þína, farðu yfir þær og skráðu greiðsluna til skattyfirvalda."
 navTitle: "Skattskýrslur"
+sourceHash: "b35b156167b0"
 ---
 Í lok hvers skatttímabils þarftu tvennt: tölurnar sem fara á skattskýrsluna og skráningu á greiðslunni eða endurgreiðslunni.
 

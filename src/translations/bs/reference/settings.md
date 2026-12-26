@@ -1,6 +1,7 @@
 ---
 title: "Sve postavke"
 description: "Pregled: sve što se nalazi na kartici Postavke, prikazanim redom, uz opis čemu služi i vodič koji to objašnjava."
+sourceHash: "6cd77df801e3"
 ---
 Kartica `Settings` prikazuje pločice abecednim redom. One koje se koriste nalaze se na vrhu; one koje niste koristili prikazane su blijedo ispod linije. Neke se pojavljuju samo kada je uključena kartica od koje zavise.
 

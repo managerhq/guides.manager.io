@@ -1,6 +1,7 @@
 ---
 title: "Susipažinkite su programa"
 description: "Ekrano dalys ir mygtukai, kurie kiekviename skirtuke veikia vienodai."
+sourceHash: "026399421cb0"
 ---
 Manager kiekviename ekrane atrodo vienodai. Kai žinote, kaip veikia vienas skirtukas, žinote, kaip veikia visi.
 

@@ -1,15 +1,16 @@
 ---
 title: "Dodatna polja"
-description: "Dodajte vlastita polja u formulare: broj narudžbenice na računima, porezni broj kod kupaca, serijski broj na redovima dokumenta."
+description: "Dodajte vlastita polja u obrasce: broj narudžbenice na fakturama, porezni broj kod kupaca, serijski broj na redovima dokumenta."
+sourceHash: "5227818c96b7"
 ---
-Formulari u Manageru sadrže polja koja trebaju svakoj firmi. Dodatna polja vam omogućavaju da dodate ona koja trebaju samo vašoj.
+Obrasci u Manageru sadrže polja koja trebaju svakoj firmi. Dodatna polja vam omogućavaju da dodate ona koja trebaju samo vašoj.
 
 Primjeri:
 
 - „Broj narudžbenice“ na prodajnim fakturama
 - „Porezni broj“ kod kupaca i dobavljača
 - Padajuća lista „Prodavač“ na prodajnim fakturama, za izvještaj o prodaji po osobama
-- „Serijski broj“ na svakom redu računa
+- „Serijski broj“ na svakom redu fakture
 - Datum „Istek garancije“ na stalnim sredstvima
 - Fotografija proizvoda na artiklima na zalihi
 
@@ -30,8 +31,8 @@ Otvorite vrstu koju želite i kliknite na `New Custom Field`.
 
 | Postavka | Čemu služi |
 |---|---|
-| `Name` | Natpis polja na formularu |
-| `Placement` | Na kojim se formularima polje pojavljuje. Jedno polje može stajati na više njih: polje „Porezni broj“ i kod kupaca i kod dobavljača |
+| `Name` | Natpis polja na obrascu |
+| `Placement` | Na kojim se obrascima polje pojavljuje. Jedno polje može stajati na više njih: polje „Porezni broj“ i kod kupaca i kod dobavljača |
 | `Position` | Broj. Polja s manjim brojem dolaze prva |
 | `Description` | Tekst pomoći koji se prikazuje ispod polja |
 | `Show custom field on printed documents` | Štampa polje na dokumentu |
@@ -61,7 +62,7 @@ Kod prodajnih ponuda, narudžbi, faktura, knjižnih odobrenja, dostavnica, knji�
 
 ## Dodatna polja kupaca prenose se na njihove dokumente
 
-Polje kod kupca, na primjer njegov porezni broj, može se preko podnožja ili teme štampati na njegovim računima, pa ga unosite samo jednom.
+Polje kod kupca, na primjer njegov porezni broj, može se preko podnožja ili teme štampati na njegovim fakturama, pa ga unosite samo jednom.
 
 ## Brojčana polja na redovima
 

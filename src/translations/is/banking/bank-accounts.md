@@ -1,6 +1,7 @@
 ---
 title: "Banka- og reiðufjárreikningar"
 description: "Bættu við bankareikningum, sjóðum og kreditkortum fyrirtækisins og lærðu að lesa úr stöðunum sem Manager sýnir fyrir hvern reikning."
+sourceHash: "cf1b30d7cb99"
 ---
 Banka- eða reiðufjárreikningur í Manager er hver sá staður þar sem fyrirtækið geymir peninga: veltureikningur, sparnaðarreikningur, búðarkassi, smásjóður, greiðsluþjónusta á borð við PayPal eða kreditkort. Manager meðhöndlar þá alla eins.
 

@@ -1,6 +1,7 @@
 ---
 title: "Qadağa tarixi"
 description: "Bitmiş dövrdəki əməliyyatların əlavə edilməsinin, dəyişdirilməsinin və ya silinməsinin qarşısını alın."
+sourceHash: "39a4e0c0ca23"
 ---
 Manager hesabatlarını sənədləriniz əsasında hesabladığı üçün köhnə sənədi dəyişmək köhnə hesabatları da dəyişir. Dövr açıq olanda bu faydalıdır, dövr üzrə hesabat verildikdən sonra isə təhlükəlidir. Qadağa tarixi bitmiş dövrləri qoruyur.
 
@@ -49,7 +50,7 @@ Bağlı dövrdə nəyisə düzəltməlisinizsə:
 
 Qadağa söndürülmüş olduqda qıfıl açıq göstərilir ki, onu yenidən yandırmağı unutmayasınız.
 
-Qadağa tarixi təhlükəsizlik maneəsi deyil, təsadüfi səhvlərdən qorunma vasitəsidir: `Lock Date` sazlamasını aça bilən hər kəs onu dəyişə bilər. Server və bulud versiyalarında bu icazəni yalnız ona sahib olmalı şəxslərə verin. Bax: [İstifadəçilər və icazələr](/admin/users-and-permissions/).
+Qadağa tarixi təhlükəsizlik maneəsi deyil, təsadüfi səhvlərdən qorunma vasitəsidir: `Lock Date` sazlamasını aça bilən hər kəs onu dəyişə bilər. Server və bulud nəşrlərində bu icazəni yalnız ona sahib olmalı şəxslərə verin. Bax: [İstifadəçilər və hüquqlar](/admin/users-and-permissions/).
 
 ::: warning Qadağanı götürməzdən əvvəl düşünün
 Dövrün rəqəmləri artıq vergi orqanına, banka və ya səhmdarlara təqdim edilibsə, dəyişiklik o deməkdir ki, uçot təqdim edilmiş hesabatla daha üst-üstə düşmür. Çox vaxt düzəlişi cari dövrdə etmək və səbəbini qeyd etmək daha yaxşıdır.

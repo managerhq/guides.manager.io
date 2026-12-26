@@ -2,6 +2,7 @@
 title: "Kraj godine i zadržana dobit"
 navTitle: "Kraj godine"
 description: "Manager nema zaključno knjiženje. Kako funkcioniše zadržana dobit, šta uraditi na kraju finansijske godine i kontrolna lista."
+sourceHash: "44fa56712d7b"
 ---
 U mnogim računovodstvenim sistemima „zaključujete godinu“: postupak prenosi dobit godine u zadržanu dobit i vraća konta prihoda i rashoda na nulu. Manager nema takav postupak, jer mu nije potreban.
 

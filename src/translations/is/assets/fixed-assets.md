@@ -1,6 +1,7 @@
 ---
 title: "Rekstrarfjármunir og afskriftir"
 description: "Skráðu tæki, ökutæki og byggingar, dreifðu kostnaðarverði þeirra á árin sem þú notar þau og gakktu frá sölu þeirra eða förgun."
+sourceHash: "60f9b8881bfa"
 ---
 Rekstrarfjármunur er eitthvað sem reksturinn kaupir til að nota í nokkur ár: ökutæki, vél, tölva, húsgögn, bygging. Kostnaðarverð hans er ekki gjaldfært á árinu sem þú kaupir hann. Því er dreift á nýtingartímann. Sá hluti sem gjaldfærður er á hverju ári kallast **afskrift**.
 

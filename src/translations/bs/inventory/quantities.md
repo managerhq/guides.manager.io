@@ -2,6 +2,7 @@
 title: "Količine koje Manager prati"
 navTitle: "Vrste količina"
 description: "Dostupne količine, Količina u vlasništvu, Količina za dostavu, Količina za primanje, Količina rezervisana i ostale. Šta svaka znači, šta je mijenja i simulator u kojem ih možete isprobati."
+sourceHash: "7a78d14c9cc2"
 ---
 Većina sistema za zalihe vodi jedan broj po artiklu: koliko ga ima. Manager ih vodi nekoliko, jer pitanje „koliko imamo?“ ima više od jednog tačnog odgovora.
 
@@ -9,7 +10,7 @@ Recimo da ste jučer kupcu fakturisali 10 stolica, a stolice još stoje u vašem
 
 ## Dva pitanja
 
-**Čije je?** Vlasništvo se mijenja **računima**. Račun nabavke čini robu vašom. Prodajna faktura je čini kupčevom. Vlasništvo je ono što je važno za vaše knjige: vrijednost zaliha u vašem bilansu stanja je vrijednost onoga što je u vašem vlasništvu.
+**Čije je?** Vlasništvo se mijenja **fakturama**. Račun nabavke čini robu vašom. Prodajna faktura je čini kupčevom. Vlasništvo je ono što je važno za vaše knjige: vrijednost zaliha u vašem bilansu stanja je vrijednost onoga što je u vašem vlasništvu.
 
 **Gdje je?** Mjesto se mijenja **primkama robe i dostavnicama**. Primka robe stavlja robu na vašu policu. Dostavnica je s nje skida. Ti dokumenti ne nose nikakav novčani iznos i nikada ne utiču na vaša konta.
 
@@ -21,12 +22,12 @@ Na kartici `Inventory Items` kliknite `Edit columns` da ih prikažete.
 
 | Kolona | Značenje | Kako se računa |
 |---|---|---|
-| `Qty on hand` | Fizički se nalazi kod vas | Primljena roba minus isporučena roba |
+| `Qty on hand` (fizički na stanju) | Fizički se nalazi kod vas | Primljena roba minus isporučena roba |
 | `Qty to receive` | Fakturisano vam je, ali roba još nije stigla | Računi nabavke minus primke robe |
 | `Qty to deliver` | Fakturisali ste, ali robu još niste predali | Prodajne fakture minus dostavnice |
 | `Qty owned` | Ono što pripada vama | `Qty on hand` + `Qty to receive` − `Qty to deliver` |
 | `Qty reserved` | Obećano na prodajnim narudžbama koje još nisu fakturisane ni isporučene | Iz prodajnih narudžbi |
-| `Qty available` | Ono što još možete obećati novom kupcu | `Qty on hand` − `Qty to deliver` − `Qty reserved` |
+| `Qty available` (slobodno za prodaju) | Ono što još možete obećati novom kupcu. Manager ovu kolonu i kolonu fizičkog stanja zove gotovo isto: „Dostupna količina“ i „Dostupne količine“ | `Qty on hand` − `Qty to deliver` − `Qty reserved` |
 | `Qty on order` | Na narudžbenicama dobavljačima koje još nisu fakturisane ni primljene | Iz narudžbenica dobavljačima |
 | `Qty to be available` | Ono što ćete moći prodati kada stigne sve što je na putu | `Qty available` + `Qty to receive` + `Qty on order` |
 | `Qty desired` | Nivo zaliha koji želite održavati | Tačka ponovnog naručivanja zadana na artiklu |
@@ -42,7 +43,7 @@ Evidentirajte dokumente za jedan artikal i pratite brojke.
 
 Primjer počinje s četiri dokumenta i četiri količine koje su najvažnije. Kliknite račun nabavke, primku robe, prodajnu fakturu i dostavnicu, a zatim ih isprobajte drugim redoslijedom: isporučite prije nego što fakturišete, ili fakturišite prije nego što roba stigne.
 
-Kada vam to bude jasno, dugmetom „+ Dodaj“ na vrhu primjera uključite račune koji robu pomjeraju u jednom koraku, zatim narudžbe, a onda i ponovno naručivanje.
+Kada vam to bude jasno, dugmetom „+ Dodaj“ na vrhu primjera uključite fakture koje robu pomjeraju u jednom koraku, zatim narudžbe, a onda i ponovno naručivanje.
 
 <div data-widget="inventory-qty"></div>
 
@@ -76,7 +77,7 @@ Gotovinske prodaje i gotovinske kupovine pomjeraju robu odmah: nema faze „za d
 
 Red narudžbe prestaje se računati kao rezervisan, odnosno kao naručen, čim je **ili** fakturisan **ili** isporučen, šta god bude prije. Od tada se količina prati u koloni `Qty to deliver` ili `Qty to receive`, ili je jednostavno više nema.
 
-Da bi to funkcionisalo, račun ili dostavnica moraju biti povezani s narudžbom. Povezani su kada ih napravite pomoću dugmeta `Copy to` iz narudžbe, ili kada narudžbu odaberete na njihovom obrascu.
+Da bi to funkcionisalo, faktura ili dostavnica moraju biti povezane s narudžbom. Povezane su kada ih napravite pomoću dugmeta `Copy to` iz narudžbe, ili kada narudžbu odaberete na njihovom obrascu.
 
 ## Polje za potvrdu koje odlučuje o svemu
 
@@ -95,7 +96,7 @@ Ako nikada ne označite polje i nikada ne unosite dostavnice ni primke robe, kol
 
 Odlučite kako radite, a zatim to postavite u `Form Defaults`:
 
-- **Roba se kreće zajedno s računom:** označite oba polja u `Form Defaults` za prodajne fakture i račune nabavke.
+- **Roba se kreće zajedno s fakturom:** označite oba polja u `Form Defaults` za prodajne fakture i račune nabavke.
 - **Roba se kreće zasebno:** ostavite polja neoznačena i koristite kartice `Delivery Notes` i `Goods Receipts`.
 :::
 
@@ -112,7 +113,7 @@ Prodajete stolice. Na zalihi nema ništa.
 | 5 | Prodajna faktura za 8, povezana s narudžbom | 20 | 0 | 8 | 12 | 0 | 0 |
 | 6 | Dostavnica za 8 | 12 | 0 | 0 | 12 | 0 | 0 |
 
-Nakon koraka 4, `Qty available` iznosi 12: dvadeset na polici, osam obećano. Nakon koraka 5 i dalje je 12: dvadeset na polici, osam pripada kupcu.
+Nakon koraka 4, `Qty available` (slobodno za prodaju) iznosi 12: dvadeset na polici, osam obećano. Nakon koraka 5 i dalje je 12: dvadeset na polici, osam pripada kupcu.
 
 ## Detaljan pregled
 

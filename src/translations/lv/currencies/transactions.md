@@ -1,6 +1,7 @@
 ---
 title: "Darījumi ārvalstu valūtā"
 description: "Rēķini, kvītis, maksājumi un pārskaitījumi ārvalstu valūtā, tostarp ārvalstu valūtas rēķina apmaksa no pamatvalūtas bankas konta."
+sourceHash: "0b6732fe6993"
 ---
 Darījumu ārvalstu valūtā ievada tāpat kā jebkuru citu, tikai ar vienu vai diviem papildu laukiem. Kuri lauki parādās, ir atkarīgs no iesaistīto pušu valūtām.
 

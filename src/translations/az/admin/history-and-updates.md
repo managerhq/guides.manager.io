@@ -2,6 +2,7 @@
 title: "Əməliyyatların tarixi, yeniləmələr və texniki xidmət"
 navTitle: "Tarixçə və yeniləmələr"
 description: "Kimin nəyi və nə vaxt dəyişdiyinə baxın, Manager-i yenilənmiş saxlayın və versiya nömrələrini anlayın."
+sourceHash: "0a3f02673854"
 ---
 ## Əməliyyatların tarixi
 
@@ -18,7 +19,7 @@ Təşkilatı açın və yuxarı sağdakı `History` düyməsini klikləyin. Bunu
 
 İstifadəçiyə, qeydin növünə və ya əməliyyata görə süzgəcdən keçirin. Qeydin əvvəlki və sonrakı qiymətlərini görmək üçün sətirdəki `View` düyməsini klikləyin; köhnə qiymətlərin üstündən xətt çəkilmiş olur.
 
-Yalnız bir qeydin tarixçəsini görmək üçün qeydi `View` düyməsi ilə açın və ekranın aşağısındakı kiçik `History` düyməsini klikləyin. O, axtarış aparmadan “bu faktura nə vaxt yaradılıb və o vaxtdan bəri onu kim dəyişib?” sualına cavab verir.
+Yalnız bir qeydin tarixçəsini görmək üçün qeydi `View` düyməsi ilə açın və ekranın aşağısındakı kiçik `History` düyməsini klikləyin. O, axtarış aparmadan «bu faktura nə vaxt yaradılıb və o vaxtdan bəri onu kim dəyişib?» sualına cavab verir.
 
 E-poçt göndərmək uçotunuzda dəyişiklik deyil, ona görə `History` siyahısına düşmür. Göndərilmiş e-poçtların öz siyahısı var: aşağıya baxın.
 
@@ -27,7 +28,7 @@ E-poçt göndərmək uçotunuzda dəyişiklik deyil, ona görə `History` siyah�
 - **Nəsə dəyişib və siz səbəbini bilmirsiniz.** Qeydi `History` siyahısında tapın və onu kimin dəyişdiyinə, əvvəl necə olduğuna baxın.
 - **Nəsə silinib.** `History` onun içində nə olduğunu göstərir və siz onu yenidən daxil edə bilərsiniz.
 - **Dəyişikliyi geri qaytarmaq lazımdır.** Tarixçə səhifəsinin aşağısındakı `Undo` düyməsi orada göstərilən dəyişiklikləri əvvəlki qiymətlərinə qaytarır. Bir əməliyyat bir neçə qeydi dəyişibsə, onlar birlikdə geri qaytarılır. Geri qaytarmanın özünü geri qaytarmaq olmur, ona görə əvvəlcə səhifədə sadalananları oxuyun.
-- **Yoxlama.** Mülkiyyətçi və ya mühasib sonuncu baxışından bəri nələrin daxil edildiyini gözdən keçirə bilər.
+- **Yoxlama.** Sahib və ya mühasib sonuncu baxışından bəri nələrin daxil edildiyini gözdən keçirə bilər.
 
 ::: warning Geri qaytarmazdan əvvəl
 - `Undo` yalnız sonuncu dəyişikliklə məhdudlaşmır. Siyahıdakı istənilən yazını istənilən ardıcıllıqla geri qaytara bilərsiniz.
@@ -90,7 +91,7 @@ Manager öz sözlərini tərcümə edir: tab adlarını, xana başlıqlarını, 
 
 İki dildə işləyirsinizsə:
 
-- Öz hesablarınıza hər iki dildə ad verin, məsələn “Donaciones | Donations”. Daxili hesablar sizin üçün tərcümə olunur.
+- Öz hesablarınıza hər iki dildə ad verin, məsələn «Donaciones | Donations». Daxili hesablar sizin üçün tərcümə olunur.
 - Təsvirləri, ödəniş şərtlərini və altyazıları sənədi oxuyacaq şəxsin dilində yazın.
 - Hər hansı sənədi göndərməzdən əvvəl dillər arasında keçid edib sənədlərinizə hər dildə baxın.
 

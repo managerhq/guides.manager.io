@@ -1,6 +1,7 @@
 ---
 title: "Pristatymo aktai"
 description: "Registruokite iš jūsų patalpų išvežamas prekes atskirai nuo sąskaitų faktūrų išrašymo."
+sourceHash: "59d324a9d52e"
 ---
 Pristatymo akte išvardijamos klientui perduotos prekės. Jame yra kiekiai, bet nėra kainų. Jis keliauja kartu su prekėmis, ir klientas jį pasirašo.
 

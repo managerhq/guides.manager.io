@@ -2,12 +2,13 @@
 title: "Vergi hesabatları və verginin ödənilməsi"
 description: "Vergi bəyannaməniz üçün rəqəmləri əldə edin, onları yoxlayın və vergi orqanına ödənişi qeyd edin."
 navTitle: "Vergi hesabatları"
+sourceHash: "b35b156167b0"
 ---
 Hər vergi dövrünün sonunda sizə iki şey lazımdır: bəyannaməyə yazılacaq rəqəmlər və ödənişin, yaxud geri qaytarılan məbləğin qeydi.
 
 ## Hesabatlar
 
-Vergi kodunuz olan kimi onlar `Reports` vərəqində `Tax Codes` başlığı altında görünür.
+Vergi kodunuz olan kimi onlar `Reports` tabında `Tax Codes` başlığı altında görünür.
 
 | Hesabat | Nə göstərir | Nə üçün istifadə edilir |
 |---|---|---|
@@ -22,7 +23,7 @@ Vergi kodunuz olan kimi onlar `Reports` vərəqində `Tax Codes` başlığı alt
 ## Hesabat yaratmaq
 
 1. Hesabatın adını, sonra `New Report` düyməsini klikləyin.
-2. Dövrü `From` və `To` sahələrinə daxil edin.
+2. Dövrü `From` və `To` xanalarına daxil edin.
 3. `Accounting method` seçin:
    - `Accrual basis`: vergi fakturanın tarixində nəzərə alınır.
    - `Cash basis`: vergi faktura ödəniləndə, ödənilən məbləğə mütənasib olaraq nəzərə alınır.
@@ -34,7 +35,7 @@ Hesabatlar yadda saxlanılır. Növbəti dövrdə ötən dövrün hesabatını a
 
 1. **`Suspense` hesabını təmizləyin** və idxal olunmuş bütün bank əməliyyatlarını təsnifləşdirin. Təsnifləşdirilməmiş heç bir əməliyyatın vergi kodu olmur.
 2. **`Tax Audit` hesabatını açın** və hər kodun əməliyyatlarını gözdən keçirin. Satış tipli kodla yazılmış alışları, böyük və ya tanış olmayan məbləğləri axtarın.
-3. **Çatışmayan kodları axtarın.** `Summary` vərəqində gəlir hesabının qalığını klikləyin və vergi daşımalı olan hər sətirdə kodun olduğunu yoxlayın.
+3. **Çatışmayan kodları axtarın.** `Summary` tabında gəlir hesabının qalığını klikləyin və vergi daşımalı olan hər sətirdə kodun olduğunu yoxlayın.
 4. **Tutuşdurun.** `Tax Reconciliation` hesabatında `Tax payable` hesabının son qalığı ödəmək üzrə olduğunuz məbləğə, üstəgəl əvvəlki dövrlərdən ödənilməmiş qalan məbləğə bərabər olmalıdır.
 
 ## Ödənişi qeyd etmək
@@ -43,9 +44,9 @@ Vergi orqanına ödəniş edəndə:
 
 1. `Payments` → `New Payment`.
 2. `Paid from`: bank hesabınız. `Payee`: `Other`, yəni vergi orqanı.
-3. Sətir: `Account` sahəsində `Tax payable`. Məbləğ: ödədiyiniz məbləğ. **Vergi kodu olmadan.**
+3. Sətir: `Account` xanasında `Tax payable`. Məbləğ: ödədiyiniz məbləğ. **Vergi kodu olmadan.**
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Ödənilməli vergi | 1,850.00 | |
 | Pul vəsaitləri və onların ekvivalentləri | | 1,850.00 |
@@ -56,7 +57,7 @@ Vergi orqanından geri qaytarılan məbləğ eyni qaydada `Tax payable` hesabın
 
 ## Yuvarlaqlaşdırma və düzəlişlər
 
-Bəyannamələr çox vaxt tam vahidlərə qədər yuvarlaqlaşdırılır. 1,850 ödəyirsinizsə, uçotda isə 1,850.37 göstərilirsə, 0.37 `Tax payable` hesabında qalır. Onu xərc və ya gəlir hesabına kiçik bir birbaşa müxabirləşmə ilə silin.
+Bəyannamələr çox vaxt tam vahidlərə qədər yuvarlaqlaşdırılır. 1,850 ödəyirsinizsə, uçotda isə 1,850.37 göstərilirsə, 0.37 `Tax payable` hesabında qalır. Onu xərc və ya gəlir hesabına kiçik bir jurnal yazılışı (Manager-də «Birbaşa Müxabirləşmə») ilə silin.
 
 Vergi orqanının hesabladığı cərimələr və faizlər vergi deyil: onları `Tax payable` hesabına deyil, xərc hesabına yazın.
 

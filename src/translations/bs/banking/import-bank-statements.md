@@ -1,6 +1,7 @@
 ---
 title: "Uvoz bankovnih izvoda"
 description: "Preuzmite datoteku izvoda iz svoje banke, uvezite je i pretvorite stavke u kategorizirane priznanice i isplate."
+sourceHash: "620e975c6a2b"
 ---
 Umjesto da kucate svaku priznanicu i isplatu, možete preuzeti datoteku iz svoje banke i pustiti Manager da ih izradi. Zatim Manageru kažete na šta se svaka transakcija odnosila.
 
@@ -81,7 +82,7 @@ Neke stavke nisu obični prihodi ili rashodi.
 | Stavka na izvodu | Kako je kategorizirati |
 |---|---|
 | Kupac plaća fakturu | `Accounts receivable` → kupac. Ostavite izbor fakture na automatskom ili je odaberite sami |
-| Vi plaćate fakturu dobavljača | `Accounts payable` → dobavljač |
+| Vi plaćate račun dobavljača | `Accounts payable` → dobavljač |
 | Prijenos na neki drugi vaš račun ili s njega | `Inter Account Transfers`. Pogledajte [Prijenosi između računa](/banking/transfers/) |
 | Isplaćene plate | `Employee clearing account` → zaposlenik |
 | Povlačenja ili ulozi vlasnika | `Capital Accounts` (konta kapitala) → vlasnik |

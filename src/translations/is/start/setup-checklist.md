@@ -2,6 +2,7 @@
 title: "Uppsetning fyrir alvöru"
 navTitle: "Gátlisti fyrir uppsetningu"
 description: "Gátlisti til að setja upp raunverulegt fyrirtæki í Manager, í þeirri röð sem kallar á minnsta endurvinnu."
+sourceHash: "f716d3b98d47"
 ---
 Farðu einu sinni í gegnum þennan lista. Flest skrefin taka eina mínútu. Hvert þeirra vísar á leiðbeiningarnar sem útskýra það.
 

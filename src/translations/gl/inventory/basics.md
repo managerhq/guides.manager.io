@@ -1,6 +1,7 @@
 ---
 title: "Conceptos básicos do inventario"
 description: "Que é un artigo de inventario, como se crea e que ocorre cando o compras e o vendes."
+sourceHash: "8b1343ea0c40"
 ---
 Un artigo de inventario é algo físico que compras ou fabricas, gardas e vendes. Manager controla dúas cousas de cada un: **cantas unidades** tes e **canto che custaron**.
 
@@ -8,7 +9,7 @@ Usa artigos de inventario cando necesites coñecer as cantidades ou o beneficio 
 
 ## A idea nun parágrafo
 
-Comprar existencias non é un gasto. É cambiar diñeiro por mercadorías, e as mercadorías quedan no teu balance, en `Inventory on hand`. Cando vendes un artigo ocorren dúas cousas: o prezo de venda é un ingreso (`Inventory - sales`) e o custo dese artigo pasa de `Inventory on hand` a un gasto (`Inventory - cost`). A diferenza é o teu beneficio bruto na venda.
+Comprar existencias non é un gasto. É cambiar diñeiro por mercadorías, e as mercadorías quedan no teu balance de situación, en `Inventory on hand`. Cando vendes un artigo ocorren dúas cousas: o prezo de venda é un ingreso (`Inventory - sales`) e o custo dese artigo pasa de `Inventory on hand` a un gasto (`Inventory - cost`). A diferenza é o teu beneficio bruto na venda.
 
 ## Crea un artigo
 
@@ -47,11 +48,11 @@ Cando engades o teu primeiro artigo, aparecen catro contas no teu plan de contas
 
 ## Compra existencias
 
-Escolle o artigo na liña dunha factura de compra (ou dun pago, se pagas no momento). Introduce a cantidade e o prezo que pagaches.
+Escolle o artigo na liña dunha factura de compra (ou dun pagamento, se pagas no momento). Introduce a cantidade e o prezo que pagaches.
 
 Unha compra de 10 unidades a 5.00:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Inventario | 50.00 | |
 | Contas a pagar | | 50.00 |
@@ -64,7 +65,7 @@ Escolle o artigo na liña dunha factura de venda (ou dun recibo, se é unha vend
 
 Unha venda de 4 unidades a 12.00, que custaron 5.00 cada unha:
 
-| Conta | Debe | Haber |
+| Conta | Cargo | Crédito |
 |---|--:|--:|
 | Contas a cobrar | 48.00 | |
 | Inventario - vendas | | 48.00 |
@@ -88,7 +89,7 @@ Cando non hai factura polo medio, porque as mercadorías se pagaron no momento, 
 | Quen | Documento | Cantidade positiva | Cantidade negativa |
 |---|---|---|---|
 | Un cliente cambia un artigo | Recibo | O artigo que leva o cliente | O artigo que trae de volta o cliente |
-| Ti cambias un artigo cun provedor | Pago | O artigo que recibes | O artigo que devolves |
+| Ti cambias un artigo cun provedor | Pagamento | O artigo que recibes | O artigo que devolves |
 
 No artigo devolto usa o mesmo prezo e o mesmo código de imposto que na venda ou na compra orixinal. O total é a diferenza de prezo. Un total negativo significa que o diñeiro vai no sentido contrario: nun recibo, estaslle a devolver diñeiro ao cliente.
 
@@ -96,7 +97,7 @@ No artigo devolto usa o mesmo prezo e o mesmo código de imposto que na venda ou
 Un cliente que pagou 195 en efectivo por unha lámpada tráea de volta e leva no seu lugar un kit de lámpada que custa 87. Introduce un recibo con dúas liñas: kit de lámpada, cantidade 1, prezo 87, e lámpada, cantidade −1, prezo 195. O total é −108, o importe que lle devolves. As lámpadas aumentan nunha unidade e os kits de lámpada diminúen nunha.
 :::
 
-Usa un recibo para un cliente e un pago para un provedor, non ao revés. Un recibo trata as súas liñas como vendas, de modo que o artigo devolto anula o ingreso e o custo das vendas. Un pago trata as súas liñas como compras, de modo que o artigo devolto sae de `Inventory on hand` ao prezo que introduzas.
+Usa un recibo para un cliente e un pagamento para un provedor, non ao revés. Un recibo trata as súas liñas como vendas, de modo que o artigo devolto anula o ingreso e o custo das vendas. Un pagamento trata as súas liñas como compras, de modo que o artigo devolto sae de `Inventory on hand` ao prezo que introduzas.
 
 ## Le a pestana «Artigos de inventario»
 

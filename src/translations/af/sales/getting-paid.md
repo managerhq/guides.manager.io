@@ -1,6 +1,7 @@
 ---
 title: "Om betaal te word"
 description: "Teken 'n kliënt se betaling teen 'n faktuur aan. Deelbetalings, een betaling vir verskeie fakture, deposito's, en hoe Manager betalings vanself paar."
+sourceHash: "1d26f8855b38"
 ---
 Wanneer 'n kliënt 'n faktuur betaal, teken jy 'n kwitansie aan. Die kwitansie gaan na `Accounts receivable`, nie na 'n verkooprekening nie: die verkoop is reeds getel toe jy die faktuur uitgereik het. As jy dit weer as verkope aanteken, word dit twee keer getel.
 
@@ -92,7 +93,7 @@ As 'n deposito nie deur ander fakture ingesluk mag word nie, of as jy wil hê de
 'n Kliënt met twee onbetaalde fakture betaal 5,000 as 'n deposito op 'n nuwe bestelling. As dit na `Accounts receivable` aangeteken word, sou die 5,000 die twee ou fakture afbetaal. As dit na die spesiale rekening aangeteken word, bly die ou fakture verskuldig. Die bestelling word later teen 12,000 gefaktureer met 'n tweede lyn van −5,000 na die spesiale rekening, dus vra die faktuur 7,000.
 :::
 
-Dit is opsioneel. Vir die meeste ondernemings is die eenvoudige manier hierbo genoeg.
+Dit is opsioneel. Vir die meeste besighede is die eenvoudige manier hierbo genoeg.
 
 ## Oorbetalings
 

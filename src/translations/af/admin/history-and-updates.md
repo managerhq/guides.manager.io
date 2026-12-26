@@ -1,7 +1,8 @@
 ---
-title: "Geskiedenis, bywerkings en instandhouding"
-navTitle: "Geskiedenis en bywerkings"
+title: "Geskiedenis, opdaterings en instandhouding"
+navTitle: "Geskiedenis en opdaterings"
 description: "Sien wie wat verander het en wanneer, hou Manager op datum, en verstaan weergawenommers."
+sourceHash: "0a3f02673854"
 ---
 ## Geskiedenis
 
@@ -26,7 +27,7 @@ Gebruike:
 
 - **Iets het verander en jy weet nie hoekom nie.** Soek die rekord in `History` en sien wie dit verander het en wat dit voorheen was.
 - **Iets is geskrap.** `History` wys wat dit bevat het, sodat jy dit weer kan invoer.
-- **'n Verandering moet omgekeer word.** Die knoppie `Undo` onderaan 'n geskiedenisblad stel die veranderinge wat daar gewys word, terug na hul vorige waardes. As een aksie verskeie rekords verander het, word hulle saam teruggestel. Wat jy ontdoen het, kan nie self weer ontdoen word nie, dus lees eers wat die blad lys.
+- **'n Verandering moet omgekeer word.** Die knoppie `Undo` onderaan 'n geskiedenisblad stel die veranderinge wat daar gewys word, terug na hul vorige waardes (die knoppie se byskrif lui “Herdoen”, maar dit ontdoen). As een aksie verskeie rekords verander het, word hulle saam teruggestel. Wat jy ontdoen het, kan nie self weer ontdoen word nie, dus lees eers wat die blad lys.
 - **Nagaan.** 'n Eienaar of rekenmeester kan deurkyk wat ingevoer is sedert hulle laas gekyk het.
 
 ::: warning Voordat jy ontdoen
@@ -45,7 +46,7 @@ Langs `History`:
 - `Emails` lys elke e-pos wat uit die besigheid gestuur is, met sy status.
 - `Attachments` lys elke lêer wat by enige rekord aangeheg is, sodra daar ten minste een is.
 
-## Werk Manager by
+## Dateer Manager op
 
 Manager word voortdurend verbeter, en nuwe weergawes verskyn dikwels. Jy het nie elkeen nodig nie. Werk by wanneer 'n vrystelling iets bevat wat jy wil hê, of elke maand of twee om op datum te bly.
 
@@ -72,9 +73,9 @@ Sien [Bediener-edisie](/admin/server-edition/).
 Gebruik altyd die jongste weergawe. Daar is niks om te doen nie.
 
 ::: warning Jy kan nie teruggaan nie
-Sodra 'n nuwer weergawe 'n besigheid oopgemaak het, sal 'n ouer weergawe dit nie oopmaak nie. Dit maak saak wanneer twee rekenaars betrokke is: as jou rekenmeester bywerk en jou besigheid terugstuur, moet jy ook bywerk voordat jy dit kan invoer. Die wolk-edisie is altyd op die jongste weergawe, dus werk jou lessenaar-edisie by voordat jy 'n rugsteun invoer wat uit die wolk kom.
+Sodra 'n nuwer weergawe 'n besigheid oopgemaak het, sal 'n ouer weergawe dit nie oopmaak nie. Dit maak saak wanneer twee rekenaars betrokke is: as jou rekenmeester opdateer en jou besigheid terugstuur, moet jy ook opdateer voordat jy dit kan invoer. Die wolk-edisie is altyd op die jongste weergawe, dus dateer jou lessenaar-edisie op voordat jy 'n rugsteun invoer wat uit die wolk kom.
 
-As jy ooit na 'n ouer weergawe moet terugkeer, is die enigste manier om 'n rugsteun te herstel wat voor die bywerking gemaak is.
+As jy ooit na 'n ouer weergawe moet terugkeer, is die enigste manier om 'n rugsteun te herstel wat voor die opdatering gemaak is.
 :::
 
 ## Taal en voorkoms

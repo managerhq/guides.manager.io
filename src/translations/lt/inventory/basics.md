@@ -1,6 +1,7 @@
 ---
 title: "Atsargų pagrindai"
 description: "Kas yra atsargų prekė, kaip ją sukurti ir kas vyksta, kai ją perkate ir parduodate."
+sourceHash: "8b1343ea0c40"
 ---
 Atsargų prekė (Manager ekrane – „Inventoriaus elementas“) yra fizinis daiktas, kurį perkate arba gaminate, laikote ir parduodate. Manager apie jį seka du dalykus: **kiek** jo turite ir **kiek jis jums kainavo**.
 

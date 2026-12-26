@@ -1,6 +1,7 @@
 ---
 title: "Server nəşri"
 description: "Manager-i öz kompüterinizdə işə salın ki, bütün komandanız ondan brauzer vasitəsilə istifadə edə bilsin. Quraşdırma, parametrlər və qulluq."
+sourceHash: "6dc7d03bb100"
 ---
 Server nəşri Manager-in sizin nəzarətinizdə olan kompüterdə işləyən özəl veb sayt şəklidir. Komandanızdakı hər kəs onu veb brauzerdə açır və eyni təşkilatlarda eyni vaxtda işləyir.
 

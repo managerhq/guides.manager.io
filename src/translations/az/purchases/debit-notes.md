@@ -1,10 +1,11 @@
 ---
 title: "Debit notlar"
 description: "Mal qaytarıldıqda, təchizatçı artıq məbləğ hesabladıqda və ya güzəşt verdikdə təchizatçıya olan borcunuzun azalmasını qeydə alın."
+sourceHash: "c7f8e7cf32bd"
 ---
 Debit not kredit notun alış tərəfindəki qarşılığıdır. O, təchizatçıya olan borcunuzu və qeydə aldığınız xərci və ya ehtiyatı azaldır.
 
-Təchizatçılar sizə göndərdikləri sənədi adətən “kredit not” adlandırırlar, çünki onların tərəfindən baxdıqda bu, məhz kredit notdur. Manager-də siz onu debit not kimi daxil edirsiniz.
+Təchizatçılar sizə göndərdikləri sənədi adətən «kredit not» adlandırırlar, çünki onların tərəfindən baxdıqda bu, məhz kredit notdur. Manager-də siz onu debit not kimi daxil edirsiniz.
 
 Debit notdan bu hallarda istifadə edin:
 
@@ -12,7 +13,7 @@ Debit notdan bu hallarda istifadə edin:
 - təchizatçı artıq məbləğ hesablayıb və bunu düzəldir, yaxud
 - təchizatçı faktura yazıldıqdan sonra sizə güzəşt verir.
 
-`Customize` vasitəsilə `Debit Notes` vərəqini aktivləşdirin.
+`Customize` vasitəsilə `Debit Notes` tabını aktivləşdirin.
 
 ## Debit not yaradın
 
@@ -20,7 +21,7 @@ Alış fakturasından: `Copy to` → `New Debit Note`. Aidiyyəti olmayan sətir
 
 Yaxud `New Debit Note` düyməsini klikləyin.
 
-| Sahə | Nə daxil edilir |
+| Xana | Nə daxil edilir |
 |---|---|
 | `Issue date` | Təchizatçının kredit sənədindəki tarix |
 | `Reference` | Təchizatçının sənədinin nömrəsi |
@@ -39,7 +40,7 @@ Debit not sizin öz uçotunuz üçündür. Adətən onu təchizatçıya göndər
 
 100 məbləğində, üstəgəl 10% vergi ilə debit not:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Kreditor Borcları (təchizatçı) | 110.00 | |
 | Xərc hesabı və ya Anbarda olan Mal-Materiallar | | 100.00 |
@@ -48,7 +49,7 @@ Debit not sizin öz uçotunuz üçündür. Adətən onu təchizatçıya göndər
 - Faktura ödənilməyibsə, onun qalığı azalır.
 - Artıq ödəmisinizsə, təchizatçı sizə borclu olur. Onun statusu `Overpaid` olur. Bu kredit təchizatçının növbəti fakturasına sərf edilir.
 
-`Purchase Invoice` sahəsində ödənilmiş fakturanı seçmisinizsə, kredit həmin fakturada qalır və fakturanın özü `Overpaid` statusunu göstərir. Kreditin növbəti fakturaya keçməsini istəyirsinizsə, sahəni `Automatic` vəziyyətində saxlayın. Bax: [Alış fakturaları](/purchases/purchase-invoices/).
+`Purchase Invoice` xanasında ödənilmiş fakturanı seçmisinizsə, kredit həmin fakturada qalır və fakturanın özü `Overpaid` statusunu göstərir. Kreditin növbəti fakturaya keçməsini istəyirsinizsə, xananı `Automatic` vəziyyətində saxlayın. Bax: [Alış fakturaları](/purchases/purchase-invoices/).
 
 ::: note Alış faktura ilə olmayıbsa
 Debit not `Accounts payable` hesabını azaldır. Malı adi ödəmə ilə almısınızsa, `Accounts payable` hesabından heç nə keçməyib, ona görə də debit notdan istifadə etməyin. Pul geri qayıdanda alışdakı eyni xərc hesabına və ya mal-materiala mədaxil qeydə alın.

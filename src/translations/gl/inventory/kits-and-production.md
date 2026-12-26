@@ -1,6 +1,7 @@
 ---
 title: "Kits e ordes de produción"
 description: "Vende varios artigos como un só lote e converte materiais en produtos rematados."
+sourceHash: "874ed90b192b"
 ---
 Hai dúas funcións para os artigos feitos doutros artigos. Diferéncianse nunha cousa: un **kit** nunca está en existencias como tal, e unha **orde de produción** fabrica un artigo novo que si o está.
 
@@ -27,7 +28,7 @@ Vai a `Settings` → `Inventory Kits` e fai clic en `New Inventory Kit`.
 
 ### Vende un kit
 
-Escolle o kit en `Item` nunha factura de venda, nunha orde de venda ou nun orzamento. O cliente ve unha soa liña cun só prezo.
+Escolle o kit en `Item` nunha factura de venda, nun pedido de venda ou nun orzamento. O cliente ve unha soa liña cun só prezo.
 
 Por detrás, a cantidade de cada compoñente baixa na súa cantidade por kit multiplicada polo número de kits vendidos, e o custo de cada compoñente pasa ao custo das vendas.
 

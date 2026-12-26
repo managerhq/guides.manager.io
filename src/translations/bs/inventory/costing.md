@@ -1,6 +1,7 @@
 ---
 title: "Obračun troška zaliha"
 description: "Kako Manager utvrđuje koliko vas je koštala roba koju ste prodali. Prosječan trošak, jedinični troškovi i ispravka troškova zaliha koju trebate pokretati."
+sourceHash: "88594c6d35e8"
 ---
 Kada prodate artikal, Manager mora znati koliko vas je taj artikal koštao da bi mogao prikazati dobit. Ako ste isti artikal tokom vremena kupovali po različitim cijenama, koja cijena važi?
 
@@ -125,7 +126,7 @@ Ta dva dokumenta mogu imati različite datume. Dodatni trošak se računa od dat
 
 ## Kada se trošak priznaje
 
-Trošak prodaje se knjiži na **datum računa** (ili na datum priznanice, kod gotovinske prodaje), a ne na datum isporuke. Prihod i njegov trošak završavaju u istom periodu.
+Trošak prodaje se knjiži na **datum fakture** (ili na datum priznanice, kod gotovinske prodaje), a ne na datum isporuke. Prihod i njegov trošak završavaju u istom periodu.
 
 ## I početnom stanju treba jedinični trošak
 

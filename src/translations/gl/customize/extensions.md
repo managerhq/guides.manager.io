@@ -1,6 +1,7 @@
 ---
 title: "Extensións"
 description: "Complementos que configuran os impostos do teu país, constrúen un plan de contas, achegan temas para os documentos e moito máis."
+sourceHash: "388f8d754fd8"
 ---
 As extensións engaden a Manager cousas que non veñen incorporadas para todo o mundo: configuracións e declaracións fiscais específicas de cada país, plans de contas xa preparados, deseños de documentos e ferramentas para tarefas concretas.
 

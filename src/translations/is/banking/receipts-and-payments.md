@@ -1,6 +1,7 @@
 ---
 title: "Innborganir og greiðslur"
 description: "Skráðu peninga sem koma inn og fara út. Allir reitir spjaldanna, ásamt útfærðum dæmum um algengustu tilvikin."
+sourceHash: "1afc8d0c0824"
 ---
 **Innborgun** skráir peninga sem berast inn á banka- eða reiðufjárreikning. **Greiðsla** skráir peninga sem fara út af slíkum reikningi. Saman ná þær yfir mest af því sem lítið fyrirtæki skráir.
 
@@ -32,7 +33,7 @@ Síðan koma línurnar. Hver lína segir fyrir hvað hluti peninganna var.
 
 Smelltu á `Add line` til að skipta einni innborgun á nokkra lykla. Smelltu á `Create` þegar því er lokið.
 
-Á **greiðslu** verður `Paid by` að `Payee` og `Received in` að `Paid from`. Allt annað er eins.
+Á **greiðslu** verður `Paid by` að `Payee` og `Received in` að `Paid from`. Allt annað er eins. (Manager notar sama heitið, „Greitt af“, bæði um greiðandann á innborgun og um bankareikninginn á greiðslu.)
 
 ## Að velja lykilinn
 

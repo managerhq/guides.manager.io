@@ -1,6 +1,7 @@
 ---
 title: "Bankas un skaidras naudas konti"
 description: "Pievienojiet savus bankas kontus, kases un kredītkartes un uzziniet, ko nozīmē atlikumi, kurus Manager rāda katram kontam."
+sourceHash: "cf1b30d7cb99"
 ---
 Bankas vai skaidras naudas konts programmā Manager ir jebkura vieta, kur uzņēmums glabā naudu: norēķinu konts, krājkonts, kase, sīko izdevumu kase, maksājumu pakalpojums, piemēram, PayPal, vai kredītkarte. Manager pret tiem visiem izturas vienādi.
 

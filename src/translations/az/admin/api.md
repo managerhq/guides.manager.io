@@ -2,6 +2,7 @@
 title: "API və giriş tokenləri"
 navTitle: "API"
 description: "Başqa proqramlara Manager məlumatlarınızı oxumağa və yazmağa imkan verin. API nə edə bilir, giriş tokeni necə alınır və arayış sənədləri haradadır."
+sourceHash: "c3dd9efe36f1"
 ---
 Manager-in proqramlaşdırma interfeysi, yəni API-si var. O, başqa proqramlara məlumatlarınızla işləməyə imkan verir: onlayn mağaza fakturalar yaradır, skript əməliyyatları idxal edir, hesabat aləti qalıqları oxuyur.
 
@@ -23,7 +24,7 @@ API ekranlarla eyni qaydalara tabedir. O, qadağa tarixinə və istifadəçi hü
 Proqram özünü giriş tokeni ilə tanıdır. Bu, istifadəçi adı ilə şifrəni əvəz edən gizli açardır.
 
 1. Təşkilatı açın və `Settings` → `Access Tokens` bölməsinə keçin.
-2. `New Access Token` düyməsini klikləyin və tokenə onun nə üçün olduğunu bildirən ad verin, məsələn “Veb mağaza”.
+2. `New Access Token` düyməsini klikləyin və tokenə onun nə üçün olduğunu bildirən ad verin, məsələn «Veb mağaza».
 3. Tokeni açın. Ekranda sorğuların göndəriləcəyi ünvan və gizli açar göstərilir. Gizli açar yalnız bir dəfə göstərilir: onu dərhal kopyalayın və etibarlı yerdə saxlayın.
 
 Hər proqrama öz tokenini verin ki, birini ləğv edəndə o birilərinə toxunmayasınız. Girişi ləğv etmək üçün tokeni silin.
@@ -58,8 +59,8 @@ Sorğuları serverin qəbul edə bildiyindən tez-tez göndərsəniz, o, 429 sta
 - **Surət üzərində işləyin.** Ehtiyat nüsxəni ikinci təşkilat kimi idxal edin və proqramı hazırlayarkən onu həmin təşkilata yönəldin.
 - **Əvvəlcə həqiqi bir qeydə baxın.** Ekranda bir qeyd yaradın, onu API vasitəsilə oxuyun və nəticəni göndərəcəyiniz məlumat üçün şablon kimi götürün.
 - **Adlar və kodlar.** Alıcıları, mal-materialları və hesabları axtarıb tapmaq üçün özünüzə məxsus sabit identifikator lazımdırsa, onların `Code` xanasını doldurun.
-- **Baş kitaba yazılış göndərməyin.** Sənədlər yaradın: satış fakturası, mədaxil. Manager mühasibat yazılışlarını onlardan özü çıxarır, eynilə əl ilə daxil edilən sənədlərdə olduğu kimi. Bax: [Hər əməliyyat hansı yazılışları yaradır](/reference/postings/).
-- **Kodsuz toplu idxal.** İş birdəfəlik idxaldan ibarətdirsə, elektron cədvəldən `Batch Create` kifayət edə bilər: bax [Siyahılar və toplu alətlər](/customize/lists-and-bulk-tools/).
+- **Baş kitaba yazılış göndərməyin.** Sənədlər yaradın: satış fakturası, mədaxil. Manager mühasibat yazılışlarını onlardan özü çıxarır, eynilə əl ilə daxil edilən sənədlərdə olduğu kimi. Bax: [Hər əməliyyatın yaratdığı yazılışlar](/reference/postings/).
+- **Kodsuz kütləvi idxal.** İş birdəfəlik idxaldan ibarətdirsə, elektron cədvəldən `Batch Create` kifayət edə bilər: bax [Siyahılar və kütləvi alətlər](/customize/lists-and-bulk-tools/).
 
 ## Əlavələr eyni API-dən istifadə edir
 

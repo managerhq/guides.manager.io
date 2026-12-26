@@ -1,6 +1,7 @@
 ---
 title: "Saraksti un pakešu rīki"
 description: "Izvēlieties kolonnas, iestatiet noklusējumus jauniem ierakstiem, eksportējiet uz izklājlapu un veidojiet, mainiet vai dzēsiet daudzus ierakstus uzreiz."
+sourceHash: "38eaa623057d"
 ---
 Četras mazas pogas katra saraksta apakšējā labajā stūrī paveic lielu darbu: `Edit columns`, `Form Defaults`, `Batch Operations` un `Copy to clipboard`.
 

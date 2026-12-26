@@ -1,6 +1,7 @@
 ---
 title: "Odaberite svoje kartice"
 description: "Novo poslovanje ima četiri kartice. Ostale uključujete kad vam zatrebaju. Koje odabrati za uobičajene vrste djelatnosti."
+sourceHash: "6e2cf40a48ff"
 ---
 Manager može mnogo, a većini firmi treba samo dio toga. Zato novo poslovanje prikazuje četiri kartice koje su uvijek tu:
 
@@ -17,7 +18,7 @@ Sve ostalo uključuje se pomoću dugmeta `Customize`.
 2. Označite kartice koje želite.
 3. Kliknite `Update`.
 
-Neke kartice se na spisku pojavljuju tek nakon što označite onu od koje zavise. Za `Receipts` (priznanice) i `Payments` (isplate) potrebna je kartica `Bank and Cash Accounts`. Za `Sales Invoices` potrebna je kartica `Customers`. Za `Credit Notes` potrebna je kartica `Sales Invoices`.
+Neke kartice se na listi pojavljuju tek nakon što označite onu od koje zavise. Za `Receipts` (priznanice) i `Payments` (isplate) potrebna je kartica `Bank and Cash Accounts`. Za `Sales Invoices` potrebna je kartica `Customers`. Za `Credit Notes` potrebna je kartica `Sales Invoices`.
 
 Isključivanjem kartice nikad se ništa ne briše. Kartica koja sadrži zapise ostaje vidljiva čak i ako je odznačite.
 
@@ -27,7 +28,7 @@ Isključivanjem kartice nikad se ništa ne briše. Kartica koja sadrži zapise o
 |---|---|
 | Freelancer ili konsultant | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Customers`, `Sales Invoices`. Pogledajte [Uslužna djelatnost jedne osobe](/start/service-business/) |
 | Prodavnica koja prodaje za gotovinu | `Bank and Cash Accounts`, `Receipts`, `Payments`, `Inventory Items`, `Suppliers`, `Purchase Invoices` |
-| Trgovačka ili veleprodajna firma | Gore navedeno plus `Customers`, `Sales Invoices`, `Sales Orders`, `Purchase Orders`, `Delivery Notes`, `Goods Receipts` |
+| Trgovačka ili veleprodajna firma | Gore navedeno plus `Customers`, `Sales Invoices`, `Sales Orders` (prodajne narudžbe), `Purchase Orders` (narudžbenice dobavljačima; Manager obje kartice zove isto), `Delivery Notes`, `Goods Receipts` |
 | Firma sa zaposlenicima | Dodajte `Employees` i `Payslips` |
 | Firma s opremom ili vozilima | Dodajte `Fixed Assets` i `Depreciation Entries` |
 | Ortačko društvo ili jedini vlasnik koji unosi i podiže novac | Dodajte `Capital Accounts` (konta kapitala) |
@@ -63,9 +64,9 @@ Manje kartica znači i jednostavniji program svuda drugdje. Konta, izvještaji, 
 | `Customers` | Osobe i firme kojima prodajete na odgodu | |
 | `Sales Quotes` | Ponude koje šaljete kupcima | `Customers` |
 | `Sales Orders` | Narudžbe koje su kupci dali | `Customers` |
-| `Sales Invoices` | Računi koje šaljete kupcima | `Customers` |
+| `Sales Invoices` | Fakture koje šaljete kupcima | `Customers` |
 | `Credit Notes` | Umanjenja onoga što kupac duguje | `Sales Invoices` |
-| `Late Payment Fees` | Naknade na dospjele neplaćene račune | `Sales Invoices` |
+| `Late Payment Fees` | Naknade na dospjele neplaćene fakture | `Sales Invoices` |
 | `Delivery Notes` | Roba predata kupcima | `Customers` |
 | `Billable Time` | Sati rada za kupce, koji će se kasnije fakturisati | `Sales Invoices` |
 | `Withholding Tax Receipts` | Potvrde o porezu koji su kupci obustavili od plaćanja | `Sales Invoices` |

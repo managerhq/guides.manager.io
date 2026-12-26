@@ -1,6 +1,7 @@
 ---
 title: "Ehtiyat nüsxə və bərpa"
 description: "Təşkilatın elə bir surətini çıxarın ki, səhvdən, kompüterin sıradan çıxmasından və ya oğurluqdan sonra onu bərpa edə biləsiniz. Nə qədər tez-tez, harada saxlamalı və necə geri qaytarmalı."
+sourceHash: "2274e2bbb696"
 ---
 Ehtiyat nüsxə bir təşkilatın tək bir fayldakı surətidir. Onun köməyi ilə disk sıradan çıxanda, noutbuk oğurlananda və ya geri qaytara bilmədiyiniz bir səhvdən sonra uçotunuzu bərpa edə bilərsiniz. Ehtiyat nüsxə olmasa, hər şeyi itirə bilərsiniz.
 
@@ -42,7 +43,7 @@ Meyar sadədir: ehtiyat nüsxəni o qədər tez-tez çıxarın ki, sonuncu nüsx
 | Fəaliyyət | Ehtiyat nüsxə çıxarın |
 |---|---|
 | Gündəlik istifadə | Məlumat daxil etdiyiniz hər gün və ya ən azı həftədə bir dəfə |
-| Toplu əməliyyatdan və ya bank çıxarışının idxalından əvvəl | Hər dəfə |
+| Kütləvi əməliyyatdan və ya bank çıxarışının idxalından əvvəl | Hər dəfə |
 | Manager-i yeniləməzdən əvvəl | Hər dəfə |
 | Ay və ya il bağlandıqdan sonra | Həmin nüsxəni həmişəlik saxlayın |
 
@@ -57,9 +58,9 @@ Bərpa etmək ehtiyat nüsxəni təşkilat kimi idxal etmək deməkdir.
 3. Ehtiyat nüsxə faylını seçin: `.manager` faylı və ya, qoşmalar da daxildirsə, `.tar` faylı.
 4. `Import Business` düyməsini klikləyin.
 
-İdxal mövcud təşkilatın üzərinə **heç vaxt yazmır**. Eyni adlı təşkilat varsa, idxal olunan təşkilat adından sonra rəqəmlə əlavə edilir, məsələn “Northwind(1)”. Onun istədiyiniz təşkilat olduğunu yoxlayın, sonra köhnəsini silin və yenisinin adını dəyişin.
+İdxal mövcud təşkilatın üzərinə **heç vaxt yazmır**. Eyni adlı təşkilat varsa, idxal olunan təşkilat adından sonra rəqəmlə əlavə edilir, məsələn «Northwind(1)». Onun istədiyiniz təşkilat olduğunu yoxlayın, sonra köhnəsini silin və yenisinin adını dəyişin.
 
-İdxal olunan təşkilat faylın adını alır. Buna görə `Timestamp` seçimi ilə yaradılmış ehtiyat nüsxə adında tarixlə gəlir, məsələn “Northwind (2026-03-31)”, və bu sizə hansı surətə baxdığınızı göstərir. Tarixi götürmək üçün idxaldan əvvəl faylın adını dəyişin və ya sonradan `Rename` düyməsindən istifadə edin. Sənədlərinizdə çap olunan ada bu təsir etmir: o, `Settings` → `Business Details` bölməsindəki `Business Name` xanasıdır.
+İdxal olunan təşkilat faylın adını alır. Buna görə `Timestamp` seçimi ilə yaradılmış ehtiyat nüsxə adında tarixlə gəlir, məsələn «Northwind (2026-03-31)», və bu sizə hansı surətə baxdığınızı göstərir. Tarixi götürmək üçün idxaldan əvvəl faylın adını dəyişin və ya sonradan `Rename` düyməsindən istifadə edin. Sənədlərinizdə çap olunan ada bu təsir etmir: o, `Settings` → `Business Details` bölməsindəki `Business Name` xanasıdır.
 
 İdxal olunmuş təşkilata etibar etməzdən əvvəl onu açın və `Summary` ekranına baxın. Sonra əmin olun ki, yalnız bir surət istifadə olunur. Adları demək olar eyni olan iki təşkilat varsa, yazılışların səhv təşkilata daxil edilməsi çox asandır.
 

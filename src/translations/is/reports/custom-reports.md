@@ -2,6 +2,7 @@
 title: "Sérsniðnar skýrslur og ítarlegar fyrirspurnir"
 navTitle: "Sérsniðnar skýrslur"
 description: "Búðu til þína eigin skýrslu úr aðalbókinni, eða þína eigin sýn á hvaða lista sem er, með því að velja dálka, síur, röðun og flokkun."
+sourceHash: "1ab2f21e90d6"
 ---
 Þegar engin innbyggð skýrsla svarar spurningunni þinni býður Manager upp á tvö verkfæri til að hanna þína eigin. Þau byggja á sömu fjórum einingunum:
 

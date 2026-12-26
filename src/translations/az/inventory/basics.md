@@ -1,6 +1,7 @@
 ---
 title: "Mal-materialların əsasları"
 description: "Mal-material nədir, necə yaradılır və onu alıb-satanda nə baş verir."
+sourceHash: "8b1343ea0c40"
 ---
 Mal-material aldığınız və ya istehsal etdiyiniz, saxladığınız və satdığınız fiziki bir şeydir. Manager onun haqqında iki şeyi izləyir: sizdə **neçə ədəd** var və onlar **sizə neçəyə başa gəlib**.
 
@@ -14,7 +15,7 @@ Ehtiyat almaq xərc deyil. Bu zaman pul mala dəyişdirilir və mallar balansın
 
 `Customize` vasitəsilə `Inventory Items` tabını işə salın. Onu açın və `New Inventory Item` düyməsini basın.
 
-| Sahə | Nə edir |
+| Xana | Nə edir |
 |---|---|
 | `Item code` | Məcburi deyil. Anbar kodu və ya SKU. «kod - ad» şəklində göstərilir. Seriya nömrələrindən istifadə etməyin: hər ədəd ayrıca mal-materiala çevrilərdi |
 | `Item name` | Mal-materialın sənədlərdəki adı |
@@ -22,7 +23,7 @@ Ehtiyat almaq xərc deyil. Bu zaman pul mala dəyişdirilir və mallar balansın
 | `Valuation method` | İstifadə etdiyiniz üsulu qeyd edən nişan. Manager-in maya dəyərini necə hesabladığı barədə [Mal-materialların maya dəyərinin hesablanması](/inventory/costing/) bölməsinə baxın |
 | `Division` | Bölmələrdən istifadə edirsinizsə |
 | `Control account` | Mal-materiallar üçün xüsusi nəzarət hesabları yaratmısınızsa |
-| `Reorder point` | `Qty desired` sahəsini, yəni saxlamaq istədiyiniz səviyyəni təyin etmək üçün işarələyin. Onda Manager neçə ədəd sifariş verməli olduğunuzu göstərir |
+| `Reorder point` | `Qty desired` xanasını, yəni saxlamaq istədiyiniz səviyyəni təyin etmək üçün işarələyin. Onda Manager neçə ədəd sifariş verməli olduğunuzu göstərir |
 | `Custom income account` | Bu mal-materialın satışlarını `Inventory - sales` hesabından başqa hesaba yönəltmək üçün işarələyin |
 | `Custom expense account` | Onun satış maya dəyərini `Inventory - cost` hesabından başqa hesaba yönəltmək üçün işarələyin |
 | `Autofill` → `Line description` | Mal-material seçiləndə sətrə yazılan mətn |
@@ -51,7 +52,7 @@ Alış fakturasının (və ya yerindəcə ödəyirsinizsə, ödəmənin) sətrin
 
 Hər biri 5.00 olan 10 ədədin alışı:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Anbarda olan Mal-Materiallar | 50.00 | |
 | Kreditor Borcları | | 50.00 |
@@ -64,7 +65,7 @@ Satış fakturasının (və ya nağd satışda mədaxilin) sətrində mal-materi
 
 Hər biri 5.00-a başa gəlmiş 4 ədədin 12.00-dan satışı:
 
-| Hesab | Debet | Kredit |
+| Hesab | Debit | Kredit |
 |---|--:|--:|
 | Debtor borcları | 48.00 | |
 | Mal-Materillar - satış | | 48.00 |

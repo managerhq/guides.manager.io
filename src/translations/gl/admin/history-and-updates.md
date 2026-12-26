@@ -2,12 +2,13 @@
 title: "Historial, actualizacións e mantemento"
 navTitle: "Historial e actualizacións"
 description: "Mira quen cambiou que e cando, mantén Manager ao día e entende os números de versión."
+sourceHash: "0a3f02673854"
 ---
 ## Historial
 
 Manager rexistra todos os cambios que se fan nunha empresa: cada rexistro creado, modificado ou borrado.
 
-Abre a empresa e preme en `History`, arriba á dereita. Necesitas acceso completo á empresa.
+Abre a empresa e fai clic en `History`, arriba á dereita. Necesitas acceso completo á empresa.
 
 | Columna | Mostra |
 |---|---|
@@ -16,9 +17,9 @@ Abre a empresa e preme en `History`, arriba á dereita. Necesitas acceso complet
 | `Description` | Que rexistro |
 | `Action` | Creado, actualizado ou borrado |
 
-Filtra por usuario, por tipo de rexistro ou por acción. Preme en `View` nunha fila para ver os valores do rexistro antes e despois, cos valores antigos riscados.
+Filtra por usuario, por tipo de rexistro ou por acción. Fai clic en `View` nunha fila para ver os valores do rexistro antes e despois, cos valores antigos riscados.
 
-Para ver o historial dun só rexistro, abre o rexistro con `View` e preme no pequeno botón `History` da parte inferior da pantalla. Responde á pregunta «cando se creou esta factura e quen a cambiou desde entón?» sen ter que buscar.
+Para ver o historial dun só rexistro, abre o rexistro con `View` e fai clic no pequeno botón `History` da parte inferior da pantalla. Responde á pregunta «cando se creou esta factura e quen a cambiou desde entón?» sen ter que buscar.
 
 Enviar un correo electrónico non é un cambio na túa contabilidade, así que non aparece en `History`. Os correos enviados teñen a súa propia lista: mira máis abaixo.
 
@@ -84,13 +85,13 @@ Se algunha vez tes que volver a unha versión máis antiga, o único xeito é re
 
 ### Que traduce e que non traduce un cambio de idioma
 
-Manager traduce as súas propias palabras: os nomes das pestanas, as etiquetas dos campos, os botóns, os títulos dos informes e os nomes das contas predefinidas. Non traduce nada do que ti escribiches: as contas e os grupos que creaches, os nomes dos artigos, as descricións, os nomes dos campos personalizados, os pés de páxina.
+Manager traduce as súas propias palabras: os nomes das pestanas, as etiquetas dos campos, os botóns, os títulos dos informes e os nomes das contas integradas. Non traduce nada do que ti escribiches: as contas e os grupos que creaches, os nomes dos artigos, as descricións, os nomes dos campos personalizados, os pés de páxina.
 
-As etiquetas predefinidas dos documentos impresos seguen o idioma no que esteas traballando nese momento. Para emitir unha factura en francés para un cliente, cambia a francés, abre a factura e imprímea ou envíaa por correo, e despois volve ao teu idioma.
+As etiquetas integradas dos documentos impresos seguen o idioma no que esteas traballando nese momento. Para emitir unha factura en francés para un cliente, cambia a francés, abre a factura e imprímea ou envíaa por correo, e despois volve ao teu idioma.
 
 Se traballas en dous idiomas:
 
-- Ponlles nome ás túas propias contas nos dous, por exemplo «Donaciones | Donations». As contas predefinidas tradúcense soas.
+- Ponlles nome ás túas propias contas nos dous, por exemplo «Donaciones | Donations». As contas integradas tradúcense soas.
 - Escribe as descricións, as condicións de pagamento e os pés de páxina no idioma da persoa que vai ler o documento.
 - Cambia dun idioma ao outro e mira os teus documentos en cada un antes de enviar ningún.
 
@@ -98,7 +99,7 @@ Con árabe, dhivehi, hebreo, kurdo, paxto, persa ou urdú, toda a pantalla, e ta
 
 ## Recuperar espazo no disco
 
-Na pantalla `Businesses`, cada empresa mostra o tamaño do seu ficheiro. Preme no tamaño para chegar a `Vacuum`, que reconstrúe o ficheiro e libera o espazo que deixaron os rexistros borrados. Poucas veces fai falta.
+Na pantalla `Businesses`, cada empresa mostra o tamaño do seu ficheiro. Fai clic no tamaño para chegar a `Vacuum`, que reconstrúe o ficheiro e libera o espazo que deixaron os rexistros borrados. Poucas veces fai falta.
 
 ## Data de bloqueo
 
