@@ -5,6 +5,10 @@ order: 2
 ---
 A sales invoice tells a customer what they owe you and by when. In your books it does two things on its issue date: it records the income, and it records that the customer owes you.
 
+::: note Paid on the spot? You do not need an invoice
+An invoice is for a customer who pays later. If the customer pays at the time of the sale, record a receipt instead and choose your sales account or the item on its line: see [A cash sale](/banking/receipts-and-payments/#a-cash-sale). The exception is a sale with withholding tax, which must be an invoice even if it is paid at once.
+:::
+
 Switch on `Customers` and `Sales Invoices` with `Customize`.
 
 ## Create an invoice

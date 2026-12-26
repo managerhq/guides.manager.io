@@ -44,10 +44,12 @@ node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after 
 
 ## Changing things
 
-- **An English guide:** edit it, then bring each translation in line and refresh its `sourceHash` (remove the
-  line and run `stamp <lang>`). `status <lang>` must show nothing out of date and `check <lang>` must end
-  with `0 with differences` for every language touched. A change in 69 languages is a large job: say so
-  before starting rather than leaving translations stale silently.
+- **An English guide:** edit the English file only. The nightly scheduled translation run brings the
+  translations in line, so do not update them, or offer to, unless asked. `status <lang>` showing the guide
+  as out of date until that run is expected.
+- **A translation, when asked:** bring it in line with the English guide and refresh its `sourceHash`
+  (remove the line and run `stamp <lang>`). `status <lang>` must show nothing out of date and `check <lang>`
+  must end with `0 with differences` for every language touched.
 - **Example text:** run `node scripts/widget-strings.mjs`, then add the new strings to every
   `i18n/widgets/<lang>.json`. A missing string shows in English.
 - **Site chrome text:** `i18n/ui/<lang>.json`, same keys in every language (`en.json` is the reference).

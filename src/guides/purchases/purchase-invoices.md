@@ -5,6 +5,10 @@ order: 2
 ---
 A purchase invoice is a bill from a supplier that you will pay later. You do not create it: the supplier does. You enter it into Manager so that your books show the expense and the debt.
 
+::: note Paid on the spot? You do not need a purchase invoice
+If you pay at the time you buy, there is no debt to record. Enter a payment instead and choose the expense account or the item on its line: see [Choosing the account](/banking/receipts-and-payments/#choosing-the-account). The exception is a purchase with withholding tax, which must be an invoice even if it is paid at once.
+:::
+
 Switch on `Suppliers` and `Purchase Invoices` with `Customize`.
 
 ## Enter a purchase invoice
