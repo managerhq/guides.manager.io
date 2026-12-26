@@ -10,6 +10,7 @@ Guides for [Manager.io](https://www.manager.io) accounting software. A static si
 npm install
 npm start        # local server with live reload
 npm run build    # one-off build into _site/
+npm test         # after a build: smoke test of the interactive examples, then a check of every internal link
 ```
 
 ## Layout
