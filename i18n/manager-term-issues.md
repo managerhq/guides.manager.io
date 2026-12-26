@@ -9,6 +9,9 @@ The sections from Swedish on are longer because they were written from the trans
 These are in Manager's translation files, not in the guides: the guides show whatever Manager shows. Fixing
 them in Manager and running `node scripts/i18n.mjs sync <Manager source>` updates every guide.
 None of this has been reviewed by a native-speaking accountant.
+Mechanical defects (stray whitespace and line breaks, wrapping quotation marks, translator notes saved as labels,
+corrupted or wrong-language strings) were fixed in Manager in December 2026 and their entries removed from this list.
+Labels that had no safe repair were deleted there, so they show in English until someone translates them.
 From Spanish on, every quoted string was checked with `node scripts/i18n.mjs term <code> "English label"`.
 
 ## German
@@ -146,7 +149,7 @@ Likely wrong
 - Overdue → "Échu": due, not past due ("En retard"); Coming due → "Bientôt échu".
 - Balance due → "Solde à échéance": "balance at maturity". "Solde dû".
 - Cleared balance → "Solde disponible" (available); Actual balance → "Solde actuel" (current; "Solde réel").
-- Vacuum → "Vide" with the quotation marks inside the string: means "empty".
+- Vacuum → "Vide": means "empty".
 - Negative inventory clearing → "Liquidation d'inventaire négatif": "liquidation" is not a clearing account.
 - Tax Reconciliation → "Rapprochement des charges fiscales": "charges" are expenses, wrong for a liability.
 - Form Defaults → "Champs par défaut": "default fields". "Valeurs par défaut".
@@ -418,7 +421,7 @@ Likely wrong
 - Overdue → "Jatuh Tempo": due, not overdue ("Lewat Jatuh Tempo"); clashes with Coming due → "Akan Jatuh Tempo".
 - Balance due → "Saldo Jatuh Tempo". "Sisa Tagihan".
 - Consideration received → "Pertimbangan diterima": consideration as deliberation. "Imbalan diterima".
-- Rate → "Kurs ": an exchange rate, wrong for a tax rate ("Tarif"); trailing space.
+- Rate → "Kurs": an exchange rate, wrong for a tax rate ("Tarif").
 - Cleared balance → "Saldo Bersih": net balance. Cleared → "Transaksi Sesuai".
 - Bank Rules → "Pengaturan Akun Bank": "bank account settings" (Edit Bank Rule is "Sunting Aturan Bank").
 - Depreciation Entries / Amortization Entries → "Tambahkan Penyusutan" / "Tambahkan Amortisasi": an imperative ("add ...") as a tab name.
@@ -439,7 +442,7 @@ Likely wrong
 - Form Defaults → "Formulir Default": "default form". Column → "Nama Kolom": "column name".
 - Footer(s) → "Catatan Kaki": footnote.
 - Closed invoice → "Tutup Faktur" (imperative); Written-off → "Penghapusan (nilai pembukuan)"; Paid in advance → "Uang Muka": not statuses.
-- Spelling: Email address → "Alamat Surat Elektornik"; trailing spaces in "Tanggal Penguncian " and "Daftar kebutuhan material "; Business Details → "Detil Bisnis";
+- Spelling: Email address → "Alamat Surat Elektornik"; Business Details → "Detil Bisnis";
   slashes in Business → "Bisnis/Perusahaan" and Credit limit → "Pagu Kredit / Batas Kredit"; English left in "Nomor Invoice", "Akses custom".
 
 Two English terms, one Indonesian word
@@ -531,7 +534,7 @@ Likely wrong
 - Electricity → "光熱費" (utilities); Impersonate → "なりすます" (fraud connotation); Reverse charged → "逆転課金".
 - Non-inventory Items → "在庫なしのアイテム": reads "out of stock".
 - Aged Receivables → "古い売掛金" ("old") but Aged Payables → "未払い金の経過日数".
-- Also acts as goods receipt → "「入荷処理としても機能します」": the label itself contains the brackets. Journal Entry → "仕訳" ends with a line break.
+- Also acts as goods receipt → "「入荷処理としても機能します」": the label itself contains the brackets.
 
 Two English terms, one Japanese word
 - Income and Profit → both "利益". Unit cost and Unit price → both "単価" ("単位原価").
@@ -664,7 +667,7 @@ Likely wrong
 - Earnings (payslip) → „Zyski”: profits. "Składniki wynagrodzenia". Deductions → „Odliczenia”: tax deductions (payroll: "Potrącenia").
 - Financial Statements → „Zeznania finansowe”: testimony, or a tax return. "Sprawozdania finansowe".
 - Intangible assets, at cost → „Nietykalne aktywa, w cenie kosztów”: "untouchable assets". "Wartości niematerialne i prawne, w cenie nabycia".
-- Inventory Write-off → „Spis z natury”: a stocktake. "Odpis zapasów". Inventory Write-offs → „Spisywanie zapasów” ends with a line break.
+- Inventory Write-off → „Spis z natury”: a stocktake. "Odpis zapasów".
 - Credit Notes → „Noty kredytowe / obciążeniowe”: „obciążeniowe” are debit notes (Credit Note is „Nota kredytowa”).
 - Balance → „Bilans (Balance)”; Cleared balance → „Rozliczony bilans”; Adjusted closing balance as per bank statement →
   „Dostosowany bilans końcowy zgodnie z wyciągiem bankowym”: „bilans” is the balance sheet. "Saldo".
@@ -718,7 +721,7 @@ Inconsistent
 ## Ukrainian
 
 Likely wrong
-- Pending → «Vykdoma»; By (due date) → «Iki»: Lithuanian strings in the Ukrainian file. «Очікує» / «До».
+- By (due date) → «Iki»: a Lithuanian string in the Ukrainian file. «До».
 - Sales Order / Sales Orders / New Sales Order → «Рахунок-Фактура» / «Рахунки-Фактури» / «Новий Рахунок-Фактура»: an invoice, not an order. «Замовлення на продаж».
 - Tax Code / New Tax Code → «Податковий номер» / «Новий Податковий Номер»: a taxpayer identification number. «Код податку».
   Tax Codes → «Податкові коди користувача» adds "of the user".
@@ -756,8 +759,8 @@ Likely wrong
 - Typos and Russian forms: Production Orders → «Виробничі замовлвення»; New Supplier → «Новий постачальний»; New Late Payment Fee → «Новий штраф за просрочений платіж»;
   Days overdue → «Дні прострочки»; Undo → «Відмінити»; Bulk Update → «Груповий апдейт»; Tax Reconciliation → «Податкова реконсиліація»;
   Closing balance as per bank statement → «Заключний баланс за банківським виписом»; Statement of Changes in Equity → «Звіт по змінам в структурі капіталу».
-- Punctuation and case: From → «Від:»; To → «До:»; Paid from → «Сплачено від:»; Received in → «Отримано на:»; trailing space in Delivery Notes → «Пакувальний Лист »
-  and Production Order → «Виробництво »; lower case in Credit Note → «кредитове авізо», Inter Account Transfers → «міжрахункові перекази», Users → «користувачі», Discount → «знижка».
+- Punctuation and case: From → «Від:»; To → «До:»; Paid from → «Сплачено від:»; Received in → «Отримано на:»;
+  lower case in Credit Note → «кредитове авізо», Inter Account Transfers → «міжрахункові перекази», Users → «користувачі», Discount → «знижка».
 
 Two English terms, one Ukrainian word
 - Sales Invoice and Invoice → both «Видаткова накладна» (a goods delivery document; the Invoice field is shown on supplier payments too).
@@ -820,10 +823,9 @@ Likely wrong
 - Vacuum → "진공"; Impersonate → "역할을 하다" ("to play a role"); Pass-through (100%) → "통과 (100%)"; Reverse charged → "역방향 청구";
   Obsolete Features → "무용지물 기능" ("useless"): literal.
 - Contribution(s) → "기여": not a payroll word. If bank account is: → "은행 계좌가 있다면:": "if there is a bank account". Are you sure? → "확인".
-- Also acts as goods receipt → "수령 증명서로도 작용합니다" with the quotation marks inside the label; Also acts as delivery note →
+- Also acts as delivery note →
   "배송 명세서로도 사용됩니다." with a full stop and a different noun (Delivery Note is "배송노트").
-- First in, first out → "선입선출 (First in, first out)": English left in. Three labels end with a line break:
-  sale or sale adjustment, Billable Time Summary, Expense Claims Summary.
+- First in, first out → "선입선출 (First in, first out)": English left in.
 - Dictionary forms and sentences as labels: Hide → "숨기다"; Enforce multi-factor authentication → "다요소 인증을 강제하다";
   Show totals for the period → "기간 동안의 총합을 보여주세요"; Can have pending transactions → "보류 중인 거래가 있을 수 있습니다".
 
@@ -877,8 +879,8 @@ Likely wrong
   "customise the report".
 - Typos: Actual balance → "Số dư thưc tế" ("thực"); Exact amount → "Số tiền chính các" ("chính xác"); Report Transformation → "Báo báo chuyển đổi";
   Exclude from copying or cloning → "Loại trừ khỏi sao chép hoặc sao chép"; Are you sure? → "Bạn có chắc chắn ?"; Port → "Cổng TCP/ IP".
-- Broken strings: Intangible assets, accumulated amortization → "Khấu hao lũy kế tài sản vô hình," (trailing comma); New Inventory Unit Cost carries
-  its own quotation marks; New Report Transformation starts with a line break; Inventory Value Summary → "Luân chuyển hàng tồn kho- giá trị".
+- Broken strings: Intangible assets, accumulated amortization → "Khấu hao lũy kế tài sản vô hình," (trailing comma);
+  Inventory Value Summary → "Luân chuyển hàng tồn kho- giá trị".
 
 Two English terms, one Vietnamese word
 - Production Order, Production Orders, Purchase Order, Purchase Orders and Sales Order → all "Đơn đặt hàng" (Sales Orders → "Các đơn đặt hàng");
@@ -1063,7 +1065,7 @@ Likely wrong
 - Spelling: Lock Date → "লাক ডেট"; Business → "ব্যাবসা"; Users → "ব্যাবহারকারী"; Rename → "পুনঃনামকরণ করুণ"; Capital Accounts → "মুলধন হিসাব"; Finished item → "ফিনিশড আইতেম";
   Qty owned → "পরিমান ওন্ড" (English "owned" in Bengali letters); Inter Account Transfers → "আন্তঃ হিসেবে স্থানান্তর সমুহ"; General Ledger Transactions → "জেনারেল লেজার লেনদে্ন";
   Issue date → "ইস্যু্র তারিখ"; Amortization → "এমোটাইজেশন"; Custom access → "কাস্টম এক্সেক্স"; New Attachment → "নতুন সুংযুক্তি"; Group by → "গ্রপ দ্বারা"; Backup → "ব্যাকাপ রাখুন";
-  Retained earnings → "রিটেইন্ড আরনিং"; Exclude from copying or cloning carries its own quotation marks.
+  Retained earnings → "রিটেইন্ড আরনিং".
 
 Two English terms, one Bengali word
 - Qty on order and Order Amount → both "অর্ডারের পরিমাণ" (a quantity and a money value).
@@ -1146,8 +1148,6 @@ Inconsistent
 
 Likely wrong
 - Debit / Credit → «وصولی» / «ادائیگی»: "collection" / "payment", and Credit is identical to Payment → «ادائیگی». Manager itself has «ڈیبٹ نوٹ» / «کریڈٹ نوٹ».
-- Default Inventory Location → «پہیہ تبدیلی کے لیے ہماری ویب ایپ اور 'مدیر ایپ ترتیب' میں صارف کی مالک خصوصیات کو ترتیب دیں»:
-  an unrelated sentence about "our web app"; the wrong string.
 - Interest received → «حرام کمائی»: "forbidden (sinful) earnings". «وصول شدہ سود».
 - Retained earnings → «مقررہ آمدنی»: "fixed income". «محفوظ شدہ منافع».
 - Less than → «کم سے کم»: "at least"; misleads in bank rule conditions. «سے کم».
@@ -1165,7 +1165,7 @@ Likely wrong
 - Intangible assets - amortization → «املاک اثاثہ»: "property asset". Intangible assets, accumulated amortization → «غیر مادی اثاثے - جمع شدہ قرضہ جات»:
   "accumulated loans". Intangible Asset → «غیر منقولہ اثاثہ»: "immovable asset".
 - Consideration received → «موصولہ سوچ بچار»: "deliberation received". Book value → «اصل کاروباری سرمايہ/بک ویلیو»: first half is "original business capital".
-- Realized investment gains (losses) → «سرمایہ کاری پر سرمایہ کی حاصل»: drops "realized" and the losses, and ends with a line break.
+- Realized investment gains (losses) → «سرمایہ کاری پر سرمایہ کی حاصل»: drops "realized" and the losses.
 - Capital Account and Capital subaccounts → both «بڑے ذیلی اکاؤنٹ»: "big sub-accounts". Capital Accounts → «سرمايہ کھاتہ» (singular).
 - Contributions → «حصص»: "shares". Payslip Items → «رسید تنخواہ»: "salary receipt". Drawings → «نکالنا»: the infinitive "to take out".
 - Billable Expenses (setting) → «قابل ضمانت اخراجات»: "bailable expenses". The account is «قابل بل اخراجات».
@@ -1274,7 +1274,6 @@ Typos and corrupted strings
 - Disposed intangible asset → "Avyttrad imateriell tillgång" (immateriell); Intangible Asset Summary → "Immateriell tillgångöversikt".
 - Split compounds: Receipt Rules → "Kvitto Regler"; Receipt Rule → "Kvitto Regel"; Division Exception Report → "Avdelnings undantagsrapport".
 - Balance Sheet Accounts → "Balansräkningar": "balance sheets"; should be "Balanskonton".
-- Hide item name on printed documents → "Dölj artikelnamn på utskrivna dokument": ends with a stray line break.
 - English-style capitals: "Ny Betalning", "Nytt Kontrollkonto", "Ny Grupp", "Utländska Valutor", "Föråldrade Funktioner", "Datum & Nummerformat", "Rapport Transformationer".
 
 ## Czech
@@ -1312,7 +1311,6 @@ Two English terms, one Czech word
 Wrong language and typos
 - Slovak: New Expense Claim Payer → "Nový platič nákladov"; Withholding tax receivable → "Pohledávka zrážkové daně" (srážkové); Themes → "Témy" (Témata).
 - Uncategorized → "Nerazřazeno" (Nezařazeno). Lock accounting periods → "Zamknout účetní obdoby" (období).
-- Inventory Transfers → "Převody Zásob" and Inventory Write-offs → "Odpis Zásob": both end with a stray line break.
 - Exclude from copying or cloning → "Vyloučit z kopírování nebo klonování.": stray full stop.
 - Grammar: Automatic reference → "Automatické odkaz"; New Total → "Nový Celkem"; Fixed total → "Pevný celkový"; Out of balance → "Mimo rovnováhy"; Role → "Roli"; Payslip Summary → "Přehled výplatních pásků"; For tax purposes, this is → "Z daňových důvodů, to je"; On the same date → "Ve stejném datu".
 - Are you sure? → "Jsi si jistý?": informal and masculine. Imperatives as checkbox labels: Hide total amount → "Skryj celkovou částku"; Add non-inventory cost into production → "Přidejte neskladové náklady do výroby".
@@ -1372,7 +1370,7 @@ Likely wrong
 - Sales Invoice Totals by Customer → "Totalul facturilor de vânzare de către client": "de către" marks the agent, so it reads "by the customer's doing".
 - Realized investment gains (losses) → "Câștiguri de capital din investiții": drops "realized" and "(losses)".
 - Pending deposits → "Depozite în așteptare": "depozit" is a term deposit. Bank charges → "Taxe bancare" (usual: "Comisioane bancare").
-- Vacuum → "Vacuum = Vid": a translator's note left in the label. Impersonate → "Impersona" (not a Romanian word). Undo → "Anulează acțiunea anterioară".
+- Impersonate → "Impersona" (not a Romanian word). Undo → "Anulează acțiunea anterioară".
 - Deductions → "Deduceri" (payroll term: "Rețineri"). Gross pay / Net pay → "Plată brută" / "Plată netă".
 - Depreciation Entries → "Intrări de depreciere"; Depreciation rate → "Rata de depreciere"; Depreciation Calculation Worksheet → "Borderou de calcul al deprecierii", while Depreciation → "Amortizare".
 
@@ -1385,7 +1383,7 @@ Typos and corrupted strings
 - Suspense → "Cont pentru sume tranzitori" (tranzitorii); Fixed Assets → "Mjloace fixe"; Inventory Kits → "Kit-uri de stocur"; Valuation method → "Metod de evaluare"; Accepted → "Aceptat"; Create New Business → "Crează companie nouă" (Creează).
 - Missing diacritics: Inventory on hand → "Inventar pe mana" (also word for word); Trial Balance → "Balanta de incercare"; Payslips → "Fluturasi de salariu"; Reference → "Număr referintă"; Overdue → "Scadenta depașită"; Market price → "Pretul pietei"; Sales Quote → "Ofertă pret"; Realized Gain → "Castig Realizat"; Next → "Urmatorul"; Email Settings → "Setari e-mail"; Journal Entry → "Înregistrare in jurnal"; Copy to clipboard → "Copiat in clipboard"; Every day → "In fiecare zi"; Growth → "Crestere"; Exclude zero balances → "Excludeti solduri zero"; Early payment discount → "Discount plată in avans".
 - Cedilla letters instead of comma-below: Balance Sheet → "Bilanţul contabil"; Opening balance → "Sold iniţial"; Delete → "Ştergere".
-- Net profit (loss) → "Profit (pierdere) net (ă)": stray space. Revised profit → "„Profit revizuit”": quotation marks inside the label. Inventory Quantity Summary → "Rulaj cantitativ  stocuri": double space.
+- Net profit (loss) → "Profit (pierdere) net (ă)": stray space.
 - New Investment Market Price → "Noua preț de piață a investiției": wrong gender.
 
 Inconsistent
@@ -1447,7 +1445,6 @@ Likely wrong
 - Adjusted closing balance as per bank statement → "Τελικό Υπόλοιπο ανά τραπεζικό παραστατικό": "Adjusted" is missing.
 - Intangible assets, at cost → "Άυλα περιουσιακά στοιχεία": "at cost" is missing. Custom income account / Custom expense account → "Λογαριασμός Εσόδων" / "Λογαριασμός Εξόδων": "Custom" is missing. For tax purposes, this is → "Για φορολογικούς λόγους": cut short.
 - Currencies → "Συνάλλαγμα" ("foreign exchange"); Electricity → "Ενέργεια" ("energy"); Income → "Εισόδημα" (personal income; usual: "Έσοδα"); Share of profit → "Διανομή κερδών" ("profit distribution"); Funds contributed → "Συνεισφορά κονδυλίων"; Deduction → "Εισφορές Εργαζομένου" ("employee contributions"); Narration → "Αφήγηση" ("storytelling").
-- Vacuum → "Vacuum = Κενό" and Calculation → "Calculation = Υπολογισμός": a translator's note left in the label.
 
 Two English terms, one Greek word
 - Qty on hand and Qty available → both "Διαθέσιμη ποσότητα". Suggested for Qty on hand: "Ποσότητα σε απόθεμα".
@@ -1550,7 +1547,6 @@ Inconsistent
 - Lock Date → "Lås periode" (a verb phrase, "lock period"); Accepted → "Godkendt" ("approved"); Password → "Password" (Danish: "Adgangskode"); Obscure Mode → "Uklar Tilstand".
 
 Typos and corrupted strings
-- Show tax amount column → "Vis skattebeløbskolonne": ends with a stray line break.
 - Split compounds: "Kapital konti", "Interne konto overførsler", "Lager overførsler", "Produktions ordrer", "Kredit grænse", "Ordre beløb", "Faktura Status", "Formular standarder", "Vare navn", "Moms sats", "Udgifts konto", "Email adresse"; Reference → "Bilags nr. #".
 - Businesses → "Virksomhed" (singular); Fixed asset → "Anlægsaktiver" (plural); Non-inventory Items → "Ikke lagerførte vare" (varer).
 - Receipt Rule → "Kvitteringsregl" and New Receipt Rule → "Ny kvitteringsregl" (regel); Any amount → "Enhver beløb" (Ethvert); Create & add another → "Opret og forsæt oprettelse" (fortsæt); New Starting Balance → "Nyt startbalance" (Ny); Expense Claim Payers → "Udgiftbilag - betalere" (Udgiftsbilag); Balance Sheet Accounts → "Balancearkonti"; Fixed total → "Faste samlede"; Overpaid → "Mér-betalt".
@@ -1609,7 +1605,6 @@ Inconsistent
 Typos and corrupted strings
 - Tax Code → "Alv -koodi"; Tax Summary → "Alv -erittely": stray space before the hyphen.
 - Do not verify TLS certificate → "Älä tarkista TSL-varmennetta": TSL for TLS.
-- Exclude from copying or cloning → "Sulje pois kopioinnista tai kloonauksesta": the string itself is wrapped in quotation marks.
 - Broken compounds and stray capitals: Purchase Quotes → "Osto Tarjoukset"; Inventory Write-offs → "Varasto Alaskirjaukset"; Foreign Currencies → "Ulkomaan Valuutat"; New Payment → "Uusi Maksu"; New Receipt → "Uusi Kuitti"; Billable Expenses → "Laskutettavat Kulut"; New Recurring Journal Entry → "Uusi Toistuva Kirjanpito Kirjaus".
 - Ungrammatical: Rounding expense → "Pyöristäminen kulu"; Show tax amount column → "Näytä verosumma sarake"; Statement balance → "Tiliote saldo"; If paid within → "Maksettuina aikana"; New Total → "Uusi Yhteensä"; Out of balance → "Tasapainosta poissa".
 - Unit price → "á hinta"; Reference → "Viite #"; "&" kept in Find & recode → "Etsi & uudelleenkoodaa" and Date & Number Format → "Päivämäärän & numeron muoto".
@@ -1646,8 +1641,6 @@ Likely wrong
 - Accounts payable → "Fizetendő számlák": reads "invoices payable". Suggested: "Szállítók".
 
 Corrupted strings and typos
-- Image Custom Fields → "A "Kép Egyéni Mezők" lefordításához magyar nyelvre a következő kifejezés használandó: "Kép Egyedi Mezők".": translator chatter ("to translate ... into Hungarian, use the following expression") saved as the label. Suggested: "Egyéni képmezők".
-- Settlement amount → "Settlement amount = Elszámolási összeg": the English text and an equals sign are part of the string.
 - Bank Reconciliation → "Bank egyzetetés" (Bankegyeztetés). Payslip Items → "Bérelszámolás tételok" (Bérelszámolási tételek). Accounts receivable → "Követelések/kinnlevőségek" (slash; kintlévőségek).
 - Fixed assets - loss on disposal → "Befektetett eszközök – selejtezési vesztesége": ungrammatical, and an en dash where sibling accounts use a hyphen.
 - Ungrammatical: Employee Summary → "Alkalmazotti összesítése"; Fixed Asset Summary → "Befektetett eszközök összesítései"; If paid within → "Ha fizetett belül"; New Depreciation Entry → "Új értékcsökkenése leírás"; days → "napok" (plural after a number).
@@ -1754,8 +1747,7 @@ Inconsistent
 - Import Business → "יבוא עסק" (a noun) but Add Business → "הוסף עסק" (imperative); Clone → "שכפול" (a noun among imperative buttons).
 
 Typos and corrupted strings
-- Message body → "גוף ההודעה" and Overpaid → "עודפים": both strings start with an invisible direction mark and a space.
-- Exclude from copying or cloning → "למעט מהעתקה או שכפול": the string itself is wrapped in quotation marks.
+- Message body → "גוף ההודעה" and Overpaid → "עודפים": both strings start with an invisible direction mark.
 - Abbreviation without its mark: Fixed total → "סהכ קבוע"; Show totals for the period → "הצג סהכ לתקופה"; elsewhere "סה"כ".
 - Intangible Asset Summary → "תקציר הנכסים הבלתי מחשים" (מוחשיים). and → "וְ" (with a vowel point).
 - Can have pending transactions → "יכול להיות לו עסקאות בהמתנה": wrong agreement. Less than → "פחות מ" but More than → "יותר מ-". Find & recode → "מצא & שנה קוד".
@@ -1805,7 +1797,6 @@ Two English terms, one Croatian word
 Typos and corrupted strings
 - Share of profit → "Rapodjela dobiti" (Raspodjela). Closing balance as per balance sheet → "Završnjo stanje prema bilanci" (Završno).
 - Send a copy of every email to this address → "Pošalji kopiju svekog email-a na ovu adresu" (svakog).
-- Inventory - cost → " Troškovi prodane robe": the string starts with a space.
 - Wrong gender: New Sales Order → "Novi narudžba kupca" (Nova); Last Bank Reconciliation → "Posljednja bankovna usklađivanje"; Direct method → "Direktan metoda".
 - Ungrammatical: Fixed total → "Fiksni ukupno"; If paid within → "Ako plaćeno unutar"; Groups to collapse → "Grupe za srušiti" ("groups to knock down"); Qty to order → "Količina za naručiti"; Find & recode → "Naći i ponovno kodirati".
 - Imperatives as checkbox labels: Enforce multi-factor authentication → "Provedite višefaktorsku autentifikaciju"; Lock accounting periods → "Zaključajte računovodstvene periode"; Do not verify TLS certificate → "Ne provjeravajte TLS certifikat".
@@ -1919,7 +1910,7 @@ Likely wrong
 - Retained earnings → "Overskudd": means "profit". "Opptjent egenkapital".
 - Account (field and column) → "Kontoplan": means "chart of accounts". "Konto".
 - Cash basis → "Kontantbeholdning" ("cash holdings"); Accrual basis → "Periodiseringsgrunnlag". Usual: "Kontantprinsippet" / "Periodiseringsprinsippet".
-- Rate → "Rate = Rate": broken string. "Sats".
+- Rate → "Rate": not translated. "Sats".
 - Production Order(s) → "Lagerpåfyll"; New Production Order → "Ny Lagerpåfylling": "stock replenishment". "Produksjonsordre".
 - Bill of materials → "Produksjonskostnader": "production costs". "Stykkliste".
 - Manual (valuation method) → "Håndbok": a handbook. "Manuell".
@@ -2109,13 +2100,11 @@ Two English terms, one Bulgarian word
 - Clone → "Копирай" next to Copy to → "Копиране в".
 
 Wrong script, typos and corrupted strings
-- Investment → "Investitsiya": Latin transliteration. "Инвестиция".
 - Book value → "Счетоводна стоимост": "стоимост" is Russian. "Балансова стойност". Purchase Quotes → "Покупателски оферти": Russian-style adjective.
 - Revised profit → "Коригиранa печалба": a Latin "a" inside the Cyrillic word.
 - Ungrammatical: New Attachment → "Ново прикачен файл"; New Intangible Asset → "Нов не материален актив"; New Forecast → "Нов прогноз";
   Not reconciled → "Не е усъгласено"; Qty owned → "Количество притежавани"; Qty reserved → "Количество резервирано"; New Total → "Нов общо";
   Fixed total → "Фиксиран общо"; Also acts as goods receipt → "Служи и като стока разписка".
-- Sales Invoice Totals by Customer, New Inventory Kit and Inventory kit end with a line break; Capital Accounts Summary starts with a space.
 - First-person verbs as button labels: Recalculate → "преизчислявам"; Hide → "Скривам"; Impersonate → "Представям се за". Plural imperatives on checkboxes:
   Lock accounting periods → "Заключете счетоводните периоди"; Enforce multi-factor authentication → "Прилагайте многофакторно удостоверяване".
 - Create & add another → "Създай & добави още един": ampersand kept. Classic Custom Fields → "Класически Потребителски Полета": English capitalisation.
@@ -2160,7 +2149,6 @@ Inconsistent
 ## Catalan
 
 Likely wrong
-- Extensions → "Extensions en català es tradueix com "Extensions".": a translator's remark stored as the label ("Extensions in Catalan is translated as ..."). Should be "Extensions".
 - Aged Receivables / Aged Payables → "Comptes per cobrar" / "Comptes per pagar": identical to the accounts Accounts receivable / Accounts payable; "aged" is lost.
 - Journal Entries → "Ingressos del diari": "journal income". Suggested: "Assentaments comptables".
 - Amount → "Quantitat": means quantity. "Import".
@@ -2286,8 +2274,8 @@ Two English terms, one Slovenian word
 Typos and corrupted strings
 - Closing balance as per balance sheet → "Zaključni saldo glede na dejansko bilaco": typo "bilaco", and "dejansko" ("actual") is wrong.
 - Inventory Costing Calculation Worksheet → "Pripomoček "Rapredelnica": Računanje stroškov, povezanih z zalogami": typo ("Razpredelnica"), quotation marks inside, overlong.
-- Quotation marks inside the label: Footers → ""Noge""; New Footer → "Nova "noga""; Vacuum → ""Vacuum"" (and not translated).
-- Checkbox Custom Fields → " Nastavljiva polja - označi": starts with a space. Text Custom Fields → "Nastavljiva polja - opis": "description", not "text".
+- Quotation marks inside the label: New Footer → "Nova "noga"". Vacuum → "Vacuum": not translated.
+- Text Custom Fields → "Nastavljiva polja - opis": "description", not "text".
 - Alternatives and grammatical placeholders left in the label: From → "Od (iz)"; Paid by → "Plačal/a"; Balanced → "Uravnotežen(-a,-o)"; Every → "Vsak/-a/-e/-ih";
   Create & add another → "Ustvari & dodaj novo/ega"; Production Orders → "Proizvodnice / Sestavnice"; Financial Statements → "Računovodski izkazi / poročila";
   Days to Due Date → "Zapade v dne(-vu,-h)"; days → "dan/dni"; Placement → "V ...".
@@ -2641,8 +2629,6 @@ Inconsistent
 Typos and corrupted strings
 - Partially Invoiced → "Dalinai išfakturowa": not Lithuanian; ends in a truncated Polish-looking fragment.
 - Round decimals → "Apglinti dešimtaines": typo for "Apvalinti".
-- Also acts as goods receipt → "„Taip pat veikia kaip prekių gavimas“": the label carries its own quotation marks.
-- Customer Summary → "Kliento santrauka": ends with a line break.
 - Gender and case errors: New Control Account → "Naujas Kontrolės Sąskaita"; New Bank or Cash Account → "Naujas banko arba grynųjų pinigų sąskaita"; New Custom Report → "Naujas Pasirinktinis Ataskaita"; New Footer → "Naujas Poraštė"; Advanced Query → "Pažangus užklausa"; Custom access → "Individualus prieigas"; Total amount in base currency → "Bendras suma bazinėje valiutoje"; Consideration received → "Gauta atlygis"; Qty to order → "Užsakoma kiekis"; New Starting Balance → "Naujas pradinės balansas".
 - More grammar: Cash & cash equivalents → "Pinigų ir pinigų ekvivalentai"; Bank and Cash Accounts → "Banko ir grynaisiais pinigais sąskaitos"; Negative inventory clearing → "Neigiamos atsargos išvalymas"; Days overdue → "Vėluojančios dienos" ("days that are late").
 - Stray capitals and symbols: "Didžiosios Knygos operacijos", "Užsienio Valiutos", "Datos & Skaičių Formatas", "Prisegti Dokumentai", "Tiekėjo Apžvalga", "Nauja Grupė".
@@ -2786,7 +2772,6 @@ Typos and corrupted strings
 - Investing activities → "Интестициски активности" (Инвестициски). Investment Revaluation → "Инвестициска реваролизација" (ревалоризација).
 - New Amortization Entry → "Нова ставка за амротизација" (амортизација). Alias → "Псеводним" (Псевдоним).
 - Fixed Asset Depreciation → "Депрецијација на материјани средства" (материјални). New Inventory Unit Cost → "Нов трошок за стака во инвентар" (ставка).
-- New Exchange Rate → "Нов  девизен курс": double space.
 - Grammar: Recurring Sales Invoice → "Повторувачка излезна фактури"; Capital subaccounts → "Капитални под-сметка"; Weighted average cost → "Пондерирана просечен трошок"; Qty to be available → "Достапна што може да биде на лагер"; New Receipt Rule → "Нови правила за приливи" (plural).
 
 ## Latvian
@@ -2863,7 +2848,6 @@ Inconsistent
 Typos and corrupted strings
 - Rent → "Ire": should be "Īre". Goods Receipts → "Precu Saņemšana": "Preču". New Credit Note → "Jauna Kredita Piezīme": "Kredīta".
 - Round decimals → "Noapaļot decimāldalus"; Every day → "Ikatdien"; Every year → "Ikatru gadu"; Wages & salaries → "Algas & Salarijas"; Revised profit → "Pārskatītais peļņ" (cut off).
-- Withholding Tax Receipts → "Ieturēto nodokļu kvītis": ends with a line break.
 - Gender errors: New Receipt → "Jauns Kvīts"; New Payment → "Jauna Maksājums"; Closed invoice → "Aizvērtā rēķins"; Accumulated depreciation → "Uzkrātā nolietojums"; Qty to order → "Pasūtāmā daudzums"; Next issue date → "Nākamā izdošanas datums"; Until further notice → "Līdz turpmākai paziņojumam"; Can have pending transactions → "Var būt neizpildītas darījumi".
 - Wrong case (genitive or accusative where a name is needed): New Sales Order → "Jauna Pārdošanas Pasūtījuma"; New Purchase Order → "Jauna iepirkuma pasūtījuma"; Qty to deliver → "Piegādājamo daudzumu"; Qty to receive → "Saņemamo daudzumu"; Partial payment → "Daļēja maksājuma"; Withholding tax receivable → "Saņemamā ieturētā nodokļa"; Custom access → "Pielāgots piekļuves"; Content → "Satura".
 
@@ -2938,7 +2922,7 @@ Wrong script or wrong language
 
 ## Belarusian
 
-Manager's Belarusian translation is broadly broken: many labels are mistranslated word for word, a number are wholly in Russian, and one is a corrupted string.
+Manager's Belarusian translation is broadly broken: many labels are mistranslated word for word, and a number are wholly in Russian.
 
 Likely wrong
 - Invoice Amount → "Сума ў войску": "amount in the army".
@@ -2979,7 +2963,6 @@ Wrong script or wrong language
 - Wholly Russian: Payslip Items → "Элементы расчетного листа"; Billable Expenses → "Возмещаемые расходы"; Book value → "Бухгалтерская стоимость"; Inventory Price List → "Прайс-лист товаров на складе"; Market price → "Рыночная цена"; Cost of sales → "Затраты на продажи"; Inventory kit → "Набор инвентаря"; Email Templates → "Шаблоны электронных писем"; Rounding expense → "Затраты на округление"; Accountants → "Бухгалтеры".
 - Russian words or letters inside a label: Cash & cash equivalents → "Наличныя грошы і их эквіваленты"; Foreign exchange gains (losses) → "Прибыль (убыткі) ад валютнага курса"; General Ledger Transactions → "Транзакции па галоўнай кнізе"; Rounding → "Округленне"; Inventory Write-offs → "Спісанне товараў"; Funds contributed → "Внесеныя сродкі"; Contributions → "Вклады"; Project / Projects → "Проект" / "Проекты"; Withholding tax → "Удзержаны податак"; Direct method / Indirect method → "Прямы метод" / "Непрямы метод"; Days overdue → "Дні прастрочкі"; Date of disposal → "Дата списання"; New Purchase Invoice → "Новы счет-фактура прыдбання"; New Credit Note → "Новая кредитная нота"; Fixed Asset Summary → "Сводка па Асноўных Сродствах".
 - Late Payment Fee → "Пеня за затримку платежу": Ukrainian "затримку".
-- Add non-inventory cost into production → "Дадайце косhtы, якія не ўваходзяць у запасы, у вытворчасць": Latin letters "ht" inside a Cyrillic word.
 
 Two English terms, one Belarusian word
 - Depreciation Entries and Amortization Entries → both "Запісы амартызацыі" (two tabs with one name). Depreciation and Amortization → both "Амартызацыя". Depreciation rate and Amortization rate → both "Тэмп амартызацыі" ("tempo").
@@ -3008,9 +2991,7 @@ Inconsistent
 - Bank and Cash Accounts → "Банкаўскія і гатоўкавыя рахункі" but New Bank or Cash Account → "Новы банкаўскі або гатункавы рахунак" ("гатункавы" means "of a grade").
 
 Typos and corrupted strings
-- Custom expense account → "Наладжуваныкалілікалілікалілікалілікалілікалілікалілікалілікалілікаліць газ": corrupted string, a repeated syllable ending in "gas".
-- New Goods Receipt → "Новы таварны прыем": ends with a line break.
-- Overpaid → "Пераплачана.": stray full stop. Negative inventory clearing → "Адмоўны залік запасаў": the label carries its own quotation marks.
+- Overpaid → "Пераплачана.": stray full stop.
 - Where → "Дзе…", Order by → "Сартаваць па…", Group by → "Групаваць па…": trailing ellipsis.
 - Column → "Ставба"; Balanced → "Сбалансаваны"; Total → "Ўсяго" (a word cannot begin with "Ў" here); Withholding Tax Receipts → "Квітанціі ...".
 - Gender errors: New Receipt → "Новы квітанцыя"; New Sales Order → "Новы замова на продаж"; New Production Order → "Новы замова на вытворчасць"; New Inventory Transfer → "Новы перамяшчэнне запасаў"; Qty reserved → "Зарэзерваванае колькасць"; Reverse charged → "Адваротная збор"; New Custom Report → "Новы карыстацкі справаздача".
@@ -3158,7 +3139,7 @@ Typos and corrupted strings
 - Late Payment Fees → "Naknade za kasnenje uplate" (kašnjenje).
 - New Bank Reconciliation → "Nova bankovna usklađivanje", Last Bank Reconciliation → "Posljednja bankovna usklađivanje": gender error.
 - If paid within → "Ako plaćeno unutar"; Fixed total → "Fiksni ukupno": ungrammatical.
-- Also acts as delivery note → "Također služi kao dostavnica.": stray full stop. Until → "Do datuma:": colon inside the label. First in, first out → "Prvo ušlo, prvo izašlo": the label carries its own quotation marks.
+- Also acts as delivery note → "Također služi kao dostavnica.": stray full stop. Until → "Do datuma:": colon inside the label.
 - New Production Order → "Nalog za proizvodnju": no "New". Transactions → "Transakcija": singular.
 - Anglicisms: Print → "Printaj"; Copy to clipboard → "Kopiraj na klipbord".
 
@@ -3249,7 +3230,7 @@ Typos and corrupted strings
 - Cleared balance → "Tarazdırışdırılmış balans": garbled. Payee → "Pul Vəsaiti alan Alanın Adı": duplicated word.
 - Add line → "Sətr əlave et", Add comparative column → "Müqayisə sütununu əlave et" (əlavə).
 - Fixed Asset Summary → "Əsas Vəsaitln Xülasəsi". Fixed assets - depreciation → "Əsas Vəsaitlər- köhnəlmə": spacing.
-- Billable expenses - invoiced → "Alıcı tərəfindən qarşılanan xərclər  - Hesab-Faktura yazılmıış": double space and "yazılmıış".
+- Billable expenses - invoiced → "Alıcı tərəfindən qarşılanan xərclər - Hesab-Faktura yazılmıış": misspelt ("yazılmıış").
 - SMTP server → "SPTP Sadə Poçt Transfer Protokolu serveri" (SMTP). Show at the top of printed documents → "Çap sənədlnin yuxarı hissəsində göstər". Advanced Query → "Əlavə Gösrərici". Order by → "Buna görə Sirala…" (Sırala).
 - Payslips → "Hesablanmış Əmək Haqqları" (Haqları). Access Tokens → "Giriş Tokenleri" (Tokenləri). Qty reserved → "Qty saxlanılıb": half English.
 - Grammar: New Footer → "Yeni Altyazısı"; New Late Payment Fee → "Yeni Gec Ödəməyə görə Cəriməsi"; New Investment Market Price → "Yeni İnvestisiya Bazar Qiyməti ilə" (stray "ilə"); New Amortization Entry → "Yeni Amortizasiya əməliyyatın Daxil olunması".
@@ -3301,7 +3282,6 @@ Wrong language (Spanish or Portuguese instead of Galician)
 
 Typos and corrupted strings
 - Inventory Cost Correction → "Correción do Custo do Inventario" ("Corrección"). Item → "Obxeto" ("Obxecto"; "Artigo" would be the natural word). Statement → "Extrato" ("Extracto").
-- Lock Date → "Data de Bloqueo" and Depreciation → "Depreciación": both strings end with a line break.
 - ... and amount is → "...e o importe é": missing space after the dots. Batch Recode → "Re-codificación en lote".
 
 Inconsistent
@@ -3392,14 +3372,13 @@ Inconsistent
 Typos and corrupted strings
 - Fixed assets, accumulated depreciation → "Limbikizo la uchakavu, wa rasiimali": stray comma and "rasiimali" for "rasilimali".
 - Production Orders → "Maagizo la uzalishaji": wrong agreement ("Maagizo ya").
-- Exclude from copying or cloning → "Tenga kutoka kunakiri au kunakili": the string itself is wrapped in quotation marks, and "kunakiri" is a misspelling.
+- Exclude from copying or cloning → "Tenga kutoka kunakiri au kunakili": "kunakiri" is a misspelling.
 
 ## Uzbek
 
 Manager's Uzbek translation is in Latin script but mixes in Cyrillic strings, Turkish or Azerbaijani letters and several machine-translation leftovers, and many labels have the wrong meaning.
 
 Wrong script or wrong language
-- Settlement amount → "Агар берилган ёзувларга назар ташлайдиган бўлсак. Settlement amount ўзбек тилида Тўлов суммаси деб таржима қилинади.": not a label but machine-translation chatter in Cyrillic ("If we look at the given entries. Settlement amount is translated into Uzbek as ..."). Suggested: "To'lov summasi".
 - Withholding Tax Receipts → "Тўлиқ эмас, бўлиб ўтказилаётган солиқ қабул қилинганлик тўғрисида квитанциялар": Cyrillic and garbled.
 - Edit columns → "Тўғриларни таҳрирлаш": Cyrillic, and means "edit the correct ones". Suggested: "Ustunlarni tahrirlash".
 - Cyrillic in a Latin-script translation: Forecast Profit & Loss Statement → "Фойда ва Зиёнот Прогнози"; Protocol → "Протокол"; Vacuum → "Вакуум"; In Database → "Маълумотлар базасида"; Prefix → "Префикс"; Recover → "Тиклаш"; HTTP Server → "HTTP сервер"; Browse Business Template Gallery → "Бизнес Шаблонлар Галереясини Кўр".
@@ -3410,8 +3389,7 @@ Wrong script or wrong language
 Typos and corrupted strings
 - New Withholding Tax Receipt → "Yangi Tutish Solig'i Kvartirasi": "kvartira" is an apartment (meant "kvitansiya").
 - Amounts are tax inclusive → "Miqdorlar soliqni o\z ichiga olgan": a backslash instead of the apostrophe.
-- Qty reserved → "Zaxiralangan miqdor", Valuation method → "Baholash usuli", Inventory Costing Calculation Worksheet → "Inventar xarajatlarini hisoblash uchun ish varaqasi", Exclude from copying or cloning → "Nusxa olish yoki klonlashdan chetlatish": each string is itself wrapped in quotation marks, and the last has two zero-width spaces before "klonlashdan".
-- Receive email replies at a different address than you send from → "Yubordigan manzilingizdan farqli manzilda elektron pochta javoblari ol": typo ("Yuboradigan"), informal imperative, trailing line break.
+- Receive email replies at a different address than you send from → "Yubordigan manzilingizdan farqli manzilda elektron pochta javoblari ol": typo ("Yuboradigan"), informal imperative.
 - Accrual basis → "Pul o'tkamalari asosida" ("o'tkazmalari"); New Capital Account → "Yangi sarmoya harakai hisobi" ("harakati"); Credit Note → "Kredit eslatmalri"; Supplier → "Ta'minotci" ("Ta'minotchi"); Summary → "Hulosa" ("Xulosa"); Backup → "Zaxira nushasi" ("nusxasi"); Payslip → "Ish haqqi varaqasi" ("haqi"); Expense group → "Chiqimlar gurupi"; Repairs and maintenance → "Ta'mirlash va eksplutatsion xarajatlar"; Checkbox Custom Fields → "Beli qutidagi maxsus maydonlar"; Discrepancy → "Nonoqlik".
 - Expense Claims → "Xarajat davolari" and Expense Claim → "Xarajatni davo qilish": missing apostrophe, so "da'vo" (claim) reads as "davo" (cure); the account Expense claims is "Xarajat da'volari".
 - Apostrophes: most strings use ' but Reset → "Qayta o‘rnatish" uses ‘.
@@ -3522,10 +3500,9 @@ Two English terms, one Mongolian word
 
 Typos and corrupted strings
 - Wrong letter "ѳ" (U+0473, Cyrillic fita) in place of "ө": Accounts payable → "тѳлбѳрийн данс"; Balance due → "Үлдэгдэл ѳр тѳлбѳр"; Add line → "мѳр шугам нэмэх"; Book value → "бүртгэлийн ѳртѳг"; Bulk Update → "бѳѳнѳѳр нь шинзчлэх" (also a typo).
-- Underscores in place of spaces: Profit and Loss Statement → "Ашиг_алдагдлын_тайлан" (plus a trailing space); Due date → "Төлбөр_төлөх_огноо".
-- Chart of Accounts → "Дансны жигсаалт" ("жагсаалт"); Purchase Invoices → "Худалдан  авалтын нэхэмжлэлхүүд" (double space, misspelt); Backup → "нөөцийн хадаглалт"; Business Details → "бизнэсийн дэлэгрэнгүй"; Batch Update → "багц шинчлэх"; Payee → "Төлбөр хүлээн аваагч"; Bank charges → "банкны хурамж"; Foreign exchange gains (losses) → "Гадаад валютын ашиг (алдагдлага)"; Inventory Locations → "Барааны байршилууд"; Corrupt Database → "Корпт өгөгдлийн сан".
-- Trailing line break in the string: Depreciation, Fixed assets - depreciation, Disposed fixed asset, Quote, Receipt, Goods Receipt, Last Bank Reconciliation, Inventory Write-offs, Employee clearing account, Control account, New Custom Field, Clone, Exchange rate, Deduction.
-- Restore Business → "Бизнесийг сэргээх": the string itself is wrapped in quotation marks. Paid from → "-ээс төлөгдсөн": a bare suffix.
+- Underscores in place of spaces: Profit and Loss Statement → "Ашиг_алдагдлын_тайлан"; Due date → "Төлбөр_төлөх_огноо".
+- Chart of Accounts → "Дансны жигсаалт" ("жагсаалт"); Purchase Invoices → "Худалдан авалтын нэхэмжлэлхүүд" (misspelt); Backup → "нөөцийн хадаглалт"; Business Details → "бизнэсийн дэлэгрэнгүй"; Batch Update → "багц шинчлэх"; Payee → "Төлбөр хүлээн аваагч"; Bank charges → "банкны хурамж"; Foreign exchange gains (losses) → "Гадаад валютын ашиг (алдагдлага)"; Inventory Locations → "Барааны байршилууд"; Corrupt Database → "Корпт өгөгдлийн сан".
+- Paid from → "-ээс төлөгдсөн": a bare suffix.
 - Lower-case labels: Customize → "өөрт тохируулж өөрчлөх"; Base Currency → "үндсэн валют"; Bank Reconciliation, Accounts receivable, Backup, Business Details, Batch Update, Bill of materials as quoted above.
 
 Inconsistent
@@ -3540,17 +3517,7 @@ No translation
 
 ## Georgian
 
-Manager's Georgian translation is broadly broken: a block of labels is in Galician instead of Georgian, and many Georgian strings are unrelated words or not words at all.
-
-Wrong script or wrong language
-- Galician text in the Georgian file: Accounts receivable → "Contas a cobrar"; Accounts payable → "Contas a pagar"; Receipts → "Recibos"; Inter Account Transfers → "Transferencias entre contas"; New Inter Account Transfer → "Nova transferencia entre contas". Suggested for the two accounts: "დებიტორული დავალიანება" / "კრედიტორული დავალიანება".
-- Delivery Notes / Delivery Note / New Delivery Note → "Notas da entrega" / "Nota da entrega" / "Nova nota da entrega".
-- Paid from → "Pagado dende"; Statement → "Extrato"; Import bank statement → "Importar movementos bancarios"; Write-off → "Anulación".
-- Purchase Quotes → "Orzamentos de Compra"; New Sales Order → "Nova orde de venda"; Inventory Kits → "Kits de Inventario"; Bill of materials → "Factura de materiais".
-- Expense Claim Payers → "Pagadores de reclamacións de gastos"; New Expense Claim → "Nova reclamación de gasto"; Billable expense → "Gasto facturable".
-- Capital Accounts Summary → "Resumo de contas de capital"; Intangible Asset Summary → "Resumo de Activos Intanxibles"; New Depreciation Entry → "Nova entrada de depreciación".
-- Late Payment Fee → "Taxa por pagamento atrasado"; If paid within → "Se pago dentro de"; New Payslip Item → "Novo elemento de nómina"; Email Templates → "Modelos de correo electrónico".
-- Latin-letter transliteration, garbled: Inventory Write-offs → "Inventaris Nusxva"; Inventory Quantity Summary → "Inventariis Raodenobis Umogesi".
+Manager's Georgian translation is broadly broken: many Georgian strings are unrelated words or not words at all.
 
 Likely wrong
 - Customize → "გამორთული": means "switched off", on the button that switches tabs on. Suggested: "მორგება".
@@ -3607,7 +3574,7 @@ Inconsistent
 Typos and corrupted strings
 - Address → "მისამართ" and Form Defaults → "ფორმის ნაგულისხმები": truncated. Subgroup of → "ქვეჯგუფის": a bare genitive.
 - Edit columns → "რედაქტირება სვეტები"; Edit Bank Rule → "რედაქტირება ბანკის წესი": English word order, no case endings.
-- Also acts as delivery note → "ასევე გამოიყენება როგორც დოკუმენტი მიწოდებისათვის.": ends with a full stop. Expense Claims Summary → "ხარჯთა თხოვნების რეზიუმე": ends with a line break.
+- Also acts as delivery note → "ასევე გამოიყენება როგორც დოკუმენტი მიწოდებისათვის.": ends with a full stop.
 - Username → "მომხმარებელის სახელი" (should be "მომხმარებლის").
 
 Awkward
@@ -3621,11 +3588,6 @@ No translation
 Manager's Gujarati translation is broadly broken, above all around inventory: the word is rendered differently, and mostly wrongly, in almost every label.
 
 Typos and corrupted strings
-- Realized Currency Gains and Losses → "The Accountant's Assistant": unrelated English text, so the report cannot be found by name.
-- Fixed assets - depreciation → "સ્થિર સંપત્તિ - મૂuly ઘોરાયેલ": corrupted, Latin letters inside a Gujarati word, meaningless. Suggested: "સ્થિર સંપત્તિ - ઘસારો".
-- Depreciation rate → "મૂlyલાંભન દર": corrupted in the same way. Suggested: "ઘસારાનો દર".
-- Create New Business without Template → "નવી બિઝનેસ உருவાંઠ بغیر કોઈ નમૂનાનો ઉપયોગ કરવું": contains Tamil and Arabic-script characters.
-- Trailing line break in the string: Cash & cash equivalents, Fixed assets, accumulated depreciation, Exchange Rates, New Total, Withholding tax receivable, Withholding tax receipt, Hourly rate, Uninvoiced, Cancelled, Never, New Expense Claim Payer, Support.
 - Account → "ખાતુ" (should be "ખાતું"). Inactive → "ણિષ્ક્રિય" ("નિષ્ક્રિય"). Sales Invoice → "વહેચાણ ભરતિયું" ("વેચાણ"). Receipts → "રસીદીઓ" ("રસીદો"). Currencies → "ચલણાઓ" ("ચલણો"). Withholding tax receivable → "પ્રાપ્ય વિહોલ્ડિંગ કર" ("વિથહોલ્ડિંગ"). Tax Reconciliation → "કર સમાન્વય". Overpaid → "વધુ ચુકવાણી". Attachments → "જોડાણાં".
 - Purchase Quotes → "ખરીદી ભાવનું": truncated ("of purchase price").
 - Zero (0%) → "શૂન્ય (૦%)": Gujarati digit, unlike the other tax codes.
@@ -3721,8 +3683,7 @@ Two English terms, one Telugu word
 
 Typos and corrupted strings
 - Half English: Sales Quotes → "సేల్స్ Quotes"; Payslip Items → "Payslip అంశాలు"; Full access → "పూర్తి access"; Add comparative column → "comparative తులనాత్మక కాలమ్ కలుపు".
-- Cash Flow Statement → "నగదు ప్రవాహ సంప్రదాన" and Last Bank Reconciliation → "చివరి బ్యాంకు సమానత": both strings end with a line break. Exclude from copying or cloning → "నకలించడములో లేదా క్లోనింగ్ లో నుంచి మినహాయించండి": the string itself is wrapped in quotation marks.
-- Stray or double spaces: Unit price → "యూనిట్  ధర"; Sales Invoices → "అమ్మకపు ఇన్వాయిస్ లు"; Freight-in → "ఫ్రైట్ -ఇన్".
+- Stray spaces: Sales Invoices → "అమ్మకపు ఇన్వాయిస్ లు"; Freight-in → "ఫ్రైట్ -ఇన్".
 - Journal Entries → "సాదారణ పద్ధులు" ("సాధారణ పద్దులు"); Users → "ఉపయొగదారులు"; New User → "కొత్త ఉపయోగుదారు"; Net profit (loss) → "నిఖర లాభము (నష్టము)" ("నికర"); Investments → "పెట్టుబడిలు" ("పెట్టుబడులు"); Intangible Assets → "కనిపించని ఆస్థులు" ("ఆస్తులు"); Foreign Currencies → "విదేశీ కరెంసీలు"; Fixed assets, at cost → "స్థిర ఆస్తులు, ఖరీదైలా"; Fixed assets, accumulated depreciation → "స్థిరాస్తులు, సేకరించన తరుగుదల"; Line number → "లైన్ సంఖ్యా"; Custom sales invoice title → "అనుకూళ అమ్మకానికి తలపలకం శీర్షిక".
 
 Inconsistent
@@ -3785,9 +3746,6 @@ Two English terms, one Tamil word
 
 Wrong script or wrong language
 - Also acts as delivery note → "ஏல்சோ ஆக்ட் ஏஸ் டெலிவரி நோட்": the English sentence spelled in Tamil letters.
-- Weighted average cost → "வزنமிகு சராசரி செலவு": Arabic letters inside the first word.
-- Inventory Costing Calculation Worksheet → "கையிருப்புக் கட்டண கணக்கீட்டு வேலைப்பत्रம்": Devanagari letters inside the last word.
-- Increments (decrements) for the period → "காலியისთვის அதிகரிப்புகள் (குறைப்புகள்)": Georgian letters inside the first word.
 - Written-off → "எழுதப்பட்டது -ஆஃப்" ("written" plus "-off" transliterated). Autofill → "ஆட்டோபில்".
 
 Typos and corrupted strings
@@ -3798,8 +3756,8 @@ Typos and corrupted strings
 - Batch Recode → "குக்கூட் மறுபதிவேற்றம்"; Exclude from copying or cloning → "நகலெடுக்க அல்லது இணை அதிர்வுகளால் பிரித்தல் விலக்கவும்"; Corrupt Database → "தொப்பியப்பட்டுள்ளது தரவுத்தொகுப்பு": unintelligible.
 - Withholding tax payable → "கட்டிப்படும் வரி செலுத்த வேண்டியது"; Withholding tax receivable → "நிறுத்திய வரி பெறத்தக்க" (truncated; two different words for withholding).
 - Cash & cash equivalents → "ரொக்கம் மற்றும் ரொக்கதிற்கு சமமானவை" ("ரொக்கத்திற்கு"); Depreciation Calculation Worksheet → "தேய்மான கனகீட்டுத் தாள்" ("கணக்கீட்டு"); Valuation method → "மதிப்பீட்டும் முறை"; Investment Revaluation → "முதலீட்டு மருமதிப்பீடு" ("மறுமதிப்பீடு"); New Access Token → "புதிய அணுகலாய்ப்பு டோக்கன்".
-- Stray " - " after "New": New Payment → "புதிய - கொடுப்பனவு"; New Debit Note → "புதிய - பற்று குறிப்பு"; New Sales Quote → "புதிய - விற்பனை விலைப்புள்ளி"; New Capital Account → "புதிய  - மூலதனக் கணக்கு" (also a double space).
-- Foreign exchange gains (losses) → "நாணய லாபம் ( நட்டம்)": stray space, and "foreign exchange" reduced to "currency". New Recurring Sales Invoice → "புதிய தொடர் விற்பனை விலைப்பட்டியல்": ends with a line break. Undo → "மீளமை / முன்செயல் நீக்கு": two alternatives joined by a slash. Settlement amount → "செட்டில்மெண்ட் தொகை": transliteration with an invisible zero-width non-joiner inside.
+- Stray " - " after "New": New Payment → "புதிய - கொடுப்பனவு"; New Debit Note → "புதிய - பற்று குறிப்பு"; New Sales Quote → "புதிய - விற்பனை விலைப்புள்ளி"; New Capital Account → "புதிய - மூலதனக் கணக்கு".
+- Foreign exchange gains (losses) → "நாணய லாபம் ( நட்டம்)": stray space, and "foreign exchange" reduced to "currency". Undo → "மீளமை / முன்செயல் நீக்கு": two alternatives joined by a slash. Settlement amount → "செட்டில்மெண்ட் தொகை": transliteration with an invisible zero-width non-joiner inside.
 
 Inconsistent
 - Sales Invoice → "விற்பனை விவரப்பட்டியல்" but Recurring Sales Invoice → "தொடர் விற்பனை விலைப்பட்டியல்".
@@ -3820,7 +3778,7 @@ Manager's Malayalam translation is broadly broken: core accounting labels have u
 
 Likely wrong
 - Debit → "ബാധ്യത": means "liability", the same word as Liabilities → "ബാധ്യതകള്‍". Suggested: "ഡെബിറ്റ്".
-- Account → "വ്യാപാര ഇടപാട്": means "business transaction", and the string ends with a line break. Suggested: "അക്കൗണ്ട്".
+- Account → "വ്യാപാര ഇടപാട്": means "business transaction". Suggested: "അക്കൗണ്ട്".
 - Accounts payable → "പാവപ്പെട്ട അക്കൗണ്ടുകൾ": "poor (destitute) accounts". Suggested: "കൊടുക്കാനുള്ള തുകകൾ".
 - Withholding tax payable → "പാവപ്പെട്ട നികുതി പണം നൽകേണ്ടത്": the same "poor" error. Withholding tax receivable → "പ്രാപ്യമായ പിടിച്ചുപിടിക്കാനുള്ള നികുതി": garbled.
 - Balance Sheet → "വരവുചെലവു വിവരപ്പട്ടിക": "income and expenditure statement". Suggested: "ബാലൻസ് ഷീറ്റ്".
@@ -3835,7 +3793,7 @@ Likely wrong
 - Days overdue → "താമസം അനുവദിച്ച ദിവസങ്ങൾ": "days of delay allowed", the opposite sense. Due date → "കിട്ടാനുള്ള തീയതി": "date to receive". By (due date) → "മൂലം": "because of".
 - Delivered → "പ്രവര്‍ത്തിച്ചു": "worked". Disposed → "നശിപ്പിച്ചു": "destroyed". Every day → "പ്രത്യേക ദിവസം": "special day". New Forecast → "പുതിയ മുന്നറിയിപ്പ്": "new warning".
 - Realized Currency Gains and Losses → "ആവർത്തിച്ച കറൻസി ലാഭവും നഷ്‌ടവും": "repeated". Tax Reconciliation → "നികുതി സമാഹരണം": "tax collection". Bank Reconciliation → "ബാങ്ക് സമ്പൂർണ്ണത": "bank completeness", while Bank Reconciliations → "ബാങ്ക് സമന്വയങ്ങൾ".
-- Depreciation → "ക്ഷയം": decay, also the word for tuberculosis. Fixed assets, accumulated depreciation → "സ്ഥിരസ്വത്തുക്കൾ, സഞ്ചിത അപ്രവൃത്തി" ("accumulated inaction", plus a trailing line break). Depreciation Entries → "അവമൂല്യപ്പെടൽ എൻട്രീസ്". Intangible assets, accumulated amortization → "അസ്പഷ്ട സ്വത്തുക്കൾ, ഒരുമിച്ച പിഴവ്" ("unclear assets, combined error"). The usual word for depreciation is "തേയ്മാനം".
+- Depreciation → "ക്ഷയം": decay, also the word for tuberculosis. Fixed assets, accumulated depreciation → "സ്ഥിരസ്വത്തുക്കൾ, സഞ്ചിത അപ്രവൃത്തി" ("accumulated inaction"). Depreciation Entries → "അവമൂല്യപ്പെടൽ എൻട്രീസ്". Intangible assets, accumulated amortization → "അസ്പഷ്ട സ്വത്തുക്കൾ, ഒരുമിച്ച പിഴവ്" ("unclear assets, combined error"). The usual word for depreciation is "തേയ്മാനം".
 - Freight-in → "ഗൂഡ്സ്-ഇൻ": "goods-in". Non-inventory Items → "സ്റ്റോക്കില്ലാത്ത ഇനങ്ങള്‍": "items out of stock". Reorder point → "പുനഃക്രമീകരണ പോയിന്റ്" ("rearrangement point"). Investment Market Prices → "സെലവിന്റെ മാർക്കറ്റ് വിലകൾ" ("market prices of expense", misspelt).
 - Inter Account Transfer / Inter Account Transfers → "അക്കൗണ്ടുകളിടയിലെ ഇടപാട്" / "അക്കൗണ്ടുകളിടയിലെ ഇടപാടുകൾ": "transaction between accounts", the same word as Transaction → "ഇടപാട്".
 - Journal Entries → "പ്രവർത്തനരേഖകൾ": "activity records", while Journal Entry → "ജർണൽ എൻട്രി".
@@ -3845,10 +3803,8 @@ Likely wrong
 - Column → "നിര": commonly read as a row or line.
 
 Typos and corrupted strings
-- On a later date → "പിന്നീടുള്ള तേദം": a Devanagari letter inside, and not a word.
-- Opening unrealized gains (losses) → "ആരംഭത്തിലെ իրականമാക്കാത്ത ലാഭം (നഷ്ടം)": Armenian letters inside.
 - Negative inventory clearing → "ഇടത്തിൽ ലാഭമോ നഷ്ടമോ ഇല്ലാത്ത നിറവേദി മുടിവിടൽ": meaningless.
-- Also acts as goods receipt → "പുറമാത്രികമായി കൊണ്ടുവരുന്ന ഒരു സാധനങ്ങൾ സ്വീകരിക്കുന്നവയ്ക്ക്  ഉപയോഗപ്പെടുന്നു": unintelligible, double space.
+- Also acts as goods receipt → "പുറമാത്രികമായി കൊണ്ടുവരുന്ന ഒരു സാധനങ്ങൾ സ്വീകരിക്കുന്നവയ്ക്ക് ഉപയോഗപ്പെടുന്നു": unintelligible.
 - Not Malayalam words: Sales Invoice → "വിൽപ്പന വികയപതം"; Financial Statements → "സാമ്പത്തിക അറിവാണ്ട്"; Cash Flow Statement → "പണപ്പായ വിവരണം"; Projects → "പ്രാജക്തികൾ"; Liability account → "പാഴ്സ്പാധക അക്കൗണ്ട്"; Coming due → "അടവാടു അടുന്നു"; Pending → "തീയരിക്കാത്ത"; Pending withdrawal → "പ്രക്ഷയിച്ച പിൻവലിക്കൽ"; Uninvoiced → "അനിൻവോയ്സ് ചെയ്തിട്ടില്ലാത്ത"; Recalculate → "പുനക്കണക്കുക".
 - Statement of Changes in Equity → "സ്വത്തുവികാസത്തിലെ മാറ്റങ്ങളുടെ അറിയിപ്പ്": "notice of changes in property development".
 - New Bank or Cash Account → "പുതിയ ബാങ്ക് അല്ലേയ്ക്ക് പണക്കാച്ച് അക്കൗണ്ട്": garbled. Bank and Cash Accounts → "ബാങ്ക് ഒപ്പം പണം അക്കൗണ്ടുകൾ": ungrammatical.
@@ -3856,7 +3812,6 @@ Typos and corrupted strings
 - Groups to collapse → "മഞ്ഞലിക്കാനുള്ള സംഘങ്ങൾ"; Exclude from copying or cloning → "പരിപൂര്നനക്ഷമമാക്കപ്പെടാത്തതിനാല്‍"; Subgroup of → "ഉപഗണം പ്രത്യേകം": meaningless.
 - Bare transliterations: Pass-through (100%) → "പാസ്ത്രോ (100%)"; Vacuum → "വാക്കുവം".
 - Misspellings: Purchase Orders → "വാങ്ങല്‍ ഓഡരുകള്‍"; Currencies → "കറന്സികൾ"; Emails → "ഇമേയിലുകൾ"; Automatic → "സ്വയമേയുള്ള"; Username → "ഉപയോഗിക്കുന്നയുടെ പേര്". Production Orders → "ഉത്പാദന ആദേശങ്ങൾ" ("commands"). Password → "അടയാളവാക്യം".
-- Trailing line break in the string: Account, Timestamp, Fixed assets, accumulated depreciation.
 - Old-style chillu sequences (consonant, virama, zero-width joiner, as in "ബാധ്യതകള്‍", "വാങ്ങല്‍") are mixed with atomic chillu letters ("അക്കൗണ്ടുകൾ") across the labels.
 
 Two English terms, one Malayalam word
@@ -3945,7 +3900,6 @@ Inconsistent
 
 Typos and corrupted strings
 - Labels ending in a sentence mark (danda): Edit → "सम्पादन गर्नुहोस्।", Add line → "लाइन थप्नुहोस्।", Rename → "नाम परिवर्तन गर्नुहोस्।", Undo → "पूर्ववत् गराउनुहोस्।", Send → "पठाउनुहोस्।", Import → "तान्नुहोस्।", Import Business → "व्यवसाय तान्नुहोस्।", Batch Update → "एकमुष्ठ अद्यावधिक गर्नुहोस्।", Batch Delete → "एकमुष्ठ मेटाउनुहोस्।".
-- Line breaks inside labels: Expired → "समाप्त" and New Withholding Tax Receipt → "नयाँ कर संकलन करको रसीद" end with a line break; SMTP server → "एस एम टि पि सर्भर" starts with one.
 - Profit and Loss Statement (Actual vs Budget) → "नाफा नोक्सान विवरण (बजेट\खूद)": a backslash, and the order is reversed.
 - Import bank statement → "बैङ्कको वासलात तान्नुहेास्": misspelt ending (should be "तान्नुहोस्").
 - Missing final halant: Customize → "आफै बनाउनुहोस", Email → "इमेल पठाउनुहोस".
@@ -4012,7 +3966,7 @@ Inconsistent
 - Bank Rules → "Règ Labank"; Payment Rules → "Règle Peman"; Receipt Rules → "Règle Resi"; New Payment Rule → "Nouvo Règleman Peman"; New Receipt Rule → "Nouvo règ resevwa".
 - Import bank statement → "Enpote eta d' kont"; Statement balance → "Balans etadkont"; Customer Statements → "Eta de Kont Kliyan".
 - Pending deposit → "Depo ki an atant" but Pending deposits → "Depo an atant"; Pending withdrawal → "Retire an atant" but Pending withdrawals → "Retrè an atant".
-- Payslip → "Souch pewòl" but New Payslip → "Nouvo  Souch Fich Pewòl" (double space).
+- Payslip → "Souch pewòl" but New Payslip → "Nouvo Souch Fich Pewòl".
 - Inventory Location → "Lye Envantè"; Inventory Locations → "Lokasyon Envantè"; New Inventory Location → "Nouvo lokalite Envantè"; Inventory Quantity by Location → "Kantite Enventè pa Kote".
 - Qty on hand → "Kte nan men" but Qty available → "Kantite disponib" ("Kte" and "Kantite" both used); Inventory on hand → "Envantè fizik".
 - Custom → four renderings: Custom title → "Tit Koutim"; Custom income account → "Kont revni Custom"; Custom Reports → "Pèsonalize Rapò"; New Custom Report → "Nouvo Rapò Koutim".
@@ -4026,11 +3980,10 @@ Inconsistent
 
 Typos and corrupted strings
 - Equity → "Kapito Pwòp" (also Statement of Changes in Equity → "Rapò Varyasyon Kapito Pwòp"): should be "Kapital pwòp".
-- Corrupt Database → "Baz done ki fèb" and Negative inventory clearing → "Netwayaj envantè negatif": both stored with literal quotation marks around the value; "fèb" means weak, "netwayaj" means cleaning.
+- Corrupt Database → "Baz done ki fèb" and Negative inventory clearing → "Netwayaj envantè negatif": "fèb" means weak, "netwayaj" means cleaning.
 - New Group → "Novo Group" (Group → "Group", English); New Intangible Asset → "Novo Aktif Entanjib"; New Supplier → "Nouvo Founis"; Find & recode → "Jwen ak rekode"; Division Exception Report → "Rapò Excepsyon Divizyon"; Special Accounts → "Kont Spesyal"; New Debit Note → "Nouvo Not Debit"; Are you sure? → "Eske w si?".
 - Word order: New Project → "Pwojè Nouvo"; New Customer Portal → "Pòtay Kliyan Nouvo"; Balance due → "Dèt balans".
 - Noun where a verb is needed: Update → "Mizajou"; Exclude zero balances → "Eksklizyon balans zero". Lower case: Inactive → "inaktif".
-- Trailing line break at the end of the value: Control Accounts, Purchase Quote, Purchase Quotes, Partially Invoiced, Coming due, Invoice Amount, Tax Amount, Amounts are tax exclusive, Number Custom Fields, Starting exchange rate, Groups to collapse, Form Defaults, Reorder point, Reverse charged, Alias, Fixed asset, Pending deposit, Pending withdrawal, Custom title, Custom income account, Late Payment Fees, Access Token, Disposed, Footers, Autofill, Inventory Quantity by Location.
 
 ## Swiss German
 
@@ -4088,8 +4041,6 @@ Dialect or garbled strings
 - Apply Changes → "Änderige umsetze"; Recalculate → "Neuberechne"; Reset → "Zruggsetze"; Exclude from copying or cloning → "Vom Kopiere oder Klone uusneh"; For tax purposes, this is → "Für Steuerzwecke, isch das".
 
 Typos and corrupted strings
-- Restore Business → "Gschaeft wiiderhärstelle" and New Inventory Unit Cost → "Neue Inventarstücke-Kosten": the stored value itself includes the quotation marks.
-- Interdivisional loan → "Interdivisionales Darlehen", Bank and Cash Accounts → "Bank- und Kassenkonten", Lock accounting periods → "Buchhaltungsperioden sperren": each ends with a line break.
 - Group by → "Grupperien nach..."; Cloud Edition → "Cloud-Ausgab"; Exclude zero balances → "Null-Salden ausschließen" (ß is not used in Switzerland).
 - Grammar: Fixed assets, accumulated depreciation → "Anlagevermögen, kumulierten Abschreibungen"; Billable expenses → "verrechenbare Aufwand"; Any amount → "Beliebige Betrag"; New Inventory Kit → "Neue Inventar-Set"; New Withholding Tax Receipt → "Neue Quellensteuer Beleg"; New Bank Reconciliation → "Neue Bankabstimmungen" (plural); Folders → "Ordnern" (dative); Footers → "Fusszeile" (singular); Statement of Changes in Equity → "Eigenkapitalsspiegel".
 - Word for word: Checkbox Custom Fields → "Checkbox Benutzerdefinierte Felder"; Date Custom Fields → "Datum Benutzerdefinierte Felder"; Cash & cash equivalents → "Bargeld & Bargeld nahes Vermögen" (usual: "Flüssige Mittel").
@@ -4125,12 +4076,10 @@ Inconsistent
 Manager's Sinhala translation is broadly broken: many labels are invented words, wrong senses or corrupted strings, so this list is longer than most and still not complete.
 
 Typos and corrupted strings
-- Restore Business → "ව්d3dෂය නැවත ප6dරත6dත්3dප6dන්3dව": corrupted, with hex fragments and a control character inside. The guides show this label in English.
 - Acquisition cost → "අ": a single letter.
-- Valuation method → "මාතෘකා මූලධර්මය": means "title principle", and the value itself contains literal quotation marks. Exclude from copying or cloning also has literal quotation marks in the value.
+- Valuation method → "මාතෘකා මූලධර්මය": means "title principle".
 - Missing joiner, so the conjunct renders broken: Capital Accounts → "ප්රාග්ධන ගිණුම්"; Late payment fees → "ප්රමාද ගාස්තු"; Inactive → "අක්රීය"; Intangible Assets → "අස්පෘශ්ය වත්කම්"; Bill of materials → "ද්රව්ය බිල"; Customer Statements → "පාරිභෝගික ප්රකාශන"; Emails → "විද්යුත් තැපැල් පණිවුඩ".
 - Import bank statement → "බැංකු ප්රකාශය ආනයනය තරන්න": broken conjunct, and "තරන්න" for "කරන්න".
-- Line breaks inside the value: Uninvoiced (leading), Delivered → "බාරදීම" (trailing), Paid in advance → "අත්තිකාරම් ගෙවා" (two leading), Folders → "ගොනු ෆෝල්ඩර" (trailing).
 - Stray spaces: Fixed assets, accumulated depreciation → "ස්ථාවර වත්කම් , සමුච්චිත ක්ෂය වීම"; Foreign exchange gains (losses) → "විදේශ විනිමය ලාභ ( අලාභ )".
 - Half translated: Find & recode → "සොයන්න සහ recode"; New Payslip → "නව Payslip"; Email Settings → "Email සැකසුම්".
 - Truncated: Cash & cash equivalents → "මුදල් සහ මුදල් හා සමාන" (stops after "equal to"); Withholding tax receivable → "රඳවා ගැනීමේ බදු ලැබිය"; Sales Invoices → "විකුණුම් ඉන්වොයිස".
@@ -4220,7 +4169,6 @@ Inconsistent
 Manager's Khmer file has an unusual number of garbled or truncated strings, so this section is longer than most.
 
 Typos and corrupted strings
-- Vacuum → "ទទេរយ்": corrupt. Contains a zero-width space and ends in a Tamil letter; "ទទេ" alone means "empty".
 - Realized investment gains (losses) → "ចំណេញរូបកកកកលើការវិនិយែគោលបំណង": garbage, with a repeated letter and broken words.
 - Investment gains (losses) → "ការកើនឡើង (ផាសសន) នៃការវិនិយោគ": "ផាសសន" is not a word.
 - Realized Currency Gains and Losses → "ចំនេញនិងខាតរូបិយប័ណ្ណដែលបានរៀលនេីរ": misspelt, and "realized" is a garbled transliteration.
@@ -4303,7 +4251,7 @@ Inconsistent
 
 ## Burmese
 
-Manager's Burmese translation is broadly broken: many labels are meaningless strings, some are in the legacy Zawgyi encoding, and several carry a stray line break. Only the clearest cases are listed.
+Manager's Burmese translation is broadly broken: many labels are meaningless strings, and some are in the legacy Zawgyi encoding. Only the clearest cases are listed.
 
 Nonsense or garbled
 - Investments → "ရွှေ့ဟောင်းများ"; Investment → "ရွှေ့စျေးခြင်း"; Investment Revaluation → "ရွှေ့စျေးနွှဲသည့်ရွှဲ့ပြားချက်"; Realized investment gains (losses) → "ရင်းနှီးမြှုပ်နှောက်ချက်များတွင် ရင်းနှီးကျမှုစွမ်းအား": not Burmese words. Suggested for Investments: "ရင်းနှီးမြှုပ်နှံမှုများ".
@@ -4354,7 +4302,7 @@ Likely wrong
 
 Typos and corrupted strings
 - Zawgyi encoding instead of Unicode: Realized Gain → "အရင်းအျမစ္ အေကာင္းမြန္မွု"; Qty to order → "အမ်ိဳးအစားမ်ား ေဘာင္ခ််းရန္"; the ending of New Inventory Unit Cost → "အထည်အသစ်အရေအတွက်ကုန်ကျစရိတ္". The wording is wrong as well.
-- Trailing line break, and garbled: Qty available → "အတန်းအားရရှိနိုင်"; Automatic reference → "အော်တိုမက်တစ်ခုံးကို ကိုးကား"; Repeat → "ထပ်မံပြန်"; Round decimals → "ဒသမ အနည်းငယ်ကို ခန့်ညှိ"; New Receipt Rule → "အသစ်ရှင်းလင်းချက်စာရင်း စနစ်".
+- Garbled: Qty available → "အတန်းအားရရှိနိုင်"; Automatic reference → "အော်တိုမက်တစ်ခုံးကို ကိုးကား"; Repeat → "ထပ်မံပြန်"; Round decimals → "ဒသမ အနည်းငယ်ကို ခန့်ညှိ"; New Receipt Rule → "အသစ်ရှင်းလင်းချက်စာရင်း စနစ်".
 - Customer Portal → "ဖောက်သည် ပိုတယ်" (reads "has more customers") but Customer Portals → "ဖောက်သည် ပေါ့တလ်များ".
 - New Investment Market Price → "နောက်ဆုံးရင်းနှီးမြှပ်နှံမှုစျေးနှုန်း": misspelt (မြှပ်), and says "latest", not "new".
 - Motor vehicle expenses → "မော်တော်ယာဥ် စရိတ်များ": the letter ဥ where ဉ် is needed.
@@ -4398,13 +4346,13 @@ Likely wrong
 - Debit / Credit → "Midig Ka Dheelli Tirma" / "Bidix Ka Dheelli Tirma": "balanced from the right" / "from the left"; the sides are reversed and these are not accounting terms. Suggested: "Debit" / "Kredit".
 - Fixed Assets → "Hanti la'aan ah": "without assets". Fixed assets, at cost → "Hantidhawrka joogtada ah, ku qiimaynta": "hantidhawr" is an audit. Suggested: "Hanti joogto ah".
 - Purchases → "Iibka": "the sale" (Sales → "Iibinta"). Purchase Order → "Amarka iibinta": "sales order". Suggested: "Iibsasho", "Amar iibsasho".
-- Transactions → "Turjumid" ("translation", with a trailing space); Transaction → "Heshiis" ("agreement"); Tax Transactions → "Ganacsiga Cashuuraha" ("tax business"). Suggested: "Dhaqdhaqaaq".
+- Transactions → "Turjumid" ("translation"); Transaction → "Heshiis" ("agreement"); Tax Transactions → "Ganacsiga Cashuuraha" ("tax business"). Suggested: "Dhaqdhaqaaq".
 - Role → "Doolarka" ("the dollar"); Port → "Deked" (a sea port); Import Business → "Dekeda Ganacsi" ("business harbour"); Business Name → "Magaalada Ganacsiga" ("city of the business").
 - Rename → "Magacaabi" ("appoint"); Impersonate → "Dhegayso si" ("listen as"); Full access → "Heluug Helitaan" (not meaningful); Reset → "Bilaabay" ("started").
 - Cash Flow Statement → "Warkan Casharaha Cashuurta" ("this news of tax lessons"); Statement of Changes in Equity → "Warbixinta Isbadallada Awooda" ("report of changes in power"); Financial Statements → "Habka Maaliyadda" ("the finance system").
 - Accrual basis → "Aan Ku Salaysnayn Lacag Naqdiya": "not cash based". Show balances on cash basis → "Muuji xisaabaadka iyadoo loo marayo lacag cashuur": ends in "tax money".
 - Intangible assets - amortization → "Hantida la taaban karo - qiyaasinta": says "tangible". Intangible assets, at cost → "Hantida la'aanta ah, ku raaxaysigooda": "enjoying them". Total cost → "Dhimasho guud": "total death".
-- Depreciation → "Bixinkar" (not a word, plus a trailing line break); Depreciation Entries → "Dhanka Deggiyada"; Accumulated depreciation → "Dhacdooyinka soo ururinta" ("collected events"); Depreciation rate → "Kiishka jabanqaadka". Suggested: "Qiimo-dhac".
+- Depreciation → "Bixinkar" (not a word); Depreciation Entries → "Dhanka Deggiyada"; Accumulated depreciation → "Dhacdooyinka soo ururinta" ("collected events"); Depreciation rate → "Kiishka jabanqaadka". Suggested: "Qiimo-dhac".
 - Amortization → "Kala-jabka" ("breaking apart"); Amortization rate → "Qiimaha qaansheegashada" (built on the word for invoice), yet Accumulated amortization → "Amortization la ururay".
 - Acquisition cost → "Dhanka xoolaha la soo iibsaday" (mentions livestock); Market price → "Hargaha suuqa" ("market hides"); Average cost → "Dhanka dhexe ee kharashka" ("the middle side of the cost").
 - Drawings → "Dhacdooyinka" ("events"); Deductions → "Madbacadaha" ("printing presses"); Contributions → "Gargaarka" ("aid"); Gross pay → "Muuqaal lacag ah" ("a money appearance").
@@ -4416,7 +4364,7 @@ Likely wrong
 - Credit Note → "Wargelinta Deyn" ("debt notice"); Credit Notes → "Foojarka soo celinta" ("return voucher"); New Credit Note → "Codsiga Crediidka Cusub" ("new credit request"); Debit Note → "Xisaab gelinta Qeybta"; Debit Notes → "Deynta Qoraallada". Suggested: "Ogeysiis kredit" / "Ogeysiis debit".
 - Delivery Note → "Wargidka Gaarka ah" ("the special ..."); New Delivery Note → "Faa'iido Cusub oo Gaar Ah" ("new special profit"); Delivery address → "Cinwaanka gaarka ah" ("special address"); Delivered → "Gaanacsiyey". Yet Also acts as delivery note uses "qoraal-dhiibis", which is fine.
 - Goods Receipt → "Qaansheegta Alaabada": "goods invoice".
-- Sales Quote → "Iib dhac" (plus a trailing line break); New Sales Quote → "Heshiis cusub iibka" ("new sale agreement"); Purchase Quotes → "Hooseeyada Iibsiga". Suggested: "Qiimayn iib", "Qiimayn iibsasho".
+- Sales Quote → "Iib dhac"; New Sales Quote → "Heshiis cusub iibka" ("new sale agreement"); Purchase Quotes → "Hooseeyada Iibsiga". Suggested: "Qiimayn iib", "Qiimayn iibsasho".
 - New Recurring Sales Invoice → "Faa'iido Cusub oo Soo Laabta ah ee Iibka": "profit", not invoice. Recurring Transactions → "Halbeegga Ganacsiyada" ("the measure of businesses").
 - Receipts → "Qaansooyinka" (not the word for receipts); New Receipt → "Warqad Cusub" ("new letter"); Uncategorized Receipts → "Qaboojiyayaasha aan la qeybsanayn" ("refrigerators"); Uncategorized Payments → "Bixiyayaaasha aan la qaybsan" ("payers", misspelt). Suggested: "Rasiid".
 - Paid from → "Warqada Lacag Bixinta" ("payment slip"); Received in → "Helay in" (half English).
@@ -4451,10 +4399,7 @@ Inconsistent
 - Tax is spelt both "canshuur" (Tax rate) and "cashuur" (Tax Transactions). Theme → "Mowduuc" but Custom theme → "Tayada Gaarka ah".
 
 Typos and corrupted strings
-- English text and "=" left in the value: Email Templates → "Email Templates = Qalabka Emailka"; Test email settings → "Test email settings = Isku baaro dejinta emailka".
-- Trailing line break: Capital Accounts, Capital Account, Sales Quote, Depreciation, Custom sales invoice title, Inventory Quantity Summary.
-- Trailing space: Account → "Xisaab ", Total → "Wadarta ", Order number → "Numbarka Dalabka ", Transactions.
-- Double space: Profit and Loss Statement → "Bayaanka Faa’iidada Iyo  Khasaaraha" (also a curly apostrophe), Invoice number → "Numbarka  Qaansheegta", Aged Payables → "Da'da Deynta Lagugu  Leeyahay".
+- Profit and Loss Statement → "Bayaanka Faa’iidada Iyo Khasaaraha": curly apostrophe.
 - Trailing full stop on a label: Revised profit → "Faa'iido la beddelay."; Also acts as delivery note → "Sidoo kale waxay u shaqeysaa sidii qoraal-dhiibis."
 - Inactive → "Aaan shaqayn" (Aan); Exchange Rates → "Kiimaha Sarifka" (Qiimaha); Unit Name → "Magaabada Unitka" (Magaca); Inventory on hand → "alaabada La Hayo" (lower-case start); Wages & salaries → "Mushaharo & mushaharadyada" (the same word twice).
 
@@ -4500,7 +4445,7 @@ Likely wrong
 - Valid for → "بڕوا پێکراوە تا": "trusted until", but the field is a number of days. Coming due → "لە کاتی خۆیدا دێت": "comes in its own time".
 - Available credit → "قەرزی هەبوو" ("existing debt"); Consideration received → "قەرەبووی وەرگیراوی کاش" ("cash compensation received").
 - First in, first out → "فرۆشتنی کۆنترین": "selling the oldest".
-- Qty reserved → " بڕی پاشەکەوتکراو": "saved quantity", and the string starts with a space.
+- Qty reserved → "بڕی پاشەکەوتکراو": "saved quantity".
 - Credit Note / Debit Note → "گێڕانەوە لە فرۆش" / "گێڕانەوە لە کڕین": "گێڕانەوە" is "narrating"; returning is "گەڕاندنەوە", and neither reads as a document name.
 - Balance Sheet → "میزانییەی گشتی - لیستی هەژمارەکان": carries an explanatory tail, "list of accounts".
 
@@ -4564,7 +4509,6 @@ Likely wrong
 - Receipt → "د قبولو وسیله" ("means of accepting"); Receipts → "داخلېدنې" ("entries"); New Receipt → "نوی رسید": three different words. Suggested: "ترلاسی".
 - Payment → "ادائیږی"; Payments → "ادائیږي"; Overpaid → "اضافي ادائيږي": verb forms ("is paid"), not nouns. New Payment → "نوی تادیه" is fine. Suggested: "تادیه" / "تادیې".
 - Do not verify TLS certificate → "TLS تصدیق نامه تصدیق مې وکړئ": says the opposite ("verify").
-- Reset → "Reset in Pashto is بيا برابرول": translator chatter left in the string. Should be "بيا برابرول" alone.
 - Support → "پشتونخوا": a region name.
 - Undo → "پښتو ورګرځول" ("turn into Pashto"); Reverse charged → "پښتو چارج شوی" ("Pashto charged"); Aged Payables → "د پښتو غونډې" ("Pashto meetings").
 - Attachments → "لاسليکونه": "signatures". New Attachment → "نوې لګښتلیک": not a word for an attachment. Suggested: "ضمیمه".
@@ -4638,7 +4582,6 @@ Inconsistent
 - Capital Account → "سرمایہ حساب" but Capital Accounts → "سرمایې حسابونه"; both lack "د".
 
 Typos and corrupted strings
-- A stray line break at the end of the value: Invoice, New Goods Receipt, Billable Expenses, Depreciation Entries, Tax Summary, Taxable Sales per Customer, Taxable Purchases per Supplier, Fixed assets, at cost, Inventory kit, Qty on order, Average cost, Cash & cash equivalents, Show balances on cash basis, Tabs, Enforce multi-factor authentication.
 - Where → "جایې…" and Group by → "د ګروپ په سره…" end with an ellipsis character, Order by → "د ترتیب له لټون سره ..." with a space and three dots.
 
 ## Dhivehi
@@ -4646,13 +4589,9 @@ Typos and corrupted strings
 Most of Manager's Dhivehi is machine output that is not Dhivehi at all: transliterated English loanwords are usually usable, but the strings built from native words are mostly random words, so this section keeps only the most telling cases.
 
 Wrong script, wrong language, corrupted strings
-- Expired → "අවලංගු වී ඇත" and Statement balance → "ප්‍රකාශන ශේෂය": Sinhala script, not Thaana.
-- Sales Invoice Totals by Item → "Item thah behetta Sales Invoice dhe kolheh": Latin letters instead of Thaana, followed by a trailing line break.
-- Batch Recode → "Batch Recode = ބެޗް ރީކޯޑް"; Vacuum → "Vacuum = ވެކިއުމް": the English label and an equals sign are inside the value.
-- Also acts as delivery note → "މިކަމާ ފުރަތަމަ ނޯޓެއް އެއް": meaningless, and the value starts with a space.
+- Also acts as delivery note → "މިކަމާ ފުރަތަމަ ނޯޓެއް އެއް": meaningless.
 - Qty reserved → "ޗުރައްޓާގެ ިލަތް ސަށަކަރަފެންގަޑއަން": meaningless, and contains a vowel sign with no consonant (malformed Thaana).
 - Qty to receive → "ވަނަ މިކްދާރަށް ހުންނަނީއެވެ.": a sentence fragment ending in a full stop.
-- Trailing line break in the value: Cash Flow Statement, Withholding tax payable, Qty to deliver, Purchase Quotes, Reverse charged, Show balances on cash basis, Sales Invoice Totals by Customer, Early payment discount, New Exchange Rate, Any amount, and the message "Obscure mode is on. Financial figures are concealed.". May break table cells or inline text.
 - Capital Accounts Summary → "ކެޕިޓަލް އެކައުންޓަށްއައިި ބަދަލުގެ ސްޓޭޓްމަންޓް" and Import bank statement → "އިންޕޯރޓް ބެންކުު ސްޓޭޓްމަންޓް": a doubled vowel sign in each (typo).
 - Investments → "ވެސްޓްމެންޓްތައް": the first syllable is missing. Suggested: "އިންވެސްޓްމަންޓްތައް".
 
