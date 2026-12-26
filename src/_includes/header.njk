@@ -37,9 +37,9 @@
             <summary class="flex cursor-pointer list-none items-center gap-1.5 rounded-md px-2 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100" aria-label="{{ T.language }}">
                 {{ icon("globe", "h-4 w-4") }}<span class="hidden sm:inline">{{ language.native }}</span>
             </summary>
-            <ul class="absolute end-0 z-10 mt-2 max-h-[70vh] w-48 overflow-y-auto rounded-lg border border-slate-200 bg-white p-1 text-sm shadow-xl">
+            <ul class="absolute end-0 z-10 mt-2 max-h-[70vh] w-48 overflow-y-auto rounded-lg sm:w-[32rem] sm:columns-3 sm:gap-1 border border-slate-200 bg-white p-1 text-sm shadow-xl">
                 {% for version in (versions if versions.length else (collections.guides | alternates("/", false))) %}
-                <li><a href="{{ version.url }}" lang="{{ version.code }}" dir="{{ version.dir }}" class="block rounded-md px-3 py-1.5 hover:bg-indigo-50{% if version.code == lang %} font-semibold text-indigo-700{% endif %}{% if not version.exists %} text-slate-400{% endif %}">{{ version.native }}</a></li>
+                <li class="break-inside-avoid"><a href="{{ version.url }}" lang="{{ version.code }}" dir="{{ version.dir }}" class="block rounded-md px-3 py-1.5 hover:bg-indigo-50{% if version.code == lang %} font-semibold text-indigo-700{% endif %}{% if not version.exists %} text-slate-400{% endif %}">{{ version.native }}</a></li>
                 {% endfor %}
             </ul>
         </details>
