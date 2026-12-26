@@ -1,26 +1,26 @@
 ---
 title: "Buxgalterlar uchun Manager"
-description: "Ikki yoqlama yozuvni allaqachon bilsangiz, Manager nimasi bilan farq qiladi. Bosh kitob, nazorat hisobvaraqlari, yil yakuni va sizni hayron qoldirishi mumkin bo'lgan jihatlar."
-sourceHash: "4dc3ee6ed1d7"
+description: "Ikki yoqlama yozuvni allaqachon bilsangiz, Manager nimasi bilan farq qiladi va nega shunday qurilgan. Bosh kitob, nazorat hisobvaraqlari, yil yakuni va boshqalar."
+sourceHash: "4934bccc63ad"
 ---
-Agar boshqa buxgalteriya dasturlarida ishlagan bo'lsangiz, Manager'ning ko'p qismi sizga tanish tuyuladi. Ammo bir nechta loyihaviy yechimlar shu qadar boshqachaki, ularni ish boshlashdan oldin bilib olgan ma'qul. Bu sahifada ular sanab o'tilgan va batafsil ma'lumotga havolalar berilgan.
+Agar boshqa buxgalteriya dasturlarida ishlagan bo'lsangiz, Manager'ning ko'p qismi sizga tanish tuyuladi. Bir nechta narsa boshqacha ishlaydi va har birining o'z sababi bor. Bu sahifada ular nimalardan iboratligi va sizga nima berishi tushuntiriladi, loyiha ishni qayerda sizga qoldirishi ochiq aytiladi va batafsil ma'lumotga havolalar beriladi.
 
 ## Bosh kitob saqlanmaydi, u hujjatlardan hosil qilinadi
 
-Manager hujjatlarni saqlaydi: kirim kvitansiyalari, to'lovlar, hisob-fakturalar, ish haqi varaqalari, jurnal qaydlari. Bosh kitob provodkalarini esa saqlamaydi. Biror raqam kerak bo'lganda bosh kitob har safar hujjatlardan qaytadan shakllantiriladi.
+Manager hujjatlarni saqlaydi: kirim kvitansiyalari, to'lovlar, hisob-fakturalar, ish haqi varaqalari, jurnal qaydlari. Bosh kitob provodkalarini esa saqlamaydi. Biror raqam kerak bo'lganda bosh kitob har safar hujjatlardan qaytadan shakllantiriladi, shuning uchun bosh kitob bilan hujjatlar hech qachon bir-biriga zid kela olmaydi.
 
-Buning oqibatlari:
+Bu sizga nima beradi:
 
-- **Provodka qilish bosqichi ham, paketlar ham, o'tkazilmagan holat ham yo'q.** Saqlangan hujjat shu zahoti bosh kitobda bo'ladi.
-- **Tahrirlash o'tgan davr yozuvlarini qayta o'tkazadi.** Eski hisob-fakturani, inventar buyumiga biriktirilgan hisobvaraqni, mijozning nazorat hisobvarag'ini yoki soliq kodining stavkasini o'zgartirsangiz, bosh kitob tegishli barcha operatsiyalar bo'yicha, ularning dastlabki sanalarida o'zgaradi.
-- **O'chirish storno yozuvini qoldirmaydi.** Audit izi storno yozuvlari zanjiri emas, balki `History` ekranidir: unda har bir yaratish, yangilash va o'chirish oldingi va keyingi qiymatlari bilan qayd etiladi.
-- **Davrlarning yaxlitligi sizning zimmangizda.** Davr bo'yicha hisobot topshirilgach, [yopilish sanasi](/accountants/lock-date/)dan foydalaning.
+- **Saqlangan hujjat bosh kitobda bo'ladi.** Provodka qilish bosqichi ham, paketlar ham, ortidan quvishingiz kerak bo'lgan o'tkazilmagan holat ham yo'q.
+- **Xatoni u qilingan joyda tuzatasiz.** Eski hisob-fakturani, inventar buyumiga biriktirilgan hisobvaraqni, mijozning nazorat hisobvarag'ini yoki soliq kodining stavkasini tuzating, shunda tegishli har bir operatsiya o'zining dastlabki sanasida to'g'ri bo'ladi. Keyinchalik tushuntirib berish kerak bo'ladigan storno yozuvlari va qayta kiritishlar yo'q.
+- **Audit izi storno yozuvlarisiz ham to'liq.** `History` ekranida har bir yaratish, yangilash va o'chirish oldingi va keyingi qiymatlari bilan qayd etiladi.
+- **Davr qachon yakuniy bo'lishini o'zingiz hal qilasiz.** Davr bo'yicha hisobot topshirilgach, [yopilish sanasi](/accountants/lock-date/)ni belgilang, shunda o'sha sanadagi yoki undan oldingi hech narsa o'zgara olmaydi.
 
-## Yil yakunida hisobvaraqlar yopilmaydi
+## Yil yakunida yopuvchi provodka kerak emas
 
-Foyda va zarar hisobvaraqlari hech qachon kapitalga yopilmaydi. Foyda va zarar hisobvarag'iga qilingan har bir provodka ayni paytda balansdagi `Retained earnings` moddasida ham hisobga olinadi. Shu sababli istalgan sanadagi balans taqsimlanmagan foydani o'sha sanagacha bo'lgan natija bilan birga ko'rsatadi va u doim teng keladi.
+Foyda va zarar hisobvaraqlari hech qachon kapitalga yopilmaydi, chunki bunga hojat yo'q. Foyda va zarar hisobvarag'iga qilingan har bir provodka ayni paytda balansdagi `Retained earnings` moddasida ham hisobga olinadi. Shu sababli istalgan sanadagi balans taqsimlanmagan foydani o'sha sanagacha bo'lgan natija bilan birga ko'rsatadi va u doim teng keladi.
 
-Foyda va zarar hisoboti shunchaki ikki sana oralig'idagi daromad va xarajat hisobvaraqlarini jamlaydi. Yangi yil noldan boshlanadi, chunki siz yangi sanalarni tanlaysiz. Qarang: [Yil yakuni](/accountants/year-end/).
+Foyda va zarar hisoboti istalgan ikki sana oralig'idagi daromad va xarajat hisobvaraqlarini jamlaydi, shuning uchun yangi yil noldan boshlanadi, chunki siz yangi sanalarni tanlaysiz. Ishga tushiriladigan yopish tartibi yo'q, o'tgan yilga oid raqamni tuzatish kerak bo'lsa, qayta ochiladigan narsa ham yo'q. Istalgan davr bo'yicha xuddi shu tarzda hisobot olish mumkin: moliya yili, kalendar yili yoki so'nggi o'n ikki oy. Qarang: [Yil yakuni](/accountants/year-end/).
 
 ## Yordamchi kitoblar avtomatik ravishda nazorat hisobvaraqlaridir
 
@@ -30,15 +30,17 @@ Mijozlar, ta'minotchilar, bank hisobvaraqlari, xodimlar, inventar buyumlari, aso
 - Yordamchi kitob o'z nazorat hisobvarag'i bilan doim mos keladi, chunki ular aynan bir xil ma'lumotdir.
 - Qo'shimcha nazorat hisobvaraqlarini yaratib, ularga alohida mijozlar, bank hisobvaraqlari yoki aktivlarni biriktirishingiz mumkin, masalan, kredit kartani majburiyat sifatida ko'rsatish uchun. Qarang: [Nazorat hisobvaraqlari](/accountants/control-accounts/).
 
-## Hisobvaraqlar rejasi deyarli bo'sh holda boshlanadi
+## Hisobvaraqlar rejasini o'zingiz loyihalaysiz
 
-Tayyor namunaviy reja ham, hisobvaraqning «turi» maydoni ham yo'q. Hisobvaraqning tabiati uni qayerga joylashtirganingizdan kelib chiqadi: balans tomonida `Assets`, `Liabilities` yoki `Equity` ostiga yoki foyda va zarar tomonida daromad yoki xarajat guruhiga. Foyda va zarar hisobotining tuzilishini guruhlar va oraliq jamilar yordamida o'zingiz quring. Qarang: [Hisobvaraqlar rejasi](/accountants/chart-of-accounts/).
+Hisobvaraqlar rejasida qat'iy belgilangan tuzilma deyarli yo'q. Foyda va zarar hisobotining tuzilishini guruhlar, ichma-ich guruhlar va oraliq jamilar yordamida o'zingiz qurasiz, shuning uchun yalpi foyda, operatsion foyda va siz hisobotda ko'rsatadigan boshqa har qanday oraliq jami bo'lgan ko'p bosqichli hisobot shunchaki joylashtirish masalasidir. Hisobvaraqning «turi» maydoni yo'q: hisobvaraqning tabiati uni qayerga joylashtirganingizdan kelib chiqadi, balans tomonida `Assets`, `Liabilities` yoki `Equity` ostiga yoki foyda va zarar tomonida daromad yoki xarajat guruhiga. Shu sababli hisobvaraqning turi va uning hisobotlardagi o'rni bir-biriga zid kela olmaydi.
+
+Xuddi shu sababga ko'ra tayyor namunaviy reja ham yo'q. Yangi korxona bir nechtagina hisobvaraq bilan boshlanadi, nazorat hisobvaraqlari esa imkoniyatlardan foydalanilgani sari paydo bo'ladi, shuning uchun rejada qisqartirib chiqiladigan standart ro'yxat emas, balki korxonaga kerakli narsalar bo'ladi. Buning bahosi shuki, dastlabki sozlashni qo'lda bajarasiz. Qarang: [Hisobvaraqlar rejasi](/accountants/chart-of-accounts/).
 
 Hisobvaraq kodlari ixtiyoriy.
 
-## Tekshiruv xatolari o'rniga «Noma'lum» hisobvarag'i
+## To'liq bo'lmagan yozuvlar rad etilmaydi, saqlanadi va belgilanadi
 
-Manager to'liq bo'lmagan hujjatni saqlashdan bosh tortmaydi, balki uni saqlab, belgilab qo'yadi. Hisobvarag'i ko'rsatilmagan qator, debeti va krediti teng bo'lmagan jurnal qaydi yoki turkumlanmagan bank importi izohsiz qolgan summani `Suspense` hisobvarag'iga o'tkazadi. Bu hisobvaraq `Summary` yorlig'ida faqat qoldig'i bo'lgandagina ko'rinadi. Qarang: [«Noma'lum» hisobvarag'i](/accountants/suspense/).
+Manager to'liq bo'lmagan hujjatni saqlashdan bosh tortish o'rniga uni saqlab, belgilab qo'yadi. Hisobvarag'i ko'rsatilmagan qator, debeti va krediti teng bo'lmagan jurnal qaydi yoki turkumlanmagan bank importi izohsiz qolgan summani `Suspense` hisobvarag'iga o'tkazadi. Bitta tafsilot yetishmagani uchun ish hech qachon yo'qolmaydi, hisob baribir muvozanatda bo'ladi va e'tibor talab qiladigan hamma narsa bir joyda turadi. `Suspense` hisobvarag'i `Summary` yorlig'ida faqat qoldig'i bo'lgandagina ko'rinadi, shuning uchun toza yuritilgan hisobda u ko'rinmaydi. Qarang: [«Noma'lum» hisobvarag'i](/accountants/suspense/).
 
 ## Hisob hisoblash usulida yuritiladi, kassa usuli talab bo'yicha
 
@@ -50,21 +52,27 @@ Mijoz bo'yicha `Accounts receivable` hisobvarag'iga o'tkazilgan, hisob-faktura t
 
 ## Chet el valyutasi provodka bilan emas, hisobotlarda qayta baholanadi
 
-Chet el valyutasidagi qoldiqlar (bank hisobvaraqlari, mijozlar, ta'minotchilar, xodimlar, maxsus hisobvaraqlar) hisobot har safar shakllantirilganda hisobot sanasidagi yoki undan oldingi eng so'nggi valyuta kursi bo'yicha qayta hisoblanadi. Farq `Foreign exchange gains (losses)` hisobvarag'iga o'tadi. Qayta baholash bo'yicha jurnal qaydini hech qachon kiritmaysiz. Foyda va zarar hisobotida realizatsiya qilingan va realizatsiya qilinmagan summalar ajratilmaydi; realizatsiya qilingan qismini alohida hisobot ko'rsatadi. Qarang: [Kurs farqidan foyda va zararlar](/currencies/gains-and-losses/).
+Chet el valyutasidagi qoldiqlar (bank hisobvaraqlari, mijozlar, ta'minotchilar, xodimlar, maxsus hisobvaraqlar) hisobot har safar shakllantirilganda hisobot sanasidagi yoki undan oldingi eng so'nggi valyuta kursi bo'yicha qayta hisoblanadi. Farq `Foreign exchange gains (losses)` hisobvarag'iga o'tadi. Shu sababli istalgan sanadagi balans allaqachon qayta baholangan bo'ladi: oy oxirida kiritiladigan qayta baholash jurnal qaydi ham, keyingi oyda storno qilinadigan qayd ham yo'q.
 
-## Zaxiralar: uzluksiz hisob, tannarxni hisoblashni esa o'zingiz ishga tushirasiz
+Foyda va zarar hisoboti kurs farqlari bo'yicha bitta raqamni ko'rsatadi: realizatsiya qilingan va realizatsiya qilinmagan birgalikda. Jamini hisoblash tez. Ularni ajratish esa unday emas, chunki buning uchun davrdagi har bir chet el valyutasidagi operatsiyani birma-bir ko'rib chiqish kerak, shuning uchun u faqat siz so'raganingizda, alohida hisobotda hisoblanadi. Bu moliyaviy hisobotlarni tez saqlaydi, ajratish esa hisobingizdagi provodka emas, balki jamining tahlili bo'lib qoladi. Qarang: [Kurs farqidan foyda va zararlar](/currencies/gains-and-losses/).
 
-Zaxiralar hisobi uzluksiz yuritiladi. Xaridlar `Inventory on hand` hisobvarag'ining debetiga yoziladi. Sotuvlar sotilgan mahsulot tannarxini hisob-faktura sanasida, sanasi ko'rsatilgan birlik tannarxi bo'yicha o'tkazadi. Bu birlik tannarxlari avtomatik yangilanib turmaydi: siz `Inventory Cost Correction` funksiyasini ishga tushirasiz, u operatsiyalar tarixidan sirg'aluvchi o'rtacha tortilgan qiymatni hisoblab, ularni yangilaydi. Buni qilmaguningizcha, birlik tannarxi ko'rsatilmagan buyum sotuvlari nol tannarx bilan o'tkaziladi. Qarang: [Inventar tannarxini hisoblash](/inventory/costing/).
+## Zaxiralar: uzluksiz hisob, tannarx esa faqat siz aytganingizda o'zgaradi
+
+Zaxiralar hisobi uzluksiz yuritiladi. Xaridlar `Inventory on hand` hisobvarag'ining debetiga yoziladi. Sotuvlar sotilgan mahsulot tannarxini hisob-faktura sanasida, sanasi ko'rsatilgan birlik tannarxi bo'yicha o'tkazadi. Birlik tannarxlari `Inventory Cost Correction` funksiyasini ishga tushirganingizda yangilanadi: u operatsiyalar tarixidan sirg'aluvchi o'rtacha tortilgan qiymatni hisoblaydi va biror narsa saqlanishidan oldin nimani o'zgartirishni taklif qilayotganini sizga ko'rsatadi.
+
+Bu ataylab qo'yilgan qadam. Agar tannarx avtomatik qayta hisoblansa, o'tgan sana bilan kiritilgan xarid keyingi oylardagi, ehtimol, siz allaqachon hisobot topshirgan davrlardagi sotilgan mahsulot tannarxini bildirmasdan o'zgartirib yuborar edi. Ko'p tizimlar bundan qochish uchun o'tgan sana bilan kiritilgan yozuvdan keyin tannarxni hech qachon qayta hisoblamaydi, bu esa haqiqiy xatoni tuzatishga hech qanday yo'l qoldirmaydi. Manager o'tgan davrni tuzatishga imkon beradi, lekin faqat o'zingiz xohlaganingizda va o'zgarishlarni ko'rganingizdan keyin. Birlik tannarxlari saqlanadigan raqamlar bo'lgani uchun, Manager'ning yangi versiyasi tannarxni boshqacha hisoblagani uchungina hisobingiz ham o'zgarib qolmaydi.
+
+Sizdan talab qilinadigani: uni muntazam ravishda va hisobot topshirishdan oldin ishga tushiring. Buni qilmaguningizcha, birlik tannarxi ko'rsatilmagan buyum sotuvlari nol tannarx bilan o'tkaziladi. Qarang: [Inventar tannarxini hisoblash](/inventory/costing/).
 
 Miqdorlar ikki o'lchamda kuzatiladi: egalik va jismoniy joylashuv. Shu tufayli hisob-fakturasi yozilgan, ammo hali yetkazib berilmagan tovarlar ko'rinib turadi. Qarang: [Manager kuzatadigan miqdorlar](/inventory/quantities/).
 
 ## Amortizatsiya jadval bo'yicha emas, qo'lda kiritiladi
 
-Amortizatsiya avtomatik hisoblanmaydi. Ish jadvali ko'rinishidagi hisobot summalarni kamayib boruvchi qoldiq usulida hisoblaydi va siz uchun yozuvni yaratib bera oladi; qolgan barcha hollarda summani o'zingiz kiritasiz. Qarang: [Asosiy vositalar va amortizatsiya](/assets/fixed-assets/).
+Manager har bir aktiv uchun amortizatsiya jadvalini yuritmaydi va amortizatsiyani o'zicha o'tkazmaydi. Har bir davrning amortizatsiyasini o'zingiz kiritasiz, shuning uchun siz ko'rmagan hech narsa hisobga tushmaydi. Ish jadvali ko'rinishidagi hisobot summalarni kamayib boruvchi qoldiq usulida hisoblaydi va siz uchun yozuvni yaratib bera oladi; boshqa har qanday usul uchun summani o'zingiz hisoblab, kiritasiz. Aktivlar ko'p bo'lganda bu jadval bo'yicha avtomatik hisoblashdan ko'ra ko'proq ish. Qarang: [Asosiy vositalar va amortizatsiya](/assets/fixed-assets/).
 
 ## Boshlang'ich qoldiqlarning sanasi yo'q
 
-Boshlang'ich qoldiqlar `Settings` yorlig'i → `Starting Balances` bo'limida kiritiladi. Ular sanasi bor har qanday operatsiyadan oldin turadi va har biri `Retained earnings` hisobvarag'i bilan muvozanatlanadi, shuning uchun tenglashtirilishi kerak bo'lgan ochilish provodkasi yo'q. Debitorlik va kreditorlik qarzlari to'lanmagan alohida hisob-fakturalar ko'rinishida kiritiladi. Qarang: [Boshlang'ich qoldiqlar](/accountants/starting-balances/).
+Boshlang'ich qoldiqlar `Settings` yorlig'i → `Starting Balances` bo'limida kiritiladi. Ular sanasi bor har qanday operatsiyadan oldin turadi va har biri `Retained earnings` hisobvarag'i bilan muvozanatlanadi, shuning uchun tenglashtirilishi kerak bo'lgan ochilish provodkasi yo'q va ularni bo'limma-bo'lim, istalgan tartibda kiritishingiz mumkin. Debitorlik va kreditorlik qarzlari to'lanmagan alohida hisob-fakturalar ko'rinishida kiritiladi. Qarang: [Boshlang'ich qoldiqlar](/accountants/starting-balances/).
 
 ## Mijozlar bilan ishlash
 

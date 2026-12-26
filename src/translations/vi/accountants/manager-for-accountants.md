@@ -1,26 +1,26 @@
 ---
 title: "Manager dành cho kế toán viên"
-description: "Manager khác gì nếu bạn đã quen với kế toán kép. Sổ cái, tài khoản kiểm soát, cuối năm tài chính và những điều sẽ khiến bạn bất ngờ."
-sourceHash: "4dc3ee6ed1d7"
+description: "Manager khác gì nếu bạn đã quen với kế toán kép, và vì sao nó được xây dựng như vậy. Sổ cái, tài khoản kiểm soát, cuối năm tài chính và nhiều điều khác."
+sourceHash: "4934bccc63ad"
 ---
-Nếu bạn đã dùng các phần mềm kế toán khác, phần lớn Manager sẽ quen thuộc với bạn. Một vài lựa chọn thiết kế khác biệt đủ nhiều để bạn nên biết trước khi bắt đầu. Trang này liệt kê những điểm đó và dẫn đến phần chi tiết.
+Nếu bạn đã dùng các phần mềm kế toán khác, phần lớn Manager sẽ quen thuộc với bạn. Một vài thứ hoạt động khác đi, và mỗi thứ đều có lý do. Trang này giải thích đó là những gì và bạn được lợi gì từ chúng, nói thẳng thiết kế này để lại việc cho bạn ở đâu, và dẫn đến phần chi tiết.
 
 ## Sổ cái được suy ra, không được lưu trữ
 
-Manager lưu chứng từ: phiếu thu, phiếu chi, hóa đơn, phiếu trả lương, bút toán nhật ký. Manager không lưu các bút toán sổ cái. Sổ cái được tạo ra từ chứng từ mỗi khi cần đến một con số.
+Manager lưu chứng từ: phiếu thu, phiếu chi, hóa đơn, phiếu trả lương, bút toán nhật ký. Manager không lưu các bút toán sổ cái. Sổ cái được tạo ra từ chứng từ mỗi khi cần đến một con số, nên sổ cái và chứng từ không bao giờ có thể lệch nhau.
 
-Hệ quả:
+Điều này mang lại cho bạn:
 
-- **Không có bước ghi sổ, không có lô, không có trạng thái chưa ghi sổ.** Chứng từ đã lưu là đã nằm trong sổ cái.
-- **Sửa chứng từ là ghi sổ lại quá khứ.** Thay đổi một hóa đơn cũ, tài khoản gắn với một mặt hàng tồn kho, tài khoản kiểm soát của một khách hàng hay thuế suất của một mã thuế sẽ làm thay đổi sổ cái đối với mọi giao dịch bị ảnh hưởng, theo đúng ngày ban đầu.
-- **Xóa không để lại bút toán đảo.** Dấu vết kiểm toán là màn hình `History`, nơi ghi lại mọi lần tạo, cập nhật và xóa cùng giá trị trước và sau, chứ không phải một chuỗi bút toán đảo.
-- **Giữ nguyên vẹn số liệu của kỳ là việc của bạn.** Hãy dùng [ngày khóa sổ](/accountants/lock-date/) khi một kỳ đã được báo cáo.
+- **Chứng từ đã lưu là đã nằm trong sổ cái.** Không có bước ghi sổ, không có lô và không có trạng thái chưa ghi sổ nào phải theo dõi.
+- **Bạn sửa sai sót ngay tại nơi nó phát sinh.** Sửa một hóa đơn cũ, tài khoản gắn với một mặt hàng tồn kho, tài khoản kiểm soát của một khách hàng hay thuế suất của một mã thuế, và mọi giao dịch bị ảnh hưởng đều đúng theo ngày ban đầu của nó. Không có bút toán đảo và bút toán ghi lại nào phải giải thích về sau.
+- **Dấu vết kiểm toán đầy đủ mà không cần bút toán đảo.** Màn hình `History` ghi lại mọi lần tạo, cập nhật và xóa cùng giá trị trước và sau.
+- **Bạn quyết định khi nào một kỳ là chính thức.** Hãy đặt [ngày khóa sổ](/accountants/lock-date/) khi một kỳ đã được báo cáo, và không gì vào ngày đó hoặc trước đó có thể thay đổi.
 
-## Không có bút toán kết chuyển cuối năm
+## Cuối năm không cần bút toán kết chuyển
 
-Các tài khoản thu nhập và chi phí không bao giờ được kết chuyển sang vốn chủ sở hữu. Mọi khoản ghi vào tài khoản thu nhập hoặc chi phí đều đồng thời được tính vào `Retained earnings` trên bảng cân đối kế toán. Vì vậy, bảng cân đối kế toán tại bất kỳ ngày nào cũng thể hiện lợi nhuận giữ lại đã gồm kết quả kinh doanh đến ngày đó, và luôn cân đối.
+Các tài khoản thu nhập và chi phí không bao giờ được kết chuyển sang vốn chủ sở hữu, vì không cần làm vậy. Mọi khoản ghi vào tài khoản thu nhập hoặc chi phí đều đồng thời được tính vào `Retained earnings` trên bảng cân đối kế toán. Vì vậy, bảng cân đối kế toán tại bất kỳ ngày nào cũng thể hiện lợi nhuận giữ lại đã gồm kết quả kinh doanh đến ngày đó, và luôn cân đối.
 
-Báo cáo thu nhập chỉ đơn giản cộng các tài khoản thu nhập và chi phí giữa hai ngày. Năm mới bắt đầu từ số không vì bạn chọn khoảng ngày mới. Xem [Cuối năm tài chính](/accountants/year-end/).
+Báo cáo thu nhập cộng các tài khoản thu nhập và chi phí giữa hai ngày bất kỳ, nên năm mới bắt đầu từ số không vì bạn chọn khoảng ngày mới. Không có quy trình khóa sổ nào phải chạy và không có gì phải mở lại nếu một số liệu của năm trước cần sửa. Kỳ nào cũng có thể được báo cáo theo cùng cách đó: một năm tài chính, một năm dương lịch hay mười hai tháng gần nhất. Xem [Cuối năm tài chính](/accountants/year-end/).
 
 ## Sổ chi tiết tự động là tài khoản kiểm soát
 
@@ -30,15 +30,17 @@ Khách hàng, nhà cung cấp, tài khoản ngân hàng, nhân viên, mặt hàn
 - Sổ chi tiết luôn khớp với tài khoản kiểm soát của nó, vì cả hai là cùng một dữ liệu.
 - Bạn có thể tạo thêm tài khoản kiểm soát và gán từng khách hàng, tài khoản ngân hàng hoặc tài sản vào đó, ví dụ để trình bày thẻ tín dụng là một khoản nợ phải trả. Xem [Tài khoản kiểm soát](/accountants/control-accounts/).
 
-## Sơ đồ tài khoản ban đầu gần như trống
+## Sơ đồ tài khoản do bạn tự thiết kế
 
-Không có sơ đồ tài khoản mẫu và không có trường “loại” tài khoản. Bản chất của một tài khoản được quyết định bởi nơi bạn đặt nó: ở phía bảng cân đối kế toán, dưới `Assets`, `Liabilities` hoặc `Equity`, hoặc ở phía báo cáo thu nhập, trong một nhóm thu nhập hay nhóm chi phí. Bạn tự xây dựng bố cục báo cáo thu nhập bằng các nhóm và dòng tổng phụ. Xem [Sơ đồ tài khoản](/accountants/chart-of-accounts/).
+Sơ đồ tài khoản hầu như không có cấu trúc cố định. Bạn tự xây dựng bố cục báo cáo thu nhập bằng các nhóm, nhóm lồng nhau và dòng tổng phụ, nên một báo cáo nhiều bước có lợi nhuận gộp, lợi nhuận hoạt động và bất kỳ dòng tổng phụ nào khác mà bạn báo cáo chỉ là chuyện sắp xếp. Không có trường “loại” tài khoản: bản chất của một tài khoản được quyết định bởi nơi bạn đặt nó, ở phía bảng cân đối kế toán, dưới `Assets`, `Liabilities` hoặc `Equity`, hoặc ở phía báo cáo thu nhập, trong một nhóm thu nhập hay nhóm chi phí. Vì vậy, loại của một tài khoản và vị trí của nó trên các báo cáo không thể lệch nhau.
+
+Cũng vì lý do đó mà không có sơ đồ tài khoản mẫu. Một doanh nghiệp mới bắt đầu chỉ với vài tài khoản, và các tài khoản kiểm soát xuất hiện khi các tính năng được dùng đến, nên sơ đồ chứa những gì doanh nghiệp cần thay vì một danh sách mặc định phải cắt tỉa. Cái giá là việc thiết lập ban đầu do bạn làm thủ công. Xem [Sơ đồ tài khoản](/accountants/chart-of-accounts/).
 
 Mã tài khoản là tùy chọn.
 
-## Tài khoản “Đang đợi” thay cho báo lỗi kiểm tra dữ liệu
+## Mục nhập chưa hoàn chỉnh được lưu và đánh dấu, không bị từ chối
 
-Manager ưu tiên lưu một chứng từ chưa hoàn chỉnh rồi đánh dấu nó, thay vì từ chối lưu. Một dòng không có tài khoản, một bút toán nhật ký không cân, hay một giao dịch ngân hàng nhập vào mà chưa phân loại sẽ ghi số tiền chưa được giải thích vào `Suspense` (tài khoản tạm treo). Tài khoản này chỉ hiện trên thẻ `Summary` khi có số dư. Xem [Tài khoản “Đang đợi”](/accountants/suspense/).
+Manager lưu một chứng từ chưa hoàn chỉnh rồi đánh dấu nó, thay vì từ chối lưu. Một dòng không có tài khoản, một bút toán nhật ký không cân, hay một giao dịch ngân hàng nhập vào mà chưa phân loại sẽ ghi số tiền chưa được giải thích vào `Suspense` (tài khoản tạm treo). Công việc không bao giờ bị mất vì thiếu một chi tiết, sổ sách vẫn cân, và mọi thứ cần xử lý nằm ở một chỗ. `Suspense` chỉ hiện trên thẻ `Summary` khi có số dư, nên một bộ sổ sạch không hiển thị nó. Xem [Tài khoản “Đang đợi”](/accountants/suspense/).
 
 ## Sổ sách theo cơ sở dồn tích, cơ sở tiền mặt khi cần
 
@@ -50,21 +52,27 @@ Một phiếu thu ghi vào `Accounts receivable` cho một khách hàng mà khô
 
 ## Ngoại tệ được đánh giá lại trong báo cáo, không bao giờ bằng bút toán
 
-Số dư ngoại tệ (tài khoản ngân hàng, khách hàng, nhà cung cấp, nhân viên, tài khoản đặc biệt) được quy đổi lại theo tỷ giá mới nhất vào hoặc trước ngày báo cáo, mỗi lần báo cáo được lập. Chênh lệch được đưa vào `Foreign exchange gains (losses)`. Bạn không bao giờ ghi bút toán đánh giá lại. Báo cáo thu nhập không tách phần đã thực hiện và phần chưa thực hiện; một báo cáo riêng cho biết phần đã thực hiện. Xem [Lãi và lỗ chênh lệch tỷ giá](/currencies/gains-and-losses/).
+Số dư ngoại tệ (tài khoản ngân hàng, khách hàng, nhà cung cấp, nhân viên, tài khoản đặc biệt) được quy đổi lại theo tỷ giá mới nhất vào hoặc trước ngày báo cáo, mỗi lần báo cáo được lập. Chênh lệch được đưa vào `Foreign exchange gains (losses)`. Vì vậy, bảng cân đối kế toán tại bất kỳ ngày nào cũng đã được đánh giá lại: không có bút toán đánh giá lại cuối tháng nào phải ghi và không có bút toán nào phải đảo vào tháng sau.
 
-## Hàng tồn kho: kê khai thường xuyên, với một bước tính giá do bạn chạy
+Báo cáo thu nhập thể hiện một con số cho chênh lệch tỷ giá, gồm cả phần đã thực hiện và phần chưa thực hiện. Tổng số thì tính nhanh. Phần tách thì không, vì phải đi qua từng giao dịch ngoại tệ trong kỳ, nên nó chỉ được tính khi bạn yêu cầu, trong một báo cáo riêng. Nhờ vậy các báo cáo tài chính chạy nhanh, và phần tách vẫn là một phân tích về tổng số chứ không phải một bút toán trong sổ sách của bạn. Xem [Lãi và lỗ chênh lệch tỷ giá](/currencies/gains-and-losses/).
 
-Hàng tồn kho được theo dõi theo phương pháp kê khai thường xuyên. Mua hàng ghi Nợ `Inventory on hand`. Bán hàng ghi nhận giá vốn hàng bán vào ngày hóa đơn theo một chi phí đơn vị có ngày hiệu lực. Các chi phí đơn vị đó không được duy trì tự động: bạn chạy `Inventory Cost Correction`, chức năng này tính giá bình quân gia quyền di động từ lịch sử giao dịch và cập nhật chúng. Cho đến khi bạn làm việc đó, việc bán một mặt hàng chưa có chi phí đơn vị sẽ ghi nhận giá vốn bằng không. Xem [Tính giá hàng tồn kho](/inventory/costing/).
+## Hàng tồn kho: kê khai thường xuyên, và chi phí chỉ thay đổi khi bạn yêu cầu
+
+Hàng tồn kho được theo dõi theo phương pháp kê khai thường xuyên. Mua hàng ghi Nợ `Inventory on hand`. Bán hàng ghi nhận giá vốn hàng bán vào ngày hóa đơn theo một chi phí đơn vị có ngày hiệu lực. Chi phí đơn vị được cập nhật khi bạn chạy `Inventory Cost Correction`, chức năng này tính giá bình quân gia quyền di động từ lịch sử giao dịch và cho bạn thấy những gì nó đề xuất thay đổi trước khi bất cứ thứ gì được lưu.
+
+Đây là một bước có chủ ý. Nếu chi phí được tính lại tự động, một lần mua hàng ghi lùi ngày sẽ âm thầm làm thay đổi giá vốn hàng bán của các tháng sau đó, có thể ở cả những kỳ bạn đã báo cáo. Nhiều hệ thống tránh điều đó bằng cách không bao giờ tính lại chi phí sau một bút toán ghi lùi ngày, khiến bạn không có cách nào sửa một sai sót thật sự. Manager cho phép bạn sửa hồi tố, nhưng chỉ khi bạn chọn làm vậy và sau khi bạn đã xem các thay đổi. Vì chi phí đơn vị là những con số được lưu, sổ sách của bạn cũng không xê dịch chỉ vì một phiên bản Manager mới tính chi phí theo cách khác.
+
+Điều nó đòi hỏi ở bạn: chạy nó thường xuyên, và trước khi lập báo cáo. Cho đến khi bạn làm việc đó, việc bán một mặt hàng chưa có chi phí đơn vị sẽ ghi nhận giá vốn bằng không. Xem [Tính giá hàng tồn kho](/inventory/costing/).
 
 Số lượng được theo dõi theo hai chiều, quyền sở hữu và vị trí thực tế, nhờ đó bạn thấy được hàng đã xuất hóa đơn nhưng chưa giao. Xem [Các loại số lượng Manager theo dõi](/inventory/quantities/).
 
 ## Khấu hao được nhập vào, không được lên lịch
 
-Không có chức năng chạy khấu hao tự động. Một báo cáo dạng bảng tính sẽ tính số khấu hao theo phương pháp số dư giảm dần và có thể tạo bút toán cho bạn; các trường hợp khác bạn nhập theo số tiền. Xem [Tài sản cố định và khấu hao](/assets/fixed-assets/).
+Manager không lưu lịch khấu hao cho từng tài sản và không tự ghi sổ khấu hao. Bạn nhập khấu hao của từng kỳ, nên không có gì vào sổ sách mà bạn chưa thấy. Một báo cáo dạng bảng tính sẽ tính số khấu hao theo phương pháp số dư giảm dần và có thể tạo bút toán cho bạn; với bất kỳ phương pháp nào khác, bạn tự tính số tiền rồi nhập vào. Khi có nhiều tài sản, cách này tốn công hơn một lần chạy theo lịch. Xem [Tài sản cố định và khấu hao](/assets/fixed-assets/).
 
 ## Số dư đầu kỳ không có ngày
 
-Số dư đầu kỳ được nhập trong `Settings` → `Starting Balances`. Chúng nằm trước mọi giao dịch có ngày và mỗi số dư đều được đối ứng với `Retained earnings`, nên không có bút toán mở sổ nào phải làm cho cân. Các khoản phải thu và phải trả được đưa vào dưới dạng từng hóa đơn chưa thanh toán. Xem [Số dư đầu kỳ](/accountants/starting-balances/).
+Số dư đầu kỳ được nhập trong `Settings` → `Starting Balances`. Chúng nằm trước mọi giao dịch có ngày và mỗi số dư đều được đối ứng với `Retained earnings`, nên không có bút toán mở sổ nào phải làm cho cân và bạn có thể nhập từng phần một, theo bất kỳ thứ tự nào. Các khoản phải thu và phải trả được đưa vào dưới dạng từng hóa đơn chưa thanh toán. Xem [Số dư đầu kỳ](/accountants/starting-balances/).
 
 ## Làm việc với khách hàng của bạn
 

@@ -1,26 +1,26 @@
 ---
 title: "Manager pour les comptables"
-description: "Ce qui distingue Manager si vous connaissez déjà la comptabilité en partie double. Le grand livre, les comptes de contrôle, la fin d'exercice et ce qui risque de vous surprendre."
-sourceHash: "4dc3ee6ed1d7"
+description: "Ce qui distingue Manager si vous connaissez déjà la comptabilité en partie double, et pourquoi il est conçu ainsi. Le grand livre, les comptes de contrôle, la fin d'exercice et plus encore."
+sourceHash: "4934bccc63ad"
 ---
-Si vous avez utilisé d'autres logiciels de comptabilité, l'essentiel de Manager vous semblera familier. Quelques choix de conception sont toutefois assez différents pour qu'il vaille la peine de les connaître avant de commencer. Cette page les énumère et renvoie aux explications détaillées.
+Si vous avez utilisé d'autres logiciels de comptabilité, l'essentiel de Manager vous semblera familier. Quelques éléments fonctionnent différemment, chacun pour une raison. Cette page explique lesquels et ce que vous y gagnez, dit clairement où la conception vous laisse du travail, et renvoie aux explications détaillées.
 
 ## Le grand livre est calculé, pas enregistré
 
-Manager enregistre des documents : reçus, paiements, factures, fiches de salaire, entrées du journal. Il n'enregistre pas d'écritures de grand livre. Le grand livre est généré à partir des documents chaque fois qu'un chiffre est nécessaire.
+Manager enregistre des documents : reçus, paiements, factures, fiches de salaire, entrées du journal. Il n'enregistre pas d'écritures de grand livre. Le grand livre est généré à partir des documents chaque fois qu'un chiffre est nécessaire, de sorte que le grand livre et les documents ne peuvent jamais diverger.
 
-Conséquences :
+Ce que vous y gagnez :
 
-- **Pas d'étape de validation, pas de lots, pas d'état « non comptabilisé ».** Un document enregistré est dans le grand livre.
-- **Une modification recalcule le passé.** Modifier une ancienne facture, le compte associé à un item d'inventaire, le compte de contrôle d'un client ou le taux d'un code de taxation modifie le grand livre pour toutes les transactions concernées, à leurs dates d'origine.
-- **Une suppression ne laisse aucune écriture de contrepassation.** La piste d'audit est l'écran `History`, qui consigne chaque création, modification et suppression avec les valeurs avant et après, et non une chaîne de contrepassations.
-- **L'intégrité des périodes relève de vous.** Utilisez la [date de verrouillage](/accountants/lock-date/) dès qu'une période a fait l'objet d'une déclaration ou d'un rapport.
+- **Un document enregistré est dans le grand livre.** Il n'y a ni étape de validation, ni lots, ni état « non comptabilisé » à surveiller.
+- **Vous corrigez une erreur là où elle a été commise.** Corrigez une ancienne facture, le compte associé à un item d'inventaire, le compte de contrôle d'un client ou le taux d'un code de taxation, et chaque transaction concernée est juste à sa date d'origine. Il n'y a ni contrepassations ni ressaisies à expliquer plus tard.
+- **La piste d'audit est complète sans écritures de contrepassation.** L'écran `History` consigne chaque création, modification et suppression avec les valeurs avant et après.
+- **Vous décidez quand une période est définitive.** Fixez la [date de verrouillage](/accountants/lock-date/) dès qu'une période a fait l'objet d'une déclaration ou d'un rapport, et plus rien ne peut changer à cette date ou avant.
 
-## Il n'y a pas de clôture d'exercice
+## La fin d'exercice ne demande aucune écriture de clôture
 
-Les comptes de résultat ne sont jamais soldés dans les capitaux propres. Chaque écriture sur un compte de résultat est, au même instant, comptée dans `Retained earnings` au bilan. Un bilan établi à n'importe quelle date présente donc les bénéfices non distribués, résultat jusqu'à cette date compris, et il est toujours équilibré.
+Les comptes de résultat ne sont jamais soldés dans les capitaux propres, parce que ce n'est pas nécessaire. Chaque écriture sur un compte de résultat est, au même instant, comptée dans `Retained earnings` au bilan. Un bilan établi à n'importe quelle date présente donc les bénéfices non distribués, résultat jusqu'à cette date compris, et il est toujours équilibré.
 
-Un compte de résultat se contente d'additionner les comptes de revenus et de dépenses entre deux dates. Un nouvel exercice repart de zéro parce que vous choisissez de nouvelles dates. Voir [Fin d'exercice](/accountants/year-end/).
+Un compte de résultat additionne les comptes de revenus et de dépenses entre deux dates quelconques, si bien qu'un nouvel exercice repart de zéro parce que vous choisissez de nouvelles dates. Il n'y a aucune procédure de clôture à lancer et rien à rouvrir si un chiffre d'un exercice antérieur doit être corrigé. Toute période se présente de la même manière : un exercice, une année civile ou les douze derniers mois. Voir [Fin d'exercice](/accountants/year-end/).
 
 ## Les livres auxiliaires sont des comptes de contrôle, automatiquement
 
@@ -30,15 +30,17 @@ Les clients, les fournisseurs, les comptes bancaires, les employés, les items d
 - Le livre auxiliaire concorde toujours avec son compte de contrôle, puisqu'il s'agit des mêmes données.
 - Vous pouvez créer des comptes de contrôle supplémentaires et leur affecter individuellement des clients, des comptes bancaires ou des immobilisations, par exemple pour présenter une carte de crédit au passif. Voir [Comptes de contrôle](/accountants/control-accounts/).
 
-## La liste des comptes est presque vide au départ
+## La liste des comptes, c'est vous qui la concevez
 
-Il n'y a ni plan de comptes modèle ni champ « type » de compte. La nature d'un compte découle de l'endroit où vous le placez : du côté du bilan, sous `Assets`, `Liabilities` ou `Equity`, ou du côté du compte de résultat, dans un groupe de revenu ou de dépense. Vous construisez vous-même la présentation du compte de résultat à l'aide de groupes et de sous-totaux. Voir [Liste des comptes](/accountants/chart-of-accounts/).
+La liste des comptes n'a presque aucune structure imposée. Vous construisez vous-même la présentation du compte de résultat à l'aide de groupes, de groupes imbriqués et de sous-totaux, si bien qu'un compte de résultat à plusieurs niveaux, avec la marge brute, le résultat d'exploitation et tout autre sous-total que vous présentez, n'est qu'une question d'agencement. Il n'y a pas de champ « type » de compte : la nature d'un compte découle de l'endroit où vous le placez, du côté du bilan, sous `Assets`, `Liabilities` ou `Equity`, ou du côté du compte de résultat, dans un groupe de revenu ou de dépense. Le type d'un compte et sa place dans les états ne peuvent donc pas se contredire.
+
+Pour la même raison, il n'y a pas de plan de comptes modèle. Une nouvelle entreprise démarre avec quelques comptes seulement, et les comptes de contrôle apparaissent à mesure que les fonctions sont utilisées, de sorte que la liste contient ce dont l'entreprise a besoin plutôt qu'une liste par défaut à élaguer. En contrepartie, la mise en place initiale est un travail que vous faites à la main. Voir [Liste des comptes](/accountants/chart-of-accounts/).
 
 Les codes de compte sont facultatifs.
 
-## Un compte d'attente plutôt que des erreurs de validation
+## Les saisies incomplètes sont enregistrées et signalées, pas refusées
 
-Manager préfère enregistrer un document incomplet et le signaler plutôt que de refuser de l'enregistrer. Une ligne sans compte, une entrée du journal déséquilibrée ou une importation bancaire non catégorisée porte le montant inexpliqué dans `Suspense`, qui n'apparaît dans l'onglet `Summary` que lorsqu'il présente un solde. Voir [Le compte d'attente](/accountants/suspense/).
+Manager enregistre un document incomplet et le signale au lieu de refuser de l'enregistrer. Une ligne sans compte, une entrée du journal déséquilibrée ou une importation bancaire non catégorisée porte le montant inexpliqué dans `Suspense`. Aucun travail n'est perdu parce qu'un détail manque, les livres restent équilibrés et tout ce qui demande votre attention se trouve au même endroit. `Suspense` n'apparaît dans l'onglet `Summary` que lorsqu'il présente un solde, si bien que des livres en ordre ne l'affichent pas. Voir [Le compte d'attente](/accountants/suspense/).
 
 ## Des livres en comptabilité d'exercice, la comptabilité de caisse à la demande
 
@@ -50,21 +52,27 @@ Un reçu imputé à `Accounts receivable` pour un client, sans facture sélectio
 
 ## Les devises étrangères sont réévaluées dans les rapports, jamais par une écriture
 
-Les soldes en devise étrangère (comptes bancaires, clients, fournisseurs, employés, comptes spéciaux) sont convertis au dernier taux de change connu à la date du rapport ou avant, chaque fois qu'un rapport est généré. L'écart va dans `Foreign exchange gains (losses)`. Vous ne passez jamais d'écriture de réévaluation. Les montants réalisés et latents ne sont pas séparés dans le compte de résultat ; un rapport distinct donne la partie réalisée. Voir [Gains et pertes de change](/currencies/gains-and-losses/).
+Les soldes en devise étrangère (comptes bancaires, clients, fournisseurs, employés, comptes spéciaux) sont convertis au dernier taux de change connu à la date du rapport ou avant, chaque fois qu'un rapport est généré. L'écart va dans `Foreign exchange gains (losses)`. Un bilan établi à n'importe quelle date est donc déjà réévalué : il n'y a aucune écriture de réévaluation de fin de mois à passer, ni aucune à contrepasser le mois suivant.
 
-## Stocks : inventaire permanent, avec une étape de calcul des coûts que vous lancez
+Le compte de résultat présente un seul chiffre pour les écarts de change, réalisés et latents confondus. Le total se calcule rapidement. La ventilation, non, car elle oblige à parcourir une à une toutes les transactions en devise étrangère de la période ; elle n'est donc calculée que lorsque vous la demandez, dans un rapport distinct. Les états financiers restent ainsi rapides, et la ventilation demeure une analyse du total, pas une écriture dans vos livres. Voir [Gains et pertes de change](/currencies/gains-and-losses/).
 
-Les stocks sont tenus en inventaire permanent. Les achats débitent `Inventory on hand`. Les ventes comptabilisent le coût des ventes à la date de la facture à partir d'un coût unitaire daté. Ces coûts unitaires ne sont pas tenus à jour automatiquement : vous lancez `Inventory Cost Correction`, qui calcule un coût moyen pondéré mobile à partir de l'historique des transactions et les met à jour. Tant que vous ne l'avez pas fait, les ventes d'un item sans coût unitaire comptabilisent un coût nul. Voir [Coût de l'inventaire](/inventory/costing/).
+## Stocks : inventaire permanent, et les coûts ne changent que lorsque vous le décidez
+
+Les stocks sont tenus en inventaire permanent. Les achats débitent `Inventory on hand`. Les ventes comptabilisent le coût des ventes à la date de la facture à partir d'un coût unitaire daté. Les coûts unitaires sont mis à jour lorsque vous lancez `Inventory Cost Correction`, qui calcule un coût moyen pondéré mobile à partir de l'historique des transactions et vous montre ce qu'il propose de modifier avant que quoi que ce soit ne soit enregistré.
+
+Cette étape est voulue. Si les coûts étaient recalculés automatiquement, un achat antidaté modifierait sans bruit le coût des ventes des mois suivants, éventuellement dans des périodes pour lesquelles vous avez déjà établi vos rapports. Beaucoup de systèmes évitent cela en ne recalculant jamais les coûts après une saisie antidatée, ce qui ne vous laisse aucun moyen de rectifier une véritable erreur. Manager vous permet de corriger rétroactivement, mais seulement quand vous le décidez et après avoir vu les modifications. Comme les coûts unitaires sont des chiffres enregistrés, vos livres ne bougent pas non plus du seul fait qu'une nouvelle version de Manager calcule le coût différemment.
+
+Ce que cela vous demande : lancez-la régulièrement, et avant d'établir vos rapports. Tant que vous ne l'avez pas fait, les ventes d'un item sans coût unitaire comptabilisent un coût nul. Voir [Coût de l'inventaire](/inventory/costing/).
 
 Les quantités sont suivies selon deux dimensions, la propriété et la localisation physique, de sorte que les marchandises facturées mais non livrées restent visibles. Voir [Les quantités suivies par Manager](/inventory/quantities/).
 
 ## L'amortissement se saisit, il n'est pas planifié
 
-Il n'y a pas de calcul automatique des amortissements. Un rapport de travail calcule les montants selon la méthode dégressive et peut créer l'entrée pour vous ; dans tous les autres cas, vous saisissez le montant vous-même. Voir [Immobilisations corporelles et amortissement](/assets/fixed-assets/).
+Manager ne tient pas de plan d'amortissement pour chaque immobilisation et ne comptabilise pas l'amortissement de lui-même. Vous saisissez l'amortissement de chaque période, si bien que rien n'arrive dans les livres sans que vous l'ayez vu. Un rapport de travail calcule les montants selon la méthode dégressive et peut créer l'entrée pour vous ; pour toute autre méthode, vous calculez le montant et vous le saisissez. Avec de nombreuses immobilisations, c'est plus de travail qu'un traitement planifié. Voir [Immobilisations corporelles et amortissement](/assets/fixed-assets/).
 
 ## Les soldes d'ouverture n'ont pas de date
 
-Les soldes d'ouverture se saisissent sous `Settings` → `Starting Balances`. Ils se placent avant toute transaction datée et chacun a pour contrepartie `Retained earnings`, si bien qu'il n'y a aucune écriture d'ouverture à équilibrer. Les créances et les dettes sont reprises sous forme de factures impayées individuelles. Voir [Soldes d'ouverture](/accountants/starting-balances/).
+Les soldes d'ouverture se saisissent sous `Settings` → `Starting Balances`. Ils se placent avant toute transaction datée et chacun a pour contrepartie `Retained earnings`, si bien qu'il n'y a aucune écriture d'ouverture à équilibrer et que vous pouvez les saisir une section à la fois, dans n'importe quel ordre. Les créances et les dettes sont reprises sous forme de factures impayées individuelles. Voir [Soldes d'ouverture](/accountants/starting-balances/).
 
 ## Travailler avec des clients
 

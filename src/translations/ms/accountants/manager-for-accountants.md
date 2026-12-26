@@ -1,26 +1,26 @@
 ---
 title: "Manager untuk akauntan"
-description: "Apa yang berbeza tentang Manager jika anda sudah memahami catatan bergu. Lejar, akaun kawalan, akhir tahun dan perkara yang akan mengejutkan anda."
-sourceHash: "4dc3ee6ed1d7"
+description: "Apa yang berbeza tentang Manager jika anda sudah memahami catatan bergu, dan mengapa ia dibina sedemikian. Lejar, akaun kawalan, akhir tahun dan banyak lagi."
+sourceHash: "4934bccc63ad"
 ---
-Jika anda pernah menggunakan perisian perakaunan lain, sebahagian besar Manager akan terasa biasa. Beberapa keputusan reka bentuknya cukup berbeza sehingga wajar diketahui sebelum anda bermula. Halaman ini menyenaraikannya dan memberikan pautan kepada butiran lanjut.
+Jika anda pernah menggunakan perisian perakaunan lain, sebahagian besar Manager akan terasa biasa. Beberapa perkara berfungsi secara berbeza, masing-masing bersebab. Halaman ini menerangkan perkara-perkara itu dan manfaat yang anda peroleh daripadanya, menyatakan dengan terus terang di mana reka bentuk ini meninggalkan kerja kepada anda, dan memberikan pautan kepada butiran lanjut.
 
 ## Lejar dijana, bukan disimpan
 
-Manager menyimpan dokumen: resit, bayaran, invois, penyata gaji, catatan jurnal. Manager tidak menyimpan catatan pos lejar am. Lejar dijana daripada dokumen setiap kali sesuatu angka diperlukan.
+Manager menyimpan dokumen: resit, bayaran, invois, penyata gaji, catatan jurnal. Manager tidak menyimpan catatan pos lejar am. Lejar dijana daripada dokumen setiap kali sesuatu angka diperlukan, jadi lejar dan dokumen tidak mungkin bercanggah.
 
-Akibatnya:
+Manfaatnya kepada anda:
 
-- **Tiada langkah pengeposan, tiada kelompok, tiada status belum dipos.** Dokumen yang disimpan sudah berada dalam lejar.
-- **Suntingan mengepos semula sejarah.** Mengubah invois lama, akaun di sebalik sesuatu item inventori, akaun kawalan pelanggan atau kadar sesuatu kod cukai akan mengubah lejar bagi setiap transaksi yang terlibat, pada tarikh asalnya.
-- **Pemadaman tidak meninggalkan catatan pembalikan.** Jejak audit ialah skrin `History`, yang merekodkan setiap penciptaan, pengemaskinian dan pemadaman berserta nilai sebelum dan selepas, bukannya rantaian catatan pembalikan.
-- **Keutuhan tempoh ialah tanggungjawab anda.** Gunakan [tarikh kunci](/accountants/lock-date/) sebaik sahaja sesuatu tempoh telah dilaporkan.
+- **Dokumen yang disimpan berada dalam lejar.** Tiada langkah pengeposan, tiada kelompok dan tiada status belum dipos yang perlu dikejar.
+- **Anda membetulkan kesilapan di tempat kesilapan itu dibuat.** Betulkan invois lama, akaun di sebalik sesuatu item inventori, akaun kawalan pelanggan atau kadar sesuatu kod cukai, dan setiap transaksi yang terlibat menjadi betul pada tarikh asalnya. Tiada pembalikan dan catatan semula yang perlu dijelaskan kemudian.
+- **Jejak audit lengkap tanpa catatan pembalikan.** Skrin `History` merekodkan setiap penciptaan, pengemaskinian dan pemadaman berserta nilai sebelum dan selepas.
+- **Anda yang menentukan bila sesuatu tempoh muktamad.** Tetapkan [tarikh kunci](/accountants/lock-date/) sebaik sahaja sesuatu tempoh telah dilaporkan, dan tiada apa-apa pada atau sebelum tarikh itu boleh berubah.
 
-## Tiada penutupan akhir tahun
+## Akhir tahun tidak memerlukan catatan penutup
 
-Akaun untung rugi tidak pernah ditutup ke ekuiti. Setiap catatan pos ke akaun untung rugi, pada saat yang sama, dikira dalam `Retained earnings` pada kunci kira-kira. Oleh itu, kunci kira-kira pada mana-mana tarikh menunjukkan perdapatan terkumpul termasuk keputusan sehingga tarikh itu, dan kunci kira-kira itu sentiasa seimbang.
+Akaun untung rugi tidak pernah ditutup ke ekuiti, kerana tidak perlu. Setiap catatan pos ke akaun untung rugi, pada saat yang sama, dikira dalam `Retained earnings` pada kunci kira-kira. Oleh itu, kunci kira-kira pada mana-mana tarikh menunjukkan perdapatan terkumpul termasuk keputusan sehingga tarikh itu, dan kunci kira-kira itu sentiasa seimbang.
 
-Penyata untung rugi hanya menjumlahkan akaun pendapatan dan perbelanjaan di antara dua tarikh. Tahun baharu bermula daripada sifar kerana anda memilih tarikh baharu. Lihat [Akhir tahun](/accountants/year-end/).
+Penyata untung rugi menjumlahkan akaun pendapatan dan perbelanjaan di antara mana-mana dua tarikh, jadi tahun baharu bermula daripada sifar kerana anda memilih tarikh baharu. Tiada rutin penutupan yang perlu dijalankan dan tiada apa-apa yang perlu dibuka semula jika angka tahun sebelumnya perlu dibetulkan. Mana-mana tempoh boleh dilaporkan dengan cara yang sama: tahun kewangan, tahun kalendar atau dua belas bulan terakhir. Lihat [Akhir tahun](/accountants/year-end/).
 
 ## Lejar subsidiari ialah akaun kawalan, secara automatik
 
@@ -30,15 +30,17 @@ Pelanggan, pembekal, akaun bank, pekerja, item inventori, aset tetap, pelaburan,
 - Lejar subsidiari sentiasa sepadan dengan akaun kawalannya, kerana kedua-duanya ialah data yang sama.
 - Anda boleh mencipta akaun kawalan tambahan dan menetapkan pelanggan, akaun bank atau aset tertentu kepadanya, contohnya untuk menunjukkan kad kredit sebagai liabiliti. Lihat [Akaun kawalan](/accountants/control-accounts/).
 
-## Carta akaun bermula hampir kosong
+## Carta akaun untuk anda reka sendiri
 
-Tiada carta templat dan tiada medan “jenis” akaun. Sifat sesuatu akaun ditentukan oleh tempat anda meletakkannya: di bahagian kunci kira-kira di bawah `Assets`, `Liabilities` atau `Equity`, atau di bahagian untung rugi dalam kumpulan pendapatan atau perbelanjaan. Anda membina sendiri susun atur untung rugi dengan kumpulan dan jumlah kecil. Lihat [Carta akaun](/accountants/chart-of-accounts/).
+Carta akaun hampir tiada struktur tetap. Anda membina sendiri susun atur untung rugi dengan kumpulan, kumpulan bersarang dan jumlah kecil, jadi penyata berbilang langkah dengan untung kasar, untung operasi dan apa-apa jumlah kecil lain yang anda laporkan hanyalah soal susunan. Tiada medan “jenis” akaun: sifat sesuatu akaun ditentukan oleh tempat anda meletakkannya, di bahagian kunci kira-kira di bawah `Assets`, `Liabilities` atau `Equity`, atau di bahagian untung rugi dalam kumpulan pendapatan atau perbelanjaan. Oleh itu, jenis sesuatu akaun dan tempatnya dalam penyata tidak mungkin bercanggah.
+
+Atas sebab yang sama, tiada carta templat. Perniagaan baharu bermula dengan beberapa akaun sahaja, dan akaun kawalan muncul apabila ciri-ciri digunakan, jadi carta itu mengandungi apa yang diperlukan oleh perniagaan, bukannya senarai lalai yang perlu dicantas. Harganya ialah persediaan awal merupakan kerja yang anda lakukan dengan tangan. Lihat [Carta akaun](/accountants/chart-of-accounts/).
 
 Kod akaun adalah pilihan.
 
-## Akaun Tergantung menggantikan ralat pengesahan
+## Catatan yang belum lengkap disimpan dan ditandakan, bukan ditolak
 
-Manager lebih suka menyimpan dokumen yang belum lengkap dan menandakannya daripada enggan menyimpannya. Baris tanpa akaun, catatan jurnal yang tidak seimbang atau import bank yang belum dikategorikan akan mengepos amaun yang tidak dapat dijelaskan ke `Suspense`, yang muncul pada tab `Summary` hanya apabila akaun itu berbaki. Lihat [Akaun Tergantung](/accountants/suspense/).
+Manager menyimpan dokumen yang belum lengkap dan menandakannya, bukannya enggan menyimpannya. Baris tanpa akaun, catatan jurnal yang tidak seimbang atau import bank yang belum dikategorikan akan mengepos amaun yang tidak dapat dijelaskan ke `Suspense`. Kerja tidak sekali-kali hilang kerana satu butiran tiada, buku tetap seimbang, dan semua yang memerlukan perhatian berada di satu tempat. `Suspense` muncul pada tab `Summary` hanya apabila akaun itu berbaki, jadi buku yang bersih tidak menunjukkannya. Lihat [Akaun Tergantung](/accountants/suspense/).
 
 ## Buku asas akruan, asas tunai apabila diperlukan
 
@@ -50,21 +52,27 @@ Resit yang dipos ke `Accounts receivable` bagi seorang pelanggan, tanpa invois d
 
 ## Mata wang asing dinilai semula dalam laporan, tidak sekali-kali melalui catatan
 
-Baki mata wang asing (akaun bank, pelanggan, pembekal, pekerja, akaun khas) dinyatakan semula pada kadar tukaran terkini pada atau sebelum tarikh laporan setiap kali laporan dijana. Perbezaannya masuk ke `Foreign exchange gains (losses)`. Anda tidak perlu mengepos jurnal penilaian semula. Amaun terealisasi dan belum terealisasi tidak diasingkan dalam penyata untung rugi; satu laporan berasingan memberikan bahagian yang terealisasi. Lihat [Keuntungan dan kerugian mata wang](/currencies/gains-and-losses/).
+Baki mata wang asing (akaun bank, pelanggan, pembekal, pekerja, akaun khas) dinyatakan semula pada kadar tukaran terkini pada atau sebelum tarikh laporan setiap kali laporan dijana. Perbezaannya masuk ke `Foreign exchange gains (losses)`. Oleh itu, kunci kira-kira pada mana-mana tarikh sudah pun dinilai semula: tiada jurnal penilaian semula hujung bulan yang perlu dipos dan tiada yang perlu dibalikkan pada bulan berikutnya.
 
-## Inventori: berterusan, dengan langkah pengekosan yang anda jalankan
+Penyata untung rugi menunjukkan satu angka bagi perbezaan tukaran, terealisasi dan belum terealisasi bersama-sama. Jumlahnya cepat dikira. Pecahannya tidak, kerana ia bermaksud meneliti setiap transaksi mata wang asing dalam tempoh itu satu demi satu, jadi pecahan itu dikira hanya apabila anda memintanya, dalam satu laporan berasingan. Ini memastikan penyata kewangan kekal pantas, dan pecahan itu kekal sebagai analisis jumlah tersebut, bukan catatan pos dalam buku anda. Lihat [Keuntungan dan kerugian mata wang](/currencies/gains-and-losses/).
 
-Inventori direkodkan secara berterusan. Belian didebitkan ke `Inventory on hand`. Jualan mengepos kos jualan pada tarikh invois dengan menggunakan kos seunit yang bertarikh. Kos seunit itu tidak diselenggarakan secara automatik: anda menjalankan `Inventory Cost Correction`, yang mengira purata wajaran bergerak daripada sejarah transaksi dan mengemas kini kos tersebut. Selagi anda belum menjalankannya, jualan sesuatu butiran yang tiada kos seunit akan mengepos kos sifar. Lihat [Pengekosan inventori](/inventory/costing/).
+## Inventori: berterusan, dan kos berubah hanya apabila anda menghendakinya
+
+Inventori direkodkan secara berterusan. Belian didebitkan ke `Inventory on hand`. Jualan mengepos kos jualan pada tarikh invois dengan menggunakan kos seunit yang bertarikh. Kos seunit dikemas kini apabila anda menjalankan `Inventory Cost Correction`, yang mengira purata wajaran bergerak daripada sejarah transaksi dan menunjukkan kepada anda apa yang dicadangkan untuk diubah sebelum apa-apa disimpan.
+
+Ini langkah yang disengajakan. Jika kos dikira semula secara automatik, belian yang ditarikhkan ke belakang akan mengubah kos jualan pada bulan-bulan kemudian secara senyap-senyap, mungkin dalam tempoh yang telah anda laporkan. Banyak sistem mengelakkannya dengan tidak sekali-kali mengira semula kos selepas catatan yang ditarikhkan ke belakang, lalu anda tiada cara untuk membetulkan kesilapan yang sebenar. Manager membolehkan anda membuat pembetulan secara retroaktif, tetapi hanya apabila anda memilih untuk berbuat demikian dan selepas anda melihat perubahannya. Oleh sebab kos seunit ialah angka yang disimpan, buku anda juga tidak berubah semata-mata kerana versi baharu Manager mengira kos secara berbeza.
+
+Apa yang diminta daripada anda: jalankannya secara tetap, dan sebelum membuat laporan. Selagi anda belum menjalankannya, jualan sesuatu butiran yang tiada kos seunit akan mengepos kos sifar. Lihat [Pengekosan inventori](/inventory/costing/).
 
 Kuantiti dijejaki dalam dua dimensi, iaitu pemilikan dan lokasi fizikal, supaya barang yang telah diinvoiskan tetapi belum diserahkan dapat dilihat. Lihat [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
 
 ## Susut nilai dimasukkan, bukan dijadualkan
 
-Tiada proses susut nilai automatik. Satu laporan lembaran kerja mengira amaun mengikut kaedah baki berkurangan dan boleh mencipta catatan itu untuk anda; selain itu, anda memasukkan amaunnya sendiri. Lihat [Aset tetap dan susut nilai](/assets/fixed-assets/).
+Manager tidak menyimpan jadual susut nilai bagi setiap aset dan tidak mengepos susut nilai dengan sendirinya. Anda memasukkan susut nilai bagi setiap tempoh, jadi tiada apa-apa yang sampai ke buku tanpa anda melihatnya. Satu laporan lembaran kerja mengira amaun mengikut kaedah baki berkurangan dan boleh mencipta catatan itu untuk anda; bagi mana-mana kaedah lain, anda mengira amaunnya dan memasukkannya. Dengan banyak aset, ini lebih banyak kerja daripada proses berjadual. Lihat [Aset tetap dan susut nilai](/assets/fixed-assets/).
 
 ## Baki permulaan tidak bertarikh
 
-Baki permulaan dimasukkan di bawah `Settings` → `Starting Balances`. Baki ini terletak sebelum setiap transaksi bertarikh dan setiap satunya diimbangi dengan `Retained earnings`, jadi tiada jurnal pembukaan yang perlu diseimbangkan. Akaun belum terima dan akaun belum bayar dibawa masuk sebagai invois belum dibayar satu per satu. Lihat [Baki permulaan](/accountants/starting-balances/).
+Baki permulaan dimasukkan di bawah `Settings` → `Starting Balances`. Baki ini terletak sebelum setiap transaksi bertarikh dan setiap satunya diimbangi dengan `Retained earnings`, jadi tiada jurnal pembukaan yang perlu diseimbangkan dan anda boleh memasukkannya satu bahagian demi satu bahagian, dalam apa-apa susunan. Akaun belum terima dan akaun belum bayar dibawa masuk sebagai invois belum dibayar satu per satu. Lihat [Baki permulaan](/accountants/starting-balances/).
 
 ## Bekerja dengan klien
 

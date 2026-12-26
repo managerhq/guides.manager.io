@@ -1,26 +1,26 @@
 ---
 title: "Manager för redovisningskonsulter"
-description: "Vad som skiljer Manager från andra program om du redan kan dubbel bokföring. Huvudboken, kontrollkontona, årsskiftet och det som kommer att överraska dig."
-sourceHash: "4dc3ee6ed1d7"
+description: "Vad som skiljer Manager från andra program om du redan kan dubbel bokföring, och varför det är byggt så. Huvudboken, kontrollkontona, årsskiftet och mer."
+sourceHash: "4934bccc63ad"
 ---
-Om du har använt andra bokföringsprogram kommer du att känna igen det mesta i Manager. Några designbeslut skiljer sig ändå så mycket att de är värda att känna till innan du börjar. Den här sidan räknar upp dem och länkar till detaljerna.
+Om du har använt andra bokföringsprogram kommer du att känna igen det mesta i Manager. Några saker fungerar annorlunda, var och en av ett skäl. Den här sidan förklarar vilka de är och vad du vinner på dem, säger rakt ut var utformningen lämnar arbete åt dig och länkar till detaljerna.
 
 ## Huvudboken härleds, den lagras inte
 
-Manager lagrar dokument: inbetalningar (Manager kallar dem ”Kvitton”), betalningar, fakturor, lönespecifikationer, journalposter. Programmet lagrar inga huvudbokstransaktioner. Huvudboken tas fram ur dokumenten varje gång en siffra behövs.
+Manager lagrar dokument: inbetalningar (Manager kallar dem ”Kvitton”), betalningar, fakturor, lönespecifikationer, journalposter. Programmet lagrar inga huvudbokstransaktioner. Huvudboken tas fram ur dokumenten varje gång en siffra behövs, så huvudboken och dokumenten kan aldrig säga olika saker.
 
-Följder:
+Det här ger det dig:
 
-- **Inget bokföringssteg, inga batcher, inget obokfört läge.** Ett sparat dokument finns i huvudboken.
-- **Ändringar bokför om historiken.** Om du ändrar en gammal faktura, kontot bakom en lagerartikel, en kunds kontrollkonto eller satsen på en momskod ändras huvudboken för varje berörd transaktion, på de ursprungliga datumen.
-- **En radering lämnar ingen rättelsepost efter sig.** Behandlingshistoriken är skärmen `History`, som registrerar allt som skapas, uppdateras och raderas med värdena före och efter, inte en kedja av rättelseposter.
-- **Periodernas integritet är ditt ansvar.** Använd [låsdatumet](/accountants/lock-date/) när en period har rapporterats.
+- **Ett sparat dokument finns i huvudboken.** Det finns inget bokföringssteg, inga batcher och inget obokfört läge att jaga.
+- **Du rättar ett fel där det uppstod.** Rätta en gammal faktura, kontot bakom en lagerartikel, en kunds kontrollkonto eller satsen på en momskod, så blir varje berörd transaktion rätt på sitt ursprungliga datum. Det finns inga rättelseposter och ombokningar att förklara senare.
+- **Behandlingshistoriken är fullständig utan rättelseposter.** Skärmen `History` registrerar allt som skapas, uppdateras och raderas med värdena före och efter.
+- **Du bestämmer när en period är slutgiltig.** Sätt [låsdatumet](/accountants/lock-date/) när en period har rapporterats, så kan ingenting på eller före det datumet ändras.
 
-## Det finns inget årsbokslut att bokföra
+## Årsskiftet kräver ingen bokslutspost
 
-Resultatkonton avslutas aldrig mot eget kapital. Varje bokföring på ett resultatkonto räknas i samma ögonblick in i `Retained earnings` i balansräkningen. En balansräkning per vilket datum som helst visar därför balanserade vinstmedel inklusive resultatet fram till det datumet, och den balanserar alltid.
+Resultatkonton avslutas aldrig mot eget kapital, eftersom det inte behövs. Varje bokföring på ett resultatkonto räknas i samma ögonblick in i `Retained earnings` i balansräkningen. En balansräkning per vilket datum som helst visar därför balanserade vinstmedel inklusive resultatet fram till det datumet, och den balanserar alltid.
 
-En resultaträkning summerar helt enkelt intäkts- och kostnadskonton mellan två datum. Ett nytt år börjar från noll eftersom du väljer nya datum. Se [Årsskiftet](/accountants/year-end/).
+En resultaträkning summerar intäkts- och kostnadskonton mellan vilka två datum som helst, så ett nytt år börjar från noll eftersom du väljer nya datum. Det finns ingen bokslutsrutin att köra och ingenting att öppna igen om en siffra från ett tidigare år behöver rättas. Vilken period som helst kan rapporteras på samma sätt: ett räkenskapsår, ett kalenderår eller de senaste tolv månaderna. Se [Årsskiftet](/accountants/year-end/).
 
 ## Reskontror är kontrollkonton, automatiskt
 
@@ -30,15 +30,17 @@ Kunder, leverantörer, bankkonton, medarbetare, lagerartiklar, anläggningstillg
 - Reskontran stämmer alltid med sitt kontrollkonto, eftersom de är samma data.
 - Du kan skapa fler kontrollkonton och koppla enskilda kunder, bankkonton eller tillgångar till dem, till exempel för att visa ett kreditkort som en skuld. Se [Kontrollkonton](/accountants/control-accounts/).
 
-## Kontoplanen är nästan tom från början
+## Kontoplanen utformar du själv
 
-Det finns ingen mallkontoplan och inget fält för ”kontotyp”. Ett kontos karaktär bestäms av var du placerar det: på balansräkningssidan under `Assets`, `Liabilities` eller `Equity`, eller på resultaträkningssidan i en intäkts- eller kostnadsgrupp. Resultaträkningens uppställning bygger du själv med grupper och delsummor. Se [Kontoplan](/accountants/chart-of-accounts/).
+Kontoplanen har nästan ingen fast struktur. Resultaträkningens uppställning bygger du själv med grupper, grupper i grupper och delsummor, så en resultaträkning i flera steg med bruttoresultat, rörelseresultat och alla andra delsummor du redovisar är en fråga om uppställning. Det finns inget fält för ”kontotyp”: ett kontos karaktär bestäms av var du placerar det, på balansräkningssidan under `Assets`, `Liabilities` eller `Equity`, eller på resultaträkningssidan i en intäkts- eller kostnadsgrupp. Ett kontos typ och dess plats i rapporterna kan därför inte säga emot varandra.
+
+Av samma skäl finns det ingen mallkontoplan. Ett nytt företag börjar med bara några få konton, och kontrollkonton tillkommer när funktioner tas i bruk, så kontoplanen innehåller det företaget behöver i stället för en standardlista att rensa i. Priset är att den första uppläggningen är arbete du gör för hand. Se [Kontoplan](/accountants/chart-of-accounts/).
 
 Kontokoder är valfria.
 
-## Avräkningskonto i stället för valideringsfel
+## Ofullständiga poster sparas och flaggas, de avvisas inte
 
-Manager sparar hellre ett ofullständigt dokument och flaggar det än vägrar att spara. En rad utan konto, en journalpost som inte balanserar eller en okategoriserad bankimport bokför det oförklarade beloppet på `Suspense`, som visas på fliken `Summary` bara när det har ett saldo. Se [Kontot Avräkningskonto](/accountants/suspense/).
+Manager sparar ett ofullständigt dokument och flaggar det i stället för att vägra spara. En rad utan konto, en journalpost som inte balanserar eller en okategoriserad bankimport bokför det oförklarade beloppet på `Suspense`. Inget arbete går förlorat för att en enda uppgift saknas, bokföringen balanserar ändå och allt som behöver åtgärdas finns på ett ställe. `Suspense` visas på fliken `Summary` bara när det har ett saldo, så en bokföring i ordning visar det inte. Se [Kontot Avräkningskonto](/accountants/suspense/).
 
 ## Faktureringsmetoden, kontantmetoden vid behov
 
@@ -50,21 +52,27 @@ En inbetalning som bokförs mot `Accounts receivable` för en kund, utan att nå
 
 ## Utländsk valuta omräknas i rapporterna, aldrig genom en bokföringspost
 
-Saldon i utländsk valuta (bankkonton, kunder, leverantörer, medarbetare, specialkonton) räknas om till den senaste valutakursen på eller före rapportdatumet varje gång en rapport tas fram. Skillnaden hamnar på `Foreign exchange gains (losses)`. Du bokför aldrig någon omräkningspost. Realiserade och orealiserade belopp skiljs inte åt i resultaträkningen; en särskild rapport visar den realiserade delen. Se [Valutakursvinster och valutakursförluster](/currencies/gains-and-losses/).
+Saldon i utländsk valuta (bankkonton, kunder, leverantörer, medarbetare, specialkonton) räknas om till den senaste valutakursen på eller före rapportdatumet varje gång en rapport tas fram. Skillnaden hamnar på `Foreign exchange gains (losses)`. En balansräkning per vilket datum som helst är därför redan omräknad: det finns ingen omräkningspost att bokföra vid månadens slut och ingen att återföra månaden därpå.
 
-## Lager: löpande redovisning, med ett kostnadssteg som du kör själv
+Resultaträkningen visar en enda siffra för kursdifferenser, realiserade och orealiserade tillsammans. Summan går snabbt att beräkna. Det gör inte uppdelningen, eftersom den kräver att varje transaktion i utländsk valuta under perioden gås igenom, så den räknas fram bara när du ber om den, i en särskild rapport. Det håller de finansiella rapporterna snabba, och uppdelningen förblir en analys av summan, inte en post i din bokföring. Se [Valutakursvinster och valutakursförluster](/currencies/gains-and-losses/).
 
-Lagret redovisas löpande. Inköp debiterar `Inventory on hand`. Försäljning bokför kostnad för sålda varor på fakturadatumet med en daterad styckkostnad. Styckkostnaderna underhålls inte automatiskt: du kör `Inventory Cost Correction`, som beräknar ett glidande vägt genomsnitt ur transaktionshistoriken och uppdaterar dem. Tills du gör det bokför försäljning av en artikel utan styckkostnad noll i kostnad. Se [Lagervärdering](/inventory/costing/).
+## Lager: löpande redovisning, och kostnader ändras bara när du säger till
+
+Lagret redovisas löpande. Inköp debiterar `Inventory on hand`. Försäljning bokför kostnad för sålda varor på fakturadatumet med en daterad styckkostnad. Styckkostnaderna uppdateras när du kör `Inventory Cost Correction`, som beräknar ett glidande vägt genomsnitt ur transaktionshistoriken och visar vad den föreslår att ändra innan något sparas.
+
+Det här är ett medvetet steg. Om kostnaderna räknades om automatiskt skulle ett bakåtdaterat inköp i tysthet ändra kostnad för sålda varor i senare månader, kanske i perioder som du redan har rapporterat. Många system undviker det genom att aldrig räkna om kostnader efter en bakåtdaterad post, och då har du inget sätt att rätta ett verkligt fel. Manager låter dig rätta bakåt i tiden, men bara när du väljer det och efter att du har sett ändringarna. Eftersom styckkostnader är lagrade siffror rör sig din bokföring inte heller bara för att en ny version av Manager beräknar kostnaden på ett annat sätt.
+
+Det här kräver det av dig: kör den regelbundet, och före rapportering. Tills du gör det bokför försäljning av en artikel utan styckkostnad noll i kostnad. Se [Lagervärdering](/inventory/costing/).
 
 Kvantiteter följs i två dimensioner, ägande och fysisk plats, så att varor som är fakturerade men inte levererade syns. Se [De kvantiteter Manager håller reda på](/inventory/quantities/).
 
 ## Avskrivningar registreras, de schemaläggs inte
 
-Det finns ingen automatisk avskrivningskörning. En kalkylrapport beräknar belopp enligt degressiv avskrivning och kan skapa posten åt dig; allt annat registrerar du med belopp. Se [Anläggningstillgångar och avskrivningar](/assets/fixed-assets/).
+Manager har ingen avskrivningsplan för varje tillgång och bokför inte avskrivningar på egen hand. Du registrerar varje periods avskrivning, så ingenting hamnar i bokföringen som du inte har sett. En kalkylrapport beräknar belopp enligt degressiv avskrivning och kan skapa posten åt dig; för alla andra metoder räknar du ut beloppet och registrerar det. Med många tillgångar är det mer arbete än en schemalagd körning. Se [Anläggningstillgångar och avskrivningar](/assets/fixed-assets/).
 
 ## Ingångssaldon har inget datum
 
-Ingångssaldon registreras under `Settings` → `Starting Balances`. De ligger före alla daterade transaktioner och vart och ett balanserar mot `Retained earnings`, så det finns ingen ingående journalpost som måste fås att balansera. Kundfordringar och leverantörsskulder läggs in som enskilda obetalda fakturor. Se [Ingångssaldon](/accountants/starting-balances/).
+Ingångssaldon registreras under `Settings` → `Starting Balances`. De ligger före alla daterade transaktioner och vart och ett balanserar mot `Retained earnings`, så det finns ingen ingående journalpost som måste fås att balansera och du kan registrera dem ett avsnitt i taget, i vilken ordning som helst. Kundfordringar och leverantörsskulder läggs in som enskilda obetalda fakturor. Se [Ingångssaldon](/accountants/starting-balances/).
 
 ## Arbeta med klienter
 

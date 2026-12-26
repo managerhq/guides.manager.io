@@ -1,26 +1,26 @@
 ---
 title: "Manager grāmatvežiem"
-description: "Ar ko Manager atšķiras, ja divkāršo ierakstu jau pārzināt. Virsgrāmata, kontroles konti, gada slēgšana un tas, kas jūs pārsteigs."
-sourceHash: "4dc3ee6ed1d7"
+description: "Ar ko Manager atšķiras, ja divkāršo ierakstu jau pārzināt, un kāpēc tas ir veidots tieši tā. Virsgrāmata, kontroles konti, gada slēgšana un vēl citas lietas."
+sourceHash: "4934bccc63ad"
 ---
-Ja esat strādājis ar citām grāmatvedības programmām, lielākā daļa Manager jums šķitīs pazīstama. Daži uzbūves lēmumi tomēr atšķiras tik ļoti, ka par tiem ir vērts zināt, pirms sākat darbu. Šajā lapā tie ir uzskaitīti kopā ar saitēm uz sīkāku skaidrojumu.
+Ja esat strādājis ar citām grāmatvedības programmām, lielākā daļa Manager jums šķitīs pazīstama. Dažas lietas darbojas citādi, un katrai ir savs iemesls. Šajā lapā ir izskaidrots, kas tās ir un ko jūs ar tām iegūstat, skaidri pateikts, kur šāda uzbūve atstāj darbu jums, un dotas saites uz sīkāku skaidrojumu.
 
 ## Virsgrāmata tiek atvasināta, nevis glabāta
 
-Manager glabā dokumentus: kvītis (cilne „Ieņēmumi”), maksājumus, rēķinus, algas lapas, žurnāla ierakstus. Virsgrāmatas (ekrānā „Galvenā grāmata”) grāmatojumus tas neglabā. Virsgrāmata tiek izveidota no dokumentiem ikreiz, kad ir vajadzīgs kāds skaitlis.
+Manager glabā dokumentus: kvītis (cilne „Ieņēmumi”), maksājumus, rēķinus, algas lapas, žurnāla ierakstus. Virsgrāmatas (ekrānā „Galvenā grāmata”) grāmatojumus tas neglabā. Virsgrāmata tiek izveidota no dokumentiem ikreiz, kad ir vajadzīgs kāds skaitlis, tāpēc virsgrāmata un dokumenti nekad nevar nesakrist.
 
-Sekas:
+Ko tas jums dod:
 
-- **Nav grāmatošanas soļa, nav pakešu, nav neiegrāmatota stāvokļa.** Saglabāts dokuments jau ir virsgrāmatā.
-- **Labojumi pārgrāmato vēsturi.** Ja maināt vecu rēķinu, inventāra vienībai piesaistīto kontu, klienta kontroles kontu vai nodokļu koda likmi, virsgrāmata mainās visiem skartajiem darījumiem to sākotnējos datumos.
-- **Dzēšana neatstāj storno ierakstu.** Revīzijas izsekojamību nodrošina nevis storno ierakstu ķēde, bet ekrāns `History`, kurā reģistrēta katra izveide, labošana un dzēšana ar vērtībām pirms un pēc izmaiņām.
-- **Par periodu neaizskaramību atbildat jūs.** Kad par periodu ir iesniegti pārskati, izmantojiet [bloķēšanas datumu](/accountants/lock-date/).
+- **Saglabāts dokuments jau ir virsgrāmatā.** Nav grāmatošanas soļa, nav pakešu un nav neiegrāmatota stāvokļa, kam būtu jāseko.
+- **Kļūdu labojat tur, kur tā radusies.** Izlabojiet vecu rēķinu, inventāra vienībai piesaistīto kontu, klienta kontroles kontu vai nodokļu koda likmi, un katrs skartais darījums ir pareizs savā sākotnējā datumā. Nav storno un atkārtotu ierakstu, kas vēlāk būtu jāskaidro.
+- **Revīzijas izsekojamība ir pilnīga bez storno ierakstiem.** Ekrānā `History` ir reģistrēta katra izveide, labošana un dzēšana ar vērtībām pirms un pēc izmaiņām.
+- **Jūs izlemjat, kad periods ir galīgs.** Kad par periodu ir iesniegti pārskati, iestatiet [bloķēšanas datumu](/accountants/lock-date/), un nekas šajā datumā vai pirms tā vairs nevar mainīties.
 
-## Gada slēgšanas nav
+## Gada slēgšanai nav vajadzīgs slēguma ieraksts
 
-Peļņas vai zaudējumu aprēķina konti nekad netiek slēgti uz pašu kapitālu. Katrs grāmatojums peļņas vai zaudējumu aprēķina kontā tajā pašā brīdī tiek ieskaitīts arī bilances postenī `Retained earnings` (tā Manager sauc nesadalīto peļņu). Tāpēc bilance jebkurā datumā rāda nesadalīto peļņu kopā ar rezultātu līdz šim datumam, un tā vienmēr ir līdzsvarā.
+Peļņas vai zaudējumu aprēķina konti nekad netiek slēgti uz pašu kapitālu, jo tas nav vajadzīgs. Katrs grāmatojums peļņas vai zaudējumu aprēķina kontā tajā pašā brīdī tiek ieskaitīts arī bilances postenī `Retained earnings` (tā Manager sauc nesadalīto peļņu). Tāpēc bilance jebkurā datumā rāda nesadalīto peļņu kopā ar rezultātu līdz šim datumam, un tā vienmēr ir līdzsvarā.
 
-Peļņas vai zaudējumu aprēķins vienkārši saskaita ieņēmumu un izdevumu kontus starp diviem datumiem. Jauns gads sākas no nulles tāpēc, ka izvēlaties jaunus datumus. Skatiet [Gada slēgšana](/accountants/year-end/).
+Peļņas vai zaudējumu aprēķins saskaita ieņēmumu un izdevumu kontus starp jebkuriem diviem datumiem, tāpēc jauns gads sākas no nulles tādēļ, ka izvēlaties jaunus datumus. Nav slēgšanas procedūras, kas būtu jāpalaiž, un nekas nav jāatver no jauna, ja jālabo iepriekšējā gada skaitlis. Par jebkuru periodu pārskatu var sagatavot tāpat: par finanšu gadu, kalendāro gadu vai pēdējiem divpadsmit mēnešiem. Skatiet [Gada slēgšana](/accountants/year-end/).
 
 ## Palīggrāmatas automātiski ir kontroles konti
 
@@ -30,15 +30,17 @@ Klienti, piegādātāji, bankas konti, darbinieki, inventāra vienības, pamatl�
 - Palīggrāmata vienmēr sakrīt ar savu kontroles kontu, jo tie ir vieni un tie paši dati.
 - Varat izveidot papildu kontroles kontus un piesaistīt tiem atsevišķus klientus, bankas kontus vai aktīvus, piemēram, lai kredītkarti parādītu kā saistības. Skatiet [Kontroles konti](/accountants/control-accounts/).
 
-## Kontu plāns sākumā ir gandrīz tukšs
+## Kontu plānu veidojat jūs pats
 
-Nav kontu plāna veidnes un nav lauka konta „veids”. Konta būtību nosaka vieta, kur to ieliekat: bilances pusē zem `Assets`, `Liabilities` vai `Equity`, vai peļņas vai zaudējumu aprēķina pusē ieņēmumu vai izdevumu grupā. Peļņas vai zaudējumu aprēķina izkārtojumu jūs veidojat pats ar grupām un starpsummām. Skatiet [Kontu plāns](/accountants/chart-of-accounts/).
+Kontu plānam gandrīz nav noteiktas struktūras. Peļņas vai zaudējumu aprēķina izkārtojumu jūs veidojat pats ar grupām, ligzdotām grupām un starpsummām, tāpēc daudzpakāpju aprēķins ar bruto peļņu, pamatdarbības peļņu un jebkuru citu starpsummu, ko uzrādāt, ir tikai izkārtojuma jautājums. Nav lauka konta „veids”: konta būtību nosaka vieta, kur to ieliekat, bilances pusē zem `Assets`, `Liabilities` vai `Equity`, vai peļņas vai zaudējumu aprēķina pusē ieņēmumu vai izdevumu grupā. Tāpēc konta veids un tā vieta pārskatos nevar nesakrist.
+
+Tā paša iemesla dēļ nav kontu plāna veidnes. Jauns uzņēmums sāk tikai ar dažiem kontiem, un kontroles konti parādās, kad sākat izmantot funkcijas, tāpēc kontu plānā ir tas, kas uzņēmumam vajadzīgs, nevis noklusējuma saraksts, kas jāīsina. Cena par to ir tāda, ka sākotnējā iestatīšana ir darbs, ko veicat ar roku. Skatiet [Kontu plāns](/accountants/chart-of-accounts/).
 
 Kontu kodi nav obligāti.
 
-## Pagaidu konts pārbaudes kļūdu vietā
+## Nepabeigti ieraksti tiek saglabāti un atzīmēti, nevis noraidīti
 
-Manager labāk saglabā nepabeigtu dokumentu un to atzīmē, nevis atsakās saglabāt. Rinda bez konta, nelīdzsvarots žurnāla ieraksts vai nekategorizēts bankas imports neizskaidroto summu iegrāmato pagaidu kontā `Suspense`, kas cilnē `Summary` redzams tikai tad, ja tam ir atlikums. Skatiet [Pagaidu konts „Aizkavēšanās”](/accountants/suspense/).
+Manager saglabā nepabeigtu dokumentu un to atzīmē, nevis atsakās saglabāt. Rinda bez konta, nelīdzsvarots žurnāla ieraksts vai nekategorizēts bankas imports neizskaidroto summu iegrāmato pagaidu kontā `Suspense`. Darbs nekad netiek zaudēts vienas trūkstošas detaļas dēļ, grāmatvedība joprojām ir līdzsvarā, un viss, kam jāpievērš uzmanība, ir vienuviet. Konts `Suspense` cilnē `Summary` redzams tikai tad, ja tam ir atlikums, tāpēc sakārtotā grāmatvedībā tas neparādās. Skatiet [Pagaidu konts „Aizkavēšanās”](/accountants/suspense/).
 
 ## Uzskaite pēc uzkrāšanas principa, kases princips pēc pieprasījuma
 
@@ -50,21 +52,27 @@ Kvīts, kas klientam iegrāmatota kontā `Accounts receivable`, neizvēloties r�
 
 ## Ārvalstu valūta tiek pārvērtēta pārskatos, nekad ar ierakstu
 
-Ārvalstu valūtas atlikumi (bankas konti, klienti, piegādātāji, darbinieki, īpašie konti) ikreiz, kad veidojat pārskatu, tiek pārrēķināti pēc jaunākā valūtas kursa pārskata datumā vai pirms tā. Starpība nonāk kontā `Foreign exchange gains (losses)`. Pārvērtēšanas žurnāla ierakstu jūs nekad neveicat. Realizētās un nerealizētās summas peļņas vai zaudējumu aprēķinā netiek nodalītas; realizēto daļu rāda atsevišķs pārskats. Skatiet [Valūtas kursa peļņa un zaudējumi](/currencies/gains-and-losses/).
+Ārvalstu valūtas atlikumi (bankas konti, klienti, piegādātāji, darbinieki, īpašie konti) ikreiz, kad veidojat pārskatu, tiek pārrēķināti pēc jaunākā valūtas kursa pārskata datumā vai pirms tā. Starpība nonāk kontā `Foreign exchange gains (losses)`. Tāpēc bilance jebkurā datumā jau ir pārvērtēta: nav mēneša beigu pārvērtēšanas žurnāla ieraksta, kas būtu jāiegrāmato, un nav arī tāda, kas nākamajā mēnesī būtu jāstornē.
 
-## Krājumi: nepārtrauktā uzskaite ar pašizmaksas aprēķina soli, ko palaižat jūs
+Peļņas vai zaudējumu aprēķins rāda vienu skaitli par valūtas kursa starpībām, realizētās un nerealizētās kopā. Kopsummu var aprēķināt ātri. Sadalījumu nevar, jo tam jāiziet cauri katram perioda darījumam ārvalstu valūtā, tāpēc to aprēķina tikai tad, kad to pieprasāt, atsevišķā pārskatā. Tā finanšu pārskati paliek ātri, un sadalījums paliek kopsummas analīze, nevis grāmatojums jūsu grāmatvedībā. Skatiet [Valūtas kursa peļņa un zaudējumi](/currencies/gains-and-losses/).
 
-Krājumu uzskaite ir nepārtraukta. Pirkumi debetē kontu `Inventory on hand`. Pārdošana rēķina datumā iegrāmato pārdošanas pašizmaksu, izmantojot vienības izmaksas ar datumu. Šīs vienības izmaksas netiek uzturētas automātiski: jūs palaižat `Inventory Cost Correction`, kas no darījumu vēstures aprēķina slīdošo vidējo svērto cenu un tās atjaunina. Kamēr to neesat izdarījis, vienības bez vienības izmaksām pārdošana iegrāmato nulles izmaksas. Skatiet [Krājumu izmaksu noteikšana](/inventory/costing/).
+## Krājumi: nepārtrauktā uzskaite, un izmaksas mainās tikai tad, kad to nosakāt jūs
+
+Krājumu uzskaite ir nepārtraukta. Pirkumi debetē kontu `Inventory on hand`. Pārdošana rēķina datumā iegrāmato pārdošanas pašizmaksu, izmantojot vienības izmaksas ar datumu. Vienības izmaksas tiek atjauninātas, kad palaižat `Inventory Cost Correction`, kas no darījumu vēstures aprēķina slīdošo vidējo svērto cenu un, pirms kaut kas tiek saglabāts, parāda, ko piedāvā mainīt.
+
+Šis solis ir apzināts. Ja izmaksas tiktu pārrēķinātas automātiski, pirkums ar atpakaļejošu datumu nemanāmi mainītu pārdošanas pašizmaksu vēlākos mēnešos, iespējams, arī periodos, par kuriem pārskati jau ir iesniegti. Daudzas sistēmas no tā izvairās, pēc ieraksta ar atpakaļejošu datumu izmaksas nepārrēķinot nekad, un tad jums nav iespējas izlabot īstu kļūdu. Manager ļauj labot ar atpakaļejošu spēku, bet tikai tad, kad pats tā izlemjat, un pēc tam, kad esat redzējis izmaiņas. Tā kā vienības izmaksas ir saglabāti skaitļi, jūsu grāmatvedība nemainās arī tikai tāpēc, ka jauna Manager versija izmaksas aprēķina citādi.
+
+Ko tas prasa no jums: palaidiet to regulāri un pirms pārskatu sagatavošanas. Kamēr to neesat izdarījis, vienības bez vienības izmaksām pārdošana iegrāmato nulles izmaksas. Skatiet [Krājumu izmaksu noteikšana](/inventory/costing/).
 
 Daudzumi tiek uzskaitīti divās dimensijās, pēc īpašumtiesībām un pēc fiziskās atrašanās vietas, lai būtu redzamas preces, par kurām rēķins ir izrakstīts, bet kuras vēl nav piegādātas. Skatiet [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
 
 ## Nolietojumu ievada, nevis ieplāno
 
-Automātiska nolietojuma aprēķina nav. Darba lapas pārskats aprēķina summas pēc atlikuma samazināšanas metodes un var izveidot ierakstu jūsu vietā; visu pārējo ievadāt kā summu. Skatiet [Pamatlīdzekļi un nolietojums](/assets/fixed-assets/).
+Manager neglabā nolietojuma grafiku katram aktīvam un pats nolietojumu neiegrāmato. Katra perioda nolietojumu ievadāt jūs, tāpēc grāmatvedībā nenonāk nekas, ko neesat redzējis. Darba lapas pārskats aprēķina summas pēc atlikuma samazināšanas metodes un var izveidot ierakstu jūsu vietā; jebkurai citai metodei summu aprēķināt un ievadāt pats. Ja aktīvu ir daudz, tas ir vairāk darba nekā ieplānots aprēķins. Skatiet [Pamatlīdzekļi un nolietojums](/assets/fixed-assets/).
 
 ## Sākuma atlikumiem nav datuma
 
-Sākuma atlikumus ievada sadaļā `Settings` → `Starting Balances`. Tie atrodas pirms ikviena datēta darījuma, un katrs no tiem tiek līdzsvarots ar kontu `Retained earnings`, tāpēc nav sākuma žurnāla ieraksta, kas būtu jāsabalansē. Debitoru un kreditoru parādus ievada kā atsevišķus neapmaksātus rēķinus. Skatiet [Sākuma atlikumi](/accountants/starting-balances/).
+Sākuma atlikumus ievada sadaļā `Settings` → `Starting Balances`. Tie atrodas pirms ikviena datēta darījuma, un katrs no tiem tiek līdzsvarots ar kontu `Retained earnings`, tāpēc nav sākuma žurnāla ieraksta, kas būtu jāsabalansē, un tos varat ievadīt pa vienai sadaļai, jebkurā secībā. Debitoru un kreditoru parādus ievada kā atsevišķus neapmaksātus rēķinus. Skatiet [Sākuma atlikumi](/accountants/starting-balances/).
 
 ## Darbs ar klientiem
 

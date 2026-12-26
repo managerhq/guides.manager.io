@@ -1,26 +1,26 @@
 ---
 title: "Manager for revisorer"
-description: "Hvad der er anderledes i Manager, hvis du allerede kender det dobbelte bogholderi. Hovedbogen, samlekonti, årsafslutning og de ting, der vil overraske dig."
-sourceHash: "4dc3ee6ed1d7"
+description: "Hvad der er anderledes i Manager, hvis du allerede kender det dobbelte bogholderi, og hvorfor det er bygget sådan. Hovedbogen, samlekonti, årsafslutning og mere."
+sourceHash: "4934bccc63ad"
 ---
-Hvis du har brugt andre regnskabsprogrammer, vil det meste af Manager virke velkendt. Nogle få designvalg er dog så anderledes, at det er værd at kende dem, inden du går i gang. Denne side gennemgår dem og linker til detaljerne.
+Hvis du har brugt andre regnskabsprogrammer, vil det meste af Manager virke velkendt. Nogle få ting fungerer anderledes, hver af dem af en grund. Denne side forklarer, hvad de er, og hvad du får ud af dem, siger ligeud, hvor designet overlader arbejde til dig, og linker til detaljerne.
 
 ## Hovedbogen udledes, den gemmes ikke
 
-Manager gemmer bilag: indbetalinger (i Manager: »Kvitteringer«), betalinger, fakturaer, lønsedler, posteringer. Det gemmer ingen finansposter. Hovedbogen dannes ud fra bilagene, hver gang der er brug for et tal.
+Manager gemmer bilag: indbetalinger (i Manager: »Kvitteringer«), betalinger, fakturaer, lønsedler, posteringer. Det gemmer ingen finansposter. Hovedbogen dannes ud fra bilagene, hver gang der er brug for et tal, så hovedbogen og bilagene kan aldrig være uenige.
 
-Konsekvenser:
+Det får du ud af det:
 
-- **Intet bogføringstrin, ingen kladder, ingen ubogført tilstand.** Et gemt bilag er med i hovedbogen.
-- **Rettelser bogfører historikken om.** Ændrer du en gammel faktura, kontoen bag en lagervare, en kundes samlekonto eller satsen på en momskode, ændres hovedbogen for alle berørte transaktioner på de oprindelige datoer.
-- **Sletning efterlader ingen tilbageførsel.** Revisionssporet er skærmbilledet `History`, som registrerer hver oprettelse, ændring og sletning med værdierne før og efter, ikke en kæde af tilbageførsler.
-- **Periodernes integritet er dit ansvar.** Brug [låsedatoen](/accountants/lock-date/), når en periode er rapporteret.
+- **Et gemt bilag er med i hovedbogen.** Der er intet bogføringstrin, ingen kladder og ingen ubogført tilstand at holde øje med.
+- **Du retter en fejl der, hvor den blev begået.** Ret en gammel faktura, kontoen bag en lagervare, en kundes samlekonto eller satsen på en momskode, og alle berørte transaktioner er rigtige på deres oprindelige dato. Der er ingen tilbageførsler og genindtastninger, der skal forklares senere.
+- **Revisionssporet er fuldstændigt uden tilbageførsler.** Skærmbilledet `History` registrerer hver oprettelse, ændring og sletning med værdierne før og efter.
+- **Du bestemmer, hvornår en periode er endelig.** Sæt [låsedatoen](/accountants/lock-date/), når en periode er rapporteret, og intet på eller før den dato kan ændres.
 
-## Der er ingen årsafslutning
+## Årsafslutningen kræver ingen lukkepostering
 
-Resultatkonti lukkes aldrig over på egenkapitalen. Enhver bogføring på en resultatkonto tælles i samme øjeblik med i `Retained earnings` i balancen. En balance pr. en hvilken som helst dato viser derfor det overførte resultat inklusive resultatet frem til den dato, og den stemmer altid.
+Resultatkonti lukkes aldrig over på egenkapitalen, fordi det ikke er nødvendigt. Enhver bogføring på en resultatkonto tælles i samme øjeblik med i `Retained earnings` i balancen. En balance pr. en hvilken som helst dato viser derfor det overførte resultat inklusive resultatet frem til den dato, og den stemmer altid.
 
-En resultatopgørelse lægger blot indtægts- og udgiftskonti sammen mellem to datoer. Et nyt år begynder fra nul, fordi du vælger nye datoer. Se [Årsafslutning](/accountants/year-end/).
+En resultatopgørelse lægger indtægts- og udgiftskonti sammen mellem to vilkårlige datoer, så et nyt år begynder fra nul, fordi du vælger nye datoer. Der er ingen lukkerutine, der skal køres, og intet, der skal genåbnes, hvis et tal fra et tidligere år skal rettes. Enhver periode kan rapporteres på samme måde: et regnskabsår, et kalenderår eller de seneste tolv måneder. Se [Årsafslutning](/accountants/year-end/).
 
 ## Reskontroer er samlekonti, helt automatisk
 
@@ -30,15 +30,17 @@ Kunder, leverandører, bankkonti, medarbejdere, lagervarer, anlægsaktiver, inve
 - Reskontroen stemmer altid med sin samlekonto, fordi de er de samme data.
 - Du kan oprette flere samlekonti og knytte enkelte kunder, bankkonti eller aktiver til dem, for eksempel for at vise et kreditkort som en forpligtelse. Se [Samlekonti](/accountants/control-accounts/).
 
-## Kontoplanen er næsten tom fra start
+## Kontoplanen designer du selv
 
-Der er ingen skabelonkontoplan og intet felt til »kontotype«. En kontos art afgøres af, hvor du placerer den: på balancesiden under `Assets`, `Liabilities` eller `Equity`, eller på resultatsiden i en indtægts- eller udgiftsgruppe. Du bygger selv resultatopgørelsens opstilling med grupper og subtotaler. Se [Kontoplan](/accountants/chart-of-accounts/).
+Kontoplanen har næsten ingen fast struktur. Du bygger selv resultatopgørelsens opstilling med grupper, indlejrede grupper og subtotaler, så en resultatopgørelse i flere trin med bruttoresultat, driftsresultat og enhver anden subtotal, du rapporterer, er et spørgsmål om opstilling. Der er intet felt til »kontotype«: en kontos art afgøres af, hvor du placerer den, på balancesiden under `Assets`, `Liabilities` eller `Equity`, eller på resultatsiden i en indtægts- eller udgiftsgruppe. En kontos type og dens plads i opgørelserne kan derfor ikke være i modstrid med hinanden.
+
+Af samme grund er der ingen skabelonkontoplan. En ny virksomhed begynder med kun nogle få konti, og samlekonti kommer til, efterhånden som funktionerne tages i brug, så kontoplanen indeholder det, virksomheden har brug for, i stedet for en standardliste, der skal luges ud i. Prisen er, at den første opsætning er arbejde, du gør i hånden. Se [Kontoplan](/accountants/chart-of-accounts/).
 
 Kontokoder er valgfrie.
 
-## »Til kontrolkonto« i stedet for valideringsfejl
+## Ufuldstændige indtastninger gemmes og markeres, de afvises ikke
 
-Manager vil hellere gemme et ufuldstændigt bilag og markere det end nægte at gemme det. En linje uden konto, en postering, der ikke balancerer, eller en bankimport uden kategori bogfører det uforklarede beløb på `Suspense`, som kun vises på fanen `Summary`, når den har en saldo. Se [Kontoen »Til kontrolkonto«](/accountants/suspense/).
+Manager gemmer et ufuldstændigt bilag og markerer det i stedet for at nægte at gemme det. En linje uden konto, en postering, der ikke balancerer, eller en bankimport uden kategori bogfører det uforklarede beløb på `Suspense`. Arbejde går aldrig tabt, fordi en enkelt oplysning mangler, bøgerne stemmer stadig, og alt, der kræver opmærksomhed, står ét sted. `Suspense` vises kun på fanen `Summary`, når den har en saldo, så et rent sæt bøger viser den ikke. Se [Kontoen »Til kontrolkonto«](/accountants/suspense/).
 
 ## Periodiseret bogføring, kontantprincip efter behov
 
@@ -50,21 +52,27 @@ En indbetaling, der bogføres på `Accounts receivable` for en kunde, uden at de
 
 ## Fremmedvaluta omvurderes i rapporterne, aldrig med en postering
 
-Saldi i fremmedvaluta (bankkonti, kunder, leverandører, medarbejdere, særlige konti) omregnes til den seneste valutakurs på eller før rapportdatoen, hver gang en rapport køres. Forskellen går til `Foreign exchange gains (losses)`. Du bogfører aldrig en kursregulering med en postering. Realiserede og urealiserede beløb adskilles ikke i resultatopgørelsen; en særskilt rapport viser den realiserede del. Se [Kursgevinster og kurstab](/currencies/gains-and-losses/).
+Saldi i fremmedvaluta (bankkonti, kunder, leverandører, medarbejdere, særlige konti) omregnes til den seneste valutakurs på eller før rapportdatoen, hver gang en rapport køres. Forskellen går til `Foreign exchange gains (losses)`. En balance pr. en hvilken som helst dato er derfor allerede omvurderet: der er ingen kursreguleringspostering at bogføre ved månedens udgang og ingen at tilbageføre måneden efter.
 
-## Lager: løbende lagerføring med en kostberegning, du selv kører
+Resultatopgørelsen viser ét tal for kursdifferencer, realiserede og urealiserede samlet. Totalen er hurtig at beregne. Det er opdelingen ikke, fordi den kræver, at hver transaktion i fremmedvaluta i perioden gennemgås, så den beregnes kun, når du beder om den, i en særskilt rapport. Det holder regnskabsopgørelserne hurtige, og opdelingen forbliver en analyse af totalen, ikke en postering i dine bøger. Se [Kursgevinster og kurstab](/currencies/gains-and-losses/).
 
-Lageret føres løbende. Køb debiteres `Inventory on hand`. Salg bogfører vareforbrug på fakturadatoen ud fra en dateret enhedsomkostning. Disse enhedsomkostninger vedligeholdes ikke automatisk: du kører `Inventory Cost Correction`, som beregner et glidende vejet gennemsnit ud fra transaktionshistorikken og opdaterer dem. Indtil du gør det, bogfører salg af en vare uden enhedsomkostning et vareforbrug på nul. Se [Kostprisberegning for lager](/inventory/costing/).
+## Lager: løbende lagerføring, og omkostninger ændres kun, når du siger til
+
+Lageret føres løbende. Køb debiteres `Inventory on hand`. Salg bogfører vareforbrug på fakturadatoen ud fra en dateret enhedsomkostning. Enhedsomkostningerne opdateres, når du kører `Inventory Cost Correction`, som beregner et glidende vejet gennemsnit ud fra transaktionshistorikken og viser dig, hvad den foreslår at ændre, inden noget gemmes.
+
+Det er et bevidst trin. Hvis omkostningerne blev genberegnet automatisk, ville et tilbagedateret køb stiltiende ændre vareforbruget i senere måneder, måske i perioder, du allerede har rapporteret. Mange systemer undgår det ved aldrig at genberegne omkostninger efter en tilbagedateret postering, og så har du ingen mulighed for at rette en reel fejl. Manager lader dig rette med tilbagevirkende kraft, men kun når du vælger det, og efter at du har set ændringerne. Fordi enhedsomkostninger er gemte tal, flytter dine bøger sig heller ikke, blot fordi en ny version af Manager beregner omkostninger anderledes.
+
+Det kræver det af dig: kør den jævnligt, og inden du rapporterer. Indtil du gør det, bogfører salg af en vare uden enhedsomkostning et vareforbrug på nul. Se [Kostprisberegning for lager](/inventory/costing/).
 
 Mængder følges i to dimensioner, ejerskab og fysisk placering, så varer, der er faktureret, men ikke leveret, er synlige. Se [De antal, Manager holder styr på](/inventory/quantities/).
 
 ## Afskrivninger indtastes, de planlægges ikke
 
-Der er ingen automatisk afskrivningskørsel. En beregningsrapport udregner beløb efter saldometoden og kan oprette posteringen for dig; alt andet indtaster du som beløb. Se [Anlægsaktiver og afskrivninger](/assets/fixed-assets/).
+Manager har ingen afskrivningsplan for hvert aktiv og bogfører ikke afskrivninger af sig selv. Du indtaster hver periodes afskrivning, så intet kommer ind i bøgerne, som du ikke har set. En beregningsrapport udregner beløb efter saldometoden og kan oprette posteringen for dig; for enhver anden metode beregner du beløbet og indtaster det. Med mange aktiver er det mere arbejde end en planlagt kørsel. Se [Anlægsaktiver og afskrivninger](/assets/fixed-assets/).
 
 ## Udgangsbalancer har ingen dato
 
-Åbningssaldi indtastes under `Settings` → `Starting Balances`. De ligger før enhver dateret transaktion, og hver af dem modposteres på `Retained earnings`, så der er ingen åbningspostering, der skal bringes til at stemme. Tilgodehavender og leverandørgæld lægges ind som enkelte ubetalte fakturaer. Se [Udgangsbalancer](/accountants/starting-balances/).
+Åbningssaldi indtastes under `Settings` → `Starting Balances`. De ligger før enhver dateret transaktion, og hver af dem modposteres på `Retained earnings`, så der er ingen åbningspostering, der skal bringes til at stemme, og du kan indtaste dem ét afsnit ad gangen i vilkårlig rækkefølge. Tilgodehavender og leverandørgæld lægges ind som enkelte ubetalte fakturaer. Se [Udgangsbalancer](/accountants/starting-balances/).
 
 ## Samarbejde med klienter
 

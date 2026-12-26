@@ -1,26 +1,26 @@
 ---
 title: "Manager para contabilistas"
-description: "O que o Manager tem de diferente para quem já conhece as partidas dobradas. O razão, as contas de controlo, o fim de exercício e o que mais o vai surpreender."
-sourceHash: "4dc3ee6ed1d7"
+description: "O que o Manager tem de diferente para quem já conhece as partidas dobradas, e porque foi construído assim. O razão, as contas de controlo, o fim de exercício e mais."
+sourceHash: "4934bccc63ad"
 ---
-Se já utilizou outros programas de contabilidade, a maior parte do Manager vai parecer-lhe familiar. Algumas decisões de conceção são diferentes o suficiente para valer a pena conhecê-las antes de começar. Esta página enumera-as e remete para os detalhes.
+Se já utilizou outros programas de contabilidade, a maior parte do Manager vai parecer-lhe familiar. Algumas coisas funcionam de maneira diferente, cada uma por uma razão. Esta página explica quais são e o que ganha com elas, diz claramente onde a conceção lhe deixa trabalho e remete para os detalhes.
 
 ## O razão é calculado, não armazenado
 
-O Manager armazena documentos: recibos, pagamentos, faturas, recibos de vencimento, movimentos do diário. Não armazena lançamentos no razão geral. O razão é gerado a partir dos documentos sempre que é preciso um valor.
+O Manager armazena documentos: recibos, pagamentos, faturas, recibos de vencimento, movimentos do diário. Não armazena lançamentos no razão geral. O razão é gerado a partir dos documentos sempre que é preciso um valor, pelo que o razão e os documentos nunca podem divergir.
 
-Consequências:
+O que isto lhe dá:
 
-- **Não há etapa de lançamento, nem lotes, nem estado “por lançar”.** Um documento guardado está no razão.
-- **As edições voltam a lançar o passado.** Alterar uma fatura antiga, a conta associada a um item de inventário, a conta de controlo de um cliente ou a taxa de um código de imposto altera o razão em todas as transações afetadas, nas datas originais.
-- **A eliminação não deixa lançamento de estorno.** A pista de auditoria é o ecrã `History`, que regista cada criação, atualização e eliminação com os valores anteriores e posteriores, e não uma cadeia de estornos.
-- **A integridade dos períodos é responsabilidade sua.** Utilize a [data de bloqueio](/accountants/lock-date/) assim que um período tiver sido reportado.
+- **Um documento guardado está no razão.** Não há etapa de lançamento, nem lotes, nem estado “por lançar” para acompanhar.
+- **Corrige um erro onde ele foi cometido.** Corrija uma fatura antiga, a conta associada a um item de inventário, a conta de controlo de um cliente ou a taxa de um código de imposto, e todas as transações afetadas ficam certas na data original. Não há estornos nem novos lançamentos para explicar mais tarde.
+- **A pista de auditoria está completa sem lançamentos de estorno.** O ecrã `History` regista cada criação, atualização e eliminação com os valores anteriores e posteriores.
+- **Cabe-lhe decidir quando um período é definitivo.** Defina a [data de bloqueio](/accountants/lock-date/) assim que um período tiver sido reportado, e nada nessa data ou antes dela pode ser alterado.
 
-## Não há encerramento de exercício
+## O fim de exercício não precisa de lançamento de encerramento
 
-As contas de resultados nunca são encerradas contra o capital próprio. Cada lançamento numa conta de resultados é, no mesmo instante, contado na conta `Retained earnings` do balanço. Um balanço em qualquer data mostra, portanto, os lucros acumulados incluindo o resultado até essa data, e está sempre equilibrado.
+As contas de resultados nunca são encerradas contra o capital próprio, porque não é preciso. Cada lançamento numa conta de resultados é, no mesmo instante, contado na conta `Retained earnings` do balanço. Um balanço em qualquer data mostra, portanto, os lucros acumulados incluindo o resultado até essa data, e está sempre equilibrado.
 
-Uma demonstração de resultados limita-se a somar as contas de receita e de despesas entre duas datas. Um novo exercício começa do zero porque são escolhidas novas datas. Consulte [Fim de exercício](/accountants/year-end/).
+Uma demonstração de resultados soma as contas de receita e de despesas entre quaisquer duas datas, pelo que um novo exercício começa do zero porque são escolhidas novas datas. Não há rotina de encerramento a executar nem nada a reabrir se for preciso corrigir um valor de um exercício anterior. Qualquer período é reportado da mesma forma: um exercício económico, um ano civil ou os últimos doze meses. Consulte [Fim de exercício](/accountants/year-end/).
 
 ## Os razões auxiliares são contas de controlo, automaticamente
 
@@ -30,15 +30,17 @@ Clientes, fornecedores, contas bancárias, trabalhadores, itens de inventário, 
 - O razão auxiliar coincide sempre com a sua conta de controlo, porque são os mesmos dados.
 - Pode criar contas de controlo adicionais e atribuir-lhes clientes, contas bancárias ou ativos individuais, por exemplo para apresentar um cartão de crédito como passivo. Consulte [Contas de controlo](/accountants/control-accounts/).
 
-## O plano de contas começa quase vazio
+## O plano de contas é desenhado por si
 
-Não há um plano de contas modelo nem um campo “tipo” de conta. A natureza de uma conta resulta do lugar onde é colocada: do lado do balanço, em `Assets`, `Liabilities` ou `Equity`, ou do lado da demonstração de resultados, num grupo de receitas ou de despesas. A estrutura da demonstração de resultados é construída por si, com grupos e subtotais. Consulte [Plano de contas](/accountants/chart-of-accounts/).
+O plano de contas quase não tem estrutura fixa. A estrutura da demonstração de resultados é construída por si, com grupos, grupos dentro de grupos e subtotais, pelo que uma demonstração com vários níveis, com o lucro bruto, o resultado operacional e qualquer outro subtotal que apresente, é uma questão de arrumação. Não há um campo “tipo” de conta: a natureza de uma conta resulta do lugar onde é colocada, do lado do balanço, em `Assets`, `Liabilities` ou `Equity`, ou do lado da demonstração de resultados, num grupo de receitas ou de despesas. O tipo de uma conta e o seu lugar nas demonstrações não podem, portanto, divergir.
+
+Pela mesma razão, não há um plano de contas modelo. Uma nova empresa começa apenas com algumas contas, e as contas de controlo aparecem à medida que as funcionalidades são utilizadas, pelo que o plano contém o que a empresa precisa, em vez de uma lista predefinida a desbastar. O custo é que a configuração inicial é um trabalho feito à mão por si. Consulte [Plano de contas](/accountants/chart-of-accounts/).
 
 Os códigos de conta são opcionais.
 
-## A conta Indefinido em vez de erros de validação
+## Os registos incompletos são guardados e assinalados, não recusados
 
-O Manager prefere guardar um documento incompleto e assinalá-lo a recusar guardá-lo. Uma linha sem conta, um movimento do diário desequilibrado ou uma importação bancária por categorizar lança o valor por explicar na conta `Suspense`, que só aparece no separador `Summary` quando tem saldo. Consulte [A conta Indefinido](/accountants/suspense/).
+O Manager guarda um documento incompleto e assinala-o, em vez de recusar guardá-lo. Uma linha sem conta, um movimento do diário desequilibrado ou uma importação bancária por categorizar lança o valor por explicar na conta `Suspense`. Nunca se perde trabalho por faltar um pormenor, os livros continuam equilibrados e tudo o que precisa de atenção está num só lugar. A conta `Suspense` só aparece no separador `Summary` quando tem saldo, pelo que uns livros limpos não a mostram. Consulte [A conta Indefinido](/accountants/suspense/).
 
 ## Livros em regime de competência, regime de caixa a pedido
 
@@ -50,21 +52,27 @@ Um recibo lançado na conta `Accounts receivable` para um cliente, sem fatura se
 
 ## A moeda estrangeira é reavaliada nos relatórios, nunca por lançamento
 
-Os saldos em moeda estrangeira (contas bancárias, clientes, fornecedores, trabalhadores, contas especiais) são convertidos à taxa de câmbio mais recente, igual ou anterior à data do relatório, cada vez que um relatório é gerado. A diferença vai para a conta `Foreign exchange gains (losses)`. Nunca se lança um movimento de reavaliação. Os valores realizados e não realizados não são separados na demonstração de resultados; um relatório à parte apresenta a parte realizada. Consulte [Ganhos e perdas cambiais](/currencies/gains-and-losses/).
+Os saldos em moeda estrangeira (contas bancárias, clientes, fornecedores, trabalhadores, contas especiais) são convertidos à taxa de câmbio mais recente, igual ou anterior à data do relatório, cada vez que um relatório é gerado. A diferença vai para a conta `Foreign exchange gains (losses)`. Um balanço em qualquer data já está, portanto, reavaliado: não há nenhum movimento de reavaliação de fim de mês a lançar nem nenhum a estornar no mês seguinte.
 
-## Inventário: permanente, com uma etapa de custeio executada por si
+A demonstração de resultados mostra um único valor para as diferenças cambiais, realizadas e não realizadas em conjunto. O total calcula-se depressa. A separação não, porque obriga a percorrer todas as transações em moeda estrangeira do período, pelo que só é calculada quando a pede, num relatório à parte. Assim as demonstrações financeiras mantêm-se rápidas, e a separação continua a ser uma análise do total, não um lançamento nos seus livros. Consulte [Ganhos e perdas cambiais](/currencies/gains-and-losses/).
 
-O inventário é permanente. As compras debitam a conta `Inventory on hand`. As vendas lançam o custo das vendas na data da fatura, utilizando um custo unitário datado. Esses custos unitários não são mantidos automaticamente: cabe-lhe executar a função `Inventory Cost Correction`, que calcula um custo médio ponderado móvel a partir do histórico de transações e os atualiza. Até lá, as vendas de um item sem custo unitário lançam custo zero. Consulte [Custeio do inventário](/inventory/costing/).
+## Inventário: permanente, e os custos só mudam quando o decidir
+
+O inventário é permanente. As compras debitam a conta `Inventory on hand`. As vendas lançam o custo das vendas na data da fatura, utilizando um custo unitário datado. Os custos unitários são atualizados quando executa a função `Inventory Cost Correction`, que calcula um custo médio ponderado móvel a partir do histórico de transações e lhe mostra o que propõe alterar antes de guardar o que quer que seja.
+
+Esta etapa é deliberada. Se os custos fossem recalculados automaticamente, uma compra com data anterior alteraria discretamente o custo das vendas dos meses seguintes, possivelmente em períodos que já reportou. Muitos sistemas evitam isso nunca recalculando os custos depois de um registo com data anterior, o que o deixa sem forma de corrigir um erro real. O Manager permite-lhe corrigir retroativamente, mas só quando o decidir e depois de ter visto as alterações. Como os custos unitários são valores armazenados, os seus livros também não mudam só porque uma nova versão do Manager calcula o custo de outra maneira.
+
+O que lhe é pedido: execute-a regularmente, e antes de reportar. Até lá, as vendas de um item sem custo unitário lançam custo zero. Consulte [Custeio do inventário](/inventory/costing/).
 
 As quantidades são acompanhadas em duas dimensões, a propriedade e a localização física, para que as mercadorias faturadas mas ainda não entregues fiquem visíveis. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
 
 ## A depreciação é introduzida, não programada
 
-Não há processamento automático de depreciações. Um relatório em forma de mapa de cálculo apura os valores pelo método do saldo decrescente e pode criar o lançamento por si; tudo o resto é introduzido pelo valor. Consulte [Ativos fixos e depreciação](/assets/fixed-assets/).
+O Manager não mantém um plano de depreciação para cada ativo e não lança a depreciação por iniciativa própria. A depreciação de cada período é introduzida por si, pelo que nada chega aos livros sem que o tenha visto. Um relatório em forma de mapa de cálculo apura os valores pelo método do saldo decrescente e pode criar o lançamento por si; para qualquer outro método, o valor é calculado e introduzido por si. Com muitos ativos, isto dá mais trabalho do que um processamento programado. Consulte [Ativos fixos e depreciação](/assets/fixed-assets/).
 
 ## Os saldos iniciais não têm data
 
-Os saldos iniciais são introduzidos em `Settings` → `Starting Balances`. Ficam antes de qualquer transação datada e cada um tem como contrapartida a conta `Retained earnings`, pelo que não há nenhum movimento de abertura a equilibrar. As contas a receber e a pagar são introduzidas como faturas individuais por pagar. Consulte [Saldos iniciais](/accountants/starting-balances/).
+Os saldos iniciais são introduzidos em `Settings` → `Starting Balances`. Ficam antes de qualquer transação datada e cada um tem como contrapartida a conta `Retained earnings`, pelo que não há nenhum movimento de abertura a equilibrar e pode introduzi-los uma secção de cada vez, por qualquer ordem. As contas a receber e a pagar são introduzidas como faturas individuais por pagar. Consulte [Saldos iniciais](/accountants/starting-balances/).
 
 ## Trabalhar com clientes
 

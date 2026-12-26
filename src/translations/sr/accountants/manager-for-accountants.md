@@ -1,26 +1,26 @@
 ---
 title: "Manager za računovođe"
-description: "Po čemu se Manager razlikuje ako već poznajete dvojno knjigovodstvo. Glavna knjiga, kontrolni računi, kraj godine i stvari koje će vas iznenaditi."
-sourceHash: "4dc3ee6ed1d7"
+description: "Po čemu se Manager razlikuje ako već poznajete dvojno knjigovodstvo i zašto je tako napravljen. Glavna knjiga, kontrolni računi, kraj godine i još mnogo toga."
+sourceHash: "4934bccc63ad"
 ---
-Ako ste koristili druge računovodstvene programe, veći deo Managera biće vam poznat. Nekoliko rešenja ipak je toliko drugačije da ih vredi upoznati pre nego što počnete. Ova stranica ih nabraja i upućuje na detaljnija objašnjenja.
+Ako ste koristili druge računovodstvene programe, veći deo Managera biće vam poznat. Nekoliko stvari radi drugačije, i svaka sa razlogom. Ova stranica objašnjava koje su to stvari i šta njima dobijate, otvoreno kaže gde takvo rešenje ostavlja posao vama i upućuje na detaljnija objašnjenja.
 
 ## Glavna knjiga se izvodi, ne čuva se
 
-Manager čuva dokumente: uplate, isplate, fakture, platne liste, naloge za knjiženje. Ne čuva stavke glavne knjige. Glavna knjiga se formira iz dokumenata svaki put kada je potreban neki iznos.
+Manager čuva dokumente: uplate, isplate, fakture, platne liste, naloge za knjiženje. Ne čuva stavke glavne knjige. Glavna knjiga se formira iz dokumenata svaki put kada je potreban neki iznos, pa se glavna knjiga i dokumenti nikada ne mogu razići.
 
-Posledice:
+Šta time dobijate:
 
-- **Nema koraka knjiženja, nema paketa, nema neproknjiženog stanja.** Sačuvan dokument je u glavnoj knjizi.
-- **Izmene ponovo knjiže istoriju.** Izmena stare fakture, konta vezanog za stavku zaliha, kontrolnog računa kupca ili stope poreske šifre menja glavnu knjigu za svaku transakciju na koju se odnosi, i to na izvorne datume.
-- **Brisanje ne ostavlja storno stavku.** Revizorski trag je ekran `History`, koji beleži svako kreiranje, izmenu i brisanje, sa vrednostima pre i posle, a ne lanac storniranja.
-- **Integritet perioda je vaša odgovornost.** Kada za neki period podnesete izveštaje, upotrebite [datum zatvaranja](/accountants/lock-date/).
+- **Sačuvan dokument je u glavnoj knjizi.** Nema koraka knjiženja, nema paketa i nema neproknjiženog stanja koje treba pratiti.
+- **Grešku ispravljate tamo gde je napravljena.** Ispravite staru fakturu, konto vezan za stavku zaliha, kontrolni račun kupca ili stopu poreske šifre, i svaka transakcija na koju se to odnosi biće ispravna na svoj izvorni datum. Nema storniranja i ponovnih unosa koje kasnije treba objašnjavati.
+- **Revizorski trag je potpun i bez storno stavki.** Ekran `History` beleži svako kreiranje, izmenu i brisanje, sa vrednostima pre i posle.
+- **Vi odlučujete kada je period konačan.** Kada za neki period podnesete izveštaje, postavite [datum zatvaranja](/accountants/lock-date/), i ništa na taj datum ili pre njega više ne može da se promeni.
 
-## Nema zaključka godine
+## Na kraju godine nije potrebno knjiženje zaključka
 
-Konta bilansa uspeha nikada se ne zaključuju na kapital. Svako knjiženje na konto bilansa uspeha u istom trenutku se uračunava u konto `Retained earnings` u bilansu stanja. Bilans stanja na bilo koji datum zato prikazuje zadržanu dobit zajedno sa rezultatom do tog datuma i uvek je u ravnoteži.
+Konta bilansa uspeha nikada se ne zaključuju na kapital, jer za tim nema potrebe. Svako knjiženje na konto bilansa uspeha u istom trenutku se uračunava u konto `Retained earnings` u bilansu stanja. Bilans stanja na bilo koji datum zato prikazuje zadržanu dobit zajedno sa rezultatom do tog datuma i uvek je u ravnoteži.
 
-Bilans uspeha jednostavno sabira konta prihoda i troškova između dva datuma. Nova godina počinje od nule zato što izaberete nove datume. Pogledajte [Kraj godine](/accountants/year-end/).
+Bilans uspeha sabira konta prihoda i troškova između bilo koja dva datuma, pa nova godina počinje od nule zato što izaberete nove datume. Nema postupka zaključka koji treba pokrenuti i nema ničega što treba ponovo otvarati ako treba ispraviti neki iznos iz prethodne godine. Na isti način može se izvestiti o bilo kom periodu: poslovnoj godini, kalendarskoj godini ili poslednjih dvanaest meseci. Pogledajte [Kraj godine](/accountants/year-end/).
 
 ## Pomoćne knjige su kontrolni računi, automatski
 
@@ -30,15 +30,17 @@ Kupci, dobavljači, bankarski računi, zaposleni, stavke zaliha, stalna imovina,
 - Pomoćna knjiga se uvek slaže sa svojim kontrolnim računom, jer su to isti podaci.
 - Možete otvoriti dodatne kontrolne račune i dodeliti im pojedine kupce, bankarske račune ili sredstva, na primer da biste kreditnu karticu prikazali kao obavezu. Pogledajte [Kontrolni računi](/accountants/control-accounts/).
 
-## Kontni okvir je na početku gotovo prazan
+## Kontni okvir oblikujete sami
 
-Nema gotovog kontnog okvira ni polja za „vrstu“ konta. Priroda konta proizlazi iz mesta na koje ga stavite: na strani bilansa stanja pod `Assets`, `Liabilities` ili `Equity`, ili na strani bilansa uspeha u grupu prihoda ili troškova. Izgled bilansa uspeha gradite sami, pomoću grupa i međuzbirova. Pogledajte [Kontni okvir](/accountants/chart-of-accounts/).
+Kontni okvir gotovo da nema zadatu strukturu. Izgled bilansa uspeha gradite sami, pomoću grupa, ugnežđenih grupa i međuzbirova, pa je višestepeni bilans uspeha sa bruto dobiti, poslovnom dobiti i svakim drugim međuzbirom koji prikazujete stvar rasporeda. Nema polja za „vrstu“ konta: priroda konta proizlazi iz mesta na koje ga stavite, na strani bilansa stanja pod `Assets`, `Liabilities` ili `Equity`, ili na strani bilansa uspeha u grupu prihoda ili troškova. Zato se vrsta konta i njegovo mesto u izveštajima ne mogu razići.
+
+Iz istog razloga nema ni gotovog kontnog okvira. Novo preduzeće počinje sa samo nekoliko konta, a kontrolni računi se pojavljuju kako se funkcije koriste, pa kontni okvir sadrži ono što je preduzeću potrebno, a ne podrazumevani spisak koji treba skraćivati. Cena toga je da prvo podešavanje radite ručno. Pogledajte [Kontni okvir](/accountants/chart-of-accounts/).
 
 Šifre konta nisu obavezne.
 
-## Privremeni račun umesto grešaka pri proveri
+## Nepotpuni unosi se čuvaju i označavaju, ne odbijaju se
 
-Manager će radije sačuvati nepotpun dokument i označiti ga nego odbiti da ga sačuva. Stavka bez konta, nalog za knjiženje koji nije u ravnoteži ili neraspoređena stavka uvezenog izvoda knjiže neobjašnjeni iznos na konto `Suspense`, koji se na tabu `Summary` pojavljuje samo kada ima saldo. Pogledajte [Privremeni račun](/accountants/suspense/).
+Manager čuva nepotpun dokument i označava ga umesto da odbije da ga sačuva. Stavka bez konta, nalog za knjiženje koji nije u ravnoteži ili neraspoređena stavka uvezenog izvoda knjiže neobjašnjeni iznos na konto `Suspense`. Rad se nikada ne gubi zato što nedostaje jedan podatak, knjige su i dalje u ravnoteži, a sve što traži pažnju nalazi se na jednom mestu. Konto `Suspense` se na tabu `Summary` pojavljuje samo kada ima saldo, pa se u urednim knjigama ne vidi. Pogledajte [Privremeni račun](/accountants/suspense/).
 
 ## Knjige po obračunskoj osnovi, gotovinska osnova po potrebi
 
@@ -50,21 +52,27 @@ Uplata proknjižena na račun `Accounts receivable` za kupca, bez izabrane faktu
 
 ## Strana valuta se preračunava u izveštajima, nikada knjiženjem
 
-Salda u stranoj valuti (bankarski računi, kupci, dobavljači, zaposleni, posebni računi) preračunavaju se po poslednjem deviznom kursu na datum izveštaja ili pre njega, svaki put kada se izveštaj izradi. Razlika odlazi na konto `Foreign exchange gains (losses)`. Nikada ne knjižite nalog za kursne razlike. Realizovani i nerealizovani iznosi nisu razdvojeni u bilansu uspeha; realizovani deo prikazuje poseban izveštaj. Pogledajte [Kursni dobici i gubici](/currencies/gains-and-losses/).
+Salda u stranoj valuti (bankarski računi, kupci, dobavljači, zaposleni, posebni računi) preračunavaju se po poslednjem deviznom kursu na datum izveštaja ili pre njega, svaki put kada se izveštaj izradi. Razlika odlazi na konto `Foreign exchange gains (losses)`. Bilans stanja na bilo koji datum zato je već preračunat: nema naloga za kursne razlike koji treba knjižiti na kraju meseca ni naloga koji treba stornirati sledećeg meseca.
 
-## Zalihe: stalno praćenje, uz obračun troškova koji sami pokrećete
+Bilans uspeha prikazuje jedan iznos za kursne razlike, realizovane i nerealizovane zajedno. Ukupan iznos se brzo izračunava. Podela ne, jer zahteva prolazak kroz svaku transakciju u stranoj valuti u periodu, pa se izračunava samo kada je zatražite, u posebnom izveštaju. Tako finansijski izveštaji ostaju brzi, a podela ostaje analiza ukupnog iznosa, a ne knjiženje u vašim knjigama. Pogledajte [Kursni dobici i gubici](/currencies/gains-and-losses/).
 
-Zalihe se prate neprekidno. Nabavke terete konto `Inventory on hand`. Prodaje knjiže trošak prodate robe na datum fakture, po jediničnom trošku koji važi na taj datum. Ti jedinični troškovi se ne održavaju automatski: vi pokrećete `Inventory Cost Correction`, alat koji iz istorije transakcija izračunava pokretni ponderisani prosek i ažurira ih. Dok to ne uradite, prodaja stavke koja nema jedinični trošak knjiži trošak nula. Pogledajte [Obračun troškova zaliha](/inventory/costing/).
+## Zalihe: stalno praćenje, a troškovi se menjaju samo kada vi to odlučite
+
+Zalihe se prate neprekidno. Nabavke terete konto `Inventory on hand`. Prodaje knjiže trošak prodate robe na datum fakture, po jediničnom trošku koji važi na taj datum. Jedinični troškovi se ažuriraju kada pokrenete `Inventory Cost Correction`, alat koji iz istorije transakcija izračunava pokretni ponderisani prosek i pokazuje vam šta predlaže da se promeni pre nego što se bilo šta sačuva.
+
+Ovo je nameran korak. Kada bi se troškovi preračunavali automatski, nabavka uneta sa ranijim datumom neprimetno bi promenila trošak prodate robe u kasnijim mesecima, možda i u periodima o kojima ste već izvestili. Mnogi sistemi to izbegavaju tako što nikada ne preračunavaju troškove posle unosa sa ranijim datumom, što vam ne ostavlja način da ispravite stvarnu grešku. Manager vam omogućava da ispravljate unazad, ali samo kada vi to odlučite i pošto ste videli izmene. Pošto su jedinični troškovi sačuvani iznosi, vaše knjige se takođe ne menjaju samo zato što nova verzija Managera drugačije izračunava trošak.
+
+Šta se od vas traži: pokrećite ga redovno, i pre izveštavanja. Dok to ne uradite, prodaja stavke koja nema jedinični trošak knjiži trošak nula. Pogledajte [Obračun troškova zaliha](/inventory/costing/).
 
 Količine se prate u dve dimenzije, vlasništvo i fizička lokacija, tako da se vidi roba koja je fakturisana a nije isporučena. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
 ## Amortizacija se unosi, ne obračunava se po planu
 
-Nema automatskog obračuna amortizacije. Jedan pomoćni izveštaj izračunava iznose degresivnom metodom i može da napravi unos umesto vas; sve ostalo unosite kao iznos. Pogledajte [Stalna imovina i amortizacija](/assets/fixed-assets/).
+Manager ne vodi plan amortizacije za svako sredstvo i ne knjiži amortizaciju sam. Amortizaciju za svaki period unosite vi, pa u knjige ne ulazi ništa što niste videli. Jedan pomoćni izveštaj izračunava iznose degresivnom metodom i može da napravi unos umesto vas; za svaku drugu metodu sami izračunate iznos i unesete ga. Kada ima mnogo sredstava, to je više posla od obračuna po planu. Pogledajte [Stalna imovina i amortizacija](/assets/fixed-assets/).
 
 ## Početna stanja nemaju datum
 
-Početna stanja se unose pod `Settings` → `Starting Balances`. Ona stoje ispred svake datirane transakcije i svako od njih ima protivstavku na kontu `Retained earnings`, pa nema naloga za otvaranje koji bi trebalo uravnotežiti. Potraživanja i obaveze unose se kao pojedinačne neplaćene fakture. Pogledajte [Početna stanja](/accountants/starting-balances/).
+Početna stanja se unose pod `Settings` → `Starting Balances`. Ona stoje ispred svake datirane transakcije i svako od njih ima protivstavku na kontu `Retained earnings`, pa nema naloga za otvaranje koji bi trebalo uravnotežiti i možete ih unositi deo po deo, bilo kojim redom. Potraživanja i obaveze unose se kao pojedinačne neplaćene fakture. Pogledajte [Početna stanja](/accountants/starting-balances/).
 
 ## Rad sa klijentima
 

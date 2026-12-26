@@ -1,26 +1,26 @@
 ---
 title: "Manager für Treuhänder"
-description: "Was an Manager anders ist, wenn Sie die doppelte Buchhaltung bereits kennen. Das Hauptbuch, Kontrollkonten, der Jahresabschluss und die Dinge, die Sie überraschen werden."
-sourceHash: "4dc3ee6ed1d7"
+description: "Was an Manager anders ist, wenn Sie die doppelte Buchhaltung bereits kennen, und warum es so gebaut ist. Das Hauptbuch, Kontrollkonten, der Jahresabschluss und mehr."
+sourceHash: "4934bccc63ad"
 ---
-Wenn Sie schon mit anderen Buchhaltungsprogrammen gearbeitet haben, wird Ihnen das meiste in Manager vertraut vorkommen. Einige Grundsatzentscheide sind aber so anders, dass es sich lohnt, sie zu kennen, bevor Sie anfangen. Diese Seite zählt sie auf und verweist auf die Einzelheiten.
+Wenn Sie schon mit anderen Buchhaltungsprogrammen gearbeitet haben, wird Ihnen das meiste in Manager vertraut vorkommen. Einiges funktioniert anders, und jedes Mal aus einem Grund. Diese Seite erklärt, was das ist und was Sie davon haben, sagt offen, wo das Konzept Ihnen Arbeit überlässt, und verweist auf die Einzelheiten.
 
 ## Das Hauptbuch wird abgeleitet, nicht gespeichert
 
-Manager speichert Dokumente: Quittungen, Zahlungen, Rechnungen, Lohnabrechnungen, Journaleinträge. Hauptbuchbuchungen speichert es nicht. Das Hauptbuch wird aus den Dokumenten erzeugt, wann immer eine Zahl gebraucht wird.
+Manager speichert Dokumente: Quittungen, Zahlungen, Rechnungen, Lohnabrechnungen, Journaleinträge. Hauptbuchbuchungen speichert es nicht. Das Hauptbuch wird aus den Dokumenten erzeugt, wann immer eine Zahl gebraucht wird, sodass Hauptbuch und Dokumente nie voneinander abweichen können.
 
-Die Folgen:
+Das haben Sie davon:
 
-- **Kein Verbuchungsschritt, keine Stapel, kein unverbuchter Zustand.** Ein gespeichertes Dokument ist im Hauptbuch.
-- **Änderungen buchen die Vergangenheit neu.** Wenn Sie eine alte Rechnung, das Konto hinter einem Inventarartikel, das Kontrollkonto eines Kunden oder den Satz eines Steuerkennzeichens ändern, ändert sich das Hauptbuch für jede betroffene Transaktion, und zwar an den ursprünglichen Daten.
-- **Löschen hinterlässt keine Stornobuchung.** Der Prüfpfad ist der Bildschirm `History`, der jedes Anlegen, Ändern und Löschen mit den Werten vorher und nachher festhält, nicht eine Kette von Stornos.
-- **Für die Unveränderlichkeit der Perioden sorgen Sie.** Verwenden Sie das [Sperrdatum](/accountants/lock-date/), sobald über eine Periode berichtet wurde.
+- **Ein gespeichertes Dokument ist im Hauptbuch.** Es gibt keinen Verbuchungsschritt, keine Stapel und keinen unverbuchten Zustand, dem Sie nachgehen müssten.
+- **Sie korrigieren einen Fehler dort, wo er entstanden ist.** Berichtigen Sie eine alte Rechnung, das Konto hinter einem Inventarartikel, das Kontrollkonto eines Kunden oder den Satz eines Steuerkennzeichens, und jede betroffene Transaktion stimmt an ihrem ursprünglichen Datum. Es gibt keine Stornos und Neuerfassungen, die Sie später erklären müssten.
+- **Der Prüfpfad ist ohne Stornobuchungen vollständig.** Der Bildschirm `History` hält jedes Anlegen, Ändern und Löschen mit den Werten vorher und nachher fest.
+- **Sie entscheiden, wann eine Periode endgültig ist.** Setzen Sie das [Sperrdatum](/accountants/lock-date/), sobald über eine Periode berichtet wurde, und nichts an oder vor diesem Datum lässt sich mehr ändern.
 
-## Es gibt keine Abschlussbuchungen zum Jahresende
+## Das Jahresende braucht keine Abschlussbuchung
 
-Erfolgskonten werden nie über das Eigenkapital abgeschlossen. Jede Buchung auf einem Erfolgskonto wird im selben Moment in `Retained earnings` in der Bilanz mitgezählt. Eine Bilanz zeigt deshalb an jedem beliebigen Datum den Gewinnvortrag (so heisst dieses Konto in der Fachsprache) einschliesslich des Ergebnisses bis zu diesem Datum, und sie geht immer auf.
+Erfolgskonten werden nie über das Eigenkapital abgeschlossen, weil das nicht nötig ist. Jede Buchung auf einem Erfolgskonto wird im selben Moment in `Retained earnings` in der Bilanz mitgezählt. Eine Bilanz zeigt deshalb an jedem beliebigen Datum den Gewinnvortrag (so heisst dieses Konto in der Fachsprache) einschliesslich des Ergebnisses bis zu diesem Datum, und sie geht immer auf.
 
-Eine Erfolgsrechnung summiert einfach die Ertrags- und Aufwandkonten zwischen zwei Daten. Ein neues Jahr beginnt bei null, weil Sie neue Daten wählen. Siehe [Jahresabschluss](/accountants/year-end/).
+Eine Erfolgsrechnung summiert die Ertrags- und Aufwandkonten zwischen zwei beliebigen Daten. Ein neues Jahr beginnt also bei null, weil Sie neue Daten wählen. Es gibt keinen Abschlusslauf, den Sie auslösen müssten, und nichts wieder zu öffnen, wenn eine Vorjahreszahl korrigiert werden muss. Über jeden Zeitraum lässt sich auf dieselbe Weise berichten: ein Geschäftsjahr, ein Kalenderjahr oder die letzten zwölf Monate. Siehe [Jahresabschluss](/accountants/year-end/).
 
 ## Nebenbücher sind Kontrollkonten, automatisch
 
@@ -30,15 +30,17 @@ Kunden, Lieferanten, Bankkonten, Angestellte, Inventarartikel, Anlagegüter, Inv
 - Das Nebenbuch stimmt immer mit seinem Kontrollkonto überein, weil beide dieselben Daten sind.
 - Sie können zusätzliche Kontrollkonten anlegen und ihnen einzelne Kunden, Bankkonten oder Anlagegüter zuordnen, zum Beispiel um eine Kreditkarte als Verbindlichkeit auszuweisen. Siehe [Kontrollkonten](/accountants/control-accounts/).
 
-## Der Kontenplan ist am Anfang fast leer
+## Den Kontenplan gestalten Sie selbst
 
-Es gibt keinen Musterkontenplan und kein Feld «Kontoart». Die Natur eines Kontos ergibt sich daraus, wo Sie es einordnen: auf der Bilanzseite unter `Assets`, `Liabilities` oder `Equity`, oder auf der Seite der Erfolgsrechnung in einer Ertrags- oder Aufwandgruppe. Die Gliederung der Erfolgsrechnung bauen Sie selbst mit Gruppen und Zwischentotalen auf. Siehe [Kontenplan](/accountants/chart-of-accounts/).
+Der Kontenplan hat fast keine feste Struktur. Die Gliederung der Erfolgsrechnung bauen Sie selbst mit Gruppen, verschachtelten Gruppen und Zwischentotalen auf. Eine mehrstufige Erfolgsrechnung mit Bruttogewinn, Betriebsergebnis und jedem anderen Zwischentotal, das Sie ausweisen, ist damit eine Frage der Anordnung. Es gibt kein Feld «Kontoart»: Die Natur eines Kontos ergibt sich daraus, wo Sie es einordnen, auf der Bilanzseite unter `Assets`, `Liabilities` oder `Equity`, oder auf der Seite der Erfolgsrechnung in einer Ertrags- oder Aufwandgruppe. Die Art eines Kontos und sein Platz in den Finanzberichten können sich deshalb nicht widersprechen.
+
+Aus demselben Grund gibt es keinen Musterkontenplan. Ein neues Unternehmen beginnt mit nur wenigen Konten, und Kontrollkonten erscheinen, sobald Funktionen genutzt werden. Der Kontenplan enthält also, was das Unternehmen braucht, und keine Standardliste, die Sie erst ausdünnen müssten. Der Preis dafür: Die erste Einrichtung erledigen Sie von Hand. Siehe [Kontenplan](/accountants/chart-of-accounts/).
 
 Kennzeichen für Konten sind freiwillig.
 
-## Interimskonto statt Fehlermeldungen
+## Unvollständige Eingaben werden gespeichert und markiert, nicht abgelehnt
 
-Manager speichert ein unvollständiges Dokument lieber und markiert es, als das Speichern zu verweigern. Eine Zeile ohne Konto, ein unausgeglichener Journaleintrag oder ein nicht kategorisierter Bankimport bucht den ungeklärten Betrag auf `Suspense`. Dieses Konto erscheint auf dem Reiter `Summary` nur, wenn es einen Saldo hat. Siehe [Das Interimskonto](/accountants/suspense/).
+Manager speichert ein unvollständiges Dokument und markiert es, statt das Speichern zu verweigern. Eine Zeile ohne Konto, ein unausgeglichener Journaleintrag oder ein nicht kategorisierter Bankimport bucht den ungeklärten Betrag auf `Suspense`. Es geht nie Arbeit verloren, weil eine Angabe fehlt, die Bücher gehen trotzdem auf, und alles, was Ihre Aufmerksamkeit braucht, steht an einem Ort. `Suspense` erscheint auf dem Reiter `Summary` nur, wenn es einen Saldo hat, in sauber geführten Büchern ist es also nicht zu sehen. Siehe [Das Interimskonto](/accountants/suspense/).
 
 ## Periodengerechte Bücher, Kassenbuchführung auf Abruf
 
@@ -50,21 +52,27 @@ Eine Quittung, die für einen Kunden auf `Accounts receivable` gebucht wird, ohn
 
 ## Fremdwährungen werden in den Berichten neu bewertet, nie durch eine Buchung
 
-Fremdwährungssaldi (Bankkonten, Kunden, Lieferanten, Angestellte, Spezialkonten) werden bei jedem Erstellen eines Berichts zum letzten Wechselkurs am oder vor dem Berichtsdatum neu bewertet. Die Differenz geht auf `Foreign exchange gains (losses)`. Eine Neubewertung buchen Sie nie selbst. Realisierte und nicht realisierte Beträge werden in der Erfolgsrechnung nicht getrennt; ein eigener Bericht zeigt den realisierten Teil. Siehe [Währungsgewinne und -verluste](/currencies/gains-and-losses/).
+Fremdwährungssaldi (Bankkonten, Kunden, Lieferanten, Angestellte, Spezialkonten) werden bei jedem Erstellen eines Berichts zum letzten Wechselkurs am oder vor dem Berichtsdatum neu bewertet. Die Differenz geht auf `Foreign exchange gains (losses)`. Eine Bilanz an jedem beliebigen Datum ist deshalb bereits neu bewertet: Es gibt keine Neubewertungsbuchung zum Monatsende zu erfassen und keine, die im Folgemonat zu stornieren wäre.
 
-## Inventar: laufende Bestandesführung, mit einem Bewertungsschritt, den Sie auslösen
+Die Erfolgsrechnung zeigt eine einzige Zahl für Kursdifferenzen, realisierte und nicht realisierte zusammen. Das Total ist schnell berechnet. Die Aufteilung ist es nicht, denn dafür muss jede Fremdwährungstransaktion der Periode einzeln durchgegangen werden. Sie wird deshalb nur berechnet, wenn Sie sie anfordern, in einem eigenen Bericht. So bleiben die Finanzberichte schnell, und die Aufteilung bleibt eine Analyse des Totals, keine Buchung in Ihren Büchern. Siehe [Währungsgewinne und -verluste](/currencies/gains-and-losses/).
 
-Das Inventar wird laufend geführt. Einkäufe werden `Inventory on hand` belastet. Verkäufe buchen den Warenaufwand am Rechnungsdatum anhand von datierten Stückkosten. Diese Stückkosten werden nicht automatisch nachgeführt: Sie lösen `Inventory Cost Correction` aus. Diese Funktion berechnet aus dem Transaktionsverlauf einen gleitenden gewichteten Durchschnitt und aktualisiert die Stückkosten. Bis dahin buchen Verkäufe eines Artikels ohne Stückkosten einen Warenaufwand von null. Siehe [Bewertung des Lagerbestands](/inventory/costing/).
+## Inventar: laufende Bestandesführung, und Kosten ändern sich nur, wenn Sie es veranlassen
+
+Das Inventar wird laufend geführt. Einkäufe werden `Inventory on hand` belastet. Verkäufe buchen den Warenaufwand am Rechnungsdatum anhand von datierten Stückkosten. Die Stückkosten werden aktualisiert, wenn Sie `Inventory Cost Correction` auslösen. Diese Funktion berechnet aus dem Transaktionsverlauf einen gleitenden gewichteten Durchschnitt und zeigt Ihnen, was sie ändern will, bevor etwas gespeichert wird.
+
+Das ist ein bewusster Schritt. Würden die Kosten automatisch neu berechnet, würde ein rückdatierter Einkauf den Warenaufwand späterer Monate stillschweigend ändern, möglicherweise in Perioden, über die Sie schon berichtet haben. Viele Systeme vermeiden das, indem sie nach einem rückdatierten Eintrag nie neu bewerten, und dann haben Sie keine Möglichkeit, einen echten Fehler zu berichtigen. Manager lässt Sie rückwirkend korrigieren, aber nur, wenn Sie es wollen und nachdem Sie die Änderungen gesehen haben. Weil Stückkosten gespeicherte Zahlen sind, bewegen sich Ihre Bücher auch nicht allein deshalb, weil eine neue Version von Manager die Kosten anders berechnet.
+
+Was das von Ihnen verlangt: Lösen Sie die Funktion regelmässig aus, und bevor Sie berichten. Bis dahin buchen Verkäufe eines Artikels ohne Stückkosten einen Warenaufwand von null. Siehe [Bewertung des Lagerbestands](/inventory/costing/).
 
 Mengen werden in zwei Dimensionen geführt, Eigentum und physischer Lagerort, damit fakturierte, aber noch nicht gelieferte Ware sichtbar ist. Siehe [Die Mengen, die Manager nachführt](/inventory/quantities/).
 
 ## Abschreibungen werden erfasst, nicht geplant
 
-Es gibt keinen automatischen Abschreibungslauf. Ein Arbeitsblatt-Bericht berechnet die Beträge degressiv und kann den Eintrag für Sie anlegen; alles andere erfassen Sie als Betrag. Siehe [Anlagevermögen und Abschreibung](/assets/fixed-assets/).
+Manager führt keinen Abschreibungsplan pro Anlagegut und bucht Abschreibungen nicht von sich aus. Sie erfassen die Abschreibung jeder Periode selbst, sodass nichts in die Bücher gelangt, was Sie nicht gesehen haben. Ein Arbeitsblatt-Bericht berechnet die Beträge degressiv und kann den Eintrag für Sie anlegen; bei jeder anderen Methode ermitteln Sie den Betrag und erfassen ihn. Bei vielen Anlagegütern ist das mehr Arbeit als ein geplanter Lauf. Siehe [Anlagevermögen und Abschreibung](/assets/fixed-assets/).
 
 ## Eröffnungssaldi haben kein Datum
 
-Eröffnungssaldi werden unter `Settings` → `Starting Balances` erfasst. Sie liegen vor jeder datierten Transaktion, und jeder einzelne wird gegen `Retained earnings` ausgeglichen. Einen Eröffnungseintrag, den Sie zum Ausgleich bringen müssten, gibt es deshalb nicht. Forderungen und Verbindlichkeiten werden als einzelne unbezahlte Rechnungen übernommen. Siehe [Eröffnungssaldi](/accountants/starting-balances/).
+Eröffnungssaldi werden unter `Settings` → `Starting Balances` erfasst. Sie liegen vor jeder datierten Transaktion, und jeder einzelne wird gegen `Retained earnings` ausgeglichen. Einen Eröffnungseintrag, den Sie zum Ausgleich bringen müssten, gibt es deshalb nicht, und Sie können sie Abschnitt für Abschnitt in beliebiger Reihenfolge erfassen. Forderungen und Verbindlichkeiten werden als einzelne unbezahlte Rechnungen übernommen. Siehe [Eröffnungssaldi](/accountants/starting-balances/).
 
 ## Zusammenarbeit mit Mandanten
 

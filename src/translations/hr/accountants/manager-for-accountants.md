@@ -1,26 +1,26 @@
 ---
 title: "Manager za računovođe"
-description: "Po čemu se Manager razlikuje ako već poznajete dvojno knjigovodstvo. Glavna knjiga, sintetička konta, kraj godine i ono što će vas iznenaditi."
-sourceHash: "4dc3ee6ed1d7"
+description: "Po čemu se Manager razlikuje ako već poznajete dvojno knjigovodstvo i zašto je tako napravljen. Glavna knjiga, sintetička konta, kraj godine i drugo."
+sourceHash: "4934bccc63ad"
 ---
-Ako ste već radili s drugim računovodstvenim programima, većina Managera bit će vam poznata. Nekoliko je stvari ipak riješeno toliko drukčije da ih vrijedi znati prije nego što počnete. Ova ih stranica nabraja i upućuje na pojedinosti.
+Ako ste već radili s drugim računovodstvenim programima, većina Managera bit će vam poznata. Nekoliko stvari radi drukčije, svaka s razlogom. Ova stranica objašnjava koje su to stvari i što njima dobivate, otvoreno kaže gdje takvo rješenje ostavlja posao vama i upućuje na pojedinosti.
 
 ## Glavna knjiga se izvodi, ne pohranjuje
 
-Manager pohranjuje dokumente: uplatnice, isplatnice, račune, obračunske liste, temeljnice. Knjiženja u glavnoj knjizi ne pohranjuje. Glavna knjiga nastaje iz dokumenata svaki put kad zatreba neki iznos.
+Manager pohranjuje dokumente: uplatnice, isplatnice, račune, obračunske liste, temeljnice. Knjiženja u glavnoj knjizi ne pohranjuje. Glavna knjiga nastaje iz dokumenata svaki put kad zatreba neki iznos, pa se glavna knjiga i dokumenti nikad ne mogu razilaziti.
 
-Posljedice:
+Što time dobivate:
 
-- **Nema koraka knjiženja, nema paketa, nema neproknjiženog stanja.** Spremljeni dokument je u glavnoj knjizi.
-- **Izmjene ponovno knjiže prošlost.** Promjena starog računa, konta vezanog uz artikl, sintetičkog konta kupca ili postotka porezne stope mijenja glavnu knjigu za svaku zahvaćenu transakciju, na izvorne datume.
-- **Brisanje ne ostavlja storno knjiženje.** Revizijski trag je zaslon `History`, koji bilježi svako kreiranje, izmjenu i brisanje s vrijednostima prije i poslije, a ne lanac storna.
-- **Za cjelovitost razdoblja odgovarate vi.** Kad za neko razdoblje predate izvještaje, postavite [datum zaključavanja](/accountants/lock-date/).
+- **Spremljeni dokument je u glavnoj knjizi.** Nema koraka knjiženja, nema paketa i nema neproknjiženog stanja za kojim biste morali tragati.
+- **Pogrešku ispravljate ondje gdje je nastala.** Ispravite stari račun, konto vezan uz artikl, sintetički konto kupca ili postotak porezne stope i svaka je zahvaćena transakcija ispravna na svoj izvorni datum. Nema storna i ponovnih unosa koje biste poslije morali objašnjavati.
+- **Revizijski trag potpun je i bez storno knjiženja.** Zaslon `History` bilježi svako kreiranje, izmjenu i brisanje s vrijednostima prije i poslije.
+- **Vi odlučujete kada je razdoblje konačno.** Kad za neko razdoblje predate izvještaje, postavite [datum zaključavanja](/accountants/lock-date/) i ništa na taj datum ili prije njega više se ne može promijeniti.
 
-## Nema zaključnih knjiženja na kraju godine
+## Kraj godine ne traži zaključno knjiženje
 
-Konta računa dobiti i gubitka nikad se ne zatvaraju prijenosom na kapital. Svako knjiženje na konto računa dobiti i gubitka u istom se trenutku uračunava u konto `Retained earnings` u bilanci. Bilanca na bilo koji datum zato prikazuje zadržanu dobit zajedno s rezultatom do tog datuma i uvijek je u ravnoteži.
+Konta računa dobiti i gubitka nikad se ne zatvaraju prijenosom na kapital jer za tim nema potrebe. Svako knjiženje na konto računa dobiti i gubitka u istom se trenutku uračunava u konto `Retained earnings` u bilanci. Bilanca na bilo koji datum zato prikazuje zadržanu dobit zajedno s rezultatom do tog datuma i uvijek je u ravnoteži.
 
-Račun dobiti i gubitka jednostavno zbraja konta prihoda i rashoda između dva datuma. Nova godina kreće od nule zato što odaberete nove datume. Pogledajte [Kraj godine](/accountants/year-end/).
+Račun dobiti i gubitka zbraja konta prihoda i rashoda između bilo koja dva datuma, pa nova godina kreće od nule zato što odaberete nove datume. Nema postupka zaključivanja koji treba pokrenuti i nema ničega što treba ponovno otvarati ako treba ispraviti neki iznos iz prethodne godine. Na isti se način može izvijestiti o bilo kojem razdoblju: poslovnoj godini, kalendarskoj godini ili posljednjih dvanaest mjeseci. Pogledajte [Kraj godine](/accountants/year-end/).
 
 ## Analitičke evidencije automatski su sintetička konta
 
@@ -30,15 +30,17 @@ Kupci, dobavljači, bankovni računi, zaposlenici, artikli, osnovna sredstva, in
 - Analitička evidencija uvijek se slaže sa svojim sintetičkim kontom jer su to isti podaci.
 - Možete kreirati dodatna sintetička konta i dodijeliti im pojedine kupce, bankovne račune ili sredstva, na primjer da biste kreditnu karticu prikazali kao obvezu. Pogledajte [Sintetička konta](/accountants/control-accounts/).
 
-## Kontni plan na početku je gotovo prazan
+## Kontni plan oblikujete sami
 
-Nema predloška kontnog plana ni polja „vrsta konta”. Narav konta određuje mjesto na koje ga stavite: na strani bilance pod naslov `Assets`, `Liabilities` ili `Equity`, ili na strani računa dobiti i gubitka u grupu prihoda ili troškova. Izgled računa dobiti i gubitka slažete sami, pomoću grupa i međuzbrojeva. Pogledajte [Kontni plan](/accountants/chart-of-accounts/).
+Kontni plan gotovo da nema zadanu strukturu. Izgled računa dobiti i gubitka slažete sami, pomoću grupa, ugniježđenih grupa i međuzbrojeva, pa je višestupanjski račun s bruto dobiti, dobiti iz poslovanja i bilo kojim drugim međuzbrojem koji iskazujete samo stvar rasporeda. Nema polja „vrsta konta”: narav konta određuje mjesto na koje ga stavite, na strani bilance pod naslov `Assets`, `Liabilities` ili `Equity`, ili na strani računa dobiti i gubitka u grupu prihoda ili troškova. Vrsta konta i njegovo mjesto u izvještajima zato se ne mogu razilaziti.
+
+Iz istog razloga nema predloška kontnog plana. Novo poslovanje počinje sa samo nekoliko konta, a sintetička konta pojavljuju se kako se koriste pojedine mogućnosti, pa kontni plan sadrži ono što poslovanju treba, a ne zadani popis koji treba kratiti. Cijena je to što je prvo postavljanje posao koji obavljate ručno. Pogledajte [Kontni plan](/accountants/chart-of-accounts/).
 
 Šifre konta nisu obavezne.
 
-## Prijelazni konto umjesto poruka o pogrešci
+## Nepotpuni unosi spremaju se i označavaju, ne odbijaju se
 
-Manager će nepotpun dokument radije spremiti i označiti nego odbiti spremanje. Redak bez konta, neuravnotežena temeljnica ili nekategorizirana stavka uvezenog bankovnog izvoda knjiže neobjašnjeni iznos na konto `Suspense`, koji se na kartici `Summary` pojavljuje samo kad ima saldo. Pogledajte [Prijelazni konto](/accountants/suspense/).
+Manager nepotpun dokument sprema i označava umjesto da odbije spremanje. Redak bez konta, neuravnotežena temeljnica ili nekategorizirana stavka uvezenog bankovnog izvoda knjiže neobjašnjeni iznos na konto `Suspense`. Rad se nikad ne gubi zato što nedostaje jedan podatak, knjige su i dalje u ravnoteži, a sve što traži pozornost nalazi se na jednom mjestu. Konto `Suspense` pojavljuje se na kartici `Summary` samo kad ima saldo, pa se u urednim knjigama ne vidi. Pogledajte [Prijelazni konto](/accountants/suspense/).
 
 ## Knjige po nastanku događaja, novčana osnova na zahtjev
 
@@ -50,21 +52,27 @@ Uplatnica knjižena na konto `Accounts receivable` za nekog kupca, bez odabranog
 
 ## Strana valuta revalorizira se u izvještajima, nikad knjiženjem
 
-Salda u stranoj valuti (bankovni računi, kupci, dobavljači, zaposlenici, analitička konta) preračunavaju se po posljednjem tečaju na datum izvještaja ili prije njega, svaki put kad se izvještaj izradi. Razlika odlazi na konto `Foreign exchange gains (losses)`. Temeljnicu za revalorizaciju nikad ne knjižite. Ostvareni i neostvareni iznosi u računu dobiti i gubitka nisu razdvojeni; ostvareni dio daje poseban izvještaj. Pogledajte [Tečajni dobici i gubici](/currencies/gains-and-losses/).
+Salda u stranoj valuti (bankovni računi, kupci, dobavljači, zaposlenici, analitička konta) preračunavaju se po posljednjem tečaju na datum izvještaja ili prije njega, svaki put kad se izvještaj izradi. Razlika odlazi na konto `Foreign exchange gains (losses)`. Bilanca na bilo koji datum zato je već revalorizirana: nema temeljnice za revalorizaciju koju treba knjižiti na kraju mjeseca ni one koju treba stornirati sljedeći mjesec.
 
-## Zalihe: stalno praćenje, uz obračun troška koji pokrećete sami
+Račun dobiti i gubitka prikazuje jedan iznos tečajnih razlika, ostvarene i neostvarene zajedno. Ukupni iznos brzo se izračuna. Podjela ne, jer za nju treba proći kroz svaku transakciju u stranoj valuti u razdoblju, pa se izračunava samo kad je zatražite, u posebnom izvještaju. Tako financijski izvještaji ostaju brzi, a podjela ostaje analiza ukupnog iznosa, a ne knjiženje u vašim knjigama. Pogledajte [Tečajni dobici i gubici](/currencies/gains-and-losses/).
 
-Zalihe se prate stalno, svakom transakcijom. Nabave terete konto `Inventory on hand`. Prodaje knjiže trošak prodaje na datum računa prema jediničnom trošku koji vrijedi na taj datum. Ti se jedinični troškovi ne održavaju automatski: pokrećete `Inventory Cost Correction`, koji iz povijesti transakcija izračunava pomični ponderirani prosjek i ažurira ih. Dok to ne učinite, prodaje artikla bez jediničnog troška knjiže trošak nula. Pogledajte [Obračun troška zaliha](/inventory/costing/).
+## Zalihe: stalno praćenje, a troškovi se mijenjaju samo kad vi to odlučite
+
+Zalihe se prate stalno, svakom transakcijom. Nabave terete konto `Inventory on hand`. Prodaje knjiže trošak prodaje na datum računa prema jediničnom trošku koji vrijedi na taj datum. Jedinični troškovi ažuriraju se kad pokrenete `Inventory Cost Correction`, koji iz povijesti transakcija izračunava pomični ponderirani prosjek i pokazuje vam što predlaže promijeniti prije nego što se išta spremi.
+
+To je namjeran korak. Kad bi se troškovi preračunavali automatski, nabava unesena s ranijim datumom neprimjetno bi promijenila trošak prodaje u kasnijim mjesecima, možda i u razdobljima za koja ste već predali izvještaje. Mnogi sustavi to izbjegavaju tako što nakon unosa s ranijim datumom nikad ne preračunavaju troškove, zbog čega stvarnu pogrešku ne možete ispraviti. Manager vam dopušta ispravak unatrag, ali samo kad to sami odlučite i nakon što ste vidjeli promjene. Budući da su jedinični troškovi pohranjeni iznosi, vaše se knjige ne mijenjaju ni samo zato što nova verzija Managera drukčije računa trošak.
+
+Što se od vas traži: pokrećite ga redovito i prije izvještavanja. Dok to ne učinite, prodaje artikla bez jediničnog troška knjiže trošak nula. Pogledajte [Obračun troška zaliha](/inventory/costing/).
 
 Količine se prate u dvije dimenzije, vlasništvu i fizičkoj lokaciji, tako da se vidi roba koja je fakturirana, a nije isporučena. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
 ## Amortizacija se unosi, ne planira se
 
-Nema automatskog obračuna amortizacije. Izvještaj u obliku radnog lista izračunava iznose degresivnom metodom i može za vas kreirati unos; sve ostalo unosite u iznosu. Pogledajte [Osnovna sredstva i amortizacija](/assets/fixed-assets/).
+Manager ne vodi plan amortizacije za svako sredstvo i ne knjiži amortizaciju sam. Amortizaciju za svako razdoblje unosite vi, pa u knjige ne ulazi ništa što niste vidjeli. Izvještaj u obliku radnog lista izračunava iznose degresivnom metodom i može za vas kreirati unos; za bilo koju drugu metodu iznos izračunate i unesete sami. Uz mnogo sredstava to je više posla od obračuna po planu. Pogledajte [Osnovna sredstva i amortizacija](/assets/fixed-assets/).
 
 ## Početna stanja nemaju datum
 
-Početna stanja unose se pod `Settings` → `Starting Balances`. Nalaze se ispred svake datirane transakcije i svako od njih ima protustavku na kontu `Retained earnings`, pa nema početne temeljnice koju bi trebalo uravnotežiti. Potraživanja i obveze unose se kao pojedinačni neplaćeni računi. Pogledajte [Početna stanja](/accountants/starting-balances/).
+Početna stanja unose se pod `Settings` → `Starting Balances`. Nalaze se ispred svake datirane transakcije i svako od njih ima protustavku na kontu `Retained earnings`, pa nema početne temeljnice koju bi trebalo uravnotežiti i možete ih unositi odjeljak po odjeljak, bilo kojim redoslijedom. Potraživanja i obveze unose se kao pojedinačni neplaćeni računi. Pogledajte [Početna stanja](/accountants/starting-balances/).
 
 ## Rad s klijentima
 

@@ -1,26 +1,26 @@
 ---
 title: "Manager za računovodje"
-description: "V čem se Manager razlikuje, če dvostavno knjigovodstvo že poznate. Glavna knjiga, nadzorni konti, zaključek leta in stvari, ki vas bodo presenetile."
-sourceHash: "4dc3ee6ed1d7"
+description: "V čem se Manager razlikuje, če dvostavno knjigovodstvo že poznate, in zakaj je tako zasnovan. Glavna knjiga, nadzorni konti, zaključek leta in še več."
+sourceHash: "4934bccc63ad"
 ---
-Če ste že uporabljali druge računovodske programe, vam bo večina Managerja domača. Nekaj zasnovnih odločitev pa je toliko drugačnih, da jih je dobro poznati pred začetkom. Ta stran jih našteje in vas usmeri k podrobnostim.
+Če ste že uporabljali druge računovodske programe, vam bo večina Managerja domača. Nekaj stvari deluje drugače in vsaka ima svoj razlog. Ta stran pojasni, katere so in kaj z njimi pridobite, odkrito pove, kje zasnova delo prepušča vam, in vas usmeri k podrobnostim.
 
 ## Glavna knjiga se izpelje, ne shranjuje
 
-Manager shranjuje dokumente: prejeme, plačila, račune, plačilne liste, temeljnice. Knjižb v glavni knjigi ne shranjuje. Glavna knjiga se sestavi iz dokumentov vsakič, ko je potreben kakšen podatek.
+Manager shranjuje dokumente: prejeme, plačila, račune, plačilne liste, temeljnice. Knjižb v glavni knjigi ne shranjuje. Glavna knjiga se sestavi iz dokumentov vsakič, ko je potreben kakšen podatek, zato se glavna knjiga in dokumenti nikoli ne morejo razhajati.
 
-Posledice:
+Kaj s tem pridobite:
 
-- **Ni koraka knjiženja, ni paketov, ni neknjiženega stanja.** Shranjen dokument je v glavni knjigi.
-- **Popravki na novo knjižijo preteklost.** Če spremenite star račun, konto, vezan na artikel na zalogi, nadzorni konto stranke ali stopnjo davčne kode, se glavna knjiga spremeni za vse prizadete transakcije, in to na prvotne datume.
-- **Brisanje ne pusti storno knjižbe.** Revizijska sled je zaslon `History`, ki beleži vsako ustvarjanje, spremembo in brisanje z vrednostmi pred spremembo in po njej, ne pa veriga stornacij.
-- **Za nedotakljivost obdobij skrbite vi.** Ko je o obdobju poročano, uporabite [datum zaklepanja](/accountants/lock-date/).
+- **Shranjen dokument je v glavni knjigi.** Ni koraka knjiženja, ni paketov in ni neknjiženega stanja, ki bi ga morali loviti.
+- **Napako popravite tam, kjer je nastala.** Popravite star račun, konto, vezan na artikel na zalogi, nadzorni konto stranke ali stopnjo davčne kode in vsaka prizadeta transakcija je pravilna na svoj prvotni datum. Ni stornacij in ponovnih vnosov, ki bi jih morali pozneje pojasnjevati.
+- **Revizijska sled je popolna brez storno knjižb.** Zaslon `History` beleži vsako ustvarjanje, spremembo in brisanje z vrednostmi pred spremembo in po njej.
+- **Vi odločite, kdaj je obdobje dokončno.** Ko je o obdobju poročano, nastavite [datum zaklepanja](/accountants/lock-date/) in nič na ta datum ali pred njim se ne more več spremeniti.
 
-## Zaključevanja leta ni
+## Zaključek leta ne potrebuje zaključne knjižbe
 
-Konti poslovnega izida se nikoli ne zaključijo v kapital. Vsaka knjižba na konto poslovnega izida se v istem trenutku upošteva tudi v zadržanem dobičku v bilanci stanja, ki ga Manager prikazuje kot konto `Retained earnings`. Bilanca stanja na kateri koli datum zato kaže zadržani dobiček skupaj z izidom do tega datuma in je vedno uravnotežena.
+Konti poslovnega izida se nikoli ne zaključijo v kapital, ker to ni potrebno. Vsaka knjižba na konto poslovnega izida se v istem trenutku upošteva tudi v zadržanem dobičku v bilanci stanja, ki ga Manager prikazuje kot konto `Retained earnings`. Bilanca stanja na kateri koli datum zato kaže zadržani dobiček skupaj z izidom do tega datuma in je vedno uravnotežena.
 
-Izkaz poslovnega izida preprosto sešteje prihodkovne in stroškovne konte med dvema datumoma. Novo leto se začne z ničlo zato, ker izberete nove datume. Glejte [Zaključek leta](/accountants/year-end/).
+Izkaz poslovnega izida sešteje prihodkovne in stroškovne konte med katerima koli dvema datumoma, zato se novo leto začne z ničlo, ker izberete nove datume. Ni zaključnega postopka, ki bi ga morali zagnati, in ničesar ni treba znova odpirati, če je treba popraviti podatek iz preteklega leta. Na enak način lahko poročate o katerem koli obdobju: o poslovnem letu, koledarskem letu ali zadnjih dvanajstih mesecih. Glejte [Zaključek leta](/accountants/year-end/).
 
 ## Analitične evidence so nadzorni konti, samodejno
 
@@ -30,15 +30,17 @@ Stranke, dobavitelji, bančni računi, zaposleni, artikli na zalogi, opredmetena
 - Analitična evidenca se vedno ujema s svojim nadzornim kontom, ker gre za iste podatke.
 - Ustvarite lahko dodatne nadzorne konte in jim dodelite posamezne stranke, bančne račune ali sredstva, na primer zato, da kreditno kartico prikažete kot obveznost. Glejte [Nadzorni konti](/accountants/control-accounts/).
 
-## Kontni načrt je na začetku skoraj prazen
+## Kontni načrt zasnujete sami
 
-Predloge kontnega načrta ni in tudi polja »vrsta konta« ne. Narava konta izhaja iz tega, kam ga postavite: na stran bilance stanja pod `Assets`, `Liabilities` ali `Equity` ali na stran poslovnega izida v skupino prihodkovnih ali stroškovnih kontov. Razporeditev izkaza poslovnega izida zgradite sami s skupinami in vmesnimi seštevki. Glejte [Kontni načrt](/accountants/chart-of-accounts/).
+Kontni načrt skoraj nima vnaprej določene strukture. Razporeditev izkaza poslovnega izida zgradite sami s skupinami, vgnezdenimi skupinami in vmesnimi seštevki, zato je večstopenjski izkaz z bruto dobičkom, dobičkom iz poslovanja in katerim koli drugim vmesnim seštevkom, ki ga poročate, samo stvar razporeditve. Polja »vrsta konta« ni: narava konta izhaja iz tega, kam ga postavite, na stran bilance stanja pod `Assets`, `Liabilities` ali `Equity` ali na stran poslovnega izida v skupino prihodkovnih ali stroškovnih kontov. Vrsta konta in njegovo mesto v izkazih se zato ne moreta razhajati.
+
+Iz istega razloga ni predloge kontnega načrta. Novo podjetje začne s samo nekaj konti, nadzorni konti pa se pojavijo, ko se uporabijo posamezne funkcije, zato kontni načrt vsebuje to, kar podjetje potrebuje, in ne privzetega seznama, ki bi ga bilo treba krčiti. Cena za to je, da je prva nastavitev delo, ki ga opravite ročno. Glejte [Kontni načrt](/accountants/chart-of-accounts/).
 
 Kode kontov niso obvezne.
 
-## Konto nerazvrščenih knjižb namesto napak pri preverjanju
+## Nepopolni vnosi se shranijo in označijo, ne zavrnejo
 
-Manager nepopoln dokument raje shrani in ga označi, kot da bi shranjevanje zavrnil. Vrstica brez konta, neuravnotežena temeljnica ali nerazvrščen uvoz bančnega izpiska knjiži nepojasnjeni znesek na konto `Suspense`, ki se na zavihku `Summary` pokaže samo takrat, ko ima saldo. Glejte [Konto nerazvrščenih knjižb](/accountants/suspense/).
+Manager nepopoln dokument shrani in ga označi, namesto da bi shranjevanje zavrnil. Vrstica brez konta, neuravnotežena temeljnica ali nerazvrščen uvoz bančnega izpiska knjiži nepojasnjeni znesek na konto `Suspense`. Delo se nikoli ne izgubi zato, ker manjka ena podrobnost, knjige so še vedno uravnotežene in vse, kar potrebuje pozornost, je na enem mestu. Konto `Suspense` se na zavihku `Summary` pokaže samo takrat, ko ima saldo, zato ga v urejenih knjigah ni videti. Glejte [Konto nerazvrščenih knjižb](/accountants/suspense/).
 
 ## Knjige po nastanku poslovnega dogodka, denarni tok na zahtevo
 
@@ -50,21 +52,27 @@ Prejem, knjižen na konto `Accounts receivable` za stranko brez izbranega račun
 
 ## Tuja valuta se prevrednoti v poročilih, nikoli s knjižbo
 
-Saldi v tuji valuti (bančni računi, stranke, dobavitelji, zaposleni, razčlenitveni konti) se ob vsakem zagonu poročila preračunajo po zadnjem menjalnem tečaju, ki velja na datum poročila ali pred njim. Razlika gre na konto `Foreign exchange gains (losses)`. Temeljnice za prevrednotenje nikoli ne knjižite. Realizirani in nerealizirani zneski v izkazu poslovnega izida niso ločeni; realizirani del prikaže posebno poročilo. Glejte [Tečajni dobički in izgube](/currencies/gains-and-losses/).
+Saldi v tuji valuti (bančni računi, stranke, dobavitelji, zaposleni, razčlenitveni konti) se ob vsakem zagonu poročila preračunajo po zadnjem menjalnem tečaju, ki velja na datum poročila ali pred njim. Razlika gre na konto `Foreign exchange gains (losses)`. Bilanca stanja na kateri koli datum je zato že prevrednotena: ob koncu meseca ni temeljnice za prevrednotenje, ki bi jo morali knjižiti, in naslednji mesec nobene, ki bi jo morali stornirati.
 
-## Zaloge: sprotno vodenje s korakom vrednotenja, ki ga zaženete sami
+Izkaz poslovnega izida prikazuje en znesek tečajnih razlik, realizirane in nerealizirane skupaj. Skupni znesek se izračuna hitro. Razdelitev pa ne, ker je treba pregledati vsako transakcijo v tuji valuti v obdobju, zato se izračuna samo takrat, ko jo zahtevate, v posebnem poročilu. Tako računovodski izkazi ostanejo hitri, razdelitev pa ostane analiza skupnega zneska in ne knjižba v vaših knjigah. Glejte [Tečajni dobički in izgube](/currencies/gains-and-losses/).
 
-Zaloge se vodijo sprotno. Nabave se knjižijo v breme konta `Inventory on hand`. Prodaje knjižijo nabavno vrednost prodanega blaga na datum računa po strošku na enoto, ki velja na ta datum. Ti stroški na enoto se ne vzdržujejo samodejno: zaženete postopek `Inventory Cost Correction`, ki iz zgodovine transakcij izračuna drsečo tehtano povprečno ceno in jih posodobi. Dokler tega ne storite, prodaje artikla brez stroška na enoto knjižijo nabavno vrednost nič. Glejte [Vrednotenje zalog](/inventory/costing/).
+## Zaloge: sprotno vodenje, stroški pa se spremenijo samo, ko tako odločite
+
+Zaloge se vodijo sprotno. Nabave se knjižijo v breme konta `Inventory on hand`. Prodaje knjižijo nabavno vrednost prodanega blaga na datum računa po strošku na enoto, ki velja na ta datum. Stroški na enoto se posodobijo, ko zaženete postopek `Inventory Cost Correction`, ki iz zgodovine transakcij izračuna drsečo tehtano povprečno ceno in vam pokaže, kaj predlaga spremeniti, preden se karkoli shrani.
+
+To je nameren korak. Če bi se stroški preračunavali samodejno, bi nabava z datumom za nazaj neopazno spremenila nabavno vrednost prodanega blaga v poznejših mesecih, morda tudi v obdobjih, o katerih ste že poročali. Številni sistemi se temu izognejo tako, da po vnosu z datumom za nazaj stroškov nikoli ne preračunajo, zaradi česar resnične napake ne morete odpraviti. Manager vam dovoli popravljati za nazaj, vendar samo takrat, ko se tako odločite, in potem, ko ste si spremembe ogledali. Ker so stroški na enoto shranjeni zneski, se vaše knjige tudi ne spremenijo zgolj zato, ker nova različica Managerja stroške računa drugače.
+
+Kaj to zahteva od vas: postopek zaganjajte redno in pred poročanjem. Dokler tega ne storite, prodaje artikla brez stroška na enoto knjižijo nabavno vrednost nič. Glejte [Vrednotenje zalog](/inventory/costing/).
 
 Količine se spremljajo v dveh razsežnostih, po lastništvu in po fizični lokaciji, tako da je blago, ki je zaračunano, a še ne dobavljeno, vidno. Glejte [Količine, ki jih spremlja Manager](/inventory/quantities/).
 
 ## Amortizacija se vnaša, ne obračunava po načrtu
 
-Samodejnega obračuna amortizacije ni. Poročilo v obliki delovnega lista izračuna zneske po metodi padajočega salda in lahko vnos ustvari namesto vas; vse drugo vnesete z zneskom. Glejte [Opredmetena sredstva in amortizacija](/assets/fixed-assets/).
+Manager ne hrani amortizacijskega načrta za vsako sredstvo in amortizacije ne knjiži sam. Amortizacijo za vsako obdobje vnesete vi, zato v knjige ne pride nič, česar niste videli. Poročilo v obliki delovnega lista izračuna zneske po metodi padajočega salda in lahko vnos ustvari namesto vas; pri kateri koli drugi metodi znesek izračunate in vnesete sami. Pri veliko sredstvih je to več dela kot obračun po načrtu. Glejte [Opredmetena sredstva in amortizacija](/assets/fixed-assets/).
 
 ## Otvoritveni saldi nimajo datuma
 
-Otvoritveni saldi se vnašajo pod `Settings` → `Starting Balances`. Stojijo pred vsako datirano transakcijo in vsak ima protiknjižbo na kontu `Retained earnings`, zato ni otvoritvene temeljnice, ki bi jo bilo treba uravnotežiti. Terjatve in obveznosti se prenesejo kot posamezni neplačani računi. Glejte [Otvoritveni saldi](/accountants/starting-balances/).
+Otvoritveni saldi se vnašajo pod `Settings` → `Starting Balances`. Stojijo pred vsako datirano transakcijo in vsak ima protiknjižbo na kontu `Retained earnings`, zato ni otvoritvene temeljnice, ki bi jo bilo treba uravnotežiti, in jih lahko vnašate po posameznih razdelkih, v poljubnem vrstnem redu. Terjatve in obveznosti se prenesejo kot posamezni neplačani računi. Glejte [Otvoritveni saldi](/accountants/starting-balances/).
 
 ## Delo s strankami
 

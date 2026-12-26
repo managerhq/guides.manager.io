@@ -1,26 +1,26 @@
 ---
 title: "Manager oo loogu talagalay xisaabiyeyaasha"
-description: "Waxa Manager kaga duwan yahay barnaamijyada kale haddii aad hore u taqaannay nidaamka labada dhinac (double-entry). Buugga guud, xisaabaha kontoroolka, dhammaadka sannadka iyo waxyaabaha kaa yaabin doona."
-sourceHash: "4dc3ee6ed1d7"
+description: "Waxa Manager kaga duwan yahay barnaamijyada kale haddii aad hore u taqaannay nidaamka labada dhinac (double-entry), iyo sababta sidaas loogu dhisay. Buugga guud, xisaabaha kontoroolka, dhammaadka sannadka iyo wax kale."
+sourceHash: "4934bccc63ad"
 ---
-Haddii aad hore u isticmaashay barnaamijyo kale oo xisaabeed, inta badan Manager wuxuu kuula muuqan doonaa wax aad taqaan. Dhowr go'aan oo naqshadeed ayaa se aad uga duwan, waxaana habboon inaad ogaato ka hor intaadan bilaabin. Boggani wuu taxayaa, wuxuuna kuu tilmaamayaa meesha faahfaahintu ku taal.
+Haddii aad hore u isticmaashay barnaamijyo kale oo xisaabeed, inta badan Manager wuxuu kuula muuqan doonaa wax aad taqaan. Dhowr arrimood ayaa si kale u shaqeeya, mid kastaana sabab buu leeyahay. Boggani wuxuu sharraxayaa waxa ay yihiin iyo waxa aad ka faa'iidayso, wuxuu si cad u sheegayaa meelaha naqshaddu shaqo kuugu reebto, wuxuuna kuu tilmaamayaa meesha faahfaahintu ku taal.
 
 ## Buugga guud waa la soo saaraa, lama kaydiyo
 
-Manager wuxuu kaydiyaa dukumentiyo: rasiidyo, bixinno, qaansheegyo, warqadaha mushaharka, diiwaangelinta joornaalka. Ma kaydiyo diiwaangelinta buugga guud (general ledger). Buugga guud waxaa laga soo saaraa dukumentiyada mar kasta oo tiro loo baahdo.
+Manager wuxuu kaydiyaa dukumentiyo: rasiidyo, bixinno, qaansheegyo, warqadaha mushaharka, diiwaangelinta joornaalka. Ma kaydiyo diiwaangelinta buugga guud (general ledger). Buugga guud waxaa laga soo saaraa dukumentiyada mar kasta oo tiro loo baahdo, sidaas darteed buugga guud iyo dukumentiyadu weligood isma khilaafi karaan.
 
-Waxa ka dhasha:
+Waxa ay taasi ku siinayso:
 
-- **Ma jiro tallaabo diiwaangelin (posting), ma jiraan dufcado, ma jiro xaalad “aan weli la diiwaangelin”.** Dukumenti la kaydiyey wuxuu ku jiraa buugga guud.
-- **Wax-ka-beddelku wuxuu dib u diiwaangeliyaa taariikhda.** Haddii aad beddesho qaansheeg hore, xisaabta ka dambaysa shay kayd ah, xisaabta kontoroolka ee macmiil ama heerka xeer canshuureed, buugga guud wuu isu beddelaa dhaqdhaqaaq kasta oo ay taabanayso, taariikhihii asalka ahaa.
-- **Tirtiriddu kama tagto diiwaangelin lid ku ah.** Raadka hanti-dhawrku waa shaashadda `History`, oo diiwaangelisa samayn, cusboonaysiin iyo tirtirid kasta iyadoo muujinaysa qiimihii ka hor iyo kan ka dib. Ma aha silsilad diiwaangelino lid isku ah.
-- **Ilaalinta muddooyinka waa shaqadaada.** Isticmaal [taariikhda xiritaanka](/accountants/lock-date/) marka muddo warbixinteeda la gudbiyo.
+- **Dukumenti la kaydiyey wuxuu ku jiraa buugga guud.** Ma jiro tallaabo diiwaangelin (posting), ma jiraan dufcado, mana jiro xaalad “aan weli la diiwaangelin” oo aad raacdaysato.
+- **Khaladka waxaad ku saxdaa meeshii lagu sameeyey.** Sax qaansheeg hore, xisaabta ka dambaysa shay kayd ah, xisaabta kontoroolka ee macmiil ama heerka xeer canshuureed, dhaqdhaqaaq kasta oo ay taabanaysona wuxuu ku saxmayaa taariikhdiisii asalka ahayd. Ma jiraan diiwaangelino lid ah iyo dib-u-gelinno aad mar dambe sharraxdo.
+- **Raadka hanti-dhawrku waa dhammaystiran yahay iyadoon loo baahnayn diiwaangelino lid ah.** Shaashadda `History` waxay diiwaangelisaa samayn, cusboonaysiin iyo tirtirid kasta iyadoo muujinaysa qiimihii ka hor iyo kan ka dib.
+- **Adiga ayaa go'aaminaya goorta muddo ay kama dambays noqonayso.** Deji [taariikhda xiritaanka](/accountants/lock-date/) marka muddo warbixinteeda la gudbiyo, waxna lagama beddeli karo wixii ku beegan taariikhdaas ama ka horreeya.
 
-## Ma jiro xiritaan dhammaadka sannadka
+## Dhammaadka sannadku uma baahna diiwaangelin xiritaan
 
-Xisaabaha faa'iidada iyo khasaaraha weligood looma xiro raasumaalka. Diiwaangelin kasta oo lagu sameeyo xisaab faa'iido iyo khasaare, isla markaaba waxaa lagu tiriyaa `Retained earnings` ee ku jira bayaanka booska maaliyadeed. Sidaas darteed bayaanka booska maaliyadeed ee taariikh kasta wuxuu muujiyaa dakhliga harsan oo ay ku jirto natiijada ilaa taariikhdaas, had iyo jeerna wuu dheelli tiran yahay.
+Xisaabaha faa'iidada iyo khasaaraha weligood looma xiro raasumaalka, sababtoo ah looma baahna. Diiwaangelin kasta oo lagu sameeyo xisaab faa'iido iyo khasaare, isla markaaba waxaa lagu tiriyaa `Retained earnings` ee ku jira bayaanka booska maaliyadeed. Sidaas darteed bayaanka booska maaliyadeed ee taariikh kasta wuxuu muujiyaa dakhliga harsan oo ay ku jirto natiijada ilaa taariikhdaas, had iyo jeerna wuu dheelli tiran yahay.
 
-Bayaanka faa'iidada iyo khasaaruhu wuxuu si fudud isugu geeyaa xisaabaha dakhliga iyo kharashka ee u dhexeeya laba taariikhood. Sannad cusubi wuxuu ka bilaabmaa eber sababtoo ah waxaad dooranaysaa taariikho cusub. Eeg [Dhammaadka sannadka](/accountants/year-end/).
+Bayaanka faa'iidada iyo khasaaruhu wuxuu isugu geeyaa xisaabaha dakhliga iyo kharashka ee u dhexeeya laba taariikhood oo kasta, sidaas darteed sannad cusubi wuxuu ka bilaabmaa eber sababtoo ah waxaad dooranaysaa taariikho cusub. Ma jiro hawl xiritaan oo la socodsiiyo, mana jiro wax dib loo furo haddii tiro sannad hore ah ay u baahato sixid. Muddo kasta si la mid ah ayaa warbixin looga bixin karaa: sannad maaliyadeed, sannad kalandar ama laba iyo tobankii bilood ee ugu dambeeyey. Eeg [Dhammaadka sannadka](/accountants/year-end/).
 
 ## Buug-hoosaadyadu waa xisaabo kontorool, si toos ah
 
@@ -30,15 +30,17 @@ Macaamiisha, iibiyeyaasha, xisaabaha bangiga, shaqaalaha, alaabta kaydka, hantid
 - Buug-hoosaadku had iyo jeer wuu la mid yahay xisaabtiisa kontoroolka, sababtoo ah waa isla xogtii.
 - Waxaad samayn kartaa xisaabo kontorool oo dheeraad ah, waxaadna u qoondayn kartaa macmiil, xisaabo bangi ama hanti gaar ah, tusaale ahaan si kaarka deynta loogu muujiyo deyn ahaan. Eeg [Xisaabaha kontoroolka](/accountants/control-accounts/).
 
-## Liiska xisaabuhu wuxuu bilaabmaa isagoo ku dhow madhan
+## Liiska xisaabaha adiga ayaa naqshadaynaya
 
-Ma jiro liis xisaabeed oo diyaarsan, mana jirto goob “nooca” xisaabta ah. Dabeecadda xisaabtu waxay ka timaaddaa meesha aad dhigto: dhinaca bayaanka booska maaliyadeed, hoosta `Assets`, `Liabilities` ama `Equity`, ama dhinaca faa'iidada iyo khasaaraha, koox dakhli ama koox kharash. Qaabka faa'iidada iyo khasaaraha adiga ayaa ku dhisaya kooxo iyo wadar-hoosaadyo. Eeg [Liiska xisaabaha](/accountants/chart-of-accounts/).
+Liiska xisaabuhu ku dhowaad ma laha qaab-dhismeed go'an. Qaabka faa'iidada iyo khasaaraha adiga ayaa ku dhisaya kooxo, kooxo ku dhex jira kooxo kale iyo wadar-hoosaadyo, sidaas darteed bayaan tallaabooyin badan leh oo muujinaya faa'iidada guud, faa'iidada hawlgalka iyo wadar-hoosaad kasta oo kale oo aad warbixin ka bixiso waa arrin habayn uun ah. Ma jirto goob “nooca” xisaabta ah: dabeecadda xisaabtu waxay ka timaaddaa meesha aad dhigto, dhinaca bayaanka booska maaliyadeed, hoosta `Assets`, `Liabilities` ama `Equity`, ama dhinaca faa'iidada iyo khasaaraha, koox dakhli ama koox kharash. Sidaas darteed nooca xisaabta iyo booska ay kaga jirto bayaannada isma khilaafi karaan.
+
+Isla sababtaas awgeed ma jiro liis xisaabeed oo diyaarsan. Ganacsi cusubi wuxuu ku bilaabmaa dhowr xisaabood oo keliya, xisaabaha kontoroolkuna waxay soo muuqdaan marka astaamaha la isticmaalo, sidaas darteed liisku wuxuu ka kooban yahay waxa ganacsigu u baahan yahay, halkii uu ka ahaan lahaa liis hore loo dejiyey oo la gooyo. Qiimaha taasi leedahay waa in dejinta ugu horreysa ay tahay shaqo aad gacanta ku qabanayso. Eeg [Liiska xisaabaha](/accountants/chart-of-accounts/).
 
 Koodadka xisaabuhu waa ikhtiyaari.
 
-## Xisaab ku meel gaar halkii ay ka ahaan lahayd khaladaad hubin
+## Diiwaangelinta aan dhammaystirnayn waa la kaydiyaa oo la calaamadiyaa, lama diido
 
-Manager wuxuu door bidaa inuu kaydiyo dukumenti aan dhammaystirnayn oo uu calaamadiyo, halkii uu ka diidi lahaa inuu kaydiyo. Sadar aan xisaab lahayn, diiwaangelin joornaal oo aan dheelli tirnayn ama dhaqdhaqaaq bangi oo la soo geliyey oo aan weli la kala saarin, lacagta aan la sharraxin waxay ku diiwaangeliyaan `Suspense`, oo ka soo muuqata tabka `Summary` keliya marka ay haraa leedahay. Eeg [Xisaabta ku meel gaarka ah](/accountants/suspense/).
+Manager wuxuu kaydiyaa dukumenti aan dhammaystirnayn oo wuu calaamadiyaa, halkii uu ka diidi lahaa inuu kaydiyo. Sadar aan xisaab lahayn, diiwaangelin joornaal oo aan dheelli tirnayn ama dhaqdhaqaaq bangi oo la soo geliyey oo aan weli la kala saarin, lacagta aan la sharraxin waxay ku diiwaangeliyaan `Suspense`. Shaqo weligeed kuma lunto hal faahfaahin oo maqan awgeed, buugaagtu weli way dheelli tiran yihiin, wax kasta oo fiiro u baahanna hal meel ayuu ku yaal. `Suspense` waxay ka soo muuqataa tabka `Summary` keliya marka ay haraa leedahay, sidaas darteed buugaag nadiif ahi ma muujiyaan. Eeg [Xisaabta ku meel gaarka ah](/accountants/suspense/).
 
 ## Buugaag ku salaysan accrual, aasaaska lacagta caddaanka ah marka la codsado
 
@@ -50,21 +52,27 @@ Rasiid lagu diiwaangeliyey `Accounts receivable` ee macmiil, oo aan qaansheeg lo
 
 ## Lacagta shisheeye dib ayaa loogu qiimeeyaa warbixinnada, weligeed diiwaangelin laguma sameeyo
 
-Haraaga lacagta shisheeye (xisaabaha bangiga, macaamiisha, iibiyeyaasha, shaqaalaha, xisaabaha gaarka ah) mar kasta oo warbixin la soo saaro waxaa dib loogu xisaabiyaa sarifka ugu dambeeya ee taariikhda warbixinta ama ka hor. Farqigu wuxuu aadaa `Foreign exchange gains (losses)`. Weligaa ma diiwaangelinaysid joornaal dib-u-qiimayn ah. Lacagaha la xaqiijiyey iyo kuwa aan la xaqiijin laguma kala saaro bayaanka faa'iidada iyo khasaaraha; warbixin gooni ah ayaa bixisa qaybta la xaqiijiyey. Eeg [Faa'iidada iyo khasaaraha sarifka](/currencies/gains-and-losses/).
+Haraaga lacagta shisheeye (xisaabaha bangiga, macaamiisha, iibiyeyaasha, shaqaalaha, xisaabaha gaarka ah) mar kasta oo warbixin la soo saaro waxaa dib loogu xisaabiyaa sarifka ugu dambeeya ee taariikhda warbixinta ama ka hor. Farqigu wuxuu aadaa `Foreign exchange gains (losses)`. Sidaas darteed bayaanka booska maaliyadeed ee taariikh kasta mar hore ayaa dib loo qiimeeyey: ma jiro joornaal dib-u-qiimayn oo dhammaadka bisha la diiwaangeliyo, mana jiro mid bisha xigta la rogo.
 
-## Kaydka: joogto ah, oo leh tallaabo qiimayn oo adigu aad socodsiiso
+Bayaanka faa'iidada iyo khasaaruhu wuxuu muujiyaa hal tiro oo farqiga sarifka ah, kuwa la xaqiijiyey iyo kuwa aan la xaqiijin oo wada jira. Wadarta si degdeg ah ayaa loo xisaabiyaa. Kala qaybintu sidaas ma aha, sababtoo ah waxay u baahan tahay in mid mid loo dhex maro dhaqdhaqaaq kasta oo lacag shisheeye ah oo muddada ku jira, sidaas darteed waxaa la xisaabiyaa keliya marka aad codsato, warbixin gooni ah. Taasi waxay bayaannada maaliyadeed ka dhigtaa kuwo degdeg ah, kala qaybintuna waxay ahaanaysaa falanqayn wadarta lagu sameeyey, ma aha diiwaangelin buugaagtaada ku jirta. Eeg [Faa'iidada iyo khasaaraha sarifka](/currencies/gains-and-losses/).
 
-Kaydku waa mid joogto ah (perpetual). Iibsashadu waxay debit gelisaa `Inventory on hand`. Iibku wuxuu qiimaha iibka ku diiwaangeliyaa taariikhda qaansheegta, isagoo isticmaalaya qiime cutub oo taariikh leh. Qiimayaashaas cutubka si toos ah looma cusboonaysiiyo: adiga ayaa socodsiinaya `Inventory Cost Correction`, oo taariikhda dhaqdhaqaaqyada ka xisaabisa celcelis miisaaman oo socda, kana cusboonaysiisa. Ilaa aad sidaas samayso, iibka shay aan qiime cutub lahayn wuxuu diiwaangeliyaa kharash eber ah. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
+## Kaydka: joogto ah, qiimayaashuna waxay isbeddelaan keliya marka aad adigu tiraahdo
+
+Kaydku waa mid joogto ah (perpetual). Iibsashadu waxay debit gelisaa `Inventory on hand`. Iibku wuxuu qiimaha iibka ku diiwaangeliyaa taariikhda qaansheegta, isagoo isticmaalaya qiime cutub oo taariikh leh. Qiimayaasha cutubka waxaa la cusboonaysiiyaa marka aad socodsiiso `Inventory Cost Correction`, oo taariikhda dhaqdhaqaaqyada ka xisaabisa celcelis miisaaman oo socda, kuna tusta waxa ay soo jeedinayso in la beddelo ka hor inta aan wax la kaydin.
+
+Tani waa tallaabo ula kac ah. Haddii qiimayaasha si toos ah dib loo xisaabin lahaa, iibsasho taariikh hore loo dhigay waxay si aamusnaan ah u beddeli lahayd qiimaha iibka ee bilaha dambe, laga yaabee muddooyin aad hore warbixintooda u gudbisay. Nidaamyo badan ayaa taas kaga fogaada inaysan weligood qiimaha dib u xisaabin ka dib diiwaangelin taariikh hore loo dhigay, taas oo kaa tagaysa adigoon haysan dariiq aad khalad dhab ah ku saxdo. Manager wuxuu kuu oggolaanayaa inaad dib u saxdo wixii hore, laakiin keliya marka aad adigu doorato iyo ka dib markaad aragto isbeddellada. Maadaama qiimayaasha cutubku yihiin tirooyin la kaydiyey, buugaagtaaduna ma dhaqaaqaan keliya sababtoo ah nooc cusub oo Manager ah ayaa qiimaha si kale u xisaabiya.
+
+Waxa ay kaa rabto: socodsii si joogto ah, iyo ka hor warbixinta. Ilaa aad sidaas samayso, iibka shay aan qiime cutub lahayn wuxuu diiwaangeliyaa kharash eber ah. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
 
 Tirada waxaa lagu raadraacaa laba dhinac, lahaanshaha iyo goobta ay alaabtu dhab ahaan taal, si alaabta qaansheeg laga jaray balse aan weli la gaarsiin ay u muuqato. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
 
 ## Qiimo-dhaca waa la geliyaa, jadwal looma dhigo
 
-Ma jiro xisaabin qiimo-dhac oo si toos ah u socota. Warbixin xaashi-shaqo ah ayaa lacagaha ku xisaabisa habka haraaga sii yaraanaya, waxayna kuu samayn kartaa diiwaangelinta; wax kasta oo kale adiga ayaa lacag ahaan u gelinaya. Eeg [Hantida joogtada ah iyo qiimo-dhaca](/assets/fixed-assets/).
+Manager ma hayo jadwal qiimo-dhac oo hanti kasta u gaar ah, qiimo-dhacana iskiis uma diiwaangeliyo. Adiga ayaa gelinaya qiimo-dhaca muddo kasta, sidaas darteed buugaagta ma soo gaaro wax aadan arkin. Warbixin xaashi-shaqo ah ayaa lacagaha ku xisaabisa habka haraaga sii yaraanaya, waxayna kuu samayn kartaa diiwaangelinta; hab kasta oo kale adiga ayaa lacagta xisaabinaya oo gelinaya. Marka hantidu badan tahay, tani waa shaqo ka badan socodsiin jadwal leh. Eeg [Hantida joogtada ah iyo qiimo-dhaca](/assets/fixed-assets/).
 
 ## Haraaga bilowgu taariikh ma leh
 
-Haraaga bilowga waxaa lagu geliyaa `Settings` → `Starting Balances`. Waxay ka horreeyaan dhaqdhaqaaq kasta oo taariikh leh, mid kastaana wuxuu isku dheelli tiraa `Retained earnings`, sidaas darteed ma jiro joornaal furitaan oo loo baahan yahay in la dheelli tiro. Deymaha kaa maqan iyo kuwa lagugu leeyahay waxaa loo soo geliyaa qaansheegyo gooni gooni ah oo aan la bixin. Eeg [Haraayada bilowga](/accountants/starting-balances/).
+Haraaga bilowga waxaa lagu geliyaa `Settings` → `Starting Balances`. Waxay ka horreeyaan dhaqdhaqaaq kasta oo taariikh leh, mid kastaana wuxuu isku dheelli tiraa `Retained earnings`, sidaas darteed ma jiro joornaal furitaan oo loo baahan yahay in la dheelli tiro, waxaadna u gelin kartaa qayb qayb, siday doonto ha isugu xigeene. Deymaha kaa maqan iyo kuwa lagugu leeyahay waxaa loo soo geliyaa qaansheegyo gooni gooni ah oo aan la bixin. Eeg [Haraayada bilowga](/accountants/starting-balances/).
 
 ## La shaqaynta macaamiisha
 

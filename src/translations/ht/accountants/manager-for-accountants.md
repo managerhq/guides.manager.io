@@ -1,26 +1,26 @@
 ---
 title: "Manager pou kontab"
-description: "Sa ki diferan nan Manager si ou deja konnen kontablite an pati doub. Gran liv la, kont kontwòl yo, fen ane a ak sa ki pral siprann ou."
-sourceHash: "4dc3ee6ed1d7"
+description: "Sa ki diferan nan Manager si ou deja konnen kontablite an pati doub, ak poukisa li fèt konsa. Gran liv la, kont kontwòl yo, fen ane a ak plis ankò."
+sourceHash: "4934bccc63ad"
 ---
-Si ou te deja sèvi ak lòt lojisyèl kontablite, pifò bagay nan Manager ap sanble ak sa ou konnen. Gen kèk chwa nan fason li fèt ki diferan ase pou ou konnen yo anvan ou kòmanse. Paj sa a bay lis yo epi li voye ou nan gid ki bay detay yo.
+Si ou te deja sèvi ak lòt lojisyèl kontablite, pifò bagay nan Manager ap sanble ak sa ou konnen. Gen kèk bagay ki mache yon lòt jan, e chak ladan yo gen yon rezon. Paj sa a eksplike ki bagay yo ye ak sa ou jwenn nan yo, li di klèman ki kote fason li fèt la kite travay pou ou, epi li voye ou nan gid ki bay detay yo.
 
 ## Gran liv la kalkile, li pa anrejistre
 
-Manager anrejistre dokiman: resi, peman, fakti, souch pewòl, antre jounal. Li pa anrejistre ekriti nan gran liv la. Gran liv la soti nan dokiman yo chak fwa yon chif nesesè.
+Manager anrejistre dokiman: resi, peman, fakti, souch pewòl, antre jounal. Li pa anrejistre ekriti nan gran liv la. Gran liv la soti nan dokiman yo chak fwa yon chif nesesè, kidonk gran liv la ak dokiman yo pa janm ka pa dakò.
 
-Konsekans yo:
+Sa sa ba ou:
 
-- **Pa gen etap pou pase ekriti, pa gen lo, pa gen eta «poko pase».** Yon dokiman ki anrejistre deja nan gran liv la.
-- **Modifikasyon yo repase istwa a.** Lè ou chanje yon ansyen fakti, kont ki dèyè yon itèm envantè, kont kontwòl yon kliyan oswa to yon kòd taks, gran liv la chanje pou chak tranzaksyon sa touche, nan dat orijinal yo.
-- **Lè ou efase yon dokiman, pa gen ekriti kontrepasasyon ki rete.** Tras odit la se ekran `History`, ki note chak kreyasyon, chak modifikasyon ak chak sipresyon ak valè anvan ak valè apre yo. Se pa yon chenn ekriti kontrepasasyon.
-- **Se ou ki responsab pwoteje peryòd yo.** Sèvi ak [dat bloke a](/accountants/lock-date/) depi ou fin rapòte yon peryòd.
+- **Yon dokiman ki anrejistre deja nan gran liv la.** Pa gen etap pou pase ekriti, pa gen lo, ni eta «poko pase» pou ou kouri dèyè.
+- **Ou korije yon erè kote li te fèt la.** Korije yon ansyen fakti, kont ki dèyè yon itèm envantè, kont kontwòl yon kliyan oswa to yon kòd taks, epi chak tranzaksyon sa touche vin kòrèk nan dat orijinal li. Pa gen kontrepasasyon ak re-antre pou ou eksplike pita.
+- **Tras odit la konplè san ekriti kontrepasasyon.** Ekran `History` note chak kreyasyon, chak modifikasyon ak chak sipresyon ak valè anvan ak valè apre yo.
+- **Se ou ki deside ki lè yon peryòd final.** Mete [dat bloke a](/accountants/lock-date/) depi ou fin rapòte yon peryòd, epi anyen ki nan dat sa a oswa anvan l pa ka chanje.
 
-## Pa gen fèmti fen ane
+## Fen ane a pa bezwen ekriti fèmti
 
-Kont pèt ak pwofi yo pa janm fèmen nan kapital pwòp. Chak ekriti nan yon kont pèt ak pwofi konte, nan menm moman an, nan `Retained earnings` sou bilan an. Kidonk, yon bilan nan nenpòt dat montre benefis non repati yo ak rezilta jiska dat sa a ladan yo, epi li toujou balanse.
+Kont pèt ak pwofi yo pa janm fèmen nan kapital pwòp, paske yo pa bezwen sa. Chak ekriti nan yon kont pèt ak pwofi konte, nan menm moman an, nan `Retained earnings` sou bilan an. Kidonk, yon bilan nan nenpòt dat montre benefis non repati yo ak rezilta jiska dat sa a ladan yo, epi li toujou balanse.
 
-Yon deklarasyon pèt ak pwofi senpleman adisyone kont revni ak kont depans yo ant de dat. Yon nouvo ane kòmanse a zewo paske ou chwazi nouvo dat. Gade [Fen ane](/accountants/year-end/).
+Yon deklarasyon pèt ak pwofi adisyone kont revni ak kont depans yo ant nenpòt de dat, kidonk yon nouvo ane kòmanse a zewo paske ou chwazi nouvo dat. Pa gen pwosedi fèmti pou ou lanse, ni anyen pou ou relouvri si yon chif ane pase bezwen korije. Ou ka rapòte nenpòt peryòd menm jan an: yon ane fiskal, yon ane kalandriye oswa douz dènye mwa yo. Gade [Fen ane](/accountants/year-end/).
 
 ## Gran liv oksilyè yo se kont kontwòl, otomatikman
 
@@ -30,15 +30,17 @@ Kliyan, founisè, kont labank, anplwaye, itèm envantè, imobilizasyon, envestis
 - Gran liv oksilyè a toujou dakò ak kont kontwòl li, paske se menm done yo.
 - Ou ka kreye lòt kont kontwòl epi mete kèk kliyan, kont labank oswa aktif sou yo, pa egzanp pou montre yon kat kredi kòm yon pasif. Gade [Kont kontwòl](/accountants/control-accounts/).
 
-## Plan kontab la kòmanse prèske vid
+## Plan kontab la se ou ki pou konsevwa l
 
-Pa gen modèl plan kontab, ni chan «tip kont». Nati yon kont soti nan kote ou mete l: sou bò bilan an anba `Assets`, `Liabilities` oswa `Equity`, oswa sou bò pèt ak pwofi a nan yon gwoup revni oswa yon gwoup depans. Se ou menm ki bati prezantasyon pèt ak pwofi a ak gwoup ak sou-total. Gade [Plan kontab](/accountants/chart-of-accounts/).
+Plan kontab la prèske pa gen okenn estrikti fiks. Se ou menm ki bati prezantasyon pèt ak pwofi a ak gwoup, gwoup anndan gwoup ak sou-total, kidonk yon deklarasyon an plizyè etap ak pwofi brit, pwofi operasyonèl ak nenpòt lòt sou-total ou rapòte se sèlman yon kesyon aranjman. Pa gen chan «tip kont»: nati yon kont soti nan kote ou mete l, sou bò bilan an anba `Assets`, `Liabilities` oswa `Equity`, oswa sou bò pèt ak pwofi a nan yon gwoup revni oswa yon gwoup depans. Kidonk tip yon kont ak plas li nan eta yo pa ka pa dakò.
+
+Pou menm rezon an pa gen modèl plan kontab. Yon nouvo biznis kòmanse ak kèk kont sèlman, epi kont kontwòl yo parèt amezi ou sèvi ak fonksyon yo, kidonk plan an gen sa biznis la bezwen olye yon lis pa defo pou ou netwaye. Pri pou sa se ke premye konfigirasyon an se yon travay ou fè alamen. Gade [Plan kontab](/accountants/chart-of-accounts/).
 
 Kòd kont yo pa obligatwa.
 
-## Kont An atant olye mesaj erè
+## Antre ki pa konplè yo anrejistre epi siyale, yo pa refize
 
-Manager pito anrejistre yon dokiman ki pa konplè epi siyale l, olye li refize anrejistre l. Yon liy san kont, yon antre jounal ki pa balanse oswa yon enpòtasyon labank ki poko klase voye montan ki pa eksplike a nan `Suspense`, ki parèt sou tab `Summary` sèlman lè li gen yon balans. Gade [Kont An atant lan](/accountants/suspense/).
+Manager anrejistre yon dokiman ki pa konplè epi li siyale l, olye li refize anrejistre l. Yon liy san kont, yon antre jounal ki pa balanse oswa yon enpòtasyon labank ki poko klase voye montan ki pa eksplike a nan `Suspense`. Travay pa janm pèdi paske yon detay manke, liv yo toujou balanse, epi tout sa ki mande atansyon nan yon sèl kote. `Suspense` parèt sou tab `Summary` sèlman lè li gen yon balans, kidonk liv ki pwòp pa montre l. Gade [Kont An atant lan](/accountants/suspense/).
 
 ## Liv sou baz akimilasyon, baz trezori lè ou mande l
 
@@ -50,21 +52,27 @@ Yon resi ki pase nan `Accounts receivable` pou yon kliyan, san okenn fakti chwaz
 
 ## Deviz etranje reevalye nan rapò yo, pa janm ak yon ekriti
 
-Balans an deviz etranje yo (kont labank, kliyan, founisè, anplwaye, kont espesyal) rekalkile ak dènye to chanj ki nan dat rapò a oswa anvan l, chak fwa yon rapò egzekite. Diferans lan ale nan `Foreign exchange gains (losses)`. Ou pa janm pase yon antre jounal pou reevalyasyon. Montan reyalize ak montan ki poko reyalize yo pa separe nan deklarasyon pèt ak pwofi a; gen yon rapò apa ki bay pati reyalize a. Gade [Pwofi ak pèt sou chanj](/currencies/gains-and-losses/).
+Balans an deviz etranje yo (kont labank, kliyan, founisè, anplwaye, kont espesyal) rekalkile ak dènye to chanj ki nan dat rapò a oswa anvan l, chak fwa yon rapò egzekite. Diferans lan ale nan `Foreign exchange gains (losses)`. Kidonk yon bilan nan nenpòt dat deja reevalye: pa gen antre jounal reevalyasyon pou ou pase nan fen mwa a, ni youn pou ou kontrepase mwa apre a.
 
-## Envantè: pèmanan, ak yon etap kalkil kou ou lanse ou menm
+Deklarasyon pèt ak pwofi a montre yon sèl chif pou diferans chanj yo, sa ki reyalize ak sa ki poko reyalize ansanm. Total la kalkile rapid. Separasyon an pa rapid, paske li mande pou pase sou chak tranzaksyon an deviz etranje nan peryòd la youn pa youn, kidonk li kalkile sèlman lè ou mande l, nan yon rapò apa. Sa kenbe eta finansye yo rapid, epi separasyon an rete yon analiz total la, pa yon ekriti nan liv ou yo. Gade [Pwofi ak pèt sou chanj](/currencies/gains-and-losses/).
 
-Envantè a pèmanan. Acha yo debite `Inventory on hand`. Vant yo pase kou vant lan nan dat fakti a, ak yon kou inite ki gen dat. Kou inite sa yo pa mete ajou otomatikman: se ou ki lanse `Inventory Cost Correction`, ki kalkile yon mwayèn pondere mobil apati istwa tranzaksyon yo epi ki mete yo ajou. Toutotan ou pa fè sa, vant yon itèm ki pa gen kou inite pase ak yon kou zewo. Gade [Kalkil kou envantè](/inventory/costing/).
+## Envantè: pèmanan, epi kou yo chanje sèlman lè ou di sa
+
+Envantè a pèmanan. Acha yo debite `Inventory on hand`. Vant yo pase kou vant lan nan dat fakti a, ak yon kou inite ki gen dat. Kou inite yo mete ajou lè ou lanse `Inventory Cost Correction`, ki kalkile yon mwayèn pondere mobil apati istwa tranzaksyon yo epi ki montre ou sa li pwopoze chanje anvan anyen anrejistre.
+
+Se yon etap ki la espre. Si kou yo te rekalkile otomatikman, yon acha ki antre ak yon dat ki deja pase ta chanje kou vant mwa ki vin apre yo an silans, petèt nan peryòd ou deja rapòte. Anpil sistèm evite sa lè yo pa janm rekalkile kou apre yon antre ak dat ki deja pase, sa ki kite ou san okenn mwayen pou korije yon vrè erè. Manager kite ou korije retwoaktivman, men sèlman lè ou chwazi fè l epi apre ou fin wè chanjman yo. Kòm kou inite yo se chif ki anrejistre, liv ou yo pa deplase non plis sèlman paske yon nouvo vèsyon Manager kalkile kou yon lòt jan.
+
+Sa li mande ou: lanse l regilyèman, epi anvan ou rapòte. Toutotan ou pa fè sa, vant yon itèm ki pa gen kou inite pase ak yon kou zewo. Gade [Kalkil kou envantè](/inventory/costing/).
 
 Kantite yo swiv sou de dimansyon, pwopriyete ak kote machandiz la ye fizikman, pou machandiz ki faktire men ki poko livre ka parèt. Gade [Kantite Manager swiv yo](/inventory/quantities/).
 
 ## Depresyasyon an antre alamen, li pa pwograme
 
-Pa gen kalkil depresyasyon otomatik. Yon rapò ki sèvi kòm fèy travay kalkile montan yo selon metòd balans degresif la epi li ka kreye antre a pou ou; tout lòt bagay, ou antre montan an ou menm. Gade [Imobilizasyon ak depresyasyon](/assets/fixed-assets/).
+Manager pa kenbe yon orè depresyasyon pou chak aktif epi li pa pase depresyasyon poukont li. Se ou ki antre depresyasyon chak peryòd, kidonk anyen pa rive nan liv yo san ou pa wè l. Yon rapò ki sèvi kòm fèy travay kalkile montan yo selon metòd balans degresif la epi li ka kreye antre a pou ou; pou nenpòt lòt metòd, ou kalkile montan an epi ou antre l. Lè gen anpil aktif, sa se plis travay pase yon kalkil pwograme. Gade [Imobilizasyon ak depresyasyon](/assets/fixed-assets/).
 
 ## Balans douvèti yo pa gen dat
 
-Balans douvèti yo antre anba `Settings` → `Starting Balances`. Yo chita anvan tout tranzaksyon ki gen dat, epi chak ladan yo gen kontrepati li nan `Retained earnings`, kidonk pa gen antre jounal douvèti pou ou fè balanse. Kont a resevwa ak kont a peye yo antre kòm fakti endividyèl ki poko peye. Gade [Balans douvèti](/accountants/starting-balances/).
+Balans douvèti yo antre anba `Settings` → `Starting Balances`. Yo chita anvan tout tranzaksyon ki gen dat, epi chak ladan yo gen kontrepati li nan `Retained earnings`, kidonk pa gen antre jounal douvèti pou ou fè balanse epi ou ka antre yo yon seksyon alafwa, nan nenpòt lòd. Kont a resevwa ak kont a peye yo antre kòm fakti endividyèl ki poko peye. Gade [Balans douvèti](/accountants/starting-balances/).
 
 ## Travay ak kliyan
 

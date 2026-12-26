@@ -1,26 +1,26 @@
 ---
 title: "Manager pentru contabili"
-description: "Ce este diferit în Manager dacă știți deja contabilitatea în partidă dublă. Cartea mare, conturile de control, închiderea anului și lucrurile care vă vor surprinde."
-sourceHash: "4dc3ee6ed1d7"
+description: "Ce este diferit în Manager dacă știți deja contabilitatea în partidă dublă și de ce este construit așa. Cartea mare, conturile de control, închiderea anului și altele."
+sourceHash: "4934bccc63ad"
 ---
-Dacă ați folosit alte programe de contabilitate, cea mai mare parte din Manager vi se va părea cunoscută. Câteva decizii de proiectare sunt însă destul de diferite încât merită să le știți înainte de a începe. Această pagină le enumeră și trimite la detalii.
+Dacă ați folosit alte programe de contabilitate, cea mai mare parte din Manager vi se va părea cunoscută. Câteva lucruri funcționează diferit, fiecare cu un motiv. Această pagină explică ce anume și ce câștigați de pe urma lor, spune deschis unde această concepție vă lasă dumneavoastră de lucru și trimite la detalii.
 
 ## Cartea mare este dedusă, nu stocată
 
-Manager stochează documente: chitanțe, plăți, facturi, fluturași de salariu, înregistrări în jurnal. Nu stochează înregistrări în cartea mare. Cartea mare este generată din documente ori de câte ori este nevoie de o cifră.
+Manager stochează documente: chitanțe, plăți, facturi, fluturași de salariu, înregistrări în jurnal. Nu stochează înregistrări în cartea mare. Cartea mare este generată din documente ori de câte ori este nevoie de o cifră, așa că între cartea mare și documente nu pot exista niciodată diferențe.
 
-Consecințe:
+Ce câștigați:
 
-- **Nu există pas de validare, nici loturi, nici stare „neînregistrat”.** Un document salvat se află în cartea mare.
-- **Modificările reînregistrează trecutul.** Dacă schimbați o factură veche, contul din spatele unui articol de stoc, contul de control al unui client sau cota unui cod de taxă, cartea mare se schimbă pentru fiecare tranzacție afectată, la datele inițiale.
-- **Ștergerea nu lasă nicio înregistrare de stornare.** Pista de audit este ecranul `History`, care consemnează fiecare creare, actualizare și ștergere cu valorile dinainte și de după, nu un lanț de stornări.
-- **Integritatea perioadelor este treaba dumneavoastră.** Folosiți [data de blocare](/accountants/lock-date/) după ce o perioadă a fost raportată.
+- **Un document salvat se află în cartea mare.** Nu există pas de validare, nici loturi și nici stare „neînregistrat” de urmărit.
+- **Corectați o greșeală acolo unde a fost făcută.** Corectați o factură veche, contul din spatele unui articol de stoc, contul de control al unui client sau cota unui cod de taxă, iar fiecare tranzacție afectată este corectă la data ei inițială. Nu există stornări și reînregistrări de explicat mai târziu.
+- **Pista de audit este completă fără înregistrări de stornare.** Ecranul `History` consemnează fiecare creare, actualizare și ștergere cu valorile dinainte și de după.
+- **Dumneavoastră hotărâți când o perioadă este definitivă.** Stabiliți [data de blocare](/accountants/lock-date/) după ce o perioadă a fost raportată și nimic de la acea dată sau dinaintea ei nu se mai poate schimba.
 
-## Nu există închidere de an
+## Sfârșitul de an nu are nevoie de o înregistrare de închidere
 
-Conturile de profit și pierdere nu se închid niciodată în capitalurile proprii. Fiecare înregistrare într-un cont de profit și pierdere este, în același moment, cuprinsă în `Retained earnings` din bilanț. Prin urmare, un bilanț la orice dată arată rezultatul reportat inclusiv rezultatul până la acea dată și este întotdeauna echilibrat.
+Conturile de profit și pierdere nu se închid niciodată în capitalurile proprii, pentru că nu este nevoie. Fiecare înregistrare într-un cont de profit și pierdere este, în același moment, cuprinsă în `Retained earnings` din bilanț. Prin urmare, un bilanț la orice dată arată rezultatul reportat inclusiv rezultatul până la acea dată și este întotdeauna echilibrat.
 
-Contul de profit și pierdere doar însumează conturile de venituri și de cheltuieli dintre două date. Un an nou pornește de la zero pentru că alegeți alte date. Vedeți [Închiderea anului](/accountants/year-end/).
+Contul de profit și pierdere însumează conturile de venituri și de cheltuieli dintre oricare două date, așa că un an nou pornește de la zero pentru că alegeți alte date. Nu există o procedură de închidere de rulat și nimic de redeschis dacă o cifră din anul precedent trebuie corectată. Orice perioadă poate fi raportată în același fel: un exercițiu financiar, un an calendaristic sau ultimele douăsprezece luni. Vedeți [Închiderea anului](/accountants/year-end/).
 
 ## Evidențele analitice sunt conturi de control, în mod automat
 
@@ -30,15 +30,17 @@ Clienții, furnizorii, conturile bancare, angajații, articolele de stoc, mijloa
 - Evidența analitică este întotdeauna în acord cu contul ei de control, pentru că sunt aceleași date.
 - Puteți crea conturi de control suplimentare și le puteți atribui clienți, conturi bancare sau active individuale, de exemplu pentru a arăta un card de credit ca datorie. Vedeți [Conturi de control](/accountants/control-accounts/).
 
-## Planul de conturi pornește aproape gol
+## Planul de conturi îl concepeți dumneavoastră
 
-Nu există un plan de conturi șablon și nici un câmp „tip” de cont. Natura unui cont rezultă din locul în care îl așezați: în partea de bilanț, sub `Assets`, `Liabilities` sau `Equity`, ori în partea de profit și pierdere, într-un grup de venituri sau de cheltuieli. Structura contului de profit și pierdere o construiți singur, cu grupuri și subtotaluri. Vedeți [Planul de conturi](/accountants/chart-of-accounts/).
+Planul de conturi nu are aproape nicio structură fixă. Structura contului de profit și pierdere o construiți singur, cu grupuri, grupuri imbricate și subtotaluri, așa că o situație în mai multe trepte, cu profit brut, profit din exploatare și orice alt subtotal pe care îl raportați, este o chestiune de aranjare. Nu există un câmp „tip” de cont: natura unui cont rezultă din locul în care îl așezați, în partea de bilanț, sub `Assets`, `Liabilities` sau `Equity`, ori în partea de profit și pierdere, într-un grup de venituri sau de cheltuieli. Prin urmare, tipul unui cont și locul lui în situații nu pot fi în dezacord.
+
+Din același motiv nu există un plan de conturi șablon. O companie nouă pornește doar cu câteva conturi, iar conturile de control apar pe măsură ce sunt folosite funcțiile, așa că planul conține ce îi trebuie companiei, nu o listă implicită de curățat. Prețul este că prima configurare este o muncă pe care o faceți manual. Vedeți [Planul de conturi](/accountants/chart-of-accounts/).
 
 Codurile de cont sunt opționale.
 
-## Sume tranzitorii în loc de erori de validare
+## Înregistrările incomplete sunt salvate și semnalate, nu refuzate
 
-Manager preferă să salveze un document incomplet și să îl semnaleze, în loc să refuze salvarea. O linie fără cont, o înregistrare în jurnal neechilibrată sau un import bancar neîncadrat trimite suma neexplicată în `Suspense`, care apare în tabul `Summary` numai când are sold. Vedeți [Contul pentru sume tranzitorii](/accountants/suspense/).
+Manager salvează un document incomplet și îl semnalează, în loc să refuze salvarea. O linie fără cont, o înregistrare în jurnal neechilibrată sau un import bancar neîncadrat trimite suma neexplicată în `Suspense`. Munca nu se pierde niciodată pentru că lipsește un detaliu, evidența rămâne echilibrată și tot ce cere atenție se află într-un singur loc. `Suspense` apare în tabul `Summary` numai când are sold, așa că o evidență curată nu îl arată. Vedeți [Contul pentru sume tranzitorii](/accountants/suspense/).
 
 ## Contabilitate de angajamente, contabilitate de casă la cerere
 
@@ -50,21 +52,27 @@ O chitanță înregistrată în `Accounts receivable` pentru un client, fără n
 
 ## Valuta se reevaluează în rapoarte, niciodată prin înregistrare
 
-Soldurile în valută (conturi bancare, clienți, furnizori, angajați, conturi speciale) sunt recalculate la cel mai recent curs de schimb de la data raportului sau dinaintea ei, de fiecare dată când se rulează un raport. Diferența merge în `Foreign exchange gains (losses)`. Nu înregistrați niciodată o notă de reevaluare. Sumele realizate și cele nerealizate nu sunt separate în contul de profit și pierdere; un raport separat arată partea realizată. Vedeți [Câștiguri și pierderi valutare](/currencies/gains-and-losses/).
+Soldurile în valută (conturi bancare, clienți, furnizori, angajați, conturi speciale) sunt recalculate la cel mai recent curs de schimb de la data raportului sau dinaintea ei, de fiecare dată când se rulează un raport. Diferența merge în `Foreign exchange gains (losses)`. Prin urmare, un bilanț la orice dată este deja reevaluat: nu există nicio notă de reevaluare de înregistrat la sfârșitul lunii și niciuna de stornat în luna următoare.
 
-## Stocuri: inventar permanent, cu un pas de calcul al costului pe care îl rulați dumneavoastră
+Contul de profit și pierdere arată o singură cifră pentru diferențele de curs, realizate și nerealizate la un loc. Totalul se calculează repede. Defalcarea nu, pentru că presupune parcurgerea fiecărei tranzacții în valută din perioadă, așa că se calculează numai când o cereți, într-un raport separat. Astfel situațiile financiare rămân rapide, iar defalcarea rămâne o analiză a totalului, nu o înregistrare în evidența dumneavoastră. Vedeți [Câștiguri și pierderi valutare](/currencies/gains-and-losses/).
 
-Stocurile se țin după metoda inventarului permanent. Achizițiile debitează `Inventory on hand`. Vânzările înregistrează costul vânzărilor la data facturii, folosind un cost unitar datat. Aceste costuri unitare nu sunt întreținute automat: rulați `Inventory Cost Correction`, care calculează un cost mediu ponderat mobil din istoricul tranzacțiilor și le actualizează. Până atunci, vânzările unui articol fără cost unitar înregistrează un cost zero. Vedeți [Costul stocurilor](/inventory/costing/).
+## Stocuri: inventar permanent, iar costurile se schimbă numai când hotărâți dumneavoastră
+
+Stocurile se țin după metoda inventarului permanent. Achizițiile debitează `Inventory on hand`. Vânzările înregistrează costul vânzărilor la data facturii, folosind un cost unitar datat. Costurile unitare se actualizează când rulați `Inventory Cost Correction`, care calculează un cost mediu ponderat mobil din istoricul tranzacțiilor și vă arată ce propune să schimbe înainte de a se salva ceva.
+
+Este un pas intenționat. Dacă costurile ar fi recalculate automat, o achiziție antedatată ar schimba pe nesimțite costul vânzărilor din lunile următoare, eventual în perioade pe care le-ați raportat deja. Multe sisteme evită acest lucru nerecalculând niciodată costurile după o înregistrare antedatată, ceea ce nu vă lasă nicio cale de a îndrepta o eroare reală. Manager vă permite să corectați retroactiv, dar numai când alegeți dumneavoastră și după ce ați văzut modificările. Deoarece costurile unitare sunt cifre stocate, evidența dumneavoastră nu se modifică nici doar pentru că o versiune nouă de Manager calculează costul altfel.
+
+Ce vi se cere: rulați corecția regulat și înainte de raportare. Până atunci, vânzările unui articol fără cost unitar înregistrează un cost zero. Vedeți [Costul stocurilor](/inventory/costing/).
 
 Cantitățile sunt urmărite în două dimensiuni, proprietatea și locul fizic, astfel încât bunurile facturate, dar nelivrate, să fie vizibile. Vedeți [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
 
 ## Amortizarea se introduce, nu se planifică
 
-Nu există o rulare automată a amortizării. Un raport de tip foaie de lucru calculează sumele după metoda degresivă și poate crea înregistrarea în locul dumneavoastră; orice altceva introduceți ca sumă. Vedeți [Mijloace fixe și amortizare](/assets/fixed-assets/).
+Manager nu ține un plan de amortizare pentru fiecare activ și nu înregistrează amortizarea de la sine. Introduceți amortizarea fiecărei perioade, așa că în evidență nu ajunge nimic ce nu ați văzut. Un raport de tip foaie de lucru calculează sumele după metoda degresivă și poate crea înregistrarea în locul dumneavoastră; pentru orice altă metodă calculați suma și o introduceți. Cu multe active, este mai multă muncă decât o rulare planificată. Vedeți [Mijloace fixe și amortizare](/assets/fixed-assets/).
 
 ## Soldurile inițiale nu au dată
 
-Soldurile inițiale se introduc în `Settings` → `Starting Balances`. Ele se află înaintea oricărei tranzacții datate și fiecare se echilibrează prin `Retained earnings`, așa că nu există o notă de deschidere care trebuie echilibrată. Creanțele și datoriile se preiau ca facturi neplătite individuale. Vedeți [Solduri inițiale](/accountants/starting-balances/).
+Soldurile inițiale se introduc în `Settings` → `Starting Balances`. Ele se află înaintea oricărei tranzacții datate și fiecare se echilibrează prin `Retained earnings`, așa că nu există o notă de deschidere care trebuie echilibrată și le puteți introduce secțiune cu secțiune, în orice ordine. Creanțele și datoriile se preiau ca facturi neplătite individuale. Vedeți [Solduri inițiale](/accountants/starting-balances/).
 
 ## Lucrul cu clienții
 
