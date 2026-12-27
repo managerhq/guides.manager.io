@@ -1,0 +1,10 @@
+# Netlify build settings. The site is also deployed to GitHub Pages (.github/workflows/pages.yml).
+
+[build]
+  command = "npm run build"
+  publish = "_site"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # The build writes every guide in 70 languages and needs more than Node's default heap on Netlify (about 2 GB).
+  NODE_OPTIONS = "--max-old-space-size=4096"
