@@ -1,7 +1,7 @@
 ---
 title: "هر تراکنش چه چیزی ثبت می‌کند"
 description: "مرجع: بدهکارها و بستانکارهایی که Manager از هر نوع سند به دست می‌آورد، همراه با آثار مالیات، موجودی کالا و ارز خارجی."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager اسناد را ذخیره می‌کند و دفتر کل را از آن‌ها به دست می‌آورد. این صفحه نشان می‌دهد هر سند چه چیزی ثبت می‌کند. از آن برای پیش‌بینی اثر یک سند، برای توضیح یک رقم، یا هنگام نوشتن نرم‌افزاری که از طریق [API](/admin/api/) سند ایجاد می‌کند استفاده کنید.
 
@@ -22,8 +22,8 @@ Manager اسناد را ذخیره می‌کند و دفتر کل را از آن
 | پیش‌فاکتور فروش، پیش‌فاکتور خرید | هیچ |
 | سفارش فروش | `Qty reserved` |
 | سفارش خرید | `Qty on order` |
-| یادداشت تحویل | `Qty on hand` کم می‌شود، `Qty to deliver` کم می‌شود |
-| رسید کالا | `Qty on hand` زیاد می‌شود، `Qty to receive` کم می‌شود |
+| یادداشت تحویل | `Qty on hand` کم می‌شود. `Qty to deliver` کم می‌شود، یا اگر کالا هنوز فاکتور نشده باشد `Qty to invoice` زیاد می‌شود |
+| رسید کالا | `Qty on hand` زیاد می‌شود. `Qty to receive` کم می‌شود، یا اگر کالا هنوز فاکتور نشده باشد `Qty awaiting invoice` زیاد می‌شود |
 | انتقال موجودی کالا | `Qty on hand` بین مکان‌ها جابه‌جا می‌شود |
 
 [مقدارهایی که Manager ردیابی می‌کند](/inventory/quantities/) را ببینید.
@@ -91,7 +91,7 @@ Manager اسناد را ذخیره می‌کند و دفتر کل را از آن
 | `Rounding` | تفاوت گرد کردن به `Rounding expense` |
 | `Withholding tax` | بدهکار `Withholding tax receivable` (مشتری)، بستانکار `Accounts receivable`، به مبلغ کسرشده |
 
-مقدارها: `Qty owned` کم می‌شود. `Qty to deliver` زیاد می‌شود، یا اگر `Also acts as delivery note` تیک خورده باشد `Qty on hand` کم می‌شود.
+مقدارها: `Qty owned` کم می‌شود. `Qty to deliver` زیاد می‌شود، یا اگر `Also acts as delivery note` تیک خورده باشد `Qty on hand` کم می‌شود. اگر کالا پیش از فاکتور تحویل شده باشد، `Qty to invoice` کم می‌شود و `Qty to deliver` تغییر نمی‌کند.
 
 ### یادداشت بستانکار
 
@@ -145,7 +145,7 @@ Manager اسناد را ذخیره می‌کند و دفتر کل را از آن
 | `Freight-in` | مبلغ حمل به نسبت ارزش سطرهای موجودی کالا به آن‌ها اضافه می‌شود |
 | `Withholding tax` | بدهکار `Accounts payable`، بستانکار `Withholding tax payable` (تأمین‌کننده) |
 
-مقدارها: `Qty owned` زیاد می‌شود. `Qty to receive` زیاد می‌شود، یا اگر `Also acts as goods receipt` تیک خورده باشد `Qty on hand` زیاد می‌شود.
+مقدارها: `Qty owned` زیاد می‌شود. `Qty to receive` زیاد می‌شود، یا اگر `Also acts as goods receipt` تیک خورده باشد `Qty on hand` زیاد می‌شود. اگر کالا پیش از فاکتور دریافت شده باشد، `Qty awaiting invoice` کم می‌شود و `Qty to receive` تغییر نمی‌کند.
 
 ### یادداشت بدهی
 

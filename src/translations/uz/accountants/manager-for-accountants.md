@@ -1,7 +1,7 @@
 ---
 title: "Buxgalterlar uchun Manager"
 description: "Ikki yoqlama yozuvni allaqachon bilsangiz, Manager nimasi bilan farq qiladi va nega shunday qurilgan. Bosh kitob, nazorat hisobvaraqlari, yil yakuni va boshqalar."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Agar boshqa buxgalteriya dasturlarida ishlagan bo'lsangiz, Manager'ning ko'p qismi sizga tanish tuyuladi. Bir nechta narsa boshqacha ishlaydi va har birining o'z sababi bor. Bu sahifada ular nimalardan iboratligi va sizga nima berishi tushuntiriladi, loyiha ishni qayerda sizga qoldirishi ochiq aytiladi va batafsil ma'lumotga havolalar beriladi.
 
@@ -64,7 +64,13 @@ Bu ataylab qo'yilgan qadam. Agar tannarx avtomatik qayta hisoblansa, o'tgan sana
 
 Sizdan talab qilinadigani: uni muntazam ravishda va hisobot topshirishdan oldin ishga tushiring. Buni qilmaguningizcha, birlik tannarxi ko'rsatilmagan buyum sotuvlari nol tannarx bilan o'tkaziladi. Qarang: [Inventar tannarxini hisoblash](/inventory/costing/).
 
-Miqdorlar ikki o'lchamda kuzatiladi: egalik va jismoniy joylashuv. Shu tufayli hisob-fakturasi yozilgan, ammo hali yetkazib berilmagan tovarlar ko'rinib turadi. Qarang: [Manager kuzatadigan miqdorlar](/inventory/quantities/).
+Miqdorlar ikki o'lchamda kuzatiladi: egalik va jismoniy joylashuv. Shu tufayli hisob-fakturasi yozilgan, ammo hali yetkazib berilmagan tovarlar ham, yetkazib berilgan, ammo hali hisob-fakturasi yozilmagan tovarlar ham ko'rinib turadi.
+
+Egalik tovar harakatiga emas, hisob-fakturaga ergashadi. Savdo hisob-fakturasi sotuvni va sotilgan mahsulot tannarxini o'tkazadi. Yetkazib berish qaydnomasi hech narsa o'tkazmaydi. Shu sababli yetkazib bergan, ammo hali hisob-fakturasini yozmagan tovaringiz `Inventory on hand` hisobvarag'ida qoladi va u bo'yicha hozircha daromad qayd etilmaydi. Xaridlar tomonida esa qabul qilib olgan, ammo hali hisob-fakturasi berilmagan tovaringiz `Inventory on hand` hisobvarag'ida bo'lmaydi va kreditorlik qarzi qayd etilmaydi.
+
+Bu ataylab qilingan soddalashtirish. Har bir provodkani bitta hujjat belgilaydi, shuning uchun yetkazib berish qaydnomasi yoki tovar tushumini hisobvaraq qoldig'ini o'zgartirmasdan kiritish, o'zgartirish yoki umuman kiritmaslik mumkin, ulardan hech qachon foydalanmaydigan biznesning hisobi ham to'g'ri bo'ladi.
+
+Sizdan talab qilinadigani: agar sotuv tovar chiqib ketganda tan olinishi kerak bo'lsa, hisob-fakturaga o'sha kun sanasini qo'ying. `Qty to invoice` va `Qty awaiting invoice` hisob-fakturasiz harakatlangan tovarni ko'rsatadi, shunda hisobot tayyorlashdan oldin buni tekshirib olishingiz mumkin. Qarang: [Manager kuzatadigan miqdorlar](/inventory/quantities/).
 
 ## Amortizatsiya jadval bo'yicha emas, qo'lda kiritiladi
 

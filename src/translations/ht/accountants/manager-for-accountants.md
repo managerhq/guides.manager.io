@@ -1,7 +1,7 @@
 ---
 title: "Manager pou kontab"
 description: "Sa ki diferan nan Manager si ou deja konnen kontablite an pati doub, ak poukisa li fèt konsa. Gran liv la, kont kontwòl yo, fen ane a ak plis ankò."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Si ou te deja sèvi ak lòt lojisyèl kontablite, pifò bagay nan Manager ap sanble ak sa ou konnen. Gen kèk bagay ki mache yon lòt jan, e chak ladan yo gen yon rezon. Paj sa a eksplike ki bagay yo ye ak sa ou jwenn nan yo, li di klèman ki kote fason li fèt la kite travay pou ou, epi li voye ou nan gid ki bay detay yo.
 
@@ -64,7 +64,13 @@ Se yon etap ki la espre. Si kou yo te rekalkile otomatikman, yon acha ki antre a
 
 Sa li mande ou: lanse l regilyèman, epi anvan ou rapòte. Toutotan ou pa fè sa, vant yon itèm ki pa gen kou inite pase ak yon kou zewo. Gade [Kalkil kou envantè](/inventory/costing/).
 
-Kantite yo swiv sou de dimansyon, pwopriyete ak kote machandiz la ye fizikman, pou machandiz ki faktire men ki poko livre ka parèt. Gade [Kantite Manager swiv yo](/inventory/quantities/).
+Kantite yo swiv sou de dimansyon, pwopriyete ak kote machandiz la ye fizikman, pou machandiz ki faktire men ki poko livre ka parèt, e menm jan an pou machandiz ki livre men ki poko faktire.
+
+Pwopriyete swiv fakti a, se pa mouvman machandiz yo. Yon fakti vant pase vant lan ak kou vant lan nan kont yo. Yon nòt livrezon pa pase anyen. Kidonk machandiz ou livre men ou poko faktire rete nan `Inventory on hand`, epi poko gen okenn revni ki anrejistre pou yo. Sou bò acha yo, machandiz ou resevwa men yo poko faktire w pou yo pa nan `Inventory on hand`, epi pa gen okenn dèt ki anrejistre.
+
+Sa se yon senplifikasyon ki fèt espre. Se yon sèl dokiman ki deside chak ekriti, kidonk yon nòt livrezon oswa yon resi machandiz ka antre, chanje oswa rete san antre san sa pa deplase balans okenn kont, epi yon biznis ki pa janm sèvi ak yo toujou gen liv ki kòrèk.
+
+Sa li mande ou: si yon vant dwe rekonèt lè machandiz yo soti, mete dat jou sa a sou fakti a. `Qty to invoice` ak `Qty awaiting invoice` montre sa ki deplase san fakti, konsa ou ka verifye sa anvan ou rapòte. Gade [Kantite Manager swiv yo](/inventory/quantities/).
 
 ## Depresyasyon an antre alamen, li pa pwograme
 

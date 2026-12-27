@@ -1,7 +1,7 @@
 ---
 title: "Lieferscheine"
 description: "Erfassen Sie Ware, die Ihr Unternehmen verlässt, getrennt von der Rechnungsstellung."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Ein Lieferschein führt die Ware auf, die einem Kunden übergeben wird. Er enthält Mengen und keine Preise. Er begleitet die Ware, und der Kunde unterschreibt ihn.
 
@@ -40,7 +40,7 @@ Gut zu wissen zum Formular:
 
 - Das Feld `Delivery address` wird nur ausgefüllt, wenn beim Kunden unter `Delivery address` eine Adresse erfasst ist. Manager weicht nicht auf die Rechnungsadresse aus. Tippen Sie die Adresse also ein, wenn das Feld leer ist.
 - Ein Lieferschein nimmt Ware aus einem einzigen Lagerort. Geht Ware von zwei Lagerorten hinaus, braucht es zwei Lieferscheine.
-- Dank der Verknüpfung mit dem Verkaufsauftrag kann Manager den Wert in der Spalte `Delivery Status` des Auftrags ermitteln. `Copy to` füllt die Verknüpfungen für Sie aus. Wenn Sie einen Lieferschein von Grund auf eintippen, wählen Sie Auftrag und Rechnung selbst.
+- Dank der Verknüpfung mit dem Verkaufsauftrag kann Manager den Wert unter `Qty reserved` des Auftrags freigeben und den Wert in seiner Spalte `Status` ermitteln. `Copy to` füllt die Verknüpfungen für Sie aus. Wenn Sie einen Lieferschein von Grund auf eintippen, wählen Sie Auftrag und Rechnung selbst.
 - `Custom title` benennt das Dokument um, zum Beispiel in «Packliste».
 - Ware, die vom Kunden zurückkommt: Erfassen Sie zur [Gutschrift](/sales/credit-notes/) einen Lieferschein mit negativer Menge im Feld `Qty`, ausser auf der Gutschrift ist `Also acts as delivery note` angekreuzt.
 
@@ -49,12 +49,20 @@ Gut zu wissen zum Formular:
 Für jeden Inventarartikel auf dem Lieferschein:
 
 - `Qty on hand` (am Lager) sinkt.
-- `Qty to deliver` sinkt.
+- `Qty to deliver` sinkt, wenn dem Kunden die Ware bereits in Rechnung gestellt wurde.
+- `Qty to invoice` steigt, wenn nicht. Der Wert sinkt wieder, wenn Sie dem Kunden Rechnung stellen.
 
-`Qty owned` ändert sich nicht: Das Eigentum ist mit der Rechnung auf den Kunden übergegangen. Das wird mit einem Beispiel zum Ausprobieren unter [Die Mengen, die Manager nachführt](/inventory/quantities/) erklärt.
+`Qty owned` ändert sich nicht: Das Eigentum geht mit der Rechnung auf den Kunden über, nicht mit der Lieferung. Das wird mit einem Beispiel zum Ausprobieren unter [Die Mengen, die Manager nachführt](/inventory/quantities/) erklärt.
 
 ## Sehen, was noch zu liefern ist
 
 - Reiter `Customers`, Spalte `Qty to deliver`: Ein Klick auf eine Zahl zeigt die Artikel.
 - Reiter `Inventory Items`, Spalte `Qty to deliver`: Ein Klick auf eine Zahl zeigt die Kunden.
-- Reiter `Sales Orders`, Spalte `Delivery Status`.
+- Reiter `Sales Orders`, Spalte `Qty reserved`: Ware in Aufträgen, die weder fakturiert noch geliefert ist.
+
+## Sehen, was noch zu fakturieren ist
+
+Ware, die Sie vor der Rechnung geliefert haben, geht leicht vergessen. Manager behält sie im Blick:
+
+- Reiter `Customers`, Spalte `Qty to invoice`: Ein Klick auf eine Zahl zeigt die Artikel.
+- Reiter `Inventory Items`, Spalte `Qty to invoice`: Ein Klick auf eine Zahl zeigt die Kunden.

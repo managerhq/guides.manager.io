@@ -1,7 +1,7 @@
 ---
 title: "Kunden"
 description: "Legen Sie die Personen und Firmen an, denen Sie auf Rechnung verkaufen, lesen Sie ab, was jeder Kunde schuldet, und verschicken Sie Kundenauszüge."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Ein Kunde ist in Manager jemand, dem Sie Rechnungen schicken und der später bezahlt. Für jemanden, der sofort bezahlt, brauchen Sie keinen Kundeneintrag: Erfassen Sie eine Quittung und tippen Sie den Namen ein: siehe [Quittungen und Zahlungen](/banking/receipts-and-payments/).
 
@@ -49,6 +49,7 @@ Mit `Edit columns` wählen Sie die Spalten. Die nützlichsten:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Leer, wenn keine Limite gesetzt ist |
 | `Uninvoiced` | Verrechenbare Zeit und verrechenbarer Aufwand für den Kunden, die Sie noch nicht in Rechnung gestellt haben. Ein Klick, und Sie können sie fakturieren |
 | `Qty to deliver` | Ware, die Sie dem Kunden in Rechnung gestellt, aber noch nicht geliefert haben |
+| `Qty to invoice` | Ware, die Sie dem Kunden geliefert, aber noch nicht in Rechnung gestellt haben |
 | `Withholding tax receivable` | Steuer, die der Kunde von Zahlungen abgezogen hat und für die Sie noch auf eine Bescheinigung warten |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Wie viele es davon für den Kunden jeweils gibt. Ein Klick auf eine Zahl zeigt sie an |
 

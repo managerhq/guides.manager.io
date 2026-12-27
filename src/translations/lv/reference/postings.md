@@ -1,7 +1,7 @@
 ---
 title: "Ko grāmato katrs darījums"
 description: "Uzziņa: debeta un kredīta ieraksti, ko Manager atvasina no katra dokumenta veida, tostarp nodokļu, krājumu un ārvalstu valūtas ietekme."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager glabā dokumentus un no tiem atvasina virsgrāmatu (programmā „Galvenā grāmata”). Šajā lapā uzskaitīts, ko grāmato katrs dokuments. Izmantojiet to, lai paredzētu dokumenta ietekmi, izskaidrotu kādu skaitli vai rakstītu programmatūru, kas veido dokumentus, izmantojot [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Tie reģistrē nodomus vai fizisku kustību. Kontu atlikumus tie nekad neietekm�
 | Pārdošanas piedāvājums, pirkuma piedāvājums | Nav |
 | Pārdošanas pasūtījums | `Qty reserved` |
 | Pirkuma pasūtījums | `Qty on order` |
-| Piegādes pavadzīme (ekrānā „Piegādes piezīme”) | `Qty on hand` samazinās, `Qty to deliver` samazinās |
-| Preču saņemšanas dokuments | `Qty on hand` palielinās, `Qty to receive` samazinās |
+| Piegādes pavadzīme (ekrānā „Piegādes piezīme”) | `Qty on hand` samazinās. `Qty to deliver` samazinās vai, ja par precēm rēķins vēl nav izrakstīts, palielinās `Qty to invoice` |
+| Preču saņemšanas dokuments | `Qty on hand` palielinās. `Qty to receive` samazinās vai, ja par precēm rēķins vēl nav saņemts, palielinās `Qty awaiting invoice` |
 | Inventāra pārsūtīšana | `Qty on hand` pārvietojas starp atrašanās vietām |
 
 Skatiet [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Iespējas:
 | `Rounding` | Noapaļošanas starpība uz kontu `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (klients), K `Accounts receivable`, par ieturēto summu |
 
-Daudzumi: `Qty owned` samazinās. `Qty to deliver` palielinās vai, ja atzīmēts `Also acts as delivery note`, samazinās `Qty on hand`.
+Daudzumi: `Qty owned` samazinās. `Qty to deliver` palielinās vai, ja atzīmēts `Also acts as delivery note`, samazinās `Qty on hand`. Ja preces tika piegādātas pirms rēķina, `Qty to invoice` samazinās un `Qty to deliver` nemainās.
 
 ### Kredītrēķins
 
@@ -145,7 +145,7 @@ Iespējas:
 | `Freight-in` | Piegādes izmaksu summa tiek pieskaitīta krājumu rindām proporcionāli to vērtībai |
 | `Withholding tax` | D `Accounts payable`, K `Withholding tax payable` (piegādātājs) |
 
-Daudzumi: `Qty owned` palielinās. `Qty to receive` palielinās vai, ja atzīmēts `Also acts as goods receipt`, palielinās `Qty on hand`.
+Daudzumi: `Qty owned` palielinās. `Qty to receive` palielinās vai, ja atzīmēts `Also acts as goods receipt`, palielinās `Qty on hand`. Ja preces tika saņemtas pirms rēķina, `Qty awaiting invoice` samazinās un `Qty to receive` nemainās.
 
 ### Debeta piezīme
 

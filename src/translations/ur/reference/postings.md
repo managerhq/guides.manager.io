@@ -1,7 +1,7 @@
 ---
 title: "ہر لین دین کیا پوسٹ کرتا ہے"
 description: "حوالہ: وہ ڈیبٹ اور کریڈٹ جو Manager ہر قسم کی دستاویز سے اخذ کرتا ہے، ٹیکس، انوینٹری اور غیر ملکی کرنسی کے اثرات سمیت۔"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager دستاویزات محفوظ کرتا ہے اور انہی سے جنرل لیجر اخذ کرتا ہے۔ اس صفحے پر درج ہے کہ ہر دستاویز کیا پوسٹ کرتی ہے۔ اسے کسی دستاویز کے اثر کا پہلے سے اندازہ لگانے کے لیے، کسی رقم کی وضاحت کے لیے، یا ایسا سافٹ ویئر لکھتے وقت استعمال کریں جو [API](/admin/api/) کے ذریعے دستاویزات بناتا ہو۔
 
@@ -22,8 +22,8 @@ Manager دستاویزات محفوظ کرتا ہے اور انہی سے جنر�
 | فروخت کا تخمینہ، خریداری کا تخمینہ | کوئی نہیں |
 | فروخت کا آرڈر | `Qty reserved` |
 | خریداری کا آرڈر | `Qty on order` |
-| ڈیلیوری نوٹ | `Qty on hand` کم، `Qty to deliver` کم |
-| سامان وصولی کی رسید | `Qty on hand` زیادہ، `Qty to receive` کم |
+| ڈیلیوری نوٹ | `Qty on hand` کم۔ `Qty to deliver` کم، یا اگر مال کی انوائس ابھی نہ بنی ہو تو `Qty to invoice` زیادہ |
+| سامان وصولی کی رسید | `Qty on hand` زیادہ۔ `Qty to receive` کم، یا اگر مال کی انوائس ابھی نہ آئی ہو تو `Qty awaiting invoice` زیادہ |
 | انوینٹری کی منتقلی | `Qty on hand` ایک مقام سے دوسرے مقام پر منتقل ہوتی ہے |
 
 دیکھیں [وہ مقداریں جن کا Manager حساب رکھتا ہے](/inventory/quantities/)۔
@@ -91,7 +91,7 @@ Manager دستاویزات محفوظ کرتا ہے اور انہی سے جنر�
 | `Rounding` | راؤنڈنگ کا فرق `Rounding expense` میں |
 | `Withholding tax` | روکی گئی رقم کے لیے ڈیبٹ `Withholding tax receivable` (گاہک)، کریڈٹ `Accounts receivable` |
 
-مقداریں: `Qty owned` کم۔ `Qty to deliver` زیادہ، یا اگر `Also acts as delivery note` پر نشان لگا ہو تو `Qty on hand` کم۔
+مقداریں: `Qty owned` کم۔ `Qty to deliver` زیادہ، یا اگر `Also acts as delivery note` پر نشان لگا ہو تو `Qty on hand` کم۔ اگر مال انوائس سے پہلے حوالے کیا گیا تھا تو `Qty to invoice` کم ہوتی ہے اور `Qty to deliver` نہیں بدلتی۔
 
 ### کریڈٹ نوٹ
 
@@ -145,7 +145,7 @@ Manager دستاویزات محفوظ کرتا ہے اور انہی سے جنر�
 | `Freight-in` | کرایۂ بار برداری کی رقم انوینٹری کی لائنوں میں ان کی مالیت کے تناسب سے شامل کی جاتی ہے |
 | `Withholding tax` | ڈیبٹ `Accounts payable`، کریڈٹ `Withholding tax payable` (فراہم کنندہ) |
 
-مقداریں: `Qty owned` زیادہ۔ `Qty to receive` زیادہ، یا اگر `Also acts as goods receipt` پر نشان لگا ہو تو `Qty on hand` زیادہ۔
+مقداریں: `Qty owned` زیادہ۔ `Qty to receive` زیادہ، یا اگر `Also acts as goods receipt` پر نشان لگا ہو تو `Qty on hand` زیادہ۔ اگر مال انوائس سے پہلے وصول ہوا تھا تو `Qty awaiting invoice` کم ہوتی ہے اور `Qty to receive` نہیں بدلتی۔
 
 ### ڈیبٹ نوٹ
 

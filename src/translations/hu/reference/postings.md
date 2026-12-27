@@ -1,7 +1,7 @@
 ---
 title: "Mit könyvelnek az egyes tranzakciók"
 description: "Referencia: a tartozik és követel tételek, amelyeket a Manager az egyes bizonylatfajtákból levezet, az adó, a készlet és a külföldi pénznem hatásával együtt."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 A Manager bizonylatokat tárol, és azokból vezeti le a főkönyvet. Ez az oldal felsorolja, hogy az egyes bizonylatok mit könyvelnek. Használja arra, hogy előre lássa egy bizonylat hatását, megmagyarázzon egy számot, vagy amikor olyan szoftvert ír, amely az [API-n](/admin/api/) keresztül hoz létre bizonylatokat.
 
@@ -22,8 +22,8 @@ Ezek szándékokat vagy fizikai mozgásokat rögzítenek. Számlaegyenlegre soha
 | Értékesítési árajánlat, beszerzési árajánlat | Nincs |
 | Értékesítési rendelés | `Qty reserved` |
 | Beszerzési megrendelés | `Qty on order` |
-| Szállítólevél | `Qty on hand` csökken, `Qty to deliver` csökken |
-| Áruátvétel | `Qty on hand` nő, `Qty to receive` csökken |
+| Szállítólevél | `Qty on hand` csökken. `Qty to deliver` csökken, vagy `Qty to invoice` nő, ha az árut még nem számlázták ki |
+| Áruátvétel | `Qty on hand` nő. `Qty to receive` csökken, vagy `Qty awaiting invoice` nő, ha az árut még nem számlázták ki |
 | Készletátvitel | `Qty on hand` helyszínek között mozog |
 
 Lásd: [A Manager által követett mennyiségek](/inventory/quantities/).
@@ -91,7 +91,7 @@ Beállítások:
 | `Rounding` | A kerekítési különbözet ide: `Rounding expense` |
 | `Withholding tax` | T `Withholding tax receivable` (ügyfél), K `Accounts receivable`, a visszatartott összeggel |
 
-Mennyiségek: `Qty owned` csökken. `Qty to deliver` nő, vagy `Qty on hand` csökken, ha a `Also acts as delivery note` be van jelölve.
+Mennyiségek: `Qty owned` csökken. `Qty to deliver` nő, vagy `Qty on hand` csökken, ha a `Also acts as delivery note` be van jelölve. Ha az árut a számla előtt szállították ki, a `Qty to invoice` csökken, a `Qty to deliver` pedig nem változik.
 
 ### Jóváírás
 
@@ -145,7 +145,7 @@ Beállítások:
 | `Freight-in` | A fuvarköltség összege értékarányosan hozzáadódik a készletsorokhoz |
 | `Withholding tax` | T `Accounts payable`, K `Withholding tax payable` (beszállító) |
 
-Mennyiségek: `Qty owned` nő. `Qty to receive` nő, vagy `Qty on hand` nő, ha a `Also acts as goods receipt` be van jelölve.
+Mennyiségek: `Qty owned` nő. `Qty to receive` nő, vagy `Qty on hand` nő, ha a `Also acts as goods receipt` be van jelölve. Ha az árut a számla előtt vették át, a `Qty awaiting invoice` csökken, a `Qty to receive` pedig nem változik.
 
 ### Terhelési értesítő
 

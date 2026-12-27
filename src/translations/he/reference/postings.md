@@ -1,7 +1,7 @@
 ---
 title: "מה כל עסקה רושמת"
 description: "מדריך עזר: רישומי החובה והזכות ש-Manager גוזר מכל סוג של מסמך, כולל ההשפעות של מס, מלאי ומטבע חוץ."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager שומר מסמכים וגוזר מהם את הספר הראשי. הדף הזה מפרט מה כל מסמך רושם. השתמשו בו כדי לצפות מראש את ההשפעה של מסמך, כדי להסביר נתון, או כשאתם כותבים תוכנה שיוצרת מסמכים דרך ה-[API](/admin/api/).
 
@@ -22,8 +22,8 @@ Manager שומר מסמכים וגוזר מהם את הספר הראשי. הדף
 | הצעת מחיר, הצעת מחיר לרכישה | אין |
 | הזמנת מכירה | `Qty reserved` |
 | הזמנת רכש | `Qty on order` |
-| תעודת משלוח | `Qty on hand` יורדת, `Qty to deliver` יורדת |
-| קבלת סחורה | `Qty on hand` עולה, `Qty to receive` יורדת |
+| תעודת משלוח | `Qty on hand` יורדת. `Qty to deliver` יורדת, או `Qty to invoice` עולה אם על הסחורה עוד לא הוצאה חשבונית |
+| קבלת סחורה | `Qty on hand` עולה. `Qty to receive` יורדת, או `Qty awaiting invoice` עולה אם על הסחורה עוד לא התקבלה חשבונית |
 | העברת מלאי | `Qty on hand` עוברת בין מיקומים |
 
 ראו [הכמויות ש-Manager עוקב אחריהן](/inventory/quantities/).
@@ -91,7 +91,7 @@ Manager שומר מסמכים וגוזר מהם את הספר הראשי. הדף
 | `Rounding` | הפרש העיגול אל `Rounding expense` |
 | `Withholding tax` | חובה `Withholding tax receivable` (הלקוח), זכות `Accounts receivable`, בסכום שנוכה |
 
-כמויות: `Qty owned` יורדת. `Qty to deliver` עולה, או `Qty on hand` יורדת אם מסומן `Also acts as delivery note`.
+כמויות: `Qty owned` יורדת. `Qty to deliver` עולה, או `Qty on hand` יורדת אם מסומן `Also acts as delivery note`. אם הסחורה נמסרה לפני החשבונית, `Qty to invoice` יורדת ו-`Qty to deliver` אינה משתנה.
 
 ### הודעת זיכוי
 
@@ -145,7 +145,7 @@ Manager שומר מסמכים וגוזר מהם את הספר הראשי. הדף
 | `Freight-in` | סכום ההובלה מתווסף לשורות המלאי באופן יחסי לערכן |
 | `Withholding tax` | חובה `Accounts payable`, זכות `Withholding tax payable` (הספק) |
 
-כמויות: `Qty owned` עולה. `Qty to receive` עולה, או `Qty on hand` עולה אם מסומן `Also acts as goods receipt`.
+כמויות: `Qty owned` עולה. `Qty to receive` עולה, או `Qty on hand` עולה אם מסומן `Also acts as goods receipt`. אם הסחורה התקבלה לפני החשבונית, `Qty awaiting invoice` יורדת ו-`Qty to receive` אינה משתנה.
 
 ### הודעת חיוב
 

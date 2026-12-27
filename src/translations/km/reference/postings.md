@@ -1,7 +1,7 @@
 ---
 title: "អ្វីដែលប្រតិបត្តិការនីមួយៗកត់ត្រាចូលគណនី"
 description: "ឯកសារយោង៖ ឥណពន្ធ និងឥណទានដែល Manager ទាញចេញពីឯកសារប្រភេទនីមួយៗ រួមទាំងផលប៉ះពាល់នៃពន្ធ ទំនិញ និងរូបិយប័ណ្ណបរទេស។"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager រក្សាទុកឯកសារ ហើយទាញសៀវភៅធំចេញពីឯកសារទាំងនោះ។ ទំព័រនេះរាយបញ្ជីអ្វីដែលឯកសារនីមួយៗកត់ត្រាចូលគណនី។ សូមប្រើវាដើម្បីទាយដឹងជាមុននូវផលប៉ះពាល់របស់ឯកសារមួយ ដើម្បីពន្យល់តួលេខណាមួយ ឬនៅពេលសរសេរកម្មវិធីដែលបង្កើតឯកសារតាមរយៈ [API](/admin/api/)។
 
@@ -22,8 +22,8 @@ Manager រក្សាទុកឯកសារ ហើយទាញសៀវភ�
 | ការប៉ាន់ស្មានតម្លៃលក់ ការប៉ាន់ស្មានតម្លៃទិញ | គ្មាន |
 | ប័ណ្ណបញ្ជាលក់ | `Qty reserved` |
 | ប័ណ្ណបញ្ជាទិញ | `Qty on order` |
-| ប័ណ្ណបញ្ជូនទំនិញ | `Qty on hand` ថយចុះ `Qty to deliver` ថយចុះ |
-| ប័ណ្ណទទួលទំនិញ | `Qty on hand` កើនឡើង `Qty to receive` ថយចុះ |
+| ប័ណ្ណបញ្ជូនទំនិញ | `Qty on hand` ថយចុះ។ `Qty to deliver` ថយចុះ ឬ `Qty to invoice` កើនឡើង ប្រសិនបើទំនិញមិនទាន់ចេញវិក្កយបត្រ |
+| ប័ណ្ណទទួលទំនិញ | `Qty on hand` កើនឡើង។ `Qty to receive` ថយចុះ ឬ `Qty awaiting invoice` កើនឡើង ប្រសិនបើទំនិញមិនទាន់ចេញវិក្កយបត្រ |
 | ផ្ទេរទំនិញ | `Qty on hand` ផ្លាស់ពីទីតាំងមួយទៅទីតាំងមួយទៀត |
 
 សូមមើល [បរិមាណដែល Manager តាមដាន](/inventory/quantities/)។
@@ -91,7 +91,7 @@ Manager រក្សាទុកឯកសារ ហើយទាញសៀវភ�
 | `Rounding` | លម្អៀងពីការបង្គត់ ចូល `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (អតិថិជន) Cr `Accounts receivable` ចំនួនដែលបានកាត់ទុក |
 
-បរិមាណ៖ `Qty owned` ថយចុះ។ `Qty to deliver` កើនឡើង ឬ `Qty on hand` ថយចុះ ប្រសិនបើបានធីក `Also acts as delivery note`។
+បរិមាណ៖ `Qty owned` ថយចុះ។ `Qty to deliver` កើនឡើង ឬ `Qty on hand` ថយចុះ ប្រសិនបើបានធីក `Also acts as delivery note`។ ប្រសិនបើទំនិញត្រូវបានបញ្ជូនមុនវិក្កយបត្រ `Qty to invoice` ថយចុះ ហើយ `Qty to deliver` មិនប្រែប្រួលទេ។
 
 ### ប័ណ្ណឥណទាន
 
@@ -145,7 +145,7 @@ Manager រក្សាទុកឯកសារ ហើយទាញសៀវភ�
 | `Freight-in` | ថ្លៃដឹកជញ្ជូនត្រូវបានបូកបញ្ចូលទៅក្នុងបន្ទាត់មុខទំនិញ តាមសមាមាត្រនៃតម្លៃរបស់វា |
 | `Withholding tax` | Dr `Accounts payable` Cr `Withholding tax payable` (អ្នកផ្គត់ផ្គង់) |
 
-បរិមាណ៖ `Qty owned` កើនឡើង។ `Qty to receive` កើនឡើង ឬ `Qty on hand` កើនឡើង ប្រសិនបើបានធីក `Also acts as goods receipt`។
+បរិមាណ៖ `Qty owned` កើនឡើង។ `Qty to receive` កើនឡើង ឬ `Qty on hand` កើនឡើង ប្រសិនបើបានធីក `Also acts as goods receipt`។ ប្រសិនបើទំនិញត្រូវបានទទួលមុនវិក្កយបត្រ `Qty awaiting invoice` ថយចុះ ហើយ `Qty to receive` មិនប្រែប្រួលទេ។
 
 ### ប័ណ្ណឥណពន្ធ
 

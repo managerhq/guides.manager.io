@@ -1,7 +1,7 @@
 ---
 title: "Klientët"
 description: "Shtoni personat dhe bizneset të cilëve u shisni me afat pagese, lexoni sa ju detyrohet secili dhe dërgoni kartela."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Klient në Manager është dikush të cilit i dërgoni fatura dhe që paguan më vonë. Nuk ju duhet një regjistrim klienti për dikë që paguan në vend: regjistroni një [arkëtim](/banking/receipts-and-payments/) dhe shkruani emrin e tij.
 
@@ -49,6 +49,7 @@ Përdorni `Edit columns` për të zgjedhur kolonat. Më të dobishmet:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Bosh nëse nuk është caktuar limit |
 | `Uninvoiced` | Orët e faturueshme dhe shpenzimet e faturueshme për klientin që nuk i keni faturuar ende. Klikoni për t'i faturuar |
 | `Qty to deliver` | Mallrat që ia keni faturuar klientit, por nuk ia keni dorëzuar ende |
+| `Qty to invoice` | Mallrat që ia keni dorëzuar klientit, por nuk ia keni faturuar ende |
 | `Withholding tax receivable` | Tatimi që klienti ka mbajtur nga pagesat dhe për të cilin prisni një vërtetim |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Sa dokumente të secilit lloj ka klienti. Klikoni një numër për t'i parë |
 

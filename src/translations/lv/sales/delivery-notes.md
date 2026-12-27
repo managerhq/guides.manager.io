@@ -1,7 +1,7 @@
 ---
 title: "Piegādes pavadzīmes"
 description: "Reģistrējiet preču izsniegšanu no jūsu telpām atsevišķi no rēķina izrakstīšanas."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Piegādes pavadzīmē ir uzskaitītas klientam nodotās preces. Tajā ir daudzumi, bet nav cenu. Tā ceļo kopā ar precēm, un klients to paraksta. Manager cilnē šos dokumentus sauc par „Piegādes Piezīmes”.
 
@@ -40,7 +40,7 @@ Kas jāzina par veidlapu:
 
 - Lauks `Delivery address` tiek aizpildīts tikai tad, ja klienta kartītē ir ierakstīta `Delivery address`. Manager tās vietā neizmanto norēķinu adresi, tāpēc ierakstiet adresi pats, ja lauks ir tukšs.
 - Ar vienu piegādes pavadzīmi preces izsniedz no vienas inventāra atrašanās vietas. Ja preces izsniedz no divām vietām, vajadzīgas divas piegādes pavadzīmes.
-- Tieši saite uz pārdošanas pasūtījumu ļauj Manager noteikt pasūtījuma `Delivery Status`. `Copy to` saites aizpilda jūsu vietā. Ja piegādes pavadzīmi ievadāt no jauna, pasūtījumu un rēķinu izvēlieties pats.
+- Tieši saite uz pārdošanas pasūtījumu ļauj Manager atbrīvot pasūtījuma `Qty reserved` un noteikt tā `Status`. `Copy to` saites aizpilda jūsu vietā. Ja piegādes pavadzīmi ievadāt no jauna, pasūtījumu un rēķinu izvēlieties pats.
 - `Custom title` pārdēvē dokumentu, piemēram, par „Iepakojuma saraksts”.
 - Preces, ko klients atgriež: kopā ar [kredītrēķinu](/sales/credit-notes/) (ekrānā „Kredīta piezīme”) ievadiet piegādes pavadzīmi ar negatīvu `Qty`, ja vien kredītrēķinā nav atzīmēts `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Kas jāzina par veidlapu:
 Katrai inventāra vienībai pavadzīmē:
 
 - `Qty on hand` samazinās.
-- `Qty to deliver` samazinās.
+- `Qty to deliver` samazinās, ja klientam par precēm rēķins jau ir izrakstīts.
+- `Qty to invoice` palielinās, ja nav. Tas atkal samazinās, kad izrakstāt klientam rēķinu.
 
-`Qty owned` nemainās: īpašumtiesības klientam pārgāja ar rēķinu. Tas ir izskaidrots ar piemēru, ar kuru varat paeksperimentēt, ceļvedī [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
+`Qty owned` nemainās: īpašumtiesības klientam pāriet ar rēķinu, nevis ar piegādi. Tas ir izskaidrots ar piemēru, ar kuru varat paeksperimentēt, ceļvedī [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
 
 ## Kā redzēt, kas vēl jāpiegādā
 
 - Cilne `Customers`, kolonna `Qty to deliver`: noklikšķiniet uz skaitļa, lai redzētu preces.
 - Cilne `Inventory Items`, kolonna `Qty to deliver`: noklikšķiniet uz skaitļa, lai redzētu klientus.
-- Cilne `Sales Orders`, kolonna `Delivery Status`.
+- Cilne `Sales Orders`, kolonna `Qty reserved`: preces pasūtījumos, par kurām nav ne izrakstīts rēķins, ne tās ir piegādātas.
+
+## Kā redzēt, par ko vēl jāizraksta rēķins
+
+Preces, ko piegādājāt pirms rēķina izrakstīšanas, ir viegli aizmirst. Manager tās patur redzeslokā:
+
+- Cilne `Customers`, kolonna `Qty to invoice`: noklikšķiniet uz skaitļa, lai redzētu preces.
+- Cilne `Inventory Items`, kolonna `Qty to invoice`: noklikšķiniet uz skaitļa, lai redzētu klientus.

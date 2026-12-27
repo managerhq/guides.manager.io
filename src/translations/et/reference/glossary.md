@@ -1,7 +1,7 @@
 ---
 title: "Sõnastik"
 description: "Raamatupidamise sõnad ja Manageri enda terminid, igaüks selgitatud ühe-kahe lausega."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Terminid, mis on kirjas `this style`, on nimed, mida näed Manageris ekraanil.
 
@@ -163,11 +163,15 @@ Terminid, mis on kirjas `this style`, on nimed, mida näed Manageris ekraanil.
 
 **`Qty on hand`.** Ühikud, mis on füüsiliselt sinu valduses.
 
-**`Qty owned`.** Ühikud, mis kuuluvad sulle: laos olevad pluss saabumata miinus üle andmata.
+**`Qty owned`.** Ühikud, mis kuuluvad sulle: laos olevad pluss saabumata miinus arve ootel miinus üle andmata pluss arve esitamata.
 
 **`Qty to deliver`.** Ühikud, mille kohta on klientidele arve esitatud, kuid mida ei ole veel üle antud.
 
+**`Qty to invoice`.** Ühikud, mis on klientidele üle antud, kuid mille kohta ei ole veel arvet esitatud.
+
 **`Qty to receive`.** Ühikud, mille kohta on tarnijad arve esitanud, kuid mis ei ole veel saabunud.
+
+**`Qty awaiting invoice`.** Ühikud, mis on tarnijatelt saabunud, kuid mille kohta nad ei ole veel arvet esitanud.
 
 **`Qty reserved`.** Ühikud, mis on lubatud müügitellimustega, mille kohta ei ole veel arvet esitatud ega kaupa üle antud.
 

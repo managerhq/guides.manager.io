@@ -1,7 +1,7 @@
 ---
 title: "各取引で転記される内容"
 description: "リファレンス：Managerが書類の種類ごとに導き出す借方と貸方を、税金、在庫、外貨への影響も含めてまとめています。"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Managerは書類を保存し、そこから総勘定元帳を導き出します。このページでは、それぞれの書類が何を転記するかを一覧にしています。書類の影響を予測するとき、数字の理由を説明するとき、または [API](/admin/api/)を通じて書類を作成するソフトウェアを書くときに使ってください。
 
@@ -22,8 +22,8 @@ Managerは書類を保存し、そこから総勘定元帳を導き出します�
 | 販売見積もり、購入見積もり | なし |
 | 販売注文 | `Qty reserved` |
 | 購入注文 | `Qty on order` |
-| 納品書 | `Qty on hand`が減少、`Qty to deliver`が減少 |
-| 商品受領 | `Qty on hand`が増加、`Qty to receive`が減少 |
+| 納品書 | `Qty on hand`が減少。`Qty to deliver`が減少。ただし商品がまだ請求されていない場合は`Qty to invoice`が増加 |
+| 商品受領 | `Qty on hand`が増加。`Qty to receive`が減少。ただし商品がまだ請求されていない場合は`Qty awaiting invoice`が増加 |
 | 在庫振替 | `Qty on hand`が場所の間で移動 |
 
 [Managerが追跡する数量](/inventory/quantities/)を参照してください。
@@ -91,7 +91,7 @@ Managerは書類を保存し、そこから総勘定元帳を導き出します�
 | `Rounding` | 端数処理の差額を`Rounding expense`に転記 |
 | `Withholding tax` | 源泉徴収された金額について、Dr `Withholding tax receivable`（顧客）、Cr `Accounts receivable` |
 
-数量：`Qty owned`が減少。`Qty to deliver`が増加。ただし`Also acts as delivery note`にチェックを入れている場合は`Qty on hand`が減少。
+数量：`Qty owned`が減少。`Qty to deliver`が増加。ただし`Also acts as delivery note`にチェックを入れている場合は`Qty on hand`が減少。商品が請求書より前に納品されていた場合は、`Qty to invoice`が減少し、`Qty to deliver`は変わりません。
 
 ### クレジットノート
 
@@ -145,7 +145,7 @@ Managerは書類を保存し、そこから総勘定元帳を導き出します�
 | `Freight-in` | 運賃の金額を、在庫の明細行にその金額の割合に応じて加算 |
 | `Withholding tax` | Dr `Accounts payable`、Cr `Withholding tax payable`（供給業者） |
 
-数量：`Qty owned`が増加。`Qty to receive`が増加。ただし`Also acts as goods receipt`にチェックを入れている場合は`Qty on hand`が増加。
+数量：`Qty owned`が増加。`Qty to receive`が増加。ただし`Also acts as goods receipt`にチェックを入れている場合は`Qty on hand`が増加。商品が請求書より前に受領されていた場合は、`Qty awaiting invoice`が減少し、`Qty to receive`は変わりません。
 
 ### 借方通知書
 

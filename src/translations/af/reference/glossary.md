@@ -1,7 +1,7 @@
 ---
 title: "Woordelys"
 description: "Rekeningkundige woorde en Manager se eie terme, elkeen in 'n sin of twee verduidelik."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Terme in `this style` is name wat jy op die skerm in Manager sien.
 
@@ -163,11 +163,15 @@ Terme in `this style` is name wat jy op die skerm in Manager sien.
 
 **`Qty on hand`.** Eenhede wat fisies in jou besit is.
 
-**`Qty owned`.** Eenhede wat aan jou behoort: voorhande, plus nog te ontvang, min nog af te lewer.
+**`Qty owned`.** Eenhede wat aan jou behoort: voorhande, plus nog te ontvang, min wat op 'n faktuur wag, min nog af te lewer, plus nog te faktureer.
 
 **`Qty to deliver`.** Eenhede wat aan kliënte gefaktureer en nog nie oorhandig is nie.
 
+**`Qty to invoice`.** Eenhede wat aan kliënte oorhandig en nog nie gefaktureer is nie.
+
 **`Qty to receive`.** Eenhede wat deur verskaffers gefaktureer is en nog nie aangekom het nie.
+
+**`Qty awaiting invoice`.** Eenhede wat van verskaffers af aangekom het en nog nie deur hulle gefaktureer is nie.
 
 **`Qty reserved`.** Eenhede wat op verkoopsbestellings belowe is en nog nie gefaktureer of afgelewer is nie.
 

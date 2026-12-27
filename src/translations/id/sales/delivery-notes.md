@@ -1,7 +1,7 @@
 ---
 title: "Surat jalan"
 description: "Catat barang yang keluar dari tempat usaha Anda secara terpisah dari pembuatan fakturnya."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Surat jalan memuat daftar barang yang diserahkan kepada pelanggan. Isinya kuantitas, tanpa harga. Surat jalan menyertai barang, dan pelanggan menandatanganinya.
 
@@ -40,7 +40,7 @@ Yang perlu diketahui tentang formulir ini:
 
 - `Delivery address` hanya terisi jika pelanggan mempunyai `Delivery address` pada catatannya. Manager tidak beralih memakai alamat penagihan, jadi ketik alamatnya jika kolom isian itu kosong.
 - Satu surat jalan mengambil barang dari satu lokasi persediaan. Barang yang keluar dari dua lokasi memerlukan dua surat jalan.
-- Tautan ke pesanan penjualan itulah yang memungkinkan Manager menentukan `Delivery Status` pesanan tersebut. `Copy to` mengisikan tautan-tautan itu untuk Anda. Jika Anda mengetik surat jalan dari awal, pilih sendiri pesanan dan fakturnya.
+- Tautan ke pesanan penjualan itulah yang memungkinkan Manager melepaskan `Qty reserved` pesanan tersebut dan menentukan `Status`-nya. `Copy to` mengisikan tautan-tautan itu untuk Anda. Jika Anda mengetik surat jalan dari awal, pilih sendiri pesanan dan fakturnya.
 - `Custom title` mengganti nama dokumen, misalnya menjadi “Packing List”.
 - Barang yang kembali dari pelanggan: masukkan surat jalan dengan `Qty` negatif untuk menyertai [nota kredit](/sales/credit-notes/), kecuali jika `Also acts as delivery note` dicentang pada nota kreditnya.
 
@@ -49,12 +49,20 @@ Yang perlu diketahui tentang formulir ini:
 Untuk setiap item persediaan pada surat jalan:
 
 - `Qty on hand` berkurang.
-- `Qty to deliver` berkurang.
+- `Qty to deliver` berkurang, jika pelanggan sudah difakturkan untuk barang itu.
+- `Qty to invoice` bertambah, jika belum. Angka ini berkurang lagi ketika Anda membuat fakturnya.
 
-`Qty owned` tidak berubah: kepemilikan sudah berpindah kepada pelanggan bersama fakturnya. Hal ini dijelaskan dengan contoh yang dapat Anda coba sendiri di [Kuantitas yang dicatat Manager](/inventory/quantities/).
+`Qty owned` tidak berubah: kepemilikan berpindah kepada pelanggan bersama faktur, bukan bersama pengiriman. Hal ini dijelaskan dengan contoh yang dapat Anda coba sendiri di [Kuantitas yang dicatat Manager](/inventory/quantities/).
 
 ## Melihat apa yang masih harus dikirim
 
 - Tab `Customers`, kolom `Qty to deliver`: klik sebuah angka untuk melihat itemnya.
 - Tab `Inventory Items`, kolom `Qty to deliver`: klik sebuah angka untuk melihat pelanggannya.
-- Tab `Sales Orders`, kolom `Delivery Status`.
+- Tab `Sales Orders`, kolom `Qty reserved`: barang pada pesanan yang belum difakturkan dan belum dikirim.
+
+## Melihat apa yang masih harus difakturkan
+
+Barang yang Anda kirim sebelum membuat faktur mudah terlupa. Manager membuatnya tetap terlihat:
+
+- Tab `Customers`, kolom `Qty to invoice`: klik sebuah angka untuk melihat itemnya.
+- Tab `Inventory Items`, kolom `Qty to invoice`: klik sebuah angka untuk melihat pelanggannya.

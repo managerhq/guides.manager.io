@@ -1,7 +1,7 @@
 ---
 title: "Manager dành cho kế toán viên"
 description: "Manager khác gì nếu bạn đã quen với kế toán kép, và vì sao nó được xây dựng như vậy. Sổ cái, tài khoản kiểm soát, cuối năm tài chính và nhiều điều khác."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Nếu bạn đã dùng các phần mềm kế toán khác, phần lớn Manager sẽ quen thuộc với bạn. Một vài thứ hoạt động khác đi, và mỗi thứ đều có lý do. Trang này giải thích đó là những gì và bạn được lợi gì từ chúng, nói thẳng thiết kế này để lại việc cho bạn ở đâu, và dẫn đến phần chi tiết.
 
@@ -64,7 +64,13 @@ Hàng tồn kho được theo dõi theo phương pháp kê khai thường xuyên
 
 Điều nó đòi hỏi ở bạn: chạy nó thường xuyên, và trước khi lập báo cáo. Cho đến khi bạn làm việc đó, việc bán một mặt hàng chưa có chi phí đơn vị sẽ ghi nhận giá vốn bằng không. Xem [Tính giá hàng tồn kho](/inventory/costing/).
 
-Số lượng được theo dõi theo hai chiều, quyền sở hữu và vị trí thực tế, nhờ đó bạn thấy được hàng đã xuất hóa đơn nhưng chưa giao. Xem [Các loại số lượng Manager theo dõi](/inventory/quantities/).
+Số lượng được theo dõi theo hai chiều, quyền sở hữu và vị trí thực tế, nhờ đó bạn thấy được hàng đã xuất hóa đơn nhưng chưa giao, và cả hàng đã giao nhưng chưa xuất hóa đơn.
+
+Quyền sở hữu đi theo hóa đơn, không theo sự di chuyển của hàng. Hóa đơn bán hàng hạch toán doanh thu và giá vốn hàng bán. Phiếu giao hàng không hạch toán gì. Vì vậy, hàng bạn đã giao nhưng chưa xuất hóa đơn vẫn nằm trong `Inventory on hand` và chưa có thu nhập nào được ghi nhận cho số hàng đó. Ở phía mua hàng, hàng bạn đã nhận nhưng chưa được xuất hóa đơn thì không nằm trong `Inventory on hand` và không có khoản phải trả nào được ghi nhận.
+
+Đây là một sự đơn giản hóa có chủ ý. Một chứng từ quyết định mọi bút toán, nên phiếu giao hàng hay phiếu biên nhận có thể được nhập, sửa hoặc bỏ qua mà không làm thay đổi số dư tài khoản nào, và một doanh nghiệp không bao giờ dùng đến chúng vẫn có sổ sách đúng.
+
+Điều nó đòi hỏi ở bạn: nếu một lần bán hàng phải được ghi nhận khi hàng rời đi, hãy ghi ngày hóa đơn là ngày đó. `Qty to invoice` và `Qty awaiting invoice` cho thấy những gì đã di chuyển mà chưa có hóa đơn, để bạn kiểm tra trước khi lập báo cáo. Xem [Các loại số lượng Manager theo dõi](/inventory/quantities/).
 
 ## Khấu hao được nhập vào, không được lên lịch
 

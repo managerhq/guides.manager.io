@@ -1,7 +1,7 @@
 ---
 title: "Manager për kontabilistët"
 description: "Çfarë ka ndryshe Manager nëse e njihni tashmë kontabilitetin me regjistrim të dyfishtë, dhe pse është ndërtuar kështu. Libri i madh, llogaritë e kontrollit, fundi i vitit e të tjera."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Nëse keni përdorur programe të tjera kontabiliteti, pjesa më e madhe e Manager do t'ju duket e njohur. Disa gjëra funksionojnë ndryshe, secila për një arsye. Kjo faqe shpjegon cilat janë dhe çfarë përfitoni prej tyre, thotë hapur ku projektimi jua lë punën juve, dhe ju çon te hollësitë.
 
@@ -64,7 +64,13 @@ Ky është një hap i qëllimshëm. Po të rillogariteshin kostot automatikisht,
 
 Çfarë kërkon nga ju: ekzekutojeni rregullisht, dhe përpara raportimit. Derisa ta bëni këtë, shitjet e një artikulli pa kosto për njësi kontabilizojnë kosto zero. Shihni [Kostoja e stokut](/inventory/costing/).
 
-Sasitë ndiqen në dy përmasa, pronësia dhe vendndodhja fizike, në mënyrë që mallrat e faturuara por të padorëzuara të jenë të dukshme. Shihni [Sasitë që ndjek Manager](/inventory/quantities/).
+Sasitë ndiqen në dy përmasa, pronësia dhe vendndodhja fizike, në mënyrë që mallrat e faturuara por të padorëzuara të jenë të dukshme, po ashtu edhe mallrat e dorëzuara por të pafaturuara.
+
+Pronësia ndjek faturën, jo lëvizjen e mallrave. Një faturë shitjeje regjistron shitjen dhe koston e shitjeve. Një fletëdërgesë nuk regjistron asgjë. Prandaj mallrat që i keni dorëzuar, por nuk i keni faturuar, mbeten te `Inventory on hand` dhe për to ende nuk regjistrohet asnjë e ardhur. Në anën e blerjeve, mallrat që i keni pranuar, por për të cilat nuk jeni faturuar, nuk janë te `Inventory on hand` dhe nuk regjistrohet asnjë detyrim.
+
+Ky është një thjeshtim i qëllimshëm. Një dokument i vetëm vendos për çdo regjistrim, prandaj një fletëdërgesë ose fletëhyrje mund të regjistrohet, të ndryshohet ose të lihet jashtë pa lëvizur asnjë gjendje llogarie, dhe një biznes që nuk i përdor kurrë ato ka gjithsesi libra të saktë.
+
+Çfarë kërkon nga ju: nëse një shitje duhet të njihet kur mallrat dalin, vërini faturës datën e asaj dite. `Qty to invoice` dhe `Qty awaiting invoice` tregojnë çfarë ka lëvizur pa faturë, që të mund ta kontrolloni përpara se të raportoni. Shihni [Sasitë që ndjek Manager](/inventory/quantities/).
 
 ## Zhvlerësimi regjistrohet, nuk planifikohet
 

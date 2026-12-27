@@ -1,7 +1,7 @@
 ---
 title: "Bons de livraison"
 description: "Enregistrez la sortie des marchandises de vos locaux séparément de leur facturation."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Un bon de livraison énumère les marchandises remises à un client. Il comporte des quantités et aucun prix. Il accompagne les marchandises, et le client le signe.
 
@@ -40,7 +40,7 @@ Activez `Delivery Notes`. La méthode habituelle consiste à partir de la factur
 
 - `Delivery address` n'est rempli que si la fiche du client comporte une valeur dans `Delivery address`. Manager ne se rabat pas sur l'adresse de facturation ; saisissez donc l'adresse si le champ est vide.
 - Un bon de livraison prélève les marchandises dans une seule localisation de l'inventaire. Des marchandises partant de deux localisations nécessitent deux bons de livraison.
-- C'est le lien vers la commande client qui permet à Manager de déterminer la valeur `Delivery Status` de la commande. `Copy to` remplit les liens pour vous. Si vous saisissez un bon de livraison de zéro, choisissez vous-même la commande et la facture.
+- C'est le lien vers la commande client qui permet à Manager de libérer la valeur `Qty reserved` de la commande et de déterminer sa valeur `Status`. `Copy to` remplit les liens pour vous. Si vous saisissez un bon de livraison de zéro, choisissez vous-même la commande et la facture.
 - `Custom title` renomme le document, par exemple en « Liste de colisage ».
 - Marchandises retournées par le client : saisissez un bon de livraison avec une valeur `Qty` négative pour accompagner la [note de crédit](/sales/credit-notes/), sauf si la case `Also acts as delivery note` est cochée sur la note de crédit.
 
@@ -49,12 +49,20 @@ Activez `Delivery Notes`. La méthode habituelle consiste à partir de la factur
 Pour chaque item d'inventaire figurant sur le bon :
 
 - `Qty on hand` diminue.
-- `Qty to deliver` diminue.
+- `Qty to deliver` diminue, si les marchandises ont déjà été facturées au client.
+- `Qty to invoice` augmente, si ce n'est pas le cas. Elle redescend lorsque vous les lui facturez.
 
-`Qty owned` ne change pas : la propriété a été transférée au client avec la facture. Tout cela est expliqué, avec un exemple que vous pouvez manipuler, dans [Les quantités suivies par Manager](/inventory/quantities/).
+`Qty owned` ne change pas : la propriété est transférée au client avec la facture, et non avec la livraison. Tout cela est expliqué, avec un exemple que vous pouvez manipuler, dans [Les quantités suivies par Manager](/inventory/quantities/).
 
 ## Voir ce qui reste à livrer
 
 - Onglet `Customers`, colonne `Qty to deliver` : cliquez sur un chiffre pour voir les items.
 - Onglet `Inventory Items`, colonne `Qty to deliver` : cliquez sur un chiffre pour voir les clients.
-- Onglet `Sales Orders`, colonne `Delivery Status`.
+- Onglet `Sales Orders`, colonne `Qty reserved` : les marchandises figurant sur des commandes qui n'ont été ni facturées ni livrées.
+
+## Voir ce qui reste à facturer
+
+Les marchandises que vous avez livrées avant de facturer s'oublient facilement. Manager les garde sous vos yeux :
+
+- Onglet `Customers`, colonne `Qty to invoice` : cliquez sur un chiffre pour voir les items.
+- Onglet `Inventory Items`, colonne `Qty to invoice` : cliquez sur un chiffre pour voir les clients.

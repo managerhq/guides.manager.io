@@ -2,7 +2,7 @@
 title: "Prodajne ponude i prodajne narudžbe"
 navTitle: "Ponude i narudžbe"
 description: "Pošaljite ponudu, pretvorite je u narudžbu, a zatim u fakturu. Čemu služi svaki dokument i šta znači njegov status."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Ponude i narudžbe dolaze prije fakture. Nijedna od njih ne utiče na vaše knjige: one bilježe namjere, a ne prodaje.
 
@@ -73,15 +73,26 @@ Prodajna narudžba bilježi da se kupac obavezao. Najkorisnija je kada između n
 | `Order Amount` | Vrijednost narudžbe |
 | `Invoice Amount` | Zbir faktura povezanih s njom |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ili `Invoiced` |
-| `Delivery Status` | Za narudžbe s artiklima na zalihi: `Pending` dok se sve ne fakturiše ili ne isporuči, zatim `Delivered` |
+| `Qty reserved` | Za artikle na zalihi: ono što još nije ni fakturisano ni isporučeno |
+| `Status` | `Pending`, `Completed` ili `Cancelled` |
 
-Narudžba je završena kada ima statuse `Invoiced` i `Delivered`. Statusi narudžbe ne govore ništa o plaćanju: ono se prati na fakturi.
+Kolona `Status` govori vam da li narudžba još traži pažnju:
+
+- `Pending` dok ijedan artikal na zalihi na njoj nije ni fakturisan ni isporučen.
+- `Completed` čim je svaki artikal na zalihi na njoj ili fakturisan ili isporučen, šta god bude prije.
+- `Cancelled` ako ste označili `Cancelled`.
+
+Dovoljno je jedno od to dvoje, jer od tada Manager robu prati za kupca, a ne za narudžbu. Roba koja je fakturisana, a još nije isporučena prikazuje se u koloni `Qty to deliver`. Roba koja je isporučena, a još nije fakturisana prikazuje se u koloni `Qty to invoice`. Obje su kolone na karticama `Customers` i `Inventory Items`. Zato narudžba sa statusom `Completed` još može čekati isporuku ili fakturu, i to treba tražiti tamo. Razloge za ovo pogledajte u [Zašto radi ovako](/inventory/quantities/#why-it-works-this-way).
+
+Narudžba bez artikala na zalihi ima status `Completed` čim zbir povezanih faktura dostigne `Order Amount`. Ako narudžba ima i artikle na zalihi i druge redove, `Status` prati samo artikle na zalihi, pa provjerite i `Invoice Status`.
+
+Statusi narudžbe ne govore ništa o plaćanju: ono se prati na fakturi.
 
 Na narudžbi koja se neće realizovati označite `Cancelled`.
 
 ### Narudžbe i zaliha
 
-Prodajna narudžba za artikle na zalihi rezerviše te artikle. `Qty reserved` za artikal raste, a `Qty available` (količina slobodna za prodaju) pada, pa vidite da je zaliha na polici već obećana. Kada po narudžbi fakturišete ili isporučite, rezervacija se oslobađa. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
+Prodajna narudžba za artikle na zalihi rezerviše te artikle. `Qty reserved` za artikal raste, a `Qty available` (količina slobodna za prodaju) pada, pa vidite da je zaliha na polici već obećana. Kada po narudžbi fakturišete ili isporučite, rezervacija se oslobađa, a roba prelazi u kolonu `Qty to deliver` ili `Qty to invoice`. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
 ### Fakturisanje dijela narudžbe
 
@@ -91,7 +102,7 @@ Kopirajte narudžbu u fakturu i uklonite ili smanjite redove koje još ne faktur
 
 ### Isporuka u fazama
 
-Kopirajte narudžbu u dostavnicu za ono što otpremate sada. Kasnije svaku dostavnicu kopirajte u fakturu ili na kraju fakturišite narudžbu u cjelini.
+Kopirajte narudžbu u dostavnicu za ono što otpremate sada. Kasnije svaku dostavnicu kopirajte u fakturu ili na kraju fakturišite narudžbu u cjelini. Do tada se ono što ste isporučili prikazuje u koloni `Qty to invoice` kod kupca.
 
 ## Savjeti
 

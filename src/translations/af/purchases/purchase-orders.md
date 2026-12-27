@@ -2,7 +2,7 @@
 title: "Aankoopkwotasies, bestellings en goedere-ontvangste"
 navTitle: "Bestellings en goedere-ontvangste"
 description: "Vra verskaffers vir pryse, plaas bestellings, en teken goedere wat aankom afsonderlik van die faktuur aan."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Hierdie drie dokumente omring die aankoopsfaktuur. Nie een van hulle raak jou rekeninge nie.
 
@@ -50,10 +50,20 @@ Skakel `Purchase Orders` aan. Klik op `New Purchase Order`, voer die verskaffer 
 | `Order Amount` | Die waarde van die bestelling |
 | `Invoice Amount` | Die totaal van die aankoopsfakture wat daaraan gekoppel is |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` of `Invoiced` |
-| `Qty on order` | Vir voorraaditems: wat nog moet kom |
-| `Delivery Status` | `Pending` terwyl `Qty on order` nie nul is nie, daarna `Delivered` |
+| `Qty on order` | Vir voorraaditems: wat nog nie gefaktureer of ontvang is nie |
+| `Status` | `Pending`, `Completed` of `Cancelled` |
 
 'n Aankoopsbestelling vir voorraaditems verhoog `Qty on order` vir daardie items, wat jou wys dat voorraad op pad is voordat jy per ongeluk weer bestel.
+
+`Status` wys jou of die bestelling nog aandag nodig het:
+
+- `Pending` terwyl enige voorraaditem daarop nog nie gefaktureer of ontvang is nie.
+- `Completed` sodra elke voorraaditem daarop óf gefaktureer óf ontvang is, wat ook al eerste gebeur.
+- `Cancelled` as jy `Cancelled` gemerk het.
+
+Enigeen van die twee is genoeg, want van dan af hou Manager die goedere vir die verskaffer by, nie vir die bestelling nie. Goedere wat gefaktureer maar nog nie ontvang is nie, wys in `Qty to receive`. Goedere wat ontvang maar nog nie gefaktureer is nie, wys in `Qty awaiting invoice`. Albei is kolomme op die oortjies `Suppliers` en `Inventory Items`. 'n Bestelling wat `Completed` is, kan dus steeds goedere of 'n faktuur hê wat nog moet kom, en dit is waar jy daarvoor moet kyk. Vir die redes hieragter, sien [Hoekom dit so werk](/inventory/quantities/#why-it-works-this-way).
+
+'n Bestelling sonder voorraaditems is `Completed` sodra sy gekoppelde fakture saam die `Order Amount` beloop. As 'n bestelling voorraaditems sowel as ander lyne het, volg `Status` net die voorraaditems, dus kyk ook na `Invoice Status`.
 
 Aankoopsbestellingslyne kan 'n `Project` dra. Die oortjie [Projekte](/accountants/divisions-and-projects/) wys ongefaktureerde aankoopsbestellings as verpligte koste.
 
@@ -91,12 +101,12 @@ Skakel `Goods Receipts` aan. Kopieer vanaf die aankoopsbestelling of -faktuur, o
 | Skakels na bestelling en faktuur | Die aankoopsbestelling en aankoopsfaktuur |
 | Lyne | `Item`, `Qty` |
 
-Dit verhoog `Qty on hand` en verminder `Qty to receive`. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
+Dit verhoog `Qty on hand`. As die verskaffer die goedere reeds gefaktureer het, verminder dit `Qty to receive`. Indien nie, verhoog dit `Qty awaiting invoice`, wat weer daal wanneer jy die aankoopsfaktuur invoer. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
 
 ## Kort lewerings
 
 Die verskaffer stuur 80 van die 100 wat bestel is.
 
-1. Goedere-ontvangs vir 80. `Qty on hand` is 80 hoër.
+1. Goedere-ontvangs vir 80. `Qty on hand` is 80 hoër, en `Qty awaiting invoice` wys 80 totdat die faktuur ingevoer word.
 2. As hulle al 100 faktureer, wys `Qty to receive` 20 totdat die res aankom.
 3. As hulle net 80 faktureer, wys die bestelling `Partially Invoiced` en `Qty on order` wys 20.

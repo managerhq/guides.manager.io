@@ -1,7 +1,7 @@
 ---
 title: "Stranke"
 description: "Dodajte osebe in podjetja, ki jim prodajate na odloženo plačilo, preberite, koliko vam vsak dolguje, in pošiljajte izpiske."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Stranka je v Managerju nekdo, ki mu pošiljate račune in ki plača pozneje. Za nekoga, ki plača takoj, zapisa o stranki ne potrebujete: vnesite [prejem](/banking/receipts-and-payments/) in vtipkajte njegovo ime.
 
@@ -49,6 +49,7 @@ Stolpce izberete z gumbom `Edit columns`. Najkoristnejši so:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Prazno, če limit ni določen |
 | `Uninvoiced` | Zaračunljiv delovni čas in plačljivi stroški za stranko, ki jih še niste zaračunali. Kliknite, da zanje izdate račun |
 | `Qty to deliver` | Blago, ki ste ga stranki že zaračunali, niste pa ga še dostavili |
+| `Qty to invoice` | Blago, ki ste ga stranki že dostavili, niste pa ga še zaračunali |
 | `Withholding tax receivable` | Davek, ki ga je stranka odtegnila od plačil in za katerega še čakate potrdilo |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Koliko posameznih dokumentov ima stranka. Kliknite število, da jih vidite |
 

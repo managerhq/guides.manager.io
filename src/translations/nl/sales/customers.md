@@ -1,7 +1,7 @@
 ---
 title: "Klanten"
 description: "Voeg de personen en bedrijven toe aan wie je op rekening verkoopt, lees af wat elke klant je schuldig is en verstuur rekeningoverzichten."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Een klant is in Manager iemand aan wie je facturen stuurt en die later betaalt. Voor iemand die direct betaalt, heb je geen klantgegevens nodig: leg een [ontvangst](/banking/receipts-and-payments/) vast en typ de naam in.
 
@@ -49,6 +49,7 @@ Kies met `Edit columns` welke kolommen je wilt zien. De nuttigste:
 | `Available credit` | `Credit limit` min `Accounts receivable`. Leeg als er geen limiet is ingesteld |
 | `Uninvoiced` | Factureerbare tijd en factureerbare kosten voor de klant die je nog niet hebt gefactureerd. Klik erop om ze te factureren |
 | `Qty to deliver` | Goederen die je aan de klant hebt gefactureerd maar nog niet hebt geleverd |
+| `Qty to invoice` | Goederen die je aan de klant hebt geleverd maar nog niet hebt gefactureerd |
 | `Withholding tax receivable` | Belasting die de klant op betalingen heeft ingehouden en waarvoor je nog op een verklaring wacht |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Hoeveel de klant er van elk heeft. Klik op een aantal om ze te bekijken |
 

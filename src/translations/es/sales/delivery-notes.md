@@ -1,7 +1,7 @@
 ---
 title: "Notas de entrega"
 description: "Registre la salida de mercancía de sus instalaciones por separado de su facturación."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Una nota de entrega enumera la mercancía entregada a un cliente. Tiene cantidades y no tiene precios. Acompaña a la mercancía, y el cliente la firma.
 
@@ -40,7 +40,7 @@ Cosas que conviene saber sobre el formulario:
 
 - `Delivery address` se rellena solo si el cliente tiene un valor en `Delivery address` en su ficha. Manager no recurre a la dirección de facturación, así que escriba la dirección si el campo está vacío.
 - Una nota de entrega saca mercancía de una sola ubicación de inventario. Si la mercancía sale de dos ubicaciones, hacen falta dos notas de entrega.
-- El vínculo con la orden de venta es lo que permite a Manager determinar el valor de `Delivery Status` de la orden. `Copy to` rellena los vínculos por usted. Si escribe una nota de entrega desde cero, elija usted mismo la orden y la factura.
+- El vínculo con la orden de venta es lo que permite a Manager liberar el valor de `Qty reserved` de la orden y determinar su `Status`. `Copy to` rellena los vínculos por usted. Si escribe una nota de entrega desde cero, elija usted mismo la orden y la factura.
 - `Custom title` cambia el nombre del documento, por ejemplo a «Lista de empaque».
 - Mercancía que devuelve el cliente: introduzca una nota de entrega con un valor negativo en `Qty` que acompañe a la [nota de crédito](/sales/credit-notes/), salvo que la nota de crédito tenga marcada la opción `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Cosas que conviene saber sobre el formulario:
 Para cada artículo de inventario de la nota:
 
 - `Qty on hand` baja.
-- `Qty to deliver` baja.
+- `Qty to deliver` baja, si al cliente ya se le ha facturado la mercancía.
+- `Qty to invoice` sube, si no se le ha facturado. Vuelve a bajar cuando usted se la factura.
 
-`Qty owned` no cambia: la propiedad pasó al cliente con la factura. Esto se explica con un ejemplo interactivo en [Las cantidades que Manager controla](/inventory/quantities/).
+`Qty owned` no cambia: la propiedad pasa al cliente con la factura, no con la entrega. Esto se explica con un ejemplo interactivo en [Las cantidades que Manager controla](/inventory/quantities/).
 
 ## Ver qué queda por entregar
 
 - Pestaña `Customers`, columna `Qty to deliver`: haga clic en una cifra para ver los artículos.
 - Pestaña `Inventory Items`, columna `Qty to deliver`: haga clic en una cifra para ver los clientes.
-- Pestaña `Sales Orders`, columna `Delivery Status`.
+- Pestaña `Sales Orders`, columna `Qty reserved`: mercancía de órdenes que no se ha facturado ni entregado.
+
+## Ver qué queda por facturar
+
+La mercancía que usted entregó antes de facturar es fácil de olvidar. Manager la mantiene a la vista:
+
+- Pestaña `Customers`, columna `Qty to invoice`: haga clic en una cifra para ver los artículos.
+- Pestaña `Inventory Items`, columna `Qty to invoice`: haga clic en una cifra para ver los clientes.

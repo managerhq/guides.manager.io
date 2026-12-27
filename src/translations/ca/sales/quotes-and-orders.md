@@ -2,7 +2,7 @@
 title: "Pressupostos de venda i comandes de venda"
 navTitle: "Pressupostos i comandes"
 description: "Envieu un pressupost, convertiu-lo en una comanda i després en una factura. Per a què serveix cada document i què vol dir el seu estat."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Els pressupostos i les comandes van abans de la factura. Cap dels dos afecta els vostres comptes: registren intencions, no vendes. A la pantalla, Manager anomena el pressupost «Cotització» i la comanda «Ordre de venda».
 
@@ -73,15 +73,26 @@ Una comanda de venda deixa constància que el client s'ha compromès. És especi
 | `Order Amount` | El valor de la comanda |
 | `Invoice Amount` | El total de les factures que hi estan enllaçades |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` o `Invoiced` |
-| `Delivery Status` | Per a comandes amb articles d'inventari: `Pending` fins que tot s'ha facturat o lliurat, i després `Delivered` |
+| `Qty reserved` | Per als articles d'inventari: el que encara no s'ha facturat ni lliurat |
+| `Status` | `Pending`, `Completed` o `Cancelled` |
 
-Una comanda està acabada quan té els estats `Invoiced` i `Delivered`. Els estats de la comanda no diuen res del pagament: això es controla a la factura.
+`Status` us diu si la comanda encara demana atenció:
+
+- `Pending` mentre algun article d'inventari de la comanda no s'hagi facturat ni lliurat.
+- `Completed` quan cada article d'inventari de la comanda s'ha facturat o bé s'ha lliurat, el que passi primer.
+- `Cancelled` si heu marcat `Cancelled`.
+
+N'hi ha prou amb qualsevol de les dues coses, perquè a partir d'aquell moment Manager controla la mercaderia per al client, no per a la comanda. La mercaderia facturada però encara no lliurada es mostra a `Qty to deliver`. La mercaderia lliurada però encara no facturada es mostra a `Qty to invoice`. Totes dues són columnes de les pestanyes `Customers` i `Inventory Items`. Així, una comanda amb l'estat `Completed` encara pot tenir un lliurament o una factura per arribar, i és allà on ho heu de buscar. Per conèixer-ne els motius, vegeu [Per què funciona així](/inventory/quantities/#why-it-works-this-way).
+
+Una comanda sense articles d'inventari passa a `Completed` quan les factures que hi estan enllaçades sumen el valor de `Order Amount`. Si una comanda té articles d'inventari i també altres línies, `Status` només segueix els articles d'inventari, de manera que convé mirar també `Invoice Status`.
+
+Els estats de la comanda no diuen res del pagament: això es controla a la factura.
 
 Marqueu `Cancelled` en una comanda que no tirarà endavant.
 
 ### Comandes i existències
 
-Una comanda de venda d'articles d'inventari els reserva. El valor de `Qty reserved` de l'article puja i el de `Qty available` (lliure per prometre) baixa, i així podeu veure que les existències del prestatge ja estan compromeses. Quan factureu o lliureu contra la comanda, la reserva s'allibera. Vegeu [Les quantitats que controla Manager](/inventory/quantities/).
+Una comanda de venda d'articles d'inventari els reserva. El valor de `Qty reserved` de l'article puja i el de `Qty available` (lliure per prometre) baixa, i així podeu veure que les existències del prestatge ja estan compromeses. Quan factureu o lliureu contra la comanda, la reserva s'allibera, i la mercaderia passa a `Qty to deliver` o a `Qty to invoice`. Vegeu [Les quantitats que controla Manager](/inventory/quantities/).
 
 ### Facturar una part d'una comanda
 
@@ -91,7 +102,7 @@ Copieu la comanda a una factura i elimineu o reduïu les línies que encara no f
 
 ### Lliurar per etapes
 
-Copieu la comanda a una nota d'entrega pel que envieu ara. Més endavant copieu cada nota d'entrega a una factura, o factureu la comanda sencera al final.
+Copieu la comanda a una nota d'entrega pel que envieu ara. Més endavant copieu cada nota d'entrega a una factura, o factureu la comanda sencera al final. Fins aleshores, el que heu lliurat es mostra a `Qty to invoice` del client.
 
 ## Consells
 

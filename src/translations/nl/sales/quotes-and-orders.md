@@ -2,7 +2,7 @@
 title: "Verkoopoffertes en verkooporders"
 navTitle: "Offertes en orders"
 description: "Verstuur een offerte, zet die om in een order en daarna in een factuur. Waar elk document voor dient en wat de status ervan betekent."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Offertes en orders gaan aan de factuur vooraf. Geen van beide heeft invloed op je boekhouding: ze leggen voornemens vast, geen verkopen.
 
@@ -73,15 +73,26 @@ Een verkooporder legt vast dat de klant zich heeft vastgelegd. De order is voora
 | `Order Amount` | De waarde van de order |
 | `Invoice Amount` | Het totaal van de facturen die eraan gekoppeld zijn |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` of `Invoiced` |
-| `Delivery Status` | Voor orders met voorraadartikelen: `Pending` totdat alles is gefactureerd of geleverd, daarna `Delivered` |
+| `Qty reserved` | Voor voorraadartikelen: wat nog niet is gefactureerd en ook nog niet is geleverd |
+| `Status` | `Pending`, `Completed` of `Cancelled` |
 
-Een order is afgerond als de status `Invoiced` en `Delivered` is. De statussen van een order zeggen niets over de betaling: die wordt op de factuur bijgehouden.
+`Status` laat zien of de order nog aandacht nodig heeft:
+
+- `Pending` zolang er een voorraadartikel op staat dat nog niet is gefactureerd en ook nog niet is geleverd.
+- `Completed` zodra elk voorraadartikel op de order is gefactureerd of geleverd, wat het eerst gebeurt.
+- `Cancelled` als je `Cancelled` hebt aangevinkt.
+
+Een van de twee is genoeg, omdat Manager de goederen vanaf dat moment bijhoudt per klant, niet per order. Goederen die zijn gefactureerd maar nog niet geleverd, staan in `Qty to deliver`. Goederen die zijn geleverd maar nog niet gefactureerd, staan in `Qty to invoice`. Beide zijn kolommen op de tabbladen `Customers` en `Inventory Items`. Bij een order met de status `Completed` kan er dus nog een levering of een factuur moeten komen, en daar kijk je om dat te zien. Voor de redenen hierachter, zie [Waarom het zo werkt](/inventory/quantities/#why-it-works-this-way).
+
+Een order zonder voorraadartikelen is `Completed` zodra de gekoppelde facturen samen gelijk zijn aan het bedrag bij `Order Amount`. Heeft een order zowel voorraadartikelen als andere regels, dan volgt `Status` alleen de voorraadartikelen. Controleer dus ook `Invoice Status`.
+
+De statussen van een order zeggen niets over de betaling: die wordt op de factuur bijgehouden.
 
 Vink `Cancelled` aan bij een order die niet doorgaat.
 
 ### Orders en voorraad
 
-Een verkooporder voor voorraadartikelen reserveert die artikelen. `Qty reserved` van het artikel stijgt en `Qty available` daalt, zodat je ziet dat voorraad die op de plank ligt al is toegezegd. Zodra je op de order factureert of levert, vervalt de reservering. Zie [De hoeveelheden die Manager bijhoudt](/inventory/quantities/).
+Een verkooporder voor voorraadartikelen reserveert die artikelen. `Qty reserved` van het artikel stijgt en `Qty available` daalt, zodat je ziet dat voorraad die op de plank ligt al is toegezegd. Zodra je op de order factureert of levert, vervalt de reservering en gaan de goederen naar `Qty to deliver` of `Qty to invoice`. Zie [De hoeveelheden die Manager bijhoudt](/inventory/quantities/).
 
 ### Een deel van een order factureren
 
@@ -91,7 +102,7 @@ Kopieer de order naar een factuur en verwijder of verlaag de regels die je nog n
 
 ### In delen leveren
 
-Kopieer de order naar een pakbon voor wat je nu verzendt. Kopieer later elke pakbon naar een factuur, of factureer aan het eind de order in één keer.
+Kopieer de order naar een pakbon voor wat je nu verzendt. Kopieer later elke pakbon naar een factuur, of factureer aan het eind de order in één keer. Tot dan staat wat je hebt geleverd in `Qty to invoice` van de klant.
 
 ## Tips
 

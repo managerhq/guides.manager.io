@@ -1,7 +1,7 @@
 ---
 title: "Clients"
 description: "Afegiu les persones i empreses a qui veneu a crèdit, consulteu què us deu cadascuna i envieu-los estats de compte."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 A Manager, un client és algú a qui envieu factures i que paga més endavant. No cal cap fitxa de client per a algú que paga al moment: registreu un [rebut](/banking/receipts-and-payments/) i escriviu-hi el seu nom.
 
@@ -49,6 +49,7 @@ Feu servir `Edit columns` per triar les columnes. Les més útils:
 | `Available credit` | `Credit limit` menys `Accounts receivable`. Buit si no s'ha fixat cap límit |
 | `Uninvoiced` | Temps facturable i despeses facturables del client que encara no heu facturat. Feu-hi clic per facturar-los |
 | `Qty to deliver` | Mercaderia que heu facturat al client però que encara no heu lliurat |
+| `Qty to invoice` | Mercaderia que heu lliurat al client però que encara no heu facturat |
 | `Withholding tax receivable` | Impost que el client ha retingut dels pagaments i del qual espereu un certificat |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Quants en té el client de cada mena. Feu clic en un nombre per veure'ls |
 

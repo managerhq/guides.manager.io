@@ -1,7 +1,7 @@
 ---
 title: "Co księguje każda transakcja"
 description: "Informator: zapisy po stronie Winien i Ma, które Manager wyprowadza z każdego rodzaju dokumentu, razem ze skutkami dla podatku, zapasów i walut obcych."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager przechowuje dokumenty i na ich podstawie wyprowadza księgę główną. Na tej stronie opisano, co księguje każdy dokument. Skorzystaj z niej, żeby przewidzieć skutek dokumentu, wyjaśnić jakąś kwotę albo gdy piszesz oprogramowanie, które tworzy dokumenty przez [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Rejestrują one zamiary albo fizyczny ruch towaru. Nigdy nie wpływają na saldo
 | Oferta, oferta zakupu | Brak |
 | Zlecenie sprzedaży | `Qty reserved` |
 | Zamówienie | `Qty on order` |
-| List przewozowy | `Qty on hand` w dół, `Qty to deliver` w dół |
-| Odbiór towaru | `Qty on hand` w górę, `Qty to receive` w dół |
+| List przewozowy | `Qty on hand` w dół. `Qty to deliver` w dół albo `Qty to invoice` w górę, jeśli towar nie jest jeszcze zafakturowany |
+| Odbiór towaru | `Qty on hand` w górę. `Qty to receive` w dół albo `Qty awaiting invoice` w górę, jeśli towar nie jest jeszcze zafakturowany |
 | Przeniesienie zapasów | `Qty on hand` przechodzi między lokalizacjami |
 
 Zobacz [Ilości śledzone przez Managera](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opcje:
 | `Rounding` | Różnica z zaokrąglenia na `Rounding expense` |
 | `Withholding tax` | Wn `Withholding tax receivable` (klient), Ma `Accounts receivable`, na potrąconą kwotę |
 
-Ilości: `Qty owned` w dół. `Qty to deliver` w górę albo `Qty on hand` w dół, jeśli zaznaczono `Also acts as delivery note`.
+Ilości: `Qty owned` w dół. `Qty to deliver` w górę albo `Qty on hand` w dół, jeśli zaznaczono `Also acts as delivery note`. Jeśli towar dostarczono przed fakturą, `Qty to invoice` idzie w dół, a `Qty to deliver` się nie zmienia.
 
 ### Nota kredytowa
 
@@ -145,7 +145,7 @@ Opcje:
 | `Freight-in` | Kwota transportu jest doliczana do wierszy z zapasami proporcjonalnie do ich wartości |
 | `Withholding tax` | Wn `Accounts payable`, Ma `Withholding tax payable` (dostawca) |
 
-Ilości: `Qty owned` w górę. `Qty to receive` w górę albo `Qty on hand` w górę, jeśli zaznaczono `Also acts as goods receipt`.
+Ilości: `Qty owned` w górę. `Qty to receive` w górę albo `Qty on hand` w górę, jeśli zaznaczono `Also acts as goods receipt`. Jeśli towar odebrano przed fakturą, `Qty awaiting invoice` idzie w dół, a `Qty to receive` się nie zmienia.
 
 ### Nota debetowa
 

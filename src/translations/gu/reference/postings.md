@@ -1,7 +1,7 @@
 ---
 title: "દરેક વ્યવહાર શું ખતવે છે"
 description: "સંદર્ભ: દરેક પ્રકારના દસ્તાવેજમાંથી Manager જે ઉધાર અને જમા તારવે છે તે, કર, ઇન્વેન્ટરી અને વિદેશી ચલણની અસરો સહિત."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager દસ્તાવેજો સાચવે છે અને તેમાંથી સામાન્ય ખાતાવહી તારવે છે. આ પેજ બતાવે છે કે દરેક દસ્તાવેજ શું ખતવે છે. કોઈ દસ્તાવેજની અસર અગાઉથી જાણવા, કોઈ આંકડો સમજાવવા, અથવા [API](/admin/api/) વડે દસ્તાવેજો બનાવતું સૉફ્ટવેર લખતી વખતે તેનો ઉપયોગ કરો.
 
@@ -22,8 +22,8 @@ Manager દસ્તાવેજો સાચવે છે અને તેમ�
 | વેચાણ કોટેશન, ખરીદી કોટેશન | કોઈ નહીં |
 | વેચાણ ઓર્ડર | `Qty reserved` |
 | ખરીદી ઓર્ડર | `Qty on order` |
-| ડિલિવરી નોંધ | `Qty on hand` ઘટે છે, `Qty to deliver` ઘટે છે |
-| માલ રસીદ | `Qty on hand` વધે છે, `Qty to receive` ઘટે છે |
+| ડિલિવરી નોંધ | `Qty on hand` ઘટે છે. `Qty to deliver` ઘટે છે, અથવા માલનું હજી ઇન્વોઇસ ન થયું હોય તો `Qty to invoice` વધે છે |
+| માલ રસીદ | `Qty on hand` વધે છે. `Qty to receive` ઘટે છે, અથવા માલનું હજી ઇન્વોઇસ ન થયું હોય તો `Qty awaiting invoice` વધે છે |
 | ઇન્વેન્ટરી ટ્રાન્સફર | `Qty on hand` એક સ્થળેથી બીજા સ્થળે જાય છે |
 
 જુઓ [Manager જે જથ્થા પર નજર રાખે છે](/inventory/quantities/).
@@ -91,7 +91,7 @@ Manager દસ્તાવેજો સાચવે છે અને તેમ�
 | `Rounding` | રાઉન્ડિંગનો તફાવત `Rounding expense` માં |
 | `Withholding tax` | ઉ. `Withholding tax receivable` (ગ્રાહક), જ. `Accounts receivable`, કાપેલી રકમ માટે |
 
-જથ્થા: `Qty owned` ઘટે છે. `Qty to deliver` વધે છે, અથવા `Also acts as delivery note` પર ટિક કરેલું હોય તો `Qty on hand` ઘટે છે.
+જથ્થા: `Qty owned` ઘટે છે. `Qty to deliver` વધે છે, અથવા `Also acts as delivery note` પર ટિક કરેલું હોય તો `Qty on hand` ઘટે છે. જો માલ ઇન્વોઇસ પહેલાં ડિલિવર થયો હોય, તો `Qty to invoice` ઘટે છે અને `Qty to deliver` બદલાતું નથી.
 
 ### ક્રેડિટ નોંધ
 
@@ -145,7 +145,7 @@ Manager દસ્તાવેજો સાચવે છે અને તેમ�
 | `Freight-in` | નૂરની રકમ ઇન્વેન્ટરીની લાઇનોમાં તેમના મૂલ્યના પ્રમાણમાં ઉમેરાય છે |
 | `Withholding tax` | ઉ. `Accounts payable`, જ. `Withholding tax payable` (સપ્લાયર) |
 
-જથ્થા: `Qty owned` વધે છે. `Qty to receive` વધે છે, અથવા `Also acts as goods receipt` પર ટિક કરેલું હોય તો `Qty on hand` વધે છે.
+જથ્થા: `Qty owned` વધે છે. `Qty to receive` વધે છે, અથવા `Also acts as goods receipt` પર ટિક કરેલું હોય તો `Qty on hand` વધે છે. જો માલ ઇન્વોઇસ પહેલાં મળી ગયો હોય, તો `Qty awaiting invoice` ઘટે છે અને `Qty to receive` બદલાતું નથી.
 
 ### ડેબિટ નોંધ
 

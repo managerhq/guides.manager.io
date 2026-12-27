@@ -1,7 +1,7 @@
 ---
 title: "Nhà cung cấp"
 description: "Thêm các doanh nghiệp bạn mua chịu và theo dõi số tiền bạn nợ từng bên."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Nhà cung cấp trong Manager là bên gửi cho bạn những hóa đơn mà bạn thanh toán sau. Bạn không cần tạo nhà cung cấp cho những thứ trả tiền ngay tại chỗ: hãy ghi một [phiếu chi](/banking/receipts-and-payments/) và gõ tên vào.
 
@@ -35,6 +35,7 @@ Không thể xóa một nhà cung cấp đã có giao dịch, vì các giao dị
 | `Status` | `Paid` khi số dư bằng không, `Unpaid` khi bạn nợ họ, `Overpaid` khi họ nợ bạn |
 | `Available credit` | `Credit limit` trừ `Accounts payable` |
 | `Qty to receive` | Hàng nhà cung cấp đã xuất hóa đơn nhưng chưa về |
+| `Qty awaiting invoice` | Hàng đã về nhưng nhà cung cấp chưa xuất hóa đơn |
 | `Withholding tax payable` | Số thuế bạn đã khấu trừ từ các khoản thanh toán cho nhà cung cấp và còn phải nộp cho cơ quan thuế |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Số lượng của từng loại. Bấm vào để xem |
 

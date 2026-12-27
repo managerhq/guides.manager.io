@@ -1,7 +1,7 @@
 ---
 title: "Glosar"
 description: "Termeni contabili și termeni proprii programului Manager, explicați fiecare în una sau două propoziții."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Termenii scriși în `this style` sunt denumiri pe care le vedeți pe ecran în Manager.
 
@@ -163,11 +163,15 @@ Termenii scriși în `this style` sunt denumiri pe care le vedeți pe ecran în 
 
 **`Qty on hand`.** Unitățile aflate fizic în posesia dumneavoastră.
 
-**`Qty owned`.** Unitățile care vă aparțin: cele aflate la dumneavoastră, plus cele de primit, minus cele de livrat.
+**`Qty owned`.** Unitățile care vă aparțin: cele aflate la dumneavoastră, plus cele de primit, minus cele în așteptarea facturii, minus cele de livrat, plus cele de facturat.
 
 **`Qty to deliver`.** Unitățile facturate clienților și încă nepredate.
 
+**`Qty to invoice`.** Unitățile predate clienților și încă nefacturate.
+
 **`Qty to receive`.** Unitățile facturate de furnizori și încă nesosite.
+
+**`Qty awaiting invoice`.** Unitățile sosite de la furnizori și încă nefacturate de aceștia.
 
 **`Qty reserved`.** Unitățile promise prin comenzi de vânzare încă nefacturate și nelivrate.
 

@@ -1,7 +1,7 @@
 ---
 title: "Leverantörer"
 description: "Lägg upp de företag du köper av på kredit och håll reda på vad du är skyldig vart och ett."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 En leverantör i Manager är någon som skickar fakturor till dig som du betalar senare. Du behöver ingen leverantörspost för sådant du betalar direkt: registrera en [betalning](/banking/receipts-and-payments/) och skriv in namnet.
 
@@ -35,6 +35,7 @@ En leverantör som har transaktioner kan inte raderas, eftersom transaktionerna 
 | `Status` | `Paid` när saldot är noll, `Unpaid` när du är skyldig leverantören pengar, `Overpaid` när leverantören är skyldig dig |
 | `Available credit` | `Credit limit` minus `Accounts payable` |
 | `Qty to receive` | Varor som leverantören har fakturerat men som inte har kommit fram |
+| `Qty awaiting invoice` | Varor som har kommit fram men som leverantören inte har fakturerat |
 | `Withholding tax payable` | Skatt som du har hållit inne på betalningar till leverantören och fortfarande är skyldig skattemyndigheten |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Hur många det finns av varje. Klicka för att se dem |
 

@@ -1,7 +1,7 @@
 ---
 title: "Manager raamatupidajatele"
 description: "Mille poolest Manager erineb, kui kahekordne kirjendamine on sulle juba tuttav, ja miks see on nii üles ehitatud. Pearaamat, kontrollkontod, aastalõpp ja muu."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Kui oled kasutanud teisi raamatupidamisprogramme, tundub suurem osa Managerist tuttav. Mõni asi töötab teisiti ja igaühel on oma põhjus. See leht selgitab, mis need on ja mida sa neist võidad, ütleb otse välja, kus ülesehitus jätab töö sinu teha, ja viitab üksikasjalikumatele juhenditele.
 
@@ -64,7 +64,13 @@ See samm on tahtlik. Kui omahinnad arvutataks ümber automaatselt, muudaks tagan
 
 Mida see sinult nõuab: käivita see regulaarselt ja enne aruannete koostamist. Kuni sa seda teinud ei ole, konteerivad ühiku omahinnata artikli müügid nullkulu. Vaata [Laoartiklite omahind](/inventory/costing/).
 
-Koguseid jälgitakse kahes mõõtmes, omandi ja füüsilise asukoha järgi, nii et kaup, mille kohta on arve esitatud, kuid mis on üle andmata, on näha. Vaata [Kogused, mida Manager jälgib](/inventory/quantities/).
+Koguseid jälgitakse kahes mõõtmes, omandi ja füüsilise asukoha järgi, nii et kaup, mille kohta on arve esitatud, kuid mis on üle andmata, on näha, ja samuti kaup, mis on üle antud, kuid mille kohta ei ole arvet esitatud.
+
+Omand järgib arvet, mitte kauba liikumist. Müügiarve konteerib müügi ja müüdud kaupade kulu. Saateleht ei konteeri midagi. Kaup, mille oled üle andnud, kuid mille kohta ei ole arvet esitanud, jääb seetõttu kontole `Inventory on hand` ja selle eest ei ole veel tulu kirjendatud. Ostude poolel ei ole kaup, mille oled vastu võtnud, kuid mille kohta ei ole sulle arvet esitatud, kontol `Inventory on hand` ja kohustist ei ole kirjendatud.
+
+See on tahtlik lihtsustus. Iga kande otsustab üks dokument, nii et saatelehe või kauba sissetuleku saab sisestada, muuta või ära jätta ilma ühegi konto saldot liigutamata, ja ettevõttel, kes neid kunagi ei kasuta, on raamatupidamine ikkagi õige.
+
+Mida see sinult nõuab: kui müük tuleb kajastada siis, kui kaup lahkub, pane arvele selle päeva kuupäev. `Qty to invoice` ja `Qty awaiting invoice` näitavad, mis on liikunud ilma arveta, nii et saad seda enne aruannete koostamist kontrollida. Vaata [Kogused, mida Manager jälgib](/inventory/quantities/).
 
 ## Kulum sisestatakse, seda ei ajastata
 

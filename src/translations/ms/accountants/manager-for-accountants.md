@@ -1,7 +1,7 @@
 ---
 title: "Manager untuk akauntan"
 description: "Apa yang berbeza tentang Manager jika anda sudah memahami catatan bergu, dan mengapa ia dibina sedemikian. Lejar, akaun kawalan, akhir tahun dan banyak lagi."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Jika anda pernah menggunakan perisian perakaunan lain, sebahagian besar Manager akan terasa biasa. Beberapa perkara berfungsi secara berbeza, masing-masing bersebab. Halaman ini menerangkan perkara-perkara itu dan manfaat yang anda peroleh daripadanya, menyatakan dengan terus terang di mana reka bentuk ini meninggalkan kerja kepada anda, dan memberikan pautan kepada butiran lanjut.
 
@@ -64,7 +64,13 @@ Ini langkah yang disengajakan. Jika kos dikira semula secara automatik, belian y
 
 Apa yang diminta daripada anda: jalankannya secara tetap, dan sebelum membuat laporan. Selagi anda belum menjalankannya, jualan sesuatu butiran yang tiada kos seunit akan mengepos kos sifar. Lihat [Pengekosan inventori](/inventory/costing/).
 
-Kuantiti dijejaki dalam dua dimensi, iaitu pemilikan dan lokasi fizikal, supaya barang yang telah diinvoiskan tetapi belum diserahkan dapat dilihat. Lihat [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
+Kuantiti dijejaki dalam dua dimensi, iaitu pemilikan dan lokasi fizikal, supaya barang yang telah diinvoiskan tetapi belum diserahkan dapat dilihat, begitu juga barang yang telah diserahkan tetapi belum diinvoiskan.
+
+Pemilikan mengikut invois, bukan pergerakan barang. Invois jualan mengepos jualan dan kos jualan. Nota serahan tidak mengepos apa-apa. Oleh itu, barang yang telah anda serahkan tetapi belum anda invoiskan kekal dalam `Inventory on hand` dan belum ada pendapatan yang direkodkan baginya. Di pihak belian, barang yang telah anda terima tetapi belum diinvoiskan kepada anda tidak berada dalam `Inventory on hand` dan tiada akaun belum bayar yang direkodkan.
+
+Ini penyederhanaan yang disengajakan. Satu dokumen menentukan setiap pengeposan, maka nota serahan atau resit barangan boleh dimasukkan, diubah atau ditinggalkan tanpa menggerakkan baki akaun, dan perniagaan yang tidak pernah menggunakannya tetap mempunyai buku yang betul.
+
+Apa yang diminta daripada anda: jika sesuatu jualan perlu diiktiraf apabila barang keluar, tarikhkan invois pada hari itu. `Qty to invoice` dan `Qty awaiting invoice` menunjukkan apa yang telah bergerak tanpa invois, supaya anda boleh menyemaknya sebelum membuat laporan. Lihat [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
 
 ## Susut nilai dimasukkan, bukan dijadualkan
 

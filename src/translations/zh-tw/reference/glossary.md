@@ -1,7 +1,7 @@
 ---
 title: "詞彙表"
 description: "會計用語和 Manager 自己的術語，每個都用一兩句話說明。"
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 以 `this style` 這種樣式顯示的詞語，是您在 Manager 畫面上看到的名稱。
 
@@ -163,11 +163,15 @@ sourceHash: "d3977723109e"
 
 **`Qty on hand`**。實際在您手上的數量。
 
-**`Qty owned`**。屬於您的數量：現有數量，加上接收數量，減去送貨數量。
+**`Qty owned`**。屬於您的數量：現有數量，加上接收數量，減去待收帳單數量，減去送貨數量，加上未開帳單貨件數量。
 
 **`Qty to deliver`**。已向客戶開立帳單但尚未交付的數量。
 
+**`Qty to invoice`**。已交付給客戶但尚未開立帳單的數量。
+
 **`Qty to receive`**。供應商已開立帳單但尚未到貨的數量。
+
+**`Qty awaiting invoice`**。已從供應商到貨但對方尚未開立帳單的數量。
 
 **`Qty reserved`**。銷售訂單上已承諾、但尚未開立帳單或出貨的數量。
 

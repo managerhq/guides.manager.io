@@ -1,7 +1,7 @@
 ---
 title: "Manager za računovođe"
 description: "Po čemu se Manager razlikuje ako već poznajete dvojno knjigovodstvo i zašto je tako napravljen. Glavna knjiga, kontrolni računi, kraj godine i drugo."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Ako ste koristili druge računovodstvene programe, veći dio Managera bit će vam poznat. Nekoliko stvari radi drugačije, svaka s razlogom. Ova stranica objašnjava koje su to stvari i šta njima dobijate, otvoreno kaže gdje takvo rješenje ostavlja posao vama i upućuje na detalje.
 
@@ -64,7 +64,13 @@ To je namjeran korak. Kada bi se troškovi preračunavali automatski, nabavka un
 
 Šta se od vas traži: pokrećite je redovno i prije izvještavanja. Dok to ne uradite, prodaje artikla bez cijene po jedinici knjiže trošak nula. Pogledajte [Obračun troška zaliha](/inventory/costing/).
 
-Količine se prate u dvije dimenzije, vlasništvu i fizičkoj lokaciji, tako da se vidi roba koja je fakturisana, a nije isporučena. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
+Količine se prate u dvije dimenzije, vlasništvu i fizičkoj lokaciji, tako da se vidi roba koja je fakturisana, a nije isporučena, kao i roba koja je isporučena, a nije fakturisana.
+
+Vlasništvo prati fakturu, a ne kretanje robe. Prodajna faktura knjiži prodaju i trošak prodaje. Dostavnica ne knjiži ništa. Roba koju ste isporučili, a niste fakturisali zato ostaje na kontu `Inventory on hand` i za nju se još ne evidentira nikakav prihod. Na strani nabavke, roba koju ste primili, a koja vam nije fakturisana nije na kontu `Inventory on hand` i ne evidentira se nikakva obaveza.
+
+Ovo je namjerno pojednostavljenje. Jedan dokument odlučuje o svakom knjiženju, pa se dostavnica ili primka robe može unijeti, izmijeniti ili izostaviti, a da se saldo nijednog konta ne pomjeri, a poslovanje koje ih nikada ne koristi i dalje ima ispravne knjige.
+
+Šta se od vas traži: ako se prodaja mora priznati kada roba izađe, datirajte fakturu na taj dan. Kolone `Qty to invoice` i `Qty awaiting invoice` pokazuju šta se kretalo bez fakture, pa to možete provjeriti prije izvještavanja. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
 ## Amortizacija se unosi, ne obračunava se po rasporedu
 

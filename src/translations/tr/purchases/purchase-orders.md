@@ -2,7 +2,7 @@
 title: "Satın alma teklifleri, siparişleri ve mal makbuzları"
 navTitle: "Siparişler ve mal makbuzları"
 description: "Satıcılardan fiyat isteyin, sipariş verin ve malların gelişini faturadan ayrı olarak kaydedin."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Bu üç belge satın alma faturasının çevresinde yer alır. Hiçbiri hesaplarınızı etkilemez.
 
@@ -50,10 +50,20 @@ Satıcı yanıt verdiğinde ya talebi düzenleyin, `Request for quotation` kutus
 | `Order Amount` | Siparişin değeri |
 | `Invoice Amount` | Siparişe bağlı satın alma faturalarının toplamı |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` veya `Invoiced` |
-| `Qty on order` | Envanter ürünleri için: henüz gelmemiş olan miktar |
-| `Delivery Status` | `Qty on order` sıfır olmadığı sürece `Pending`, sonra `Delivered` |
+| `Qty on order` | Envanter ürünleri için: henüz ne faturalanmış ne de teslim alınmış olan miktar |
+| `Status` | `Pending`, `Completed` veya `Cancelled` |
 
 Envanter ürünleri için verilen bir satın alma siparişi o ürünlerin `Qty on order` değerini artırır; böylece yanlışlıkla yeniden sipariş vermeden önce stokun yolda olduğunu görürsünüz.
+
+`Status`, siparişin hâlâ ilgi gerektirip gerektirmediğini söyler:
+
+- Üzerindeki herhangi bir envanter ürünü ne faturalanmış ne de teslim alınmışsa `Pending`.
+- Üzerindeki her envanter ürünü faturalandığında veya teslim alındığında, hangisi önce gerçekleşirse, `Completed`.
+- `Cancelled` kutusunu işaretlediyseniz `Cancelled`.
+
+İkisinden biri yeterlidir, çünkü o andan itibaren Manager malları sipariş için değil, satıcı için izler. Faturalanmış ama henüz teslim alınmamış mallar `Qty to receive` sütununda görünür. Teslim alınmış ama henüz faturalanmamış mallar `Qty awaiting invoice` sütununda görünür. İkisi de `Suppliers` ve `Inventory Items` sekmelerindeki sütunlardır. Yani `Completed` durumundaki bir siparişin hâlâ gelecek malı veya faturası olabilir ve bunun için bakılacak yer orasıdır. Bunun nedenleri için bkz. [Neden böyle çalışır](/inventory/quantities/#why-it-works-this-way).
+
+Envanter ürünü içermeyen bir sipariş, bağlı faturalarının toplamı `Order Amount` tutarına ulaştığında `Completed` olur. Bir siparişte hem envanter ürünleri hem de başka satırlar varsa `Status` yalnızca envanter ürünlerini izler; bu yüzden `Invoice Status` sütununa da bakın.
 
 Satın alma siparişi satırlarına `Project` atanabilir. [Projeler](/accountants/divisions-and-projects/) sekmesi, faturalandırılmamış satın alma siparişlerini taahhüt edilmiş maliyetler olarak gösterir.
 
@@ -91,12 +101,12 @@ Mal makbuzu kullanmak istemiyorsanız satın alma faturaları için `Form Defaul
 | Sipariş ve fatura bağlantıları | Satın alma siparişi ve satın alma faturası |
 | Satırlar | `Item`, `Qty` |
 
-`Qty on hand` değerini artırır, `Qty to receive` değerini azaltır. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
+`Qty on hand` değerini artırır. Satıcı malları zaten faturalamışsa `Qty to receive` değerini azaltır. Faturalamamışsa `Qty awaiting invoice` değerini artırır; bu değer, siz satın alma faturasını girdiğinizde yeniden azalır. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
 
 ## Eksik teslimatlar
 
 Satıcı, sipariş edilen 100 adedin 80'ini gönderir.
 
-1. 80 adetlik mal makbuzu. `Qty on hand` 80 artar.
+1. 80 adetlik mal makbuzu. `Qty on hand` 80 artar ve fatura girilene kadar `Qty awaiting invoice` 80 gösterir.
 2. Satıcı 100 adedin tamamını faturalarsa kalan gelene kadar `Qty to receive` 20 gösterir.
 3. Yalnızca 80 adedi faturalarsa sipariş `Partially Invoiced` olarak görünür ve `Qty on order` 20 gösterir.

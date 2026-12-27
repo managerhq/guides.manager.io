@@ -1,7 +1,7 @@
 ---
 title: "Ce înregistrează fiecare tranzacție"
 description: "Referință: debitele și creditele pe care Manager le deduce din fiecare tip de document, inclusiv efectele asupra taxelor, stocurilor și valutelor."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager păstrează documente și deduce din ele cartea mare. Această pagină arată ce înregistrează fiecare document. Folosiți-o ca să anticipați efectul unui document, ca să explicați o cifră sau când scrieți un program care creează documente prin [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Acestea consemnează intenții sau mișcări fizice. Nu modifică niciodată sol
 | Ofertă de preț, ofertă de achiziție | Niciunul |
 | Comandă de vânzare | `Qty reserved` |
 | Comandă de achiziție | `Qty on order` |
-| Notă de livrare | `Qty on hand` scade, `Qty to deliver` scade |
-| Recipisă de bunuri | `Qty on hand` crește, `Qty to receive` scade |
+| Notă de livrare | `Qty on hand` scade. `Qty to deliver` scade sau, dacă bunurile nu sunt încă facturate, crește `Qty to invoice` (cantitatea de facturat) |
+| Recipisă de bunuri | `Qty on hand` crește. `Qty to receive` scade sau, dacă bunurile nu sunt încă facturate, crește `Qty awaiting invoice` |
 | Transfer de inventar | `Qty on hand` se mută între locații |
 
 Vedeți [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opțiuni:
 | `Rounding` | Diferența din rotunjire, în `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (clientul), Cr `Accounts receivable`, cu suma reținută |
 
-Cantități: `Qty owned` scade. `Qty to deliver` crește sau, dacă este bifat `Also acts as delivery note`, scade `Qty on hand`.
+Cantități: `Qty owned` scade. `Qty to deliver` crește sau, dacă este bifat `Also acts as delivery note`, scade `Qty on hand`. Dacă bunurile au fost livrate înaintea facturii, `Qty to invoice` scade, iar `Qty to deliver` nu se schimbă.
 
 ### Notă de credit
 
@@ -145,7 +145,7 @@ Opțiuni:
 | `Freight-in` | Costul transportului se adaugă la rândurile de stoc, proporțional cu valoarea lor |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (furnizorul) |
 
-Cantități: `Qty owned` crește. `Qty to receive` crește sau, dacă este bifat `Also acts as goods receipt`, crește `Qty on hand`.
+Cantități: `Qty owned` crește. `Qty to receive` crește sau, dacă este bifat `Also acts as goods receipt`, crește `Qty on hand`. Dacă bunurile au fost recepționate înaintea facturii, `Qty awaiting invoice` scade, iar `Qty to receive` nu se schimbă.
 
 ### Notă de debit
 

@@ -1,7 +1,7 @@
 ---
 title: "Glosari"
 description: "Istilah perakaunan dan istilah Manager sendiri, setiap satu diterangkan dalam satu atau dua ayat."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Istilah dalam `this style` ialah nama yang anda lihat pada skrin Manager.
 
@@ -163,11 +163,15 @@ Istilah dalam `this style` ialah nama yang anda lihat pada skrin Manager.
 
 **`Qty on hand`.** Unit yang ada secara fizikal dalam simpanan anda.
 
-**`Qty owned`.** Unit yang menjadi milik anda: di tangan, campur yang akan diterima, tolak yang akan dihantar.
+**`Qty owned`.** Unit yang menjadi milik anda: di tangan, campur yang akan diterima, tolak yang menunggu invois, tolak yang akan dihantar, campur yang akan diinvoiskan.
 
 **`Qty to deliver`.** Unit yang telah diinvoiskan kepada pelanggan tetapi belum diserahkan.
 
+**`Qty to invoice`.** Unit yang telah diserahkan kepada pelanggan tetapi belum diinvoiskan.
+
 **`Qty to receive`.** Unit yang telah diinvoiskan oleh pembekal tetapi belum tiba.
+
+**`Qty awaiting invoice`.** Unit yang telah tiba daripada pembekal tetapi belum diinvoiskan oleh mereka.
 
 **`Qty reserved`.** Unit yang dijanjikan dalam pesanan jualan yang belum diinvoiskan atau dihantar.
 

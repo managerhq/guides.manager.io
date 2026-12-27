@@ -2,7 +2,7 @@
 title: "Pirkuma piedāvājumi, pasūtījumi un preču saņemšana"
 navTitle: "Pasūtījumi un preču saņemšana"
 description: "Pieprasiet piegādātājiem cenas, veiciet pasūtījumus un reģistrējiet preču pienākšanu atsevišķi no rēķina."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Šie trīs dokumenti papildina pirkuma rēķinu. Neviens no tiem neietekmē jūsu kontus.
 
@@ -50,10 +50,20 @@ Ieslēdziet cilni `Purchase Orders`. Noklikšķiniet uz `New Purchase Order`, ie
 | `Order Amount` | Pasūtījuma vērtība |
 | `Invoice Amount` | Ar to saistīto pirkuma rēķinu kopsumma |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` vai `Invoiced` |
-| `Qty on order` | Inventāra vienībām: tas, kam vēl jāpienāk |
-| `Delivery Status` | `Pending`, kamēr `Qty on order` nav nulle, pēc tam `Delivered` |
+| `Qty on order` | Inventāra vienībām: tas, par ko vēl nav ne saņemts rēķins, ne saņemtas preces |
+| `Status` | `Pending`, `Completed` vai `Cancelled` |
 
 Pirkuma pasūtījums par inventāra vienībām palielina šo vienību `Qty on order`, un tā jūs redzat, ka krājumi jau ir ceļā, pirms kļūdas pēc pasūtāt vēlreiz.
+
+`Status` parāda, vai pasūtījumam vēl jāpievērš uzmanība:
+
+- `Pending`, kamēr par kādu tā inventāra vienību nav ne saņemts rēķins, ne saņemtas preces.
+- `Completed`, tiklīdz par katru tā inventāra vienību ir vai nu saņemts rēķins, vai saņemtas preces, atkarībā no tā, kas notiek vispirms.
+- `Cancelled`, ja esat atzīmējis `Cancelled`.
+
+Pietiek ar jebkuru no abiem, jo no tā brīža Manager uzskaita preces piegādātājam, nevis pasūtījumam. Preces, par kurām rēķins ir saņemts, bet kuras vēl nav pienākušas, ir redzamas kolonnā `Qty to receive`. Preces, kas ir saņemtas, bet par kurām rēķins vēl nav saņemts, ir redzamas kolonnā `Qty awaiting invoice`. Abas ir kolonnas cilnēs `Suppliers` un `Inventory Items`. Tātad pasūtījumam ar statusu `Completed` vēl var būt gaidāmas preces vai rēķins, un tas jāmeklē tieši tur. Par iemesliem skatiet [Kāpēc tas darbojas šādi](/inventory/quantities/#why-it-works-this-way).
+
+Pasūtījums bez inventāra vienībām ir `Completed`, tiklīdz ar to saistīto rēķinu kopsumma sasniedz `Order Amount`. Ja pasūtījumā ir gan inventāra vienības, gan citas rindas, `Status` seko tikai inventāra vienībām, tāpēc pārbaudiet arī `Invoice Status`.
 
 Pirkuma pasūtījuma rindās var norādīt `Project`. Cilne [Projekti](/accountants/divisions-and-projects/) rāda pirkuma pasūtījumus, par kuriem vēl nav izrakstīts rēķins, kā izmaksas, par kurām jau esat uzņēmušies saistības.
 
@@ -91,12 +101,12 @@ Ieslēdziet cilni `Goods Receipts`. Kopējiet no pirkuma pasūtījuma vai rēķi
 | Saites uz pasūtījumu un rēķinu | Pirkuma pasūtījums un pirkuma rēķins |
 | Rindas | `Item`, `Qty` |
 
-Tas palielina `Qty on hand` un samazina `Qty to receive`. Skatiet [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
+Tas palielina `Qty on hand`. Ja piegādātājs par precēm jau ir izrakstījis rēķinu, tas samazina `Qty to receive`. Ja nav, tas palielina `Qty awaiting invoice`, kas atkal samazinās, kad ievadāt pirkuma rēķinu. Skatiet [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
 
 ## Nepilnīgas piegādes
 
 Piegādātājs atsūta 80 no 100 pasūtītajām vienībām.
 
-1. Preču saņemšanas dokuments par 80. `Qty on hand` palielinās par 80.
+1. Preču saņemšanas dokuments par 80. `Qty on hand` palielinās par 80, un `Qty awaiting invoice` rāda 80, līdz tiek ievadīts rēķins.
 2. Ja piegādātājs izraksta rēķinu par visām 100, `Qty to receive` rāda 20, līdz pienāk pārējās.
 3. Ja viņš izraksta rēķinu tikai par 80, pasūtījums rāda `Partially Invoiced`, un `Qty on order` rāda 20.

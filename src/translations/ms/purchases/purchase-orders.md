@@ -2,7 +2,7 @@
 title: "Sebut harga belian, pesanan belian dan resit barangan"
 navTitle: "Pesanan dan resit barangan"
 description: "Minta harga daripada pembekal, buat pesanan, dan rekodkan ketibaan barang secara berasingan daripada invois."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Tiga dokumen ini mengelilingi invois belian. Tiada satu pun daripadanya yang menjejaskan akaun anda.
 
@@ -50,10 +50,20 @@ Hidupkan `Purchase Orders`. Klik `New Purchase Order`, masukkan pembekal dan bar
 | `Order Amount` | Nilai pesanan |
 | `Invoice Amount` | Jumlah invois belian yang dipautkan kepadanya |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` atau `Invoiced` |
-| `Qty on order` | Untuk item inventori: yang masih belum sampai |
-| `Delivery Status` | `Pending` selagi `Qty on order` bukan sifar, kemudian `Delivered` |
+| `Qty on order` | Untuk item inventori: yang belum diinvoiskan dan belum juga diterima |
+| `Status` | `Pending`, `Completed` atau `Cancelled` |
 
 Pesanan belian untuk item inventori (Manager memaparkannya sebagai “Butiran Inventori”) menambah `Qty on order` bagi item tersebut. Ini memberitahu anda bahawa stok sedang dalam perjalanan, supaya anda tidak tersilap memesan semula.
+
+`Status` memberitahu anda sama ada pesanan itu masih memerlukan perhatian:
+
+- `Pending` selagi ada item inventori padanya yang belum diinvoiskan dan belum juga diterima.
+- `Completed` sebaik sahaja setiap item inventori padanya sama ada telah diinvoiskan atau diterima, yang mana dahulu.
+- `Cancelled` jika anda menandakan `Cancelled`.
+
+Salah satu sudah memadai, kerana mulai saat itu Manager menjejaki barang itu bagi pembekal, bukan bagi pesanan. Barang yang telah diinvoiskan tetapi belum diterima dipaparkan dalam `Qty to receive`. Barang yang telah diterima tetapi belum diinvoiskan dipaparkan dalam `Qty awaiting invoice`. Kedua-duanya ialah lajur pada tab `Suppliers` dan `Inventory Items`. Jadi pesanan yang berstatus `Completed` masih boleh mempunyai barang atau invois yang belum sampai, dan di situlah tempat untuk mencarinya. Untuk sebab-sebab di sebaliknya, lihat [Mengapa ia berfungsi begini](/inventory/quantities/#why-it-works-this-way).
+
+Pesanan tanpa item inventori menjadi `Completed` sebaik sahaja jumlah invois yang dipautkan kepadanya menyamai `Order Amount`. Jika sesuatu pesanan mempunyai item inventori dan juga baris lain, `Status` mengikut item inventori sahaja, jadi semak `Invoice Status` juga.
 
 Baris pesanan belian boleh membawa `Project`. Tab [Projek](/accountants/divisions-and-projects/) menunjukkan pesanan belian yang belum diinvoiskan sebagai kos komited.
 
@@ -91,12 +101,12 @@ Hidupkan `Goods Receipts`. Salin daripada pesanan belian atau invois, atau klik 
 | Pautan pesanan dan invois | Pesanan belian dan invois belian |
 | Baris | `Item`, `Qty` |
 
-Resit ini menambah `Qty on hand` dan mengurangkan `Qty to receive`. Lihat [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
+Resit ini menambah `Qty on hand`. Jika pembekal sudah menginvoiskan barang itu, resit ini mengurangkan `Qty to receive`. Jika belum, resit ini menambah `Qty awaiting invoice`, yang berkurang semula apabila anda memasukkan invois belian. Lihat [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
 
 ## Penghantaran yang tidak cukup
 
 Pembekal menghantar 80 daripada 100 yang dipesan.
 
-1. Resit barangan untuk 80. `Qty on hand` bertambah 80.
+1. Resit barangan untuk 80. `Qty on hand` bertambah 80, dan `Qty awaiting invoice` menunjukkan 80 sehingga invois dimasukkan.
 2. Jika mereka menginvoiskan kesemua 100, `Qty to receive` menunjukkan 20 sehingga bakinya tiba.
 3. Jika mereka menginvoiskan 80 sahaja, pesanan itu menunjukkan `Partially Invoiced` dan `Qty on order` menunjukkan 20.

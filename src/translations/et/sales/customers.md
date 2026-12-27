@@ -1,7 +1,7 @@
 ---
 title: "Kliendid"
 description: "Lisa inimesed ja ettevõtted, kellele müüd arvega, vaata, kui palju igaüks võlgneb, ja saada väljavõtteid."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Klient on Manageris keegi, kellele saadad arveid ja kes maksab hiljem. Kohe maksva ostja jaoks pole kliendikirjet vaja: kirjenda [laekumine](/banking/receipts-and-payments/) ja trüki tema nimi.
 
@@ -49,6 +49,7 @@ Veergude valimiseks kasuta nuppu `Edit columns`. Kõige kasulikumad:
 | `Available credit` | `Credit limit` miinus `Accounts receivable`. Tühi, kui limiiti pole määratud |
 | `Uninvoiced` | Kliendi tasustatav aeg ja hüvitatavad kulud, mille kohta sa pole veel arvet esitanud. Klõpsa, et nende kohta arve koostada |
 | `Qty to deliver` | Kaubad, mille kohta oled kliendile arve esitanud, kuid mida pole veel tarnitud |
+| `Qty to invoice` | Kaubad, mille oled kliendile tarninud, kuid mille kohta pole veel arvet esitatud |
 | `Withholding tax receivable` | Maks, mille klient on maksetelt kinni pidanud ja mille kohta ootad tõendit |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Mitu sellist dokumenti kliendil on. Klõpsa arvul, et neid näha |
 

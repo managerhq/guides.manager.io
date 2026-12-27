@@ -1,7 +1,7 @@
 ---
 title: "Iibiyeyaasha"
 description: "Ku dar ganacsiyada aad deynta wax uga soo iibsato, oo la soco inta aad mid kasta ku leedahay."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Iibiye, sida Manager u yaqaan, waa qof ama shirkad kuu soo dirta qaansheegyo aad hadhow bixiso. Uma baahnid diiwaan iibiye waxyaabaha aad isla goobta lacagtooda ku bixiso: diiwaangeli [bixin](/banking/receipts-and-payments/) oo magaca ku qor.
 
@@ -35,6 +35,7 @@ Iibiye leh dhaqdhaqaaqyo lama tirtiri karo, sababtoo ah dhaqdhaqaaqyadaasi waxay
 | `Status` | `Paid` marka haraagu eber yahay, `Unpaid` marka lagugu leeyahay, `Overpaid` marka iyaga lagu leeyahay |
 | `Available credit` | `Credit limit` oo laga jaray `Accounts payable` |
 | `Qty to receive` | Alaabta uu iibiyuhu qaansheeg ka soo saaray ee aan weli soo gaarin |
+| `Qty awaiting invoice` | Alaabta soo gaartay ee uusan iibiyuhu weli qaansheeg ka soo saarin |
 | `Withholding tax payable` | Canshuurta aad ka haysatay lacagihii aad iibiyaha siisay ee aad weli ku leedahay hay'adda canshuuraha |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Tirada mid kasta. Guji si aad u aragto |
 

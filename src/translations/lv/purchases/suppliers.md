@@ -1,7 +1,7 @@
 ---
 title: "Piegādātāji"
 description: "Pievienojiet uzņēmumus, no kuriem pērkat ar pēcapmaksu, un sekojiet tam, cik katram esat parādā."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Piegādātājs programmā Manager ir tas, kurš jums sūta rēķinus, ko apmaksājat vēlāk. Par to, ko apmaksājat uzreiz, piegādātāja ieraksts nav vajadzīgs: reģistrējiet [maksājumu](/banking/receipts-and-payments/) un ierakstiet nosaukumu.
 
@@ -35,6 +35,7 @@ Piegādātāju, kuram ir darījumi, nevar izdzēst, jo darījumi zaudētu savu p
 | `Status` | `Paid`, ja atlikums ir nulle, `Unpaid`, ja esat parādā viņam, `Overpaid`, ja viņš ir parādā jums |
 | `Available credit` | `Credit limit` mīnus `Accounts payable` |
 | `Qty to receive` | Preces, par kurām piegādātājs ir izrakstījis rēķinu, bet kuras vēl nav pienākušas |
+| `Qty awaiting invoice` | Preces, kas ir pienākušas, bet par kurām piegādātājs vēl nav izrakstījis rēķinu |
 | `Withholding tax payable` | Nodoklis, ko ieturējāt no maksājumiem piegādātājam un vēl esat parādā nodokļu administrācijai |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Cik ir katra veida dokumentu. Noklikšķiniet, lai tos redzētu |
 

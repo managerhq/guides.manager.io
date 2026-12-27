@@ -1,7 +1,7 @@
 ---
 title: "Satıcılar"
 description: "Vadeli alım yaptığınız işletmeleri ekleyin ve her birine ne kadar borcunuz olduğunu izleyin."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Manager'da satıcı, size daha sonra ödeyeceğiniz faturalar gönderen kişi veya işletmedir. Anında ödediğiniz şeyler için satıcı kaydına ihtiyacınız yoktur: bir [ödeme](/banking/receipts-and-payments/) kaydedin ve adı elle yazın.
 
@@ -35,6 +35,7 @@ Manager'da satıcı, size daha sonra ödeyeceğiniz faturalar gönderen kişi ve
 | `Status` | Bakiye sıfırsa `Paid`, satıcıya borçluysanız `Unpaid`, satıcı size borçluysa `Overpaid` |
 | `Available credit` | `Credit limit` eksi `Accounts payable` |
 | `Qty to receive` | Satıcının faturaladığı ama henüz gelmemiş mallar |
+| `Qty awaiting invoice` | Gelmiş ama satıcının henüz faturalamadığı mallar |
 | `Withholding tax payable` | Satıcıya yaptığınız ödemelerden kestiğiniz ve vergi dairesine hâlâ borçlu olduğunuz vergi |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Her birinden kaç tane olduğu. Görmek için tıklayın |
 

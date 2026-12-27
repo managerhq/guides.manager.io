@@ -1,7 +1,7 @@
 ---
 title: "Macaamiisha"
 description: "Ku dar dadka iyo ganacsiyada aad deynta wax uga iibiso, akhri inta aad mid kasta ku leedahay, una dir bayaanno xisaabeed."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Manager dhexdiisa, macmiil waa qof aad qaansheegyo u dirto oo hadhow lacagta bixiya. Uma baahnid diiwaan macmiil qofka isla markiiba lacagta bixiya: diiwaangeli [rasiid](/banking/receipts-and-payments/) oo magaciisa ku qor.
 
@@ -49,6 +49,7 @@ Isticmaal `Edit columns` si aad tiirarka u doorato. Kuwa ugu faa'iidada badan:
 | `Available credit` | `Credit limit` oo laga jaray `Accounts receivable`. Waa madhan tahay haddii aan xad la dejin |
 | `Uninvoiced` | Waqtiga la xisaabin karo iyo kharashaadka la xisaabin karo ee macmiilka oo aadan weli qaansheeg ka samayn. Guji si aad qaansheeg uga samayso |
 | `Qty to deliver` | Alaabta aad macmiilka qaansheeg uga samaysay laakiin aadan weli u dhiibin |
+| `Qty to invoice` | Alaabta aad macmiilka u dhiibtay laakiin aadan weli qaansheeg uga samayn |
 | `Withholding tax receivable` | Canshuurta uu macmiilku ka reebay lacagihii uu bixiyay, oo aad weli shahaadadeeda sugayso |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Inta mid kasta ah ee macmiilku leeyahay. Guji tirada si aad u aragto |
 

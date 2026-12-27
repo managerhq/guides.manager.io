@@ -1,7 +1,7 @@
 ---
 title: "Manager pour les comptables"
 description: "Ce qui distingue Manager si vous connaissez déjà la comptabilité en partie double, et pourquoi il est conçu ainsi. Le grand livre, les comptes de contrôle, la fin d'exercice et plus encore."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Si vous avez utilisé d'autres logiciels de comptabilité, l'essentiel de Manager vous semblera familier. Quelques éléments fonctionnent différemment, chacun pour une raison. Cette page explique lesquels et ce que vous y gagnez, dit clairement où la conception vous laisse du travail, et renvoie aux explications détaillées.
 
@@ -64,7 +64,13 @@ Cette étape est voulue. Si les coûts étaient recalculés automatiquement, un 
 
 Ce que cela vous demande : lancez-la régulièrement, et avant d'établir vos rapports. Tant que vous ne l'avez pas fait, les ventes d'un item sans coût unitaire comptabilisent un coût nul. Voir [Coût de l'inventaire](/inventory/costing/).
 
-Les quantités sont suivies selon deux dimensions, la propriété et la localisation physique, de sorte que les marchandises facturées mais non livrées restent visibles. Voir [Les quantités suivies par Manager](/inventory/quantities/).
+Les quantités sont suivies selon deux dimensions, la propriété et la localisation physique, de sorte que les marchandises facturées mais non livrées restent visibles, tout comme les marchandises livrées mais non facturées.
+
+La propriété suit la facture, et non le mouvement des marchandises. Une facture de vente comptabilise la vente et le coût des ventes. Un bon de livraison ne comptabilise rien. Les marchandises que vous avez livrées mais pas facturées restent donc dans `Inventory on hand`, et aucun produit n'est encore enregistré pour elles. Côté achats, les marchandises que vous avez reçues mais qui ne vous ont pas été facturées ne figurent pas dans `Inventory on hand`, et aucune dette fournisseur n'est enregistrée.
+
+C'est une simplification délibérée. Un seul document décide de toutes les écritures : un bon de livraison ou une réception de marchandises peut donc être saisi, modifié ou omis sans faire bouger le solde d'un compte, et une entreprise qui ne les utilise jamais a tout de même une comptabilité correcte.
+
+Ce que cela vous demande : si une vente doit être constatée au moment où les marchandises partent, datez la facture de ce jour-là. `Qty to invoice` et `Qty awaiting invoice` montrent ce qui a bougé sans facture, ce qui vous permet de le vérifier avant d'établir vos rapports. Voir [Les quantités suivies par Manager](/inventory/quantities/).
 
 ## L'amortissement se saisit, il n'est pas planifié
 

@@ -1,7 +1,7 @@
 ---
 title: "Təchizatçılar"
 description: "Borca mal və xidmət aldığınız təşkilatları əlavə edin və hər birinə nə qədər borcunuz olduğunu izləyin."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Manager-də təchizatçı sizə sonradan ödədiyiniz fakturalar göndərən tərəfdir. Yerindəcə pulunu ödədiyiniz şeylər üçün təchizatçı qeydi lazım deyil: [ödəmə](/banking/receipts-and-payments/) qeydə alın və adı əllə yazın.
 
@@ -35,6 +35,7 @@ Manager-də təchizatçı sizə sonradan ödədiyiniz fakturalar göndərən tə
 | `Status` | Qalıq sıfırdırsa `Paid`, siz ona borclusunuzsa `Unpaid`, o sizə borcludursa `Overpaid` |
 | `Available credit` | `Credit limit` çıxılsın `Accounts payable` |
 | `Qty to receive` | Təchizatçının fakturasını yazdığı, lakin hələ gəlməmiş mallar |
+| `Qty awaiting invoice` | Gəlmiş, lakin təchizatçının hələ fakturasını yazmadığı mallar |
 | `Withholding tax payable` | Təchizatçıya ödəmələrdən tutduğunuz və vergi orqanına hələ ödəmədiyiniz vergi |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Hər birindən neçə dənə olduğu. Onları görmək üçün klikləyin |
 

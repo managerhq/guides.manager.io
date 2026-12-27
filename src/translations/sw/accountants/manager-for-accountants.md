@@ -1,7 +1,7 @@
 ---
 title: "Manager kwa wahasibu"
 description: "Kinachoitofautisha Manager ikiwa tayari unaufahamu uhasibu wa maingizo mawili, na kwa nini imejengwa hivyo. Leja, akaunti za udhibiti, mwisho wa mwaka na mengineyo."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Ikiwa umewahi kutumia programu nyingine za uhasibu, sehemu kubwa ya Manager utaiona ya kawaida. Mambo machache hufanya kazi kwa namna tofauti, na kila moja lina sababu yake. Ukurasa huu unaeleza ni yapi na unapata nini kutokana nayo, unasema waziwazi pale ambapo muundo huu unakuachia kazi, na unakuelekeza kwenye maelezo ya kina.
 
@@ -64,7 +64,13 @@ Hii ni hatua ya makusudi. Kama gharama zingekokotolewa upya moja kwa moja, manun
 
 Inachokuhitaji kufanya: iendeshe mara kwa mara, na kabla ya kutoa taarifa. Hadi utakapofanya hivyo, mauzo ya bidhaa isiyo na gharama ya kizio huingiza gharama ya sifuri. Tazama [Ukokotoaji wa gharama za bidhaa](/inventory/costing/).
 
-Idadi hufuatiliwa kwa pande mbili, umiliki na mahali bidhaa zilipo, ili bidhaa zilizotolewa ankara lakini hazijafikishwa zionekane. Tazama [Idadi ambazo Manager hufuatilia](/inventory/quantities/).
+Idadi hufuatiliwa kwa pande mbili, umiliki na mahali bidhaa zilipo, ili bidhaa zilizotolewa ankara lakini hazijafikishwa zionekane, na vilevile bidhaa zilizofikishwa lakini hazijatolewa ankara.
+
+Umiliki hufuata ankara, si mwendo wa bidhaa. Ankara ya mauzo huingiza mauzo na gharama ya mauzo. Uthibitisho wa kufikisha bidhaa hauingizi chochote. Kwa hiyo bidhaa ulizofikisha lakini hujazitolea ankara hubaki katika `Inventory on hand` na hakuna mapato yanayorekodiwa kwa ajili yake bado. Upande wa manunuzi, bidhaa ulizopokea lakini hujatolewa ankara yake haziko katika `Inventory on hand` na hakuna deni la kulipa linalorekodiwa.
+
+Huu ni urahisishaji wa makusudi. Hati moja ndiyo inayoamua kila ingizo, kwa hiyo uthibitisho wa kufikisha bidhaa au stakabadhi ya kupokelea mizigo inaweza kuingizwa, kubadilishwa au kuachwa bila kubadilisha salio la akaunti yoyote, na biashara isiyozitumia kamwe bado ina vitabu sahihi.
+
+Inachokuhitaji kufanya: ikiwa mauzo yanapaswa kutambuliwa bidhaa zinapoondoka, ipe ankara tarehe ya siku hiyo. `Qty to invoice` na `Qty awaiting invoice` huonesha kilichohama bila ankara, ili uweze kukikagua kabla ya kutoa taarifa. Tazama [Idadi ambazo Manager hufuatilia](/inventory/quantities/).
 
 ## Uchakavu huingizwa, haupangiwi ratiba
 

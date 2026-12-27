@@ -1,7 +1,7 @@
 ---
 title: "Clienți"
 description: "Adăugați persoanele și firmele cărora le vindeți pe credit, vedeți cât datorează fiecare și trimiteți extrase de cont."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 În Manager, un client este cineva căruia îi trimiteți facturi și care plătește mai târziu. Nu aveți nevoie de o fișă de client pentru cineva care plătește pe loc: înregistrați o [chitanță](/banking/receipts-and-payments/) și scrieți numele persoanei.
 
@@ -49,6 +49,7 @@ Folosiți `Edit columns` pentru a alege coloanele. Cele mai utile:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Gol dacă nu este stabilită nicio limită |
 | `Uninvoiced` | Timpul facturabil și cheltuielile facturabile ale clientului pe care nu le-ați facturat încă. Faceți clic pentru a le factura |
 | `Qty to deliver` | Bunuri pe care i le-ați facturat clientului, dar nu le-ați livrat încă |
+| `Qty to invoice` | Bunuri pe care i le-ați livrat clientului, dar nu le-ați facturat încă |
 | `Withholding tax receivable` | Impozitul pe care clientul l-a reținut din plăți și pentru care așteptați un certificat |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Câte documente de fiecare fel are clientul. Faceți clic pe un număr pentru a le vedea |
 

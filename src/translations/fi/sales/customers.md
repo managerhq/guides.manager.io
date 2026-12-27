@@ -1,7 +1,7 @@
 ---
 title: "Asiakkaat"
 description: "Lisää henkilöt ja yritykset, joille myyt laskulla, katso, paljonko kukin on velkaa, ja lähetä tiliotteita."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Asiakas on Managerissa taho, jolle lähetät laskuja ja joka maksaa myöhemmin. Heti maksavalle ostajalle et tarvitse asiakastietuetta: kirjaa [kuitti](/banking/receipts-and-payments/) ja kirjoita ostajan nimi.
 
@@ -49,6 +49,7 @@ Valitse sarakkeet toiminnolla `Edit columns`. Hyödyllisimmät:
 | `Available credit` | `Credit limit` miinus `Accounts receivable`. Tyhjä, jos rajaa ei ole asetettu |
 | `Uninvoiced` | Asiakkaan laskutettava työaika ja laskutettavat kulut, joita et ole vielä laskuttanut. Napsauta laskuttaaksesi ne |
 | `Qty to deliver` | Tavarat, jotka olet laskuttanut asiakkaalta mutta et ole vielä toimittanut |
+| `Qty to invoice` | Tavarat, jotka olet toimittanut asiakkaalle mutta et ole vielä laskuttanut |
 | `Withholding tax receivable` | Vero, jonka asiakas on pidättänyt maksuista ja josta odotat todistusta |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Montako kutakin asiakkaalla on. Napsauta lukua nähdäksesi ne |
 

@@ -1,7 +1,7 @@
 ---
 title: "לקוחות"
 description: "הוסיפו את האנשים והעסקים שאתם מוכרים להם באשראי, קראו כמה כל אחד חייב ושלחו דפי חשבון."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 לקוח ב-Manager הוא מי שאתם שולחים לו חשבוניות והוא משלם מאוחר יותר. אין צורך בכרטיס לקוח למי שמשלם במקום: רשמו [קבלה](/banking/receipts-and-payments/) והקלידו את שמו.
 
@@ -49,6 +49,7 @@ sourceHash: "66e975dfe4be"
 | `Available credit` | `Credit limit` פחות `Accounts receivable`. ריק אם לא נקבעה מגבלה |
 | `Uninvoiced` | זמן לחיוב והוצאות לחיוב של הלקוח שעדיין לא הוצאתם עליהם חשבונית. לחצו כדי להוציא חשבונית |
 | `Qty to deliver` | סחורה שהוצאתם עליה חשבונית ללקוח אך טרם סיפקתם |
+| `Qty to invoice` | סחורה שסיפקתם ללקוח אך טרם הוצאתם עליה חשבונית |
 | `Withholding tax receivable` | מס שהלקוח ניכה במקור מתשלומים, ואתם ממתינים לאישור עליו |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | כמה מסמכים מכל סוג יש ללקוח. לחצו על מספר כדי לראות אותם |
 

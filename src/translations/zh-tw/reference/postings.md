@@ -1,7 +1,7 @@
 ---
 title: "每種交易的過帳內容"
 description: "參考：Manager 從每一種單據推導出的借方和貸方，包括稅、庫存和外幣的影響。"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager 儲存的是單據，總分類帳則是從單據推導出來的。本頁列出每種單據的過帳內容。您可以用它來預測一張單據的影響、解釋某個數字，或在撰寫透過 [API](/admin/api/) 建立單據的軟體時參考。
 
@@ -22,8 +22,8 @@ Manager 儲存的是單據，總分類帳則是從單據推導出來的。本頁
 | 報價單、採購詢價單 | 無 |
 | 銷售訂單 | `Qty reserved` |
 | 採購訂單 | `Qty on order` |
-| 出貨單 | `Qty on hand`減少，`Qty to deliver`減少 |
-| 貨品入庫單 | `Qty on hand`增加，`Qty to receive`減少 |
+| 出貨單 | `Qty on hand`減少。`Qty to deliver`減少；如果貨品尚未開立帳單，則是`Qty to invoice`增加 |
+| 貨品入庫單 | `Qty on hand`增加。`Qty to receive`減少；如果貨品尚未開立帳單，則是`Qty awaiting invoice`增加 |
 | 庫存異動 | `Qty on hand`在地點之間移動 |
 
 請參閱[Manager 追蹤的各種數量](/inventory/quantities/)。
@@ -91,7 +91,7 @@ Manager 儲存的是單據，總分類帳則是從單據推導出來的。本頁
 | `Rounding` | 捨入差額過入`Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable`（客戶），Cr `Accounts receivable`，金額為預扣的稅額 |
 
-數量：`Qty owned`減少。`Qty to deliver`增加；如果勾選了`Also acts as delivery note`，則是`Qty on hand`減少。
+數量：`Qty owned`減少。`Qty to deliver`增加；如果勾選了`Also acts as delivery note`，則是`Qty on hand`減少。如果貨品在開立帳單之前已經交貨，`Qty to invoice`會減少，`Qty to deliver`不變。
 
 ### 信用票據
 
@@ -145,7 +145,7 @@ Manager 儲存的是單據，總分類帳則是從單據推導出來的。本頁
 | `Freight-in` | 運費金額按各庫存行的價值比例加到這些行上 |
 | `Withholding tax` | Dr `Accounts payable`，Cr `Withholding tax payable`（供應商） |
 
-數量：`Qty owned`增加。`Qty to receive`增加；如果勾選了`Also acts as goods receipt`，則是`Qty on hand`增加。
+數量：`Qty owned`增加。`Qty to receive`增加；如果勾選了`Also acts as goods receipt`，則是`Qty on hand`增加。如果貨品在開立帳單之前已經收到，`Qty awaiting invoice`會減少，`Qty to receive`不變。
 
 ### 折讓單
 

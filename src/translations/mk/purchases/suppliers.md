@@ -1,7 +1,7 @@
 ---
 title: "Добавувачи"
 description: "Додајте ги претпријатијата од кои купувате на одложено плаќање и следете колку му должите на секое од нив."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Добавувач во Manager е некој што ви испраќа фактури што ги плаќате подоцна. Не ви треба запис за добавувач за она што го плаќате веднаш: евидентирајте [одлив](/banking/receipts-and-payments/) и впишете го името.
 
@@ -35,6 +35,7 @@ sourceHash: "a8b1b4b19487"
 | `Status` | `Paid` кога салдото е нула, `Unpaid` кога му должите, `Overpaid` кога тој ви должи вам |
 | `Available credit` | `Credit limit` минус `Accounts payable` |
 | `Qty to receive` | Стока што добавувачот ја фактурирал, а не пристигнала |
+| `Qty awaiting invoice` | Стока што пристигнала, а добавувачот не ја фактурирал |
 | `Withholding tax payable` | Данок што сте го задржале од плаќањата кон добавувачот и сѐ уште ѝ го должите на даночната управа |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Колку има од секој вид. Кликнете за да ги видите |
 

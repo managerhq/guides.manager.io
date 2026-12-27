@@ -1,7 +1,7 @@
 ---
 title: "Glossar"
 description: "Begriffe der Buchhaltung und Managers eigene Bezeichnungen, jeweils in ein oder zwei Sätzen erklärt."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Begriffe, die wie `this style` hervorgehoben sind, sind Bezeichnungen, die Sie in Manager auf dem Bildschirm sehen.
 
@@ -163,11 +163,15 @@ Begriffe, die wie `this style` hervorgehoben sind, sind Bezeichnungen, die Sie i
 
 **`Qty on hand`.** Einheiten, die sich körperlich bei Ihnen befinden.
 
-**`Qty owned`.** Einheiten, die Ihnen gehören: der Lagerbestand, plus noch zu erhaltende, abzüglich noch zu liefernder Einheiten.
+**`Qty owned`.** Einheiten, die Ihnen gehören: der Lagerbestand, plus noch zu erhaltende, abzüglich solcher, für die die Rechnung noch aussteht, abzüglich noch zu liefernder, plus noch zu berechnender Einheiten.
 
 **`Qty to deliver`.** Einheiten, die Kunden berechnet, aber noch nicht übergeben wurden.
 
+**`Qty to invoice`.** Einheiten, die Kunden übergeben, aber noch nicht berechnet wurden.
+
 **`Qty to receive`.** Einheiten, die Lieferanten berechnet haben, die aber noch nicht eingetroffen sind.
+
+**`Qty awaiting invoice`.** Einheiten, die von Lieferanten eingetroffen sind, von ihnen aber noch nicht berechnet wurden.
 
 **`Qty reserved`.** Einheiten, die in Auftragsbestätigungen zugesagt, aber noch nicht berechnet oder geliefert wurden.
 

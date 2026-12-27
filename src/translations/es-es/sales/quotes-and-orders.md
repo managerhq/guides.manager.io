@@ -2,7 +2,7 @@
 title: "Presupuestos de ventas y pedidos de venta"
 navTitle: "Presupuestos y pedidos"
 description: "Envía un presupuesto, conviértelo en pedido y luego en factura. Para qué sirve cada documento y qué significa su estado."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Los presupuestos y los pedidos van antes de la factura. Ninguno de los dos afecta a tus cuentas: registran intenciones, no ventas.
 
@@ -73,15 +73,26 @@ Un pedido de venta registra que el cliente se ha comprometido. Es especialmente 
 | `Order Amount` | El valor del pedido |
 | `Invoice Amount` | El total de las facturas vinculadas a él |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` o `Invoiced` |
-| `Delivery Status` | Para pedidos con artículos de existencias: `Pending` hasta que todo se ha facturado o entregado, y después `Delivered` |
+| `Qty reserved` | Para artículos de existencias: lo que todavía no se ha facturado ni entregado |
+| `Status` | `Pending`, `Completed` o `Cancelled` |
 
-Un pedido está terminado cuando figura como `Invoiced` y `Delivered`. Los estados del pedido no dicen nada sobre el cobro: de eso se lleva el control en la factura.
+`Status` te dice si el pedido todavía necesita atención:
+
+- `Pending` mientras algún artículo de existencias del pedido no se haya facturado ni entregado.
+- `Completed` cuando todos los artículos de existencias del pedido se han facturado o se han entregado, lo que ocurra primero.
+- `Cancelled` si has marcado `Cancelled`.
+
+Basta con cualquiera de las dos cosas, porque a partir de ahí Manager sigue la mercancía por cliente, no por pedido. La mercancía facturada pero aún no entregada aparece en `Qty to deliver`. La mercancía entregada pero aún no facturada aparece en `Qty to invoice`. Las dos son columnas de las pestañas `Customers` e `Inventory Items`. Así que un pedido con el estado `Completed` puede tener todavía una entrega o una factura pendiente, y ahí es donde hay que buscarla. Para conocer las razones, consulta [Por qué funciona así](/inventory/quantities/#why-it-works-this-way).
+
+Un pedido sin artículos de existencias pasa a `Completed` cuando sus facturas vinculadas suman el valor de `Order Amount`. Si un pedido tiene artículos de existencias y también otras líneas, `Status` sigue solo a los artículos de existencias, así que comprueba también `Invoice Status`.
+
+Los estados del pedido no dicen nada sobre el cobro: de eso se lleva el control en la factura.
 
 Marca `Cancelled` en un pedido que no vaya a seguir adelante.
 
 ### Pedidos y existencias
 
-Un pedido de venta de artículos de existencias los reserva. `Qty reserved` del artículo sube y `Qty available` (la que aún puedes prometer, no la física, aunque Manager da a las dos el mismo nombre) baja, y así ves que la mercancía que hay en la estantería ya está comprometida. Cuando facturas o entregas contra el pedido, la reserva se libera. Consulta [Las cantidades que controla Manager](/inventory/quantities/).
+Un pedido de venta de artículos de existencias los reserva. `Qty reserved` del artículo sube y `Qty available` (la que aún puedes prometer, no la física, aunque Manager da a las dos el mismo nombre) baja, y así ves que la mercancía que hay en la estantería ya está comprometida. Cuando facturas o entregas contra el pedido, la reserva se libera, y la mercancía pasa a `Qty to deliver` o a `Qty to invoice`. Consulta [Las cantidades que controla Manager](/inventory/quantities/).
 
 ### Facturar parte de un pedido
 
@@ -91,7 +102,7 @@ Copia el pedido a una factura y quita o reduce las líneas que todavía no vas a
 
 ### Entregar por etapas
 
-Copia el pedido a un albarán de entrega con lo que envías ahora. Más adelante copia cada albarán de entrega a una factura, o factura el pedido completo al final.
+Copia el pedido a un albarán de entrega con lo que envías ahora. Más adelante copia cada albarán de entrega a una factura, o factura el pedido completo al final. Hasta entonces, lo que has entregado aparece en la `Qty to invoice` del cliente.
 
 ## Consejos
 

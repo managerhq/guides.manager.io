@@ -1,7 +1,7 @@
 ---
 title: "العملاء"
 description: "أضف الأشخاص والمنشآت الذين تبيع لهم بالآجل، واعرف ما يدين به كل منهم، وأرسل كشوف الحساب."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 العميل في Manager هو من ترسل إليه الفواتير فيدفع لاحقًا. لا تحتاج إلى سجل عميل لمن يدفع فورًا: سجّل [سند قبض](/banking/receipts-and-payments/) واكتب اسمه.
 
@@ -49,6 +49,7 @@ sourceHash: "66e975dfe4be"
 | `Available credit` | `Credit limit` مطروحًا منه `Accounts receivable`. يبقى فارغًا إذا لم يُحدَّد حد |
 | `Uninvoiced` | الوقت المفوتر بالساعة والمصروفات القابلة للفوترة الخاصة بالعميل التي لم تصدر بها فواتير بعد. انقر عليه لإصدار فاتورة بها |
 | `Qty to deliver` | بضاعة أصدرت بها فاتورة للعميل ولم تسلّمها بعد |
+| `Qty to invoice` | بضاعة سلّمتها للعميل ولم تصدر بها فاتورة بعد |
 | `Withholding tax receivable` | ضريبة استقطعها العميل من مدفوعاته وما زلت تنتظر شهادة بها |
 | `Sales Invoices`، `Sales Orders`، `Sales Quotes`، `Credit Notes`، `Delivery Notes`، `Receipts` | عدد ما لدى العميل من كل نوع. انقر على الرقم لعرضها |
 

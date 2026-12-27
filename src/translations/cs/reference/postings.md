@@ -1,7 +1,7 @@
 ---
 title: "Co která transakce účtuje"
 description: "Přehled: zápisy na straně Má dáti a Dal, které Manager odvozuje z každého druhu dokladu, včetně dopadů daně, zásob a cizí měny."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager ukládá doklady a hlavní knihu z nich odvozuje. Tato stránka uvádí, co který doklad účtuje. Použijte ji, když chcete předvídat dopad dokladu, vysvětlit nějaké číslo nebo když píšete software, který vytváří doklady přes [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Tyto doklady zaznamenávají záměry nebo fyzické pohyby. Zůstatek žádného
 | Prodejní nabídka, nákupní nabídka | Žádný |
 | Prodejní objednávka | `Qty reserved` |
 | Nákupní objednávka | `Qty on order` |
-| Dodací list | `Qty on hand` klesne, `Qty to deliver` klesne |
-| Příjemka | `Qty on hand` vzroste, `Qty to receive` klesne |
+| Dodací list | `Qty on hand` klesne. `Qty to deliver` klesne, nebo vzroste `Qty to invoice`, pokud zboží ještě není vyfakturováno |
+| Příjemka | `Qty on hand` vzroste. `Qty to receive` klesne, nebo vzroste `Qty awaiting invoice`, pokud zboží ještě není vyfakturováno |
 | Převod zásob | `Qty on hand` se přesune mezi místy skladování |
 
 Viz [Množství, která Manager sleduje](/inventory/quantities/).
@@ -91,7 +91,7 @@ Volby:
 | `Rounding` | Zaokrouhlovací rozdíl na `Rounding expense` |
 | `Withholding tax` | MD `Withholding tax receivable` (zákazník), D `Accounts receivable`, sražená částka |
 
-Množství: `Qty owned` klesne. `Qty to deliver` vzroste, nebo klesne `Qty on hand`, pokud je zaškrtnuto `Also acts as delivery note`.
+Množství: `Qty owned` klesne. `Qty to deliver` vzroste, nebo klesne `Qty on hand`, pokud je zaškrtnuto `Also acts as delivery note`. Pokud bylo zboží dodáno před fakturou, klesne `Qty to invoice` a `Qty to deliver` se nemění.
 
 ### Dobropis
 
@@ -145,7 +145,7 @@ Volby:
 | `Freight-in` | Částka dopravného se rozdělí na řádky se skladovými položkami v poměru jejich hodnoty |
 | `Withholding tax` | MD `Accounts payable`, D `Withholding tax payable` (dodavatel) |
 
-Množství: `Qty owned` vzroste. `Qty to receive` vzroste, nebo vzroste `Qty on hand`, pokud je zaškrtnuto `Also acts as goods receipt`.
+Množství: `Qty owned` vzroste. `Qty to receive` vzroste, nebo vzroste `Qty on hand`, pokud je zaškrtnuto `Also acts as goods receipt`. Pokud bylo zboží přijato před fakturou, klesne `Qty awaiting invoice` a `Qty to receive` se nemění.
 
 ### Vrubopis
 

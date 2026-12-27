@@ -2,7 +2,7 @@
 title: "Ostukalkulatsioonid, ostutellimused ja kauba sissetulekud"
 navTitle: "Tellimused ja kauba sissetulekud"
 description: "Küsi tarnijatelt hindu, esita tellimusi ja kirjenda kauba saabumine arvest eraldi."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Need kolm dokumenti ümbritsevad ostuarvet. Ükski neist ei mõjuta sinu kontosid.
 
@@ -50,10 +50,20 @@ Lülita sisse `Purchase Orders`. Klõpsa nuppu `New Purchase Order`, sisesta tar
 | `Order Amount` | Tellimuse väärtus |
 | `Invoice Amount` | Tellimusega seotud ostuarvete kogusumma |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` või `Invoiced` |
-| `Qty on order` | Laoartiklite puhul: mis on veel tulemas |
-| `Delivery Status` | `Pending`, kuni `Qty on order` ei ole null, seejärel `Delivered` |
+| `Qty on order` | Laoartiklite puhul: mille kohta ei ole veel arvet saadud ega kaupa vastu võetud |
+| `Status` | `Pending`, `Completed` või `Cancelled` |
 
 Laoartiklite ostutellimus suurendab nende artiklite väärtust `Qty on order`. Nii näed, et kaup on tulemas, enne kui kogemata uuesti tellid.
+
+`Status` näitab, kas tellimus vajab veel tähelepanu:
+
+- `Pending`, kuni mõne sellel oleva laoartikli kohta ei ole arvet saadud ega kaupa vastu võetud.
+- `Completed`, kui iga sellel oleva laoartikli kohta on kas arve saadud või kaup vastu võetud, olenevalt sellest, kumb toimub enne.
+- `Cancelled`, kui märkisid ruudu `Cancelled`.
+
+Kummastki piisab, sest sealtpeale jälgib Manager kaupa tarnija, mitte tellimuse kohta. Kaup, mille kohta on arve saadud, kuid mis ei ole veel saabunud, on näha veerus `Qty to receive`. Kaup, mis on vastu võetud, kuid mille kohta ei ole veel arvet saadud, on näha veerus `Qty awaiting invoice`. Mõlemad on veerud vahekaartidel `Suppliers` ja `Inventory Items`. Seega võib tellimusel, mille staatus on `Completed`, olla kaup või arve veel tulemata ja seda tuleb otsida just sealt. Selle põhjuste kohta vaata [Miks see nii toimib](/inventory/quantities/#why-it-works-this-way).
+
+Laoartikliteta tellimus on `Completed`, kui sellega seotud arvete summa jõuab väärtuseni `Order Amount`. Kui tellimusel on nii laoartikleid kui ka muid ridu, järgib `Status` ainult laoartikleid, seega kontrolli ka veergu `Invoice Status`.
 
 Ostutellimuse ridadele saab määrata väärtuse `Project`. Vahekaart [Projektid](/accountants/divisions-and-projects/) näitab ostutellimusi, mille kohta arvet ei ole veel esitatud, võetud kulukohustustena.
 
@@ -91,12 +101,12 @@ Lülita sisse `Goods Receipts`. Kopeeri ostutellimuselt või arvelt või klõpsa
 | Seosed tellimuse ja arvega | Ostutellimus ja ostuarve |
 | Read | `Item`, `Qty` |
 
-See suurendab väärtust `Qty on hand` ja vähendab väärtust `Qty to receive`. Vaata [Kogused, mida Manager jälgib](/inventory/quantities/).
+See suurendab väärtust `Qty on hand`. Kui tarnija on kauba kohta juba arve esitanud, vähendab see väärtust `Qty to receive`. Kui mitte, suurendab see väärtust `Qty awaiting invoice`, mis väheneb uuesti, kui sisestad ostuarve. Vaata [Kogused, mida Manager jälgib](/inventory/quantities/).
 
 ## Osalised tarned
 
 Tarnija saadab tellitud 100-st 80.
 
-1. Kauba sissetulek 80 ühikule. `Qty on hand` suureneb 80 võrra.
+1. Kauba sissetulek 80 ühikule. `Qty on hand` suureneb 80 võrra ja `Qty awaiting invoice` näitab 80, kuni arve sisestatakse.
 2. Kui tarnija esitab arve kõigi 100 eest, näitab `Qty to receive` 20, kuni ülejäänu saabub.
 3. Kui tarnija esitab arve ainult 80 eest, on tellimuse staatus `Partially Invoiced` ja `Qty on order` näitab 20.

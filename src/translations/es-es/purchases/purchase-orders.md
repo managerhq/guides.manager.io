@@ -2,7 +2,7 @@
 title: "Presupuestos de compra, pedidos de compra y entradas de materiales"
 navTitle: "Pedidos y entradas de materiales"
 description: "Pide precios a los proveedores, haz pedidos y registra la llegada de la mercancía por separado de la factura."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Estos tres documentos rodean a la factura de compra. Ninguno de ellos afecta a tus cuentas.
 
@@ -50,10 +50,20 @@ Activa `Purchase Orders`. Haz clic en `New Purchase Order`, introduce el proveed
 | `Order Amount` | El valor del pedido |
 | `Invoice Amount` | El total de las facturas de compra vinculadas a él |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` o `Invoiced` |
-| `Qty on order` | Para artículos de existencias: lo que todavía está por llegar |
-| `Delivery Status` | `Pending` mientras `Qty on order` no sea cero; después, `Delivered` |
+| `Qty on order` | Para artículos de existencias: lo que todavía no se ha facturado ni recibido |
+| `Status` | `Pending`, `Completed` o `Cancelled` |
 
 Un pedido de compra de artículos de existencias aumenta la `Qty on order` de esos artículos, lo que te avisa de que hay mercancía en camino antes de que vuelvas a pedir por error.
+
+`Status` te dice si el pedido todavía necesita atención:
+
+- `Pending` mientras algún artículo de existencias del pedido no se haya facturado ni recibido.
+- `Completed` cuando todos los artículos de existencias del pedido se han facturado o se han recibido, lo que ocurra primero.
+- `Cancelled` si has marcado `Cancelled`.
+
+Basta con cualquiera de las dos cosas, porque a partir de ahí Manager sigue la mercancía por proveedor, no por pedido. La mercancía facturada pero aún no recibida aparece en `Qty to receive`. La mercancía recibida pero aún no facturada aparece en `Qty awaiting invoice`. Las dos son columnas de las pestañas `Suppliers` e `Inventory Items`. Así que un pedido con el estado `Completed` puede tener todavía mercancía o una factura por llegar, y ahí es donde hay que buscarla. Para conocer las razones, consulta [Por qué funciona así](/inventory/quantities/#why-it-works-this-way).
+
+Un pedido sin artículos de existencias pasa a `Completed` cuando sus facturas vinculadas suman el valor de `Order Amount`. Si un pedido tiene artículos de existencias y también otras líneas, `Status` sigue solo a los artículos de existencias, así que comprueba también `Invoice Status`.
 
 Las líneas de un pedido de compra pueden llevar un `Project`. La pestaña [Proyectos](/accountants/divisions-and-projects/) muestra los pedidos de compra sin facturar como costes comprometidos.
 
@@ -91,12 +101,12 @@ Activa `Goods Receipts`. Copia desde el pedido de compra o la factura, o haz cli
 | Vínculos con el pedido y la factura | El pedido de compra y la factura de compra |
 | Líneas | `Item`, `Qty` |
 
-Aumenta `Qty on hand` y reduce `Qty to receive`. Consulta [Las cantidades que controla Manager](/inventory/quantities/).
+Aumenta `Qty on hand`. Si el proveedor ya ha facturado la mercancía, reduce `Qty to receive`. Si no, aumenta `Qty awaiting invoice`, que vuelve a bajar cuando introduces la factura de compra. Consulta [Las cantidades que controla Manager](/inventory/quantities/).
 
 ## Entregas incompletas
 
 El proveedor envía 80 de las 100 unidades pedidas.
 
-1. Entrada de materiales por 80. `Qty on hand` sube en 80.
+1. Entrada de materiales por 80. `Qty on hand` sube en 80, y `Qty awaiting invoice` muestra 80 hasta que se introduce la factura.
 2. Si factura las 100, `Qty to receive` muestra 20 hasta que llega el resto.
 3. Si factura solo 80, el pedido muestra `Partially Invoiced` y `Qty on order` muestra 20.

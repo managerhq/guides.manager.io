@@ -2,7 +2,7 @@
 title: "Predajné ponuky a predajné objednávky"
 navTitle: "Ponuky a objednávky"
 description: "Pošlite ponuku, zmeňte ju na objednávku a potom na faktúru. Na čo jednotlivé doklady slúžia a čo znamenajú ich stavy."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Ponuky a objednávky prichádzajú pred faktúrou. Ani jedna z nich nemá vplyv na vaše účty: zaznamenávajú zámery, nie predaj.
 
@@ -73,15 +73,26 @@ Predajná objednávka zaznamenáva, že sa zákazník zaviazal. Najužitočnejš
 | `Order Amount` | Hodnota objednávky |
 | `Invoice Amount` | Súčet faktúr, ktoré sú s ňou prepojené |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` alebo `Invoiced` |
-| `Delivery Status` | Pri objednávkach so skladovými položkami: `Pending`, kým nie je všetko vyfakturované alebo dodané, potom `Delivered` |
+| `Qty reserved` | Pri skladových položkách: čo ešte nebolo vyfakturované ani dodané |
+| `Status` | `Pending`, `Completed` alebo `Cancelled` |
 
-Objednávka je vybavená, keď má stavy `Invoiced` a `Delivered`. Stavy objednávky nehovoria nič o platbe: tá sa sleduje na faktúre.
+`Status` vám hovorí, či si objednávka ešte vyžaduje pozornosť:
+
+- `Pending`, kým niektorá skladová položka na nej nebola vyfakturovaná ani dodaná.
+- `Completed`, len čo bola každá skladová položka na nej buď vyfakturovaná, alebo dodaná, podľa toho, čo nastane skôr.
+- `Cancelled`, ak ste zaškrtli `Cancelled`.
+
+Stačí jedno alebo druhé, pretože odvtedy Manager sleduje tovar za zákazníka, nie za objednávku. Tovar vyfakturovaný, ale ešte nedodaný sa zobrazuje v stĺpci `Qty to deliver`. Tovar dodaný, ale ešte nevyfakturovaný sa zobrazuje v stĺpci `Qty to invoice`. Oba stĺpce sú na kartách `Customers` a `Inventory Items`. Objednávka v stave `Completed` teda ešte môže čakať na dodávku alebo na faktúru, a hľadať to treba práve tam. Dôvody nájdete v časti [Prečo to funguje takto](/inventory/quantities/#why-it-works-this-way).
+
+Objednávka bez skladových položiek je v stave `Completed`, len čo súčet s ňou prepojených faktúr dosiahne hodnotu v stĺpci `Order Amount`. Ak má objednávka skladové položky aj iné riadky, `Status` sa riadi iba skladovými položkami, preto skontrolujte aj `Invoice Status`.
+
+Stavy objednávky nehovoria nič o platbe: tá sa sleduje na faktúre.
 
 Pri objednávke, ktorá sa neuskutoční, zaškrtnite `Cancelled`.
 
 ### Objednávky a zásoby
 
-Predajná objednávka na skladové položky ich rezervuje. Údaj `Qty reserved` pri položke stúpne a údaj `Qty available` klesne, takže vidíte, že tovar na polici je už prisľúbený. Keď k objednávke fakturujete alebo dodávate, rezervácia sa uvoľní. Pozrite [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
+Predajná objednávka na skladové položky ich rezervuje. Údaj `Qty reserved` pri položke stúpne a údaj `Qty available` klesne, takže vidíte, že tovar na polici je už prisľúbený. Keď k objednávke fakturujete alebo dodávate, rezervácia sa uvoľní a tovar prejde do `Qty to deliver` alebo `Qty to invoice`. Pozrite [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
 
 ### Fakturácia časti objednávky
 
@@ -91,7 +102,7 @@ Stĺpec `Invoice Status` porovnáva sumy, nie riadky. Objednávka je v stave `In
 
 ### Dodávanie po častiach
 
-Skopírujte objednávku do dodacieho listu na to, čo expedujete teraz. Neskôr skopírujte každý dodací list do faktúry, alebo na konci vyfakturujte objednávku ako celok.
+Skopírujte objednávku do dodacieho listu na to, čo expedujete teraz. Neskôr skopírujte každý dodací list do faktúry, alebo na konci vyfakturujte objednávku ako celok. Dovtedy sa to, čo ste dodali, zobrazuje v údaji `Qty to invoice` zákazníka.
 
 ## Tipy
 

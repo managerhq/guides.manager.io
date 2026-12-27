@@ -1,7 +1,7 @@
 ---
 title: "Viðskiptamenn"
 description: "Skráðu einstaklinga og fyrirtæki sem þú selur í reikning, sjáðu hvað hver og einn skuldar og sendu reikningsyfirlit."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Viðskiptamaður í Manager er sá sem þú sendir reikninga og greiðir síðar. Þú þarft ekki að stofna viðskiptamann fyrir þann sem staðgreiðir: skráðu [innborgun](/banking/receipts-and-payments/) og sláðu inn nafnið.
 
@@ -49,6 +49,7 @@ Notaðu `Edit columns` til að velja dálka. Þeir gagnlegustu:
 | `Available credit` | `Credit limit` að frádregnu `Accounts receivable`. Autt ef engin heimild er skráð |
 | `Uninvoiced` | Útseldur tími og endurrukkaður kostnaður vegna viðskiptamannsins sem þú hefur ekki reikningsfært enn. Smelltu til að reikningsfæra |
 | `Qty to deliver` | Vörur sem þú hefur reikningsfært á viðskiptamanninn en ekki afhent enn |
+| `Qty to invoice` | Vörur sem þú hefur afhent viðskiptamanninum en ekki reikningsfært enn |
 | `Withholding tax receivable` | Skattur sem viðskiptamaðurinn hélt eftir af greiðslum og þú bíður eftir staðfestingu á |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Hve mörg skjöl af hverri gerð viðskiptamaðurinn á. Smelltu á tölu til að sjá þau |
 

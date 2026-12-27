@@ -1,7 +1,7 @@
 ---
 title: "Leverandører"
 description: "Legg inn bedriftene du kjøper fra på kreditt, og hold oversikt over hva du skylder hver av dem."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 En leverandør i Manager er noen som sender deg fakturaer som du betaler senere. Du trenger ikke å opprette en leverandør for ting du betaler for der og da: registrer en [betaling](/banking/receipts-and-payments/) og skriv inn navnet.
 
@@ -35,6 +35,7 @@ En leverandør med transaksjoner kan ikke slettes, fordi transaksjonene da ville
 | `Status` | `Paid` når saldoen er null, `Unpaid` når du skylder leverandøren penger, `Overpaid` når leverandøren skylder deg |
 | `Available credit` | `Credit limit` minus `Accounts payable` |
 | `Qty to receive` | Varer leverandøren har fakturert, men som ikke har kommet |
+| `Qty awaiting invoice` | Varer som har kommet, men som leverandøren ikke har fakturert |
 | `Withholding tax payable` | Skatt du har holdt tilbake fra betalinger til leverandøren og fortsatt skylder skattemyndighetene |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Hvor mange det finnes av hver. Klikk for å se dem |
 

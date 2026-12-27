@@ -1,7 +1,7 @@
 ---
 title: "Toimittajat"
 description: "Lisää yritykset, joilta ostat laskulla, ja seuraa, paljonko olet kullekin velkaa."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Toimittaja on Managerissa taho, joka lähettää sinulle laskuja, jotka maksat myöhemmin. Et tarvitse toimittajatietuetta asioille, jotka maksat heti: kirjaa [maksu](/banking/receipts-and-payments/) ja kirjoita nimi.
 
@@ -35,6 +35,7 @@ Toimittajaa, jolla on tapahtumia, ei voi poistaa, koska tapahtumat menettäisiv�
 | `Status` | `Paid`, kun saldo on nolla, `Unpaid`, kun olet toimittajalle velkaa, `Overpaid`, kun toimittaja on sinulle velkaa |
 | `Available credit` | `Credit limit` vähennettynä sarakkeen `Accounts payable` määrällä |
 | `Qty to receive` | Tavarat, jotka toimittaja on laskuttanut mutta jotka eivät ole saapuneet |
+| `Qty awaiting invoice` | Tavarat, jotka ovat saapuneet mutta joita toimittaja ei ole laskuttanut |
 | `Withholding tax payable` | Vero, jonka pidätit toimittajalle maksetuista maksuista ja jonka olet yhä velkaa verottajalle |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Kuinka monta kutakin on. Napsauta, niin näet ne |
 

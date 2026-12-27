@@ -2,7 +2,7 @@
 title: "Nákupné ponuky, objednávky a príjemky"
 navTitle: "Objednávky a príjemky"
 description: "Pýtajte si od dodávateľov ceny, zadávajte objednávky a evidujte príchod tovaru oddelene od faktúry."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Tieto tri doklady sprevádzajú nákupnú faktúru. Ani jeden z nich neovplyvňuje vaše účty.
 
@@ -50,10 +50,20 @@ Zapnite `Purchase Orders`. Kliknite na `New Purchase Order`, zadajte dodávateľ
 | `Order Amount` | Hodnota objednávky |
 | `Invoice Amount` | Súčet nákupných faktúr, ktoré sú s ňou prepojené |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` alebo `Invoiced` |
-| `Qty on order` | Pri skladových položkách: čo má ešte prísť |
-| `Delivery Status` | `Pending`, kým `Qty on order` nie je nula, potom `Delivered` |
+| `Qty on order` | Pri skladových položkách: čo ešte nebolo vyfakturované ani prijaté |
+| `Status` | `Pending`, `Completed` alebo `Cancelled` |
 
 Nákupná objednávka na skladové položky zvyšuje pri týchto položkách `Qty on order`. Vďaka tomu viete, že tovar je na ceste, skôr než ho omylom objednáte znova.
+
+`Status` vám hovorí, či si objednávka ešte vyžaduje pozornosť:
+
+- `Pending`, kým niektorá skladová položka na nej nebola vyfakturovaná ani prijatá.
+- `Completed`, len čo bola každá skladová položka na nej buď vyfakturovaná, alebo prijatá, podľa toho, čo nastane skôr.
+- `Cancelled`, ak ste zaškrtli `Cancelled`.
+
+Stačí jedno alebo druhé, pretože odvtedy Manager sleduje tovar za dodávateľa, nie za objednávku. Tovar vyfakturovaný, ale ešte neprijatý sa zobrazuje v stĺpci `Qty to receive`. Tovar prijatý, ale ešte nevyfakturovaný sa zobrazuje v stĺpci `Qty awaiting invoice`. Oba stĺpce sú na kartách `Suppliers` a `Inventory Items`. Objednávka v stave `Completed` teda ešte môže čakať na tovar alebo na faktúru, a hľadať to treba práve tam. Dôvody nájdete v časti [Prečo to funguje takto](/inventory/quantities/#why-it-works-this-way).
+
+Objednávka bez skladových položiek je v stave `Completed`, len čo súčet s ňou prepojených faktúr dosiahne hodnotu v stĺpci `Order Amount`. Ak má objednávka skladové položky aj iné riadky, `Status` sa riadi iba skladovými položkami, preto skontrolujte aj `Invoice Status`.
 
 Riadky nákupnej objednávky môžu mať uvedený `Project`. Karta [Projekty](/accountants/divisions-and-projects/) zobrazuje nevyfakturované nákupné objednávky ako zazmluvnené náklady.
 
@@ -91,12 +101,12 @@ Zapnite `Goods Receipts`. Skopírujte ju z nákupnej objednávky alebo faktúry,
 | Prepojenia na objednávku a faktúru | Nákupná objednávka a nákupná faktúra |
 | Riadky | `Item`, `Qty` |
 
-Príjemka zvyšuje `Qty on hand` a znižuje `Qty to receive`. Pozrite si [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
+Príjemka zvyšuje `Qty on hand`. Ak dodávateľ tovar už vyfakturoval, znižuje `Qty to receive`. Ak nie, zvyšuje `Qty awaiting invoice`, ktoré opäť klesne, keď zadáte nákupnú faktúru. Pozrite si [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
 
 ## Neúplné dodávky
 
 Dodávateľ pošle 80 zo 100 objednaných kusov.
 
-1. Príjemka na 80. `Qty on hand` stúpne o 80.
+1. Príjemka na 80. `Qty on hand` stúpne o 80 a `Qty awaiting invoice` ukazuje 80, kým nezadáte faktúru.
 2. Ak vyfakturuje všetkých 100, `Qty to receive` ukazuje 20, kým nepríde zvyšok.
 3. Ak vyfakturuje iba 80, objednávka má stav `Partially Invoiced` a `Qty on order` ukazuje 20.

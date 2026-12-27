@@ -2,7 +2,7 @@
 title: "Oferty i zlecenia sprzedaży"
 navTitle: "Oferty i zlecenia"
 description: "Wyślij ofertę, zamień ją w zlecenie, a potem w fakturę. Do czego służy każdy dokument i co oznacza jego status."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Oferty i zlecenia poprzedzają fakturę. Żadne z nich nie wpływa na Twoje księgi: rejestrują zamiary, a nie sprzedaż.
 
@@ -73,15 +73,26 @@ Zlecenie sprzedaży rejestruje, że klient się zobowiązał. Najbardziej przyda
 | `Order Amount` | Wartość zlecenia |
 | `Invoice Amount` | Suma powiązanych z nim faktur |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` lub `Invoiced` |
-| `Delivery Status` | Dla zleceń z pozycjami zapasów: `Pending`, dopóki wszystko nie zostanie zafakturowane lub dostarczone, potem `Delivered` |
+| `Qty reserved` | Dla pozycji zapasów: to, co nie zostało jeszcze ani zafakturowane, ani dostarczone |
+| `Status` | `Pending`, `Completed` lub `Cancelled` |
 
-Zlecenie jest zakończone, gdy ma statusy `Invoiced` i `Delivered`. Statusy zlecenia nie mówią nic o zapłacie: tę śledzi się na fakturze.
+Kolumna `Status` mówi, czy zlecenie nadal wymaga uwagi:
+
+- `Pending`, dopóki jakakolwiek pozycja zapasów ze zlecenia nie została ani zafakturowana, ani dostarczona.
+- `Completed`, gdy każda pozycja zapasów ze zlecenia została albo zafakturowana, albo dostarczona, zależnie od tego, co nastąpi wcześniej.
+- `Cancelled`, jeśli zaznaczono pole `Cancelled`.
+
+Jedno z dwojga wystarczy, bo od tej chwili Manager śledzi towar dla klienta, a nie dla zlecenia. Towar zafakturowany, ale jeszcze niedostarczony, jest widoczny w kolumnie `Qty to deliver`. Towar dostarczony, ale jeszcze niezafakturowany, jest widoczny w kolumnie `Qty to invoice`. Obie kolumny znajdziesz na zakładkach `Customers` i `Inventory Items`. Zlecenie o statusie `Completed` może więc nadal czekać na dostawę albo na fakturę i właśnie tam należy tego szukać. Powody opisuje część [Dlaczego to tak działa](/inventory/quantities/#why-it-works-this-way).
+
+Zlecenie bez pozycji zapasów otrzymuje status `Completed`, gdy suma powiązanych z nim faktur osiągnie wartość `Order Amount`. Jeśli zlecenie zawiera zarówno pozycje zapasów, jak i inne wiersze, `Status` zależy tylko od pozycji zapasów, więc sprawdź także `Invoice Status`.
+
+Statusy zlecenia nie mówią nic o zapłacie: tę śledzi się na fakturze.
 
 Na zleceniu, które nie zostanie zrealizowane, zaznacz pole `Cancelled`.
 
 ### Zlecenia a stan magazynu
 
-Zlecenie sprzedaży na pozycje zapasów rezerwuje je. Wartość `Qty reserved` pozycji rośnie, a `Qty available` maleje, więc widać, że towar na półce jest już komuś obiecany. Gdy fakturujesz lub dostarczasz towar na podstawie zlecenia, rezerwacja zostaje zwolniona. Zobacz [Ilości śledzone przez Managera](/inventory/quantities/).
+Zlecenie sprzedaży na pozycje zapasów rezerwuje je. Wartość `Qty reserved` pozycji rośnie, a `Qty available` maleje, więc widać, że towar na półce jest już komuś obiecany. Gdy fakturujesz lub dostarczasz towar na podstawie zlecenia, rezerwacja zostaje zwolniona, a towar przechodzi do kolumny `Qty to deliver` lub `Qty to invoice`. Zobacz [Ilości śledzone przez Managera](/inventory/quantities/).
 
 ### Fakturowanie części zlecenia
 
@@ -91,7 +102,7 @@ Kolumna `Invoice Status` porównuje kwoty, a nie wiersze. Zlecenie otrzymuje sta
 
 ### Dostawa etapami
 
-Skopiuj zlecenie do listu przewozowego na to, co wysyłasz teraz. Później skopiuj każdy list przewozowy do faktury albo na koniec zafakturuj całe zlecenie.
+Skopiuj zlecenie do listu przewozowego na to, co wysyłasz teraz. Później skopiuj każdy list przewozowy do faktury albo na koniec zafakturuj całe zlecenie. Do tego czasu to, co dostarczono, jest widoczne u klienta w kolumnie `Qty to invoice`.
 
 ## Wskazówki
 

@@ -1,7 +1,7 @@
 ---
 title: "Manager para contables"
 description: "O que Manager ten de diferente se xa coñeces a partida dobre, e por que está feito así. O libro maior, as contas de control, o peche do exercicio e máis."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Se xa usaches outros programas de contabilidade, case todo en Manager vaiche resultar familiar. Algunhas cousas funcionan doutra maneira, cada unha por unha razón. Esta páxina explica cales son e que gañas con elas, di con claridade onde o deseño che deixa traballo a ti e enlaza co detalle.
 
@@ -64,7 +64,13 @@ Este paso é deliberado. Se os custos se recalculasen automaticamente, unha comp
 
 O que che pide: execútaa con regularidade, e antes de presentar informes. Mentres non o fagas, as vendas dun artigo sen custo unitario contabilizan un custo cero. Consulta [Cálculo do custo do inventario](/inventory/costing/).
 
-As cantidades séguense en dúas dimensións, a propiedade e a localización física, de modo que as mercadorías facturadas pero non entregadas quedan á vista. Consulta [As cantidades que controla Manager](/inventory/quantities/).
+As cantidades séguense en dúas dimensións, a propiedade e a localización física, de modo que as mercadorías facturadas pero non entregadas quedan á vista, e tamén as entregadas pero non facturadas.
+
+A propiedade segue a factura, non o movemento das mercadorías. Unha factura de venda contabiliza a venda e o custo das vendas. Unha nota de entrega non contabiliza nada. Por iso, as mercadorías que entregaches pero non facturaches seguen en `Inventory on hand` e aínda non se rexistra ningún ingreso por elas. No lado das compras, as mercadorías que recibiches pero que aínda non che facturaron non están en `Inventory on hand` e non se rexistra ningunha conta a pagar.
+
+É unha simplificación deliberada. Un só documento decide todas as contabilizacións, de modo que unha nota de entrega ou un recibo de mercadorías pódese introducir, cambiar ou omitir sen mover o saldo de ningunha conta, e unha empresa que nunca os usa ten igualmente unha contabilidade correcta.
+
+O que che pide: se unha venda ten que recoñecerse cando saen as mercadorías, ponlle á factura a data dese día. `Qty to invoice` e `Qty awaiting invoice` mostran o que se moveu sen factura, para que poidas comprobalo antes de presentar informes. Consulta [As cantidades que controla Manager](/inventory/quantities/).
 
 ## A depreciación introdúcese, non se programa
 

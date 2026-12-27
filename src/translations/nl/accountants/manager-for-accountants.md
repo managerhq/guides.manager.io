@@ -1,7 +1,7 @@
 ---
 title: "Manager voor accountants"
 description: "Wat er anders is aan Manager als je het dubbel boekhouden al kent, en waarom het zo is gebouwd. Het grootboek, controlerekeningen, het jaareinde en meer."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Als je met andere boekhoudpakketten hebt gewerkt, zal het grootste deel van Manager je bekend voorkomen. Een paar dingen werken anders, elk met een reden. Deze pagina legt uit welke dat zijn en wat je eraan hebt, zegt eerlijk waar het ontwerp werk aan jou overlaat, en verwijst naar de details.
 
@@ -64,7 +64,13 @@ Dit is een bewuste stap. Als de kosten automatisch werden herberekend, zou een i
 
 Wat het van je vraagt: voer de functie regelmatig uit, en vóór je rapporteert. Zolang je dat niet doet, boeken verkopen van een artikel zonder eenheidskosten een kostprijs van nul. Zie [Kostprijs van de voorraad](/inventory/costing/).
 
-Hoeveelheden worden in twee dimensies bijgehouden, eigendom en fysieke locatie, zodat goederen die wel gefactureerd maar nog niet geleverd zijn zichtbaar blijven. Zie [De hoeveelheden die Manager bijhoudt](/inventory/quantities/).
+Hoeveelheden worden in twee dimensies bijgehouden, eigendom en fysieke locatie, zodat goederen die wel gefactureerd maar nog niet geleverd zijn zichtbaar blijven, net als goederen die wel geleverd maar nog niet gefactureerd zijn.
+
+Het eigendom volgt de factuur, niet de beweging van de goederen. Een verkoopfactuur boekt de verkoop en de kostprijs van de omzet. Een pakbon boekt niets. Goederen die je hebt geleverd maar nog niet gefactureerd, blijven daarom in `Inventory on hand` staan en er worden nog geen opbrengsten voor vastgelegd. Aan de inkoopkant staan goederen die je hebt ontvangen maar waarvoor je nog geen factuur hebt gekregen niet in `Inventory on hand` en wordt er geen schuld vastgelegd.
+
+Dit is een bewuste vereenvoudiging. Eén document bepaalt elke boeking, zodat een pakbon of goederenontvangst kan worden ingevoerd, gewijzigd of weggelaten zonder dat een rekeningsaldo verandert, en een bedrijf dat ze nooit gebruikt toch een juiste boekhouding heeft.
+
+Wat het van je vraagt: als een verkoop moet worden verantwoord op het moment dat de goederen vertrekken, geef de factuur dan die datum. `Qty to invoice` en `Qty awaiting invoice` laten zien wat er zonder factuur is bewogen, zodat je dat kunt controleren voordat je rapporteert. Zie [De hoeveelheden die Manager bijhoudt](/inventory/quantities/).
 
 ## Afschrijvingen worden ingevoerd, niet ingepland
 

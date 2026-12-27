@@ -1,7 +1,7 @@
 ---
 title: "Kila muamala huingiza nini"
 description: "Rejea: debiti na krediti ambazo Manager huzitoa kutoka kwa kila aina ya hati, pamoja na athari za kodi, bidhaa na sarafu ya kigeni."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager huhifadhi hati na kutoa leja kuu kutoka kwazo. Ukurasa huu unaorodhesha kile ambacho kila hati huingiza kwenye leja. Utumie kutabiri athari ya hati, kueleza tarakimu fulani, au unapoandika programu inayounda hati kupitia [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Hizi hurekodi nia au mienendo halisi ya bidhaa. Haziathiri kamwe salio la akaunt
 | Kadirio la ankara ya mauzo, nukuu ya bei ya manunuzi | Hakuna |
 | Ombi la kuuza bidhaa | `Qty reserved` |
 | Agizo la manunuzi | `Qty on order` |
-| Uthibitisho wa kufikisha bidhaa | `Qty on hand` hushuka, `Qty to deliver` hushuka |
-| Stakabadhi ya kupokelea mizigo | `Qty on hand` hupanda, `Qty to receive` hushuka |
+| Uthibitisho wa kufikisha bidhaa | `Qty on hand` hushuka. `Qty to deliver` hushuka, au `Qty to invoice` hupanda ikiwa bidhaa bado hazijatolewa ankara |
+| Stakabadhi ya kupokelea mizigo | `Qty on hand` hupanda. `Qty to receive` hushuka, au `Qty awaiting invoice` hupanda ikiwa bidhaa bado hazijatolewa ankara |
 | Uhamishaji wa bidhaa | `Qty on hand` huhama kati ya maeneo |
 
 Tazama [Idadi ambazo Manager hufuatilia](/inventory/quantities/).
@@ -91,7 +91,7 @@ Machaguo:
 | `Rounding` | Tofauti ya kukadiria namba huenda kwenye `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (mteja), Cr `Accounts receivable`, kwa kiasi kilichozuiliwa |
 
-Idadi: `Qty owned` hushuka. `Qty to deliver` hupanda, au `Qty on hand` hushuka ikiwa `Also acts as delivery note` imetiwa tiki.
+Idadi: `Qty owned` hushuka. `Qty to deliver` hupanda, au `Qty on hand` hushuka ikiwa `Also acts as delivery note` imetiwa tiki. Ikiwa bidhaa zilifikishwa kabla ya ankara, `Qty to invoice` hushuka na `Qty to deliver` haibadiliki.
 
 ### Hati ya krediti
 
@@ -145,7 +145,7 @@ Machaguo:
 | `Freight-in` | Kiasi cha usafirishaji huongezwa kwenye mistari ya bidhaa kwa uwiano wa thamani yake |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (msambazaji) |
 
-Idadi: `Qty owned` hupanda. `Qty to receive` hupanda, au `Qty on hand` hupanda ikiwa `Also acts as goods receipt` imetiwa tiki.
+Idadi: `Qty owned` hupanda. `Qty to receive` hupanda, au `Qty on hand` hupanda ikiwa `Also acts as goods receipt` imetiwa tiki. Ikiwa bidhaa zilipokelewa kabla ya ankara, `Qty awaiting invoice` hushuka na `Qty to receive` haibadiliki.
 
 ### Hati ya debiti
 

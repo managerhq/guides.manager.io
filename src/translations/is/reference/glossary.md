@@ -1,7 +1,7 @@
 ---
 title: "Orðalisti"
 description: "Bókhaldsorð og heiti sem Manager notar sjálft, hvert útskýrt í einni eða tveimur setningum."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Orð sem eru rituð á þennan hátt, `this style`, eru heiti sem þú sérð á skjánum í Manager.
 
@@ -117,11 +117,15 @@ Orð sem eru rituð á þennan hátt, `this style`, eru heiti sem þú sérð á
 
 **`Qty on hand`.** Einingar sem eru í þinni vörslu í raun.
 
-**`Qty owned`.** Einingar sem þú átt: til staðar, að viðbættum þeim sem á eftir að móttaka, að frádregnum þeim sem á eftir að afhenda.
+**`Qty owned`.** Einingar sem þú átt: til staðar, að viðbættum þeim sem á eftir að móttaka, að frádregnum þeim sem bíða reiknings, að frádregnum þeim sem á eftir að afhenda, að viðbættum þeim sem á eftir að reikningsfæra.
 
 **`Qty to deliver`.** Einingar sem hafa verið reikningsfærðar á viðskiptamenn en ekki enn afhentar.
 
+**`Qty to invoice`.** Einingar sem hafa verið afhentar viðskiptamönnum en ekki enn reikningsfærðar.
+
 **`Qty to receive`.** Einingar sem birgjar hafa reikningsfært en eru ekki enn komnar.
+
+**`Qty awaiting invoice`.** Einingar sem eru komnar frá birgjum en þeir hafa ekki enn reikningsfært.
 
 **`Qty reserved`.** Einingar sem er búið að lofa í sölupöntunum en hafa hvorki verið reikningsfærðar né afhentar.
 

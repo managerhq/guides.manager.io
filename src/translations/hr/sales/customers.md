@@ -1,7 +1,7 @@
 ---
 title: "Kupci"
 description: "Dodajte osobe i tvrtke kojima prodajete uz odgodu plaćanja, pročitajte koliko vam tko duguje i šaljite izvode."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Kupac je u Manageru netko kome šaljete račune i tko plaća naknadno. Za nekoga tko plaća odmah ne treba vam zapis o kupcu: evidentirajte [uplatnicu](/banking/receipts-and-payments/) i upišite njegovo ime.
 
@@ -49,6 +49,7 @@ Stupce birate pomoću `Edit columns`. Najkorisniji su:
 | `Available credit` | `Credit limit` umanjen za `Accounts receivable`. Prazno ako limit nije postavljen |
 | `Uninvoiced` | Naplativo vrijeme i naplativi troškovi za kupca koje još niste fakturirali. Kliknite da biste ih fakturirali |
 | `Qty to deliver` | Roba koju ste kupcu fakturirali, ali je još niste isporučili |
+| `Qty to invoice` | Roba koju ste kupcu isporučili, ali je još niste fakturirali |
 | `Withholding tax receivable` | Porez koji je kupac odbio od uplata, a za koji čekate potvrdu |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Koliko kupac ima dokumenata svake vrste. Kliknite broj da biste ih vidjeli |
 

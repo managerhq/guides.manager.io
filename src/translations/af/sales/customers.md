@@ -1,7 +1,7 @@
 ---
 title: "Kliënte"
 description: "Voeg die mense en besighede by aan wie jy op krediet verkoop, lees wat elkeen skuld, en stuur state."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 'n Kliënt in Manager is iemand aan wie jy fakture stuur en wat later betaal. Jy het nie 'n kliëntrekord nodig vir iemand wat op die plek betaal nie: teken 'n [kwitansie](/banking/receipts-and-payments/) aan en tik hul naam in.
 
@@ -49,6 +49,7 @@ Gebruik `Edit columns` om kolomme te kies. Die nuttigste:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Leeg as geen limiet gestel is nie |
 | `Uninvoiced` | Faktureerbare tyd en faktureerbare uitgawes vir die kliënt wat jy nog nie gefaktureer het nie. Klik daarop om dit te faktureer |
 | `Qty to deliver` | Goedere wat jy aan die kliënt gefaktureer het, maar nog nie afgelewer het nie |
+| `Qty to invoice` | Goedere wat jy aan die kliënt afgelewer het, maar nog nie gefaktureer het nie |
 | `Withholding tax receivable` | Belasting wat die kliënt van betalings teruggehou het en waarvoor jy op 'n sertifikaat wag |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Hoeveel van elk die kliënt het. Klik op 'n getal om hulle te sien |
 

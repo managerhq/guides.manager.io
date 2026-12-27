@@ -1,7 +1,7 @@
 ---
 title: "Vad varje transaktion bokför"
 description: "Referens: de debet- och kreditbokningar som Manager härleder från varje slags dokument, inklusive effekterna av moms, lager och utländsk valuta."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager sparar dokument och härleder huvudboken från dem. Den här sidan visar vad varje dokument bokför. Använd den för att förutse effekten av ett dokument, för att förklara en siffra eller när du skriver programvara som skapar dokument via [API:et](/admin/api/).
 
@@ -22,8 +22,8 @@ De här dokumenten registrerar avsikter eller fysiska förflyttningar. De påver
 | Offert, inköpsoffert | Ingen |
 | Kundorder | `Qty reserved` |
 | Inköpsorder | `Qty on order` |
-| Följesedel | `Qty on hand` minskar, `Qty to deliver` minskar |
-| Godsmottagning | `Qty on hand` ökar, `Qty to receive` minskar |
+| Följesedel | `Qty on hand` minskar. `Qty to deliver` minskar, eller så ökar `Qty to invoice` om varorna inte har fakturerats ännu |
+| Godsmottagning | `Qty on hand` ökar. `Qty to receive` minskar, eller så ökar `Qty awaiting invoice` om varorna inte har fakturerats ännu |
 | Lageröverföring | `Qty on hand` flyttas mellan lagerplatser |
 
 Se [De kvantiteter Manager håller reda på](/inventory/quantities/).
@@ -91,7 +91,7 @@ Alternativ:
 | `Rounding` | Avrundningsdifferensen till `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (kunden), K `Accounts receivable`, med det innehållna beloppet |
 
-Kvantiteter: `Qty owned` minskar. `Qty to deliver` ökar, eller så minskar `Qty on hand` om `Also acts as delivery note` är ikryssat.
+Kvantiteter: `Qty owned` minskar. `Qty to deliver` ökar, eller så minskar `Qty on hand` om `Also acts as delivery note` är ikryssat. Om varorna levererades före fakturan minskar `Qty to invoice` och `Qty to deliver` ändras inte.
 
 ### Kreditnota
 
@@ -145,7 +145,7 @@ Alternativ:
 | `Freight-in` | Fraktbeloppet läggs på lagerraderna i proportion till deras värde |
 | `Withholding tax` | D `Accounts payable`, K `Withholding tax payable` (leverantören) |
 
-Kvantiteter: `Qty owned` ökar. `Qty to receive` ökar, eller så ökar `Qty on hand` om `Also acts as goods receipt` är ikryssat.
+Kvantiteter: `Qty owned` ökar. `Qty to receive` ökar, eller så ökar `Qty on hand` om `Also acts as goods receipt` är ikryssat. Om varorna togs emot före fakturan minskar `Qty awaiting invoice` och `Qty to receive` ändras inte.
 
 ### Debetnota
 

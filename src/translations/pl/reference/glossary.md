@@ -1,7 +1,7 @@
 ---
 title: "Słownik pojęć"
 description: "Pojęcia księgowe i własne terminy Managera, każde wyjaśnione w jednym lub dwóch zdaniach."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Terminy zapisane w ten sposób: `this style`, to nazwy, które widzisz na ekranie w Managerze.
 
@@ -163,11 +163,15 @@ Terminy zapisane w ten sposób: `this style`, to nazwy, które widzisz na ekrani
 
 **`Qty on hand`.** Jednostki, które fizycznie masz u siebie.
 
-**`Qty owned`.** Jednostki, które do Ciebie należą: na stanie, plus do otrzymania, minus do dostarczenia.
+**`Qty owned`.** Jednostki, które do Ciebie należą: na stanie, plus do otrzymania, minus oczekujące na fakturę, minus do dostarczenia, plus do faktury.
 
 **`Qty to deliver`.** Jednostki zafakturowane klientom, ale jeszcze niewydane.
 
+**`Qty to invoice`.** Jednostki wydane klientom, ale jeszcze niezafakturowane.
+
 **`Qty to receive`.** Jednostki zafakturowane przez dostawców, które jeszcze nie dotarły.
+
+**`Qty awaiting invoice`.** Jednostki, które dotarły od dostawców, ale nie zostały jeszcze przez nich zafakturowane.
 
 **`Qty reserved`.** Jednostki obiecane w zleceniach sprzedaży, jeszcze niezafakturowane ani niedostarczone.
 

@@ -2,7 +2,7 @@
 title: "Inkoopoffertes, inkooporders en goederenontvangsten"
 navTitle: "Orders en goederenontvangsten"
 description: "Vraag prijzen op bij leveranciers, plaats bestellingen en leg de binnenkomst van goederen los van de factuur vast."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Deze drie documenten horen rond de inkoopfactuur. Geen van de drie heeft invloed op je rekeningen.
 
@@ -50,10 +50,20 @@ Schakel `Purchase Orders` in. Klik op `New Purchase Order`, vul de leverancier e
 | `Order Amount` | De waarde van de order |
 | `Invoice Amount` | Het totaal van de inkoopfacturen die eraan zijn gekoppeld |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` of `Invoiced` |
-| `Qty on order` | Voor voorraadartikelen: wat nog moet komen |
-| `Delivery Status` | `Pending` zolang `Qty on order` niet nul is, daarna `Delivered` |
+| `Qty on order` | Voor voorraadartikelen: wat nog niet is gefactureerd en ook nog niet is ontvangen |
+| `Status` | `Pending`, `Completed` of `Cancelled` |
 
 Een inkooporder voor voorraadartikelen verhoogt `Qty on order` voor die artikelen. Zo zie je dat er voorraad onderweg is voordat je per ongeluk opnieuw bestelt.
+
+`Status` laat zien of de order nog aandacht nodig heeft:
+
+- `Pending` zolang er een voorraadartikel op staat dat nog niet is gefactureerd en ook nog niet is ontvangen.
+- `Completed` zodra elk voorraadartikel op de order is gefactureerd of ontvangen, wat het eerst gebeurt.
+- `Cancelled` als je `Cancelled` hebt aangevinkt.
+
+Een van de twee is genoeg, omdat Manager de goederen vanaf dat moment bijhoudt per leverancier, niet per order. Goederen die zijn gefactureerd maar nog niet ontvangen, staan in `Qty to receive`. Goederen die zijn ontvangen maar nog niet gefactureerd, staan in `Qty awaiting invoice`. Beide zijn kolommen op de tabbladen `Suppliers` en `Inventory Items`. Bij een order met de status `Completed` kunnen er dus nog goederen of een factuur moeten komen, en daar kijk je om dat te zien. Voor de redenen hierachter, zie [Waarom het zo werkt](/inventory/quantities/#why-it-works-this-way).
+
+Een order zonder voorraadartikelen is `Completed` zodra de gekoppelde facturen samen gelijk zijn aan het bedrag bij `Order Amount`. Heeft een order zowel voorraadartikelen als andere regels, dan volgt `Status` alleen de voorraadartikelen. Controleer dus ook `Invoice Status`.
 
 Regels van een inkooporder kunnen een `Project` hebben. Het tabblad [Projecten](/accountants/divisions-and-projects/) toont nog niet gefactureerde inkooporders als aangegane verplichtingen.
 
@@ -91,12 +101,12 @@ Schakel `Goods Receipts` in. Kopieer vanuit de inkooporder of de inkoopfactuur, 
 | Koppelingen naar order en factuur | De inkooporder en de inkoopfactuur |
 | Regels | `Item`, `Qty` |
 
-Een goederenontvangst verhoogt `Qty on hand` en verlaagt `Qty to receive`. Zie [De hoeveelheden die Manager bijhoudt](/inventory/quantities/).
+Een goederenontvangst verhoogt `Qty on hand`. Als de leverancier de goederen al heeft gefactureerd, verlaagt ze `Qty to receive`. Zo niet, dan verhoogt ze `Qty awaiting invoice`, en die waarde daalt weer wanneer je de inkoopfactuur invoert. Zie [De hoeveelheden die Manager bijhoudt](/inventory/quantities/).
 
 ## Onvolledige leveringen
 
 De leverancier stuurt 80 van de 100 bestelde stuks.
 
-1. Goederenontvangst voor 80. `Qty on hand` stijgt met 80.
+1. Goederenontvangst voor 80. `Qty on hand` stijgt met 80, en `Qty awaiting invoice` toont 80 tot de factuur is ingevoerd.
 2. Als de leverancier alle 100 factureert, toont `Qty to receive` 20 tot de rest binnenkomt.
 3. Als de leverancier er maar 80 factureert, toont de order `Partially Invoiced` en toont `Qty on order` 20.

@@ -1,7 +1,7 @@
 ---
 title: "Fjalorth"
 description: "Fjalë të kontabilitetit dhe terma të vetë Manager-it, të shpjeguara secila me një ose dy fjali."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Termat e shkruar si `this style` janë emra që i shihni në ekran në Manager.
 
@@ -163,11 +163,15 @@ Termat e shkruar si `this style` janë emra që i shihni në ekran në Manager.
 
 **`Qty on hand`.** Njësitë që i keni fizikisht në dorë.
 
-**`Qty owned`.** Njësitë që ju përkasin: në stok, plus ato për t'u pranuar, minus ato për t'u dorëzuar.
+**`Qty owned`.** Njësitë që ju përkasin: në stok, plus ato për t'u pranuar, minus ato në pritje të faturës, minus ato për t'u dorëzuar, plus ato për t'u faturuar.
 
 **`Qty to deliver`.** Njësitë e faturuara klientëve dhe ende të padorëzuara.
 
+**`Qty to invoice`.** Njësitë e dorëzuara klientëve dhe ende të pafaturuara.
+
 **`Qty to receive`.** Njësitë e faturuara nga furnitorët dhe ende të pambërritura.
+
+**`Qty awaiting invoice`.** Njësitë që kanë mbërritur nga furnitorët dhe që ende nuk janë faturuar prej tyre.
 
 **`Qty reserved`.** Njësitë e premtuara në porosi shitjeje, ende të pafaturuara ose të padorëzuara.
 

@@ -2,7 +2,7 @@
 title: "采购报价、采购订单和收货单"
 description: "向供应商询价、下订单，并在发票之外单独记录货物的到达。"
 navTitle: "订单和收货单"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 这三种单据围绕着购货发票。它们都不会影响您的账户。
 
@@ -50,10 +50,20 @@ sourceHash: "a1ae255f2e3c"
 | `Order Amount` | 订单的金额 |
 | `Invoice Amount` | 与之关联的购货发票的合计 |
 | `Invoice Status` | `Uninvoiced`、`Partially Invoiced`或`Invoiced` |
-| `Qty on order` | 用于库存物品：尚未到货的数量 |
-| `Delivery Status` | `Qty on order`不为零时为`Pending`，之后为`Delivered` |
+| `Qty on order` | 用于库存物品：既未开票也未收货的数量 |
+| `Status` | `Pending`、`Completed`或`Cancelled` |
 
 库存物品的采购订单会增加这些物品的`Qty on order`，让您知道已有货物在途，以免误操作重复订货。
+
+`Status`告诉您订单是否还需要关注：
+
+- 只要订单上还有库存物品既未开票也未收货，就是`Pending`。
+- 订单上的每个库存物品都已开票或已收货（以先发生者为准）之后，就是`Completed`。
+- 如果您勾选了`Cancelled`，就是`Cancelled`。
+
+两者之一就足够，因为从那时起 Manager 按供应商而不是按订单跟踪货物。已开票但尚未收到的货物显示在`Qty to receive`中。已收到但尚未开票的货物显示在`Qty awaiting invoice`中。两者都是`Suppliers`和`Inventory Items`标签页上的列。所以`Completed`的订单仍可能有货物或发票未到，而那里就是查找它们的地方。其中的原因，参见[为什么这样设计](/inventory/quantities/#why-it-works-this-way)。
+
+不含库存物品的订单，在与它关联的发票合计达到`Order Amount`之后就是`Completed`。如果订单既有库存物品又有其他明细行，`Status`只看库存物品，所以还要查看`Invoice Status`。
 
 采购订单的明细行可以带有`Project`。[项目](/accountants/divisions-and-projects/)标签页会把未开票的采购订单显示为已承诺成本。
 
@@ -91,12 +101,12 @@ sourceHash: "a1ae255f2e3c"
 | 订单和发票关联 | 采购订单和购货发票 |
 | 明细行 | `Item`、`Qty` |
 
-它会增加`Qty on hand`，减少`Qty to receive`。参见[Manager 跟踪的各种数量](/inventory/quantities/)。
+它会增加`Qty on hand`。如果供应商已经为这些货物开具发票，它会减少`Qty to receive`。如果没有，它会增加`Qty awaiting invoice`，等您录入购货发票时这个数量再减少。参见[Manager 跟踪的各种数量](/inventory/quantities/)。
 
 ## 到货不足
 
 订购了 100 件，供应商只发来 80 件。
 
-1. 录入 80 件的收货单。`Qty on hand`增加 80。
+1. 录入 80 件的收货单。`Qty on hand`增加 80，`Qty awaiting invoice`显示 80，直到录入发票。
 2. 如果对方按全部 100 件开具发票，`Qty to receive`会显示 20，直到其余货物到达。
 3. 如果对方只按 80 件开具发票，订单会显示`Partially Invoiced`，`Qty on order`显示 20。

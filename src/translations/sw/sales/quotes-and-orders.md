@@ -2,7 +2,7 @@
 title: "Makadirio ya ankara za mauzo na maombi ya kuuza bidhaa"
 navTitle: "Makadirio na maombi"
 description: "Tuma kadirio, ligeuze kuwa ombi la kuuza bidhaa kisha ankara. Kila hati ni ya nini na hali yake inamaanisha nini."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Makadirio na maombi hutangulia ankara. Hakuna kati ya hayo linalogusa akaunti zako: hurekodi nia, si mauzo.
 
@@ -73,15 +73,26 @@ Ombi la kuuza bidhaa hurekodi kwamba mteja amejifunga kununua. Lina manufaa zaid
 | `Order Amount` | Thamani ya ombi |
 | `Invoice Amount` | Jumla ya ankara zilizounganishwa nalo |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` au `Invoiced` |
-| `Delivery Status` | Kwa maombi yenye bidhaa za ghalani: `Pending` hadi kila kitu kiwe kimetolewa ankara au kimefikishwa, kisha `Delivered` |
+| `Qty reserved` | Kwa bidhaa za ghalani: kile ambacho bado hakijatolewa ankara wala kufikishwa |
+| `Status` | `Pending`, `Completed` au `Cancelled` |
 
-Ombi limekamilika linapokuwa `Invoiced` na `Delivered`. Hali za ombi hazisemi chochote kuhusu malipo: hayo hufuatiliwa kwenye ankara.
+`Status` hukuambia kama ombi bado linahitaji kushughulikiwa:
+
+- `Pending` wakati bidhaa yoyote ya ghalani iliyomo haijatolewa ankara wala kufikishwa.
+- `Completed` mara kila bidhaa ya ghalani iliyomo inapokuwa ama imetolewa ankara ama imefikishwa, lolote litakalotangulia.
+- `Cancelled` ikiwa uliweka tiki kwenye `Cancelled`.
+
+Mojawapo linatosha, kwa sababu kuanzia hapo Manager hufuatilia bidhaa kwa mteja, si kwa ombi. Bidhaa zilizotolewa ankara lakini bado hazijafikishwa huonekana katika `Qty to deliver`. Bidhaa zilizofikishwa lakini bado hazijatolewa ankara huonekana katika `Qty to invoice`. Zote mbili ni safu kwenye vichupo vya `Customers` na `Inventory Items`. Kwa hiyo ombi lenye hali ya `Completed` bado linaweza kuwa na ufikishaji au ankara inayosubiriwa, na hapo ndipo pa kuitafuta. Kwa sababu za jambo hili, tazama [Kwa nini inafanya kazi hivi](/inventory/quantities/#why-it-works-this-way).
+
+Ombi lisilo na bidhaa za ghalani huwa `Completed` mara ankara zilizounganishwa nalo zinapofikia `Order Amount`. Ikiwa ombi lina bidhaa za ghalani pamoja na mistari mingine, `Status` hufuata bidhaa za ghalani pekee, kwa hiyo angalia `Invoice Status` pia.
+
+Hali za ombi hazisemi chochote kuhusu malipo: hayo hufuatiliwa kwenye ankara.
 
 Weka tiki kwenye `Cancelled` kwenye ombi ambalo halitaendelea.
 
 ### Maombi na akiba ya bidhaa
 
-Ombi la kuuza bidhaa lenye bidhaa za ghalani huzitenga. `Qty reserved` ya bidhaa huongezeka na `Qty available` hupungua, ili uone kwamba bidhaa zilizo kwenye rafu tayari zimeahidiwa. Unapotoa ankara au kufikisha bidhaa dhidi ya ombi, bidhaa zilizotengwa huachiliwa. Tazama [Idadi ambazo Manager hufuatilia](/inventory/quantities/).
+Ombi la kuuza bidhaa lenye bidhaa za ghalani huzitenga. `Qty reserved` ya bidhaa huongezeka na `Qty available` hupungua, ili uone kwamba bidhaa zilizo kwenye rafu tayari zimeahidiwa. Unapotoa ankara au kufikisha bidhaa dhidi ya ombi, bidhaa zilizotengwa huachiliwa, na bidhaa huhamia kwenye `Qty to deliver` au `Qty to invoice`. Tazama [Idadi ambazo Manager hufuatilia](/inventory/quantities/).
 
 ### Kutoa ankara ya sehemu ya ombi
 
@@ -91,7 +102,7 @@ Nakili ombi kwenda kwenye ankara, kisha uondoe au upunguze mistari ambayo bado h
 
 ### Kufikisha bidhaa kwa awamu
 
-Nakili ombi kwenda kwenye uthibitisho wa kufikisha bidhaa kwa kile unachosafirisha sasa. Baadaye nakili kila uthibitisho wa kufikisha bidhaa kwenda kwenye ankara, au litolee ombi zima ankara mwishoni.
+Nakili ombi kwenda kwenye uthibitisho wa kufikisha bidhaa kwa kile unachosafirisha sasa. Baadaye nakili kila uthibitisho wa kufikisha bidhaa kwenda kwenye ankara, au litolee ombi zima ankara mwishoni. Hadi hapo, ulichofikisha huonekana katika `Qty to invoice` ya mteja.
 
 ## Vidokezo
 

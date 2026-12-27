@@ -1,7 +1,7 @@
 ---
 title: "고객"
 description: "외상으로 판매하는 개인과 사업체를 등록하고, 각 고객이 갚아야 할 금액을 확인하고, 명세서를 보내는 방법입니다."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Manager에서 고객은 송장을 보내면 나중에 대금을 치르는 상대방입니다. 그 자리에서 바로 돈을 내는 사람은 고객으로 등록할 필요가 없습니다. [영수증](/banking/receipts-and-payments/)을 기록하면서 이름만 입력하면 됩니다.
 
@@ -49,6 +49,7 @@ Manager에서 고객은 송장을 보내면 나중에 대금을 치르는 상대
 | `Available credit` | `Credit limit`에서 `Accounts receivable` 금액을 뺀 값입니다. 한도를 정하지 않았으면 비어 있습니다 |
 | `Uninvoiced` | 이 고객에게 아직 청구하지 않은 청구 가능한 시간과 청구 가능한 비용입니다. 클릭하면 송장으로 청구할 수 있습니다 |
 | `Qty to deliver` | 고객에게 송장은 발행했지만 아직 인도하지 않은 상품입니다 |
+| `Qty to invoice` | 고객에게 인도는 했지만 아직 송장을 발행하지 않은 상품입니다 |
 | `Withholding tax receivable` | 고객이 대금에서 원천징수한 세금 중 아직 증명서를 받지 못한 금액입니다 |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | 고객별로 각 문서가 몇 건 있는지 보여 줍니다. 숫자를 클릭하면 해당 문서를 볼 수 있습니다 |
 

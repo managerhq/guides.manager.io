@@ -1,7 +1,7 @@
 ---
 title: "Lüğət"
 description: "Mühasibat sözləri və Manager-in öz terminləri; hər biri bir-iki cümlə ilə izah olunur."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 `this style` nümunəsindəki kimi, bu üslubda yazılmış terminlər Manager-də ekranda gördüyünüz adlardır.
 
@@ -163,11 +163,15 @@ sourceHash: "d3977723109e"
 
 **`Qty on hand`.** Fiziki olaraq sizdə olan vahidlər.
 
-**`Qty owned`.** Sizə məxsus vahidlər: anbardakı miqdar, üstəgəl qəbul olunası, çıxılsın çatdırılası miqdar.
+**`Qty owned`.** Sizə məxsus vahidlər: anbardakı miqdar, üstəgəl qəbul olunası, çıxılsın faktura gözləyən, çıxılsın çatdırılası, üstəgəl faktura yazılası miqdar.
 
 **`Qty to deliver`.** Alıcılara fakturası yazılmış, lakin hələ təhvil verilməmiş vahidlər.
 
+**`Qty to invoice`.** Alıcılara təhvil verilmiş, lakin hələ fakturası yazılmamış vahidlər.
+
 **`Qty to receive`.** Təchizatçıların fakturasını yazdığı, lakin hələ gəlib çatmamış vahidlər.
+
+**`Qty awaiting invoice`.** Təchizatçılardan gəlib çatmış, lakin onların hələ fakturasını yazmadığı vahidlər.
 
 **`Qty reserved`.** Satış sifarişlərində vəd edilmiş, lakin hələ fakturası yazılmamış və ya çatdırılmamış vahidlər.
 

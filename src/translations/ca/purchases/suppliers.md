@@ -1,7 +1,7 @@
 ---
 title: "Proveïdors"
 description: "Afegiu les empreses a les quals compreu a crèdit i controleu què deveu a cadascuna."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Un proveïdor, a Manager, és algú que us envia factures que pagueu més endavant. No us cal una fitxa de proveïdor per a les coses que pagueu al moment: registreu un [pagament](/banking/receipts-and-payments/) i escriviu-hi el nom.
 
@@ -35,6 +35,7 @@ Un proveïdor amb transaccions no es pot suprimir, perquè les transaccions es q
 | `Status` | `Paid` quan el saldo és zero, `Unpaid` quan li deveu diners, `Overpaid` quan és ell qui us en deu |
 | `Available credit` | `Credit limit` menys `Accounts payable` |
 | `Qty to receive` | Mercaderies que el proveïdor ha facturat i que no han arribat |
+| `Qty awaiting invoice` | Mercaderies que han arribat però que el proveïdor no ha facturat |
 | `Withholding tax payable` | Impost que heu retingut dels pagaments al proveïdor i que encara deveu a l'administració tributària |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Quants n'hi ha de cada tipus. Feu-hi clic per veure'ls |
 

@@ -1,7 +1,7 @@
 ---
 title: "Afhendingarseðlar"
 description: "Skráðu vörur sem fara út úr húsi hjá þér aðskilið frá reikningsfærslu þeirra."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Afhendingarseðill telur upp vörur sem eru afhentar viðskiptamanni. Á honum er magn en ekkert verð. Hann fylgir vörunum og viðskiptamaðurinn kvittar á hann.
 
@@ -40,7 +40,7 @@ Gott að vita um spjaldið:
 
 - `Delivery address` fyllist aðeins út ef viðskiptamaðurinn er með `Delivery address` í skráningu sinni. Manager grípur ekki til heimilisfangs reiknings í staðinn, svo þú skalt slá heimilisfangið inn ef reiturinn er auður.
 - Afhendingarseðill tekur vörur af einni staðsetningu birgða. Ef vörur fara frá tveimur staðsetningum þarf tvo afhendingarseðla.
-- Tengingin við sölupöntunina er það sem gerir Manager kleift að reikna út `Delivery Status` pöntunarinnar. `Copy to` fyllir tengingarnar út fyrir þig. Ef þú slærð afhendingarseðil inn frá grunni velurðu pöntunina og reikninginn sjálfur.
+- Tengingin við sölupöntunina er það sem gerir Manager kleift að losa `Qty reserved` pöntunarinnar og reikna út `Status` hennar. `Copy to` fyllir tengingarnar út fyrir þig. Ef þú slærð afhendingarseðil inn frá grunni velurðu pöntunina og reikninginn sjálfur.
 - `Custom title` gefur skjalinu annað heiti, til dæmis „Pökkunarlisti“.
 - Vörur sem koma til baka frá viðskiptamanninum: skráðu afhendingarseðil með neikvæðu `Qty` sem fylgir [kreditreikningnum](/sales/credit-notes/), nema hakað sé við `Also acts as delivery note` á kreditreikningnum.
 
@@ -49,12 +49,20 @@ Gott að vita um spjaldið:
 Fyrir hverja birgðavöru á seðlinum:
 
 - `Qty on hand` lækkar.
-- `Qty to deliver` lækkar.
+- `Qty to deliver` lækkar, ef viðskiptamaðurinn hefur þegar fengið reikning fyrir vörunum.
+- `Qty to invoice` hækkar, ef hann hefur ekki fengið hann. Það lækkar aftur þegar þú reikningsfærir vörurnar.
 
-`Qty owned` breytist ekki: eignarhaldið færðist til viðskiptamannsins með reikningnum. Þetta er útskýrt með dæmi sem þú getur prófað þig áfram með í [Magntölurnar sem Manager heldur utan um](/inventory/quantities/).
+`Qty owned` breytist ekki: eignarhaldið færist til viðskiptamannsins með reikningnum, ekki með afhendingunni. Þetta er útskýrt með dæmi sem þú getur prófað þig áfram með í [Magntölurnar sem Manager heldur utan um](/inventory/quantities/).
 
 ## Að sjá hvað er enn óafhent
 
 - Flipinn `Customers`, dálkurinn `Qty to deliver`: smelltu á tölu til að sjá vörurnar.
 - Flipinn `Inventory Items`, dálkurinn `Qty to deliver`: smelltu á tölu til að sjá viðskiptamennina.
-- Flipinn `Sales Orders`, dálkurinn `Delivery Status`.
+- Flipinn `Sales Orders`, dálkurinn `Qty reserved`: vörur á pöntunum sem hafa hvorki verið reikningsfærðar né afhentar.
+
+## Að sjá hvað er enn óreikningsfært
+
+Vörur sem þú afhentir áður en þú gerðir reikning gleymast auðveldlega. Manager heldur þeim sýnilegum:
+
+- Flipinn `Customers`, dálkurinn `Qty to invoice`: smelltu á tölu til að sjá vörurnar.
+- Flipinn `Inventory Items`, dálkurinn `Qty to invoice`: smelltu á tölu til að sjá viðskiptamennina.

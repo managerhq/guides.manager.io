@@ -2,7 +2,7 @@
 title: "Értékesítési árajánlatok és értékesítési rendelések"
 navTitle: "Árajánlatok és rendelések"
 description: "Küldjön árajánlatot, alakítsa rendeléssé, majd számlává. Mire való az egyes bizonylat, és mit jelent az állapota."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Az árajánlat és a rendelés megelőzi a számlát. Egyik sem érinti a könyvelést: szándékot rögzítenek, nem eladást.
 
@@ -73,15 +73,26 @@ Az értékesítési rendelés azt rögzíti, hogy az ügyfél elkötelezte magá
 | `Order Amount` | A rendelés értéke |
 | `Invoice Amount` | A hozzá kapcsolt számlák összege |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` vagy `Invoiced` |
-| `Delivery Status` | Készletcikkeket tartalmazó rendeléseknél: `Pending`, amíg mindent ki nem számláztak vagy le nem szállítottak, utána `Delivered` |
+| `Qty reserved` | Készletcikkeknél: amit még sem ki nem számláztak, sem le nem szállítottak |
+| `Status` | `Pending`, `Completed` vagy `Cancelled` |
 
-A rendelés akkor zárult le, ha az állapota `Invoiced` és `Delivered`. A rendelés állapotai semmit sem mondanak a fizetésről: azt a számlán lehet követni.
+Az `Status` megmutatja, hogy a rendeléssel van-e még teendő:
+
+- `Pending`, amíg van rajta olyan készletcikk, amelyet még sem ki nem számláztak, sem le nem szállítottak.
+- `Completed`, amint minden rajta lévő készletcikket vagy kiszámláztak, vagy leszállítottak, attól függően, melyik történik előbb.
+- `Cancelled`, ha bejelölte a `Cancelled` négyzetet.
+
+Bármelyik elég, mert ettől kezdve a Manager az árut az ügyfélnél követi, nem a rendelésnél. A már kiszámlázott, de még le nem szállított áru a `Qty to deliver` oszlopban látszik. A már leszállított, de még ki nem számlázott áru a `Qty to invoice` oszlopban látszik. Mindkettő oszlop az `Customers` és a `Inventory Items` lapon. Egy `Completed` állapotú rendelésnél tehát még hátralehet szállítás vagy számla, és ezt ott kell keresni. Ennek okairól lásd: [Miért működik így](/inventory/quantities/#why-it-works-this-way).
+
+A készletcikk nélküli rendelés akkor `Completed`, amikor a hozzá kapcsolt számlák összege eléri a `Order Amount` értékét. Ha egy rendelésen készletcikkek és más sorok is vannak, az `Status` csak a készletcikkeket követi, ezért nézze meg a `Invoice Status` oszlopot is.
+
+A rendelés állapotai semmit sem mondanak a fizetésről: azt a számlán lehet követni.
 
 Jelölje be a `Cancelled` négyzetet azon a rendelésen, amely nem valósul meg.
 
 ### Rendelések és készlet
 
-A készletcikkekre szóló értékesítési rendelés lefoglalja őket. A cikk `Qty reserved` értéke nő, az `Qty available` értéke csökken, így látható, hogy a polcon lévő készletet már odaígérték. Amikor a rendelés alapján számláz vagy szállít, a foglalás felszabadul. Lásd [A Manager által követett mennyiségek](/inventory/quantities/).
+A készletcikkekre szóló értékesítési rendelés lefoglalja őket. A cikk `Qty reserved` értéke nő, az `Qty available` értéke csökken, így látható, hogy a polcon lévő készletet már odaígérték. Amikor a rendelés alapján számláz vagy szállít, a foglalás felszabadul, az áru pedig a `Qty to deliver` vagy a `Qty to invoice` mennyiségbe kerül át. Lásd [A Manager által követett mennyiségek](/inventory/quantities/).
 
 ### Egy rendelés részleges kiszámlázása
 
@@ -91,7 +102,7 @@ A `Invoice Status` összegeket hasonlít össze, nem sorokat. A rendelés akkor 
 
 ### Szállítás több részletben
 
-Másolja a rendelést szállítólevéllé arról, amit most szállít. Később másolja számlává az egyes szállítóleveleket, vagy a végén számlázza ki a rendelést egyben.
+Másolja a rendelést szállítólevéllé arról, amit most szállít. Később másolja számlává az egyes szállítóleveleket, vagy a végén számlázza ki a rendelést egyben. Addig az, amit leszállított, az ügyfél `Qty to invoice` értékében látszik.
 
 ## Tippek
 

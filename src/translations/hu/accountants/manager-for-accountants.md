@@ -1,7 +1,7 @@
 ---
 title: "Manager könyvelőknek"
 description: "Miben más a Manager, ha Ön már ismeri a kettős könyvvitelt, és miért épül fel így. A főkönyv, az ellenőrzőszámlák, az évzárás és egyebek."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Ha használt már más könyvelőprogramot, a Manager nagy része ismerős lesz. Néhány dolog másképp működik, és mindegyiknek megvan az oka. Ez az oldal elmagyarázza, melyek ezek, és mit nyer velük, nyíltan megmondja, hol hagy a felépítés munkát Önre, és a részletekhez vezető hivatkozásokat is megadja.
 
@@ -64,7 +64,13 @@ Ez szándékos lépés. Ha a költségeket a program automatikusan újraszámít
 
 Amit ez Öntől kíván: futtassa rendszeresen, és a beszámolók elkészítése előtt is. Amíg ezt nem teszi meg, az egységköltség nélküli cikk értékesítése nulla költséget könyvel. Lásd: [Készletértékelés](/inventory/costing/).
 
-A mennyiségeket a program két dimenzióban követi, tulajdonjog és fizikai hely szerint, így látható az az áru, amelyet már kiszámláztak, de még nem szállítottak ki. Lásd: [A Manager által követett mennyiségek](/inventory/quantities/).
+A mennyiségeket a program két dimenzióban követi, tulajdonjog és fizikai hely szerint, így látható az az áru, amelyet már kiszámláztak, de még nem szállítottak ki, és az is, amelyet már kiszállítottak, de még nem számláztak ki.
+
+A tulajdonjog a számlát követi, nem az áru mozgását. Az értékesítési számla könyveli az értékesítést és az eladott áruk beszerzési értékét. A szállítólevél semmit sem könyvel. Az az áru, amelyet már kiszállított, de még nem számlázott ki, ezért a `Inventory on hand` számlán marad, és egyelőre bevétel sem kerül elszámolásra utána. A beszerzési oldalon az az áru, amelyet már átvett, de még nem számláztak ki Önnek, nem szerepel a `Inventory on hand` számlán, és kötelezettség sem kerül elszámolásra.
+
+Ez szándékos egyszerűsítés. Minden könyvelési tételről egyetlen bizonylat dönt, így a szállítólevél vagy az áruátvétel rögzíthető, módosítható vagy elhagyható anélkül, hogy egyetlen számla egyenlege elmozdulna, és annak a vállalkozásnak a könyvei is helyesek, amely soha nem használja őket.
+
+Amit ez Öntől kíván: ha egy értékesítést akkor kell elszámolni, amikor az áru távozik, a számlát keltezze arra a napra. A `Qty to invoice` és a `Qty awaiting invoice` megmutatja, mi mozgott számla nélkül, így a beszámolók elkészítése előtt ellenőrizheti. Lásd: [A Manager által követett mennyiségek](/inventory/quantities/).
 
 ## Az értékcsökkenést Ön rögzíti, nincs ütemezve
 

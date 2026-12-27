@@ -1,7 +1,7 @@
 ---
 title: "Tiekėjai"
 description: "Pridėkite įmones, iš kurių perkate skolon, ir sekite, kiek kiekvienai esate skolingi."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Tiekėjas programoje Manager yra tas, kas jums siunčia sąskaitas faktūras, kurias apmokate vėliau. Tiekėjo įrašo nereikia tam, už ką sumokate iš karto: užregistruokite [mokėjimą](/banking/receipts-and-payments/) ir įrašykite pavadinimą.
 
@@ -35,6 +35,7 @@ Tiekėjo, turinčio operacijų, ištrinti negalima, nes operacijos netektų savo
 | `Status` | `Paid`, kai likutis lygus nuliui, `Unpaid`, kai esate skolingi jūs, `Overpaid`, kai skolingas tiekėjas |
 | `Available credit` | `Credit limit` minus `Accounts payable` |
 | `Qty to receive` | Prekės, už kurias tiekėjas išrašė sąskaitą faktūrą, bet kurios dar neatvyko |
+| `Qty awaiting invoice` | Prekės, kurios atvyko, bet už kurias tiekėjas sąskaitos faktūros dar neišrašė |
 | `Withholding tax payable` | Mokestis, kurį išskaičiavote iš mokėjimų tiekėjui ir dar esate skolingi mokesčių administratoriui |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Kiek yra kiekvienos rūšies dokumentų. Spustelėkite, kad juos pamatytumėte |
 

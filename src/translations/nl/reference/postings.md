@@ -1,7 +1,7 @@
 ---
 title: "Wat elke transactie boekt"
 description: "Naslag: de debet- en creditboekingen die Manager uit elk soort document afleidt, inclusief de effecten van btw, voorraad en vreemde valuta."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager slaat documenten op en leidt het grootboek daaruit af. Deze pagina laat zien wat elk document boekt. Gebruik haar om het effect van een document te voorspellen, om een cijfer te verklaren, of wanneer je software schrijft die via de [API](/admin/api/) documenten aanmaakt.
 
@@ -22,8 +22,8 @@ Deze leggen voornemens of fysieke bewegingen vast. Ze veranderen nooit het saldo
 | Verkoopofferte, inkoopofferte | Geen |
 | Verkooporder | `Qty reserved` |
 | Inkooporder | `Qty on order` |
-| Pakbon | `Qty on hand` omlaag, `Qty to deliver` omlaag |
-| Goederenontvangst | `Qty on hand` omhoog, `Qty to receive` omlaag |
+| Pakbon | `Qty on hand` omlaag. `Qty to deliver` omlaag, of `Qty to invoice` omhoog als de goederen nog niet zijn gefactureerd |
+| Goederenontvangst | `Qty on hand` omhoog. `Qty to receive` omlaag, of `Qty awaiting invoice` omhoog als de goederen nog niet zijn gefactureerd |
 | Voorraadverplaatsing | `Qty on hand` verschuift tussen locaties |
 
 Zie [De hoeveelheden die Manager bijhoudt](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opties:
 | `Rounding` | Het afrondingsverschil naar `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (klant), Cr `Accounts receivable`, voor het ingehouden bedrag |
 
-Hoeveelheden: `Qty owned` omlaag. `Qty to deliver` omhoog, of `Qty on hand` omlaag als `Also acts as delivery note` is aangevinkt.
+Hoeveelheden: `Qty owned` omlaag. `Qty to deliver` omhoog, of `Qty on hand` omlaag als `Also acts as delivery note` is aangevinkt. Als de goederen vóór de factuur zijn geleverd, gaat `Qty to invoice` omlaag en verandert `Qty to deliver` niet.
 
 ### Creditnota
 
@@ -145,7 +145,7 @@ Opties:
 | `Freight-in` | Het vrachtbedrag wordt naar verhouding van hun waarde over de voorraadregels verdeeld |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (leverancier) |
 
-Hoeveelheden: `Qty owned` omhoog. `Qty to receive` omhoog, of `Qty on hand` omhoog als `Also acts as goods receipt` is aangevinkt.
+Hoeveelheden: `Qty owned` omhoog. `Qty to receive` omhoog, of `Qty on hand` omhoog als `Also acts as goods receipt` is aangevinkt. Als de goederen vóór de factuur zijn ontvangen, gaat `Qty awaiting invoice` omlaag en verandert `Qty to receive` niet.
 
 ### Debetnota
 

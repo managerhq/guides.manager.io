@@ -1,7 +1,7 @@
 ---
 title: "Sa chak tranzaksyon pase nan kont yo"
 description: "Referans: debi ak kredi Manager tire nan chak kalite dokiman, ansanm ak efè taks, envantè ak deviz etranje."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager konsève dokiman epi li tire gran liv la nan yo. Paj sa a bay lis ekriti chak dokiman pase. Sèvi avè l pou prevwa efè yon dokiman, pou eksplike yon chif, oswa lè w ap ekri yon lojisyèl ki kreye dokiman atravè [API](/admin/api/) a.
 
@@ -22,8 +22,8 @@ Dokiman sa yo anrejistre entansyon oswa mouvman fizik. Yo pa janm chanje balans 
 | Pwofòma vant, pwofòma acha | Okenn |
 | Kòmann vant | `Qty reserved` |
 | Bon kòmann | `Qty on order` |
-| Nòt livrezon | `Qty on hand` desann, `Qty to deliver` desann |
-| Resi machandiz | `Qty on hand` monte, `Qty to receive` desann |
+| Nòt livrezon | `Qty on hand` desann. `Qty to deliver` desann, oswa `Qty to invoice` monte si machandiz yo poko faktire |
+| Resi machandiz | `Qty on hand` monte. `Qty to receive` desann, oswa `Qty awaiting invoice` monte si machandiz yo poko faktire |
 | Transfè envantè | `Qty on hand` deplase ant lye yo |
 
 Gade [Kantite Manager swiv yo](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opsyon:
 | `Rounding` | Diferans awondisman an pase nan `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (kliyan an), Cr `Accounts receivable`, pou montan ki retni an |
 
-Kantite: `Qty owned` desann. `Qty to deliver` monte, oswa `Qty on hand` desann si `Also acts as delivery note` koche.
+Kantite: `Qty owned` desann. `Qty to deliver` monte, oswa `Qty on hand` desann si `Also acts as delivery note` koche. Si machandiz yo te livre anvan fakti a, `Qty to invoice` desann epi `Qty to deliver` pa chanje.
 
 ### Nòt kredi
 
@@ -145,7 +145,7 @@ Opsyon:
 | `Freight-in` | Montan frè transpò a ajoute sou liy envantè yo, an pwopòsyon ak valè yo |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (founisè a) |
 
-Kantite: `Qty owned` monte. `Qty to receive` monte, oswa `Qty on hand` monte si `Also acts as goods receipt` koche.
+Kantite: `Qty owned` monte. `Qty to receive` monte, oswa `Qty on hand` monte si `Also acts as goods receipt` koche. Si machandiz yo te resevwa anvan fakti a, `Qty awaiting invoice` desann epi `Qty to receive` pa chanje.
 
 ### Nòt debi
 

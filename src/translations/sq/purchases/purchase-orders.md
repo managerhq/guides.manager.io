@@ -2,7 +2,7 @@
 title: "Ofertat e blerjes, porositë dhe fletëhyrjet"
 navTitle: "Porositë dhe fletëhyrjet"
 description: "Kërkojuni çmime furnitorëve, bëni porosi dhe regjistroni mbërritjen e mallrave veçmas nga fatura."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Këto tri dokumente e rrethojnë faturën e blerjes. Asnjëri prej tyre nuk ndikon në llogaritë tuaja.
 
@@ -50,10 +50,20 @@ Aktivizoni `Purchase Orders`. Klikoni `New Purchase Order`, shkruani furnitorin 
 | `Order Amount` | Vlera e porosisë |
 | `Invoice Amount` | Totali i faturave të blerjeve të lidhura me të |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ose `Invoiced` |
-| `Qty on order` | Për artikujt e stokut: çfarë pritet ende të vijë |
-| `Delivery Status` | `Pending` për sa kohë `Qty on order` nuk është zero, pastaj `Delivered` |
+| `Qty on order` | Për artikujt e stokut: çfarë ende nuk është as faturuar, as pranuar |
+| `Status` | `Pending`, `Completed` ose `Cancelled` |
 
 Një porosi furnizimi për artikuj stoku e rrit `Qty on order` për ata artikuj, gjë që ju tregon se stoku është rrugës, para se të porosisni sërish gabimisht.
+
+`Status` ju tregon nëse porosia kërkon ende vëmendje:
+
+- `Pending` për sa kohë ndonjë artikull stoku në të nuk është as faturuar, as pranuar.
+- `Completed` sapo çdo artikull stoku në të të jetë ose faturuar, ose pranuar, cilado që ndodh e para.
+- `Cancelled` nëse keni shënuar `Cancelled`.
+
+Cilado prej tyre mjafton, sepse që nga ai çast Manager i ndjek mallrat për furnitorin, jo për porosinë. Mallrat e faturuara, por ende të papranuara, shfaqen te `Qty to receive`. Mallrat e pranuara, por ende të pafaturuara, shfaqen te `Qty awaiting invoice`. Të dyja janë kolona në skedat `Suppliers` dhe `Inventory Items`. Pra, një porosi me statusin `Completed` mund të ketë ende mallra ose një faturë për të ardhur, dhe aty duhet t'i kërkoni. Për arsyet e kësaj, shihni [Pse funksionon kështu](/inventory/quantities/#why-it-works-this-way).
+
+Një porosi pa artikuj stoku merr statusin `Completed` sapo faturat e lidhura me të të arrijnë së bashku vlerën e fushës `Order Amount`. Nëse një porosi ka edhe artikuj stoku, edhe rreshta të tjerë, `Status` ndjek vetëm artikujt e stokut, prandaj kontrolloni edhe `Invoice Status`.
 
 Rreshtat e porosisë së furnizimit mund të kenë një `Project`. Skeda [Projektet](/accountants/divisions-and-projects/) i tregon porositë e pafaturuara të furnizimit si kosto të angazhuara.
 
@@ -91,12 +101,12 @@ Aktivizoni `Goods Receipts`. Kopjoni nga porosia e furnizimit ose nga fatura, os
 | Lidhjet me porosinë dhe faturën | Porosia e furnizimit dhe fatura e blerjes |
 | Rreshtat | `Item`, `Qty` |
 
-Ajo e rrit `Qty on hand` dhe e pakëson `Qty to receive`. Shihni [Sasitë që ndjek Manager](/inventory/quantities/).
+Ajo e rrit `Qty on hand`. Nëse furnitori i ka faturuar tashmë mallrat, ajo e pakëson `Qty to receive`. Nëse jo, ajo e rrit `Qty awaiting invoice`, e cila ulet sërish kur regjistroni faturën e blerjes. Shihni [Sasitë që ndjek Manager](/inventory/quantities/).
 
 ## Dërgesat e pjesshme
 
 Furnitori dërgon 80 nga 100 të porositura.
 
-1. Fletëhyrje për 80. `Qty on hand` rritet me 80.
+1. Fletëhyrje për 80. `Qty on hand` rritet me 80, dhe `Qty awaiting invoice` tregon 80 derisa të regjistrohet fatura.
 2. Nëse i faturon të 100-at, `Qty to receive` tregon 20 derisa të mbërrijë pjesa tjetër.
 3. Nëse faturon vetëm 80, porosia tregon `Partially Invoiced` dhe `Qty on order` tregon 20.

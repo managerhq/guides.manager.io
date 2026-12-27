@@ -1,7 +1,7 @@
 ---
 title: "Manager oo loogu talagalay xisaabiyeyaasha"
 description: "Waxa Manager kaga duwan yahay barnaamijyada kale haddii aad hore u taqaannay nidaamka labada dhinac (double-entry), iyo sababta sidaas loogu dhisay. Buugga guud, xisaabaha kontoroolka, dhammaadka sannadka iyo wax kale."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Haddii aad hore u isticmaashay barnaamijyo kale oo xisaabeed, inta badan Manager wuxuu kuula muuqan doonaa wax aad taqaan. Dhowr arrimood ayaa si kale u shaqeeya, mid kastaana sabab buu leeyahay. Boggani wuxuu sharraxayaa waxa ay yihiin iyo waxa aad ka faa'iidayso, wuxuu si cad u sheegayaa meelaha naqshaddu shaqo kuugu reebto, wuxuuna kuu tilmaamayaa meesha faahfaahintu ku taal.
 
@@ -64,7 +64,13 @@ Tani waa tallaabo ula kac ah. Haddii qiimayaasha si toos ah dib loo xisaabin lah
 
 Waxa ay kaa rabto: socodsii si joogto ah, iyo ka hor warbixinta. Ilaa aad sidaas samayso, iibka shay aan qiime cutub lahayn wuxuu diiwaangeliyaa kharash eber ah. Eeg [Kharash-xisaabinta kaydka](/inventory/costing/).
 
-Tirada waxaa lagu raadraacaa laba dhinac, lahaanshaha iyo goobta ay alaabtu dhab ahaan taal, si alaabta qaansheeg laga jaray balse aan weli la gaarsiin ay u muuqato. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
+Tirada waxaa lagu raadraacaa laba dhinac, lahaanshaha iyo goobta ay alaabtu dhab ahaan taal, si alaabta qaansheeg laga jaray balse aan weli la gaarsiin ay u muuqato, sidoo kalena alaabta la gaarsiiyay balse aan weli qaansheeg laga jarin.
+
+Lahaanshuhu wuxuu raacaa qaansheegta, ee ma raaco dhaqdhaqaaqa alaabta. Qaansheegta iibku waxay diiwaangelisaa iibka iyo kharashka iibka. Qoraal-dhiibis waxba ma diiwaangeliyo. Sidaas darteed alaabta aad gaarsiisay balse aadan weli qaansheeg ka jarin waxay ku sii jirtaa `Inventory on hand`, weli dakhli looma diiwaangelin. Dhinaca iibsashada, alaabta aad heshay balse aan weli qaansheeg lagaaga soo jarin kuma jirto `Inventory on hand`, deyn lagugu leeyahayna lama diiwaangelin.
+
+Tani waa fududayn ula kac ah. Hal dukumenti ayaa go'aamiya diiwaangelin kasta, sidaas darteed qoraal-dhiibis ama warqad alaab-helid waa la gelin karaa, la beddeli karaa ama laga tegi karaa iyadoon haraag xisaabeed dhaqaajin, ganacsi aan weligiis isticmaalinna weli wuxuu leeyahay buugaag sax ah.
+
+Waxa ay kaa rabto: haddii iib ay tahay in la aqoonsado marka alaabtu baxdo, qaansheegta taariikhdeeda ka dhig maalintaas. `Qty to invoice` iyo `Qty awaiting invoice` waxay muujinayaan waxa dhaqaaqay qaansheeg la'aan, si aad u hubiso ka hor inta aadan warbixin samayn. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
 
 ## Qiimo-dhaca waa la geliyaa, jadwal looma dhigo
 

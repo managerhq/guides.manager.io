@@ -1,7 +1,7 @@
 ---
 title: "Que contabiliza cada transacción"
 description: "Referencia: os cargos e aboamentos que Manager deduce de cada tipo de documento, incluídos os efectos dos impostos, do inventario e da moeda estranxeira."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager garda documentos e deduce deles o libro maior. Esta páxina enumera o que contabiliza cada documento. Úsaa para prever o efecto dun documento, para explicar unha cifra ou cando escribas software que cree documentos a través da [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Estes documentos rexistran intencións ou movementos físicos. Nunca afectan ao 
 | Orzamento de venda, orzamento de compra | Ningún |
 | Pedido de venda | `Qty reserved` |
 | Orde de compra | `Qty on order` |
-| Nota de entrega | `Qty on hand` baixa, `Qty to deliver` baixa |
-| Recibo de mercadorías | `Qty on hand` sobe, `Qty to receive` baixa |
+| Nota de entrega | `Qty on hand` baixa. `Qty to deliver` baixa, ou `Qty to invoice` sobe se as mercadorías aínda non están facturadas |
+| Recibo de mercadorías | `Qty on hand` sobe. `Qty to receive` baixa, ou `Qty awaiting invoice` sobe se as mercadorías aínda non están facturadas |
 | Transferencia de inventario | `Qty on hand` móvese entre localizacións |
 
 Consulta [As cantidades que controla Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opcións:
 | `Rounding` | A diferenza de arredondamento, a `Rounding expense` |
 | `Withholding tax` | Debe `Withholding tax receivable` (cliente), Haber `Accounts receivable`, polo importe retido |
 
-Cantidades: `Qty owned` baixa. `Qty to deliver` sobe, ou `Qty on hand` baixa se está marcado `Also acts as delivery note`.
+Cantidades: `Qty owned` baixa. `Qty to deliver` sobe, ou `Qty on hand` baixa se está marcado `Also acts as delivery note`. Se as mercadorías se entregaron antes da factura, `Qty to invoice` baixa e `Qty to deliver` non cambia.
 
 ### Nota de crédito
 
@@ -145,7 +145,7 @@ Opcións:
 | `Freight-in` | O importe do transporte engádese ás liñas de inventario en proporción ao seu valor |
 | `Withholding tax` | Debe `Accounts payable`, Haber `Withholding tax payable` (provedor) |
 
-Cantidades: `Qty owned` sobe. `Qty to receive` sobe, ou `Qty on hand` sobe se está marcado `Also acts as goods receipt`.
+Cantidades: `Qty owned` sobe. `Qty to receive` sobe, ou `Qty on hand` sobe se está marcado `Also acts as goods receipt`. Se as mercadorías se recibiron antes da factura, `Qty awaiting invoice` baixa e `Qty to receive` non cambia.
 
 ### Nota de débito
 

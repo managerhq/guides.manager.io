@@ -1,7 +1,7 @@
 ---
 title: "每种交易的过账内容"
 description: "参考：Manager 从每种单据推导出的借方和贷方，包括税务、库存和外币方面的影响。"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager 保存的是单据，总账是从单据推导出来的。本页列出每种单据的过账内容。您可以用它来预测一张单据的影响、解释某个数字，或者在编写通过 [API](/admin/api/) 创建单据的软件时参考。
 
@@ -22,8 +22,8 @@ Manager 保存的是单据，总账是从单据推导出来的。本页列出每
 | 销售报价、采购报价 | 无 |
 | 销售订单 | `Qty reserved` |
 | 采购订单 | `Qty on order` |
-| 交货单 | `Qty on hand`减少，`Qty to deliver`减少 |
-| 收货单 | `Qty on hand`增加，`Qty to receive`减少 |
+| 交货单 | `Qty on hand`减少。`Qty to deliver`减少；如果货物尚未开票，则`Qty to invoice`增加 |
+| 收货单 | `Qty on hand`增加。`Qty to receive`减少；如果货物尚未开票，则`Qty awaiting invoice`增加 |
 | 库存转移 | `Qty on hand`在地址之间移动 |
 
 请参阅[Manager 跟踪的各种数量](/inventory/quantities/)。
@@ -91,7 +91,7 @@ Manager 保存的是单据，总账是从单据推导出来的。本页列出每
 | `Rounding` | 舍入差额过入`Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable`（客户），Cr `Accounts receivable`，金额为预扣的税额 |
 
-数量：`Qty owned`减少。`Qty to deliver`增加；如果勾选了`Also acts as delivery note`，则`Qty on hand`减少。
+数量：`Qty owned`减少。`Qty to deliver`增加；如果勾选了`Also acts as delivery note`，则`Qty on hand`减少。如果货物在开票之前已经交货，则`Qty to invoice`减少，`Qty to deliver`不变。
 
 ### 贷记单据
 
@@ -145,7 +145,7 @@ Manager 保存的是单据，总账是从单据推导出来的。本页列出每
 | `Freight-in` | 运费金额按各库存行的价值比例分摊到这些行上 |
 | `Withholding tax` | Dr `Accounts payable`，Cr `Withholding tax payable`（供应商） |
 
-数量：`Qty owned`增加。`Qty to receive`增加；如果勾选了`Also acts as goods receipt`，则`Qty on hand`增加。
+数量：`Qty owned`增加。`Qty to receive`增加；如果勾选了`Also acts as goods receipt`，则`Qty on hand`增加。如果货物在开票之前已经收到，则`Qty awaiting invoice`减少，`Qty to receive`不变。
 
 ### 借记单据
 

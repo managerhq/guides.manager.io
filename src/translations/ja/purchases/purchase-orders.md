@@ -2,7 +2,7 @@
 title: "購入見積もり、購入注文、商品受領"
 navTitle: "注文と商品受領"
 description: "供給業者に価格を問い合わせ、注文を出し、商品の到着を請求書とは別に記録します。"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 この3つの書類は、購入請求書の前後で使うものです。いずれも勘定には影響しません。
 
@@ -50,10 +50,20 @@ sourceHash: "a1ae255f2e3c"
 | `Order Amount` | 注文の金額 |
 | `Invoice Amount` | この注文にリンクされた購入請求書の合計 |
 | `Invoice Status` | `Uninvoiced`、`Partially Invoiced`または`Invoiced` |
-| `Qty on order` | 在庫品目の場合：これから届く数量 |
-| `Delivery Status` | `Qty on order`がゼロでない間は`Pending`、その後は`Delivered` |
+| `Qty on order` | 在庫品目の場合：まだ請求も受領もされていない数量 |
+| `Status` | `Pending`、`Completed`または`Cancelled` |
 
 在庫品目の購入注文は、その品目の`Qty on order`を増やします。これにより、誤って再発注してしまう前に、在庫が入荷予定であることが分かります。
+
+`Status`は、その注文にまだ対応が必要かどうかを示します。
+
+- `Pending`：注文の在庫品目のうち、請求も受領もされていないものがある間。
+- `Completed`：注文のすべての在庫品目が、請求または受領のいずれか早いほうを終えた時点から。
+- `Cancelled`：`Cancelled`にチェックを入れた場合。
+
+どちらか一方で足ります。それ以降、Managerは商品を注文ではなく供給業者について追跡するからです。請求済みでまだ受領していない商品は`Qty to receive`に表示されます。受領済みでまだ請求されていない商品は`Qty awaiting invoice`に表示されます。どちらも`Suppliers`タブと`Inventory Items`タブの列です。そのため、`Completed`の注文でも、商品または請求書がこれから届くことがあり、それはこれらの列で確認します。その理由については、[このような仕組みになっている理由](/inventory/quantities/#why-it-works-this-way)を参照してください。
+
+在庫品目のない注文は、リンクされた請求書の合計が`Order Amount`に達すると`Completed`になります。注文に在庫品目とそれ以外の行の両方がある場合、`Status`は在庫品目だけに従うので、`Invoice Status`も確認してください。
 
 購入注文の行には`Project`を指定できます。[プロジェクト](/accountants/divisions-and-projects/)タブには、請求されていない購入注文が発注済みの費用として表示されます。
 
@@ -91,12 +101,12 @@ sourceHash: "a1ae255f2e3c"
 | 注文と請求書のリンク | 購入注文と購入請求書 |
 | 行 | `Item`、`Qty` |
 
-商品受領は`Qty on hand`を増やし、`Qty to receive`を減らします。[Managerが追跡する数量](/inventory/quantities/)を参照してください。
+商品受領は`Qty on hand`を増やします。供給業者がその商品をすでに請求している場合は、`Qty to receive`を減らします。まだの場合は`Qty awaiting invoice`を増やし、これは購入請求書を入力すると再び減ります。[Managerが追跡する数量](/inventory/quantities/)を参照してください。
 
 ## 数量不足の納品
 
 供給業者が、注文した100個のうち80個を送ってきた場合。
 
-1. 80個の商品受領を入力します。`Qty on hand`が80増えます。
+1. 80個の商品受領を入力します。`Qty on hand`が80増え、請求書が入力されるまで`Qty awaiting invoice`は80と表示されます。
 2. 供給業者が100個すべてを請求した場合、残りが届くまで`Qty to receive`は20と表示されます。
 3. 供給業者が80個だけを請求した場合、注文は`Partially Invoiced`と表示され、`Qty on order`は20と表示されます。

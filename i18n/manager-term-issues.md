@@ -4689,3 +4689,22 @@ Reported by translators, but not in the term list at all, so the command cannot 
 `About`, `Change Data Folder...`, `Reset Data Folder`; the combined permission levels `View, Create`, `View, Create, Update`,
 `View, Create, Update, Delete`; the equation options `Assets - Liabilities = Equity`, `Assets = Liabilities + Equity`,
 `Assets = Equity + Liabilities`.
+
+## The inventory quantities added in December 2026
+
+`Qty awaiting invoice` has no translation in any language yet (it is in Manager's source, not in its translation
+files), so it shows in English on every translated page. `Qty to invoice` has no Gujarati translation.
+The interactive example uses the guides' own wording for both until Manager has one.
+
+`Qty to invoice`, checked with the term command:
+- Russian → "Кол-во": the same as Qty and Qty owned, so the formula for Qty owned reads "Кол-во = … + Кол-во".
+- Croatian → "Količina": the same as Qty.
+- Vietnamese → "Số lượng": the same as Qty.
+- Romanian → "Cantitate": the bare word "quantity" (Qty is "Cant.").
+- Bengali → "চালানের পরিমাণ": the same as Invoice Amount; reads as "invoice quantity".
+- Georgian → "ფაქტურის ოდენობა": reads as "invoice amount", and uses a different word for invoice from Invoice Amount ("ინვოისის თანხა").
+- Lithuanian → "Kiekis apmokėti": reads as "quantity to pay".
+- Nepali → "बीजक बनाउनुपर्ने परिमाण": reported as spelling "invoice" differently from the rest of the Nepali labels.
+
+In these languages the interactive example says "quantity to invoice" in plain words where the label alone would
+be ambiguous (Russian, Croatian, Vietnamese, Romanian), so it differs from the label shown in the guides.

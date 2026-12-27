@@ -1,7 +1,7 @@
 ---
 title: "Klienci"
 description: "Dodaj osoby i firmy, którym sprzedajesz z odroczonym terminem płatności, sprawdź, ile każda z nich jest winna, i wysyłaj wyciągi."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Klient w Managerze to ktoś, komu wystawiasz faktury i kto płaci później. Dla kogoś, kto płaci od ręki, nie trzeba zakładać klienta: zarejestruj [wpływ](/banking/receipts-and-payments/) (Manager nazywa go „Rachunek”) i wpisz nazwę płacącego.
 
@@ -49,6 +49,7 @@ Kolumny wybierzesz przyciskiem `Edit columns`. Najbardziej przydatne:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Puste, jeśli nie ustawiono limitu |
 | `Uninvoiced` | Czas rozliczeniowy i koszty do refakturowania dla klienta, których jeszcze nie zafakturowano. Kliknij, aby wystawić na nie fakturę |
 | `Qty to deliver` | Towary zafakturowane klientowi, ale jeszcze niedostarczone |
+| `Qty to invoice` | Towary dostarczone klientowi, ale jeszcze niezafakturowane |
 | `Withholding tax receivable` | Podatek, który klient potrącił z płatności i na który nie masz jeszcze zaświadczenia |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Ile dokumentów danego rodzaju ma klient. Kliknij liczbę, aby je zobaczyć |
 

@@ -1,7 +1,7 @@
 ---
 title: "Faharasa"
 description: "Maneno ya uhasibu na istilahi za Manager yenyewe, kila moja likielezwa kwa sentensi moja au mbili."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Istilahi zilizoandikwa kwa mtindo huu, `this style`, ni majina unayoyaona kwenye skrini ndani ya Manager.
 
@@ -163,11 +163,15 @@ Istilahi zilizoandikwa kwa mtindo huu, `this style`, ni majina unayoyaona kwenye
 
 **`Qty on hand`.** Vizio ulivyo navyo mkononi.
 
-**`Qty owned`.** Vizio vilivyo mali yako: vilivyopo, ukijumlisha vya kupokea na kutoa vya kupelekwa.
+**`Qty owned`.** Vizio vilivyo mali yako: vilivyopo, ukijumlisha vya kupokea, ukitoa vinavyosubiri ankara, ukitoa vya kupelekwa na ukijumlisha vya kuandaliwa ankara.
 
 **`Qty to deliver`.** Vizio vilivyotolewa ankara kwa wateja lakini bado havijakabidhiwa.
 
+**`Qty to invoice`.** Vizio vilivyokabidhiwa kwa wateja lakini bado havijatolewa ankara.
+
 **`Qty to receive`.** Vizio vilivyotolewa ankara na wasambazaji lakini bado havijawasili.
+
+**`Qty awaiting invoice`.** Vizio vilivyowasili kutoka kwa wasambazaji lakini bado havijatolewa ankara nao.
 
 **`Qty reserved`.** Vizio vilivyoahidiwa kwenye maombi ya kuuza bidhaa ambayo bado hayajatolewa ankara wala kufikishwa.
 

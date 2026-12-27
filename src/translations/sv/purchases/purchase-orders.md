@@ -2,7 +2,7 @@
 title: "Inköpsofferter, inköpsorder och godsmottagningar"
 navTitle: "Order och godsmottagningar"
 description: "Fråga leverantörer om priser, lägg beställningar och registrera att varorna har kommit, skilt från fakturan."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 De här tre dokumenten omger inköpsfakturan. Inget av dem påverkar din bokföring.
 
@@ -50,10 +50,20 @@ Aktivera `Purchase Orders`. Klicka på `New Purchase Order`, ange leverantören 
 | `Order Amount` | Orderns värde |
 | `Invoice Amount` | Summan av de inköpsfakturor som är länkade till ordern |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` eller `Invoiced` |
-| `Qty on order` | För lagerartiklar: det som ännu inte har kommit |
-| `Delivery Status` | `Pending` så länge `Qty on order` inte är noll, därefter `Delivered` |
+| `Qty on order` | För lagerartiklar: det som ännu varken har fakturerats eller tagits emot |
+| `Status` | `Pending`, `Completed` eller `Cancelled` |
 
 En inköpsorder för lagerartiklar ökar `Qty on order` för de varorna. Då ser du att varor är på väg innan du av misstag beställer en gång till.
+
+`Status` talar om ifall ordern fortfarande behöver din uppmärksamhet:
+
+- `Pending` så länge någon lagerartikel på ordern varken har fakturerats eller tagits emot.
+- `Completed` när varje lagerartikel på ordern antingen har fakturerats eller tagits emot, beroende på vilket som sker först.
+- `Cancelled` om du har markerat `Cancelled`.
+
+Det räcker med det ena, eftersom Manager därefter följer varorna för leverantören, inte för ordern. Varor som har fakturerats men ännu inte tagits emot visas i `Qty to receive`. Varor som har tagits emot men ännu inte fakturerats visas i `Qty awaiting invoice`. Båda är kolumner på flikarna `Suppliers` och `Inventory Items`. En order med statusen `Completed` kan alltså fortfarande ha varor eller en faktura som ska komma, och det är där du ska leta efter det. Skälen till detta finns i [Varför det fungerar så här](/inventory/quantities/#why-it-works-this-way).
+
+En order utan lagerartiklar får statusen `Completed` när de länkade fakturorna tillsammans uppgår till `Order Amount`. Om en order har både lagerartiklar och andra rader följer `Status` bara lagerartiklarna, så kontrollera `Invoice Status` också.
 
 Rader på en inköpsorder kan ha ett `Project`. Fliken [Projekt](/accountants/divisions-and-projects/) visar ofakturerade inköpsorder som åtaganden.
 
@@ -91,12 +101,12 @@ Aktivera `Goods Receipts`. Kopiera från inköpsordern eller fakturan, eller kli
 | Länkar till order och faktura | Inköpsordern och inköpsfakturan |
 | Rader | `Item`, `Qty` |
 
-Den ökar `Qty on hand` och minskar `Qty to receive`. Se [De kvantiteter Manager håller reda på](/inventory/quantities/).
+Den ökar `Qty on hand`. Om leverantören redan har fakturerat varorna minskar den `Qty to receive`. Om inte ökar den `Qty awaiting invoice`, som minskar igen när du registrerar inköpsfakturan. Se [De kvantiteter Manager håller reda på](/inventory/quantities/).
 
 ## Delleveranser
 
 Leverantören skickar 80 av 100 beställda.
 
-1. Godsmottagning på 80. `Qty on hand` ökar med 80.
+1. Godsmottagning på 80. `Qty on hand` ökar med 80, och `Qty awaiting invoice` visar 80 tills fakturan registreras.
 2. Om leverantören fakturerar alla 100 visar `Qty to receive` 20 tills resten kommer.
 3. Om leverantören bara fakturerar 80 visar ordern `Partially Invoiced` och `Qty on order` visar 20.

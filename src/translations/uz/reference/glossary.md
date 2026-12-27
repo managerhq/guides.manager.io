@@ -1,7 +1,7 @@
 ---
 title: "Atamalar lug'ati"
 description: "Buxgalteriya so'zlari va Manager'ning o'z atamalari, har biri bir-ikki jumlada tushuntirilgan."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 `this style` ko'rinishida yozilgan atamalar Manager ekranida ko'radigan nomlaringizdir.
 
@@ -163,11 +163,15 @@ sourceHash: "d3977723109e"
 
 **`Qty on hand` (qo'ldagi).** Jismonan qo'lingizda turgan birliklar. Manager o'zbek tilida bu ustunni ham, egalikdagi va sotuvga bo'sh miqdor ustunlarini ham bir xil nom bilan, «Mavjud miqdor» deb ko'rsatadi, shuning uchun qo'llanmalarda nomdan keyin qavs ichida qaysi biri ekani yozilgan.
 
-**`Qty owned` (egalikdagi).** Sizga tegishli birliklar: qo'ldagi miqdorga qabul qilinadigani qo'shiladi va yetkazib beriladigani ayiriladi.
+**`Qty owned` (egalikdagi).** Sizga tegishli birliklar: qo'ldagi miqdorga qabul qilinadigani qo'shiladi, faktura kutilayotgani ayiriladi, yetkazib beriladigani ayiriladi va faktura yoziladigani qo'shiladi.
 
 **`Qty to deliver`.** Mijozlarga hisob-faktura yozilgan, lekin hali topshirilmagan birliklar.
 
+**`Qty to invoice`.** Mijozlarga topshirilgan, lekin hali hisob-faktura yozilmagan birliklar.
+
 **`Qty to receive`.** Ta'minotchilar hisob-faktura yozgan, lekin hali yetib kelmagan birliklar.
+
+**`Qty awaiting invoice`.** Ta'minotchilardan yetib kelgan, lekin ular hali hisob-faktura yozmagan birliklar.
 
 **`Qty reserved`.** Hali hisob-faktura yozilmagan va yetkazib berilmagan sotish buyurtmalarida va'da qilingan birliklar.
 

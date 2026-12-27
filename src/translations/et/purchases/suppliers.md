@@ -1,7 +1,7 @@
 ---
 title: "Tarnijad"
 description: "Lisa ettevõtted, kellelt ostad maksetähtajaga, ja jälgi, kui palju sa igaühele võlgned."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Tarnija on Manageris keegi, kes saadab sulle arveid, mille tasud hiljem. Tarnija kirjet ei ole vaja asjade jaoks, mille eest maksad kohe: kirjenda [tasumine](/banking/receipts-and-payments/) ja sisesta nimi käsitsi.
 
@@ -35,6 +35,7 @@ Tehingutega tarnijat ei saa kustutada, sest tehingud jääksid tarnijata. Märgi
 | `Status` | `Paid`, kui saldo on null, `Unpaid`, kui sina võlgned tarnijale, `Overpaid`, kui tarnija võlgneb sulle |
 | `Available credit` | `Credit limit` miinus `Accounts payable` |
 | `Qty to receive` | Kaup, mille kohta tarnija on arve esitanud, kuid mis ei ole veel saabunud |
+| `Qty awaiting invoice` | Kaup, mis on saabunud, kuid mille kohta tarnija ei ole arvet esitanud |
 | `Withholding tax payable` | Maks, mille pidasid tarnijale tehtud maksetelt kinni ja mille oled veel maksuhaldurile võlgu |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Mitu igaüht on. Klõpsa, et neid näha |
 

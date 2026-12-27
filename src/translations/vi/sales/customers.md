@@ -1,7 +1,7 @@
 ---
 title: "Khách hàng"
 description: "Thêm những cá nhân và doanh nghiệp mà bạn bán chịu, xem mỗi khách hàng đang nợ bao nhiêu và gửi bản kê công nợ."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Trong Manager, khách hàng là người mà bạn gửi hóa đơn và họ thanh toán sau. Bạn không cần tạo hồ sơ khách hàng cho người trả tiền ngay: chỉ cần ghi một [phiếu thu](/banking/receipts-and-payments/) và gõ tên của họ.
 
@@ -49,6 +49,7 @@ Dùng `Edit columns` để chọn cột. Những cột hữu ích nhất:
 | `Available credit` | `Credit limit` trừ `Accounts receivable`. Để trống nếu chưa đặt hạn mức |
 | `Uninvoiced` | Thời gian tính phí và chi phí chi hộ cho khách hàng mà bạn chưa lập hóa đơn. Bấm vào để lập hóa đơn |
 | `Qty to deliver` | Hàng bạn đã lập hóa đơn cho khách hàng nhưng chưa giao |
+| `Qty to invoice` | Hàng bạn đã giao cho khách hàng nhưng chưa lập hóa đơn |
 | `Withholding tax receivable` | Thuế mà khách hàng đã khấu trừ khi thanh toán và bạn đang chờ chứng từ khấu trừ |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Khách hàng có bao nhiêu chứng từ mỗi loại. Bấm vào một con số để xem chúng |
 

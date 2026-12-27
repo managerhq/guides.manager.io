@@ -1,7 +1,7 @@
 ---
 title: "O que cada transação lança"
 description: "Referência: os débitos e créditos que o Manager deriva de cada tipo de documento, incluindo os efeitos de impostos, inventário e moeda estrangeira."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 O Manager guarda documentos e deriva deles o razão geral. Esta página indica o que cada documento lança. Utilize-a para prever o efeito de um documento, para explicar um valor ou ao escrever software que cria documentos através da [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Estes documentos registam intenções ou movimentos físicos. Nunca afetam o sal
 | Orçamento de vendas, requisição de compra | Nenhum |
 | Encomenda de vendas | `Qty reserved` |
 | Ordem de compra | `Qty on order` |
-| Nota de entrega | `Qty on hand` diminui, `Qty to deliver` diminui |
-| Recibo de mercadorias | `Qty on hand` aumenta, `Qty to receive` diminui |
+| Nota de entrega | `Qty on hand` diminui. `Qty to deliver` diminui, ou `Qty to invoice` aumenta se as mercadorias ainda não estiverem faturadas |
+| Recibo de mercadorias | `Qty on hand` aumenta. `Qty to receive` diminui, ou `Qty awaiting invoice` aumenta se as mercadorias ainda não estiverem faturadas |
 | Transferência de inventário | `Qty on hand` passa de uma localização para outra |
 
 Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opções:
 | `Rounding` | A diferença de arredondamento em `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (cliente), Cr `Accounts receivable`, pelo valor retido |
 
-Quantidades: `Qty owned` diminui. `Qty to deliver` aumenta, ou `Qty on hand` diminui se `Also acts as delivery note` estiver marcado.
+Quantidades: `Qty owned` diminui. `Qty to deliver` aumenta, ou `Qty on hand` diminui se `Also acts as delivery note` estiver marcado. Se as mercadorias foram entregues antes da fatura, `Qty to invoice` diminui e `Qty to deliver` não se altera.
 
 ### Nota de crédito
 
@@ -145,7 +145,7 @@ Opções:
 | `Freight-in` | O valor do frete é acrescentado às linhas de inventário na proporção do respetivo valor |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (fornecedor) |
 
-Quantidades: `Qty owned` aumenta. `Qty to receive` aumenta, ou `Qty on hand` aumenta se `Also acts as goods receipt` estiver marcado.
+Quantidades: `Qty owned` aumenta. `Qty to receive` aumenta, ou `Qty on hand` aumenta se `Also acts as goods receipt` estiver marcado. Se as mercadorias foram recebidas antes da fatura, `Qty awaiting invoice` diminui e `Qty to receive` não se altera.
 
 ### Nota de débito
 

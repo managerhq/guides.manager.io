@@ -2,7 +2,7 @@
 title: "購貨報價單、購貨訂單及貨物收據"
 navTitle: "訂單及貨物收據"
 description: "向供應商查詢價格、發出訂單，以及在發票以外另行記錄貨物送達。"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 這三種單據圍繞着購貨發票，但全都不影響你的賬目。
 
@@ -50,10 +50,20 @@ sourceHash: "a1ae255f2e3c"
 | `Order Amount` | 訂單的價值 |
 | `Invoice Amount` | 與訂單連結的購貨發票總額 |
 | `Invoice Status` | `Uninvoiced`、`Partially Invoiced`或`Invoiced` |
-| `Qty on order` | 適用於存貨項目：尚未送到的數量 |
-| `Delivery Status` | `Qty on order`不是零時為`Pending`，之後為`Delivered` |
+| `Qty on order` | 適用於存貨項目：既未開發票又未收貨的數量 |
+| `Status` | `Pending`、`Completed`或`Cancelled` |
 
 存貨項目的購貨訂單會增加這些項目的`Qty on order`，讓你知道有貨正在途中，以免誤把同樣的貨再訂一次。
+
+`Status`告訴你訂單是否仍需要跟進：
+
+- `Pending`：訂單上仍有存貨項目既未開發票又未收貨。
+- `Completed`：訂單上的每個存貨項目都已開發票或已收貨，以較早者為準。
+- `Cancelled`：你已剔選`Cancelled`。
+
+兩者之一已經足夠，因為從那時起，Manager 會按供應商而不是按訂單來記錄這些貨物。已開發票但尚未收到的貨物顯示在`Qty to receive`中。已收到但尚未開發票的貨物顯示在`Qty awaiting invoice`中。兩者都是`Suppliers`和`Inventory Items`標籤頁上的欄。所以狀況為`Completed`的訂單仍可能有貨物或發票未到，要到那裏去找。背後的原因，請參閱[為甚麼這樣運作](/inventory/quantities/#why-it-works-this-way)。
+
+沒有存貨項目的訂單，在與它連結的發票合計達到`Order Amount`時即為`Completed`。如果訂單既有存貨項目又有其他行，`Status`只跟隨存貨項目，所以也要查看`Invoice Status`。
 
 購貨訂單的行可以指定`Project`。[項目](/accountants/divisions-and-projects/)標籤頁會把尚未開發票的購貨訂單顯示為已承擔成本。
 
@@ -91,12 +101,12 @@ sourceHash: "a1ae255f2e3c"
 | 訂單及發票連結 | 購貨訂單及購貨發票 |
 | 行 | `Item`、`Qty` |
 
-它會增加`Qty on hand`，並減少`Qty to receive`。請參閱 [Manager 記錄的各種數量](/inventory/quantities/)。
+它會增加`Qty on hand`。如果供應商已就這些貨物開發票，它會減少`Qty to receive`。如果還未開，它會增加`Qty awaiting invoice`，到你輸入購貨發票時這個數量會再減少。請參閱 [Manager 記錄的各種數量](/inventory/quantities/)。
 
 ## 送貨不足
 
 你訂了 100 件，供應商只送來 80 件。
 
-1. 輸入 80 件的貨物收據。`Qty on hand`增加 80。
+1. 輸入 80 件的貨物收據。`Qty on hand`增加 80，而`Qty awaiting invoice`會顯示 80，直至輸入發票。
 2. 如果他們按 100 件全數開發票，`Qty to receive`會顯示 20，直至餘下的貨物送達。
 3. 如果他們只按 80 件開發票，訂單會顯示`Partially Invoiced`，而`Qty on order`會顯示 20。

@@ -1,8 +1,8 @@
 ---
 title: "Manager kuzatadigan miqdorlar"
 navTitle: "Miqdor turlari"
-description: "Qo'ldagi miqdor, egalikdagi miqdor, yetkazib beriladigan miqdor, qabul qilib olinadigan miqdor, zaxiralangan miqdor va boshqalar. Har biri nimani anglatadi, uni nima o'zgartiradi va sinab ko'rish uchun simulyator."
-sourceHash: "7a78d14c9cc2"
+description: "Qo'ldagi miqdor, egalikdagi miqdor, yetkazib beriladigan miqdor, faktura uchun miqdor, qabul qilib olinadigan miqdor, zaxiralangan miqdor va boshqalar. Har biri nimani anglatadi, uni nima o'zgartiradi va sinab ko'rish uchun simulyator."
+sourceHash: "41f0388ef16c"
 ---
 Ko'pchilik ombor tizimlari har bir buyum uchun bitta raqam yuritadi: nechta borligini. Manager bir nechta raqam yuritadi, chunki «bizda nechta bor?» degan savolning bittadan ko'p to'g'ri javobi bor.
 
@@ -16,6 +16,8 @@ Aytaylik, kecha mijozga 10 ta stul uchun hisob-faktura yozdingiz, stullar esa ha
 
 Ikki savol orasidagi farq yana ikkita raqam beradi: sizga tegishli, lekin hali yetib kelmagan tovar va tokchangizda turgan, lekin endi sizniki bo'lmagan tovar.
 
+Farq teskari tomonga ham bo'lishi mumkin, ya'ni tovar hisob-fakturadan oldin harakatlanganda: tokchangizda turgan, lekin hali sizniki bo'lmagan tovar va chiqib ketgan, lekin hali sizniki bo'lgan tovar. Bu yana ikkita raqam beradi.
+
 ## Miqdor ustunlari
 
 Ularni ko'rsatish uchun `Inventory Items` yorlig'ida `Edit columns` (ustunlarni tahrirlash, ekranda kirill yozuvida) tugmasini bosing. Manager o'zbek tilida bu ustunlardan uchtasini bir xil nom bilan, «Mavjud miqdor» deb ko'rsatadi. Shuning uchun qo'llanmalarda ulardan keyin qavs ichida qaysi biri ekani yozilgan: qo'ldagi (jismonan sizda turgani), egalikdagi (sizga tegishlisi) yoki sotuvga bo'sh (yangi mijozga hali va'da qilsa bo'ladigani).
@@ -24,8 +26,10 @@ Ularni ko'rsatish uchun `Inventory Items` yorlig'ida `Edit columns` (ustunlarni 
 |---|---|---|
 | `Qty on hand` (qo'ldagi) | Amalda sizning qo'lingizda turgani | Qabul qilingan tovardan yetkazib berilgan tovar ayiriladi |
 | `Qty to receive` | Sizga hisob-faktura yozilgan, lekin tovar hali kelmagan | Xarid hisob-fakturalaridan tovar tushumlari ayiriladi |
+| `Qty awaiting invoice` | Tovar kelgan, lekin ta'minotchi sizga hali hisob-faktura yozmagan | Tovar tushumlaridan xarid hisob-fakturalari ayiriladi |
 | `Qty to deliver` | Siz hisob-faktura yozgansiz, lekin tovarni hali topshirmagansiz | Savdo hisob-fakturalaridan yetkazib berish qaydnomalari ayiriladi |
-| `Qty owned` (egalikdagi) | Sizga tegishli bo'lgani | `Qty on hand` (qo'ldagi) + `Qty to receive` − `Qty to deliver` |
+| `Qty to invoice` | Siz tovarni topshirgansiz, lekin hali hisob-faktura yozmagansiz | Yetkazib berish qaydnomalaridan savdo hisob-fakturalari ayiriladi |
+| `Qty owned` (egalikdagi) | Sizga tegishli bo'lgani | `Qty on hand` (qo'ldagi) + `Qty to receive` − `Qty awaiting invoice` − `Qty to deliver` + `Qty to invoice` |
 | `Qty reserved` | Hali hisob-faktura yozilmagan va yetkazib berilmagan sotish buyurtmalari bo'yicha va'da qilingani | Sotish buyurtmalaridan |
 | `Qty available` (sotuvga bo'sh) | Yangi mijozga hali va'da qila oladiganingiz | `Qty on hand` (qo'ldagi) − `Qty to deliver` − `Qty reserved` |
 | `Qty on order` | Hali hisob-faktura yozilmagan va qabul qilinmagan xarid buyurtmalaridagi miqdor | Xarid buyurtmalaridan |
@@ -33,15 +37,25 @@ Ularni ko'rsatish uchun `Inventory Items` yorlig'ida `Edit columns` (ustunlarni 
 | `Qty desired` | Saqlab turmoqchi bo'lgan zaxira darajangiz | Buyumda belgilangan qayta buyurtma nuqtasi |
 | `Qty to order` | Istalgan darajaga qaytish uchun nechta sotib olish kerakligi | `Qty desired` − `Qty to be available`, agar bu noldan katta bo'lsa |
 
-Eslab qolish kerak bo'lgani:
+`Qty to deliver` va `Qty to invoice` har bir mijoz bo'yicha yuritiladigan bitta qoldiqning ikki tomonidir: savdo hisob-fakturalaridan yetkazib berish qaydnomalari ayiriladi. Mijozga yetkazib berganingizdan ko'proq hisob-faktura yozilgan bo'lsa, farq `Qty to deliver` bo'ladi. Hisob-faktura yozganingizdan ko'proq yetkazib bergan bo'lsangiz, u `Qty to invoice` bo'ladi. Bitta mijozda bir buyum bo'yicha ikkalasi bir vaqtda bo'lmaydi.
+
+`Qty to receive` va `Qty awaiting invoice` har bir ta'minotchi bo'yicha xuddi shunday ishlaydi.
+
+Qoldiq har bir mijoz va har bir ta'minotchi bo'yicha alohida yuritilgani uchun biri boshqasini qoplamaydi. Agar bir mijozga 10 ta stul yetkazib berishingiz kerak bo'lsa va boshqasiga hisob-faktura yozmasdan 4 ta stul yetkazib bergan bo'lsangiz, buyumda `Qty to deliver` 10, `Qty to invoice` esa 4 ko'rinadi.
+
+Hisob-faktura doim birinchi keladigan holat uchun eslab qolish kerak bo'lgani:
 
 **Egalikdagi miqdor = Qo'ldagi miqdor + Qabul qilib olinadigan miqdor − Yetkazib beriladigan miqdor**
+
+To'liq ko'rinishi, tovar hisob-fakturadan oldin ham harakatlanadigan holat uchun:
+
+**Egalikdagi miqdor = Qo'ldagi miqdor + Qabul qilib olinadigan miqdor − Faktura kutilayotgan miqdor − Yetkazib beriladigan miqdor + Faktura uchun miqdor**
 
 ## Sinab ko'ring
 
 Bitta buyum uchun hujjatlarni qayd eting va raqamlarni kuzating.
 
-Misol eng muhim to'rtta hujjat va to'rtta miqdor bilan boshlanadi. Xarid hisob-fakturasi, tovar tushumi, savdo hisob-fakturasi va yetkazib berish qaydnomasini bosing, so'ng ularni tartibsiz sinab ko'ring: hisob-faktura yozishdan oldin yetkazib bering yoki tovar kelishidan oldin hisob-faktura kiriting.
+Misol eng muhim to'rtta hujjat va to'rtta miqdor bilan boshlanadi. Xarid hisob-fakturasi, tovar tushumi, savdo hisob-fakturasi va yetkazib berish qaydnomasini bosing, so'ng ularni tartibsiz sinab ko'ring: hisob-faktura yozishdan oldin yetkazib bering yoki ta'minotchi sizga hisob-faktura yozishidan oldin tovarni qabul qiling. `Qty to invoice` va `Qty awaiting invoice` misolda birinchi marta kerak bo'lganda paydo bo'ladi.
 
 Bu tushunarli bo'lgach, misolning yuqorisidagi «+ Qo'shish» tugmasi yordamida avval zaxirani bir qadamda harakatlantiradigan hisob-fakturalarni, keyin buyurtmalarni, so'ng qayta buyurtma berishni qo'shing.
 
@@ -73,9 +87,35 @@ Bu tushunarli bo'lgach, misolning yuqorisidagi «+ Qo'shish» tugmasi yordamida 
 
 Naqd savdo va naqd xaridlar tovarni darhol harakatlantiradi: mijoz tovarni o'zi olib chiqib ketganda «yetkazib beriladi» bosqichi bo'lmaydi.
 
+### Tovar hisob-fakturadan oldin harakatlanganda
+
+Yuqoridagi jadval hisob-faktura birinchi keladi deb faraz qiladi. Tovar birinchi harakatlansa, juftlikdagi ikkinchi miqdor o'zgaradi:
+
+| Hujjat | Nima o'zgaradi |
+|---|---|
+| Hali hisob-faktura yozilmagan tovar uchun yetkazib berish qaydnomasi | `Qty to invoice` +q, `Qty to deliver` esa o'zgarmaydi |
+| Allaqachon yetkazib berilgan tovar uchun savdo hisob-fakturasi | `Qty to invoice` −q, `Qty to deliver` esa o'zgarmaydi |
+| Hali hisob-faktura yozilmagan tovar uchun tovar tushumi | `Qty awaiting invoice` +q, `Qty to receive` esa o'zgarmaydi |
+| Allaqachon qabul qilingan tovar uchun xarid hisob-fakturasi | `Qty awaiting invoice` −q, `Qty to receive` esa o'zgarmaydi |
+
+Egalikdagi va qo'ldagi miqdorlar yuqoridagi jadvaldagidek o'zgaradi.
+
+Manager hisob-fakturalar bilan tovar harakatlarini hujjatma-hujjat emas, mijoz va buyum yoki ta'minotchi va buyum bo'yicha solishtiradi. Savdo hisob-fakturasida yetkazib berish qaydnomasi ko'rsatilishi shart emas, ularning hech biri sotish buyurtmasiga bog'lanishi ham shart emas.
+
+Bitta hujjat ikkalasini ham qisman bajarishi mumkin. Agar mijozga hali sizda turgan 6 ta stul uchun hisob-faktura yozilgan bo'lsa va siz 10 ta yetkazib bersangiz, `Qty to deliver` 6 taga kamayadi, `Qty to invoice` esa 4 taga oshadi.
+
 ### Buyurtmalar qanday yopiladi
 
-Buyurtma qatori hisob-faktura yozilishi **yoki** yetkazib berilishi bilan, qaysi biri oldin sodir bo'lsa, zaxiralangan yoki buyurtmadagi miqdor sifatida hisoblanmay qo'yadi. Shundan boshlab miqdor `Qty to deliver` yoki `Qty to receive` ustunida kuzatiladi yoki shunchaki yo'qoladi.
+Buyurtma qatori hisob-faktura yozilishi **yoki** yetkazib berilishi bilan, qaysi biri oldin sodir bo'lsa, zaxiralangan yoki buyurtmadagi miqdor sifatida hisoblanmay qo'yadi. Shundan boshlab miqdor buyurtma bo'yicha emas, mijoz yoki ta'minotchi bo'yicha kuzatiladi yoki shunchaki yo'qoladi:
+
+| Avval nima sodir bo'ldi | Miqdor qayerga o'tadi |
+|---|---|
+| Savdo hisob-fakturasi | `Qty to deliver`, yetkazib bermaguningizcha |
+| Yetkazib berish qaydnomasi | `Qty to invoice`, hisob-faktura yozmaguningizcha |
+| Xarid hisob-fakturasi | `Qty to receive`, tovar kelmaguncha |
+| Tovar tushumi | `Qty awaiting invoice`, ta'minotchi sizga hisob-faktura yozmaguncha |
+
+Shuning uchun buyurtmani yopishga ikkisidan biri yetarli. Qaysi yarmi hali oldinda bo'lmasin, uni eslatib turadigan miqdor bor.
 
 Bu ishlashi uchun hisob-faktura yoki yetkazib berish qaydnomasi buyurtmaga bog'langan bo'lishi kerak. Uni buyurtmadan `Copy to` orqali yaratsangiz yoki uning shaklida buyurtmani tanlasangiz, u bog'langan bo'ladi.
 
@@ -115,6 +155,16 @@ Siz stul sotasiz. Zaxirada hech narsa yo'q.
 
 4-qadamdan keyin `Qty available` (sotuvga bo'sh) 12 ga teng: yigirmatasi tokchada, sakkiztasi va'da qilingan. 5-qadamdan keyin u hali ham 12: yigirmatasi tokchada, sakkiztasi mijozga tegishli.
 
+Xuddi shu savdo, lekin tovar birinchi chiqib ketadi. 1–4-qadamlar yuqoridagidek.
+
+| Qadam | Hujjat | Qo'lda | Yetkazib beriladi | Faktura yoziladi | Egalikda | Zaxiralangan |
+|---|---|--:|--:|--:|--:|--:|
+| 4 | 8 talik sotish buyurtmasi | 20 | 0 | 0 | 20 | 8 |
+| 5 | Buyurtmaga bog'langan 8 talik yetkazib berish qaydnomasi | 12 | 0 | 8 | 20 | 0 |
+| 6 | 8 talik savdo hisob-fakturasi | 12 | 0 | 0 | 12 | 0 |
+
+5-qadamdan keyin stullar chiqib ketgan, buyurtma endi hech narsani zaxiralamaydi, siz esa hali ham 20 tasiga egasiz: `Qty to invoice` ustunidagi sakkiztasi hisob-faktura yozmaguningizcha sizniki.
+
 ## Tafsilotlarga o'tish
 
 Har bir miqdor havoladir.
@@ -124,13 +174,39 @@ Har bir miqdor havoladir.
 | `Qty on hand` (qo'ldagi) | Har bir ombor joyidagi miqdor, so'ng operatsiyalar |
 | `Qty owned` (egalikdagi) | Buyum bo'yicha har bir operatsiya, o'sib boruvchi jami bilan |
 | `Qty to deliver` | Qaysi mijozlar kutayotgani |
+| `Qty to invoice` | Qaysi mijozlarda siz hali hisob-faktura yozmagan tovar borligi |
 | `Qty to receive` | Qaysi ta'minotchilar hali yetkazib bermagani |
+| `Qty awaiting invoice` | Qaysi ta'minotchilar sizga hali hisob-faktura yozmagani |
 | `Qty reserved` | Sotish buyurtmalari |
 | `Qty on order` | Xarid buyurtmalari |
 
 ## Qayta buyurtma berish
 
 Buyumda `Reorder point` katakchasini belgilang va `Qty desired` maydonini kiriting. Ro'yxatga `Qty to order` ustunini qo'shing. Shu ustun bo'yicha saralang, shunda yo'ldagi zaxira ham, allaqachon va'da qilingan zaxira ham hisobga olingan xarid ro'yxati tayyor bo'ladi.
+
+## Nega bunday ishlaydi
+
+Manager hisob yuritishidagi uchta tanlovning sababini bilib qo'ygan ma'qul.
+
+### Buyurtmaga ikkisidan faqat biri kerak
+
+Buyurtma hisob-faktura ham yozilmaguncha, tovar ham yetkazib berilmaguncha ochiq turishi kerakdek tuyulishi mumkin. Manager uni ikkisidan birinchisidan keyin qo'yib yuboradi. Sabablari:
+
+- **Hamma ham ikkala hujjatdan foydalanmaydi.** Agar `Also acts as delivery note` ni belgilasangiz yoki yetkazib berishni umuman kuzatmasangiz, ikkalasini kutadigan qoida har bir buyurtmani abadiy ochiq qoldirgan bo'lardi.
+- **Buyurtmaga faqat bitta hujjat bog'lanishi kerak.** Ikkinchi yarmi mijoz va buyum bo'yicha topiladi, shuning uchun unda hech kim buyurtmani tanlamagan bo'lsa ham u hisobga olinadi.
+- **Hech narsa yo'qolmaydi.** Hali oldinda turgan yarmi unutilmaydi, u ko'chiriladi: savdoda `Qty to deliver` yoki `Qty to invoice` ga, xaridda `Qty to receive` yoki `Qty awaiting invoice` ga. Bu raqamlar ikkinchi hujjat kiritilmaguncha turadi.
+
+Demak, buyurtma bitta savolga javob beradi: unda hali hech kim hech narsa qilmagan narsa bormi? Mijozga hali nima berishingiz kerakligi yoki mijoz sizga hali nima berishi kerakligi mijoz haqidagi savoldir va Manager unga aynan o'sha yerda javob beradi.
+
+### Hisob-fakturalar va yetkazib berishlar birma-bir emas, buyum bo'yicha solishtiriladi
+
+Bir xil turdagi o'nta stul bir-birining o'rnini bosadi. Agar mijozga 10 tasini uch qatnovda yetkazib bergan bo'lsangiz va oy oxirida ularga bitta hisob-faktura yozsangiz, hisob-fakturaning qaysi qatori qaysi qatnovga to'g'ri kelishi ahamiyatsiz: 10 ta yetkazib berilgan va 10 taga hisob-faktura yozilgan bo'lsa, hech narsa ochiq qolmaydi.
+
+Shuning uchun savdo hisob-fakturasida uning yetkazib berish qaydnomalari ko'rsatilishi shart emas, ko'plab kichik yetkazib berishlar uchun yalpi hisob-faktura yozish ham qo'shimcha qadamlarsiz ishlaydi.
+
+### Har bir mijoz va har bir ta'minotchi alohida hisoblanadi
+
+Bir mijozga yetkazib berishingiz kerak bo'lgan tovar boshqa birovga yetkazib bergan tovaringiz bilan qoplanmaydi. Agar ikkalasi qo'shib yuborilsa, bir mijozga hali berilishi kerak bo'lgan 10 ta stul va boshqasiga hisob-fakturasiz yetkazib berilgan 10 ta stul qilinadigan ish yo'qdek ko'rinar edi, holbuki qilinadigan ish ikkita. Ta'minotchilar uchun ham xuddi shunday.
 
 ## Qo'ldagi miqdor manfiy bo'lsa
 

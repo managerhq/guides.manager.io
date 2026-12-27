@@ -1,7 +1,7 @@
 ---
 title: "Furnitorët"
 description: "Shtoni bizneset nga të cilat blini me kredi dhe mbani shënim sa i detyroheni secilit."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Furnitor në Manager është dikush që ju dërgon fatura të cilat i paguani më vonë. Për gjërat që i paguani në vend nuk ju duhet kartelë furnitori: regjistroni një [pagesë](/banking/receipts-and-payments/) dhe shkruani emrin.
 
@@ -35,6 +35,7 @@ Një furnitor që ka transaksione nuk mund të fshihet, sepse transaksionet do t
 | `Status` | `Paid` kur gjendja është zero, `Unpaid` kur i detyroheni ju atij, `Overpaid` kur ju detyrohet ai juve |
 | `Available credit` | `Credit limit` minus `Accounts payable` |
 | `Qty to receive` | Mallra që furnitori i ka faturuar, por që nuk kanë mbërritur ende |
+| `Qty awaiting invoice` | Mallra që kanë mbërritur, por që furnitori nuk i ka faturuar |
 | `Withholding tax payable` | Tatimi që keni mbajtur nga pagesat për furnitorin dhe që ia detyroheni ende administratës tatimore |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Sa ka nga secila. Klikoni për t'i parë |
 

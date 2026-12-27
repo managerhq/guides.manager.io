@@ -1,7 +1,7 @@
 ---
 title: "Founisè"
 description: "Ajoute biznis ou achte nan men yo sou kredi, epi swiv sa ou dwe chak nan yo."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Yon founisè nan Manager se yon moun ki voye fakti ba ou pou ou peye pita. Ou pa bezwen yon anrejistreman founisè pou bagay ou peye menm kote a: anrejistre yon [peman](/banking/receipts-and-payments/) epi tape non an.
 
@@ -35,6 +35,7 @@ Ou pa ka efase yon founisè ki gen tranzaksyon, paske tranzaksyon yo ta pèdi fo
 | `Status` | `Paid` lè balans lan se zewo, `Unpaid` lè ou dwe li, `Overpaid` lè se li ki dwe ou |
 | `Available credit` | `Credit limit` mwens `Accounts payable` |
 | `Qty to receive` | Machandiz founisè a deja faktire men ki poko rive |
+| `Qty awaiting invoice` | Machandiz ki rive men founisè a poko faktire |
 | `Withholding tax payable` | Taks ou te kenbe sou peman bay founisè a epi ou dwe otorite fiskal la toujou |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Konbyen ki genyen nan chak. Klike pou wè yo |
 

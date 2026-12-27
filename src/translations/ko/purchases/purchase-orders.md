@@ -2,7 +2,7 @@
 title: "구매 견적, 구매 주문, 상품 수령"
 navTitle: "주문과 상품 수령"
 description: "공급자에게 가격을 문의하고, 주문을 넣고, 상품 도착을 송장과 따로 기록합니다."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 이 세 가지 문서는 구매 송장의 앞뒤에 놓입니다. 어느 것도 계정에는 영향을 주지 않습니다.
 
@@ -50,10 +50,20 @@ sourceHash: "a1ae255f2e3c"
 | `Order Amount` | 주문 금액 |
 | `Invoice Amount` | 이 주문에 연결된 구매 송장의 합계 |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` 또는 `Invoiced` |
-| `Qty on order` | 재고항목용: 아직 들어오지 않은 수량 |
-| `Delivery Status` | `Qty on order` 값이 0이 아닌 동안에는 `Pending`, 그 후에는 `Delivered` |
+| `Qty on order` | 재고항목용: 아직 청구되지도 수령되지도 않은 수량 |
+| `Status` | `Pending`, `Completed` 또는 `Cancelled` |
 
 재고항목에 대한 구매 주문은 해당 항목의 `Qty on order` 값을 늘립니다. 이 값을 보면 재고가 들어올 예정임을 알 수 있어 실수로 다시 주문하는 일을 막을 수 있습니다.
+
+`Status` 열은 주문에 아직 신경 쓸 일이 남았는지 알려 줍니다.
+
+- `Pending`: 주문의 재고항목 중 청구되지도 수령되지도 않은 것이 하나라도 있는 동안.
+- `Completed`: 주문의 모든 재고항목이 청구되거나 수령된 뒤. 둘 중 먼저 일어나는 쪽을 기준으로 합니다.
+- `Cancelled`: `Cancelled` 항목에 체크한 경우.
+
+둘 중 하나만으로 충분합니다. 그때부터 Manager는 상품을 주문이 아니라 공급자를 기준으로 추적하기 때문입니다. 청구되었지만 아직 수령하지 않은 상품은 `Qty to receive` 열에 표시됩니다. 수령했지만 아직 청구되지 않은 상품은 `Qty awaiting invoice` 열에 표시됩니다. 둘 다 `Suppliers` 탭과 `Inventory Items` 탭에 있는 열입니다. 따라서 `Completed` 상태인 주문에도 아직 들어올 상품이나 송장이 남아 있을 수 있으며, 그것은 이 열들에서 확인합니다. 그 이유는 [이렇게 작동하는 이유](/inventory/quantities/#why-it-works-this-way)를 참조하세요.
+
+재고항목이 없는 주문은 연결된 송장의 합계가 `Order Amount` 금액에 이르면 `Completed` 상태가 됩니다. 주문에 재고항목과 다른 행이 함께 있으면 `Status` 열은 재고항목만 따르므로 `Invoice Status` 열도 확인하세요.
 
 구매 주문의 행에는 `Project` 필드를 지정할 수 있습니다. [프로젝트](/accountants/divisions-and-projects/) 탭은 아직 청구되지 않은 구매 주문을 약정 원가로 보여 줍니다.
 
@@ -91,12 +101,12 @@ sourceHash: "a1ae255f2e3c"
 | 주문 및 송장 연결 | 구매 주문과 구매 송장 |
 | 행 | `Item`, `Qty` |
 
-상품 수령은 `Qty on hand` 값을 늘리고 `Qty to receive` 값을 줄입니다. [Manager가 추적하는 수량](/inventory/quantities/)을 참조하세요.
+상품 수령은 `Qty on hand` 값을 늘립니다. 공급자가 그 상품을 이미 청구했다면 `Qty to receive` 값을 줄입니다. 그렇지 않다면 `Qty awaiting invoice` 값을 늘리며, 이 값은 구매 송장을 입력하면 다시 줄어듭니다. [Manager가 추적하는 수량](/inventory/quantities/)을 참조하세요.
 
 ## 일부만 납품된 경우
 
 100개를 주문했는데 공급자가 80개만 보냈습니다.
 
-1. 80개에 대한 상품 수령을 입력합니다. `Qty on hand` 값이 80 늘어납니다.
+1. 80개에 대한 상품 수령을 입력합니다. `Qty on hand` 값이 80 늘어나고, 송장을 입력할 때까지 `Qty awaiting invoice` 값이 80으로 표시됩니다.
 2. 공급자가 100개 전부를 청구하면, 나머지가 도착할 때까지 `Qty to receive` 값이 20으로 표시됩니다.
 3. 공급자가 80개만 청구하면, 주문에는 `Partially Invoiced` 상태가 표시되고 `Qty on order` 값은 20으로 표시됩니다.

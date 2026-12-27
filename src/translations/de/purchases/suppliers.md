@@ -1,7 +1,7 @@
 ---
 title: "Lieferanten"
 description: "Legen Sie die Unternehmen an, bei denen Sie auf Rechnung einkaufen, und behalten Sie im Blick, was Sie jedem einzelnen schulden."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Ein Lieferant ist in Manager jemand, der Ihnen Rechnungen schickt, die Sie später bezahlen. Für alles, was Sie sofort bezahlen, brauchen Sie keinen Lieferanten anzulegen: Erfassen Sie einen [Zahlungsausgang](/banking/receipts-and-payments/) und tippen Sie den Namen ein.
 
@@ -35,6 +35,7 @@ Ein Lieferant mit Geschäftsfällen lässt sich nicht löschen, weil die Geschä
 | `Status` | `Paid`, wenn der Saldo null ist, `Unpaid`, wenn Sie dem Lieferanten etwas schulden, `Overpaid`, wenn er Ihnen etwas schuldet |
 | `Available credit` | `Credit limit` abzüglich `Accounts payable` |
 | `Qty to receive` | Waren, die der Lieferant berechnet hat und die noch nicht eingetroffen sind |
+| `Qty awaiting invoice` | Waren, die eingetroffen sind, die der Lieferant aber noch nicht berechnet hat |
 | `Withholding tax payable` | Steuer, die Sie von Zahlungen an den Lieferanten einbehalten haben und der Finanzbehörde noch schulden |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Die jeweilige Anzahl. Ein Klick zeigt die Belege |
 

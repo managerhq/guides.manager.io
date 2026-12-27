@@ -1,7 +1,7 @@
 ---
 title: "Apa yang dipos oleh setiap transaksi"
 description: "Rujukan: debit dan kredit yang diterbitkan oleh Manager daripada setiap jenis dokumen, termasuk kesan cukai, inventori dan mata wang asing."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager menyimpan dokumen dan menerbitkan lejar am daripadanya. Halaman ini menyenaraikan apa yang dipos oleh setiap dokumen. Gunakannya untuk meramal kesan sesuatu dokumen, untuk menjelaskan sesuatu angka, atau semasa menulis perisian yang mencipta dokumen melalui [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Dokumen ini merekodkan niat atau pergerakan fizikal. Ia tidak sekali-kali menjej
 | Sebut harga jualan, sebut harga belian | Tiada |
 | Pesanan jualan | `Qty reserved` |
 | Pesanan belian | `Qty on order` |
-| Nota serahan | `Qty on hand` turun, `Qty to deliver` turun |
-| Resit barangan | `Qty on hand` naik, `Qty to receive` turun |
+| Nota serahan | `Qty on hand` turun. `Qty to deliver` turun, atau `Qty to invoice` naik jika barang itu belum diinvoiskan |
+| Resit barangan | `Qty on hand` naik. `Qty to receive` turun, atau `Qty awaiting invoice` naik jika barang itu belum diinvoiskan |
 | Pemindahan inventori | `Qty on hand` berpindah antara lokasi |
 
 Lihat [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Pilihan:
 | `Rounding` | Perbezaan penggenapan ke `Rounding expense` |
 | `Withholding tax` | Dt `Withholding tax receivable` (pelanggan), Kt `Accounts receivable`, bagi amaun yang ditahan |
 
-Kuantiti: `Qty owned` turun. `Qty to deliver` naik, atau `Qty on hand` turun jika `Also acts as delivery note` ditandakan.
+Kuantiti: `Qty owned` turun. `Qty to deliver` naik, atau `Qty on hand` turun jika `Also acts as delivery note` ditandakan. Jika barang itu diserahkan sebelum invois, `Qty to invoice` turun dan `Qty to deliver` tidak berubah.
 
 ### Nota kredit
 
@@ -145,7 +145,7 @@ Pilihan:
 | `Freight-in` | Amaun tambang ditambah kepada baris inventori mengikut nisbah nilainya |
 | `Withholding tax` | Dt `Accounts payable`, Kt `Withholding tax payable` (pembekal) |
 
-Kuantiti: `Qty owned` naik. `Qty to receive` naik, atau `Qty on hand` naik jika `Also acts as goods receipt` ditandakan.
+Kuantiti: `Qty owned` naik. `Qty to receive` naik, atau `Qty on hand` naik jika `Also acts as goods receipt` ditandakan. Jika barang itu diterima sebelum invois, `Qty awaiting invoice` turun dan `Qty to receive` tidak berubah.
 
 ### Nota debit
 

@@ -1,7 +1,7 @@
 ---
 title: "Qoraallada dhiibista"
 description: "Alaabta ka baxaysa goobtaada u diiwaangeli si ka gooni ah qaansheeg-u-samaynteeda."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Qoraal-dhiibis wuxuu taxaa alaabta macmiil loo dhiibay. Wuxuu leeyahay tirooyin, qiimayaalna ma leh. Alaabta ayuu la socdaa, macmiilkuna wuu saxiixaa.
 
@@ -40,7 +40,7 @@ Waxyaabaha ay tahay inaad ka ogaato foomka:
 
 - `Delivery address` waxaa la buuxiyaa oo keliya haddii macmiilku diiwaankiisa ku leeyahay `Delivery address`. Manager beddelkeeda ma isticmaalo cinwaanka biilka, sidaas darteed cinwaanka qor haddii goobtu madhan tahay.
 - Qoraal-dhiibis wuxuu alaab ka qaadaa hal goob kayd. Alaab laba goobood ka baxaysa waxay u baahan tahay laba qoraal-dhiibis.
-- Xiriirka amarka iibka ayaa Manager u suurtageliya inuu xisaabiyo `Delivery Status` ee amarka. `Copy to` ayaa xiriirrada kuu buuxiya. Haddii aad qoraal-dhiibis eber ka qorto, adigu dooro amarka iyo qaansheegta.
+- Xiriirka amarka iibka ayaa Manager u suurtageliya inuu sii daayo `Qty reserved` ee amarka oo uu xisaabiyo `Status` ee amarka. `Copy to` ayaa xiriirrada kuu buuxiya. Haddii aad qoraal-dhiibis eber ka qorto, adigu dooro amarka iyo qaansheegta.
 - `Custom title` wuxuu beddelaa magaca dukumentiga, tusaale ahaan “Liiska Xirmooyinka”.
 - Alaabta ka soo noqonaysa macmiilka: geli qoraal-dhiibis leh `Qty` taban oo la socda [ogeysiiska kredit-ka](/sales/credit-notes/), haddii aan ogeysiiska kredit-ka laga calaamadeyn `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Waxyaabaha ay tahay inaad ka ogaato foomka:
 Shay kasta oo kayd ah oo ku jira qoraalka:
 
 - `Qty on hand` hoos ayay u dhacdaa.
-- `Qty to deliver` hoos ayay u dhacdaa.
+- `Qty to deliver` hoos ayay u dhacdaa, haddii macmiilka horeba qaansheeg looga sameeyay alaabta.
+- `Qty to invoice` kor ayay u kacdaa, haddii aan weli looga samayn. Mar kale ayay hoos u dhacdaa marka aad qaansheeg uga samayso.
 
-`Qty owned` isma beddesho: lahaanshuhu wuxuu macmiilka ugu wareegay qaansheegta. Tan waxaa lagu sharxay tusaale aad ku ciyaari karto oo ku jira [Tirooyinka uu Manager la socdo](/inventory/quantities/).
+`Qty owned` isma beddesho: lahaanshuhu wuxuu macmiilka ugu wareegaa qaansheegta, ee ma aha dhiibista. Tan waxaa lagu sharxay tusaale aad ku ciyaari karto oo ku jira [Tirooyinka uu Manager la socdo](/inventory/quantities/).
 
 ## Eeg waxa weli dhiman in la dhiibo
 
 - Tabka `Customers`, tiirka `Qty to deliver`: guji tiro si aad u aragto alaabta.
 - Tabka `Inventory Items`, tiirka `Qty to deliver`: guji tiro si aad u aragto macaamiisha.
-- Tabka `Sales Orders`, tiirka `Delivery Status`.
+- Tabka `Sales Orders`, tiirka `Qty reserved`: alaabta ku jirta amarrada ee aan qaansheeg laga samayn lana dhiibin.
+
+## Eeg waxa weli dhiman in qaansheeg laga sameeyo
+
+Alaabta aad dhiibtay ka hor inta aadan qaansheeg ka samayn way fududahay in la illoobo. Manager wuu kuu sii muujiyaa:
+
+- Tabka `Customers`, tiirka `Qty to invoice`: guji tiro si aad u aragto alaabta.
+- Tabka `Inventory Items`, tiirka `Qty to invoice`: guji tiro si aad u aragto macaamiisha.

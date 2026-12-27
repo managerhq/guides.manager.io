@@ -1,7 +1,7 @@
 ---
 title: "Woordenlijst"
 description: "Boekhoudtermen en de eigen begrippen van Manager, elk in een of twee zinnen uitgelegd."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Termen in `this style` zijn namen die je in Manager op het scherm ziet.
 
@@ -163,11 +163,15 @@ Termen in `this style` zijn namen die je in Manager op het scherm ziet.
 
 **`Qty on hand`.** Eenheden die je fysiek in je bezit hebt.
 
-**`Qty owned`.** Eenheden die van jou zijn: aanwezig, plus te ontvangen, min te leveren.
+**`Qty owned`.** Eenheden die van jou zijn: aanwezig, plus te ontvangen, min in afwachting van factuur, min te leveren, plus te factureren.
 
 **`Qty to deliver`.** Eenheden die aan klanten zijn gefactureerd en nog niet zijn overhandigd.
 
+**`Qty to invoice`.** Eenheden die aan klanten zijn overhandigd en nog niet zijn gefactureerd.
+
 **`Qty to receive`.** Eenheden die door leveranciers zijn gefactureerd en nog niet zijn aangekomen.
+
+**`Qty awaiting invoice`.** Eenheden die van leveranciers zijn aangekomen en nog niet door hen zijn gefactureerd.
 
 **`Qty reserved`.** Eenheden die zijn toegezegd op verkooporders die nog niet zijn gefactureerd of geleverd.
 

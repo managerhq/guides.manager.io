@@ -1,7 +1,7 @@
 ---
 title: "Mỗi giao dịch hạch toán những gì"
 description: "Tra cứu: các khoản ghi Nợ và ghi Có mà Manager suy ra từ từng loại chứng từ, kể cả ảnh hưởng về thuế, hàng tồn kho và ngoại tệ."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager lưu các chứng từ và suy ra sổ cái từ chúng. Trang này liệt kê những gì mỗi chứng từ hạch toán. Hãy dùng nó để đoán trước ảnh hưởng của một chứng từ, để giải thích một con số, hoặc khi viết phần mềm tạo chứng từ qua [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Những chứng từ này ghi nhận ý định hoặc sự di chuyển thực t
 | Báo giá bán hàng, báo giá mua hàng | Không có |
 | Đơn đặt hàng bán | `Qty reserved` |
 | Đơn đặt hàng mua | `Qty on order` |
-| Phiếu giao hàng | `Qty on hand` giảm, `Qty to deliver` giảm |
-| Phiếu biên nhận | `Qty on hand` tăng, `Qty to receive` giảm |
+| Phiếu giao hàng | `Qty on hand` giảm. `Qty to deliver` giảm, hoặc `Qty to invoice` tăng nếu hàng chưa được lập hóa đơn |
+| Phiếu biên nhận | `Qty on hand` tăng. `Qty to receive` giảm, hoặc `Qty awaiting invoice` tăng nếu hàng chưa được lập hóa đơn |
 | Chuyển tồn kho | `Qty on hand` chuyển giữa các vị trí kho |
 
 Xem [Các loại số lượng Manager theo dõi](/inventory/quantities/).
@@ -91,7 +91,7 @@ Tùy chọn:
 | `Rounding` | Chênh lệch do làm tròn được ghi vào `Rounding expense` |
 | `Withholding tax` | Nợ `Withholding tax receivable` (khách hàng), Có `Accounts receivable`, với số tiền bị khấu trừ |
 
-Số lượng: `Qty owned` giảm. `Qty to deliver` tăng, hoặc `Qty on hand` giảm nếu `Also acts as delivery note` được đánh dấu.
+Số lượng: `Qty owned` giảm. `Qty to deliver` tăng, hoặc `Qty on hand` giảm nếu `Also acts as delivery note` được đánh dấu. Nếu hàng đã được giao trước hóa đơn, `Qty to invoice` giảm và `Qty to deliver` không thay đổi.
 
 ### Giấy báo có
 
@@ -145,7 +145,7 @@ Tùy chọn:
 | `Freight-in` | Số tiền cước vận chuyển được cộng vào các dòng hàng tồn kho theo tỷ lệ giá trị của chúng |
 | `Withholding tax` | Nợ `Accounts payable`, Có `Withholding tax payable` (nhà cung cấp) |
 
-Số lượng: `Qty owned` tăng. `Qty to receive` tăng, hoặc `Qty on hand` tăng nếu `Also acts as goods receipt` được đánh dấu.
+Số lượng: `Qty owned` tăng. `Qty to receive` tăng, hoặc `Qty on hand` tăng nếu `Also acts as goods receipt` được đánh dấu. Nếu hàng đã được nhận trước hóa đơn, `Qty awaiting invoice` giảm và `Qty to receive` không thay đổi.
 
 ### Phiếu ghi nợ
 

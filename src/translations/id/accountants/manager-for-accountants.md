@@ -1,7 +1,7 @@
 ---
 title: "Manager untuk akuntan"
 description: "Apa yang berbeda pada Manager jika Anda sudah memahami pembukuan berpasangan, dan mengapa dirancang demikian. Buku besar, akun pengontrol, akhir tahun, dan lainnya."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Jika Anda pernah menggunakan perangkat lunak akuntansi lain, sebagian besar Manager akan terasa akrab. Beberapa hal bekerja dengan cara berbeda, masing-masing dengan alasannya. Halaman ini menjelaskan apa saja hal itu dan apa yang Anda peroleh darinya, mengatakan terus terang di mana rancangan ini menyerahkan pekerjaan kepada Anda, dan menautkan ke rinciannya.
 
@@ -64,7 +64,13 @@ Ini langkah yang disengaja. Jika biaya dihitung ulang secara otomatis, pembelian
 
 Yang diminta dari Anda: jalankan secara teratur, dan sebelum membuat laporan. Sebelum Anda melakukannya, penjualan barang yang tidak memiliki biaya per unit memposting biaya pokok nol. Lihat [Penetapan biaya persediaan](/inventory/costing/).
 
-Kuantitas dilacak dalam dua dimensi, kepemilikan dan lokasi fisik, sehingga barang yang sudah difakturkan tetapi belum diserahkan dapat terlihat. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
+Kuantitas dilacak dalam dua dimensi, kepemilikan dan lokasi fisik, sehingga barang yang sudah difakturkan tetapi belum diserahkan dapat terlihat, begitu pula barang yang sudah diserahkan tetapi belum difakturkan.
+
+Kepemilikan mengikuti faktur, bukan perpindahan barang. Faktur penjualan memposting penjualan dan biaya pokok penjualan. Surat jalan tidak memposting apa pun. Karena itu, barang yang sudah Anda serahkan tetapi belum difakturkan tetap berada di `Inventory on hand` dan belum ada pendapatan yang dicatat untuknya. Di sisi pembelian, barang yang sudah Anda terima tetapi belum difakturkan kepada Anda tidak termasuk dalam `Inventory on hand` dan tidak ada utang yang dicatat.
+
+Ini penyederhanaan yang disengaja. Satu dokumen menentukan setiap posting, sehingga surat jalan atau penerimaan barang dapat dimasukkan, diubah, atau ditiadakan tanpa menggeser saldo akun, dan bisnis yang tidak pernah memakainya tetap memiliki pembukuan yang benar.
+
+Yang diminta dari Anda: jika penjualan harus diakui ketika barang keluar, beri faktur tanggal hari itu. `Qty to invoice` dan `Qty awaiting invoice` menunjukkan apa yang sudah berpindah tanpa faktur, sehingga Anda dapat memeriksanya sebelum membuat laporan. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
 
 ## Penyusutan dimasukkan, bukan dijadwalkan
 

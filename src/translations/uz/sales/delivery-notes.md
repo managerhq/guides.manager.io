@@ -1,7 +1,7 @@
 ---
 title: "Yetkazib berish qaydnomalari"
 description: "Tovar omboringizdan chiqib ketishini unga hisob-faktura yozishdan alohida qayd eting."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Yetkazib berish qaydnomasida mijozga topshirilgan tovarlar sanab o'tiladi. Unda miqdorlar bor, narxlar yo'q. U tovar bilan birga boradi va mijoz uni imzolaydi.
 
@@ -40,7 +40,7 @@ Shakl haqida bilib qo'yish kerak bo'lgan narsalar:
 
 - `Delivery address` faqat mijoz kartasida `Delivery address` ko'rsatilgan bo'lsa to'ldiriladi. Manager uning o'rniga to'lov manzilini qo'ymaydi, shuning uchun maydon bo'sh bo'lsa, manzilni o'zingiz yozing.
 - Yetkazib berish qaydnomasi tovarni bitta ombor joyidan oladi. Ikki joydan chiqayotgan tovar uchun ikkita yetkazib berish qaydnomasi kerak.
-- Sotish buyurtmasiga bog'lanish tufayli Manager buyurtmaning `Delivery Status` holatini aniqlay oladi. `Copy to` bog'lanishlarni siz uchun to'ldiradi. Yetkazib berish qaydnomasini noldan yozsangiz, buyurtma va hisob-fakturani o'zingiz tanlang.
+- Sotish buyurtmasiga bog'lanish tufayli Manager buyurtmaning `Qty reserved` miqdorini bo'shata oladi va uning `Status` holatini aniqlay oladi. `Copy to` bog'lanishlarni siz uchun to'ldiradi. Yetkazib berish qaydnomasini noldan yozsangiz, buyurtma va hisob-fakturani o'zingiz tanlang.
 - `Custom title` hujjat nomini o'zgartiradi, masalan, «Qadoqlash varaqasi» ga.
 - Mijozdan qaytib kelayotgan tovar: [kredit eslatmasi](/sales/credit-notes/) bilan birga `Qty` manfiy bo'lgan yetkazib berish qaydnomasini kiriting, agar kredit eslatmasida `Also acts as delivery note` belgilanmagan bo'lsa.
 
@@ -49,12 +49,20 @@ Shakl haqida bilib qo'yish kerak bo'lgan narsalar:
 Qaydnomadagi har bir inventar buyumi uchun:
 
 - `Qty on hand` (qo'ldagi) kamayadi.
-- `Qty to deliver` kamayadi.
+- `Qty to deliver` kamayadi, agar mijozga tovar uchun allaqachon hisob-faktura yozilgan bo'lsa.
+- `Qty to invoice` oshadi, agar yozilmagan bo'lsa. Mijozga hisob-faktura yozganingizda u yana kamayadi.
 
-`Qty owned` (egalikdagi) miqdori o'zgarmaydi: egalik huquqi mijozga hisob-faktura bilan o'tgan. Bu [Manager kuzatadigan miqdorlar](/inventory/quantities/) qo'llanmasida o'zingiz sinab ko'rishingiz mumkin bo'lgan misol bilan tushuntirilgan.
+`Qty owned` (egalikdagi) miqdori o'zgarmaydi: egalik huquqi mijozga yetkazib berish bilan emas, hisob-faktura bilan o'tadi. Bu [Manager kuzatadigan miqdorlar](/inventory/quantities/) qo'llanmasida o'zingiz sinab ko'rishingiz mumkin bo'lgan misol bilan tushuntirilgan.
 
 ## Nima hali yetkazib berilmaganini ko'rish
 
 - `Customers` yorlig'i, `Qty to deliver` ustuni: buyumlarni ko'rish uchun sonni bosing.
 - `Inventory Items` yorlig'i, `Qty to deliver` ustuni: mijozlarni ko'rish uchun sonni bosing.
-- `Sales Orders` yorlig'i, `Delivery Status` ustuni.
+- `Sales Orders` yorlig'i, `Qty reserved` ustuni: hali hisob-faktura ham yozilmagan, yetkazib ham berilmagan buyurtmalardagi tovarlar.
+
+## Nimaga hali hisob-faktura yozilmaganini ko'rish
+
+Hisob-faktura yozishdan oldin yetkazib bergan tovaringizni unutib qo'yish oson. Manager uni ko'z oldingizda tutadi:
+
+- `Customers` yorlig'i, `Qty to invoice` ustuni: buyumlarni ko'rish uchun sonni bosing.
+- `Inventory Items` yorlig'i, `Qty to invoice` ustuni: mijozlarni ko'rish uchun sonni bosing.

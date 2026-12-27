@@ -1,7 +1,7 @@
 ---
 title: "Mida iga tehing konteerib"
 description: "Teatmik: deebet- ja kreeditkanded, mille Manager igast dokumendiliigist tuletab, sealhulgas maksu, laovarude ja välisvaluuta mõju."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager salvestab dokumente ja tuletab neist pearaamatu. Sellel lehel on kirjas, milliseid kandeid iga dokument tekitab. Kasuta seda, et dokumendi mõju ette näha, mõnda arvu selgitada või kirjutada tarkvara, mis loob dokumente [API](/admin/api/) kaudu.
 
@@ -22,8 +22,8 @@ Need kajastavad kavatsusi või kauba füüsilist liikumist. Kontode saldosid nee
 | Hinnapakkumus, ostukalkulatsioon | Puudub |
 | Müügitellimus | `Qty reserved` |
 | Ostutellimus | `Qty on order` |
-| Saateleht | `Qty on hand` väheneb, `Qty to deliver` väheneb |
-| Kauba sissetulek | `Qty on hand` suureneb, `Qty to receive` väheneb |
+| Saateleht | `Qty on hand` väheneb. `Qty to deliver` väheneb või, kui kauba kohta ei ole veel arvet esitatud, suureneb `Qty to invoice` |
+| Kauba sissetulek | `Qty on hand` suureneb. `Qty to receive` väheneb või, kui kauba kohta ei ole veel arvet saadud, suureneb `Qty awaiting invoice` |
 | Laoartikli ümberkanne | `Qty on hand` liigub ühest asukohast teise |
 
 Vaata [Kogused, mida Manager jälgib](/inventory/quantities/).
@@ -91,7 +91,7 @@ Valikud:
 | `Rounding` | Ümardamisvahe kontole `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (klient), K `Accounts receivable`, kinnipeetud summas |
 
-Kogused: `Qty owned` (omanduses) väheneb. `Qty to deliver` suureneb või, kui märgitud on `Also acts as delivery note`, väheneb `Qty on hand` (füüsiliselt laos).
+Kogused: `Qty owned` (omanduses) väheneb. `Qty to deliver` suureneb või, kui märgitud on `Also acts as delivery note`, väheneb `Qty on hand` (füüsiliselt laos). Kui kaup anti üle enne arvet, väheneb `Qty to invoice` ja `Qty to deliver` ei muutu.
 
 ### Müügi-kreeditarve
 
@@ -145,7 +145,7 @@ Valikud:
 | `Freight-in` | Veokulu lisatakse laoartiklite ridadele võrdeliselt nende väärtusega |
 | `Withholding tax` | D `Accounts payable`, K `Withholding tax payable` (tarnija) |
 
-Kogused: `Qty owned` suureneb. `Qty to receive` suureneb või, kui märgitud on `Also acts as goods receipt`, suureneb `Qty on hand`.
+Kogused: `Qty owned` suureneb. `Qty to receive` suureneb või, kui märgitud on `Also acts as goods receipt`, suureneb `Qty on hand`. Kui kaup võeti vastu enne arvet, väheneb `Qty awaiting invoice` ja `Qty to receive` ei muutu.
 
 ### Ostu-kreeditarve
 

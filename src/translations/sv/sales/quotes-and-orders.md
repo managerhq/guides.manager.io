@@ -2,7 +2,7 @@
 title: "Offerter och kundorder"
 navTitle: "Offerter och order"
 description: "Skicka en offert, gör om den till en order och sedan till en faktura. Vad varje dokument är till för och vad dess status betyder."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Offerter och order kommer före fakturan. Ingen av dem påverkar din bokföring: de registrerar avsikter, inte försäljning.
 
@@ -73,15 +73,26 @@ En kundorder registrerar att kunden har bundit sig. Den är mest användbar när
 | `Order Amount` | Orderns värde |
 | `Invoice Amount` | Summan av de fakturor som är kopplade till ordern |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` eller `Invoiced` |
-| `Delivery Status` | För order med lagerartiklar: `Pending` tills allt har fakturerats eller levererats, därefter `Delivered` |
+| `Qty reserved` | För lagerartiklar: det som ännu varken har fakturerats eller levererats |
+| `Status` | `Pending`, `Completed` eller `Cancelled` |
 
-En order är klar när den har statusarna `Invoiced` och `Delivered`. Orderstatusar säger ingenting om betalning: den följs upp på fakturan.
+`Status` talar om ifall ordern fortfarande behöver din uppmärksamhet:
+
+- `Pending` så länge någon lagerartikel på ordern varken har fakturerats eller levererats.
+- `Completed` när varje lagerartikel på ordern antingen har fakturerats eller levererats, beroende på vilket som sker först.
+- `Cancelled` om du har markerat `Cancelled`.
+
+Det räcker med det ena, eftersom Manager därefter följer varorna för kunden, inte för ordern. Varor som har fakturerats men ännu inte levererats visas i `Qty to deliver`. Varor som har levererats men ännu inte fakturerats visas i `Qty to invoice`. Båda är kolumner på flikarna `Customers` och `Inventory Items`. En order med statusen `Completed` kan alltså fortfarande ha en leverans eller en faktura som ska komma, och det är där du ska leta efter den. Skälen till detta finns i [Varför det fungerar så här](/inventory/quantities/#why-it-works-this-way).
+
+En order utan lagerartiklar får statusen `Completed` när de kopplade fakturorna tillsammans uppgår till `Order Amount`. Om en order har både lagerartiklar och andra rader följer `Status` bara lagerartiklarna, så kontrollera `Invoice Status` också.
+
+Orderstatusar säger ingenting om betalning: den följs upp på fakturan.
 
 Markera `Cancelled` på en order som inte blir av.
 
 ### Order och lager
 
-En kundorder för lagerartiklar reserverar dem. Artikelns `Qty reserved` ökar och `Qty available` minskar, så att du ser att lager på hyllan redan är utlovat. När du fakturerar eller levererar mot ordern släpps reservationen. Se [De kvantiteter Manager håller reda på](/inventory/quantities/).
+En kundorder för lagerartiklar reserverar dem. Artikelns `Qty reserved` ökar och `Qty available` minskar, så att du ser att lager på hyllan redan är utlovat. När du fakturerar eller levererar mot ordern släpps reservationen, och varorna flyttas till `Qty to deliver` eller `Qty to invoice`. Se [De kvantiteter Manager håller reda på](/inventory/quantities/).
 
 ### Fakturera en del av en order
 
@@ -91,7 +102,7 @@ Kopiera ordern till en faktura och ta bort eller minska de rader som du inte fak
 
 ### Leverera i etapper
 
-Kopiera ordern till en följesedel för det du skickar nu. Kopiera senare varje följesedel till en faktura, eller fakturera hela ordern på slutet.
+Kopiera ordern till en följesedel för det du skickar nu. Kopiera senare varje följesedel till en faktura, eller fakturera hela ordern på slutet. Fram till dess visas det du har levererat i kundens `Qty to invoice`.
 
 ## Tips
 

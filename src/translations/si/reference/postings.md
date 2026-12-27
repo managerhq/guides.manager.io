@@ -1,7 +1,7 @@
 ---
 title: "එක් එක් ගනුදෙනුවෙන් සටහන් වන දේ"
 description: "යොමු තොරතුරු: බදු, බඩු තොග සහ විදේශීය මුදල්වල බලපෑම් ද ඇතුළුව, එක් එක් වර්ගයේ ලේඛනයෙන් Manager ව්‍යුත්පන්න කරන හර සහ බැර සටහන්."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager ලේඛන ගබඩා කර, ඒවායින් පොදු ලෙජරය ව්‍යුත්පන්න කරයි. එක් එක් ලේඛනයෙන් සටහන් වන දේ මෙම පිටුවේ ලැයිස්තුගත කර ඇත. ලේඛනයක බලපෑම කල්තියා දැන ගැනීමට, සංඛ්‍යාවක් පැහැදිලි කිරීමට හෝ [API](/admin/api/) හරහා ලේඛන සාදන මෘදුකාංග ලිවීමේදී එය භාවිත කරන්න.
 
@@ -22,8 +22,8 @@ Manager ලේඛන ගබඩා කර, ඒවායින් පොදු ල
 | විකුණුම් මිල කියුම, ගැනුම් මිල කියුම | කිසිවක් නැත |
 | විකුණුම් ඇණවුම | `Qty reserved` (වෙන් කළ ප්‍රමාණය) |
 | ගැනුම් ඇණවුම | `Qty on order` |
-| සැපයුම් සටහන | `Qty on hand` අඩු වේ, `Qty to deliver` අඩු වේ |
-| භාණ්ඩ ලැබීම් පත | `Qty on hand` වැඩි වේ, `Qty to receive` අඩු වේ |
+| සැපයුම් සටහන | `Qty on hand` අඩු වේ. `Qty to deliver` අඩු වේ, නැතහොත් භාණ්ඩ තවම ඉන්වොයිස් කර නැත්නම් `Qty to invoice` වැඩි වේ |
+| භාණ්ඩ ලැබීම් පත | `Qty on hand` වැඩි වේ. `Qty to receive` අඩු වේ, නැතහොත් භාණ්ඩ තවම ඉන්වොයිස් කර නැත්නම් `Qty awaiting invoice` වැඩි වේ |
 | බඩු තොග මාරු කිරීම | `Qty on hand` ස්ථාන අතර මාරු වේ |
 
 [Manager සටහන් කර තබන ප්‍රමාණ](/inventory/quantities/) බලන්න.
@@ -91,7 +91,7 @@ Manager ලේඛන ගබඩා කර, ඒවායින් පොදු ල
 | `Rounding` | වැටයීමේ වෙනස `Rounding expense` වෙත |
 | `Withholding tax` | රඳවා ගත් මුදල සඳහා හර `Withholding tax receivable` (පාරිභෝගිකයා), බැර `Accounts receivable` |
 
-ප්‍රමාණ: `Qty owned` අඩු වේ. `Qty to deliver` වැඩි වේ, නැතහොත් `Also acts as delivery note` සලකුණු කර ඇත්නම් `Qty on hand` අඩු වේ.
+ප්‍රමාණ: `Qty owned` අඩු වේ. `Qty to deliver` වැඩි වේ, නැතහොත් `Also acts as delivery note` සලකුණු කර ඇත්නම් `Qty on hand` අඩු වේ. භාණ්ඩ ඉන්වොයිසියට පෙර භාර දී තිබුණේ නම්, `Qty to invoice` අඩු වන අතර `Qty to deliver` වෙනස් නොවේ.
 
 ### බැර සටහන
 
@@ -145,7 +145,7 @@ Manager ලේඛන ගබඩා කර, ඒවායින් පොදු ල
 | `Freight-in` | ප්‍රවාහන ගාස්තුව බඩු තොග පේළිවලට ඒවායේ වටිනාකමට සමානුපාතිකව එකතු වේ |
 | `Withholding tax` | හර `Accounts payable`, බැර `Withholding tax payable` (සැපයුම්කරු) |
 
-ප්‍රමාණ: `Qty owned` වැඩි වේ. `Qty to receive` වැඩි වේ, නැතහොත් `Also acts as goods receipt` (භාණ්ඩ ලැබීම් පතක් ලෙසත් ක්‍රියා කරයි) සලකුණු කර ඇත්නම් `Qty on hand` වැඩි වේ.
+ප්‍රමාණ: `Qty owned` වැඩි වේ. `Qty to receive` වැඩි වේ, නැතහොත් `Also acts as goods receipt` (භාණ්ඩ ලැබීම් පතක් ලෙසත් ක්‍රියා කරයි) සලකුණු කර ඇත්නම් `Qty on hand` වැඩි වේ. භාණ්ඩ ඉන්වොයිසියට පෙර ලැබී තිබුණේ නම්, `Qty awaiting invoice` අඩු වන අතර `Qty to receive` වෙනස් නොවේ.
 
 ### හර සටහන
 

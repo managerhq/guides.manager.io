@@ -1,7 +1,7 @@
 ---
 title: "Mijozlar"
 description: "Kreditga sotadigan shaxs va korxonalaringizni qo'shing, har birining qancha qarzi borligini ko'ring va ularga ko'chirmalar jo'nating."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Manager'da mijoz – siz hisob-faktura jo'natadigan va keyinroq to'laydigan shaxs. Joyida to'laydigan odam uchun mijoz kartasi kerak emas: [kirim kvitansiyasini](/banking/receipts-and-payments/) qayd eting va uning ismini yozib qo'ying.
 
@@ -49,6 +49,7 @@ Ustunlarni tanlash uchun `Edit columns` (ustunlarni tahrirlash, ekranda kirill y
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Limit belgilanmagan bo'lsa bo'sh turadi |
 | `Uninvoiced` | Mijoz bo'yicha hali hisob-faktura yozilmagan haq olinadigan vaqt va mijozdan undiriladigan xarajatlar. Ularga hisob-faktura yozish uchun bosing |
 | `Qty to deliver` | Mijozga hisob-faktura yozilgan, lekin hali yetkazib berilmagan tovarlar |
+| `Qty to invoice` | Mijozga yetkazib berilgan, lekin hali hisob-faktura yozilmagan tovarlar |
 | `Withholding tax receivable` | Mijoz to'lovlardan ushlab qolgan va siz guvohnomasini kutayotgan soliq |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Mijozda ularning har biridan nechta borligi. Ularni ko'rish uchun sonni bosing |
 

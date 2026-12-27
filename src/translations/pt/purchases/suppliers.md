@@ -1,7 +1,7 @@
 ---
 title: "Fornecedores"
 description: "Adicione as empresas a quem compra a crédito e acompanhe o que deve a cada uma."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 No Manager, um fornecedor é alguém que lhe envia faturas que paga mais tarde. Não precisa de um registo de fornecedor para aquilo que paga no momento: registe um [pagamento](/banking/receipts-and-payments/) e escreva o nome.
 
@@ -35,6 +35,7 @@ Um fornecedor com transações não pode ser eliminado, porque as transações f
 | `Status` | `Paid` quando o saldo é zero, `Unpaid` quando lhe deve, `Overpaid` quando é ele que lhe deve |
 | `Available credit` | `Credit limit` menos `Accounts payable` |
 | `Qty to receive` | Mercadorias que o fornecedor já faturou e que ainda não chegaram |
+| `Qty awaiting invoice` | Mercadorias que já chegaram e que o fornecedor ainda não faturou |
 | `Withholding tax payable` | Imposto que reteve em pagamentos ao fornecedor e que ainda deve à autoridade tributária |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Quantos existem de cada. Clique para os ver |
 

@@ -1,7 +1,7 @@
 ---
 title: "Dostavnice"
 description: "Evidentirajte izlazak robe iz vaših prostorija odvojeno od njenog fakturisanja."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Dostavnica je popis robe predate kupcu. Manager je na ekranu zove „Bilješka isporuke“. Sadrži količine, a ne sadrži cijene. Ide uz robu i kupac je potpisuje.
 
@@ -40,7 +40,7 @@ Uključite karticu `Delivery Notes`. Uobičajeni način je iz fakture ili prodaj
 
 - Polje `Delivery address` popunjava se samo ako kupac u svojoj evidenciji ima upisano polje `Delivery address`. Manager u suprotnom ne uzima adresu za fakturisanje, pa adresu upišite sami ako je polje prazno.
 - Dostavnica uzima robu s jedne lokacije zaliha. Za robu koja izlazi s dvije lokacije potrebne su dvije dostavnice.
-- Veza s prodajnom narudžbom je ono po čemu Manager određuje `Delivery Status` narudžbe. `Copy to` veze popunjava umjesto vas. Ako dostavnicu unosite od početka, sami odaberite narudžbu i fakturu.
+- Veza s prodajnom narudžbom je ono po čemu Manager oslobađa `Qty reserved` narudžbe i određuje njen `Status`. `Copy to` veze popunjava umjesto vas. Ako dostavnicu unosite od početka, sami odaberite narudžbu i fakturu.
 - `Custom title` mijenja naziv dokumenta, na primjer u „Lista pakovanja“.
 - Roba koju kupac vraća: unesite dostavnicu s negativnom vrijednošću u polju `Qty` koja prati [knjižno odobrenje](/sales/credit-notes/), osim ako je na knjižnom odobrenju označeno `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Uključite karticu `Delivery Notes`. Uobičajeni način je iz fakture ili prodaj
 Za svaki artikal na zalihi na dostavnici:
 
 - `Qty on hand` se smanjuje.
-- `Qty to deliver` se smanjuje.
+- `Qty to deliver` se smanjuje, ako je roba kupcu već fakturisana.
+- `Qty to invoice` se povećava, ako nije. Ponovo se smanjuje kada mu je fakturišete.
 
-`Qty owned` se ne mijenja: vlasništvo je prešlo na kupca fakturom. To je objašnjeno na primjeru koji možete sami isprobati u vodiču [Količine koje Manager prati](/inventory/quantities/).
+`Qty owned` se ne mijenja: vlasništvo prelazi na kupca fakturom, a ne isporukom. To je objašnjeno na primjeru koji možete sami isprobati u vodiču [Količine koje Manager prati](/inventory/quantities/).
 
 ## Pregled onoga što još treba isporučiti
 
 - Kartica `Customers`, kolona `Qty to deliver`: kliknite na broj da vidite artikle.
 - Kartica `Inventory Items`, kolona `Qty to deliver`: kliknite na broj da vidite kupce.
-- Kartica `Sales Orders`, kolona `Delivery Status`.
+- Kartica `Sales Orders`, kolona `Qty reserved`: roba na narudžbama koja nije ni fakturisana ni isporučena.
+
+## Pregled onoga što još treba fakturisati
+
+Robu koju ste isporučili prije fakturisanja lako je zaboraviti. Manager je drži na vidiku:
+
+- Kartica `Customers`, kolona `Qty to invoice`: kliknite na broj da vidite artikle.
+- Kartica `Inventory Items`, kolona `Qty to invoice`: kliknite na broj da vidite kupce.

@@ -1,7 +1,7 @@
 ---
 title: "Mitä kukin tapahtuma kirjaa"
 description: "Hakuopas: debet- ja kredit-kirjaukset, jotka Manager johtaa kustakin asiakirjatyypistä, mukaan lukien veron, varaston ja ulkomaan valuutan vaikutukset."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager tallentaa asiakirjat ja johtaa pääkirjan niistä. Tällä sivulla luetellaan, mitä kukin asiakirja kirjaa. Käytä sitä, kun haluat ennakoida asiakirjan vaikutuksen, selittää jonkin luvun tai kirjoittaa ohjelmistoa, joka luo asiakirjoja [API-rajapinta](/admin/api/)-rajapinnan kautta.
 
@@ -22,8 +22,8 @@ Nämä tallentavat aikomuksia tai fyysisiä siirtoja. Ne eivät koskaan vaikuta 
 | Tarjous, ostotarjous | Ei mitään |
 | Myyntitilaus | `Qty reserved` |
 | Ostotilaus | `Qty on order` |
-| Lähetysluettelo | `Qty on hand` pienenee, `Qty to deliver` pienenee |
-| Tavaroiden vastaanotto | `Qty on hand` kasvaa, `Qty to receive` pienenee |
+| Lähetysluettelo | `Qty on hand` pienenee. `Qty to deliver` pienenee, tai `Qty to invoice` kasvaa, jos tavaroita ei ole vielä laskutettu |
+| Tavaroiden vastaanotto | `Qty on hand` kasvaa. `Qty to receive` pienenee, tai `Qty awaiting invoice` kasvaa, jos tavaroita ei ole vielä laskutettu |
 | Varaston siirto | `Qty on hand` siirtyy sijaintien välillä |
 
 Katso [Managerin seuraamat määrät](/inventory/quantities/).
@@ -91,7 +91,7 @@ Valinnat:
 | `Rounding` | Pyöristysero tilille `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (asiakas), K `Accounts receivable`, pidätetyllä summalla |
 
-Määrät: `Qty owned` pienenee. `Qty to deliver` kasvaa, tai `Qty on hand` pienenee, jos `Also acts as delivery note` on rastitettu.
+Määrät: `Qty owned` pienenee. `Qty to deliver` kasvaa, tai `Qty on hand` pienenee, jos `Also acts as delivery note` on rastitettu. Jos tavarat toimitettiin ennen laskua, `Qty to invoice` pienenee eikä `Qty to deliver` muutu.
 
 ### Hyvityslasku
 
@@ -145,7 +145,7 @@ Valinnat:
 | `Freight-in` | Rahtisumma lisätään varastoriveille niiden arvon suhteessa |
 | `Withholding tax` | D `Accounts payable`, K `Withholding tax payable` (toimittaja) |
 
-Määrät: `Qty owned` kasvaa. `Qty to receive` kasvaa, tai `Qty on hand` kasvaa, jos `Also acts as goods receipt` on rastitettu.
+Määrät: `Qty owned` kasvaa. `Qty to receive` kasvaa, tai `Qty on hand` kasvaa, jos `Also acts as goods receipt` on rastitettu. Jos tavarat vastaanotettiin ennen laskua, `Qty awaiting invoice` pienenee eikä `Qty to receive` muutu.
 
 ### Veloitusilmoitus
 

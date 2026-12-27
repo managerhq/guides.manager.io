@@ -1,7 +1,7 @@
 ---
 title: "Nota serahan"
 description: "Rekodkan barang yang keluar dari premis anda secara berasingan daripada pengeluaran invois."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Nota serahan menyenaraikan barang yang diserahkan kepada pelanggan. Nota ini mengandungi kuantiti tanpa harga. Nota ini dihantar bersama barang, dan pelanggan menandatanganinya.
 
@@ -40,7 +40,7 @@ Perkara yang perlu diketahui tentang borang ini:
 
 - `Delivery address` diisi hanya jika pelanggan mempunyai `Delivery address` dalam rekodnya. Manager tidak menggunakan alamat bil sebagai ganti, jadi taip alamat itu jika medan tersebut kosong.
 - Satu nota serahan mengambil barang dari satu lokasi inventori. Barang yang keluar dari dua lokasi memerlukan dua nota serahan.
-- Pautan kepada pesanan jualan itulah yang membolehkan Manager menentukan `Delivery Status` pesanan tersebut. `Copy to` mengisi pautan itu untuk anda. Jika anda menaip nota serahan dari awal, pilih sendiri pesanan dan invoisnya.
+- Pautan kepada pesanan jualan itulah yang membolehkan Manager melepaskan `Qty reserved` pesanan tersebut dan menentukan `Status` pesanan itu. `Copy to` mengisi pautan itu untuk anda. Jika anda menaip nota serahan dari awal, pilih sendiri pesanan dan invoisnya.
 - `Custom title` menamakan semula dokumen itu, contohnya kepada “Senarai Pembungkusan”.
 - Barang yang dipulangkan oleh pelanggan: masukkan nota serahan dengan `Qty` negatif untuk mengiringi [nota kredit](/sales/credit-notes/), melainkan `Also acts as delivery note` ditandakan pada nota kredit itu.
 
@@ -49,12 +49,20 @@ Perkara yang perlu diketahui tentang borang ini:
 Bagi setiap item inventori pada nota itu:
 
 - `Qty on hand` berkurang.
-- `Qty to deliver` berkurang.
+- `Qty to deliver` berkurang, jika pelanggan sudah diinvoiskan untuk barang itu.
+- `Qty to invoice` bertambah, jika belum. Kuantiti ini berkurang semula apabila anda menginvoiskan pelanggan itu.
 
-`Qty owned` tidak berubah: pemilikan sudah berpindah kepada pelanggan bersama invois. Perkara ini diterangkan dengan contoh yang boleh anda cuba sendiri dalam [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
+`Qty owned` tidak berubah: pemilikan berpindah kepada pelanggan bersama invois, bukan bersama serahan. Perkara ini diterangkan dengan contoh yang boleh anda cuba sendiri dalam [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
 
 ## Lihat apa yang masih belum diserahkan
 
 - Tab `Customers`, lajur `Qty to deliver`: klik angka untuk melihat itemnya.
 - Tab `Inventory Items`, lajur `Qty to deliver`: klik angka untuk melihat pelanggannya.
-- Tab `Sales Orders`, lajur `Delivery Status`.
+- Tab `Sales Orders`, lajur `Qty reserved`: barang pada pesanan yang belum diinvoiskan dan belum juga diserahkan.
+
+## Lihat apa yang masih belum diinvoiskan
+
+Barang yang anda serahkan sebelum menginvois mudah dilupakan. Manager memastikan barang itu sentiasa kelihatan:
+
+- Tab `Customers`, lajur `Qty to invoice`: klik angka untuk melihat itemnya.
+- Tab `Inventory Items`, lajur `Qty to invoice`: klik angka untuk melihat pelanggannya.

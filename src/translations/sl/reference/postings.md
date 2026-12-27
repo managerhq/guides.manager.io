@@ -1,7 +1,7 @@
 ---
 title: "Kaj knjiži posamezna transakcija"
 description: "Pregled: knjižbe v breme in v dobro, ki jih Manager izpelje iz vsake vrste dokumenta, vključno z učinki davka, zalog in tujih valut."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager shranjuje dokumente in iz njih izpelje glavno knjigo. Na tej strani je navedeno, kaj knjiži posamezen dokument. Uporabite jo, da predvidite učinek dokumenta, razložite znesek ali ko pišete programsko opremo, ki ustvarja dokumente prek [API-ja](/admin/api/).
 
@@ -22,8 +22,8 @@ Ti beležijo namere ali fizične premike. Nikoli ne vplivajo na saldo konta.
 | Prodajna ponudba, ponudba za nakup | Brez |
 | Naročilo (stranke) | `Qty reserved` |
 | Naročilnica | `Qty on order` |
-| Dostavnica | `Qty on hand` se zmanjša, `Qty to deliver` se zmanjša |
-| Dobavnica | `Qty on hand` se poveča, `Qty to receive` se zmanjša |
+| Dostavnica | `Qty on hand` se zmanjša. `Qty to deliver` se zmanjša ali pa se `Qty to invoice` poveča, če blago še ni zaračunano |
+| Dobavnica | `Qty on hand` se poveča. `Qty to receive` se zmanjša ali pa se `Qty awaiting invoice` poveča, če blago še ni zaračunano |
 | Premestitev blaga | `Qty on hand` se premakne med skladišči |
 
 Glejte [Količine, ki jih spremlja Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Možnosti:
 | `Rounding` | Razlika zaradi zaokroževanja na `Rounding expense` |
 | `Withholding tax` | V breme `Withholding tax receivable` (stranka), v dobro `Accounts receivable`, za odtegnjeni znesek |
 
-Količine: `Qty owned` se zmanjša. `Qty to deliver` se poveča ali pa se `Qty on hand` zmanjša, če je označeno `Also acts as delivery note`.
+Količine: `Qty owned` se zmanjša. `Qty to deliver` se poveča ali pa se `Qty on hand` zmanjša, če je označeno `Also acts as delivery note`. Če je bilo blago dostavljeno pred računom, se `Qty to invoice` zmanjša, `Qty to deliver` pa se ne spremeni.
 
 ### Dobropis
 
@@ -145,7 +145,7 @@ Možnosti:
 | `Freight-in` | Znesek prevoznih stroškov se prišteje vrsticam z artikli na zalogi sorazmerno z njihovo vrednostjo |
 | `Withholding tax` | V breme `Accounts payable`, v dobro `Withholding tax payable` (dobavitelj) |
 
-Količine: `Qty owned` se poveča. `Qty to receive` se poveča ali pa se `Qty on hand` poveča, če je označeno `Also acts as goods receipt`.
+Količine: `Qty owned` se poveča. `Qty to receive` se poveča ali pa se `Qty on hand` poveča, če je označeno `Also acts as goods receipt`. Če je bilo blago prejeto pred računom, se `Qty awaiting invoice` zmanjša, `Qty to receive` pa se ne spremeni.
 
 ### Bremepis
 

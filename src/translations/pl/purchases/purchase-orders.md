@@ -2,7 +2,7 @@
 title: "Oferty zakupu, zamówienia i odbiór towaru"
 navTitle: "Zamówienia i odbiór towaru"
 description: "Pytaj dostawców o ceny, składaj zamówienia i rejestruj przyjęcie towaru niezależnie od faktury."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Te trzy dokumenty towarzyszą fakturze zakupowej. Żaden z nich nie wpływa na Twoje konta.
 
@@ -50,10 +50,20 @@ Włącz zakładkę `Purchase Orders`. Kliknij `New Purchase Order`, wpisz dostaw
 | `Order Amount` | Wartość zamówienia |
 | `Invoice Amount` | Suma powiązanych z nim faktur zakupowych |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` albo `Invoiced` |
-| `Qty on order` | Dla pozycji zapasów: ile jeszcze ma dotrzeć |
-| `Delivery Status` | `Pending`, dopóki `Qty on order` nie wynosi zero, potem `Delivered` |
+| `Qty on order` | Dla pozycji zapasów: to, co nie zostało jeszcze ani zafakturowane, ani odebrane |
+| `Status` | `Pending`, `Completed` albo `Cancelled` |
 
 Zamówienie na pozycje zapasów zwiększa dla nich wartość `Qty on order`. Dzięki temu wiesz, że towar jest w drodze, i nie zamówisz go przez pomyłkę drugi raz.
+
+Kolumna `Status` mówi, czy zamówienie nadal wymaga uwagi:
+
+- `Pending`, dopóki jakakolwiek pozycja zapasów z zamówienia nie została ani zafakturowana, ani odebrana.
+- `Completed`, gdy każda pozycja zapasów z zamówienia została albo zafakturowana, albo odebrana, zależnie od tego, co nastąpi wcześniej.
+- `Cancelled`, jeśli zaznaczono pole `Cancelled`.
+
+Jedno z dwojga wystarczy, bo od tej chwili Manager śledzi towar dla dostawcy, a nie dla zamówienia. Towar zafakturowany, ale jeszcze nieodebrany, jest widoczny w kolumnie `Qty to receive`. Towar odebrany, ale jeszcze niezafakturowany, jest widoczny w kolumnie `Qty awaiting invoice`. Obie kolumny znajdziesz na zakładkach `Suppliers` i `Inventory Items`. Zamówienie o statusie `Completed` może więc nadal czekać na towar albo na fakturę i właśnie tam należy tego szukać. Powody opisuje część [Dlaczego to tak działa](/inventory/quantities/#why-it-works-this-way).
+
+Zamówienie bez pozycji zapasów otrzymuje status `Completed`, gdy suma powiązanych z nim faktur osiągnie wartość `Order Amount`. Jeśli zamówienie zawiera zarówno pozycje zapasów, jak i inne wiersze, `Status` zależy tylko od pozycji zapasów, więc sprawdź także `Invoice Status`.
 
 Wiersze zamówienia mogą mieć wypełnione pole `Project`. Zakładka [Projekty](/accountants/divisions-and-projects/) pokazuje niezafakturowane zamówienia jako koszty zakontraktowane.
 
@@ -91,12 +101,12 @@ Włącz zakładkę `Goods Receipts`. Skopiuj dane z zamówienia lub faktury zaku
 | Powiązania z zamówieniem i fakturą | Zamówienie i faktura zakupowa |
 | Wiersze | `Item`, `Qty` |
 
-Odbiór towaru zwiększa `Qty on hand` i zmniejsza `Qty to receive`. Zobacz [Ilości śledzone przez Managera](/inventory/quantities/).
+Odbiór towaru zwiększa `Qty on hand`. Jeśli dostawca już zafakturował towar, odbiór zmniejsza `Qty to receive`. Jeśli nie, zwiększa `Qty awaiting invoice`, a ta wartość spada z powrotem, gdy wprowadzisz fakturę zakupową. Zobacz [Ilości śledzone przez Managera](/inventory/quantities/).
 
 ## Niepełne dostawy
 
 Dostawca wysyła 80 sztuk ze 100 zamówionych.
 
-1. Odbiór towaru na 80 sztuk. `Qty on hand` rośnie o 80.
+1. Odbiór towaru na 80 sztuk. `Qty on hand` rośnie o 80, a `Qty awaiting invoice` pokazuje 80, dopóki nie zostanie wprowadzona faktura.
 2. Jeśli dostawca zafakturuje całe 100 sztuk, `Qty to receive` pokazuje 20, dopóki nie dotrze reszta.
 3. Jeśli zafakturuje tylko 80 sztuk, zamówienie ma status `Partially Invoiced`, a `Qty on order` pokazuje 20.

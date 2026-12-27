@@ -1,7 +1,7 @@
 ---
 title: "Mühasiblər üçün Manager"
 description: "İkili yazılışı artıq bilirsinizsə, Manager-də nəyin fərqli olduğu və niyə belə qurulduğu. Baş kitab, nəzarət hesabları, ilin sonu və daha çox."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Başqa mühasibat proqramlarından istifadə etmisinizsə, Manager-in çox hissəsi sizə tanış gələcək. Bir neçə şey fərqli işləyir və hər birinin öz səbəbi var. Bu səhifədə bunların nə olduğu və sizə nə qazandırdığı izah olunur, layihənin işi harada sizin öhdənizə buraxdığı açıq deyilir və təfərrüatlara keçidlər verilir.
 
@@ -64,7 +64,13 @@ Bu, bilərəkdən nəzərdə tutulmuş addımdır. Maya dəyərləri avtomatik y
 
 Sizdən tələb olunan: onu müntəzəm və hesabat verməzdən əvvəl işə salın. Bunu edənədək vahid maya dəyəri olmayan malın satışları sıfır maya dəyəri yazır. Bax: [Mal-materialların maya dəyərinin hesablanması](/inventory/costing/).
 
-Miqdarlar iki ölçüdə izlənir: mülkiyyət və fiziki yer. Beləliklə, fakturası yazılmış, lakin təhvil verilməmiş mallar görünür. Bax: [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
+Miqdarlar iki ölçüdə izlənir: mülkiyyət və fiziki yer. Beləliklə, fakturası yazılmış, lakin təhvil verilməmiş mallar da, təhvil verilmiş, lakin fakturası yazılmamış mallar da görünür.
+
+Mülkiyyət malların hərəkətini deyil, fakturanı izləyir. Satış fakturası satışı və satışın maya dəyərini yazır. Qaimə-faktura heç nə yazmır. Buna görə təhvil verdiyiniz, lakin faktura yazmadığınız mallar `Inventory on hand` hesabında qalır və onlar üzrə hələ heç bir gəlir qeydə alınmır. Alış tərəfində isə qəbul etdiyiniz, lakin sizə fakturası yazılmamış mallar `Inventory on hand` hesabında olmur və heç bir kreditor borcu qeydə alınmır.
+
+Bu, bilərəkdən edilmiş sadələşdirmədir. Bütün yazılışları bir sənəd müəyyən edir, ona görə qaimə-faktura və ya mal-material mədaxili heç bir hesab qalığını dəyişmədən daxil edilə, dəyişdirilə və ya buraxıla bilər, onlardan heç vaxt istifadə etməyən təşkilatın uçotu da düzgün olur.
+
+Sizdən tələb olunan: satış mallar çıxanda tanınmalıdırsa, fakturaya həmin günün tarixini qoyun. `Qty to invoice` və `Qty awaiting invoice` fakturasız nəyin hərəkət etdiyini göstərir, beləliklə hesabat verməzdən əvvəl bunu yoxlaya bilərsiniz. Bax: [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
 
 ## Köhnəlmə cədvəl üzrə hesablanmır, daxil edilir
 

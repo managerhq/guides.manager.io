@@ -1,8 +1,8 @@
 ---
 title: "Kiekiai, kuriuos seka Manager"
 navTitle: "Kiekių rūšys"
-description: "„Turimas kiekis“, „Priklausantis kiekis“, „Kiekis pristatyti“, „Reikalingas kiekis“, „Rezervuotas kiekis“ ir kiti. Ką kiekvienas reiškia, kas jį keičia, ir simuliatorius, kuriuo galite tai išbandyti."
-sourceHash: "7a78d14c9cc2"
+description: "„Turimas kiekis“, „Priklausantis kiekis“, „Kiekis pristatyti“, „Kiekis apmokėti“, „Reikalingas kiekis“, „Rezervuotas kiekis“ ir kiti. Ką kiekvienas reiškia, kas jį keičia, ir simuliatorius, kuriuo galite tai išbandyti."
+sourceHash: "41f0388ef16c"
 ---
 Dauguma atsargų apskaitos sistemų kiekvienai prekei saugo vieną skaičių: kiek jos yra. Manager saugo kelis, nes į klausimą „kiek turime?“ galima sąžiningai atsakyti ne vienaip.
 
@@ -16,6 +16,8 @@ Tarkime, vakar klientui išrašėte sąskaitą faktūrą už 10 kėdžių, o kė
 
 Skirtumas tarp šių dviejų klausimų duoda dar du skaičius: prekės, kurios jums priklauso, bet dar neatvyko, ir prekės jūsų lentynoje, kurios jums nebepriklauso.
 
+Skirtumas gali būti ir priešingas, kai prekės juda anksčiau už sąskaitą faktūrą: prekės jūsų lentynoje, kurios dar nėra jūsų, ir prekės, kurios jau išvyko, bet vis dar yra jūsų. Tai duoda dar du skaičius.
+
 ## Kiekio stulpeliai
 
 Skirtuke `Inventory Items` spustelėkite `Edit columns`, kad juos parodytumėte.
@@ -24,8 +26,10 @@ Skirtuke `Inventory Items` spustelėkite `Edit columns`, kad juos parodytumėte.
 |---|---|---|
 | `Qty on hand` | Fiziškai yra pas jus | Gautos prekės atėmus pristatytas prekes |
 | `Qty to receive` | Jums išrašyta sąskaita faktūra, bet prekės dar neatvyko | Pirkimo sąskaitos faktūros atėmus prekių įplaukas |
+| `Qty awaiting invoice` | Prekės atvyko, bet tiekėjas jums dar neišrašė sąskaitos faktūros | Prekių įplaukos atėmus pirkimo sąskaitas faktūras |
 | `Qty to deliver` | Išrašėte sąskaitą faktūrą, bet prekių dar neperdavėte | Pardavimo sąskaitos faktūros atėmus pristatymo aktus |
-| `Qty owned` | Kas jums priklauso | `Qty on hand` + `Qty to receive` − `Qty to deliver` |
+| `Qty to invoice` | Prekes perdavėte, bet sąskaitos faktūros dar neišrašėte | Pristatymo aktai atėmus pardavimo sąskaitas faktūras |
+| `Qty owned` | Kas jums priklauso | `Qty on hand` + `Qty to receive` − `Qty awaiting invoice` − `Qty to deliver` + `Qty to invoice` |
 | `Qty reserved` | Pažadėta pardavimų užsakymuose, pagal kuriuos dar neišrašyta sąskaita faktūra ir prekės nepristatytos | Iš pardavimų užsakymų |
 | `Qty available` | Ką dar galėtumėte pažadėti naujam klientui | `Qty on hand` − `Qty to deliver` − `Qty reserved` |
 | `Qty on order` | Pirkimų užsakymuose, pagal kuriuos dar negauta sąskaita faktūra ir prekės negautos | Iš pirkimų užsakymų |
@@ -33,15 +37,25 @@ Skirtuke `Inventory Items` spustelėkite `Edit columns`, kad juos parodytumėte.
 | `Qty desired` | Atsargų lygis, kurį norite išlaikyti | Prekėje nustatytas pakartotinio užsakymo taškas |
 | `Qty to order` | Kiek reikia pirkti, kad grįžtumėte prie pageidaujamo lygio | `Qty desired` − `Qty to be available`, kai tai daugiau už nulį |
 
-Formulė, kurią verta įsiminti:
+`Qty to deliver` ir `Qty to invoice` yra dvi vieno likučio, vedamo kiekvienam klientui, pusės: pardavimo sąskaitos faktūros atėmus pristatymo aktus. Kai klientui išrašyta sąskaitų faktūrų už daugiau, nei pristatėte, skirtumas yra `Qty to deliver`. Kai pristatėte daugiau, nei išrašėte sąskaitų faktūrų, skirtumas yra `Qty to invoice`. Tos pačios prekės atveju klientas niekada neturi abiejų.
+
+`Qty to receive` ir `Qty awaiting invoice` taip pat veikia kiekvieno tiekėjo atveju.
+
+Kadangi likutis vedamas kiekvienam klientui ir kiekvienam tiekėjui atskirai, vienas kito nepanaikina. Jei vienam klientui esate skolingi 10 kėdžių, o kitam pristatėte 4 kėdes neišrašę sąskaitos faktūros, prekės eilutėje rodoma `Qty to deliver` 10 ir `Qty to invoice` 4.
+
+Formulė, kurią verta įsiminti, kai sąskaita faktūra visada būna pirmesnė:
 
 **Priklausantis kiekis = Turimas kiekis + Reikalingas kiekis − Kiekis pristatyti**
+
+Visa formulė, kai prekės juda ir anksčiau už sąskaitą faktūrą:
+
+**Priklausantis kiekis = Turimas kiekis + Reikalingas kiekis − Sąskaitos laukiantis kiekis − Kiekis pristatyti + Kiekis apmokėti**
 
 ## Išbandykite
 
 Registruokite vienos prekės dokumentus ir stebėkite skaičius.
 
-Pavyzdys prasideda nuo keturių svarbiausių dokumentų ir keturių svarbiausių kiekių. Spustelėkite pirkimo sąskaitą faktūrą, prekių įplauką, pardavimo sąskaitą faktūrą ir pristatymo aktą, tada išbandykite juos kita tvarka: pristatykite prieš išrašydami sąskaitą faktūrą arba išrašykite sąskaitą faktūrą prieš atvykstant prekėms.
+Pavyzdys prasideda nuo keturių svarbiausių dokumentų ir keturių svarbiausių kiekių. Spustelėkite pirkimo sąskaitą faktūrą, prekių įplauką, pardavimo sąskaitą faktūrą ir pristatymo aktą, tada išbandykite juos kita tvarka: pristatykite prieš išrašydami sąskaitą faktūrą arba gaukite prekes anksčiau, nei tiekėjas jums išrašys sąskaitą faktūrą. `Qty to invoice` ir `Qty awaiting invoice` pavyzdyje atsiranda tada, kai jų pirmą kartą prireikia.
 
 Kai tai bus aišku, pavyzdžio viršuje esančiu mygtuku „+ Pridėti“ įtraukite sąskaitas faktūras, kurios atsargas perkelia vienu veiksmu, tada užsakymus, tada pakartotinį užsakymą.
 
@@ -73,9 +87,35 @@ Kai tai bus aišku, pavyzdžio viršuje esančiu mygtuku „+ Pridėti“ įtrau
 
 Pardavimai ir pirkimai už grynuosius prekes perkelia iš karto: kai klientas išeina su prekėmis, etapo „pristatytina“ nėra.
 
+### Kai prekės juda anksčiau už sąskaitą faktūrą
+
+Ankstesnėje lentelėje daroma prielaida, kad sąskaita faktūra būna pirmesnė. Kai pirmiau juda prekės, keičiasi kitas poros kiekis:
+
+| Dokumentas | Kas keičiasi |
+|---|---|
+| Pristatymo aktas prekėms, už kurias sąskaita faktūra dar neišrašyta | `Qty to invoice` +q, o `Qty to deliver` nesikeičia |
+| Pardavimo sąskaita faktūra už jau pristatytas prekes | `Qty to invoice` −q, o `Qty to deliver` nesikeičia |
+| Prekių įplauka prekėms, už kurias sąskaita faktūra dar negauta | `Qty awaiting invoice` +q, o `Qty to receive` nesikeičia |
+| Pirkimo sąskaita faktūra už jau gautas prekes | `Qty awaiting invoice` −q, o `Qty to receive` nesikeičia |
+
+Stulpeliai „Priklauso“ ir „Turima“ keičiasi taip, kaip ankstesnėje lentelėje.
+
+Manager sąskaitas faktūras ir prekių judėjimą gretina pagal klientą ir prekę arba pagal tiekėją ir prekę, o ne dokumentą su dokumentu. Pardavimo sąskaitoje faktūroje nebūtina nurodyti pristatymo akto ir nė vienas iš jų neprivalo būti susietas su pardavimų užsakymu.
+
+Vienas dokumentas gali padaryti po dalį kiekvieno. Jei klientui išrašyta sąskaita faktūra už 6 kėdes, kurios vis dar yra pas jus, ir pristatote 10, `Qty to deliver` sumažėja 6, o `Qty to invoice` padidėja 4.
+
 ### Kaip užsakymai atlaisvinami
 
-Užsakymo eilutė nebelaikoma rezervuota arba užsakyta, kai tik pagal ją **arba** išrašoma sąskaita faktūra, **arba** pristatomos prekės, žiūrint, kas įvyksta pirmiau. Nuo tada kiekis sekamas stulpelyje `Qty to deliver` arba `Qty to receive` arba jo tiesiog nebelieka.
+Užsakymo eilutė nebelaikoma rezervuota arba užsakyta, kai tik pagal ją **arba** išrašoma sąskaita faktūra, **arba** pristatomos prekės, žiūrint, kas įvyksta pirmiau. Nuo tada kiekis sekamas pagal klientą arba tiekėją, o ne pagal užsakymą, arba jo tiesiog nebelieka:
+
+| Kas įvyko pirmiau | Kur patenka kiekis |
+|---|---|
+| Pardavimo sąskaita faktūra | `Qty to deliver`, kol pristatysite |
+| Pristatymo aktas | `Qty to invoice`, kol išrašysite sąskaitą faktūrą |
+| Pirkimo sąskaita faktūra | `Qty to receive`, kol atvyks prekės |
+| Prekių įplauka | `Qty awaiting invoice`, kol tiekėjas jums išrašys sąskaitą faktūrą |
+
+Todėl užsakymui užbaigti pakanka bet kurio iš jų. Kad ir kuri pusė dar laukia, yra kiekis, kuris jums apie ją nuolat primena.
 
 Kad tai veiktų, sąskaita faktūra arba pristatymo aktas turi būti susieti su užsakymu. Taip yra, kai juos sukuriate iš užsakymo mygtuku `Copy to` arba pasirenkate užsakymą jų formoje.
 
@@ -115,6 +155,16 @@ Parduodate kėdes. Atsargų nėra.
 
 Po 4 žingsnio `Qty available` yra 12: dvidešimt lentynoje, aštuoni pažadėti. Po 5 žingsnio jis vis dar 12: dvidešimt lentynoje, aštuoni priklauso klientui.
 
+Tas pats pardavimas, kai prekės išvyksta pirmiau. 1–4 žingsniai tokie patys kaip pirmiau.
+
+| Žingsnis | Dokumentas | Turima | Pristatytina | Fakturuotina | Priklauso | Rezervuota |
+|---|---|--:|--:|--:|--:|--:|
+| 4 | Pardavimų užsakymas 8 vienetams | 20 | 0 | 0 | 20 | 8 |
+| 5 | Pristatymo aktas, 8 vienetai, susietas su užsakymu | 12 | 0 | 8 | 20 | 0 |
+| 6 | Pardavimo sąskaita faktūra už 8 vienetus | 12 | 0 | 0 | 12 | 0 |
+
+Po 5 žingsnio kėdės išvyko, užsakymas nieko neberezervuoja, o jums vis dar priklauso 20: aštuonios, rodomos stulpelyje `Qty to invoice`, yra jūsų, kol išrašysite už jas sąskaitą faktūrą.
+
 ## Detalizavimas
 
 Kiekvienas kiekis yra nuoroda.
@@ -124,13 +174,39 @@ Kiekvienas kiekis yra nuoroda.
 | `Qty on hand` | Kiekį kiekvienoje atsargų vietoje, tada operacijas |
 | `Qty owned` | Visas prekės operacijas su kaupiamąja suma |
 | `Qty to deliver` | Kurie klientai laukia |
+| `Qty to invoice` | Kurie klientai turi prekių, už kurias dar neišrašėte sąskaitos faktūros |
 | `Qty to receive` | Kurie tiekėjai dar turi pristatyti |
+| `Qty awaiting invoice` | Kurie tiekėjai jums dar turi išrašyti sąskaitą faktūrą |
 | `Qty reserved` | Pardavimų užsakymus |
 | `Qty on order` | Pirkimų užsakymus |
 
 ## Pakartotinis užsakymas
 
 Prekėje pažymėkite `Reorder point` ir įveskite `Qty desired`. Į sąrašą pridėkite stulpelį `Qty to order`. Surikiuokite pagal jį ir turėsite pirkinių sąrašą, kuriame jau atsižvelgta į pakeliui esančias ir jau pažadėtas atsargas.
+
+## Kodėl tai veikia būtent taip
+
+Verta žinoti trijų Manager skaičiavimo pasirinkimų priežastis.
+
+### Užsakymui pakanka vieno iš dviejų
+
+Gali atrodyti, kad užsakymas turėtų likti atviras, kol pagal jį ir išrašyta sąskaita faktūra, ir pristatytos prekės. Manager jį paleidžia po pirmojo iš šių dviejų įvykių dėl šių priežasčių:
+
+- **Ne visi naudoja abu dokumentus.** Jei pažymite `Also acts as delivery note` arba pristatymų apskritai nesekate, taisyklė, laukianti abiejų, kiekvieną užsakymą paliktų atvirą amžinai.
+- **Su užsakymu turi būti susietas tik vienas dokumentas.** Antroji pusė randama pagal klientą ir prekę, todėl ji įskaičiuojama net tada, kai niekas joje nepasirinko užsakymo.
+- **Niekas neprarandama.** Dar laukianti pusė nepamirštama, ji perkeliama: pardavimo atveju į `Qty to deliver` arba `Qty to invoice`, pirkimo atveju į `Qty to receive` arba `Qty awaiting invoice`. Šie skaičiai lieka, kol įvedamas antrasis dokumentas.
+
+Taigi užsakymas atsako į vieną klausimą: ar jame yra kas nors, dėl ko dar niekas nieko nepadarė? Ką dar esate skolingi klientui arba ką klientas dar skolingas jums, yra klausimas apie klientą, ir būtent ten Manager į jį atsako.
+
+### Sąskaitos faktūros ir pristatymai gretinami pagal prekę, o ne po vieną
+
+Dešimt tos pačios rūšies kėdžių yra tarpusavyje pakeičiamos. Jei klientui per tris reisus pristatėte 10 kėdžių ir mėnesio pabaigoje už jas išrašote vieną sąskaitą faktūrą, nesvarbu, kuri sąskaitos faktūros eilutė atitinka kurį reisą: kai pristatyta 10 ir sąskaita faktūra išrašyta už 10, nieko neįvykdyta nelieka.
+
+Todėl pardavimo sąskaitoje faktūroje nebūtina nurodyti jos pristatymo aktų ir todėl bendra sąskaita faktūra už daug mažų pristatymų išrašoma be papildomų veiksmų.
+
+### Kiekvienas klientas ir kiekvienas tiekėjas skaičiuojamas atskirai
+
+Prekių, kurias esate skolingi vienam klientui, nepadengia prekės, kurias pristatėte kam nors kitam. Jei šie du kiekiai būtų sudedami, 10 kėdžių, kurias dar esate skolingi vienam klientui, ir 10 kėdžių, pristatytų kitam be sąskaitos faktūros, atrodytų taip, lyg nieko daryti nereikia, nors reikia padaryti du dalykus. Tas pats galioja ir tiekėjams.
 
 ## Neigiamas „Turimas kiekis“
 

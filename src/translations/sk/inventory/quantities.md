@@ -1,8 +1,8 @@
 ---
 title: "Množstvá, ktoré Manager sleduje"
 navTitle: "Druhy množstiev"
-description: "Množstvo na sklade, Množstvo vo vlastníctve, Množstvo na doručenie, Množstvo na prijatie, Rezervované množstvo a ďalšie. Čo každé z nich znamená, čo ho mení, a simulátor, na ktorom si to vyskúšate."
-sourceHash: "7a78d14c9cc2"
+description: "Množstvo na sklade, Množstvo vo vlastníctve, Množstvo na doručenie, Množstvo na fakturáciu, Množstvo na prijatie, Rezervované množstvo a ďalšie. Čo každé z nich znamená, čo ho mení, a simulátor, na ktorom si to vyskúšate."
+sourceHash: "41f0388ef16c"
 ---
 Väčšina skladových systémov vedie pre každú položku jedno číslo: koľko kusov je na sklade. Manager ich vedie niekoľko, pretože otázka „koľko toho máme?“ má viac ako jednu poctivú odpoveď.
 
@@ -16,6 +16,8 @@ Predstavte si, že ste včera vyfakturovali zákazníkovi 10 stoličiek a stoli�
 
 Z rozdielu medzi týmito dvoma otázkami vznikajú ďalšie dve čísla: tovar, ktorý vlastníte, ale ešte neprišiel, a tovar vo vašom sklade, ktorý už nie je váš.
 
+Rozdiel môže vzniknúť aj opačným smerom, keď sa tovar pohne skôr než faktúra: tovar vo vašom sklade, ktorý ešte nie je váš, a tovar, ktorý odišiel, ale stále je váš. Z toho vznikajú ďalšie dve čísla.
+
 ## Stĺpce s množstvami
 
 Na karte `Inventory Items` kliknite na `Edit columns`, aby ste ich zobrazili.
@@ -24,8 +26,10 @@ Na karte `Inventory Items` kliknite na `Edit columns`, aby ste ich zobrazili.
 |---|---|---|
 | `Qty on hand` | Fyzicky u vás | Prijatý tovar mínus dodaný tovar |
 | `Qty to receive` | Tovar vám bol vyfakturovaný, ale ešte neprišiel | Nákupné faktúry mínus príjemky |
+| `Qty awaiting invoice` | Tovar prišiel, ale dodávateľ vám ho ešte nevyfakturoval | Príjemky mínus nákupné faktúry |
 | `Qty to deliver` | Tovar ste vyfakturovali, ale ešte ste ho neodovzdali | Predajné faktúry mínus dodacie listy |
-| `Qty owned` | Čo vám patrí | `Qty on hand` + `Qty to receive` − `Qty to deliver` |
+| `Qty to invoice` | Tovar ste odovzdali, ale ešte ste ho nevyfakturovali | Dodacie listy mínus predajné faktúry |
+| `Qty owned` | Čo vám patrí | `Qty on hand` + `Qty to receive` − `Qty awaiting invoice` − `Qty to deliver` + `Qty to invoice` |
 | `Qty reserved` | Prisľúbené na predajných objednávkach, ktoré ešte nie sú vyfakturované ani dodané | Z predajných objednávok |
 | `Qty available` | Čo by ste ešte mohli prisľúbiť novému zákazníkovi | `Qty on hand` − `Qty to deliver` − `Qty reserved` |
 | `Qty on order` | Na nákupných objednávkach, ktoré ešte nie sú vyfakturované ani prijaté | Z nákupných objednávok |
@@ -33,15 +37,25 @@ Na karte `Inventory Items` kliknite na `Edit columns`, aby ste ich zobrazili.
 | `Qty desired` | Stav zásob, ktorý chcete udržiavať | Bod opätovnej objednávky nastavený pri položke |
 | `Qty to order` | Koľko kúpiť, aby ste sa vrátili na požadovaný stav | `Qty desired` − `Qty to be available`, ak je výsledok väčší ako nula |
 
-Vzorec, ktorý si treba zapamätať:
+`Qty to deliver` a `Qty to invoice` sú dve strany jedného zostatku, ktorý sa vedie za každého zákazníka: predajné faktúry mínus dodacie listy. Keď bolo zákazníkovi vyfakturované viac, ako ste dodali, rozdiel je `Qty to deliver`. Keď ste dodali viac, ako ste vyfakturovali, je to `Qty to invoice`. Zákazník nikdy nemá pri tej istej položke oboje.
+
+`Qty to receive` a `Qty awaiting invoice` fungujú rovnako za každého dodávateľa.
+
+Keďže sa zostatok vedie za každého zákazníka a každého dodávateľa, jeden neruší druhý. Ak jednému zákazníkovi dlhujete 10 stoličiek a inému ste 4 stoličky dodali bez fakturácie, položka ukazuje `Qty to deliver` 10 a `Qty to invoice` 4.
+
+Vzorec, ktorý si treba zapamätať, keď faktúra vždy prichádza ako prvá:
 
 **Množstvo vo vlastníctve = Množstvo na sklade + Množstvo na prijatie − Množstvo na doručenie**
+
+Úplná verzia pre prípad, že sa tovar pohybuje aj pred faktúrou:
+
+**Množstvo vo vlastníctve = Množstvo na sklade + Množstvo na prijatie − Množstvo čakajúce na faktúru − Množstvo na doručenie + Množstvo na fakturáciu**
 
 ## Vyskúšajte si to
 
 Zaznamenávajte doklady pre jednu položku a sledujte čísla.
 
-Príklad sa začína štyrmi dokladmi a štyrmi množstvami, na ktorých záleží najviac. Kliknite na nákupnú faktúru, príjemku, predajnú faktúru a dodací list a potom ich vyskúšajte v inom poradí: dodajte skôr, ako vyfakturujete, alebo vyfakturujte skôr, ako tovar príde.
+Príklad sa začína štyrmi dokladmi a štyrmi množstvami, na ktorých záleží najviac. Kliknite na nákupnú faktúru, príjemku, predajnú faktúru a dodací list a potom ich vyskúšajte v inom poradí: dodajte skôr, ako vyfakturujete, alebo prijmite tovar skôr, ako vám ho dodávateľ vyfakturuje. `Qty to invoice` a `Qty awaiting invoice` sa v príklade objavia, keď ich prvýkrát budete potrebovať.
 
 Keď vám to bude jasné, tlačidlom „+ Pridať“ v hornej časti príkladu pridajte faktúry, ktoré presúvajú zásoby v jednom kroku, potom objednávky a potom opätovné objednávanie.
 
@@ -73,9 +87,35 @@ Keď vám to bude jasné, tlačidlom „+ Pridať“ v hornej časti príkladu p
 
 Predaje a nákupy v hotovosti presúvajú tovar okamžite: keď zákazník odchádza s tovarom, žiadna fáza „na doručenie“ neexistuje.
 
+### Keď sa tovar pohne skôr než faktúra
+
+Tabuľka vyššie predpokladá, že faktúra prichádza ako prvá. Keď sa ako prvý pohne tovar, mení sa druhé množstvo z dvojice:
+
+| Doklad | Čo sa mení |
+|---|---|
+| Dodací list na tovar, ktorý ešte nie je vyfakturovaný | `Qty to invoice` +q a `Qty to deliver` sa nemení |
+| Predajná faktúra na tovar, ktorý je už dodaný | `Qty to invoice` −q a `Qty to deliver` sa nemení |
+| Príjemka na tovar, ktorý ešte nie je vyfakturovaný | `Qty awaiting invoice` +q a `Qty to receive` sa nemení |
+| Nákupná faktúra na tovar, ktorý je už prijatý | `Qty awaiting invoice` −q a `Qty to receive` sa nemení |
+
+Množstvo vo vlastníctve a množstvo na sklade sa menia tak ako v tabuľke vyššie.
+
+Manager páruje faktúry a pohyby podľa zákazníka a položky alebo dodávateľa a položky, nie doklad po doklade. Predajná faktúra nemusí uvádzať dodací list a ani jeden z nich nemusí byť prepojený s predajnou objednávkou.
+
+Jeden doklad môže urobiť sčasti jedno aj druhé. Ak má zákazník vyfakturovaných 6 stoličiek, ktoré sú stále u vás, a dodáte mu 10, `Qty to deliver` klesne o 6 a `Qty to invoice` stúpne o 4.
+
 ### Ako sa objednávky uvoľňujú
 
-Riadok objednávky sa prestane počítať ako rezervovaný alebo objednaný, len čo je **buď** vyfakturovaný, **alebo** dodaný, podľa toho, čo nastane skôr. Odvtedy sa množstvo sleduje v stĺpci `Qty to deliver` alebo `Qty to receive`, alebo jednoducho zmizne.
+Riadok objednávky sa prestane počítať ako rezervovaný alebo objednaný, len čo je **buď** vyfakturovaný, **alebo** dodaný, podľa toho, čo nastane skôr. Odvtedy sa množstvo sleduje za zákazníka alebo dodávateľa, nie za objednávku, alebo jednoducho zmizne:
+
+| Čo nastalo skôr | Kam množstvo prejde |
+|---|---|
+| Predajná faktúra | `Qty to deliver`, kým nedodáte |
+| Dodací list | `Qty to invoice`, kým nevyfakturujete |
+| Nákupná faktúra | `Qty to receive`, kým tovar nepríde |
+| Príjemka | `Qty awaiting invoice`, kým vám dodávateľ nevyfakturuje |
+
+Preto na vybavenie objednávky stačí jedno alebo druhé. Nech ešte chýba ktorákoľvek polovica, existuje množstvo, ktoré vám ju stále pripomína.
 
 Aby to fungovalo, faktúra alebo dodací list musia byť prepojené s objednávkou. Prepojené sú vtedy, keď ich vytvoríte z objednávky cez `Copy to` alebo keď objednávku vyberiete vo formulári dokladu.
 
@@ -115,6 +155,16 @@ Predávate stoličky. Na sklade nie je nič.
 
 Po kroku 4 je `Qty available` 12: dvadsať na sklade, osem prisľúbených. Po kroku 5 je to stále 12: dvadsať na sklade, z toho osem patrí zákazníkovi.
 
+Ten istý predaj, pri ktorom tovar odchádza ako prvý. Kroky 1 až 4 sú rovnaké ako vyššie.
+
+| Krok | Doklad | Na sklade | Na doručenie | Na fakturáciu | Vo vlastníctve | Rezervované |
+|---|---|--:|--:|--:|--:|--:|
+| 4 | Predajná objednávka na 8 kusov | 20 | 0 | 0 | 20 | 8 |
+| 5 | Dodací list na 8 kusov, prepojený s objednávkou | 12 | 0 | 8 | 20 | 0 |
+| 6 | Predajná faktúra na 8 kusov | 12 | 0 | 0 | 12 | 0 |
+
+Po kroku 5 stoličky odišli, objednávka už nič nerezervuje a vy stále vlastníte 20: osem kusov v stĺpci `Qty to invoice` je vašich, kým ich nevyfakturujete.
+
 ## Rozkliknutie údajov
 
 Každé množstvo je odkaz.
@@ -124,13 +174,39 @@ Každé množstvo je odkaz.
 | `Qty on hand` | Množstvo v každom sklade a potom transakcie |
 | `Qty owned` | Každú transakciu položky s priebežným súčtom |
 | `Qty to deliver` | Ktorí zákazníci čakajú |
+| `Qty to invoice` | Ktorí zákazníci majú tovar, ktorý ste nevyfakturovali |
 | `Qty to receive` | Ktorí dodávatelia ešte majú dodať |
+| `Qty awaiting invoice` | Ktorí dodávatelia vám ešte majú vyfakturovať |
 | `Qty reserved` | Predajné objednávky |
 | `Qty on order` | Nákupné objednávky |
 
 ## Opätovné objednávanie
 
 Pri položke zaškrtnite `Reorder point` a zadajte `Qty desired`. Pridajte do zoznamu stĺpec `Qty to order`. Zoraďte zoznam podľa neho a máte nákupný zoznam, ktorý už počíta so zásobami na ceste aj so zásobami, ktoré sú už prisľúbené.
+
+## Prečo to funguje takto
+
+Pri troch rozhodnutiach o tom, ako Manager počíta, sa oplatí poznať dôvody.
+
+### Objednávke stačí jedno z dvoch
+
+Môže sa zdať, že objednávka by mala zostať otvorená, kým nie je vyfakturovaná aj dodaná. Manager ju pustí po prvom z nich, a to z týchto dôvodov:
+
+- **Nie každý používa oba doklady.** Ak zaškrtávate `Also acts as delivery note` alebo dodávky nesledujete vôbec, pravidlo, ktoré by čakalo na oboje, by nechalo každú objednávku otvorenú navždy.
+- **S objednávkou musí byť prepojený len jeden doklad.** Druhá polovica sa nájde podľa zákazníka a položky, takže sa započíta, aj keď na nej objednávku nikto nevybral.
+- **Nič sa nestratí.** Na polovicu, ktorá má ešte prísť, sa nezabudne, len sa presunie: do `Qty to deliver` alebo `Qty to invoice` pri predaji, do `Qty to receive` alebo `Qty awaiting invoice` pri nákupe. Tieto čísla zostanú, kým nezadáte druhý doklad.
+
+Objednávka teda odpovedá na jednu otázku: je na nej ešte niečo, s čím nikto nič neurobil? Čo ešte dlhujete zákazníkovi alebo čo zákazník ešte dlhuje vám, je otázka o zákazníkovi, a tam na ňu Manager aj odpovedá.
+
+### Faktúry a dodávky sa párujú podľa položky, nie jedna po druhej
+
+Desať stoličiek rovnakého druhu je navzájom zameniteľných. Ak ste ich zákazníkovi dodali 10 na tri razy a vyfakturujete ich naraz na konci mesiaca, nezáleží na tom, ktorý riadok faktúry pokrýva ktorú cestu: 10 dodaných a 10 vyfakturovaných znamená, že nič nezostáva otvorené.
+
+Preto predajná faktúra nemusí uvádzať svoje dodacie listy a preto hromadná fakturácia mnohých malých dodávok funguje bez ďalších krokov.
+
+### Každý zákazník a každý dodávateľ sa počíta samostatne
+
+Tovar, ktorý dlhujete jednému zákazníkovi, nie je krytý tovarom, ktorý ste dodali niekomu inému. Keby sa tieto dve množstvá sčítali, 10 stoličiek, ktoré ešte dlhujete jednému zákazníkovi, a 10 dodaných bez faktúry inému by sa ukázalo ako nič na vybavenie, hoci treba vybaviť dve veci. To isté platí pre dodávateľov.
 
 ## Záporné množstvo na sklade
 

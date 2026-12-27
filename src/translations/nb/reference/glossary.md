@@ -1,7 +1,7 @@
 ---
 title: "Ordliste"
 description: "Regnskapsord og Managers egne begreper, hvert forklart med en setning eller to."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Begreper i `this style` er navn du ser på skjermen i Manager.
 
@@ -17,11 +17,15 @@ Begreper i `this style` er navn du ser på skjermen i Manager.
 
 **`Qty on hand`.** Enheter du fysisk har hos deg.
 
-**`Qty owned`.** Enheter som tilhører deg: det du har hos deg, pluss det du skal motta, minus det du skal levere.
+**`Qty owned`.** Enheter som tilhører deg: det du har hos deg, pluss det du skal motta, minus det som venter på faktura, minus det du skal levere, pluss det du skal fakturere.
 
 **`Qty to deliver`.** Enheter som er fakturert til kunder, men ennå ikke utlevert.
 
+**`Qty to invoice`.** Enheter som er utlevert til kunder, men ennå ikke fakturert.
+
 **`Qty to receive`.** Enheter som er fakturert av leverandører, men ennå ikke ankommet.
+
+**`Qty awaiting invoice`.** Enheter som har ankommet fra leverandører, men ennå ikke er fakturert av dem.
 
 **`Qty reserved`.** Enheter som er lovet bort på salgsordrer, og som ennå ikke er fakturert eller levert.
 

@@ -1,7 +1,7 @@
 ---
 title: "Wat elke transaksie boek"
 description: "Naslaan: die debiete en krediete wat Manager uit elke soort dokument aflei, met die uitwerking van belasting, voorraad en buitelandse geldeenhede."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager stoor dokumente en lei die grootboek daaruit af. Hierdie bladsy lys wat elke dokument boek. Gebruik dit om die uitwerking van 'n dokument te voorspel, om 'n syfer te verklaar, of wanneer jy sagteware skryf wat dokumente deur die [API](/admin/api/) skep.
 
@@ -22,8 +22,8 @@ Hulle teken voornemens of fisiese bewegings aan. Hulle raak nooit 'n rekeningsal
 | Verkoopskwotasie, aankoopskwotasie | Geen |
 | Verkoopsbestelling | `Qty reserved` |
 | Aankoopsbestelling | `Qty on order` |
-| Afleweringsnota | `Qty on hand` af, `Qty to deliver` af |
-| Goedere-ontvangs | `Qty on hand` op, `Qty to receive` af |
+| Afleweringsnota | `Qty on hand` af. `Qty to deliver` af, of `Qty to invoice` op as die goedere nog nie gefaktureer is nie |
+| Goedere-ontvangs | `Qty on hand` op. `Qty to receive` af, of `Qty awaiting invoice` op as die goedere nog nie gefaktureer is nie |
 | Voorraadoorplasing | `Qty on hand` skuif tussen liggings |
 
 Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opsies:
 | `Rounding` | Die afrondingsverskil na `Rounding expense` |
 | `Withholding tax` | Dt `Withholding tax receivable` (kliënt), Kt `Accounts receivable`, vir die bedrag wat teruggehou is |
 
-Hoeveelhede: `Qty owned` af. `Qty to deliver` op, of `Qty on hand` af as `Also acts as delivery note` gemerk is.
+Hoeveelhede: `Qty owned` af. `Qty to deliver` op, of `Qty on hand` af as `Also acts as delivery note` gemerk is. As die goedere voor die faktuur afgelewer is, daal `Qty to invoice` en `Qty to deliver` verander nie.
 
 ### Kredietnota
 
@@ -145,7 +145,7 @@ Opsies:
 | `Freight-in` | Die vragbedrag word by die voorraadlyne getel, in verhouding tot hul waarde |
 | `Withholding tax` | Dt `Accounts payable`, Kt `Withholding tax payable` (verskaffer) |
 
-Hoeveelhede: `Qty owned` op. `Qty to receive` op, of `Qty on hand` op as `Also acts as goods receipt` gemerk is.
+Hoeveelhede: `Qty owned` op. `Qty to receive` op, of `Qty on hand` op as `Also acts as goods receipt` gemerk is. As die goedere voor die faktuur ontvang is, daal `Qty awaiting invoice` en `Qty to receive` verander nie.
 
 ### Debietnota
 

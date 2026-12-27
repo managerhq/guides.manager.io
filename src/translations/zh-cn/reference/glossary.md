@@ -1,7 +1,7 @@
 ---
 title: "术语表"
 description: "会计用语和 Manager 自己的术语，每条用一两句话解释。"
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 以 `this style` 这种样式显示的术语是您在 Manager 屏幕上看到的名称。
 
@@ -163,11 +163,15 @@ sourceHash: "d3977723109e"
 
 **`Qty on hand`。** 实际在您手上的单位数。
 
-**`Qty owned`。** 归您所有的单位数：现有数量，加上待收货数量，减去待交货数量。
+**`Qty owned`。** 归您所有的单位数：现有数量，加上待收货数量，减去待收发票数量，减去待交货数量，加上应发票数量。
 
 **`Qty to deliver`。** 已向客户开票但尚未交付的单位数。
 
+**`Qty to invoice`。** 已交付给客户但尚未开票的单位数。
+
 **`Qty to receive`。** 供应商已开票但尚未到货的单位数。
+
+**`Qty awaiting invoice`。** 已从供应商处到货但对方尚未开票的单位数。
 
 **`Qty reserved`。** 已在销售订单上承诺、但尚未开票或交货的单位数。
 

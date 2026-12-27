@@ -2,7 +2,7 @@
 title: "Tilboð og sölupantanir"
 navTitle: "Tilboð og pantanir"
 description: "Sendu tilboð, breyttu því í pöntun og síðan í reikning. Til hvers hvert skjal er og hvað staða þess þýðir."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Tilboð og pantanir koma á undan reikningnum. Hvorugt hefur áhrif á bókhaldið: þau skrá fyrirætlanir, ekki sölu.
 
@@ -73,15 +73,26 @@ Sölupöntun skráir að viðskiptamaðurinn hafi skuldbundið sig. Hún nýtist
 | `Order Amount` | Verðmæti pöntunarinnar |
 | `Invoice Amount` | Samtala reikninganna sem eru tengdir henni |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` eða `Invoiced` |
-| `Delivery Status` | Fyrir pantanir með birgðavörum: `Pending` þar til allt hefur verið reikningsfært eða afhent, síðan `Delivered` |
+| `Qty reserved` | Fyrir birgðavörur: það sem hefur hvorki verið reikningsfært né afhent enn |
+| `Status` | `Pending`, `Completed` eða `Cancelled` |
 
-Pöntun er lokið þegar hún er `Invoiced` og `Delivered`. Stöður pantana segja ekkert um greiðslu: henni er fylgt eftir á reikningnum.
+`Status` segir þér hvort enn þurfi að sinna pöntuninni:
+
+- `Pending` á meðan einhver birgðavara á henni hefur hvorki verið reikningsfærð né afhent.
+- `Completed` þegar hver birgðavara á henni hefur annaðhvort verið reikningsfærð eða afhent, hvort sem gerist fyrr.
+- `Cancelled` ef þú hakaðir við `Cancelled`.
+
+Annað hvort nægir, því upp frá því heldur Manager utan um vörurnar fyrir viðskiptamanninn, ekki fyrir pöntunina. Vörur sem hafa verið reikningsfærðar en ekki enn afhentar birtast í `Qty to deliver`. Vörur sem hafa verið afhentar en ekki enn reikningsfærðar birtast í `Qty to invoice`. Hvort tveggja eru dálkar á flipunum `Customers` og `Inventory Items`. Pöntun með stöðuna `Completed` getur því enn átt eftir afhendingu eða reikning, og þar er þess að leita. Um ástæðurnar fyrir þessu, sjá [Hvers vegna þetta virkar svona](/inventory/quantities/#why-it-works-this-way).
+
+Pöntun án birgðavara fær stöðuna `Completed` þegar tengdir reikningar hennar ná samtals fjárhæðinni í `Order Amount`. Ef pöntun er bæði með birgðavörur og aðrar línur fylgir `Status` aðeins birgðavörunum, svo þú skalt líka athuga `Invoice Status`.
+
+Stöður pantana segja ekkert um greiðslu: henni er fylgt eftir á reikningnum.
 
 Hakaðu við `Cancelled` á pöntun sem ekkert verður úr.
 
 ### Pantanir og birgðir
 
-Sölupöntun fyrir birgðavörum tekur þær frá. `Qty reserved` vörunnar hækkar og `Qty available` lækkar, svo þú sérð að birgðum í hillunni hefur þegar verið lofað. Þegar þú reikningsfærir eða afhendir á móti pöntuninni losnar frátektin. Sjá [Magntölurnar sem Manager heldur utan um](/inventory/quantities/).
+Sölupöntun fyrir birgðavörum tekur þær frá. `Qty reserved` vörunnar hækkar og `Qty available` lækkar, svo þú sérð að birgðum í hillunni hefur þegar verið lofað. Þegar þú reikningsfærir eða afhendir á móti pöntuninni losnar frátektin og vörurnar færast í `Qty to deliver` eða `Qty to invoice`. Sjá [Magntölurnar sem Manager heldur utan um](/inventory/quantities/).
 
 ### Að reikningsfæra hluta pöntunar
 
@@ -91,7 +102,7 @@ Afritaðu pöntunina í reikning og fjarlægðu eða lækkaðu línurnar sem þ�
 
 ### Afhending í áföngum
 
-Afritaðu pöntunina í afhendingarseðil fyrir því sem þú sendir núna. Síðar afritarðu hvern afhendingarseðil í reikning, eða reikningsfærir pöntunina í heild í lokin.
+Afritaðu pöntunina í afhendingarseðil fyrir því sem þú sendir núna. Síðar afritarðu hvern afhendingarseðil í reikning, eða reikningsfærir pöntunina í heild í lokin. Þangað til birtist það sem þú hefur afhent í `Qty to invoice` viðskiptamannsins.
 
 ## Góð ráð
 

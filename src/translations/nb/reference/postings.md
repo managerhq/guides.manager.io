@@ -1,7 +1,7 @@
 ---
 title: "Hva hver transaksjon bokfører"
 description: "Oppslag: debet- og kreditføringene Manager utleder av hver type dokument, medregnet virkningene på avgift, lager og utenlandsk valuta."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager lagrer dokumenter og utleder hovedboken av dem. Denne siden viser hva hvert dokument bokfører. Bruk den til å forutsi virkningen av et dokument, til å forklare et tall, eller når du skriver programvare som oppretter dokumenter gjennom [API-et](/admin/api/). Det som her kalles avgift, heter «skatt» på skjermen i Manager.
 
@@ -22,8 +22,8 @@ Disse registrerer intensjoner eller fysiske bevegelser. De påvirker aldri en ko
 | Pristilbud, innkjøpstilbud | Ingen |
 | Salgsordre | `Qty reserved` |
 | Innkjøpsordre | `Qty on order` |
-| Pakkseddel | `Qty on hand` ned, `Qty to deliver` ned |
-| Varemottak | `Qty on hand` opp, `Qty to receive` ned |
+| Pakkseddel | `Qty on hand` ned. `Qty to deliver` ned, eller `Qty to invoice` opp hvis varene ikke er fakturert ennå |
+| Varemottak | `Qty on hand` opp. `Qty to receive` ned, eller `Qty awaiting invoice` opp hvis varene ikke er fakturert ennå |
 | Lageroverføring | `Qty on hand` flyttes mellom lagersteder |
 
 Se [Antallene Manager holder rede på](/inventory/quantities/).
@@ -93,7 +93,7 @@ Valg:
 | `Rounding` | Avrundingsdifferansen føres på `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (kunden), Cr `Accounts receivable`, med det tilbakeholdte beløpet |
 
-Mengder: `Qty owned` ned. `Qty to deliver` opp, eller `Qty on hand` ned hvis det er krysset av for `Also acts as delivery note`.
+Mengder: `Qty owned` ned. `Qty to deliver` opp, eller `Qty on hand` ned hvis det er krysset av for `Also acts as delivery note`. Hvis varene ble levert før fakturaen, går `Qty to invoice` ned, og `Qty to deliver` endres ikke.
 
 ### Kreditnota
 
@@ -149,7 +149,7 @@ Valg:
 | `Freight-in` | Fraktbeløpet legges til lagerlinjene i forhold til verdien deres |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (leverandøren) |
 
-Mengder: `Qty owned` opp. `Qty to receive` opp, eller `Qty on hand` opp hvis det er krysset av for `Also acts as goods receipt`.
+Mengder: `Qty owned` opp. `Qty to receive` opp, eller `Qty on hand` opp hvis det er krysset av for `Also acts as goods receipt`. Hvis varene ble mottatt før fakturaen, går `Qty awaiting invoice` ned, og `Qty to receive` endres ikke.
 
 ### Debetnota
 

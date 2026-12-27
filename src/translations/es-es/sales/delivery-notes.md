@@ -1,7 +1,7 @@
 ---
 title: "Albaranes de entrega"
 description: "Registra la mercancía que sale de tus instalaciones por separado de su facturación."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Un albarán de entrega enumera la mercancía entregada a un cliente. Lleva cantidades, pero no precios. Acompaña a la mercancía, y el cliente lo firma.
 
@@ -40,7 +40,7 @@ Cosas que conviene saber sobre el formulario:
 
 - `Delivery address` solo se rellena si el cliente tiene algo en `Delivery address` en su ficha. Manager no recurre a la dirección de facturación, así que escribe la dirección si el campo está vacío.
 - Un albarán de entrega saca mercancía de una sola ubicación de existencias. Si la mercancía sale de dos ubicaciones, hacen falta dos albaranes de entrega.
-- El vínculo con el pedido de venta es lo que permite a Manager calcular el valor de `Delivery Status` del pedido. `Copy to` rellena los vínculos por ti. Si escribes un albarán de entrega desde cero, elige tú mismo el pedido y la factura.
+- El vínculo con el pedido de venta es lo que permite a Manager liberar la `Qty reserved` del pedido y calcular su `Status`. `Copy to` rellena los vínculos por ti. Si escribes un albarán de entrega desde cero, elige tú mismo el pedido y la factura.
 - `Custom title` cambia el nombre del documento, por ejemplo a «Lista de bultos».
 - Mercancía que devuelve el cliente: introduce un albarán de entrega con un valor negativo en `Qty` que acompañe a la [nota de crédito](/sales/credit-notes/), salvo que la nota de crédito tenga marcada la casilla `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Cosas que conviene saber sobre el formulario:
 Para cada artículo de existencias del albarán:
 
 - La `Qty on hand` física baja.
-- `Qty to deliver` baja.
+- `Qty to deliver` baja, si la mercancía ya se ha facturado al cliente.
+- `Qty to invoice` sube, si no se le ha facturado. Vuelve a bajar cuando se la facturas.
 
-`Qty owned` no cambia: la propiedad pasó al cliente con la factura. Esto se explica con un ejemplo con el que puedes hacer pruebas en [Las cantidades que controla Manager](/inventory/quantities/).
+`Qty owned` no cambia: la propiedad pasa al cliente con la factura, no con la entrega. Esto se explica con un ejemplo con el que puedes hacer pruebas en [Las cantidades que controla Manager](/inventory/quantities/).
 
 ## Ver qué queda por entregar
 
 - Pestaña `Customers`, columna `Qty to deliver`: haz clic en una cifra para ver los artículos.
 - Pestaña `Inventory Items`, columna `Qty to deliver`: haz clic en una cifra para ver los clientes.
-- Pestaña `Sales Orders`, columna `Delivery Status`.
+- Pestaña `Sales Orders`, columna `Qty reserved`: mercancía de pedidos que no se ha facturado ni entregado.
+
+## Ver qué queda por facturar
+
+La mercancía que entregaste antes de facturar se olvida con facilidad. Manager la mantiene a la vista:
+
+- Pestaña `Customers`, columna `Qty to invoice`: haz clic en una cifra para ver los artículos.
+- Pestaña `Inventory Items`, columna `Qty to invoice`: haz clic en una cifra para ver los clientes.

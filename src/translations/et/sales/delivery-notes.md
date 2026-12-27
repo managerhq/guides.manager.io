@@ -1,7 +1,7 @@
 ---
 title: "Saatelehed"
 description: "Kirjenda kauba lahkumine sinu ruumidest arve esitamisest eraldi."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Saateleht loetleb kliendile üle antud kaubad. Sellel on kogused, kuid mitte hindu. Saateleht liigub koos kaubaga ja klient allkirjastab selle.
 
@@ -40,7 +40,7 @@ Mida vormi kohta tasub teada:
 
 - `Delivery address` täidetakse ainult siis, kui kliendi andmetes on väli `Delivery address` täidetud. Manager ei võta selle asemel arveaadressi, nii et kui väli on tühi, trüki aadress ise.
 - Saateleht võtab kauba ühest lao asukohast. Kui kaup lahkub kahest asukohast, on vaja kahte saatelehte.
-- Seos müügitellimusega on see, mille põhjal Manager leiab tellimuse veeru `Delivery Status` väärtuse. `Copy to` täidab seosed sinu eest. Kui koostad saatelehe nullist, vali tellimus ja arve ise.
+- Seos müügitellimusega on see, mille põhjal Manager vabastab tellimuse koguse `Qty reserved` ja leiab selle veeru `Status` väärtuse. `Copy to` täidab seosed sinu eest. Kui koostad saatelehe nullist, vali tellimus ja arve ise.
 - `Custom title` annab dokumendile teise nime, näiteks „Pakkeleht“.
 - Kliendilt tagasi tulev kaup: sisesta [kreeditarve](/sales/credit-notes/) juurde saateleht, millel `Qty` on negatiivne, välja arvatud juhul, kui kreeditarvel on märgitud ruut `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Mida vormi kohta tasub teada:
 Iga saatelehel oleva laoartikli puhul:
 
 - `Qty on hand` väheneb.
-- `Qty to deliver` väheneb.
+- `Qty to deliver` väheneb, kui kliendile on kauba kohta juba arve esitatud.
+- `Qty to invoice` suureneb, kui ei ole. See väheneb uuesti, kui esitad kliendile arve.
 
-`Qty owned` (omanduses olev kogus) ei muutu: omandiõigus läks kliendile üle arvega. Seda selgitab näide, millega saad ise katsetada, juhendis [Kogused, mida Manager jälgib](/inventory/quantities/).
+`Qty owned` (omanduses olev kogus) ei muutu: omandiõigus läheb kliendile üle arvega, mitte tarnega. Seda selgitab näide, millega saad ise katsetada, juhendis [Kogused, mida Manager jälgib](/inventory/quantities/).
 
 ## Kuidas näha, mis on veel tarnimata
 
 - Vahekaart `Customers`, veerg `Qty to deliver`: klõpsa arvul, et näha artikleid.
 - Vahekaart `Inventory Items`, veerg `Qty to deliver`: klõpsa arvul, et näha kliente.
-- Vahekaart `Sales Orders`, veerg `Delivery Status`.
+- Vahekaart `Sales Orders`, veerg `Qty reserved`: kaup tellimustel, mille kohta ei ole arvet esitatud ega kaupa tarnitud.
+
+## Kuidas näha, mille kohta on arve veel esitamata
+
+Kaup, mille tarnisid enne arve esitamist, ununeb kergesti. Manager hoiab selle silme ees:
+
+- Vahekaart `Customers`, veerg `Qty to invoice`: klõpsa arvul, et näha artikleid.
+- Vahekaart `Inventory Items`, veerg `Qty to invoice`: klõpsa arvul, et näha kliente.

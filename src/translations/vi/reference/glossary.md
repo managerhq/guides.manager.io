@@ -1,7 +1,7 @@
 ---
 title: "Bảng thuật ngữ"
 description: "Các thuật ngữ kế toán và thuật ngữ riêng của Manager, mỗi thuật ngữ được giải thích trong một hai câu."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Những thuật ngữ viết theo `this style` là tên bạn thấy trên màn hình của Manager.
 
@@ -163,11 +163,15 @@ Những thuật ngữ viết theo `this style` là tên bạn thấy trên màn 
 
 **`Qty on hand`.** Số đơn vị hàng thực tế đang ở chỗ bạn.
 
-**`Qty owned`.** Số đơn vị hàng thuộc sở hữu của bạn: số đang ở chỗ bạn, cộng số sẽ nhận, trừ số chờ giao.
+**`Qty owned`.** Số đơn vị hàng thuộc sở hữu của bạn: số đang ở chỗ bạn, cộng số sẽ nhận, trừ số chờ nhận hóa đơn, trừ số chờ giao, cộng số chờ lập hóa đơn.
 
 **`Qty to deliver`.** Số đơn vị hàng đã lập hóa đơn cho khách hàng nhưng chưa giao.
 
+**`Qty to invoice`.** Số đơn vị hàng đã giao cho khách hàng nhưng chưa lập hóa đơn.
+
 **`Qty to receive`.** Số đơn vị hàng nhà cung cấp đã lập hóa đơn nhưng chưa về đến nơi.
+
+**`Qty awaiting invoice`.** Số đơn vị hàng đã về từ nhà cung cấp nhưng chưa được họ lập hóa đơn.
 
 **`Qty reserved`.** Số đơn vị hàng đã hứa trên các đơn đặt hàng bán chưa lập hóa đơn hoặc chưa giao.
 

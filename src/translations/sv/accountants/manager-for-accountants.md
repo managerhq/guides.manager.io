@@ -1,7 +1,7 @@
 ---
 title: "Manager för redovisningskonsulter"
 description: "Vad som skiljer Manager från andra program om du redan kan dubbel bokföring, och varför det är byggt så. Huvudboken, kontrollkontona, årsskiftet och mer."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Om du har använt andra bokföringsprogram kommer du att känna igen det mesta i Manager. Några saker fungerar annorlunda, var och en av ett skäl. Den här sidan förklarar vilka de är och vad du vinner på dem, säger rakt ut var utformningen lämnar arbete åt dig och länkar till detaljerna.
 
@@ -64,7 +64,13 @@ Det här är ett medvetet steg. Om kostnaderna räknades om automatiskt skulle e
 
 Det här kräver det av dig: kör den regelbundet, och före rapportering. Tills du gör det bokför försäljning av en artikel utan styckkostnad noll i kostnad. Se [Lagervärdering](/inventory/costing/).
 
-Kvantiteter följs i två dimensioner, ägande och fysisk plats, så att varor som är fakturerade men inte levererade syns. Se [De kvantiteter Manager håller reda på](/inventory/quantities/).
+Kvantiteter följs i två dimensioner, ägande och fysisk plats, så att varor som är fakturerade men inte levererade syns, och likaså varor som är levererade men inte fakturerade.
+
+Ägandet följer fakturan, inte varornas förflyttning. En försäljningsfaktura bokför försäljningen och kostnaden för sålda varor. En följesedel bokför ingenting. Varor som du har levererat men inte fakturerat ligger därför kvar på `Inventory on hand`, och ingen intäkt redovisas för dem ännu. På inköpssidan ingår varor som du har tagit emot men inte fått någon faktura för inte i `Inventory on hand`, och ingen skuld redovisas.
+
+Det här är en medveten förenkling. Ett enda dokument avgör varje bokning, så en följesedel eller godsmottagning kan registreras, ändras eller utelämnas utan att något kontosaldo rör sig, och ett företag som aldrig använder dem har ändå en korrekt bokföring.
+
+Det här kräver det av dig: om en försäljning måste redovisas när varorna lämnar lagret daterar du fakturan den dagen. `Qty to invoice` och `Qty awaiting invoice` visar vad som har flyttats utan faktura, så att du kan kontrollera det innan du rapporterar. Se [De kvantiteter Manager håller reda på](/inventory/quantities/).
 
 ## Avskrivningar registreras, de schemaläggs inte
 

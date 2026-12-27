@@ -1,7 +1,7 @@
 ---
 title: "Pelanggan"
 description: "Tambahkan orang dan badan usaha yang membeli dari Anda secara kredit, baca berapa utang masing-masing, dan kirimkan laporan pelanggan."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Pelanggan di Manager adalah pihak yang Anda kirimi faktur dan yang membayar belakangan. Anda tidak perlu membuat catatan pelanggan untuk orang yang membayar di tempat: catat sebuah [penerimaan](/banking/receipts-and-payments/) dan ketik namanya.
 
@@ -49,6 +49,7 @@ Gunakan `Edit columns` untuk memilih kolom. Yang paling berguna:
 | `Available credit` | `Credit limit` dikurangi `Accounts receivable`. Kosong jika tidak ada batas yang ditetapkan |
 | `Uninvoiced` | Waktu yang dapat ditagihkan dan beban yang dapat ditagihkan untuk pelanggan yang belum Anda buatkan faktur. Klik untuk membuat fakturnya |
 | `Qty to deliver` | Barang yang sudah Anda fakturkan kepada pelanggan tetapi belum dikirim |
+| `Qty to invoice` | Barang yang sudah Anda kirim kepada pelanggan tetapi belum difakturkan |
 | `Withholding tax receivable` | Pajak yang dipotong pelanggan dari pembayarannya, yang bukti potongnya masih Anda tunggu |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Jumlah tiap jenis dokumen yang dimiliki pelanggan. Klik angkanya untuk melihat dokumennya |
 

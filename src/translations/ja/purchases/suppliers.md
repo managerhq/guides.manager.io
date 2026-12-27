@@ -1,7 +1,7 @@
 ---
 title: "供給業者"
 description: "掛けで仕入れる取引先を追加し、それぞれに対する債務を管理します。"
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Managerでいう供給業者とは、後日支払う請求書を送ってくる相手のことです。その場で支払うものについては、供給業者のレコードは必要ありません。[支払い](/banking/receipts-and-payments/)を記録して、名前を入力するだけです。
 
@@ -35,6 +35,7 @@ Managerでいう供給業者とは、後日支払う請求書を送ってくる�
 | `Status` | 残高がゼロのときは`Paid`、あなたに債務があるときは`Unpaid`、供給業者があなたに債務を負っているときは`Overpaid` |
 | `Available credit` | `Credit limit`から`Accounts payable`を引いた金額 |
 | `Qty to receive` | 供給業者が請求済みで、まだ届いていない商品 |
+| `Qty awaiting invoice` | 届いているが、供給業者がまだ請求していない商品 |
 | `Withholding tax payable` | 供給業者への支払いから源泉徴収し、まだ税務当局に納めていない税 |
 | `Purchase Invoices`、`Purchase Orders`、`Purchase Quotes`、`Debit Notes`、`Goods Receipts`、`Payments` | それぞれの件数。クリックすると表示されます |
 

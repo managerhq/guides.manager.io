@@ -2,7 +2,7 @@
 title: "Ponudbe za nakup, naročilnice in dobavnice"
 description: "Povprašajte dobavitelje po cenah, oddajte naročila in zabeležite prispetje blaga ločeno od računa."
 navTitle: "Naročilnice in dobavnice"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Ti trije dokumenti spremljajo prejeti račun. Nobeden od njih ne vpliva na vaše konte.
 
@@ -50,10 +50,20 @@ Vključite zavihek `Purchase Orders`. Kliknite `New Purchase Order`, vnesite dob
 | `Order Amount` | Vrednost naročila |
 | `Invoice Amount` | Skupni znesek prejetih računov, povezanih z naročilnico |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ali `Invoiced` |
-| `Qty on order` | Za artikle na zalogi: kar mora še prispeti |
-| `Delivery Status` | `Pending`, dokler `Qty on order` ni nič, nato `Delivered` |
+| `Qty on order` | Za artikle na zalogi: kar še ni niti zaračunano niti prejeto |
+| `Status` | `Pending`, `Completed` ali `Cancelled` |
 
 Naročilnica za artikle na zalogi poveča `Qty on order` teh artiklov. Tako veste, da je zaloga na poti, in je ne naročite pomotoma še enkrat.
+
+`Status` vam pove, ali naročilnica še potrebuje pozornost:
+
+- `Pending`, dokler kateri koli artikel na zalogi na njej ni niti zaračunan niti prejet.
+- `Completed`, ko je vsak artikel na zalogi na njej bodisi zaračunan bodisi prejet, kar se zgodi prej.
+- `Cancelled`, če ste označili `Cancelled`.
+
+Eno od obojega je dovolj, ker Manager od takrat blago spremlja za dobavitelja, ne za naročilnico. Blago, ki je zaračunano, a še ne prejeto, je prikazano v stolpcu `Qty to receive`. Blago, ki je prejeto, a še ne zaračunano, je prikazano v stolpcu `Qty awaiting invoice`. Oba stolpca sta na zavihkih `Suppliers` in `Inventory Items`. Naročilnica s statusom `Completed` ima torej lahko še blago ali račun, ki mora šele priti, in to poiščete tam. Razloge za to najdete v razdelku [Zakaj deluje tako](/inventory/quantities/#why-it-works-this-way).
+
+Naročilnica brez artiklov na zalogi dobi status `Completed`, ko povezani računi skupaj dosežejo `Order Amount`. Če ima naročilnica artikle na zalogi in tudi druge vrstice, `Status` upošteva samo artikle na zalogi, zato preverite tudi `Invoice Status`.
 
 Vrstice naročilnice imajo lahko izpolnjeno polje `Project`. Zavihek [Projekti](/accountants/divisions-and-projects/) prikazuje naročilnice, za katere še ni računa, kot prevzete obveznosti.
 
@@ -91,12 +101,12 @@ Vključite zavihek `Goods Receipts`. Kopirajte iz naročilnice ali računa ali p
 | Povezavi z naročilom in računom | Naročilnica in prejeti račun |
 | Vrstice | `Item`, `Qty` |
 
-Dobavnica poveča `Qty on hand` in zmanjša `Qty to receive`. Glejte [Količine, ki jih spremlja Manager](/inventory/quantities/).
+Dobavnica poveča `Qty on hand`. Če je dobavitelj blago že zaračunal, zmanjša `Qty to receive`. Če ga še ni, poveča `Qty awaiting invoice`, ki se spet zmanjša, ko vnesete prejeti račun. Glejte [Količine, ki jih spremlja Manager](/inventory/quantities/).
 
 ## Nepopolne dobave
 
 Dobavitelj pošlje 80 od 100 naročenih kosov.
 
-1. Dobavnica za 80. `Qty on hand` se poveča za 80.
+1. Dobavnica za 80. `Qty on hand` se poveča za 80, `Qty awaiting invoice` pa kaže 80, dokler ne vnesete računa.
 2. Če zaračuna vseh 100, `Qty to receive` kaže 20, dokler ne prispe preostanek.
 3. Če zaračuna samo 80, naročilnica kaže `Partially Invoiced`, `Qty on order` pa kaže 20.

@@ -2,7 +2,7 @@
 title: "Verkoopskwotasies en verkoopsbestellings"
 navTitle: "Kwotasies en bestellings"
 description: "Stuur 'n kwotasie, omskep dit in 'n bestelling en dan in 'n faktuur. Waarvoor elke dokument is en wat sy status beteken."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Kwotasies en bestellings kom voor die faktuur. Nie een van die twee raak jou rekeninge nie: hulle teken voornemens aan, nie verkope nie.
 
@@ -73,15 +73,26 @@ Skakel `Sales Orders` aan. Klik op `New Sales Order`, of kopieer vanaf 'n kwotas
 | `Order Amount` | Die waarde van die bestelling |
 | `Invoice Amount` | Die totaal van die fakture wat daaraan gekoppel is |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` of `Invoiced` |
-| `Delivery Status` | Vir bestellings met voorraaditems: `Pending` totdat alles gefaktureer of afgelewer is, dan `Delivered` |
+| `Qty reserved` | Vir voorraaditems: wat nog nie gefaktureer of afgelewer is nie |
+| `Status` | `Pending`, `Completed` of `Cancelled` |
 
-'n Bestelling is afgehandel wanneer dit `Invoiced` en `Delivered` is. Bestellingstatusse sê niks oor betaling nie: dit word op die faktuur dopgehou.
+`Status` wys jou of die bestelling nog aandag nodig het:
+
+- `Pending` terwyl enige voorraaditem daarop nog nie gefaktureer of afgelewer is nie.
+- `Completed` sodra elke voorraaditem daarop óf gefaktureer óf afgelewer is, wat ook al eerste gebeur.
+- `Cancelled` as jy `Cancelled` gemerk het.
+
+Enigeen van die twee is genoeg, want van dan af hou Manager die goedere vir die kliënt by, nie vir die bestelling nie. Goedere wat gefaktureer maar nog nie afgelewer is nie, wys in `Qty to deliver`. Goedere wat afgelewer maar nog nie gefaktureer is nie, wys in `Qty to invoice`. Albei is kolomme op die oortjies `Customers` en `Inventory Items`. 'n Bestelling wat `Completed` is, kan dus steeds 'n aflewering of 'n faktuur hê wat nog moet kom, en dit is waar jy daarvoor moet kyk. Vir die redes hieragter, sien [Hoekom dit so werk](/inventory/quantities/#why-it-works-this-way).
+
+'n Bestelling sonder voorraaditems is `Completed` sodra sy gekoppelde fakture saam die `Order Amount` beloop. As 'n bestelling voorraaditems sowel as ander lyne het, volg `Status` net die voorraaditems, dus kyk ook na `Invoice Status`.
+
+Bestellingstatusse sê niks oor betaling nie: dit word op die faktuur dopgehou.
 
 Merk `Cancelled` op 'n bestelling wat nie gaan voortgaan nie.
 
 ### Bestellings en voorraad
 
-'n Verkoopsbestelling vir voorraaditems reserveer hulle. `Qty reserved` vir die item styg en `Qty available` daal, sodat jy kan sien dat voorraad op die rak reeds belowe is. Wanneer jy teen die bestelling faktureer of aflewer, word die reservering vrygestel. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
+'n Verkoopsbestelling vir voorraaditems reserveer hulle. `Qty reserved` vir die item styg en `Qty available` daal, sodat jy kan sien dat voorraad op die rak reeds belowe is. Wanneer jy teen die bestelling faktureer of aflewer, word die reservering vrygestel, en die goedere skuif na `Qty to deliver` of `Qty to invoice`. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
 
 ### Faktureer 'n deel van 'n bestelling
 
@@ -91,7 +102,7 @@ Kopieer die bestelling na 'n faktuur en verwyder of verminder die lyne wat jy no
 
 ### Lewer in fases af
 
-Kopieer die bestelling na 'n afleweringsnota vir wat jy nou versend. Kopieer later elke afleweringsnota na 'n faktuur, of faktureer die bestelling aan die einde as 'n geheel.
+Kopieer die bestelling na 'n afleweringsnota vir wat jy nou versend. Kopieer later elke afleweringsnota na 'n faktuur, of faktureer die bestelling aan die einde as 'n geheel. Tot dan wys wat jy afgelewer het in die kliënt se `Qty to invoice`.
 
 ## Wenke
 

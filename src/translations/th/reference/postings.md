@@ -1,7 +1,7 @@
 ---
 title: "แต่ละรายการลงบัญชีอะไรบ้าง"
 description: "ข้อมูลอ้างอิง: เดบิตและเครดิตที่ Manager สร้างขึ้นจากเอกสารแต่ละประเภท รวมถึงผลด้านภาษี สินค้าคงคลัง และเงินตราต่างประเทศ"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager จัดเก็บเอกสาร แล้วสร้างบัญชีแยกประเภทขึ้นจากเอกสารเหล่านั้น หน้านี้แสดงว่าเอกสารแต่ละประเภทลงบัญชีอะไรบ้าง ใช้เพื่อคาดการณ์ผลของเอกสาร เพื่ออธิบายที่มาของตัวเลข หรือเมื่อเขียนซอฟต์แวร์ที่สร้างเอกสารผ่าน [API](/admin/api/)
 
@@ -22,8 +22,8 @@ Manager จัดเก็บเอกสาร แล้วสร้างบ�
 | ใบเสนอราคา ใบเสนอราคาการซื้อ | ไม่มี |
 | ใบสั่งขาย | `Qty reserved` |
 | ใบสั่งซื้อ | `Qty on order` |
-| ใบส่งสินค้า | `Qty on hand` ลดลง `Qty to deliver` ลดลง |
-| ใบรับสินค้า | `Qty on hand` เพิ่มขึ้น `Qty to receive` ลดลง |
+| ใบส่งสินค้า | `Qty on hand` ลดลง `Qty to deliver` ลดลง หรือ `Qty to invoice` เพิ่มขึ้นหากยังไม่ได้ออกใบแจ้งหนี้สำหรับสินค้า |
+| ใบรับสินค้า | `Qty on hand` เพิ่มขึ้น `Qty to receive` ลดลง หรือ `Qty awaiting invoice` เพิ่มขึ้นหากยังไม่ได้รับใบแจ้งหนี้สำหรับสินค้า |
 | การโอนสินค้าคงคลัง | `Qty on hand` ย้ายระหว่างสถานที่เก็บ |
 
 ดู [จำนวนต่าง ๆ ที่ Manager ติดตาม](/inventory/quantities/)
@@ -91,7 +91,7 @@ Manager จัดเก็บเอกสาร แล้วสร้างบ�
 | `Rounding` | ผลต่างจากการปัดเศษลงที่ `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (ลูกค้า) Cr `Accounts receivable` ด้วยจำนวนที่ถูกหักไว้ |
 
-จำนวน: `Qty owned` ลดลง `Qty to deliver` เพิ่มขึ้น หรือ `Qty on hand` ลดลงหากทำเครื่องหมายที่ `Also acts as delivery note` ไว้
+จำนวน: `Qty owned` ลดลง `Qty to deliver` เพิ่มขึ้น หรือ `Qty on hand` ลดลงหากทำเครื่องหมายที่ `Also acts as delivery note` ไว้ หากส่งมอบสินค้าก่อนออกใบแจ้งหนี้ `Qty to invoice` จะลดลงและ `Qty to deliver` ไม่เปลี่ยนแปลง
 
 ### ใบลดหนี้
 
@@ -145,7 +145,7 @@ Manager จัดเก็บเอกสาร แล้วสร้างบ�
 | `Freight-in` | ค่าขนส่งจะถูกบวกเข้ากับบรรทัดสินค้าคงคลังตามสัดส่วนมูลค่าของแต่ละบรรทัด |
 | `Withholding tax` | Dr `Accounts payable` Cr `Withholding tax payable` (ผู้จัดจำหน่าย) |
 
-จำนวน: `Qty owned` เพิ่มขึ้น `Qty to receive` เพิ่มขึ้น หรือ `Qty on hand` เพิ่มขึ้นหากทำเครื่องหมายที่ `Also acts as goods receipt` ไว้
+จำนวน: `Qty owned` เพิ่มขึ้น `Qty to receive` เพิ่มขึ้น หรือ `Qty on hand` เพิ่มขึ้นหากทำเครื่องหมายที่ `Also acts as goods receipt` ไว้ หากรับสินค้าก่อนได้รับใบแจ้งหนี้ `Qty awaiting invoice` จะลดลงและ `Qty to receive` ไม่เปลี่ยนแปลง
 
 ### ใบเพิ่มหนี้
 

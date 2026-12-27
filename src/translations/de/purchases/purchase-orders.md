@@ -2,7 +2,7 @@
 title: "Anfragen, Bestellungen und Wareneingänge"
 navTitle: "Bestellungen und Wareneingänge"
 description: "Fragen Sie bei Lieferanten Preise an, lösen Sie Bestellungen aus und erfassen Sie eintreffende Ware getrennt von der Rechnung."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Diese drei Belege umrahmen die Eingangsrechnung. Keiner von ihnen wirkt sich auf Ihre Konten aus.
 
@@ -50,10 +50,20 @@ Schalten Sie `Purchase Orders` ein. Klicken Sie auf `New Purchase Order`, geben 
 | `Order Amount` | Der Wert der Bestellung |
 | `Invoice Amount` | Die Summe der Eingangsrechnungen, die mit ihr verknüpft sind |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` oder `Invoiced` |
-| `Qty on order` | Bei Lagerartikeln: was noch kommen soll |
-| `Delivery Status` | `Pending`, solange `Qty on order` nicht null ist, danach `Delivered` |
+| `Qty on order` | Bei Lagerartikeln: was bisher weder berechnet noch eingegangen ist |
+| `Status` | `Pending`, `Completed` oder `Cancelled` |
 
 Eine Bestellung über Lagerartikel erhöht bei diesen Artikeln den Wert `Qty on order`. So sehen Sie, dass Ware unterwegs ist, bevor Sie versehentlich nachbestellen.
+
+`Status` zeigt Ihnen, ob die Bestellung noch Aufmerksamkeit braucht:
+
+- `Pending`, solange irgendein Lagerartikel darin weder berechnet noch eingegangen ist.
+- `Completed`, sobald jeder Lagerartikel darin entweder berechnet oder eingegangen ist, je nachdem, was zuerst geschieht.
+- `Cancelled`, wenn Sie das Häkchen bei `Cancelled` gesetzt haben.
+
+Eines von beiden genügt, denn von da an verfolgt Manager die Ware für den Lieferanten, nicht für die Bestellung. Berechnete, aber noch nicht eingegangene Ware erscheint unter `Qty to receive`. Eingegangene, aber noch nicht berechnete Ware erscheint unter `Qty awaiting invoice`. Beides sind Spalten in den Tabs `Suppliers` und `Inventory Items`. Bei einer Bestellung mit dem Status `Completed` können also noch Ware oder eine Rechnung ausstehen, und dort sehen Sie danach. Die Gründe dafür finden Sie unter [Warum es so funktioniert](/inventory/quantities/#why-it-works-this-way).
+
+Eine Bestellung ohne Lagerartikel erhält den Status `Completed`, sobald ihre verknüpften Rechnungen zusammen den Wert unter `Order Amount` erreichen. Wenn eine Bestellung sowohl Lagerartikel als auch andere Zeilen enthält, richtet sich `Status` nur nach den Lagerartikeln. Prüfen Sie deshalb auch `Invoice Status`.
 
 Bestellzeilen können im Feld `Project` einem Projekt zugeordnet werden. Der Tab [Projekte](/accountants/divisions-and-projects/) zeigt nicht fakturierte Bestellungen als zugesagte Kosten.
 
@@ -91,12 +101,12 @@ Schalten Sie `Goods Receipts` ein. Kopieren Sie aus der Bestellung oder der Rech
 | Verknüpfungen zu Bestellung und Rechnung | Die Bestellung und die Eingangsrechnung |
 | Zeilen | `Item`, `Qty` |
 
-Der Wareneingang erhöht `Qty on hand` und verringert `Qty to receive`. Siehe [Die Mengen, die Manager verfolgt](/inventory/quantities/).
+Der Wareneingang erhöht `Qty on hand`. Wenn der Lieferant die Ware schon berechnet hat, verringert er `Qty to receive`. Wenn nicht, erhöht er `Qty awaiting invoice`, und dieser Wert sinkt wieder, wenn Sie die Eingangsrechnung erfassen. Siehe [Die Mengen, die Manager verfolgt](/inventory/quantities/).
 
 ## Teillieferungen
 
 Der Lieferant schickt 80 von 100 bestellten Stück.
 
-1. Wareneingang über 80. `Qty on hand` steigt um 80.
+1. Wareneingang über 80. `Qty on hand` steigt um 80, und `Qty awaiting invoice` zeigt 80, bis die Rechnung erfasst ist.
 2. Wenn er alle 100 berechnet, zeigt `Qty to receive` 20, bis der Rest eintrifft.
 3. Wenn er nur 80 berechnet, zeigt die Bestellung `Partially Invoiced`, und `Qty on order` zeigt 20.

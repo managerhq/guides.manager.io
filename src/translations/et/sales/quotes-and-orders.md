@@ -2,7 +2,7 @@
 title: "Hinnapakkumised ja müügitellimused"
 navTitle: "Pakkumised ja tellimused"
 description: "Saada hinnapakkumus, tee sellest tellimus ja seejärel arve. Milleks iga dokument on ja mida selle staatus tähendab."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Hinnapakkumised ja tellimused tulevad enne arvet. Kumbki ei mõjuta sinu raamatupidamist: need panevad kirja kavatsusi, mitte müüke.
 
@@ -73,15 +73,26 @@ Müügitellimus paneb kirja, et klient on endale kohustuse võtnud. Kõige kasul
 | `Order Amount` | Tellimuse väärtus |
 | `Invoice Amount` | Tellimusega seotud arvete kogusumma |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` või `Invoiced` |
-| `Delivery Status` | Laoartiklitega tellimuste puhul: `Pending`, kuni kõige kohta on arve esitatud või kõik on tarnitud, seejärel `Delivered` |
+| `Qty reserved` | Laoartiklite puhul: mille kohta ei ole veel arvet esitatud ega kaupa tarnitud |
+| `Status` | `Pending`, `Completed` või `Cancelled` |
 
-Tellimus on lõpetatud, kui selle staatused on `Invoiced` ja `Delivered`. Tellimuse staatused ei ütle midagi maksmise kohta: seda jälgitakse arvel.
+`Status` näitab, kas tellimus vajab veel tähelepanu:
+
+- `Pending`, kuni mõne sellel oleva laoartikli kohta ei ole arvet esitatud ega kaupa tarnitud.
+- `Completed`, kui iga sellel oleva laoartikli kohta on kas arve esitatud või kaup tarnitud, olenevalt sellest, kumb toimub enne.
+- `Cancelled`, kui märkisid ruudu `Cancelled`.
+
+Kummastki piisab, sest sealtpeale jälgib Manager kaupa kliendi, mitte tellimuse kohta. Kaup, mille kohta on arve esitatud, kuid mis on veel tarnimata, on näha veerus `Qty to deliver`. Kaup, mis on tarnitud, kuid mille kohta ei ole veel arvet esitatud, on näha veerus `Qty to invoice`. Mõlemad on veerud vahekaartidel `Customers` ja `Inventory Items`. Seega võib tellimusel, mille staatus on `Completed`, olla tarne või arve veel tulemata ja seda tuleb otsida just sealt. Selle põhjuste kohta vaata [Miks see nii toimib](/inventory/quantities/#why-it-works-this-way).
+
+Laoartikliteta tellimus on `Completed`, kui sellega seotud arvete summa jõuab väärtuseni `Order Amount`. Kui tellimusel on nii laoartikleid kui ka muid ridu, järgib `Status` ainult laoartikleid, seega kontrolli ka veergu `Invoice Status`.
+
+Tellimuse staatused ei ütle midagi maksmise kohta: seda jälgitakse arvel.
 
 Märgi ruut `Cancelled` tellimusel, mis ära jääb.
 
 ### Tellimused ja laoseis
 
-Laoartiklite müügitellimus reserveerib need. Artikli `Qty reserved` suureneb ja `Qty available` väheneb, nii et näed, et riiulil olev kaup on juba lubatud. Kui esitad tellimuse alusel arve või tarnid kauba, vabaneb reserveering. Vaata [Kogused, mida Manager jälgib](/inventory/quantities/).
+Laoartiklite müügitellimus reserveerib need. Artikli `Qty reserved` suureneb ja `Qty available` väheneb, nii et näed, et riiulil olev kaup on juba lubatud. Kui esitad tellimuse alusel arve või tarnid kauba, vabaneb reserveering ja kaup liigub veergu `Qty to deliver` või `Qty to invoice`. Vaata [Kogused, mida Manager jälgib](/inventory/quantities/).
 
 ### Arve tellimuse osa kohta
 
@@ -91,7 +102,7 @@ Kopeeri tellimus arveks ja eemalda read või vähenda ridu, mille kohta sa veel 
 
 ### Tarnimine osade kaupa
 
-Kopeeri tellimus saateleheks selle kohta, mida praegu teele saadad. Hiljem kopeeri iga saateleht arveks või esita lõpus arve kogu tellimuse kohta.
+Kopeeri tellimus saateleheks selle kohta, mida praegu teele saadad. Hiljem kopeeri iga saateleht arveks või esita lõpus arve kogu tellimuse kohta. Seni on tarnitu näha kliendi veerus `Qty to invoice`.
 
 ## Nõuanded
 

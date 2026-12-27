@@ -1,7 +1,7 @@
 ---
 title: "Documenti di trasporto"
 description: "Registrare l'uscita della merce separatamente dalla sua fatturazione."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Un documento di trasporto elenca la merce consegnata a un cliente. Riporta le quantità e non i prezzi. Accompagna la merce, e il cliente lo firma.
 
@@ -40,7 +40,7 @@ Cose da sapere sul modulo:
 
 - `Delivery address` viene compilato solo se nell'anagrafica del cliente è presente un valore in `Delivery address`. Manager non ripiega sull'indirizzo di fatturazione, quindi digitare l'indirizzo se il campo è vuoto.
 - Un documento di trasporto preleva la merce da una sola posizione dell'inventario. Per merce che esce da due posizioni servono due documenti di trasporto.
-- È il collegamento all'ordine di vendita che permette a Manager di determinare il valore di `Delivery Status` dell'ordine. `Copy to` compila i collegamenti automaticamente. Se si digita un documento di trasporto da zero, scegliere a mano l'ordine e la fattura.
+- È il collegamento all'ordine di vendita che permette a Manager di liberare la `Qty reserved` dell'ordine e di determinarne il valore di `Status`. `Copy to` compila i collegamenti automaticamente. Se si digita un documento di trasporto da zero, scegliere a mano l'ordine e la fattura.
 - `Custom title` rinomina il documento, per esempio in «Packing List».
 - Merce che rientra dal cliente: inserire un documento di trasporto con `Qty` negativa che accompagni la [nota di credito](/sales/credit-notes/), a meno che sulla nota di credito sia spuntato `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Cose da sapere sul modulo:
 Per ogni articolo di inventario presente nel documento:
 
 - `Qty on hand` diminuisce.
-- `Qty to deliver` diminuisce.
+- `Qty to deliver` diminuisce, se la merce è già stata fatturata al cliente.
+- `Qty to invoice` aumenta, in caso contrario. Diminuisce di nuovo quando la si fattura.
 
-`Qty owned` non cambia: la proprietà è passata al cliente con la fattura. Tutto questo è spiegato, con un esempio con cui fare delle prove, in [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
+`Qty owned` non cambia: la proprietà passa al cliente con la fattura, non con la consegna. Tutto questo è spiegato, con un esempio con cui fare delle prove, in [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
 
 ## Vedere che cosa resta da consegnare
 
 - Scheda `Customers`, colonna `Qty to deliver`: fare clic su una cifra per vedere gli articoli.
 - Scheda `Inventory Items`, colonna `Qty to deliver`: fare clic su una cifra per vedere i clienti.
-- Scheda `Sales Orders`, colonna `Delivery Status`.
+- Scheda `Sales Orders`, colonna `Qty reserved`: merce in ordini che non è stata né fatturata né consegnata.
+
+## Vedere che cosa resta da fatturare
+
+La merce consegnata prima di essere fatturata si dimentica facilmente. Manager la tiene in vista:
+
+- Scheda `Customers`, colonna `Qty to invoice`: fare clic su una cifra per vedere gli articoli.
+- Scheda `Inventory Items`, colonna `Qty to invoice`: fare clic su una cifra per vedere i clienti.

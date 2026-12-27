@@ -1,7 +1,7 @@
 ---
 title: "Manager per a comptables"
 description: "Què té de diferent Manager si ja coneixeu la partida doble, i per què està fet així. El llibre major, els comptes de control, el tancament de l'exercici i més."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Si heu fet servir altres programes de comptabilitat, la major part de Manager us resultarà familiar. Algunes coses funcionen d'una altra manera, cadascuna per un motiu. Aquesta pàgina explica quines són i què hi guanyeu, diu clarament on el disseny us deixa feina a vosaltres i enllaça amb el detall.
 
@@ -64,7 +64,13 @@ Aquest pas és deliberat. Si els costos es recalculessin automàticament, una co
 
 El que us demana: executeu-la amb regularitat, i abans de presentar comptes. Fins que no ho feu, les vendes d'un article sense cost unitari comptabilitzen un cost zero. Vegeu [Càlcul del cost de l'inventari](/inventory/costing/).
 
-Les quantitats se segueixen en dues dimensions, la propietat i la ubicació física, de manera que es vegin les mercaderies facturades però no lliurades. Vegeu [Les quantitats que controla Manager](/inventory/quantities/).
+Les quantitats se segueixen en dues dimensions, la propietat i la ubicació física, de manera que es vegin les mercaderies facturades però no lliurades, i també les lliurades però no facturades.
+
+La propietat segueix la factura, no el moviment de les mercaderies. Una factura de venda comptabilitza la venda i el cost de vendes. Una nota d'entrega no comptabilitza res. Per tant, les mercaderies que heu lliurat però no heu facturat continuen a `Inventory on hand` i encara no se'n registra cap ingrés. Pel costat de les compres, les mercaderies que heu rebut però que no us han facturat no són a `Inventory on hand` i no es registra cap deute amb el proveïdor.
+
+És una simplificació deliberada. Un sol document decideix tots els apunts, de manera que una nota d'entrega o un rebut de mercaderies es pot introduir, canviar o deixar de banda sense moure el saldo de cap compte, i una empresa que no en fa servir mai té igualment una comptabilitat correcta.
+
+El que us demana: si una venda s'ha de reconèixer quan surten les mercaderies, poseu a la factura la data d'aquell dia. `Qty to invoice` i `Qty awaiting invoice` mostren què s'ha mogut sense factura, perquè ho pugueu comprovar abans de presentar comptes. Vegeu [Les quantitats que controla Manager](/inventory/quantities/).
 
 ## La depreciació s'introdueix, no es programa
 

@@ -2,7 +2,7 @@
 title: "Báo giá mua hàng, đơn đặt hàng và phiếu biên nhận"
 navTitle: "Đơn đặt hàng và phiếu biên nhận"
 description: "Hỏi giá nhà cung cấp, đặt hàng và ghi nhận hàng về tách riêng với hóa đơn."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Ba loại chứng từ này xoay quanh hóa đơn mua hàng. Không chứng từ nào trong số đó ảnh hưởng đến các tài khoản của bạn.
 
@@ -50,10 +50,20 @@ Bật `Purchase Orders`. Bấm `New Purchase Order`, nhập nhà cung cấp và 
 | `Order Amount` | Giá trị của đơn đặt hàng |
 | `Invoice Amount` | Tổng các hóa đơn mua hàng được liên kết với đơn |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` hoặc `Invoiced` |
-| `Qty on order` | Với mặt hàng tồn kho: số lượng còn chờ về |
-| `Delivery Status` | `Pending` khi `Qty on order` còn khác không, sau đó là `Delivered` |
+| `Qty on order` | Với mặt hàng tồn kho: số lượng chưa được xuất hóa đơn và cũng chưa nhận |
+| `Status` | `Pending`, `Completed` hoặc `Cancelled` |
 
 Một đơn đặt hàng cho các mặt hàng tồn kho làm tăng `Qty on order` của những mặt hàng đó, nhờ vậy bạn biết hàng đang về và không đặt lại do nhầm lẫn.
+
+`Status` cho bạn biết đơn đặt hàng có còn cần chú ý hay không:
+
+- `Pending` khi còn mặt hàng tồn kho nào trên đơn chưa được xuất hóa đơn và cũng chưa nhận.
+- `Completed` khi mọi mặt hàng tồn kho trên đơn đã được xuất hóa đơn hoặc đã nhận, tùy việc nào đến trước.
+- `Cancelled` nếu bạn đã đánh dấu `Cancelled`.
+
+Chỉ cần một trong hai là đủ, vì từ lúc đó Manager theo dõi hàng theo nhà cung cấp, không theo đơn đặt hàng. Hàng đã được xuất hóa đơn nhưng chưa nhận hiển thị trong `Qty to receive`. Hàng đã nhận nhưng chưa được xuất hóa đơn hiển thị trong `Qty awaiting invoice`. Cả hai đều là cột trên các thẻ `Suppliers` và `Inventory Items`. Vì vậy một đơn đặt hàng `Completed` vẫn có thể còn hàng hoặc hóa đơn chưa đến, và đó là nơi để tìm chúng. Về lý do đằng sau điều này, xem [Vì sao lại vận hành như vậy](/inventory/quantities/#why-it-works-this-way).
+
+Một đơn đặt hàng không có mặt hàng tồn kho là `Completed` khi các hóa đơn liên kết với nó cộng lại bằng `Order Amount`. Nếu một đơn đặt hàng có cả mặt hàng tồn kho lẫn các dòng khác, `Status` chỉ đi theo các mặt hàng tồn kho, nên hãy kiểm tra cả `Invoice Status`.
 
 Các dòng của đơn đặt hàng có thể gắn với một `Project`. Thẻ [Dự án](/accountants/divisions-and-projects/) hiển thị các đơn đặt hàng chưa có hóa đơn như những chi phí đã cam kết.
 
@@ -91,12 +101,12 @@ Bật `Goods Receipts`. Sao chép từ đơn đặt hàng hoặc hóa đơn mua 
 | Liên kết đến đơn hàng và hóa đơn | Đơn đặt hàng và hóa đơn mua hàng |
 | Các dòng | `Item`, `Qty` |
 
-Phiếu này làm tăng `Qty on hand` và giảm `Qty to receive`. Xem [Các loại số lượng Manager theo dõi](/inventory/quantities/).
+Phiếu này làm tăng `Qty on hand`. Nếu nhà cung cấp đã xuất hóa đơn cho số hàng đó, phiếu làm giảm `Qty to receive`. Nếu chưa, phiếu làm tăng `Qty awaiting invoice`, và số này giảm trở lại khi bạn nhập hóa đơn mua hàng. Xem [Các loại số lượng Manager theo dõi](/inventory/quantities/).
 
 ## Giao thiếu hàng
 
 Nhà cung cấp gửi 80 trong số 100 đơn vị đã đặt.
 
-1. Lập phiếu biên nhận cho 80. `Qty on hand` tăng thêm 80.
+1. Lập phiếu biên nhận cho 80. `Qty on hand` tăng thêm 80, và `Qty awaiting invoice` hiện 80 cho đến khi hóa đơn được nhập.
 2. Nếu họ xuất hóa đơn cho cả 100, `Qty to receive` hiện 20 cho đến khi phần còn lại về.
 3. Nếu họ chỉ xuất hóa đơn cho 80, đơn đặt hàng hiện `Partially Invoiced` và `Qty on order` hiện 20.

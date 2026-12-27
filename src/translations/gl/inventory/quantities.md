@@ -1,8 +1,8 @@
 ---
 title: "As cantidades que controla Manager"
 navTitle: "Tipos de cantidade"
-description: "Cantidade dispoñible (en existencia), Cantidade en propiedade, Cantidade a entregar, Cantidade a recibir, Cantidade reservada e as demais. Que significa cada unha, que a fai cambiar e un simulador para probalo."
-sourceHash: "7a78d14c9cc2"
+description: "Cantidade dispoñible (en existencia), Cantidade en propiedade, Cantidade a entregar, Cantidade a facturar, Cantidade a recibir, Cantidade reservada e as demais. Que significa cada unha, que a fai cambiar e un simulador para probalo."
+sourceHash: "41f0388ef16c"
 ---
 A maioría dos sistemas de existencias gardan un só número por artigo: cantos hai. Manager garda varios, porque a pregunta «cantos temos?» ten máis dunha resposta honesta.
 
@@ -16,6 +16,8 @@ Supón que onte lle facturaches 10 cadeiras a un cliente e que as cadeiras segue
 
 A distancia entre as dúas preguntas dá dous números máis: as mercadorías que son túas e aínda non chegaron, e as mercadorías que están no teu andel e xa non son túas.
 
+A distancia tamén pode ir no outro sentido, cando as mercadorías se moven antes da factura: as mercadorías que están no teu andel e aínda non son túas, e as mercadorías que saíron pero seguen a ser túas. Iso dá dous máis.
+
 ## As columnas de cantidade
 
 Na pestana `Inventory Items`, fai clic en `Edit columns` para mostralas.
@@ -24,8 +26,10 @@ Na pestana `Inventory Items`, fai clic en `Edit columns` para mostralas.
 |---|---|---|
 | `Qty on hand` (en existencia) | O que tes fisicamente no teu poder | Mercadorías recibidas menos mercadorías entregadas |
 | `Qty to receive` | Xa cho facturaron, pero as mercadorías non chegaron | Facturas de compra menos recibos de mercadorías |
+| `Qty awaiting invoice` | As mercadorías chegaron, pero o provedor non chas facturou | Recibos de mercadorías menos facturas de compra |
 | `Qty to deliver` | Xa o facturaches, pero non entregaches as mercadorías | Facturas de venda menos notas de entrega |
-| `Qty owned` | O que é teu | `Qty on hand` (en existencia) + `Qty to receive` − `Qty to deliver` |
+| `Qty to invoice` | Xa entregaches as mercadorías, pero non as facturaches | Notas de entrega menos facturas de venda |
+| `Qty owned` | O que é teu | `Qty on hand` (en existencia) + `Qty to receive` − `Qty awaiting invoice` − `Qty to deliver` + `Qty to invoice` |
 | `Qty reserved` | O prometido en pedidos de venda que aínda non se facturaron nin se entregaron | Dos pedidos de venda |
 | `Qty available` (para vender) | O que aínda lle poderías prometer a un cliente novo | `Qty on hand` (en existencia) − `Qty to deliver` − `Qty reserved` |
 | `Qty on order` | O que está en ordes de compra que aínda non se facturaron nin se recibiron | Das ordes de compra |
@@ -35,15 +39,25 @@ Na pestana `Inventory Items`, fai clic en `Edit columns` para mostralas.
 
 Manager dálles en galego o mesmo nome, «Cantidade dispoñible», a dúas columnas distintas: a das unidades que tes fisicamente e a das que aínda podes prometer. Nesta guía distínguense engadindo «(en existencia)» á primeira e «(para vender)» á segunda.
 
-A que hai que lembrar:
+`Qty to deliver` e `Qty to invoice` son as dúas caras dun mesmo saldo, que se leva para cada cliente: facturas de venda menos notas de entrega. Cando a un cliente se lle facturou máis do que lle entregaches, a diferenza é `Qty to deliver`. Cando lle entregaches máis do que lle facturaches, é `Qty to invoice`. Un cliente nunca ten as dúas para o mesmo artigo.
+
+`Qty to receive` e `Qty awaiting invoice` funcionan do mesmo xeito para cada provedor.
+
+Como o saldo se leva para cada cliente e para cada provedor, un non anula o outro. Se lle debes 10 cadeiras a un cliente e lle entregaches 4 cadeiras a outro sen facturar, o artigo mostra `Qty to deliver` 10 e `Qty to invoice` 4.
+
+A que hai que lembrar, cando a factura sempre vai primeiro:
 
 **Cantidade en propiedade = Cantidade dispoñible (en existencia) + Cantidade a recibir − Cantidade a entregar**
+
+A versión completa, para cando as mercadorías tamén se moven antes da factura:
+
+**Cantidade en propiedade = Cantidade dispoñible (en existencia) + Cantidade a recibir − Qty awaiting invoice − Cantidade a entregar + Cantidade a facturar**
 
 ## Próbao
 
 Rexistra documentos dun artigo e observa os números.
 
-O exemplo comeza cos catro documentos e as catro cantidades que máis importan. Fai clic nunha factura de compra, nun recibo de mercadorías, nunha factura de venda e nunha nota de entrega, e despois próbaos desordenados: entrega antes de facturar, ou factura antes de que cheguen as mercadorías.
+O exemplo comeza cos catro documentos e as catro cantidades que máis importan. Fai clic nunha factura de compra, nun recibo de mercadorías, nunha factura de venda e nunha nota de entrega, e despois próbaos desordenados: entrega antes de facturar, ou recibe mercadorías antes de que o provedor chas facture. `Qty to invoice` e `Qty awaiting invoice` aparecen no exemplo a primeira vez que as necesitas.
 
 Cando iso estea claro, usa o botón «+ Engadir» da parte superior do exemplo para incorporar facturas que moven as existencias nun só paso, despois pedidos e ordes, e despois a reposición.
 
@@ -75,9 +89,35 @@ Cando iso estea claro, usa o botón «+ Engadir» da parte superior do exemplo p
 
 As vendas e as compras ao contado moven as mercadorías de inmediato: non hai fase «a entregar» cando o cliente sae pola porta coas mercadorías.
 
+### Cando as mercadorías se moven antes da factura
+
+A táboa anterior supón que a factura vai primeiro. Cando as mercadorías se moven primeiro, cambia a outra cantidade da parella:
+
+| Documento | Que cambia |
+|---|---|
+| Nota de entrega de mercadorías aínda non facturadas | `Qty to invoice` +q, e `Qty to deliver` non cambia |
+| Factura de venda de mercadorías xa entregadas | `Qty to invoice` −q, e `Qty to deliver` non cambia |
+| Recibo de mercadorías aínda non facturadas | `Qty awaiting invoice` +q, e `Qty to receive` non cambia |
+| Factura de compra de mercadorías xa recibidas | `Qty awaiting invoice` −q, e `Qty to receive` non cambia |
+
+A cantidade en propiedade e a cantidade en existencia cambian como na táboa anterior.
+
+Manager casa as facturas e os movementos por cliente e artigo, ou por provedor e artigo, non documento a documento. A factura de venda non ten que nomear a nota de entrega, e ningunha das dúas ten que estar vinculada a un pedido de venda.
+
+Un documento pode facer un pouco de cada cousa. Se a un cliente se lle facturaron 6 cadeiras que seguen contigo e lle entregas 10, `Qty to deliver` baixa en 6 e `Qty to invoice` sobe en 4.
+
 ### Como se liberan os pedidos e as ordes
 
-Unha liña dun pedido de venda ou dunha orde de compra deixa de contar como reservada, ou como en pedido, en canto se factura **ou** se entrega, o que ocorra primeiro. A partir de aí a cantidade contrólase en `Qty to deliver` ou en `Qty to receive`, ou simplemente desaparece.
+Unha liña dun pedido de venda ou dunha orde de compra deixa de contar como reservada, ou como en pedido, en canto se factura **ou** se entrega, o que ocorra primeiro. A partir de aí a cantidade contrólase para o cliente ou para o provedor, non para o pedido ou a orde, ou simplemente desaparece:
+
+| Que ocorreu primeiro | A onde vai a cantidade |
+|---|---|
+| Factura de venda | `Qty to deliver`, ata que entregues |
+| Nota de entrega | `Qty to invoice`, ata que factures |
+| Factura de compra | `Qty to receive`, ata que cheguen as mercadorías |
+| Recibo de mercadorías | `Qty awaiting invoice`, ata que o provedor che facture |
+
+Por iso abonda con calquera das dúas cousas para rematar co pedido ou coa orde. Sexa cal sexa a metade que aínda falta, hai unha cantidade que cha segue lembrando.
 
 Para que isto funcione, a factura ou a nota de entrega ten que estar vinculada ao pedido ou á orde. Estao cando a creas con `Copy to` desde o pedido ou a orde, ou cando os escolles no seu formulario.
 
@@ -117,6 +157,16 @@ Vendes cadeiras. Non hai nada en existencias.
 
 Despois do paso 4, a `Qty available` (para vender) é 12: vinte no andel, oito prometidas. Despois do paso 5 segue a ser 12: vinte no andel, oito que son dun cliente.
 
+A mesma venda coas mercadorías saíndo primeiro. Os pasos 1 a 4 son como os de arriba.
+
+| Paso | Documento | En existencia | A entregar | A facturar | En propiedade | Reservada |
+|---|---|--:|--:|--:|--:|--:|
+| 4 | Pedido de venda de 8 | 20 | 0 | 0 | 20 | 8 |
+| 5 | Nota de entrega de 8, vinculada ao pedido | 12 | 0 | 8 | 20 | 0 |
+| 6 | Factura de venda de 8 | 12 | 0 | 0 | 12 | 0 |
+
+Despois do paso 5 as cadeiras xa saíron, o pedido xa non reserva nada e segues a ter 20 en propiedade: as oito de `Qty to invoice` son túas ata que as factures.
+
 ## Ver o detalle
 
 Cada cantidade é unha ligazón.
@@ -126,13 +176,39 @@ Cada cantidade é unha ligazón.
 | `Qty on hand` | A cantidade en cada localización de inventario e despois as transaccións |
 | `Qty owned` | Todas as transaccións do artigo, cun total acumulado |
 | `Qty to deliver` | Que clientes están á espera |
+| `Qty to invoice` | Que clientes teñen mercadorías que non facturaches |
 | `Qty to receive` | Que provedores teñen entregas pendentes |
+| `Qty awaiting invoice` | Que provedores aínda non che facturaron |
 | `Qty reserved` | Os pedidos de venda |
 | `Qty on order` | As ordes de compra |
 
 ## Reposición
 
 Marca `Reorder point` nun artigo e introduce a `Qty desired`. Engade a columna `Qty to order` á lista. Ordena por ela e tes unha lista da compra que xa ten en conta as existencias que veñen de camiño e as que xa están prometidas.
+
+## Por que funciona así
+
+Paga a pena coñecer as razóns de tres decisións sobre como conta Manager.
+
+### A un pedido ou a unha orde abóndalle unha das dúas cousas
+
+Pode parecer que un pedido debería seguir aberto ata que estea facturado e tamén entregado. Manager sóltao despois da primeira das dúas cousas, por estas razóns:
+
+- **Non todo o mundo usa os dous documentos.** Se marcas `Also acts as delivery note`, ou non controlas as entregas en absoluto, unha regra que agardase polas dúas deixaría todos os pedidos abertos para sempre.
+- **Só un documento ten que estar vinculado ao pedido.** A segunda metade atópase por cliente e artigo, así que se conta aínda que ninguén escollese o pedido nela.
+- **Non se perde nada.** A metade que aínda falta non se esquece, trasládase: a `Qty to deliver` ou a `Qty to invoice` nunha venda, a `Qty to receive` ou a `Qty awaiting invoice` nunha compra. Esas cifras permanecen ata que se introduce o segundo documento.
+
+Así, un pedido responde a unha soa pregunta: hai nel algo sobre o que ninguén actuou aínda? O que aínda lle debes a un cliente, ou o que un cliente aínda che debe a ti, é unha pregunta sobre o cliente, e é aí onde Manager a responde.
+
+### As facturas e as entregas cásanse por artigo, non unha a unha
+
+Dez cadeiras do mesmo tipo son intercambiables. Se lle entregaches 10 a un cliente en tres viaxes e llas facturas dunha vez a fin de mes, non importa que liña da factura cobre que viaxe: 10 entregadas e 10 facturadas non deixan nada pendente.
+
+Por iso unha factura de venda non ten que nomear as súas notas de entrega, e por iso facturar en bloque moitas entregas pequenas funciona sen pasos adicionais.
+
+### Cada cliente e cada provedor cóntanse por separado
+
+As mercadorías que lle debes a un cliente non quedan cubertas polas que lle entregaches a outro. Se as dúas se sumasen, 10 cadeiras aínda debidas a un cliente e 10 entregadas sen factura a outro aparecerían como nada que facer, cando hai dúas cousas que facer. O mesmo vale para os provedores.
 
 ## Unha «Cantidade dispoñible» (en existencia) negativa
 

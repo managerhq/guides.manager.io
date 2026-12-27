@@ -1,7 +1,7 @@
 ---
 title: "Manager per commercialisti e contabili"
 description: "Che cosa cambia in Manager per chi conosce già la partita doppia, e perché è costruito così. Il libro mastro, i conti di controllo, la fine dell'esercizio e altro ancora."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Per chi ha già usato altri programmi di contabilità, gran parte di Manager risulterà familiare. Alcune cose funzionano in modo diverso, ciascuna per un motivo. Questa pagina spiega quali sono e che cosa se ne ricava, dice chiaramente dove il progetto lascia del lavoro all'utente e rimanda agli approfondimenti.
 
@@ -64,7 +64,13 @@ L'inventario è permanente. Gli acquisti vanno in dare del conto `Inventory on h
 
 Che cosa richiede all'utente: eseguirla con regolarità, e prima di comunicare i dati. Fino a quel momento, le vendite di un articolo privo di costo unitario registrano un costo pari a zero. Vedere [Valorizzazione dell'inventario](/inventory/costing/).
 
-Le quantità sono seguite in due dimensioni, la proprietà e l'ubicazione fisica, così che la merce fatturata ma non consegnata resti visibile. Vedere [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
+Le quantità sono seguite in due dimensioni, la proprietà e l'ubicazione fisica, così che la merce fatturata ma non consegnata resti visibile, e così anche la merce consegnata ma non fatturata.
+
+La proprietà segue la fattura, non il movimento della merce. Una fattura di vendita registra la vendita e il costo del venduto. Un documento di trasporto non registra nulla. La merce consegnata ma non fatturata resta quindi in `Inventory on hand` e per essa non viene ancora registrato alcun ricavo. Sul lato degli acquisti, la merce ricevuta ma non ancora fatturata dal fornitore non è in `Inventory on hand` e non viene registrato alcun debito.
+
+È una semplificazione voluta. Un solo documento decide ogni registrazione, quindi un documento di trasporto o una ricevuta di beni possono essere inseriti, modificati o tralasciati senza spostare il saldo di alcun conto, e un'azienda che non li usa mai ha comunque una contabilità corretta.
+
+Che cosa richiede all'utente: se una vendita deve essere rilevata quando la merce esce, datare la fattura a quel giorno. `Qty to invoice` e `Qty awaiting invoice` mostrano ciò che si è mosso senza fattura, così lo si può verificare prima di comunicare i dati. Vedere [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
 
 ## L'ammortamento si inserisce, non si pianifica
 

@@ -2,7 +2,7 @@
 title: "Sebut harga jualan dan pesanan jualan"
 navTitle: "Sebut harga dan pesanan"
 description: "Hantar sebut harga, tukarkannya kepada pesanan dan kemudian kepada invois. Kegunaan setiap dokumen dan maksud statusnya."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Sebut harga dan pesanan datang sebelum invois. Kedua-duanya tidak menjejaskan akaun anda: dokumen ini merekodkan niat, bukan jualan.
 
@@ -73,15 +73,26 @@ Pesanan jualan merekodkan bahawa pelanggan telah memberi komitmen. Pesanan ini p
 | `Order Amount` | Nilai pesanan |
 | `Invoice Amount` | Jumlah invois yang dipautkan kepadanya |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` atau `Invoiced` |
-| `Delivery Status` | Bagi pesanan dengan item inventori: `Pending` sehingga semuanya telah diinvoiskan atau diserahkan, kemudian `Delivered` |
+| `Qty reserved` | Bagi item inventori: yang belum diinvoiskan dan belum juga diserahkan |
+| `Status` | `Pending`, `Completed` atau `Cancelled` |
 
-Pesanan selesai apabila statusnya `Invoiced` dan `Delivered`. Status pesanan tidak menyatakan apa-apa tentang bayaran: bayaran dijejaki pada invois.
+`Status` memberitahu anda sama ada pesanan itu masih memerlukan perhatian:
+
+- `Pending` selagi ada item inventori padanya yang belum diinvoiskan dan belum juga diserahkan.
+- `Completed` sebaik sahaja setiap item inventori padanya sama ada telah diinvoiskan atau diserahkan, yang mana dahulu.
+- `Cancelled` jika anda menandakan `Cancelled`.
+
+Salah satu sudah memadai, kerana mulai saat itu Manager menjejaki barang itu bagi pelanggan, bukan bagi pesanan. Barang yang telah diinvoiskan tetapi belum diserahkan dipaparkan dalam `Qty to deliver`. Barang yang telah diserahkan tetapi belum diinvoiskan dipaparkan dalam `Qty to invoice`. Kedua-duanya ialah lajur pada tab `Customers` dan `Inventory Items`. Jadi pesanan yang berstatus `Completed` masih boleh mempunyai serahan atau invois yang belum dibuat, dan di situlah tempat untuk mencarinya. Untuk sebab-sebab di sebaliknya, lihat [Mengapa ia berfungsi begini](/inventory/quantities/#why-it-works-this-way).
+
+Pesanan tanpa item inventori menjadi `Completed` sebaik sahaja jumlah invois yang dipautkan kepadanya menyamai `Order Amount`. Jika sesuatu pesanan mempunyai item inventori dan juga baris lain, `Status` mengikut item inventori sahaja, jadi semak `Invoice Status` juga.
+
+Status pesanan tidak menyatakan apa-apa tentang bayaran: bayaran dijejaki pada invois.
 
 Tandakan `Cancelled` pada pesanan yang tidak akan diteruskan.
 
 ### Pesanan dan stok
 
-Pesanan jualan untuk item inventori menempah item itu. `Qty reserved` bagi item itu bertambah dan `Qty available` berkurang, jadi anda dapat melihat bahawa stok di rak sudah dijanjikan. Apabila anda mengeluarkan invois atau menyerahkan barang bagi pesanan itu, tempahan stok itu dilepaskan. Lihat [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
+Pesanan jualan untuk item inventori menempah item itu. `Qty reserved` bagi item itu bertambah dan `Qty available` berkurang, jadi anda dapat melihat bahawa stok di rak sudah dijanjikan. Apabila anda mengeluarkan invois atau menyerahkan barang bagi pesanan itu, tempahan stok itu dilepaskan, dan barang itu berpindah ke `Qty to deliver` atau `Qty to invoice`. Lihat [Kuantiti yang dijejaki oleh Manager](/inventory/quantities/).
 
 ### Menginvoiskan sebahagian pesanan
 
@@ -91,7 +102,7 @@ Salin pesanan itu kepada invois dan buang atau kurangkan baris yang belum anda b
 
 ### Menyerahkan secara berperingkat
 
-Salin pesanan itu kepada nota serahan untuk apa yang anda hantar sekarang. Kemudian salin setiap nota serahan kepada invois, atau invoiskan pesanan itu secara keseluruhan pada penghujungnya.
+Salin pesanan itu kepada nota serahan untuk apa yang anda hantar sekarang. Kemudian salin setiap nota serahan kepada invois, atau invoiskan pesanan itu secara keseluruhan pada penghujungnya. Sehingga itu, apa yang telah anda serahkan dipaparkan dalam `Qty to invoice` pelanggan itu.
 
 ## Petua
 

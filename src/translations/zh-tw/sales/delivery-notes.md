@@ -1,7 +1,7 @@
 ---
 title: "出貨單"
 description: "把貨品離開營業場所與開立帳單分開記錄。"
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 出貨單列出交給客戶的貨品。上面有數量，沒有價格。它隨貨品一起送出，由客戶簽收。
 
@@ -40,7 +40,7 @@ sourceHash: "59d324a9d52e"
 
 - 只有客戶資料中有`Delivery address`時，`Delivery address`才會自動填入。Manager 不會改用帳單地址，所以欄位空白時請自行輸入地址。
 - 一張出貨單只能從一個庫存地點出貨。從兩個地點出貨的貨品需要兩張出貨單。
-- Manager 靠著與銷售訂單的連結，才能算出訂單的`Delivery Status`。`Copy to`會替您填好這些連結。如果您從頭輸入出貨單，請自行選擇訂單和帳單。
+- Manager 靠著與銷售訂單的連結，才能解除訂單的`Qty reserved`並算出它的`Status`。`Copy to`會替您填好這些連結。如果您從頭輸入出貨單，請自行選擇訂單和帳單。
 - `Custom title`可以替單據改名，例如改為「裝箱單」。
 - 客戶退回的貨品：請輸入一張`Qty`為負數的出貨單來搭配[信用票據](/sales/credit-notes/)，除非信用票據已勾選`Also acts as delivery note`。
 
@@ -49,12 +49,20 @@ sourceHash: "59d324a9d52e"
 對出貨單上的每一個庫存品項：
 
 - `Qty on hand`減少。
-- `Qty to deliver`減少。
+- `Qty to deliver`減少，如果已經為這些貨品向客戶開立帳單。
+- `Qty to invoice`增加，如果還沒有。等您向客戶開立帳單時，它會再減回來。
 
-`Qty owned`不會改變：所有權已隨帳單移轉給客戶。[Manager 追蹤的各種數量](/inventory/quantities/)中有一個可以實際操作的範例說明這一點。
+`Qty owned`不會改變：所有權是隨帳單移轉給客戶的，不是隨交貨移轉。[Manager 追蹤的各種數量](/inventory/quantities/)中有一個可以實際操作的範例說明這一點。
 
 ## 查看還有哪些尚未出貨
 
 - `Customers`標籤的`Qty to deliver`欄：按一下數字即可查看品項。
 - `Inventory Items`標籤的`Qty to deliver`欄：按一下數字即可查看客戶。
-- `Sales Orders`標籤的`Delivery Status`欄。
+- `Sales Orders`標籤的`Qty reserved`欄：訂單上既未開立帳單、也未出貨的貨品。
+
+## 查看還有哪些尚未開立帳單
+
+開立帳單之前就已出貨的貨品很容易被忘記。Manager 會讓您一直看得到它們：
+
+- `Customers`標籤的`Qty to invoice`欄：按一下數字即可查看品項。
+- `Inventory Items`標籤的`Qty to invoice`欄：按一下數字即可查看客戶。

@@ -1,7 +1,7 @@
 ---
 title: "Följesedlar"
 description: "Registrera att varor lämnar dina lokaler separat från faktureringen av dem."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 En följesedel förtecknar varor som har lämnats över till en kund. Den har kvantiteter men inga priser. Den följer med varorna, och kunden kvitterar den.
 
@@ -40,7 +40,7 @@ Bra att veta om formuläret:
 
 - `Delivery address` fylls bara i om kunden har något i fältet `Delivery address` i sina uppgifter. Manager använder inte faktureringsadressen i stället, så skriv in adressen om fältet är tomt.
 - En följesedel tar varor från en enda lagerplats. Varor som lämnar två lagerplatser kräver två följesedlar.
-- Det är kopplingen till kundordern som gör att Manager kan räkna ut orderns `Delivery Status`. `Copy to` fyller i kopplingarna åt dig. Om du skriver en följesedel från grunden väljer du order och faktura själv.
+- Det är kopplingen till kundordern som gör att Manager kan släppa orderns `Qty reserved` och räkna ut dess `Status`. `Copy to` fyller i kopplingarna åt dig. Om du skriver en följesedel från grunden väljer du order och faktura själv.
 - `Custom title` ger dokumentet ett annat namn, till exempel ”Packsedel”.
 - Varor som kommer tillbaka från kunden: lägg in en följesedel med negativt värde i `Qty` som hör ihop med [kreditnotan](/sales/credit-notes/), om inte `Also acts as delivery note` är markerat på kreditnotan.
 
@@ -49,12 +49,20 @@ Bra att veta om formuläret:
 För varje lagerartikel på följesedeln:
 
 - `Qty on hand` minskar.
-- `Qty to deliver` minskar.
+- `Qty to deliver` minskar, om kunden redan har fakturerats för varorna.
+- `Qty to invoice` ökar, om kunden inte har det. Den minskar igen när du fakturerar kunden.
 
-`Qty owned` ändras inte: äganderätten gick över till kunden med fakturan. Det förklaras med ett exempel som du kan experimentera med i [De kvantiteter Manager håller reda på](/inventory/quantities/).
+`Qty owned` ändras inte: äganderätten går över till kunden med fakturan, inte med leveransen. Det förklaras med ett exempel som du kan experimentera med i [De kvantiteter Manager håller reda på](/inventory/quantities/).
 
 ## Se vad som återstår att leverera
 
 - Fliken `Customers`, kolumnen `Qty to deliver`: klicka på en siffra för att se artiklarna.
 - Fliken `Inventory Items`, kolumnen `Qty to deliver`: klicka på en siffra för att se kunderna.
-- Fliken `Sales Orders`, kolumnen `Delivery Status`.
+- Fliken `Sales Orders`, kolumnen `Qty reserved`: varor på order som varken har fakturerats eller levererats.
+
+## Se vad som återstår att fakturera
+
+Varor som du har levererat innan du har fakturerat är lätta att glömma. Manager håller dem synliga:
+
+- Fliken `Customers`, kolumnen `Qty to invoice`: klicka på en siffra för att se artiklarna.
+- Fliken `Inventory Items`, kolumnen `Qty to invoice`: klicka på en siffra för att se kunderna.

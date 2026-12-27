@@ -2,7 +2,7 @@
 title: "Preventivi d'acquisto, ordini e ricevute di beni"
 description: "Chiedere i prezzi ai fornitori, emettere ordini e registrare l'arrivo della merce separatamente dalla fattura."
 navTitle: "Ordini e ricevute di beni"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Questi tre documenti ruotano attorno alla fattura d'acquisto. Nessuno di essi incide sui conti.
 
@@ -50,10 +50,20 @@ Attivare `Purchase Orders`. Fare clic su `New Purchase Order`, inserire il forni
 | `Order Amount` | Il valore dell'ordine |
 | `Invoice Amount` | Il totale delle fatture d'acquisto collegate |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` oppure `Invoiced` |
-| `Qty on order` | Per gli articoli d'inventario: ciò che deve ancora arrivare |
-| `Delivery Status` | `Pending` finché `Qty on order` non è zero, poi `Delivered` |
+| `Qty on order` | Per gli articoli d'inventario: ciò che non è ancora stato né fatturato né ricevuto |
+| `Status` | `Pending`, `Completed` oppure `Cancelled` |
 
 Un ordine d'acquisto di articoli d'inventario aumenta il valore `Qty on order` di quegli articoli: così si sa che la merce è in arrivo prima di riordinarla per errore.
+
+`Status` indica se l'ordine richiede ancora attenzione:
+
+- `Pending` finché almeno un articolo d'inventario dell'ordine non è stato né fatturato né ricevuto.
+- `Completed` quando ogni articolo d'inventario dell'ordine è stato fatturato oppure ricevuto, a seconda di quale evento si verifica per primo.
+- `Cancelled` se è stata selezionata l'opzione `Cancelled`.
+
+Basta una delle due cose, perché da quel momento Manager segue la merce per il fornitore, non per l'ordine. La merce fatturata ma non ancora ricevuta compare in `Qty to receive`. La merce ricevuta ma non ancora fatturata compare in `Qty awaiting invoice`. Entrambe sono colonne delle schede `Suppliers` e `Inventory Items`. Un ordine `Completed` può quindi avere ancora merce o una fattura in arrivo, ed è lì che vanno cercate. Per le ragioni di questa scelta, vedere [Perché funziona così](/inventory/quantities/#why-it-works-this-way).
+
+Un ordine senza articoli d'inventario è `Completed` quando le fatture collegate raggiungono il valore di `Order Amount`. Se un ordine ha sia articoli d'inventario sia altre righe, `Status` segue soltanto gli articoli d'inventario, quindi controllare anche `Invoice Status`.
 
 Le righe di un ordine d'acquisto possono riportare un valore nel campo `Project`. La scheda [Divisioni e progetti](/accountants/divisions-and-projects/) mostra gli ordini d'acquisto non fatturati come costi impegnati.
 
@@ -91,12 +101,12 @@ Attivare `Goods Receipts`. Copiare dall'ordine d'acquisto o dalla fattura, oppur
 | Collegamenti a ordine e fattura | L'ordine d'acquisto e la fattura d'acquisto |
 | Righe | `Item`, `Qty` |
 
-Aumenta il valore `Qty on hand` e riduce il valore `Qty to receive`. Vedere [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
+Aumenta il valore `Qty on hand`. Se il fornitore ha già fatturato la merce, riduce il valore `Qty to receive`. In caso contrario aumenta il valore `Qty awaiting invoice`, che scende di nuovo quando si inserisce la fattura d'acquisto. Vedere [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
 
 ## Consegne incomplete
 
 Il fornitore invia 80 pezzi dei 100 ordinati.
 
-1. Ricevuta di beni per 80. `Qty on hand` aumenta di 80.
+1. Ricevuta di beni per 80. `Qty on hand` aumenta di 80, e `Qty awaiting invoice` mostra 80 finché non si inserisce la fattura.
 2. Se il fornitore fattura tutti i 100, `Qty to receive` mostra 20 finché non arriva il resto.
 3. Se ne fattura soltanto 80, l'ordine mostra `Partially Invoiced` e `Qty on order` mostra 20.

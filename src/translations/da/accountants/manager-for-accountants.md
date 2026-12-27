@@ -1,7 +1,7 @@
 ---
 title: "Manager for revisorer"
 description: "Hvad der er anderledes i Manager, hvis du allerede kender det dobbelte bogholderi, og hvorfor det er bygget sådan. Hovedbogen, samlekonti, årsafslutning og mere."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Hvis du har brugt andre regnskabsprogrammer, vil det meste af Manager virke velkendt. Nogle få ting fungerer anderledes, hver af dem af en grund. Denne side forklarer, hvad de er, og hvad du får ud af dem, siger ligeud, hvor designet overlader arbejde til dig, og linker til detaljerne.
 
@@ -64,7 +64,13 @@ Det er et bevidst trin. Hvis omkostningerne blev genberegnet automatisk, ville e
 
 Det kræver det af dig: kør den jævnligt, og inden du rapporterer. Indtil du gør det, bogfører salg af en vare uden enhedsomkostning et vareforbrug på nul. Se [Kostprisberegning for lager](/inventory/costing/).
 
-Mængder følges i to dimensioner, ejerskab og fysisk placering, så varer, der er faktureret, men ikke leveret, er synlige. Se [De antal, Manager holder styr på](/inventory/quantities/).
+Mængder følges i to dimensioner, ejerskab og fysisk placering, så varer, der er faktureret, men ikke leveret, er synlige, og det samme er varer, der er leveret, men ikke faktureret.
+
+Ejerskabet følger fakturaen, ikke varernes bevægelse. En salgsfaktura bogfører salget og vareforbruget. En følgeseddel bogfører ingenting. Varer, du har leveret, men ikke faktureret, bliver derfor stående i `Inventory on hand`, og der er endnu ikke registreret nogen indtægt for dem. På købssiden er varer, du har modtaget, men ikke er blevet faktureret for, ikke med i `Inventory on hand`, og der er ikke registreret nogen gæld.
+
+Det er en bevidst forenkling. Ét dokument afgør alle posteringer, så en følgeseddel eller en varemodtagelse kan indtastes, ændres eller udelades, uden at en kontosaldo flytter sig, og en virksomhed, der aldrig bruger dem, har stadig et korrekt bogholderi.
+
+Det kræver det af dig: hvis et salg skal indregnes, når varerne forlader virksomheden, skal du datere fakturaen til den dag. `Qty to invoice` og `Qty awaiting invoice` viser, hvad der har flyttet sig uden en faktura, så du kan kontrollere det, inden du rapporterer. Se [De antal, Manager holder styr på](/inventory/quantities/).
 
 ## Afskrivninger indtastes, de planlægges ikke
 

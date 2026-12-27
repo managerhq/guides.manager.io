@@ -1,7 +1,7 @@
 ---
 title: "Manager pentru contabili"
 description: "Ce este diferit în Manager dacă știți deja contabilitatea în partidă dublă și de ce este construit așa. Cartea mare, conturile de control, închiderea anului și altele."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Dacă ați folosit alte programe de contabilitate, cea mai mare parte din Manager vi se va părea cunoscută. Câteva lucruri funcționează diferit, fiecare cu un motiv. Această pagină explică ce anume și ce câștigați de pe urma lor, spune deschis unde această concepție vă lasă dumneavoastră de lucru și trimite la detalii.
 
@@ -64,7 +64,13 @@ Este un pas intenționat. Dacă costurile ar fi recalculate automat, o achiziți
 
 Ce vi se cere: rulați corecția regulat și înainte de raportare. Până atunci, vânzările unui articol fără cost unitar înregistrează un cost zero. Vedeți [Costul stocurilor](/inventory/costing/).
 
-Cantitățile sunt urmărite în două dimensiuni, proprietatea și locul fizic, astfel încât bunurile facturate, dar nelivrate, să fie vizibile. Vedeți [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
+Cantitățile sunt urmărite în două dimensiuni, proprietatea și locul fizic, astfel încât bunurile facturate, dar nelivrate, să fie vizibile, la fel ca bunurile livrate, dar nefacturate.
+
+Proprietatea urmează factura, nu mișcarea bunurilor. O factură de vânzare înregistrează vânzarea și costul vânzărilor. O notă de livrare nu înregistrează nimic. De aceea bunurile pe care le-ați livrat, dar nu le-ați facturat rămân în `Inventory on hand` și pentru ele nu se înregistrează încă niciun venit. Pe partea de achiziții, bunurile pe care le-ați recepționat, dar care nu v-au fost facturate nu se află în `Inventory on hand` și nu se înregistrează nicio datorie.
+
+Este o simplificare deliberată. Un singur document hotărăște fiecare înregistrare, așa că o notă de livrare sau o recipisă de bunuri poate fi introdusă, modificată sau omisă fără a mișca soldul vreunui cont, iar o firmă care nu le folosește niciodată are totuși o contabilitate corectă.
+
+Ce vi se cere: dacă o vânzare trebuie recunoscută atunci când pleacă bunurile, datați factura în acea zi. `Qty to invoice` (cantitatea de facturat) și `Qty awaiting invoice` arată ce s-a mișcat fără factură, astfel încât puteți verifica acest lucru înainte de raportare. Vedeți [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
 
 ## Amortizarea se introduce, nu se planifică
 

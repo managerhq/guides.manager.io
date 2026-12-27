@@ -1,7 +1,7 @@
 ---
 title: "Slovar izrazov"
 description: "Računovodski izrazi in Managerjevi lastni pojmi, vsak razložen v stavku ali dveh."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Izrazi, zapisani v takem slogu kot `this style`, so imena, ki jih vidite na zaslonu v Managerju.
 
@@ -163,11 +163,15 @@ Izrazi, zapisani v takem slogu kot `this style`, so imena, ki jih vidite na zasl
 
 **`Qty on hand`.** Enote, ki so fizično pri vas.
 
-**`Qty owned`.** Enote, ki vam pripadajo: na zalogi, povečane za enote za prejem in zmanjšane za enote za dostavo.
+**`Qty owned`.** Enote, ki vam pripadajo: na zalogi, povečane za enote za prejem, zmanjšane za enote, ki čakajo na račun, zmanjšane za enote za dostavo in povečane za enote, za katere je potrebno izdati račun.
 
 **`Qty to deliver`.** Enote, zaračunane strankam, ki še niso izročene.
 
+**`Qty to invoice`.** Enote, izročene strankam, ki še niso zaračunane.
+
 **`Qty to receive`.** Enote, ki so jih zaračunali dobavitelji, a še niso prispele.
+
+**`Qty awaiting invoice`.** Enote, ki so prispele od dobaviteljev, a jih ti še niso zaračunali.
 
 **`Qty reserved`.** Enote, obljubljene na naročilih strank, ki še niso zaračunane ali dostavljene.
 

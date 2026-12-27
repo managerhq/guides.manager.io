@@ -2,7 +2,7 @@
 title: "Qiimaynta iibsashada, amarrada iyo warqadaha alaab-helidda"
 navTitle: "Amarrada iyo alaab-helidda"
 description: "Weydii iibiyeyaasha qiimaha, dir amarro, oo diiwaangeli alaabta soo gaaray adigoo ka soocaya qaansheegta."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Saddexdan dukumenti waxay ku wareegsan yihiin qaansheegta iibsashada. Midkoodna xisaabahaaga waxba kama beddelo.
 
@@ -50,10 +50,20 @@ Ku shid `Purchase Orders`. Guji `New Purchase Order`, geli iibiyaha iyo sadarrad
 | `Order Amount` | Qiimaha amarka |
 | `Invoice Amount` | Wadarta qaansheegyada iibsashada ee ku xiran |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ama `Invoiced` |
-| `Qty on order` | Shayada kaydka: waxa weli soo socda |
-| `Delivery Status` | `Pending` inta `Qty on order` aanu eber ahayn, kaddibna `Delivered` |
+| `Qty on order` | Shayada kaydka: waxa aan weli qaansheeg laga soo saarin lana helin |
+| `Status` | `Pending`, `Completed` ama `Cancelled` |
 
 Amar iibsasho oo shayo kayd ah wuxuu shayadaas u kordhiyaa `Qty on order`, taas oo kuu sheegaysa in kayd soo socdo ka hor inta aadan si khalad ah mar kale u dalban.
+
+`Status` wuxuu kuu sheegaa in amarku weli u baahan yahay fiiro iyo in kale:
+
+- `Pending` inta uu jiro shay kayd ah oo ku qoran oo aan qaansheeg laga soo saarin lana helin.
+- `Completed` marka shay kasta oo kayd ah oo ku qoran qaansheeg laga soo saaro ama la helo, kii hor dhaca.
+- `Cancelled` haddii aad calaamadeysay `Cancelled`.
+
+Mid uun baa ku filan, sababtoo ah laga bilaabo markaas Manager wuxuu alaabta ula socdaa iibiyaha, ee ma aha amarka. Alaabta qaansheeg laga soo saaray ee aan weli la helin waxay ka muuqataa `Qty to receive`. Alaabta la helay ee aan weli qaansheeg laga soo saarin waxay ka muuqataa `Qty awaiting invoice`. Labaduba waa tiirar ku yaal tabyada `Suppliers` iyo `Inventory Items`. Sidaas darteed amar ah `Completed` weli waxaa u dhiman kara alaab ama qaansheeg soo socota, halkaas ayaana laga eegaa. Sababaha tan ka dambeeya, eeg [Sababta ay sidan ugu shaqeyso](/inventory/quantities/#why-it-works-this-way).
+
+Amar aan lahayn shayo kayd ah wuxuu noqdaa `Completed` marka qaansheegyada ku xiran wadartoodu gaarto `Order Amount`. Haddii amar leeyahay shayo kayd ah iyo sadarro kale labadaba, `Status` wuxuu raacaa shayada kaydka oo keliya, sidaas darteed hubi `Invoice Status` sidoo kale.
 
 Sadarrada amarka iibsashadu waxay qaadi karaan `Project`. Tabka [Mashaariicda](/accountants/divisions-and-projects/) wuxuu amarrada iibsashada ee aan weli qaansheeg laga soo saarin u tusaa sidii kharashaad la isku xiray.
 
@@ -91,12 +101,12 @@ Ku shid `Goods Receipts`. Ka koobiyee amarka iibsashada ama qaansheegta, ama guj
 | Xiriiryada amarka iyo qaansheegta | Amarka iibsashada iyo qaansheegta iibsashada |
 | Sadarrada | `Item`, `Qty` |
 
-Waxay kordhisaa `Qty on hand` waxayna yaraysaa `Qty to receive`. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
+Waxay kordhisaa `Qty on hand`. Haddii iibiyuhu alaabta horeba qaansheeg uga soo saaray, waxay yaraysaa `Qty to receive`. Haddii kale, waxay kordhisaa `Qty awaiting invoice`, taas oo mar kale yaraata marka aad geliso qaansheegta iibsashada. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
 
 ## Keenis dhiman
 
 Iibiyuhu wuxuu soo diray 80 ka mid ah 100 la dalbaday.
 
-1. Warqad alaab-helid oo ah 80. `Qty on hand` waxay korodhay 80.
+1. Warqad alaab-helid oo ah 80. `Qty on hand` waxay korodhay 80, `Qty awaiting invoice` waxay muujinaysaa 80 ilaa qaansheegta la geliyo.
 2. Haddii uu 100-ka oo dhan qaansheeg ka soo saaro, `Qty to receive` waxay muujinaysaa 20 ilaa inta hadhay ka timaaddo.
 3. Haddii uu 80 oo keliya qaansheeg ka soo saaro, amarku wuxuu muujinayaa `Partially Invoiced`, `Qty on order`-na waxay muujinaysaa 20.

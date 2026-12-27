@@ -2,7 +2,7 @@
 title: "Oferte de preț și comenzi de vânzare"
 navTitle: "Oferte și comenzi"
 description: "Trimiteți o ofertă, transformați-o în comandă și apoi în factură. La ce servește fiecare document și ce înseamnă starea lui."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Ofertele și comenzile vin înaintea facturii. Niciuna nu vă afectează conturile: ele consemnează intenții, nu vânzări.
 
@@ -73,15 +73,26 @@ O comandă de vânzare consemnează faptul că clientul s-a angajat. Este cea ma
 | `Order Amount` | Valoarea comenzii |
 | `Invoice Amount` | Totalul facturilor legate de ea |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` sau `Invoiced` |
-| `Delivery Status` | Pentru comenzile cu articole de stoc: `Pending` până când totul a fost facturat sau livrat, apoi `Delivered` |
+| `Qty reserved` | Pentru articolele de stoc: ce nu a fost încă nici facturat, nici livrat |
+| `Status` | `Pending`, `Completed` sau `Cancelled` |
 
-O comandă este încheiată atunci când are stările `Invoiced` și `Delivered`. Stările comenzii nu spun nimic despre plată: aceasta se urmărește pe factură.
+`Status` vă spune dacă comanda mai are nevoie de atenție:
+
+- `Pending` cât timp vreun articol de stoc de pe ea nu a fost nici facturat, nici livrat.
+- `Completed` de îndată ce fiecare articol de stoc de pe ea a fost fie facturat, fie livrat, oricare dintre ele are loc mai întâi.
+- `Cancelled` dacă ați bifat `Cancelled`.
+
+Oricare dintre ele este de ajuns, pentru că din acel moment Manager urmărește bunurile pentru client, nu pentru comandă. Bunurile facturate, dar încă nelivrate apar în `Qty to deliver`. Bunurile livrate, dar încă nefacturate apar în `Qty to invoice` (cantitatea de facturat). Amândouă sunt coloane în taburile `Customers` și `Inventory Items`. Așadar, o comandă cu starea `Completed` poate avea încă o livrare sau o factură care urmează, iar acolo trebuie să o căutați. Pentru motivele din spatele acestei alegeri, vedeți [De ce funcționează așa](/inventory/quantities/#why-it-works-this-way).
+
+O comandă fără articole de stoc are starea `Completed` de îndată ce facturile legate de ea însumează `Order Amount`. Dacă o comandă are atât articole de stoc, cât și alte linii, `Status` ține seama numai de articolele de stoc, așa că verificați și `Invoice Status`.
+
+Stările comenzii nu spun nimic despre plată: aceasta se urmărește pe factură.
 
 Bifați `Cancelled` pe o comandă care nu va mai fi dusă la capăt.
 
 ### Comenzile și stocul
 
-O comandă de vânzare pentru articole de stoc le rezervă. `Qty reserved` a articolului crește, iar `Qty available` scade, astfel încât vedeți că stocul de pe raft este deja promis. Când facturați sau livrați pe baza comenzii, rezervarea se eliberează. Vedeți [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
+O comandă de vânzare pentru articole de stoc le rezervă. `Qty reserved` a articolului crește, iar `Qty available` scade, astfel încât vedeți că stocul de pe raft este deja promis. Când facturați sau livrați pe baza comenzii, rezervarea se eliberează, iar bunurile trec în `Qty to deliver` sau `Qty to invoice`. Vedeți [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
 
 ### Facturarea unei părți dintr-o comandă
 
@@ -91,7 +102,7 @@ Copiați comanda într-o factură și eliminați sau reduceți liniile pe care n
 
 ### Livrarea în etape
 
-Copiați comanda într-o notă de livrare pentru ceea ce expediați acum. Mai târziu copiați fiecare notă de livrare într-o factură sau facturați la sfârșit comanda în întregime.
+Copiați comanda într-o notă de livrare pentru ceea ce expediați acum. Mai târziu copiați fiecare notă de livrare într-o factură sau facturați la sfârșit comanda în întregime. Până atunci, ceea ce ați livrat apare în `Qty to invoice` a clientului.
 
 ## Sfaturi
 

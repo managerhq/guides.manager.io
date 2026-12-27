@@ -1,7 +1,7 @@
 ---
 title: "Dobavljači"
 description: "Dodajte firme od kojih kupujete na odgodu plaćanja i pratite koliko kojoj dugujete."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Dobavljač je u Manager neko ko vam šalje račune koje plaćate kasnije. Za ono što plaćate odmah ne treba vam zapis o dobavljaču: evidentirajte [isplatu](/banking/receipts-and-payments/) i upišite naziv.
 
@@ -35,6 +35,7 @@ Dobavljač koji ima transakcije ne može se obrisati, jer bi transakcije ostale 
 | `Status` | `Paid` kada je saldo nula, `Unpaid` kada vi dugujete dobavljaču, `Overpaid` kada dobavljač duguje vama |
 | `Available credit` | `Credit limit` umanjen za `Accounts payable` |
 | `Qty to receive` | Roba koju je dobavljač fakturisao, a koja još nije stigla |
+| `Qty awaiting invoice` | Roba koja je stigla, a koju dobavljač još nije fakturisao |
 | `Withholding tax payable` | Porez koji ste obustavili od isplata dobavljaču i još ga dugujete poreznoj upravi |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` (isplate) | Koliko ima svakog od tih dokumenata. Kliknite da ih vidite |
 

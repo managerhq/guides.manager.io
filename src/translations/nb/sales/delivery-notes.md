@@ -1,7 +1,7 @@
 ---
 title: "Pakksedler"
 description: "Registrer at varer forlater lokalene dine, atskilt fra faktureringen av dem."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 En pakkseddel lister opp varer som er overlevert til en kunde. Den har antall, men ingen priser. Den følger varene, og kunden signerer den.
 
@@ -40,7 +40,7 @@ Verdt å vite om skjemaet:
 
 - `Delivery address` fylles bare ut hvis kunden har en `Delivery address` på kundekortet. Manager bruker ikke fakturaadressen i stedet, så skriv inn adressen hvis feltet er tomt.
 - En pakkseddel tar varer fra ett lagersted. Varer som går ut fra to lagersteder, trenger to pakksedler.
-- Det er koblingen til ordren som gjør at Manager kan regne ut ordrens `Delivery Status`. `Copy to` fyller ut koblingene for deg. Hvis du skriver en pakkseddel fra bunnen av, velger du ordren og fakturaen selv.
+- Det er koblingen til ordren som gjør at Manager kan frigi ordrens `Qty reserved` og regne ut ordrens `Status`. `Copy to` fyller ut koblingene for deg. Hvis du skriver en pakkseddel fra bunnen av, velger du ordren og fakturaen selv.
 - `Custom title` gir dokumentet et annet navn, for eksempel «Pakkliste».
 - Varer som kommer tilbake fra kunden: legg inn en pakkseddel med negativt antall i `Qty` som hører sammen med [kreditnotaen](/sales/credit-notes/), med mindre det er krysset av for `Also acts as delivery note` på kreditnotaen.
 
@@ -49,12 +49,20 @@ Verdt å vite om skjemaet:
 For hver lagervare på pakkseddelen:
 
 - `Qty on hand` går ned.
-- `Qty to deliver` går ned.
+- `Qty to deliver` går ned, hvis kunden allerede er fakturert for varene.
+- `Qty to invoice` går opp, hvis kunden ikke er det. Det går ned igjen når du fakturerer kunden.
 
-`Qty owned` endres ikke: eiendomsretten gikk over til kunden med fakturaen. Dette er forklart med et eksempel du kan prøve deg fram med, i [Antallene Manager holder rede på](/inventory/quantities/).
+`Qty owned` endres ikke: eiendomsretten går over til kunden med fakturaen, ikke med leveransen. Dette er forklart med et eksempel du kan prøve deg fram med, i [Antallene Manager holder rede på](/inventory/quantities/).
 
 ## Se hva som gjenstår å levere
 
 - Fanen `Customers`, kolonnen `Qty to deliver`: klikk på et tall for å se varene.
 - Fanen `Inventory Items`, kolonnen `Qty to deliver`: klikk på et tall for å se kundene.
-- Fanen `Sales Orders`, kolonnen `Delivery Status`.
+- Fanen `Sales Orders`, kolonnen `Qty reserved`: varer på ordrer som verken er fakturert eller levert.
+
+## Se hva som gjenstår å fakturere
+
+Varer du har levert før du har fakturert, er lette å glemme. Manager holder dem synlige:
+
+- Fanen `Customers`, kolonnen `Qty to invoice`: klikk på et tall for å se varene.
+- Fanen `Inventory Items`, kolonnen `Qty to invoice`: klikk på et tall for å se kundene.

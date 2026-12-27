@@ -2,7 +2,7 @@
 title: "Salgstilbud og salgsordrer"
 navTitle: "Tilbud og ordrer"
 description: "Send et tilbud, gør det til en ordre og derefter til en faktura. Hvad hvert dokument bruges til, og hvad dets status betyder."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Tilbud og ordrer kommer før fakturaen. Ingen af dem påvirker dit regnskab: de registrerer hensigter, ikke salg.
 
@@ -73,15 +73,26 @@ En salgsordre registrerer, at kunden har forpligtet sig. Den er mest nyttig, nå
 | `Order Amount` | Ordrens værdi |
 | `Invoice Amount` | Summen af de fakturaer, der er knyttet til den |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` eller `Invoiced` |
-| `Delivery Status` | For ordrer med lagervarer: `Pending`, indtil alt er faktureret eller leveret, derefter `Delivered` |
+| `Qty reserved` | For lagervarer: det, der endnu hverken er faktureret eller leveret |
+| `Status` | `Pending`, `Completed` eller `Cancelled` |
 
-En ordre er afsluttet, når den har status `Invoiced` og `Delivered`. Ordrens status siger intet om betaling: den følger du på fakturaen.
+`Status` fortæller dig, om ordren stadig kræver opmærksomhed:
+
+- `Pending`, så længe en lagervare på den hverken er faktureret eller leveret.
+- `Completed`, når hver lagervare på den enten er faktureret eller leveret, alt efter hvad der sker først.
+- `Cancelled`, hvis du har sat flueben ved `Cancelled`.
+
+Den ene af de to er nok, for fra da af følger Manager varerne for kunden, ikke for ordren. Varer, der er faktureret, men endnu ikke leveret, vises i `Qty to deliver`. Varer, der er leveret, men endnu ikke faktureret, vises i `Qty to invoice`. Begge er kolonner på fanerne `Customers` og `Inventory Items`. En ordre med status `Completed` kan altså stadig mangle en levering eller en faktura, og det er dér, du skal se efter. Begrundelsen finder du i [Hvorfor det fungerer sådan](/inventory/quantities/#why-it-works-this-way).
+
+En ordre uden lagervarer får status `Completed`, når de tilknyttede fakturaer tilsammen udgør `Order Amount`. Hvis en ordre har både lagervarer og andre linjer, følger `Status` kun lagervarerne, så kontrollér også `Invoice Status`.
+
+Ordrens status siger intet om betaling: den følger du på fakturaen.
 
 Sæt flueben ved `Cancelled` på en ordre, der ikke bliver til noget.
 
 ### Ordrer og lager
 
-En salgsordre med lagervarer reserverer dem. Varens `Qty reserved` stiger, og `Qty available` falder, så du kan se, at varer på hylden allerede er lovet væk. Når du fakturerer eller leverer på ordren, ophæves reservationen. Se [De antal, Manager holder styr på](/inventory/quantities/).
+En salgsordre med lagervarer reserverer dem. Varens `Qty reserved` stiger, og `Qty available` falder, så du kan se, at varer på hylden allerede er lovet væk. Når du fakturerer eller leverer på ordren, ophæves reservationen, og varerne flyttes til `Qty to deliver` eller `Qty to invoice`. Se [De antal, Manager holder styr på](/inventory/quantities/).
 
 ### Fakturér en del af en ordre
 
@@ -91,7 +102,7 @@ Kopiér ordren til en faktura, og fjern eller reducér de linjer, du ikke faktur
 
 ### Levering i etaper
 
-Kopiér ordren til en følgeseddel for det, du afsender nu. Senere kan du kopiere hver følgeseddel til en faktura eller fakturere hele ordren samlet til sidst.
+Kopiér ordren til en følgeseddel for det, du afsender nu. Senere kan du kopiere hver følgeseddel til en faktura eller fakturere hele ordren samlet til sidst. Indtil da vises det, du har leveret, i kundens `Qty to invoice`.
 
 ## Gode råd
 

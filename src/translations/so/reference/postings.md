@@ -1,7 +1,7 @@
 ---
 title: "Waxa uu dhaqdhaqaaq kastaa xisaabaha ku qoro"
 description: "Tixraac: debit-yada iyo kredit-yada uu Manager ka soo saaro nooc kasta oo dukumenti ah, oo ay ku jiraan saamaynta canshuurta, kaydka iyo lacagta shisheeye."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager wuxuu kaydiyaa dukumentiyo, buugga guudna iyaga ayuu ka soo saaraa. Boggani wuxuu taxayaa waxa uu dukumenti kastaa xisaabaha ku qoro. U isticmaal si aad u saadaaliso saamaynta dukumenti, si aad tiro u sharaxdo, ama marka aad qorayso software dukumentiyo ku abuuraya [API](/admin/api/)-ga.
 
@@ -22,8 +22,8 @@ Kuwani waxay diiwaangeliyaan ujeeddooyin ama dhaqdhaqaaq jireed. Weligood ma saa
 | Qiimayn iib, qiimayn iibsasho | Midna |
 | Amar iib | `Qty reserved` |
 | Amar iibsasho | `Qty on order` |
-| Qoraal-dhiibis | `Qty on hand` way yaraataa, `Qty to deliver` way yaraataa |
-| Alaab-qabasho | `Qty on hand` way kordhaa, `Qty to receive` way yaraataa |
+| Qoraal-dhiibis | `Qty on hand` way yaraataa. `Qty to deliver` way yaraataa, ama `Qty to invoice` way kordhaa haddii alaabta aan weli qaansheeg laga samayn |
+| Alaab-qabasho | `Qty on hand` way kordhaa. `Qty to receive` way yaraataa, ama `Qty awaiting invoice` way kordhaa haddii alaabta aan weli qaansheeg laga samayn |
 | Wareejin kayd | `Qty on hand` waxay u kala wareegtaa goobaha |
 
 Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
@@ -91,7 +91,7 @@ Ikhtiyaarro:
 | `Rounding` | Farqiga isu-dhoweynta tirooyinka wuxuu ku qormaa `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (macmiilka), Cr `Accounts receivable`, lacagta la sii hayey |
 
-Tirooyinka: `Qty owned` way yaraataa. `Qty to deliver` way kordhaa, ama `Qty on hand` way yaraataa haddii `Also acts as delivery note` la calaamadeeyey.
+Tirooyinka: `Qty owned` way yaraataa. `Qty to deliver` way kordhaa, ama `Qty on hand` way yaraataa haddii `Also acts as delivery note` la calaamadeeyey. Haddii alaabta la dhiibay qaansheegta ka hor, `Qty to invoice` way yaraataa, `Qty to deliver` isma beddesho.
 
 ### Ogeysiis kredit
 
@@ -145,7 +145,7 @@ Ikhtiyaarro:
 | `Freight-in` | Lacagta rarka waxaa lagu daraa sadarrada kaydka iyadoo loo qaybinayo si waafaqsan qiimahooda |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (iibiyaha) |
 
-Tirooyinka: `Qty owned` way kordhaa. `Qty to receive` way kordhaa, ama `Qty on hand` way kordhaa haddii `Also acts as goods receipt` la calaamadeeyey.
+Tirooyinka: `Qty owned` way kordhaa. `Qty to receive` way kordhaa, ama `Qty on hand` way kordhaa haddii `Also acts as goods receipt` la calaamadeeyey. Haddii alaabta la helay qaansheegta ka hor, `Qty awaiting invoice` way yaraataa, `Qty to receive` isma beddesho.
 
 ### Ogeysiis debit
 

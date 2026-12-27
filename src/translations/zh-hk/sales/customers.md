@@ -1,7 +1,7 @@
 ---
 title: "客戶"
 description: "新增以賒賬方式向你購買的個人和公司，查看每位客戶的欠款，並寄發月結單。"
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 在 Manager 中，客戶是指你向其開出發票、對方稍後才付款的人。即時付款的人不需要建立客戶記錄：記錄一筆[收款](/banking/receipts-and-payments/)，並輸入對方的名稱即可。
 
@@ -49,6 +49,7 @@ sourceHash: "66e975dfe4be"
 | `Available credit` | `Credit limit`減去`Accounts receivable`。沒有設定上限時留空 |
 | `Uninvoiced` | 此客戶尚未開出發票的計費時間和計費開支。按一下可為它們開出發票 |
 | `Qty to deliver` | 已向客戶開出發票但尚未送出的貨品 |
+| `Qty to invoice` | 已送交客戶但尚未開出發票的貨品 |
 | `Withholding tax receivable` | 客戶付款時預扣的稅款，你仍在等候有關證明書 |
 | `Sales Invoices`、`Sales Orders`、`Sales Quotes`、`Credit Notes`、`Delivery Notes`、`Receipts` | 客戶各類文件的數目。按一下數字可查看這些文件 |
 

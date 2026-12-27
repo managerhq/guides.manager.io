@@ -1,7 +1,7 @@
 ---
 title: "Leveranciers"
 description: "Voeg de bedrijven toe waarbij je op rekening koopt en houd bij wat je elk van hen verschuldigd bent."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Een leverancier is in Manager iemand die je facturen stuurt die je later betaalt. Voor dingen die je meteen afrekent, heb je geen leverancier nodig: boek een [betaling](/banking/receipts-and-payments/) en typ de naam in.
 
@@ -35,6 +35,7 @@ Een leverancier met transacties kun je niet verwijderen, want dan zouden de tran
 | `Status` | `Paid` als het saldo nul is, `Unpaid` als jij de leverancier iets verschuldigd bent, `Overpaid` als de leverancier jou iets verschuldigd is |
 | `Available credit` | `Credit limit` min `Accounts payable` |
 | `Qty to receive` | Goederen die de leverancier heeft gefactureerd en die nog niet binnen zijn |
+| `Qty awaiting invoice` | Goederen die binnen zijn maar die de leverancier nog niet heeft gefactureerd |
 | `Withholding tax payable` | Belasting die je op betalingen aan de leverancier hebt ingehouden en nog aan de belastingdienst moet afdragen |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Hoeveel er van elk zijn. Klik erop om ze te bekijken |
 

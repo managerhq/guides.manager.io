@@ -1,7 +1,7 @@
 ---
 title: "Birgjar"
 description: "Bættu við fyrirtækjunum sem þú kaupir af í reikning og fylgstu með því hvað þú skuldar hverju þeirra."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Birgir í Manager er aðili sem sendir þér reikninga sem þú greiðir síðar. Þú þarft ekki að skrá birgi fyrir það sem þú staðgreiðir: skráðu [greiðslu](/banking/receipts-and-payments/) og sláðu inn nafnið.
 
@@ -35,6 +35,7 @@ Reiturinn `Code` nýtist í fleira en fljótlega skráningu: hann greinir í sun
 | `Status` | `Paid` þegar staðan er núll, `Unpaid` þegar þú skuldar honum, `Overpaid` þegar hann skuldar þér |
 | `Available credit` | `Credit limit` að frádregnu `Accounts payable` |
 | `Qty to receive` | Vörur sem birgirinn hefur reikningsfært en hafa ekki borist |
+| `Qty awaiting invoice` | Vörur sem hafa borist en birgirinn hefur ekki reikningsfært |
 | `Withholding tax payable` | Skattur sem þú hélst eftir af greiðslum til birgisins og skuldar enn skattyfirvöldum |
 | `Purchase Invoices` (innkaupareikningar), `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Fjöldi hvers um sig. Smelltu til að sjá þau |
 

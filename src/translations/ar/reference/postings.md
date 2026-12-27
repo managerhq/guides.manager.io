@@ -1,7 +1,7 @@
 ---
 title: "ما الذي ترحّله كل معاملة"
 description: "مرجع: القيود المدينة والدائنة التي يستخلصها Manager من كل نوع من المستندات، بما فيها آثار الضريبة والمخزون والعملة الأجنبية."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 يخزّن Manager المستندات ويستخلص منها دفتر الأستاذ العام. تسرد هذه الصفحة ما يرحّله كل مستند. استخدمها لتوقّع أثر مستند، أو لتفسير رقم، أو عند كتابة برنامج ينشئ مستندات عبر [واجهة API](/admin/api/).
 
@@ -22,8 +22,8 @@ sourceHash: "be4b4cc8dec2"
 | عرض أسعار، عرض أسعار شراء | لا شيء |
 | أمر بيع | `Qty reserved` |
 | أمر شراء | `Qty on order` |
-| سند تسليم | تنخفض `Qty on hand` وتنخفض `Qty to deliver` |
-| سند استلام بضائع | ترتفع `Qty on hand` وتنخفض `Qty to receive` |
+| سند تسليم | تنخفض `Qty on hand`. وتنخفض `Qty to deliver`، أو ترتفع `Qty to invoice` إذا لم تصدر بالبضاعة فاتورة بعد |
+| سند استلام بضائع | ترتفع `Qty on hand`. وتنخفض `Qty to receive`، أو ترتفع `Qty awaiting invoice` إذا لم تصدر بالبضاعة فاتورة بعد |
 | تحويل مخزون | تنتقل `Qty on hand` بين المواقع |
 
 راجع [الكميات التي يتتبعها Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ sourceHash: "be4b4cc8dec2"
 | `Rounding` | فرق التقريب إلى `Rounding expense` |
 | `Withholding tax` | مدين `Withholding tax receivable` (العميل)، دائن `Accounts receivable`، بالمبلغ المستقطع |
 
-الكميات: تنخفض `Qty owned`. وترتفع `Qty to deliver`، أو تنخفض `Qty on hand` إذا كان الخيار `Also acts as delivery note` محددًا.
+الكميات: تنخفض `Qty owned`. وترتفع `Qty to deliver`، أو تنخفض `Qty on hand` إذا كان الخيار `Also acts as delivery note` محددًا. وإذا سُلِّمت البضاعة قبل الفاتورة، تنخفض `Qty to invoice` ولا تتغير `Qty to deliver`.
 
 ### إشعار دائن
 
@@ -145,7 +145,7 @@ sourceHash: "be4b4cc8dec2"
 | `Freight-in` | يُضاف مبلغ الشحن إلى سطور المخزون بنسبة قيمتها |
 | `Withholding tax` | مدين `Accounts payable`، دائن `Withholding tax payable` (المورد) |
 
-الكميات: ترتفع `Qty owned`. وترتفع `Qty to receive`، أو ترتفع `Qty on hand` إذا كان الخيار `Also acts as goods receipt` محددًا.
+الكميات: ترتفع `Qty owned`. وترتفع `Qty to receive`، أو ترتفع `Qty on hand` إذا كان الخيار `Also acts as goods receipt` محددًا. وإذا استُلمت البضاعة قبل الفاتورة، تنخفض `Qty awaiting invoice` ولا تتغير `Qty to receive`.
 
 ### إشعار مدين
 

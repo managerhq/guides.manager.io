@@ -1,7 +1,7 @@
 ---
 title: "Ordlista"
 description: "Bokföringsord och Managers egna termer, förklarade med en eller ett par meningar var."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Termer som är markerade som `this style` är namn som du ser på skärmen i Manager.
 
@@ -163,11 +163,15 @@ Termer som är markerade som `this style` är namn som du ser på skärmen i Man
 
 **`Qty on hand`.** Enheter som fysiskt finns hos dig.
 
-**`Qty owned`.** Enheter som tillhör dig: på lager, plus att ta emot, minus att leverera.
+**`Qty owned`.** Enheter som tillhör dig: på lager, plus att ta emot, minus det som väntar på faktura, minus att leverera, plus att fakturera.
 
 **`Qty to deliver`.** Enheter som har fakturerats till kunder men ännu inte lämnats över.
 
+**`Qty to invoice`.** Enheter som har lämnats över till kunder men ännu inte fakturerats.
+
 **`Qty to receive`.** Enheter som leverantörer har fakturerat men som ännu inte har kommit.
+
+**`Qty awaiting invoice`.** Enheter som har kommit från leverantörer men som de ännu inte har fakturerat.
 
 **`Qty reserved`.** Enheter som är utlovade i kundorder men ännu inte fakturerade eller levererade.
 

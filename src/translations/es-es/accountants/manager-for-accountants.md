@@ -1,7 +1,7 @@
 ---
 title: "Manager para contables"
 description: "En qué se diferencia Manager si ya conoces la partida doble, y por qué está hecho así. El libro mayor, las cuentas de control, el cierre del ejercicio y más."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Si has usado otros programas de contabilidad, casi todo en Manager te resultará familiar. Algunas cosas funcionan de otra manera, cada una por un motivo. Esta página explica cuáles son y qué ganas con ellas, dice con claridad dónde el diseño te deja trabajo a ti y enlaza con el detalle.
 
@@ -64,7 +64,13 @@ Este paso es deliberado. Si los costes se recalcularan automáticamente, una com
 
 Lo que te pide: ejecútala con regularidad, y antes de presentar informes. Mientras no lo hagas, las ventas de un artículo sin coste unitario contabilizan un coste cero. Consulta [Cálculo del coste de las existencias](/inventory/costing/).
 
-Las cantidades se siguen en dos dimensiones, la propiedad y la ubicación física, de modo que se vean las mercancías facturadas pero no entregadas. Consulta [Las cantidades que controla Manager](/inventory/quantities/).
+Las cantidades se siguen en dos dimensiones, la propiedad y la ubicación física, de modo que se vean las mercancías facturadas pero no entregadas, y también las entregadas pero no facturadas.
+
+La propiedad sigue a la factura, no al movimiento de las mercancías. Una factura de venta contabiliza la venta y el coste de ventas. Un albarán de entrega no contabiliza nada. Por eso las mercancías que has entregado pero no has facturado siguen en `Inventory on hand` y todavía no se registra ningún ingreso por ellas. En el lado de las compras, las mercancías que has recibido pero que no te han facturado no están en `Inventory on hand` y no se registra ninguna deuda con el proveedor.
+
+Es una simplificación deliberada. Un solo documento decide todos los apuntes, de modo que un albarán de entrega o una entrada de materiales se puede introducir, cambiar u omitir sin mover el saldo de ninguna cuenta, y una empresa que nunca los usa tiene igualmente una contabilidad correcta.
+
+Lo que te exige: si una venta tiene que reconocerse cuando salen las mercancías, pon en la factura la fecha de ese día. `Qty to invoice` y `Qty awaiting invoice` muestran lo que se ha movido sin factura, para que puedas comprobarlo antes de presentar informes. Consulta [Las cantidades que controla Manager](/inventory/quantities/).
 
 ## La amortización se introduce, no se programa
 

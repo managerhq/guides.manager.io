@@ -1,7 +1,7 @@
 ---
 title: "Zákazníci"
 description: "Přidejte osoby a firmy, kterým prodáváte na fakturu, zjistěte, kolik vám kdo dluží, a posílejte výpisy."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Zákazník je v Manageru někdo, komu posíláte faktury a kdo platí později. Pro toho, kdo platí hned na místě, záznam zákazníka nepotřebujete: zaznamenejte [příjem](/banking/receipts-and-payments/) a jeho jméno napište ručně.
 
@@ -49,6 +49,7 @@ Sloupce vyberete pomocí `Edit columns`. Nejužitečnější jsou:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Prázdné, pokud limit není nastaven |
 | `Uninvoiced` | Fakturovatelný čas a fakturovatelné náklady zákazníka, které jste ještě nevyfakturovali. Kliknutím je vyfakturujete |
 | `Qty to deliver` | Zboží, které jste zákazníkovi vyfakturovali, ale ještě nedodali |
+| `Qty to invoice` | Zboží, které jste zákazníkovi dodali, ale ještě nevyfakturovali |
 | `Withholding tax receivable` | Daň, kterou zákazník srazil z plateb a ke které čekáte na potvrzení |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Kolik dokladů každého druhu zákazník má. Kliknutím na číslo je zobrazíte |
 

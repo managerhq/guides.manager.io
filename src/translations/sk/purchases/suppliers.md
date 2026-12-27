@@ -1,7 +1,7 @@
 ---
 title: "Dodávatelia"
 description: "Pridajte firmy, od ktorých nakupujete na faktúru so splatnosťou, a sledujte, koľko každej z nich dlhujete."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Dodávateľ je v Manageri niekto, kto vám posiela faktúry, ktoré platíte neskôr. Na to, čo platíte hneď na mieste, záznam dodávateľa nepotrebujete: zaevidujte [platbu](/banking/receipts-and-payments/) a meno jednoducho napíšte.
 
@@ -35,6 +35,7 @@ Pole `Code` je užitočné nielen na rýchle zadávanie: odlíši dvoch dodávat
 | `Status` | `Paid`, keď je zostatok nulový, `Unpaid`, keď dlhujete vy jemu, `Overpaid`, keď dlhuje on vám |
 | `Available credit` | `Credit limit` mínus `Accounts payable` |
 | `Qty to receive` | Tovar, ktorý dodávateľ vyfakturoval, ale ešte neprišiel |
+| `Qty awaiting invoice` | Tovar, ktorý prišiel, ale dodávateľ ho ešte nevyfakturoval |
 | `Withholding tax payable` | Daň, ktorú ste zrazili z platieb dodávateľovi a ešte ju dlhujete daňovému úradu |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Počet každého druhu dokladov. Kliknutím ich zobrazíte |
 

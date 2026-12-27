@@ -1,7 +1,7 @@
 ---
 title: "Furnizori"
 description: "Adăugați firmele de la care cumpărați pe credit și țineți evidența sumelor pe care le datorați fiecăreia."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Un furnizor în Manager este cineva care vă trimite facturi pe care le plătiți mai târziu. Nu aveți nevoie de o fișă de furnizor pentru lucrurile pe care le plătiți pe loc: înregistrați o [plată](/banking/receipts-and-payments/) și tastați numele.
 
@@ -35,6 +35,7 @@ Un furnizor cu tranzacții nu poate fi șters, pentru că tranzacțiile ar răm�
 | `Status` | `Paid` când soldul este zero, `Unpaid` când îi datorați, `Overpaid` când el vă datorează dumneavoastră |
 | `Available credit` | `Credit limit` minus `Accounts payable` |
 | `Qty to receive` | Bunuri pe care furnizorul le-a facturat și care nu au sosit |
+| `Qty awaiting invoice` | Bunuri care au sosit, dar pe care furnizorul nu le-a facturat |
 | `Withholding tax payable` | Impozitul pe care l-ați reținut din plățile către furnizor și pe care încă îl datorați autorității fiscale |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Câte sunt din fiecare. Faceți clic ca să le vedeți |
 

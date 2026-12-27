@@ -1,7 +1,7 @@
 ---
 title: "Pelanggan"
 description: "Tambah orang dan perniagaan yang membeli daripada anda secara kredit, baca jumlah hutang setiap satu, dan hantar penyata."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Pelanggan dalam Manager ialah pihak yang anda hantar invois kepadanya dan yang membayar kemudian. Anda tidak memerlukan rekod pelanggan bagi orang yang membayar serta-merta: rekodkan [resit](/banking/receipts-and-payments/) dan taip namanya.
 
@@ -49,6 +49,7 @@ Gunakan `Edit columns` untuk memilih lajur. Yang paling berguna:
 | `Available credit` | `Credit limit` tolak `Accounts receivable`. Kosong jika tiada had ditetapkan |
 | `Uninvoiced` | Masa boleh dibil dan perbelanjaan boleh dibil untuk pelanggan yang belum anda invoiskan. Klik untuk menginvoiskannya |
 | `Qty to deliver` | Barang yang telah anda invoiskan kepada pelanggan tetapi belum diserahkan |
+| `Qty to invoice` | Barang yang telah anda serahkan kepada pelanggan tetapi belum diinvoiskan |
 | `Withholding tax receivable` | Cukai yang dipegang oleh pelanggan daripada bayaran, yang sijilnya masih anda tunggu |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Bilangan setiap jenis dokumen yang dimiliki pelanggan. Klik nombor untuk melihatnya |
 

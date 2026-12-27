@@ -1,7 +1,7 @@
 ---
 title: "हर लेन-देन क्या पोस्ट करता है"
 description: "संदर्भ: वे डेबिट और क्रेडिट जो Manager हर प्रकार के दस्तावेज़ से निकालता है, कर, इन्वेंटरी और विदेशी मुद्रा के प्रभावों सहित।"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager दस्तावेज़ सहेजता है और उनसे सामान्य खाता बही निकालता है। इस पेज पर बताया गया है कि हर दस्तावेज़ क्या पोस्ट करता है। इसका उपयोग किसी दस्तावेज़ का प्रभाव पहले से जानने के लिए, किसी आँकड़े को समझाने के लिए, या ऐसा सॉफ़्टवेयर लिखते समय करें जो [API](/admin/api/) के ज़रिए दस्तावेज़ बनाता है।
 
@@ -22,8 +22,8 @@ Manager दस्तावेज़ सहेजता है और उनस�
 | बिक्री उद्धरण, खरीद उद्धरण | कोई नहीं |
 | बिक्री आदेश | `Qty reserved` |
 | खरीद आदेश | `Qty on order` |
-| डिलीवरी नोट | `Qty on hand` घटती है, `Qty to deliver` घटती है |
-| सामग्री प्राप्ति | `Qty on hand` बढ़ती है, `Qty to receive` घटती है |
+| डिलीवरी नोट | `Qty on hand` घटती है। `Qty to deliver` घटती है, या यदि माल का चालान अभी नहीं बना है तो `Qty to invoice` बढ़ती है |
+| सामग्री प्राप्ति | `Qty on hand` बढ़ती है। `Qty to receive` घटती है, या यदि माल का चालान अभी नहीं आया है तो `Qty awaiting invoice` बढ़ती है |
 | इन्वेंटरी ट्रांसफर | `Qty on hand` एक स्थान से दूसरे स्थान पर जाती है |
 
 देखें [Manager किन मात्राओं का हिसाब रखता है](/inventory/quantities/)।
@@ -91,7 +91,7 @@ Manager दस्तावेज़ सहेजता है और उनस�
 | `Rounding` | पूर्णांकन का अंतर `Rounding expense` में |
 | `Withholding tax` | Dr `Withholding tax receivable` (ग्राहक), Cr `Accounts receivable`, काटी गई राशि के लिए |
 
-मात्राएँ: `Qty owned` घटती है। `Qty to deliver` बढ़ती है, या यदि `Also acts as delivery note` पर टिक लगा है तो `Qty on hand` घटती है।
+मात्राएँ: `Qty owned` घटती है। `Qty to deliver` बढ़ती है, या यदि `Also acts as delivery note` पर टिक लगा है तो `Qty on hand` घटती है। यदि माल चालान से पहले डिलीवर हो चुका था, तो `Qty to invoice` घटती है और `Qty to deliver` नहीं बदलती।
 
 ### क्रेडिट नोट
 
@@ -145,7 +145,7 @@ Manager दस्तावेज़ सहेजता है और उनस�
 | `Freight-in` | भाड़े की राशि इन्वेंटरी पंक्तियों में उनके मूल्य के अनुपात में जोड़ी जाती है |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (आपूर्तिकर्ता) |
 
-मात्राएँ: `Qty owned` बढ़ती है। `Qty to receive` बढ़ती है, या यदि `Also acts as goods receipt` पर टिक लगा है तो `Qty on hand` बढ़ती है।
+मात्राएँ: `Qty owned` बढ़ती है। `Qty to receive` बढ़ती है, या यदि `Also acts as goods receipt` पर टिक लगा है तो `Qty on hand` बढ़ती है। यदि माल चालान से पहले प्राप्त हो चुका था, तो `Qty awaiting invoice` घटती है और `Qty to receive` नहीं बदलती।
 
 ### डेबिट नोट
 

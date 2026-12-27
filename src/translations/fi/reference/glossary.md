@@ -1,7 +1,7 @@
 ---
 title: "Sanasto"
 description: "Kirjanpidon sanat ja Managerin omat termit, kukin selitettynä virkkeellä tai kahdella."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Näin muotoillut termit (`this style`) ovat nimiä, jotka näet Managerin näytöllä.
 
@@ -163,11 +163,15 @@ Näin muotoillut termit (`this style`) ovat nimiä, jotka näet Managerin näyt�
 
 **`Qty on hand`.** Yksiköt, jotka ovat fyysisesti hallussasi.
 
-**`Qty owned`.** Yksiköt, jotka kuuluvat sinulle: varastossa olevat plus vastaanotettavat miinus toimitettavat.
+**`Qty owned`.** Yksiköt, jotka kuuluvat sinulle: varastossa olevat plus vastaanotettavat miinus laskua odottavat miinus toimitettavat plus laskutettavat.
 
 **`Qty to deliver`.** Yksiköt, jotka on laskutettu asiakkailta mutta joita ei ole vielä luovutettu.
 
+**`Qty to invoice`.** Yksiköt, jotka on luovutettu asiakkaille mutta joita ei ole vielä laskutettu.
+
 **`Qty to receive`.** Yksiköt, jotka toimittajat ovat laskuttaneet mutta jotka eivät ole vielä saapuneet.
+
+**`Qty awaiting invoice`.** Yksiköt, jotka ovat saapuneet toimittajilta mutta joita nämä eivät ole vielä laskuttaneet.
 
 **`Qty reserved`.** Yksiköt, jotka on luvattu myyntitilauksilla mutta joita ei ole vielä laskutettu tai toimitettu.
 

@@ -1,7 +1,7 @@
 ---
 title: "Kokius įrašus sukuria kiekviena operacija"
 description: "Žinynas: debeto ir kredito įrašai, kuriuos Manager išveda iš kiekvienos rūšies dokumento, įskaitant mokesčių, atsargų ir užsienio valiutos poveikį."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager saugo dokumentus ir iš jų išveda didžiąją knygą. Šiame puslapyje išvardyta, kokius įrašus sukuria kiekvienas dokumentas. Naudokitės juo, kai norite numatyti dokumento poveikį, paaiškinti kokį nors skaičių arba kai rašote programinę įrangą, kuri kuria dokumentus per [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Jais užregistruojami ketinimai arba fizinis judėjimas. Jie niekada nekeičia s
 | Pardavimo pasiūlymas, pirkimo pasiūlymas | Jokio |
 | Pardavimų užsakymas | `Qty reserved` |
 | Pirkimų užsakymas | `Qty on order` |
-| Pristatymo aktas | `Qty on hand` mažėja, `Qty to deliver` mažėja |
-| Prekių įplauka | `Qty on hand` didėja, `Qty to receive` mažėja |
+| Pristatymo aktas | `Qty on hand` mažėja. `Qty to deliver` mažėja arba, jei už prekes sąskaita faktūra dar neišrašyta, `Qty to invoice` didėja |
+| Prekių įplauka | `Qty on hand` didėja. `Qty to receive` mažėja arba, jei už prekes sąskaita faktūra dar negauta, `Qty awaiting invoice` didėja |
 | Atsargų pervedimas | `Qty on hand` perkeliamas iš vienos vietos į kitą |
 
 Žr. [Kiekiai, kuriuos seka Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Parinktys:
 | `Rounding` | Apvalinimo skirtumas registruojamas sąskaitoje `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (klientas), K `Accounts receivable`, išskaičiuota suma |
 
-Kiekiai: `Qty owned` mažėja. `Qty to deliver` didėja arba, jei pažymėta `Also acts as delivery note`, `Qty on hand` mažėja.
+Kiekiai: `Qty owned` mažėja. `Qty to deliver` didėja arba, jei pažymėta `Also acts as delivery note`, `Qty on hand` mažėja. Jei prekės buvo pristatytos anksčiau, nei išrašyta sąskaita faktūra, `Qty to invoice` mažėja, o `Qty to deliver` nesikeičia.
 
 ### Kreditinė sąskaita
 
@@ -145,7 +145,7 @@ Parinktys:
 | `Freight-in` | Atvežimo išlaidų suma pridedama prie atsargų eilučių proporcingai jų vertei |
 | `Withholding tax` | D `Accounts payable`, K `Withholding tax payable` (tiekėjas) |
 
-Kiekiai: `Qty owned` didėja. `Qty to receive` didėja arba, jei pažymėta `Also acts as goods receipt`, `Qty on hand` didėja.
+Kiekiai: `Qty owned` didėja. `Qty to receive` didėja arba, jei pažymėta `Also acts as goods receipt`, `Qty on hand` didėja. Jei prekės buvo gautos anksčiau, nei gauta sąskaita faktūra, `Qty awaiting invoice` mažėja, o `Qty to receive` nesikeičia.
 
 ### Debetinis dokumentas
 

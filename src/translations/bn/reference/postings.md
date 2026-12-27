@@ -1,7 +1,7 @@
 ---
 title: "প্রতিটি লেনদেন কী পোস্ট করে"
 description: "রেফারেন্স: প্রতিটি ধরনের নথি থেকে Manager যেসব ডেবিট ও ক্রেডিট তৈরি করে, কর, ইনভেন্টরি ও বৈদেশিক মুদ্রার প্রভাবসহ।"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager নথি সংরক্ষণ করে এবং সেগুলো থেকে সাধারণ খতিয়ান তৈরি করে। প্রতিটি নথি কী পোস্ট করে, এই পৃষ্ঠায় তার তালিকা আছে। কোনো নথির প্রভাব আগে থেকে বুঝতে, কোনো অঙ্কের ব্যাখ্যা দিতে, অথবা [API](/admin/api/)-এর মাধ্যমে নথি তৈরি করে এমন সফটওয়্যার লেখার সময় এটি ব্যবহার করুন।
 
@@ -22,8 +22,8 @@ Manager নথি সংরক্ষণ করে এবং সেগুলো �
 | বিক্রয় উদ্ধৃতি, ক্রয় কোট | কিছুই না |
 | বিক্রয় আদেশ | `Qty reserved` |
 | ক্রয় আদেশ | `Qty on order` |
-| সরবরাহের নোট | `Qty on hand` কমে, `Qty to deliver` কমে |
-| মালামাল প্রাপ্তি | `Qty on hand` বাড়ে, `Qty to receive` কমে |
+| সরবরাহের নোট | `Qty on hand` কমে। `Qty to deliver` কমে, অথবা পণ্যের চালান এখনো না হয়ে থাকলে `Qty to invoice` বাড়ে |
+| মালামাল প্রাপ্তি | `Qty on hand` বাড়ে। `Qty to receive` কমে, অথবা পণ্যের চালান এখনো না হয়ে থাকলে `Qty awaiting invoice` বাড়ে |
 | মজুত স্থানান্তর | `Qty on hand` এক স্থান থেকে অন্য স্থানে সরে যায় |
 
 দেখুন [Manager যেসব পরিমাণের হিসাব রাখে](/inventory/quantities/)।
@@ -91,7 +91,7 @@ Manager নথি সংরক্ষণ করে এবং সেগুলো �
 | `Rounding` | রাউন্ডিংয়ের পার্থক্য `Rounding expense`-এ |
 | `Withholding tax` | Dr `Withholding tax receivable` (গ্রাহক), Cr `Accounts receivable`, কর্তন করা অঙ্কের জন্য |
 
-পরিমাণ: `Qty owned` কমে। `Qty to deliver` বাড়ে, অথবা `Also acts as delivery note`-এ টিক দেওয়া থাকলে `Qty on hand` কমে।
+পরিমাণ: `Qty owned` কমে। `Qty to deliver` বাড়ে, অথবা `Also acts as delivery note`-এ টিক দেওয়া থাকলে `Qty on hand` কমে। পণ্য চালানের আগেই সরবরাহ হয়ে থাকলে `Qty to invoice` কমে এবং `Qty to deliver` বদলায় না।
 
 ### ক্রেডিট নোট
 
@@ -145,7 +145,7 @@ Manager নথি সংরক্ষণ করে এবং সেগুলো �
 | `Freight-in` | পরিবহন খরচের অঙ্কটি ইনভেন্টরি লাইনগুলোতে সেগুলোর মূল্যের অনুপাতে যোগ হয় |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (সরবরাহকারী) |
 
-পরিমাণ: `Qty owned` বাড়ে। `Qty to receive` বাড়ে, অথবা `Also acts as goods receipt`-এ টিক দেওয়া থাকলে `Qty on hand` বাড়ে।
+পরিমাণ: `Qty owned` বাড়ে। `Qty to receive` বাড়ে, অথবা `Also acts as goods receipt`-এ টিক দেওয়া থাকলে `Qty on hand` বাড়ে। পণ্য চালানের আগেই গ্রহণ করা হয়ে থাকলে `Qty awaiting invoice` কমে এবং `Qty to receive` বদলায় না।
 
 ### ডেবিট নোট
 

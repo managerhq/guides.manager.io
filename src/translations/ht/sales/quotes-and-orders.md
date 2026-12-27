@@ -2,7 +2,7 @@
 title: "Pwofòma vant ak kòmann vant"
 navTitle: "Pwofòma ak kòmann"
 description: "Voye yon pwofòma, fè li tounen yon kòmann epi apre sa yon fakti. Sa chak dokiman sèvi epi sa eta li vle di."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Pwofòma ak kòmann vini anvan fakti a. Okenn nan yo pa touche kont ou yo: yo anrejistre entansyon, yo pa anrejistre vant.
 
@@ -73,15 +73,26 @@ Yon kòmann vant anrejistre kliyan an angaje li. Li pi itil lè gen yon espas ta
 | `Order Amount` | Valè kòmann nan |
 | `Invoice Amount` | Total fakti ki lye ak li yo |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` oswa `Invoiced` |
-| `Delivery Status` | Pou kòmann ki gen itèm envantè: `Pending` jiskaske tout bagay faktire oswa livre, apre sa `Delivered` |
+| `Qty reserved` | Pou itèm envantè: sa ki poko ni faktire ni livre |
+| `Status` | `Pending`, `Completed` oswa `Cancelled` |
 
-Yon kòmann fini lè li `Invoiced` epi `Delivered`. Eta kòmann yo pa di anyen sou peman: sa swiv sou fakti a.
+`Status` di ou si kòmann nan toujou bezwen atansyon:
+
+- `Pending` toutotan gen yon itèm envantè sou li ki poko ni faktire ni livre.
+- `Completed` depi chak itèm envantè sou li swa faktire swa livre, sa ki rive anvan an.
+- `Cancelled` si ou te koche `Cancelled`.
+
+Youn nan de yo ase, paske apati moman sa a Manager swiv machandiz yo pou kliyan an, se pa pou kòmann nan. Machandiz ki faktire men ki poko livre parèt nan `Qty to deliver`. Machandiz ki livre men ki poko faktire parèt nan `Qty to invoice`. Toude se kolòn nan tab `Customers` ak `Inventory Items`. Kidonk yon kòmann ki `Completed` ka toujou gen yon livrezon oswa yon fakti ki rete pou vini, epi se la pou ou chèche l. Pou rezon ki dèyè sa, gade [Poukisa li mache konsa](/inventory/quantities/#why-it-works-this-way).
+
+Yon kòmann ki pa gen itèm envantè `Completed` depi fakti ki lye ak li yo rive nan `Order Amount`. Si yon kòmann gen ni itèm envantè ni lòt liy, `Status` swiv itèm envantè yo sèlman, kidonk gade `Invoice Status` tou.
+
+Eta kòmann yo pa di anyen sou peman: sa swiv sou fakti a.
 
 Koche `Cancelled` sou yon kòmann ki p ap fèt.
 
 ### Kòmann ak estòk
 
-Yon kòmann vant pou itèm envantè rezève yo. `Qty reserved` pou itèm nan monte epi `Qty available` desann, konsa ou ka wè estòk ki sou etajè a deja pwomèt. Lè ou faktire oswa ou livre sou kòmann nan, rezèvasyon an libere. Gade [Kantite Manager swiv yo](/inventory/quantities/).
+Yon kòmann vant pou itèm envantè rezève yo. `Qty reserved` pou itèm nan monte epi `Qty available` desann, konsa ou ka wè estòk ki sou etajè a deja pwomèt. Lè ou faktire oswa ou livre sou kòmann nan, rezèvasyon an libere, epi machandiz yo pase nan `Qty to deliver` oswa `Qty to invoice`. Gade [Kantite Manager swiv yo](/inventory/quantities/).
 
 ### Faktire yon pati nan yon kòmann
 
@@ -91,7 +102,7 @@ Kopye kòmann nan nan yon fakti epi retire oswa diminye liy ou poko ap faktire y
 
 ### Livre pa etap
 
-Kopye kòmann nan nan yon nòt livrezon pou sa w ap ekspedye kounye a. Pita, kopye chak nòt livrezon nan yon fakti, oswa faktire tout kòmann nan alafen.
+Kopye kòmann nan nan yon nòt livrezon pou sa w ap ekspedye kounye a. Pita, kopye chak nòt livrezon nan yon fakti, oswa faktire tout kòmann nan alafen. Jiskaske sa fèt, sa ou livre parèt nan `Qty to invoice` kliyan an.
 
 ## Konsèy
 

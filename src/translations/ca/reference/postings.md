@@ -1,7 +1,7 @@
 ---
 title: "Què comptabilitza cada transacció"
 description: "Referència: els càrrecs i abonaments que Manager deriva de cada tipus de document, inclosos els efectes dels impostos, de l'inventari i de la moneda estrangera."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager desa documents i en deriva el llibre major. Aquesta pàgina detalla què comptabilitza cada document. Feu-la servir per preveure l'efecte d'un document, per explicar una xifra o quan escrigueu programes que creen documents a través de l'[API](/admin/api/).
 
@@ -22,8 +22,8 @@ Registren intencions o moviments físics. No afecten mai el saldo de cap compte.
 | Pressupost de venda, pressupost de compra | Cap |
 | Comanda de venda | `Qty reserved` |
 | Comanda de compra | `Qty on order` |
-| Nota d'entrega | `Qty on hand` baixa, `Qty to deliver` baixa |
-| Rebut de mercaderies | `Qty on hand` puja, `Qty to receive` baixa |
+| Nota d'entrega | `Qty on hand` baixa. `Qty to deliver` baixa, o `Qty to invoice` puja si les mercaderies encara no s'han facturat |
+| Rebut de mercaderies | `Qty on hand` puja. `Qty to receive` baixa, o `Qty awaiting invoice` puja si les mercaderies encara no s'han facturat |
 | Transferència d'inventari | `Qty on hand` es mou entre ubicacions |
 
 Consulteu [Les quantitats que controla Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opcions:
 | `Rounding` | La diferència d'arrodoniment a `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (client), C `Accounts receivable`, per l'import retingut |
 
-Quantitats: `Qty owned` baixa. `Qty to deliver` puja, o `Qty on hand` baixa si la casella `Also acts as delivery note` està marcada.
+Quantitats: `Qty owned` baixa. `Qty to deliver` puja, o `Qty on hand` baixa si la casella `Also acts as delivery note` està marcada. Si les mercaderies es van lliurar abans de la factura, `Qty to invoice` baixa i `Qty to deliver` no canvia.
 
 ### Nota de crèdit
 
@@ -145,7 +145,7 @@ Opcions:
 | `Freight-in` | L'import del transport s'afegeix a les línies d'inventari en proporció al seu valor |
 | `Withholding tax` | D `Accounts payable`, C `Withholding tax payable` (proveïdor) |
 
-Quantitats: `Qty owned` puja. `Qty to receive` puja, o `Qty on hand` puja si la casella `Also acts as goods receipt` està marcada.
+Quantitats: `Qty owned` puja. `Qty to receive` puja, o `Qty on hand` puja si la casella `Also acts as goods receipt` està marcada. Si les mercaderies es van rebre abans de la factura, `Qty awaiting invoice` baixa i `Qty to receive` no canvia.
 
 ### Nota de dèbit
 

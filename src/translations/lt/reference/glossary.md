@@ -1,7 +1,7 @@
 ---
 title: "Žodynėlis"
 description: "Apskaitos žodžiai ir Manager vartojami terminai, kiekvienas paaiškintas vienu ar dviem sakiniais."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Terminai, pažymėti taip: `this style`, yra pavadinimai, kuriuos matote Manager ekrane.
 
@@ -163,11 +163,15 @@ Terminai, pažymėti taip: `this style`, yra pavadinimai, kuriuos matote Manager
 
 **`Qty on hand`.** Vienetai, kurie fiziškai yra pas jus.
 
-**`Qty owned`.** Vienetai, kurie jums priklauso: turimi, pridėjus gautinus ir atėmus pristatytinus.
+**`Qty owned`.** Vienetai, kurie jums priklauso: turimi, pridėjus gautinus, atėmus laukiančius sąskaitos faktūros, atėmus pristatytinus ir pridėjus tuos, už kuriuos dar reikia išrašyti sąskaitą faktūrą.
 
 **`Qty to deliver`.** Vienetai, už kuriuos klientams jau išrašytos sąskaitos faktūros, bet kurie dar neperduoti.
 
+**`Qty to invoice`.** Vienetai, kurie klientams jau perduoti, bet už kuriuos sąskaitos faktūros dar neišrašytos.
+
 **`Qty to receive`.** Vienetai, už kuriuos tiekėjai jau išrašė sąskaitas faktūras, bet kurie dar neatvežti.
+
+**`Qty awaiting invoice`.** Vienetai, kurie iš tiekėjų jau atvežti, bet už kuriuos jie sąskaitų faktūrų dar neišrašė.
 
 **`Qty reserved`.** Vienetai, pažadėti pardavimų užsakymuose, už kuriuos dar neišrašytos sąskaitos faktūros ir kurie dar nepristatyti.
 

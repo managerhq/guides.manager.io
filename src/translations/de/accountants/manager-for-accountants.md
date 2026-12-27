@@ -1,7 +1,7 @@
 ---
 title: "Manager für Buchhalter"
 description: "Was an Manager anders ist, wenn Sie die doppelte Buchführung bereits kennen, und warum es so gebaut ist. Das Hauptbuch, Bestandskonten, der Jahresabschluss und mehr."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Wenn Sie schon mit anderen Buchhaltungsprogrammen gearbeitet haben, wird Ihnen das meiste in Manager vertraut vorkommen. Einiges funktioniert anders, und jedes Mal aus einem Grund. Diese Seite erklärt, was das ist und was Sie davon haben, sagt offen, wo der Entwurf Ihnen Arbeit überlässt, und verweist auf die Einzelheiten.
 
@@ -64,7 +64,13 @@ Das ist ein bewusster Schritt. Würden die Kosten automatisch neu berechnet, wü
 
 Was das von Ihnen verlangt: Starten Sie die Funktion regelmäßig, und bevor Sie berichten. Solange Sie das nicht tun, buchen Verkäufe eines Artikels ohne Stückkosten einen Wareneinsatz von null. Siehe [Bewertung des Lagerbestands](/inventory/costing/).
 
-Mengen werden in zwei Dimensionen geführt, nach Eigentum und nach physischem Lagerort, sodass berechnete, aber noch nicht gelieferte Ware sichtbar ist. Siehe [Die Mengen, die Manager führt](/inventory/quantities/).
+Mengen werden in zwei Dimensionen geführt, nach Eigentum und nach physischem Lagerort, sodass berechnete, aber noch nicht gelieferte Ware sichtbar ist, und ebenso gelieferte, aber noch nicht berechnete Ware.
+
+Das Eigentum folgt der Rechnung, nicht der Warenbewegung. Eine Ausgangsrechnung bucht den Verkauf und den Wareneinsatz. Ein Lieferschein bucht nichts. Ware, die Sie geliefert, aber noch nicht berechnet haben, bleibt deshalb im Konto `Inventory on hand`, und es wird dafür noch kein Ertrag erfasst. Auf der Einkaufsseite ist Ware, die Sie erhalten haben, die Ihnen aber noch nicht berechnet wurde, nicht im Konto `Inventory on hand` enthalten, und es wird keine Verbindlichkeit erfasst.
+
+Das ist eine bewusste Vereinfachung. Ein einziger Beleg entscheidet über jede Buchung. Ein Lieferschein oder Wareneingang kann also erfasst, geändert oder weggelassen werden, ohne dass sich ein Kontosaldo bewegt, und ein Unternehmen, das diese Belege nie verwendet, hat trotzdem richtige Bücher.
+
+Was das von Ihnen verlangt: Wenn ein Verkauf zu erfassen ist, sobald die Ware das Haus verlässt, datieren Sie die Rechnung auf diesen Tag. `Qty to invoice` und `Qty awaiting invoice` zeigen, was sich ohne Rechnung bewegt hat, sodass Sie das prüfen können, bevor Sie berichten. Siehe [Die Mengen, die Manager führt](/inventory/quantities/).
 
 ## Abschreibungen werden erfasst, nicht eingeplant
 

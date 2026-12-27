@@ -1,7 +1,7 @@
 ---
 title: "Manager grāmatvežiem"
 description: "Ar ko Manager atšķiras, ja divkāršo ierakstu jau pārzināt, un kāpēc tas ir veidots tieši tā. Virsgrāmata, kontroles konti, gada slēgšana un vēl citas lietas."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Ja esat strādājis ar citām grāmatvedības programmām, lielākā daļa Manager jums šķitīs pazīstama. Dažas lietas darbojas citādi, un katrai ir savs iemesls. Šajā lapā ir izskaidrots, kas tās ir un ko jūs ar tām iegūstat, skaidri pateikts, kur šāda uzbūve atstāj darbu jums, un dotas saites uz sīkāku skaidrojumu.
 
@@ -64,7 +64,13 @@ Krājumu uzskaite ir nepārtraukta. Pirkumi debetē kontu `Inventory on hand`. P
 
 Ko tas prasa no jums: palaidiet to regulāri un pirms pārskatu sagatavošanas. Kamēr to neesat izdarījis, vienības bez vienības izmaksām pārdošana iegrāmato nulles izmaksas. Skatiet [Krājumu izmaksu noteikšana](/inventory/costing/).
 
-Daudzumi tiek uzskaitīti divās dimensijās, pēc īpašumtiesībām un pēc fiziskās atrašanās vietas, lai būtu redzamas preces, par kurām rēķins ir izrakstīts, bet kuras vēl nav piegādātas. Skatiet [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
+Daudzumi tiek uzskaitīti divās dimensijās, pēc īpašumtiesībām un pēc fiziskās atrašanās vietas, lai būtu redzamas preces, par kurām rēķins ir izrakstīts, bet kuras vēl nav piegādātas, un tāpat arī preces, kas ir piegādātas, bet par kurām rēķins vēl nav izrakstīts.
+
+Īpašumtiesības seko rēķinam, nevis preču kustībai. Pārdošanas rēķins iegrāmato pārdošanu un pārdošanas pašizmaksu. Piegādes pavadzīme neiegrāmato neko. Tāpēc preces, ko esat piegādājis, bet par kurām rēķinu neesat izrakstījis, paliek kontā `Inventory on hand`, un ieņēmumi par tām vēl netiek reģistrēti. Pirkumu pusē preces, ko esat saņēmis, bet par kurām jums rēķins vēl nav izrakstīts, nav kontā `Inventory on hand`, un kreditoru parāds netiek reģistrēts.
+
+Tas ir apzināts vienkāršojums. Visus grāmatojumus nosaka viens dokuments, tāpēc piegādes pavadzīmi vai preču saņemšanas dokumentu var ievadīt, mainīt vai izlaist, neizmainot neviena konta atlikumu, un uzņēmumam, kas tos nekad neizmanto, grāmatvedība tāpat ir pareiza.
+
+Ko tas prasa no jums: ja pārdošana jāatzīst brīdī, kad preces tiek izsniegtas, datējiet rēķinu ar šo dienu. `Qty to invoice` un `Qty awaiting invoice` parāda, kas ir pārvietots bez rēķina, lai varat to pārbaudīt pirms pārskatu sagatavošanas. Skatiet [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
 
 ## Nolietojumu ievada, nevis ieplāno
 

@@ -2,7 +2,7 @@
 title: "Devis et commandes clients"
 navTitle: "Devis et commandes"
 description: "Envoyez un devis, transformez-le en commande, puis en facture. À quoi sert chaque document et ce que signifie son statut."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Les devis et les commandes précèdent la facture. Ni les uns ni les autres n'ont d'effet sur vos comptes : ils enregistrent des intentions, pas des ventes.
 
@@ -73,15 +73,26 @@ Une commande client enregistre que le client s'est engagé. Elle est surtout uti
 | `Order Amount` | La valeur de la commande |
 | `Invoice Amount` | Le total des factures qui lui sont liées |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ou `Invoiced` |
-| `Delivery Status` | Pour les commandes comportant des items d'inventaire : `Pending` jusqu'à ce que tout ait été facturé ou livré, puis `Delivered` |
+| `Qty reserved` | Pour les items d'inventaire : ce qui n'a encore été ni facturé ni livré |
+| `Status` | `Pending`, `Completed` ou `Cancelled` |
 
-Une commande est terminée lorsqu'elle affiche `Invoiced` et `Delivered`. Les statuts d'une commande ne disent rien du paiement : celui-ci est suivi sur la facture.
+`Status` vous indique si la commande demande encore votre attention :
+
+- `Pending` tant qu'un item d'inventaire de la commande n'a été ni facturé ni livré.
+- `Completed` dès que chaque item d'inventaire de la commande a été soit facturé, soit livré, selon ce qui survient en premier.
+- `Cancelled` si vous avez coché `Cancelled`.
+
+L'un des deux suffit, car à partir de là Manager suit les marchandises pour le client, et non pour la commande. Les marchandises facturées mais pas encore livrées apparaissent dans `Qty to deliver`. Les marchandises livrées mais pas encore facturées apparaissent dans `Qty to invoice`. Ce sont deux colonnes des onglets `Customers` et `Inventory Items`. Une commande au statut `Completed` peut donc encore attendre une livraison ou une facture, et c'est là qu'il faut les chercher. Pour les raisons de ce fonctionnement, voir [Pourquoi cela fonctionne ainsi](/inventory/quantities/#why-it-works-this-way).
+
+Une commande sans item d'inventaire passe au statut `Completed` dès que le total de ses factures liées atteint la valeur `Order Amount`. Si une commande comporte à la fois des items d'inventaire et d'autres lignes, `Status` ne suit que les items d'inventaire ; vérifiez donc aussi `Invoice Status`.
+
+Les statuts d'une commande ne disent rien du paiement : celui-ci est suivi sur la facture.
 
 Cochez `Cancelled` sur une commande qui n'aura pas de suite.
 
 ### Commandes et stock
 
-Une commande client portant sur des items d'inventaire les réserve. La valeur `Qty reserved` de l'item augmente et la valeur `Qty available` diminue : vous voyez ainsi que le stock en rayon est déjà promis. Lorsque vous facturez ou livrez la commande, la réservation est levée. Voir [Les quantités suivies par Manager](/inventory/quantities/).
+Une commande client portant sur des items d'inventaire les réserve. La valeur `Qty reserved` de l'item augmente et la valeur `Qty available` diminue : vous voyez ainsi que le stock en rayon est déjà promis. Lorsque vous facturez ou livrez la commande, la réservation est levée, et les marchandises passent dans `Qty to deliver` ou `Qty to invoice`. Voir [Les quantités suivies par Manager](/inventory/quantities/).
 
 ### Facturer une partie d'une commande
 
@@ -91,7 +102,7 @@ Copiez la commande vers une facture et supprimez ou réduisez les lignes que vou
 
 ### Livrer en plusieurs fois
 
-Copiez la commande vers un bon de livraison pour ce que vous expédiez maintenant. Plus tard, copiez chaque bon de livraison vers une facture, ou facturez la commande en bloc à la fin.
+Copiez la commande vers un bon de livraison pour ce que vous expédiez maintenant. Plus tard, copiez chaque bon de livraison vers une facture, ou facturez la commande en bloc à la fin. D'ici là, ce que vous avez livré apparaît dans la valeur `Qty to invoice` du client.
 
 ## Conseils
 

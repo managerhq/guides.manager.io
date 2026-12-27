@@ -2,7 +2,7 @@
 title: "Prodajne ponudbe in naročila"
 navTitle: "Ponudbe in naročila"
 description: "Pošljite ponudbo, jo spremenite v naročilo in nato v račun. Čemu je namenjen posamezen dokument in kaj pomeni njegov status."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Ponudbe in naročila pridejo pred računom. Ne ene ne druga ne vplivajo na vaše konte: beležijo namere, ne prodaje.
 
@@ -73,15 +73,26 @@ Naročilo beleži, da se je stranka zavezala k nakupu. Najbolj koristno je, kada
 | `Order Amount` | Vrednost naročila |
 | `Invoice Amount` | Skupni znesek računov, povezanih z naročilom |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ali `Invoiced` |
-| `Delivery Status` | Za naročila z artikli na zalogi: `Pending`, dokler ni vse zaračunano ali dostavljeno, nato `Delivered` |
+| `Qty reserved` | Za artikle na zalogi: kar še ni niti zaračunano niti dostavljeno |
+| `Status` | `Pending`, `Completed` ali `Cancelled` |
 
-Naročilo je zaključeno, ko ima statusa `Invoiced` in `Delivered`. Statusi naročila ne povedo ničesar o plačilu: to se spremlja na računu.
+`Status` vam pove, ali naročilo še potrebuje pozornost:
+
+- `Pending`, dokler kateri koli artikel na zalogi na njem ni niti zaračunan niti dostavljen.
+- `Completed`, ko je vsak artikel na zalogi na njem bodisi zaračunan bodisi dostavljen, kar se zgodi prej.
+- `Cancelled`, če ste označili `Cancelled`.
+
+Eno od obojega je dovolj, ker Manager od takrat blago spremlja za stranko, ne za naročilo. Blago, ki je zaračunano, a še ne dostavljeno, je prikazano v stolpcu `Qty to deliver`. Blago, ki je dostavljeno, a še ne zaračunano, je prikazano v stolpcu `Qty to invoice`. Oba stolpca sta na zavihkih `Customers` in `Inventory Items`. Naročilo s statusom `Completed` ima torej lahko še dostavo ali račun, ki mora šele priti, in to poiščete tam. Razloge za to najdete v razdelku [Zakaj deluje tako](/inventory/quantities/#why-it-works-this-way).
+
+Naročilo brez artiklov na zalogi dobi status `Completed`, ko povezani računi skupaj dosežejo `Order Amount`. Če ima naročilo artikle na zalogi in tudi druge vrstice, `Status` upošteva samo artikle na zalogi, zato preverite tudi `Invoice Status`.
+
+Statusi naročila ne povedo ničesar o plačilu: to se spremlja na računu.
 
 Pri naročilu, ki ne bo izvedeno, označite `Cancelled`.
 
 ### Naročila in zaloga
 
-Naročilo za artikle na zalogi te artikle rezervira. `Qty reserved` artikla se poveča, `Qty available` pa zmanjša, tako da vidite, da je zaloga na polici že obljubljena. Ko po naročilu izdate račun ali dostavite blago, se rezervacija sprosti. Glejte [Količine, ki jih spremlja Manager](/inventory/quantities/).
+Naročilo za artikle na zalogi te artikle rezervira. `Qty reserved` artikla se poveča, `Qty available` pa zmanjša, tako da vidite, da je zaloga na polici že obljubljena. Ko po naročilu izdate račun ali dostavite blago, se rezervacija sprosti, blago pa se premakne v `Qty to deliver` ali `Qty to invoice`. Glejte [Količine, ki jih spremlja Manager](/inventory/quantities/).
 
 ### Zaračunavanje dela naročila
 
@@ -91,7 +102,7 @@ Naročilo kopirajte v račun in odstranite ali zmanjšajte vrstice, ki jih še n
 
 ### Dostava po delih
 
-Naročilo kopirajte v dostavnico za tisto, kar odpremljate zdaj. Pozneje vsako dostavnico kopirajte v račun ali pa na koncu zaračunajte naročilo v celoti.
+Naročilo kopirajte v dostavnico za tisto, kar odpremljate zdaj. Pozneje vsako dostavnico kopirajte v račun ali pa na koncu zaračunajte naročilo v celoti. Do takrat je to, kar ste dostavili, prikazano v stolpcu `Qty to invoice` pri stranki.
 
 ## Nasveti
 

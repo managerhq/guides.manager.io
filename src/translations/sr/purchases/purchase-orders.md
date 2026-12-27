@@ -2,7 +2,7 @@
 title: "Ponude dobavljača, narudžbenice i prijemnice"
 navTitle: "Narudžbenice i prijemnice"
 description: "Tražite cene od dobavljača, naručujte i evidentirajte prijem robe odvojeno od fakture."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Ova tri dokumenta prate ulaznu fakturu. Nijedan od njih ne utiče na vaša konta. Ponude dobavljača Manager na ekranu naziva „Zahtev Dobavljačima“, a prijemnice „Ulaz Zaliha“.
 
@@ -50,10 +50,20 @@ Uključite `Purchase Orders`. Kliknite na `New Purchase Order`, unesite dobavlja
 | `Order Amount` | Vrednost narudžbenice |
 | `Invoice Amount` | Zbir ulaznih faktura povezanih sa njom |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ili `Invoiced` |
-| `Qty on order` | Za stavke zaliha: ono što tek treba da stigne |
-| `Delivery Status` | `Pending` dok `Qty on order` nije nula, zatim `Delivered` |
+| `Qty on order` | Za stavke zaliha: ono što još nije ni fakturisano ni primljeno |
+| `Status` | `Pending`, `Completed` ili `Cancelled` |
 
 Narudžbenica za stavke zaliha povećava `Qty on order` za te stavke, pa znate da roba stiže i nećete greškom naručiti ponovo.
+
+`Status` vam govori da li narudžbenica još traži pažnju:
+
+- `Pending` dok bilo koja stavka zaliha na njoj nije ni fakturisana ni primljena.
+- `Completed` kada je svaka stavka zaliha na njoj ili fakturisana ili primljena, šta god se desi prvo.
+- `Cancelled` ako ste označili `Cancelled`.
+
+Bilo koje od ta dva je dovoljno, jer od tog trenutka Manager prati robu za dobavljača, a ne za narudžbenicu. Roba koja je fakturisana, a još nije primljena, vidi se u koloni `Qty to receive`. Roba koja je primljena, a još nije fakturisana, vidi se u koloni `Qty awaiting invoice`. Obe su kolone na tabovima `Suppliers` i `Inventory Items`. Narudžbenica sa statusom `Completed` zato još može da čeka robu ili fakturu, i to treba tražiti tamo. Razloge za ovo pogledajte u odeljku [Zašto radi ovako](/inventory/quantities/#why-it-works-this-way).
+
+Narudžbenica bez stavki zaliha ima status `Completed` kada zbir povezanih faktura dostigne `Order Amount`. Ako narudžbenica ima i stavke zaliha i druge redove, `Status` prati samo stavke zaliha, pa proverite i `Invoice Status`.
 
 Stavke narudžbenice mogu da nose `Project`. Tab [Projekti](/accountants/divisions-and-projects/) prikazuje nefakturisane narudžbenice kao preuzete obaveze.
 
@@ -91,12 +101,12 @@ Uključite `Goods Receipts`. Kopirajte iz narudžbenice ili fakture, ili kliknit
 | Veze sa narudžbenicom i fakturom | Narudžbenica i ulazna faktura |
 | Stavke | `Item`, `Qty` |
 
-Prijemnica povećava `Qty on hand` i smanjuje `Qty to receive`. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
+Prijemnica povećava `Qty on hand`. Ako je dobavljač robu već fakturisao, smanjuje `Qty to receive`. Ako nije, povećava `Qty awaiting invoice`, koja se ponovo smanjuje kada unesete ulaznu fakturu. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
 ## Nepotpune isporuke
 
 Dobavljač pošalje 80 od 100 naručenih komada.
 
-1. Prijemnica na 80. `Qty on hand` se povećava za 80.
+1. Prijemnica na 80. `Qty on hand` se povećava za 80, a `Qty awaiting invoice` prikazuje 80 dok se ne unese faktura.
 2. Ako fakturiše svih 100, `Qty to receive` prikazuje 20 dok ne stigne ostatak.
 3. Ako fakturiše samo 80, narudžbenica prikazuje `Partially Invoiced`, a `Qty on order` prikazuje 20.

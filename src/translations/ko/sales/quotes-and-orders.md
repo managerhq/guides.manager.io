@@ -2,7 +2,7 @@
 title: "판매 견적과 판매 주문"
 navTitle: "견적과 주문"
 description: "견적을 보내고, 주문으로, 다시 송장으로 바꾸는 방법입니다. 각 문서의 용도와 상태의 의미를 설명합니다."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 견적과 주문은 송장보다 앞서는 문서입니다. 둘 다 계정에 영향을 주지 않습니다. 판매가 아니라 의사를 기록하는 문서이기 때문입니다.
 
@@ -73,15 +73,26 @@ sourceHash: "a3e31f9e1ec4"
 | `Order Amount` | 주문 금액 |
 | `Invoice Amount` | 주문에 연결된 송장의 합계 |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` 또는 `Invoiced` |
-| `Delivery Status` | 재고항목이 있는 주문의 경우: 전부 청구되거나 인도될 때까지 `Pending`, 그 뒤에는 `Delivered` |
+| `Qty reserved` | 재고항목의 경우: 아직 청구되지도 인도되지도 않은 수량 |
+| `Status` | `Pending`, `Completed` 또는 `Cancelled` |
 
-주문은 `Invoiced` 상태이면서 `Delivered` 상태가 되면 완료된 것입니다. 주문 상태는 결제에 대해서는 아무것도 알려 주지 않습니다. 결제는 송장에서 추적합니다.
+`Status` 열은 주문에 아직 신경 쓸 일이 남았는지 알려 줍니다.
+
+- `Pending`: 주문의 재고항목 중 청구되지도 인도되지도 않은 것이 하나라도 있는 동안.
+- `Completed`: 주문의 모든 재고항목이 청구되거나 인도된 뒤. 둘 중 먼저 일어나는 쪽을 기준으로 합니다.
+- `Cancelled`: `Cancelled` 체크박스를 체크한 경우.
+
+둘 중 하나만으로 충분합니다. 그때부터 Manager는 상품을 주문이 아니라 고객을 기준으로 추적하기 때문입니다. 청구되었지만 아직 인도되지 않은 상품은 `Qty to deliver` 열에 표시됩니다. 인도되었지만 아직 청구되지 않은 상품은 `Qty to invoice` 열에 표시됩니다. 둘 다 `Customers` 탭과 `Inventory Items` 탭에 있는 열입니다. 따라서 `Completed` 상태인 주문에도 아직 인도나 송장이 남아 있을 수 있으며, 그것은 이 열들에서 확인합니다. 그 이유는 [이렇게 작동하는 이유](/inventory/quantities/#why-it-works-this-way)를 참조하세요.
+
+재고항목이 없는 주문은 연결된 송장의 합계가 `Order Amount` 금액에 이르면 `Completed` 상태가 됩니다. 주문에 재고항목과 다른 행이 함께 있으면 `Status` 열은 재고항목만 따르므로 `Invoice Status` 열도 확인하세요.
+
+주문 상태는 결제에 대해서는 아무것도 알려 주지 않습니다. 결제는 송장에서 추적합니다.
 
 진행하지 않을 주문에는 `Cancelled` 체크박스를 체크하세요.
 
 ### 주문과 재고
 
-재고항목의 판매 주문은 그 항목을 예약합니다. 항목의 `Qty reserved` 수량이 늘고 `Qty available` 수량이 줄어들므로 선반에 있는 재고가 이미 약속되어 있다는 것을 알 수 있습니다. 주문에 대해 송장을 발행하거나 상품을 인도하면 예약이 풀립니다. [Manager가 추적하는 수량](/inventory/quantities/)을 참조하세요.
+재고항목의 판매 주문은 그 항목을 예약합니다. 항목의 `Qty reserved` 수량이 늘고 `Qty available` 수량이 줄어들므로 선반에 있는 재고가 이미 약속되어 있다는 것을 알 수 있습니다. 주문에 대해 송장을 발행하거나 상품을 인도하면 예약이 풀리고, 상품은 `Qty to deliver` 수량이나 `Qty to invoice` 수량으로 옮겨집니다. [Manager가 추적하는 수량](/inventory/quantities/)을 참조하세요.
 
 ### 주문의 일부만 청구하기
 
@@ -91,7 +102,7 @@ sourceHash: "a3e31f9e1ec4"
 
 ### 나누어 인도하기
 
-지금 출고하는 분량에 대해 주문을 배송노트로 복사합니다. 나중에 각 배송노트를 송장으로 복사하거나, 마지막에 주문 전체를 한꺼번에 청구합니다.
+지금 출고하는 분량에 대해 주문을 배송노트로 복사합니다. 나중에 각 배송노트를 송장으로 복사하거나, 마지막에 주문 전체를 한꺼번에 청구합니다. 그때까지 인도한 것은 고객의 `Qty to invoice` 수량에 표시됩니다.
 
 ## 팁
 

@@ -2,7 +2,7 @@
 title: "Pwofòma acha, bon kòmann ak resi machandiz"
 navTitle: "Bon kòmann ak resi machandiz"
 description: "Mande founisè yo pri, pase kòmann, epi anrejistre rive machandiz yo apa de fakti a."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Twa dokiman sa yo antoure fakti acha a. Okenn nan yo pa touche kont ou yo.
 
@@ -50,10 +50,20 @@ Aktive `Purchase Orders`. Klike sou `New Purchase Order`, antre founisè a ak li
 | `Order Amount` | Valè kòmann nan |
 | `Invoice Amount` | Total fakti acha ki lye ak li |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` oswa `Invoiced` |
-| `Qty on order` | Pou itèm envantè: sa ki rete pou rive |
-| `Delivery Status` | `Pending` toutotan `Qty on order` pa zewo, apre sa `Delivered` |
+| `Qty on order` | Pou itèm envantè: sa ki poko ni faktire ni resevwa |
+| `Status` | `Pending`, `Completed` oswa `Cancelled` |
 
 Yon bon kòmann pou itèm envantè ogmante `Qty on order` pou itèm sa yo, sa ki fè ou konnen gen estòk k ap vini anvan ou kòmande ankò pa erè.
+
+`Status` di ou si kòmann nan toujou bezwen atansyon:
+
+- `Pending` toutotan gen yon itèm envantè sou li ki poko ni faktire ni resevwa.
+- `Completed` depi chak itèm envantè sou li swa faktire swa resevwa, sa ki rive anvan an.
+- `Cancelled` si ou te koche `Cancelled`.
+
+Youn nan de yo ase, paske apati moman sa a Manager swiv machandiz yo pou founisè a, se pa pou kòmann nan. Machandiz ki faktire men ki poko resevwa parèt nan `Qty to receive`. Machandiz ki resevwa men ki poko faktire parèt nan `Qty awaiting invoice`. Toude se kolòn nan tab `Suppliers` ak `Inventory Items`. Kidonk yon kòmann ki `Completed` ka toujou gen machandiz oswa yon fakti ki rete pou vini, epi se la pou ou chèche l. Pou rezon ki dèyè sa, gade [Poukisa li mache konsa](/inventory/quantities/#why-it-works-this-way).
+
+Yon kòmann ki pa gen itèm envantè `Completed` depi fakti ki lye ak li yo rive nan `Order Amount`. Si yon kòmann gen ni itèm envantè ni lòt liy, `Status` swiv itèm envantè yo sèlman, kidonk gade `Invoice Status` tou.
 
 Liy yon bon kòmann ka gen yon `Project`. Tab [Pwojè](/accountants/divisions-and-projects/) a montre bon kòmann ki poko faktire yo kòm depans ki angaje.
 
@@ -91,12 +101,12 @@ Aktive `Goods Receipts` (se non tab resi machandiz yo). Kopye apati bon kòmann 
 | Lyen ak kòmann ak fakti | Bon kòmann nan ak fakti acha a |
 | Liy yo | `Item`, `Qty` |
 
-Li ogmante `Qty on hand` epi li diminye `Qty to receive`. Gade [Kantite Manager swiv yo](/inventory/quantities/).
+Li ogmante `Qty on hand`. Si founisè a deja faktire machandiz yo, li diminye `Qty to receive`. Si se pa sa, li ogmante `Qty awaiting invoice`, ki desann ankò lè ou antre fakti acha a. Gade [Kantite Manager swiv yo](/inventory/quantities/).
 
 ## Livrezon ki pa konplè
 
 Founisè a voye 80 sou 100 ou te kòmande.
 
-1. Resi machandiz pou 80. `Qty on hand` monte 80.
+1. Resi machandiz pou 80. `Qty on hand` monte 80, epi `Qty awaiting invoice` montre 80 jiskaske fakti a antre.
 2. Si li faktire tout 100 yo, `Qty to receive` montre 20 jiskaske rès la rive.
 3. Si li faktire 80 sèlman, kòmann nan montre `Partially Invoiced` epi `Qty on order` montre 20.

@@ -1,7 +1,7 @@
 ---
 title: "Manager kirjanpitäjille"
 description: "Mikä Managerissa on toisin, jos kahdenkertainen kirjanpito on sinulle jo tuttua, ja miksi se on rakennettu niin. Pääkirja, kontrollitilit, tilikauden vaihde ja muuta."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Jos olet käyttänyt muita kirjanpito-ohjelmia, suurin osa Managerista tuntuu tutulta. Muutama asia toimii toisin, ja jokaiselle on syynsä. Tällä sivulla kerrotaan, mitä ne ovat ja mitä hyödyt niistä, sanotaan suoraan, missä ratkaisu jättää työtä sinulle, ja linkit vievät yksityiskohtiin.
 
@@ -64,7 +64,13 @@ Tämä vaihe on tarkoituksellinen. Jos kustannukset laskettaisiin uudelleen auto
 
 Mitä se sinulta vaatii: aja se säännöllisesti ja ennen raportointia. Siihen asti nimikkeen, jolla ei ole yksikkökustannusta, myynnit kirjaavat kustannukseksi nollan. Katso [Varaston kustannuslaskenta](/inventory/costing/).
 
-Määriä seurataan kahdessa ulottuvuudessa, omistuksen ja fyysisen sijainnin mukaan, joten laskutetut mutta toimittamattomat tavarat ovat näkyvissä. Katso [Managerin seuraamat määrät](/inventory/quantities/).
+Määriä seurataan kahdessa ulottuvuudessa, omistuksen ja fyysisen sijainnin mukaan, joten laskutetut mutta toimittamattomat tavarat ovat näkyvissä, ja samoin toimitetut mutta laskuttamattomat tavarat.
+
+Omistus seuraa laskua, ei tavaroiden liikettä. Myyntilasku kirjaa myynnin ja myyntiä vastaavat kulut. Lähetysluettelo ei kirjaa mitään. Tavarat, jotka olet toimittanut mutta et laskuttanut, pysyvät siksi tilillä `Inventory on hand`, eikä niistä kirjata vielä tuloa. Ostopuolella tavarat, jotka olet vastaanottanut mutta joista sinua ei ole laskutettu, eivät ole tilillä `Inventory on hand`, eikä ostovelkaa kirjata.
+
+Tämä on tarkoituksellinen yksinkertaistus. Yksi asiakirja ratkaisee jokaisen kirjauksen, joten lähetysluettelon tai tavaroiden vastaanoton voi syöttää, muuttaa tai jättää pois ilman, että yhdenkään tilin saldo muuttuu, ja yrityksellä, joka ei käytä niitä koskaan, on silti oikea kirjanpito.
+
+Mitä se sinulta vaatii: jos myynti on kirjattava tuloksi silloin, kun tavarat lähtevät, päivää lasku sille päivälle. `Qty to invoice` ja `Qty awaiting invoice` näyttävät, mikä on liikkunut ilman laskua, joten voit tarkistaa sen ennen raportointia. Katso [Managerin seuraamat määrät](/inventory/quantities/).
 
 ## Poistot syötetään, niitä ei ajasteta
 

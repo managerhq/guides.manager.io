@@ -1,7 +1,7 @@
 ---
 title: "Glossario"
 description: "I termini della contabilità e quelli propri di Manager, spiegati ciascuno in una o due frasi."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 I termini scritti con questo stile, `this style`, sono nomi che compaiono sullo schermo in Manager.
 
@@ -163,11 +163,15 @@ I termini scritti con questo stile, `this style`, sono nomi che compaiono sullo 
 
 **`Qty on hand`.** Le unità fisicamente in proprio possesso.
 
-**`Qty owned`.** Le unità di proprietà dell'azienda: quelle fisicamente presenti, più quelle da ricevere, meno quelle da consegnare.
+**`Qty owned`.** Le unità di proprietà dell'azienda: quelle fisicamente presenti, più quelle da ricevere, meno quelle in attesa di fattura, meno quelle da consegnare, più quelle da fatturare.
 
 **`Qty to deliver`.** Le unità fatturate ai clienti e non ancora consegnate.
 
+**`Qty to invoice`.** Le unità consegnate ai clienti e non ancora fatturate.
+
 **`Qty to receive`.** Le unità fatturate dai fornitori e non ancora arrivate.
+
+**`Qty awaiting invoice`.** Le unità arrivate dai fornitori e da questi non ancora fatturate.
 
 **`Qty reserved`.** Le unità impegnate in ordini di vendita non ancora fatturati né consegnati.
 

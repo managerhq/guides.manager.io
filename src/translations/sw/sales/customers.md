@@ -1,7 +1,7 @@
 ---
 title: "Wateja"
 description: "Ongeza watu na biashara unaowauzia kwa mkopo, soma kiasi ambacho kila mmoja anadaiwa, na utume taarifa za wateja."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Katika Manager, mteja ni mtu unayemtumia ankara na ambaye hulipa baadaye. Huhitaji rekodi ya mteja kwa mtu anayelipa papo hapo: rekodi [stakabadhi](/banking/receipts-and-payments/) na uandike jina lake.
 
@@ -49,6 +49,7 @@ Tumia `Edit columns` kuchagua safu. Zenye manufaa zaidi ni hizi:
 | `Available credit` | `Credit limit` ukitoa `Accounts receivable`. Huwa tupu ikiwa hakuna ukomo uliowekwa |
 | `Uninvoiced` | Muda wa kutozwa na gharama za kutozwa za mteja ambazo bado hujazitolea ankara. Bofya ili kuzitolea ankara |
 | `Qty to deliver` | Bidhaa ulizomtolea mteja ankara lakini bado hujamfikishia |
+| `Qty to invoice` | Bidhaa ulizomfikishia mteja lakini bado hujamtolea ankara |
 | `Withholding tax receivable` | Kodi ambayo mteja aliizuia kwenye malipo, na ambayo unasubiri cheti chake |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Idadi ya kila aina ya hati alizonazo mteja. Bofya namba ili kuziona |
 

@@ -1,7 +1,7 @@
 ---
 title: "Dostawcy"
 description: "Dodaj firmy, od których kupujesz z odroczonym terminem płatności, i śledź, ile masz do zapłaty każdej z nich."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Dostawca w Managerze to ktoś, kto wystawia Ci faktury płacone później. Dla zakupów opłacanych od ręki nie trzeba zakładać dostawcy: zarejestruj [płatność](/banking/receipts-and-payments/) i wpisz nazwę.
 
@@ -35,6 +35,7 @@ Dostawcy, który ma transakcje, nie można usunąć, bo transakcje straciłyby s
 | `Status` | `Paid`, gdy saldo wynosi zero, `Unpaid`, gdy masz dług u dostawcy, `Overpaid`, gdy to dostawca jest winien pieniądze Tobie |
 | `Available credit` | `Credit limit` pomniejszony o `Accounts payable` |
 | `Qty to receive` | Towary zafakturowane przez dostawcę, które jeszcze nie dotarły |
+| `Qty awaiting invoice` | Towary, które dotarły, ale których dostawca jeszcze nie zafakturował |
 | `Withholding tax payable` | Podatek potrącony z płatności dla dostawcy, jeszcze nieodprowadzony do urzędu skarbowego |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Liczba dokumentów każdego rodzaju. Kliknij, aby je zobaczyć |
 

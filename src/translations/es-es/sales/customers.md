@@ -1,7 +1,7 @@
 ---
 title: "Clientes"
 description: "Da de alta a las personas y empresas a las que vendes a crédito, consulta cuánto te debe cada una y envía extractos."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 En Manager, un cliente es alguien a quien envías facturas y que paga más adelante. No hace falta una ficha de cliente para quien paga en el momento: registra un [cobro](/banking/receipts-and-payments/) y escribe su nombre.
 
@@ -49,6 +49,7 @@ Usa `Edit columns` para elegir las columnas. Las más útiles:
 | `Available credit` | `Credit limit` menos `Accounts receivable`. Vacío si no se ha fijado un límite |
 | `Uninvoiced` | Tiempo facturable y gastos facturables del cliente que todavía no has facturado. Haz clic para facturarlos |
 | `Qty to deliver` | Mercancía que has facturado al cliente pero que aún no has entregado |
+| `Qty to invoice` | Mercancía que has entregado al cliente pero que aún no has facturado |
 | `Withholding tax receivable` | Impuesto que el cliente retuvo de sus pagos y por el que estás esperando un certificado |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Cuántos documentos de cada tipo tiene el cliente. Haz clic en un número para verlos |
 

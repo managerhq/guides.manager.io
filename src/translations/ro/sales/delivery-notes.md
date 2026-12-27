@@ -1,7 +1,7 @@
 ---
 title: "Note de livrare"
 description: "Înregistrați ieșirea bunurilor din sediul dumneavoastră separat de facturarea lor."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 O notă de livrare, numită și aviz de livrare, enumeră bunurile predate unui client. Are cantități și nu are prețuri. Însoțește bunurile, iar clientul o semnează.
 
@@ -40,7 +40,7 @@ Lucruri de știut despre formular:
 
 - `Delivery address` se completează numai dacă clientul are un `Delivery address` în fișa lui. Manager nu folosește în lipsa ei adresa de facturare, așa că scrieți adresa dacă câmpul este gol.
 - O notă de livrare scoate bunuri dintr-o singură locație de inventar. Pentru bunuri care pleacă din două locații este nevoie de două note de livrare.
-- Legătura cu comanda de vânzare este cea care îi permite lui Manager să determine `Delivery Status` al comenzii. `Copy to` completează legăturile în locul dumneavoastră. Dacă scrieți o notă de livrare de la zero, alegeți singur comanda și factura.
+- Legătura cu comanda de vânzare este cea care îi permite lui Manager să elibereze `Qty reserved` a comenzii și să îi determine `Status`. `Copy to` completează legăturile în locul dumneavoastră. Dacă scrieți o notă de livrare de la zero, alegeți singur comanda și factura.
 - `Custom title` redenumește documentul, de exemplu în „Listă de colisaj”.
 - Bunuri care se întorc de la client: introduceți o notă de livrare cu `Qty` negativă, care să însoțească [nota de credit](/sales/credit-notes/), în afară de cazul în care nota de credit are bifată opțiunea `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Lucruri de știut despre formular:
 Pentru fiecare articol de stoc de pe notă:
 
 - `Qty on hand` scade.
-- `Qty to deliver` scade.
+- `Qty to deliver` scade, dacă bunurile i-au fost deja facturate clientului.
+- `Qty to invoice` (cantitatea de facturat) crește, dacă nu i-au fost facturate. Scade din nou când i le facturați.
 
-`Qty owned` nu se schimbă: proprietatea a trecut la client odată cu factura. Totul este explicat, cu un exemplu cu care vă puteți juca, în [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
+`Qty owned` nu se schimbă: proprietatea trece la client odată cu factura, nu odată cu livrarea. Totul este explicat, cu un exemplu cu care vă puteți juca, în [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
 
 ## Vedeți ce a mai rămas de livrat
 
 - Tabul `Customers`, coloana `Qty to deliver`: faceți clic pe o cifră pentru a vedea articolele.
 - Tabul `Inventory Items`, coloana `Qty to deliver`: faceți clic pe o cifră pentru a vedea clienții.
-- Tabul `Sales Orders`, coloana `Delivery Status`.
+- Tabul `Sales Orders`, coloana `Qty reserved`: bunuri din comenzi care nu au fost nici facturate, nici livrate.
+
+## Vedeți ce a mai rămas de facturat
+
+Bunurile pe care le-ați livrat înainte de a factura sunt ușor de uitat. Manager le ține la vedere:
+
+- Tabul `Customers`, coloana `Qty to invoice`: faceți clic pe o cifră pentru a vedea articolele.
+- Tabul `Inventory Items`, coloana `Qty to invoice`: faceți clic pe o cifră pentru a vedea clienții.

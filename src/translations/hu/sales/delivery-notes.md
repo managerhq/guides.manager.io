@@ -1,7 +1,7 @@
 ---
 title: "Szállítólevelek"
 description: "Rögzítse az áru kiadását a telephelyéről a számlázástól függetlenül."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 A szállítólevél az ügyfélnek átadott árut sorolja fel. Mennyiségek vannak rajta, árak nincsenek. Az áruval együtt megy, és az ügyfél aláírja.
 
@@ -40,7 +40,7 @@ Tudnivalók az űrlapról:
 
 - A `Delivery address` csak akkor töltődik ki, ha az ügyfél adatlapján van `Delivery address`. A Manager nem használja helyette a számlázási címet, ezért ha a mező üres, írja be a címet.
 - Egy szállítólevél egy leltárhelyről vesz ki árut. Ha az áru két helyről távozik, két szállítólevél kell.
-- A Manager az értékesítési rendeléssel való kapcsolat alapján állapítja meg a rendelés `Delivery Status` értékét. A `Copy to` kitölti a kapcsolatokat Ön helyett. Ha a szállítólevelet elölről írja meg, a rendelést és a számlát Önnek kell kiválasztania.
+- A Manager az értékesítési rendeléssel való kapcsolat alapján szabadítja fel a rendelés `Qty reserved` értékét, és állapítja meg az `Status` értékét. A `Copy to` kitölti a kapcsolatokat Ön helyett. Ha a szállítólevelet elölről írja meg, a rendelést és a számlát Önnek kell kiválasztania.
 - Az `Custom title` átnevezi a bizonylatot, például „Csomagolási jegyzék” névre.
 - Az ügyféltől visszaérkező áru: rögzítsen a [jóváírás](/sales/credit-notes/) mellé negatív `Qty` értékű szállítólevelet, kivéve ha a jóváíráson be van jelölve a `Also acts as delivery note` négyzet.
 
@@ -49,12 +49,20 @@ Tudnivalók az űrlapról:
 A szállítólevélen szereplő minden készletcikknél:
 
 - A `Qty on hand` csökken.
-- A `Qty to deliver` csökken.
+- A `Qty to deliver` csökken, ha az árut már kiszámlázták az ügyfélnek.
+- A `Qty to invoice` nő, ha még nem. Újra csökken, amikor kiszámlázza.
 
-A `Qty owned` nem változik: a tulajdonjog a számlával szállt át az ügyfélre. Ezt egy kipróbálható példával magyarázza el [A Manager által követett mennyiségek](/inventory/quantities/) című útmutató.
+A `Qty owned` nem változik: a tulajdonjog a számlával száll át az ügyfélre, nem a szállítással. Ezt egy kipróbálható példával magyarázza el [A Manager által követett mennyiségek](/inventory/quantities/) című útmutató.
 
 ## Mi vár még kiszállításra
 
 - Az `Customers` lap `Qty to deliver` oszlopa: kattintson egy számra a cikkek megtekintéséhez.
 - A `Inventory Items` lap `Qty to deliver` oszlopa: kattintson egy számra az ügyfelek megtekintéséhez.
-- Az `Sales Orders` lap `Delivery Status` oszlopa.
+- Az `Sales Orders` lap `Qty reserved` oszlopa: a rendeléseken szereplő, még sem ki nem számlázott, sem ki nem szállított áru.
+
+## Mi vár még számlázásra
+
+A számlázás előtt kiszállított áruról könnyű megfeledkezni. A Manager szem előtt tartja:
+
+- Az `Customers` lap `Qty to invoice` oszlopa: kattintson egy számra a cikkek megtekintéséhez.
+- A `Inventory Items` lap `Qty to invoice` oszlopa: kattintson egy számra az ügyfelek megtekintéséhez.

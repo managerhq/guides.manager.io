@@ -1,7 +1,7 @@
 ---
 title: "Hvad hver transaktion bogfører"
 description: "Opslag: de debet- og kreditposter, Manager udleder af hver type dokument, inklusive virkningerne på moms, lager og fremmedvaluta."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager gemmer dokumenter og udleder hovedbogen af dem. Denne side viser, hvad hvert dokument bogfører. Brug den til at forudsige virkningen af et dokument, til at forklare et tal, eller når du skriver software, der opretter dokumenter gennem [API'et](/admin/api/).
 
@@ -22,8 +22,8 @@ De registrerer hensigter eller fysiske bevægelser. De påvirker aldrig en konto
 | Salgstilbud, indkøbstilbud | Ingen |
 | Salgsordre | `Qty reserved` |
 | Indkøbsordre | `Qty on order` |
-| Følgeseddel | `Qty on hand` ned, `Qty to deliver` ned |
-| Varemodtagelse | `Qty on hand` op, `Qty to receive` ned |
+| Følgeseddel | `Qty on hand` ned. `Qty to deliver` ned, eller `Qty to invoice` op, hvis varerne endnu ikke er faktureret |
+| Varemodtagelse | `Qty on hand` op. `Qty to receive` ned, eller `Qty awaiting invoice` op, hvis varerne endnu ikke er faktureret |
 | Lageroverførsel | `Qty on hand` flyttes mellem lagerlokationer |
 
 Se [De antal, Manager holder styr på](/inventory/quantities/).
@@ -91,7 +91,7 @@ Valgmuligheder:
 | `Rounding` | Afrundingsdifferencen på `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (kunden), K `Accounts receivable`, med det tilbageholdte beløb |
 
-Antal: `Qty owned` ned. `Qty to deliver` op, eller `Qty on hand` ned, hvis der er sat flueben i `Also acts as delivery note`.
+Antal: `Qty owned` ned. `Qty to deliver` op, eller `Qty on hand` ned, hvis der er sat flueben i `Also acts as delivery note`. Hvis varerne blev leveret før fakturaen, går `Qty to invoice` ned, og `Qty to deliver` ændres ikke.
 
 ### Kreditnota
 
@@ -145,7 +145,7 @@ Valgmuligheder:
 | `Freight-in` | Fragtbeløbet lægges til lagerlinjerne i forhold til deres værdi |
 | `Withholding tax` | D `Accounts payable`, K `Withholding tax payable` (leverandøren) |
 
-Antal: `Qty owned` op. `Qty to receive` op, eller `Qty on hand` op, hvis der er sat flueben i `Also acts as goods receipt`.
+Antal: `Qty owned` op. `Qty to receive` op, eller `Qty on hand` op, hvis der er sat flueben i `Also acts as goods receipt`. Hvis varerne blev modtaget før fakturaen, går `Qty awaiting invoice` ned, og `Qty to receive` ændres ikke.
 
 ### Debetnota
 

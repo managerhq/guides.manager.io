@@ -1,7 +1,7 @@
 ---
 title: "거래별 전기 내용"
 description: "참조: Manager가 문서 종류별로 도출하는 차변과 대변을, 세금·재고·외화에 미치는 영향까지 포함해 정리했습니다."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager는 문서를 저장하고 그 문서로부터 총계정원장을 도출합니다. 이 페이지는 각 문서가 무엇을 전기하는지 나열합니다. 문서가 미칠 영향을 예측할 때, 어떤 수치를 설명할 때, 또는 [API](/admin/api/)를 통해 문서를 만드는 소프트웨어를 작성할 때 활용하세요.
 
@@ -22,8 +22,8 @@ Manager는 문서를 저장하고 그 문서로부터 총계정원장을 도출�
 | 견적, 구매 견적 | 없음 |
 | 판매 주문 | `Qty reserved` |
 | 구매 주문 | `Qty on order` |
-| 배송노트 | `Qty on hand` 감소, `Qty to deliver` 감소 |
-| 상품 수령 | `Qty on hand` 증가, `Qty to receive` 감소 |
+| 배송노트 | `Qty on hand` 감소. `Qty to deliver` 감소. 단, 상품에 대한 송장이 아직 발행되지 않은 경우에는 `Qty to invoice` 증가 |
+| 상품 수령 | `Qty on hand` 증가. `Qty to receive` 감소. 단, 상품에 대한 송장이 아직 발행되지 않은 경우에는 `Qty awaiting invoice` 증가 |
 | 재고 이동 | `Qty on hand` 수량이 위치 사이에서 이동 |
 
 [Manager가 추적하는 수량](/inventory/quantities/)을 참조하세요.
@@ -91,7 +91,7 @@ Manager는 문서를 저장하고 그 문서로부터 총계정원장을 도출�
 | `Rounding` | 반올림 차이를 `Rounding expense` 계정에 전기 |
 | `Withholding tax` | 원천징수한 금액만큼 Dr `Withholding tax receivable` (고객), Cr `Accounts receivable` |
 
-수량: `Qty owned` 감소. `Qty to deliver` 증가. 단, `Also acts as delivery note` 옵션에 체크한 경우에는 `Qty on hand` 감소.
+수량: `Qty owned` 감소. `Qty to deliver` 증가. 단, `Also acts as delivery note` 옵션에 체크한 경우에는 `Qty on hand` 감소. 송장보다 먼저 상품을 인도한 경우에는 `Qty to invoice` 감소, `Qty to deliver` 변동 없음.
 
 ### 대변 메모
 
@@ -145,7 +145,7 @@ Manager는 문서를 저장하고 그 문서로부터 총계정원장을 도출�
 | `Freight-in` | 운임 금액을 재고 행에 그 금액에 비례해 더함 |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (공급자) |
 
-수량: `Qty owned` 증가. `Qty to receive` 증가. 단, `Also acts as goods receipt` 옵션에 체크한 경우에는 `Qty on hand` 증가.
+수량: `Qty owned` 증가. `Qty to receive` 증가. 단, `Also acts as goods receipt` 옵션에 체크한 경우에는 `Qty on hand` 증가. 송장보다 먼저 상품을 수령한 경우에는 `Qty awaiting invoice` 감소, `Qty to receive` 변동 없음.
 
 ### 차변 메모
 

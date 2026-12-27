@@ -1,7 +1,7 @@
 ---
 title: "Qaamuuska ereyada"
 description: "Ereyada xisaabaadka iyo ereyada u gaarka ah Manager, mid walbana lagu sharxay hal ama laba weedhood."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manager.
 
@@ -163,11 +163,15 @@ Ereyada sidan u qoran, `this style`, waa magacyo aad ku aragto shaashadda Manage
 
 **`Qty on hand`.** Cutubyada jir ahaan gacantaada ku jira.
 
-**`Qty owned`.** Cutubyada aad leedahay: kuwa gacanta ku jira, oo lagu daray kuwa la sugayo in la helo, lagana jaray kuwa la sugayo in la dhiibo.
+**`Qty owned`.** Cutubyada aad leedahay: kuwa gacanta ku jira, oo lagu daray kuwa la sugayo in la helo, laga jaray kuwa qaansheeg sugaya, laga jaray kuwa la sugayo in la dhiibo, laguna daray kuwa la sugayo in qaansheeg laga diro.
 
 **`Qty to deliver`.** Cutubyo qaansheeg looga diray macaamiisha oo aan weli la dhiibin.
 
+**`Qty to invoice`.** Cutubyo macaamiisha la dhiibay oo aan weli qaansheeg laga dirin.
+
 **`Qty to receive`.** Cutubyo ay iibiyeyaashu qaansheeg ka soo direen oo aan weli soo gaarin.
+
+**`Qty awaiting invoice`.** Cutubyo ka yimid iibiyeyaasha oo aysan weli qaansheeg ka soo dirin.
 
 **`Qty reserved`.** Cutubyo lagu ballanqaaday amarrada iibka oo aan weli qaansheeg laga dirin lana dhiibin.
 

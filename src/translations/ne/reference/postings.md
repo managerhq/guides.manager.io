@@ -1,7 +1,7 @@
 ---
 title: "हरेक कारोबारले के पोस्ट गर्छ"
 description: "सन्दर्भ: Manager ले प्रत्येक किसिमको कागजातबाट निकाल्ने डेविट र क्रेडिट, कर, मौज्दात र विदेशी मुद्राका प्रभावसहित।"
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager ले कागजातहरू भण्डारण गर्छ र तिनैबाट मूल बहीखाता निकाल्छ। यस पृष्ठमा प्रत्येक कागजातले के पोस्ट गर्छ भन्ने सूची छ। कुनै कागजातको प्रभाव अनुमान गर्न, कुनै अङ्कको व्याख्या गर्न, वा [API](/admin/api/) मार्फत कागजात बनाउने सफ्टवेयर लेख्दा यसको प्रयोग गर्नुहोस्।
 
@@ -22,8 +22,8 @@ Manager ले कागजातहरू भण्डारण गर्छ �
 | विक्री कोटेशन, खरीद कोटेशन | केही छैन |
 | विक्री आदेश | `Qty reserved` |
 | खरीद आदेश | `Qty on order` |
-| डेलिभरी नोट (Manager मा “वितरण टिप्पणी”) | `Qty on hand` घट्छ, `Qty to deliver` घट्छ |
-| जिन्सी रसीद | `Qty on hand` बढ्छ, `Qty to receive` घट्छ |
+| डेलिभरी नोट (Manager मा “वितरण टिप्पणी”) | `Qty on hand` घट्छ। `Qty to deliver` घट्छ, वा सामानको विजक अझै जारी भएको छैन भने `Qty to invoice` बढ्छ |
+| जिन्सी रसीद | `Qty on hand` बढ्छ। `Qty to receive` घट्छ, वा सामानको विजक अझै आएको छैन भने `Qty awaiting invoice` बढ्छ |
 | मौज्दात स्थानान्तरण | `Qty on hand` एक स्थानबाट अर्को स्थानमा सर्छ |
 
 [Manager ले ट्र्याक गर्ने परिमाणहरू](/inventory/quantities/) हेर्नुहोस्।
@@ -91,7 +91,7 @@ Manager ले कागजातहरू भण्डारण गर्छ �
 | `Rounding` | अङ्क मिलानबाट आएको फरक `Rounding expense` मा |
 | `Withholding tax` | कट्टी गरिएको रकमका लागि Dr `Withholding tax receivable` (ग्राहक), Cr `Accounts receivable` |
 
-परिमाण: `Qty owned` घट्छ। `Qty to deliver` बढ्छ, वा `Also acts as delivery note` मा चिह्न लगाइएको भए `Qty on hand` घट्छ।
+परिमाण: `Qty owned` घट्छ। `Qty to deliver` बढ्छ, वा `Also acts as delivery note` मा चिह्न लगाइएको भए `Qty on hand` घट्छ। सामान विजकभन्दा पहिले डेलिभरी भएको भए `Qty to invoice` घट्छ र `Qty to deliver` बदलिँदैन।
 
 ### क्रेडिट नोट
 
@@ -145,7 +145,7 @@ Manager ले कागजातहरू भण्डारण गर्छ �
 | `Freight-in` | ढुवानीको रकम मौज्दातका लाइनहरूमा तिनको मूल्यको अनुपातमा थपिन्छ |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (आपूर्तिकर्ता) |
 
-परिमाण: `Qty owned` बढ्छ। `Qty to receive` बढ्छ, वा `Also acts as goods receipt` मा चिह्न लगाइएको भए `Qty on hand` बढ्छ।
+परिमाण: `Qty owned` बढ्छ। `Qty to receive` बढ्छ, वा `Also acts as goods receipt` मा चिह्न लगाइएको भए `Qty on hand` बढ्छ। सामान विजकभन्दा पहिले प्राप्त भएको भए `Qty awaiting invoice` घट्छ र `Qty to receive` बदलिँदैन।
 
 ### डेबिट नोट
 

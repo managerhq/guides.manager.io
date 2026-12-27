@@ -1,7 +1,7 @@
 ---
 title: "Rečnik pojmova"
 description: "Računovodstveni pojmovi i izrazi koje koristi Manager, svaki objašnjen u rečenici ili dve."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Izrazi napisani `this style` jesu nazivi koje vidite na ekranu u Manageru.
 
@@ -163,11 +163,15 @@ Izrazi napisani `this style` jesu nazivi koje vidite na ekranu u Manageru.
 
 **`Qty on hand`.** Jedinice koje se fizički nalaze kod vas.
 
-**`Qty owned`.** Jedinice koje vam pripadaju: one koje su kod vas, uvećane za one koje treba da primite i umanjene za one koje treba da isporučite.
+**`Qty owned`.** Jedinice koje vam pripadaju: one koje su kod vas, uvećane za one koje treba da primite, umanjene za one koje čekaju fakturu, umanjene za one koje treba da isporučite i uvećane za one koje treba da fakturišete.
 
 **`Qty to deliver`.** Jedinice koje su fakturisane kupcima, a još nisu predate.
 
+**`Qty to invoice`.** Jedinice koje su predate kupcima, a još nisu fakturisane.
+
 **`Qty to receive`.** Jedinice koje su dobavljači fakturisali, a još nisu stigle. Naziv na ekranu kaže „primljena“, ali je to količina koja tek treba da se primi.
+
+**`Qty awaiting invoice`.** Jedinice koje su stigle od dobavljača, a koje oni još nisu fakturisali.
 
 **`Qty reserved`.** Jedinice obećane po porudžbinama kupaca (u Manageru „Predračuni“) koje još nisu fakturisane ni isporučene.
 

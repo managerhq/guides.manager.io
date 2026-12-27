@@ -1,7 +1,7 @@
 ---
 title: "Glosarium"
 description: "Istilah akuntansi dan istilah khas Manager, masing-masing dijelaskan dalam satu atau dua kalimat."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar Manager.
 
@@ -163,11 +163,15 @@ Istilah yang ditulis seperti `this style` adalah nama yang Anda lihat di layar M
 
 **`Qty on hand`.** Unit yang secara fisik berada dalam penguasaan Anda.
 
-**`Qty owned`.** Unit yang menjadi milik Anda: yang tersedia, ditambah yang akan diterima, dikurangi yang akan dikirim.
+**`Qty owned`.** Unit yang menjadi milik Anda: yang tersedia, ditambah yang akan diterima, dikurangi yang menunggu faktur, dikurangi yang akan dikirim, ditambah yang akan difakturkan.
 
 **`Qty to deliver`.** Unit yang sudah difakturkan kepada pelanggan tetapi belum diserahkan.
 
+**`Qty to invoice`.** Unit yang sudah diserahkan kepada pelanggan tetapi belum difakturkan.
+
 **`Qty to receive`.** Unit yang sudah difakturkan oleh pemasok tetapi belum datang.
+
+**`Qty awaiting invoice`.** Unit yang sudah datang dari pemasok tetapi belum mereka fakturkan.
 
 **`Qty reserved`.** Unit yang dijanjikan dalam pesanan penjualan dan belum difakturkan atau dikirim.
 

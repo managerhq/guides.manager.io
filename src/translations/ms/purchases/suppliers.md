@@ -1,7 +1,7 @@
 ---
 title: "Pembekal"
 description: "Tambah perniagaan tempat anda membeli secara kredit dan jejaki berapa yang anda hutang kepada setiap satunya."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Pembekal dalam Manager ialah pihak yang menghantar invois kepada anda untuk dibayar kemudian. Anda tidak memerlukan rekod pembekal untuk barang yang anda bayar serta-merta: rekodkan [bayaran](/banking/receipts-and-payments/) dan taip namanya.
 
@@ -35,6 +35,7 @@ Pembekal yang mempunyai transaksi tidak boleh dipadam, kerana transaksi itu akan
 | `Status` | `Paid` apabila bakinya sifar, `Unpaid` apabila anda berhutang kepada mereka, `Overpaid` apabila mereka berhutang kepada anda |
 | `Available credit` | `Credit limit` tolak `Accounts payable` |
 | `Qty to receive` | Barang yang telah diinvoiskan oleh pembekal tetapi belum tiba |
+| `Qty awaiting invoice` | Barang yang telah tiba tetapi belum diinvoiskan oleh pembekal |
 | `Withholding tax payable` | Cukai yang anda tahan daripada bayaran kepada pembekal dan masih terhutang kepada pihak berkuasa cukai |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Bilangan setiap satunya. Klik untuk melihatnya |
 

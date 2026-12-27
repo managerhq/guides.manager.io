@@ -1,7 +1,7 @@
 ---
 title: "Was jeder Geschäftsfall bucht"
 description: "Referenz: die Soll- und Habenbuchungen, die Manager aus jeder Belegart ableitet, einschließlich der Auswirkungen auf Steuer, Lager und Fremdwährung."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager speichert Belege und leitet daraus das Hauptbuch ab. Diese Seite führt auf, was jeder Beleg bucht. Nutzen Sie sie, um die Wirkung eines Belegs vorherzusagen, um eine Zahl zu erklären oder wenn Sie Software schreiben, die Belege über die [API](/admin/api/) anlegt.
 
@@ -22,8 +22,8 @@ Sie halten Absichten oder körperliche Warenbewegungen fest. Auf einen Kontosald
 | Angebot, Anfrage | Keine |
 | Auftragsbestätigung | `Qty reserved` |
 | Bestellung | `Qty on order` |
-| Lieferschein | `Qty on hand` sinkt, `Qty to deliver` sinkt |
-| Wareneingang | `Qty on hand` steigt, `Qty to receive` sinkt |
+| Lieferschein | `Qty on hand` sinkt. `Qty to deliver` sinkt, oder `Qty to invoice` steigt, wenn die Ware noch nicht berechnet ist |
+| Wareneingang | `Qty on hand` steigt. `Qty to receive` sinkt, oder `Qty awaiting invoice` steigt, wenn die Ware noch nicht berechnet ist |
 | Warenumlagerung | `Qty on hand` wandert zwischen Lagerorten |
 
 Siehe [Die Mengen, die Manager verfolgt](/inventory/quantities/).
@@ -91,7 +91,7 @@ Optionen:
 | `Rounding` | Die Rundungsdifferenz auf `Rounding expense` |
 | `Withholding tax` | Soll `Withholding tax receivable` (Kunde), Haben `Accounts receivable`, mit dem einbehaltenen Betrag |
 
-Mengen: `Qty owned` sinkt. `Qty to deliver` steigt, oder `Qty on hand` sinkt, wenn `Also acts as delivery note` aktiviert ist.
+Mengen: `Qty owned` sinkt. `Qty to deliver` steigt, oder `Qty on hand` sinkt, wenn `Also acts as delivery note` aktiviert ist. Wenn die Ware vor der Rechnung geliefert wurde, sinkt `Qty to invoice`, und `Qty to deliver` ändert sich nicht.
 
 ### Gutschriftsanzeige
 
@@ -145,7 +145,7 @@ Optionen:
 | `Freight-in` | Der Frachtbetrag wird den Lagerzeilen im Verhältnis ihres Werts zugeschlagen |
 | `Withholding tax` | Soll `Accounts payable`, Haben `Withholding tax payable` (Lieferant) |
 
-Mengen: `Qty owned` steigt. `Qty to receive` steigt, oder `Qty on hand` steigt, wenn `Also acts as goods receipt` aktiviert ist.
+Mengen: `Qty owned` steigt. `Qty to receive` steigt, oder `Qty on hand` steigt, wenn `Also acts as goods receipt` aktiviert ist. Wenn die Ware vor der Rechnung eingegangen ist, sinkt `Qty awaiting invoice`, und `Qty to receive` ändert sich nicht.
 
 ### Belastungsanzeige
 

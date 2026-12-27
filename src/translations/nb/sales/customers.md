@@ -1,7 +1,7 @@
 ---
 title: "Kunder"
 description: "Legg inn personene og bedriftene du selger til på kreditt, les av hva hver av dem skylder, og send kontoutdrag."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 En kunde i Manager er noen du sender fakturaer til, og som betaler senere. Du trenger ikke noe kundekort for en som betaler på stedet: registrer en [innbetaling](/banking/receipts-and-payments/) og skriv inn navnet.
 
@@ -49,6 +49,7 @@ Bruk `Edit columns` til å velge kolonner. De nyttigste:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Tomt hvis det ikke er satt noen grense |
 | `Uninvoiced` | Fakturerbar tid og fakturerbare utgifter for kunden som du ikke har fakturert ennå. Klikk for å fakturere dem |
 | `Qty to deliver` | Varer du har fakturert kunden for, men ikke levert ennå |
+| `Qty to invoice` | Varer du har levert til kunden, men ikke fakturert ennå |
 | `Withholding tax receivable` | Skatt kunden har holdt tilbake fra betalinger, og som du venter på bekreftelse for |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Hvor mange kunden har av hver type. Klikk på et tall for å se dem |
 

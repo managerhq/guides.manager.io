@@ -1,7 +1,7 @@
 ---
 title: "Klienti"
 description: "Pievienojiet personas un uzņēmumus, kam pārdodat ar pēcapmaksu, noskaidrojiet, cik katrs ir parādā, un sūtiet izrakstus."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Klients programmā Manager ir tas, kam jūs izrakstāt rēķinus un kas maksā vēlāk. Pircējam, kurš samaksā uzreiz, klienta kartīte nav vajadzīga: reģistrējiet [kvīti](/banking/receipts-and-payments/) un ierakstiet viņa vārdu.
 
@@ -49,6 +49,7 @@ Kolonnas izvēlieties ar `Edit columns`. Noderīgākās:
 | `Available credit` | `Credit limit` mīnus `Accounts receivable`. Tukšs, ja limits nav noteikts |
 | `Uninvoiced` | Klienta apmaksājamais laiks un pārrēķināmie izdevumi, par kuriem vēl neesat izrakstījis rēķinu. Noklikšķiniet, lai izrakstītu rēķinu |
 | `Qty to deliver` | Preces, par kurām klientam rēķins ir izrakstīts, bet kuras vēl nav piegādātas |
+| `Qty to invoice` | Preces, kas klientam ir piegādātas, bet par kurām rēķins vēl nav izrakstīts |
 | `Withholding tax receivable` | Nodoklis, ko klients ieturējis no maksājumiem un par ko vēl gaidāt izziņu |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Cik katra veida dokumentu klientam ir. Noklikšķiniet uz skaitļa, lai tos redzētu |
 

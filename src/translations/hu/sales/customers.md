@@ -1,7 +1,7 @@
 ---
 title: "Ügyfelek"
 description: "Vegye fel azokat a személyeket és vállalkozásokat, akiknek halasztott fizetéssel értékesít, olvassa le, ki mennyivel tartozik, és küldjön kimutatásokat."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 A Managerben ügyfél az, akinek Ön számlát küld, és aki később fizet. Annak, aki azonnal fizet, nem kell ügyféladatlap: rögzítsen [pénzbevételt](/banking/receipts-and-payments/), és írja be a nevét.
 
@@ -49,6 +49,7 @@ Az oszlopokat az `Edit columns` gombbal választhatja ki. A leghasznosabbak:
 | `Available credit` | `Credit limit` mínusz `Accounts receivable`. Üres, ha nincs keret beállítva |
 | `Uninvoiced` | Az ügyfél számlázható ideje és számlázható költségei, amelyeket még nem számlázott ki. Kattintson rá a kiszámlázásukhoz |
 | `Qty to deliver` | Az ügyfélnek már kiszámlázott, de még le nem szállított áru |
+| `Qty to invoice` | Az ügyfélnek már leszállított, de még ki nem számlázott áru |
 | `Withholding tax receivable` | Az ügyfél által a kifizetésekből levont adó, amelyről még igazolásra vár |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Hány darab van az ügyfélnek az egyes fajtákból. Kattintson a számra a megtekintésükhöz |
 

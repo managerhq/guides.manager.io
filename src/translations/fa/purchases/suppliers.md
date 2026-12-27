@@ -1,7 +1,7 @@
 ---
 title: "تأمین‌کنندگان"
 description: "کسب‌وکارهایی را که از آن‌ها نسیه خرید می‌کنید اضافه کنید و حساب بدهی خود به هر کدام را داشته باشید."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 تأمین‌کننده در Manager کسی است که برایتان فاکتورهایی می‌فرستد که بعداً می‌پردازید. برای چیزهایی که همان‌جا پولشان را می‌دهید نیازی به رکورد تأمین‌کننده ندارید: یک [پرداخت](/banking/receipts-and-payments/) ثبت کنید و نام را تایپ کنید.
 
@@ -35,6 +35,7 @@ sourceHash: "a8b1b4b19487"
 | `Status` | وقتی مانده صفر است `Paid`، وقتی به او بدهکارید `Unpaid`، وقتی او به شما بدهکار است `Overpaid` |
 | `Available credit` | `Credit limit` منهای `Accounts payable` |
 | `Qty to receive` | کالاهایی که تأمین‌کننده فاکتور کرده ولی هنوز نرسیده است |
+| `Qty awaiting invoice` | کالاهایی که رسیده است ولی تأمین‌کننده هنوز فاکتور نکرده است |
 | `Withholding tax payable` | مالیات تکلیفی که از پرداخت‌ها به تأمین‌کننده کسر کرده‌اید و هنوز به سازمان مالیاتی بدهکارید |
 | `Purchase Invoices`، `Purchase Orders`، `Purchase Quotes`، `Debit Notes`، `Goods Receipts`، `Payments` | تعداد هر کدام. برای دیدنشان کلیک کنید |
 

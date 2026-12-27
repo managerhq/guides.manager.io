@@ -1,7 +1,7 @@
 ---
 title: "Fournisseurs"
 description: "Ajoutez les entreprises auprès desquelles vous achetez à crédit et suivez ce que vous devez à chacune."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Dans Manager, un fournisseur est quelqu'un qui vous envoie des factures que vous payez plus tard. Vous n'avez pas besoin d'une fiche fournisseur pour ce que vous payez sur-le-champ : enregistrez un [paiement](/banking/receipts-and-payments/) et saisissez le nom.
 
@@ -35,6 +35,7 @@ Le champ `Code` ne sert pas qu'à saisir plus vite : il distingue deux fourniss
 | `Status` | `Paid` lorsque le solde est à zéro, `Unpaid` lorsque vous lui devez de l'argent, `Overpaid` lorsque c'est lui qui vous en doit |
 | `Available credit` | `Credit limit` moins `Accounts payable` |
 | `Qty to receive` | Les marchandises que le fournisseur a facturées et qui ne sont pas encore arrivées |
+| `Qty awaiting invoice` | Les marchandises qui sont arrivées mais que le fournisseur n'a pas encore facturées |
 | `Withholding tax payable` | La taxe que vous avez retenue sur les paiements au fournisseur et que vous devez encore à l'administration fiscale |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Le nombre de chacun. Cliquez pour les voir |
 

@@ -1,7 +1,7 @@
 ---
 title: "Glossari"
 description: "Paraules de comptabilitat i termes propis de Manager, explicats cadascun en una o dues frases."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Els termes escrits amb aquest estil, `this style`, són noms que veieu a la pantalla de Manager.
 
@@ -163,11 +163,15 @@ Els termes escrits amb aquest estil, `this style`, són noms que veieu a la pant
 
 **`Qty on hand`** (existències físiques). Les unitats que teniu físicament. Manager en català mostra el mateix nom, «Quantitat disponible», per a aquesta columna i per a la quantitat lliure per prometre.
 
-**`Qty owned`.** Les unitats que us pertanyen: les que teniu físicament, més les que heu de rebre, menys les que heu de lliurar.
+**`Qty owned`.** Les unitats que us pertanyen: les que teniu físicament, més les que heu de rebre, menys les que estan pendents de factura, menys les que heu de lliurar, més les que heu de facturar.
 
 **`Qty to deliver`.** Les unitats facturades als clients i encara no lliurades.
 
+**`Qty to invoice`.** Les unitats lliurades als clients i encara no facturades.
+
 **`Qty to receive`.** Les unitats facturades pels proveïdors i que encara no han arribat.
+
+**`Qty awaiting invoice`.** Les unitats que han arribat dels proveïdors i que ells encara no han facturat.
 
 **`Qty reserved`.** Les unitats compromeses en comandes de venda encara no facturades ni lliurades.
 

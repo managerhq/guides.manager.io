@@ -1,7 +1,7 @@
 ---
 title: "Ta'minotchilar"
 description: "Qarzga xarid qiladigan korxonalaringizni qo'shing va har biriga qancha qarzdor ekaningizni kuzatib boring."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Manager dasturida ta'minotchi sizga keyinroq to'lanadigan hisob-fakturalar yuboradigan tomondir. Joyida to'lanadigan narsalar uchun ta'minotchi yozuvi kerak emas: [to'lov](/banking/receipts-and-payments/) qayd eting va nomini yozib qo'ying.
 
@@ -35,6 +35,7 @@ Operatsiyalari bor ta'minotchini o'chirib bo'lmaydi, chunki operatsiyalar ta'min
 | `Status` | Qoldiq nol bo'lsa `Paid`, siz qarzdor bo'lsangiz `Unpaid`, ta'minotchi sizdan qarzdor bo'lsa `Overpaid` |
 | `Available credit` | `Credit limit` minus `Accounts payable` |
 | `Qty to receive` | Ta'minotchi hisob-fakturasini bergan, lekin hali yetib kelmagan tovarlar |
+| `Qty awaiting invoice` | Yetib kelgan, lekin ta'minotchi hali hisob-fakturasini bermagan tovarlar |
 | `Withholding tax payable` | Ta'minotchiga to'lovlardan ushlab qolgan va soliq organiga hali to'lamagan solig'ingiz |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Har biridan nechta borligi. Ko'rish uchun bosing |
 

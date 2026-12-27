@@ -1,7 +1,7 @@
 ---
 title: "Har bir operatsiya qanday provodkalar beradi"
 description: "Ma'lumotnoma: Manager har bir turdagi hujjatdan hosil qiladigan debet va kreditlar, jumladan soliq, inventar va chet el valyutasi ta'siri."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager hujjatlarni saqlaydi va bosh kitobni ular asosida hosil qiladi. Bu sahifada har bir hujjat qanday provodkalar berishi sanab o'tilgan. Undan hujjatning ta'sirini oldindan bilish, biror raqamni tushuntirish uchun yoki [API](/admin/api/) orqali hujjat yaratadigan dastur yozayotganda foydalaning.
 
@@ -22,8 +22,8 @@ Ular niyatlarni yoki jismoniy harakatlarni qayd etadi. Hisobvaraq qoldig'iga hec
 | Sotish taklifi, xarid taklifi | Yo'q |
 | Sotish buyurtmasi | `Qty reserved` |
 | Xarid buyurtmasi | `Qty on order` |
-| Yetkazib berish qaydnomasi | `Qty on hand` (qo'ldagi) kamayadi, `Qty to deliver` kamayadi |
-| Tovar tushumi | `Qty on hand` (qo'ldagi) ko'payadi, `Qty to receive` kamayadi |
+| Yetkazib berish qaydnomasi | `Qty on hand` (qo'ldagi) kamayadi. `Qty to deliver` kamayadi yoki tovarga hali hisob-faktura yozilmagan bo'lsa, `Qty to invoice` ko'payadi |
+| Tovar tushumi | `Qty on hand` (qo'ldagi) ko'payadi. `Qty to receive` kamayadi yoki tovarga hali hisob-faktura yozilmagan bo'lsa, `Qty awaiting invoice` ko'payadi |
 | Inventarni ko'chirish | `Qty on hand` (qo'ldagi) joylar o'rtasida ko'chadi |
 
 [Manager kuzatadigan miqdorlar](/inventory/quantities/) qo'llanmasiga qarang.
@@ -91,7 +91,7 @@ Parametrlar:
 | `Rounding` | Yaxlitlash farqi `Rounding expense` hisobvarag'iga |
 | `Withholding tax` | Dt `Withholding tax receivable` (mijoz), Kt `Accounts receivable`, ushlab qolingan summaga |
 
-Miqdorlar: `Qty owned` (egalikdagi) kamayadi. `Qty to deliver` ko'payadi yoki `Also acts as delivery note` belgilangan bo'lsa, `Qty on hand` (qo'ldagi) kamayadi.
+Miqdorlar: `Qty owned` (egalikdagi) kamayadi. `Qty to deliver` ko'payadi yoki `Also acts as delivery note` belgilangan bo'lsa, `Qty on hand` (qo'ldagi) kamayadi. Agar tovar hisob-fakturadan oldin yetkazib berilgan bo'lsa, `Qty to invoice` kamayadi, `Qty to deliver` esa o'zgarmaydi.
 
 ### Kredit eslatmasi
 
@@ -145,7 +145,7 @@ Parametrlar:
 | `Freight-in` | Yuk tashish summasi inventar qatorlariga ularning qiymatiga mutanosib ravishda qo'shiladi |
 | `Withholding tax` | Dt `Accounts payable`, Kt `Withholding tax payable` (ta'minotchi) |
 
-Miqdorlar: `Qty owned` (egalikdagi) ko'payadi. `Qty to receive` ko'payadi yoki `Also acts as goods receipt` belgilangan bo'lsa, `Qty on hand` (qo'ldagi) ko'payadi.
+Miqdorlar: `Qty owned` (egalikdagi) ko'payadi. `Qty to receive` ko'payadi yoki `Also acts as goods receipt` belgilangan bo'lsa, `Qty on hand` (qo'ldagi) ko'payadi. Agar tovar hisob-fakturadan oldin qabul qilingan bo'lsa, `Qty awaiting invoice` kamayadi, `Qty to receive` esa o'zgarmaydi.
 
 ### Debet eslatmasi
 

@@ -2,7 +2,7 @@
 title: "報價單及銷售訂單"
 navTitle: "報價單及訂單"
 description: "發出報價單，把它轉為訂單，再轉為發票。每種文件的用途，以及其狀況的含義。"
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 報價單和訂單在發票之前出現。兩者都不影響你的賬目：它們記錄的是意向，不是銷售。
 
@@ -73,15 +73,26 @@ sourceHash: "a3e31f9e1ec4"
 | `Order Amount` | 訂單的價值 |
 | `Invoice Amount` | 與訂單連結的發票的總額 |
 | `Invoice Status` | `Uninvoiced`、`Partially Invoiced`或`Invoiced` |
-| `Delivery Status` | 適用於包含存貨項目的訂單：全部開出發票或送貨之前是`Pending`，之後是`Delivered` |
+| `Qty reserved` | 適用於存貨項目：既未開出發票又未送貨的數量 |
+| `Status` | `Pending`、`Completed`或`Cancelled` |
 
-當訂單是`Invoiced`和`Delivered`時，訂單便告完成。訂單狀況不反映付款情況：付款是在發票上追蹤的。
+`Status`告訴你訂單是否仍需要跟進：
+
+- `Pending`：訂單上仍有存貨項目既未開出發票又未送貨。
+- `Completed`：訂單上的每個存貨項目都已開出發票或已送貨，以較早者為準。
+- `Cancelled`：你已剔選`Cancelled`。
+
+兩者之一已經足夠，因為從那時起，Manager 會按客戶而不是按訂單來追蹤這些貨品。已開出發票但尚未送貨的貨品顯示在`Qty to deliver`中。已送貨但尚未開出發票的貨品顯示在`Qty to invoice`中。兩者都是`Customers`和`Inventory Items`標籤頁上的欄。所以狀況為`Completed`的訂單仍可能有送貨或發票未完成，要到那裏去找。背後的原因，請參閱[為甚麼這樣運作](/inventory/quantities/#why-it-works-this-way)。
+
+沒有存貨項目的訂單，在與它連結的發票合計達到`Order Amount`時即為`Completed`。如果訂單既有存貨項目又有其他行，`Status`只跟隨存貨項目，所以也要查看`Invoice Status`。
+
+訂單狀況不反映付款情況：付款是在發票上追蹤的。
 
 不會繼續進行的訂單，請剔選`Cancelled`。
 
 ### 訂單與存貨
 
-包含存貨項目的銷售訂單會預留這些項目。該項目的`Qty reserved`會增加，`Qty available`會減少，讓你看到貨架上的存貨已經答應給別人。當你就該訂單開出發票或送貨時，預留便會解除。參閱[Manager 記錄的各種數量](/inventory/quantities/)。
+包含存貨項目的銷售訂單會預留這些項目。該項目的`Qty reserved`會增加，`Qty available`會減少，讓你看到貨架上的存貨已經答應給別人。當你就該訂單開出發票或送貨時，預留便會解除，貨品會轉到`Qty to deliver`或`Qty to invoice`。參閱[Manager 記錄的各種數量](/inventory/quantities/)。
 
 ### 就訂單的一部分開出發票
 
@@ -91,7 +102,7 @@ sourceHash: "a3e31f9e1ec4"
 
 ### 分批送貨
 
-把訂單複製為送貨單，只保留現在付運的貨品。日後把每張送貨單複製為發票，或在最後就整張訂單開出發票。
+把訂單複製為送貨單，只保留現在付運的貨品。日後把每張送貨單複製為發票，或在最後就整張訂單開出發票。在此之前，你已送出的貨品會顯示在該客戶的`Qty to invoice`中。
 
 ## 提示
 

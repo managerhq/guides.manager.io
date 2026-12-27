@@ -1,7 +1,7 @@
 ---
 title: "客户"
 description: "添加您赊销的个人和企业，查看每位客户的欠款，并发送对账单。"
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 在 Manager 中，客户是指您向其开具发票、日后才付款的对象。当场付款的人不需要建立客户记录：录入一张[收据](/banking/receipts-and-payments/)，直接输入对方的名称即可。
 
@@ -49,6 +49,7 @@ sourceHash: "66e975dfe4be"
 | `Available credit` | `Credit limit`减去`Accounts receivable`。未设限额时为空 |
 | `Uninvoiced` | 该客户尚未开票的计费时间和可结算费用。点击即可为其开票 |
 | `Qty to deliver` | 已向客户开票但尚未交付的货物 |
+| `Qty to invoice` | 已交付给客户但尚未开票的货物 |
 | `Withholding tax receivable` | 客户从付款中预扣、您正在等待凭证的税款 |
 | `Sales Invoices`、`Sales Orders`、`Sales Quotes`、`Credit Notes`、`Delivery Notes`、`Receipts` | 该客户各类单据的数量。点击数字即可查看 |
 

@@ -2,7 +2,7 @@
 title: "Báo giá và đơn đặt hàng"
 navTitle: "Báo giá và đơn đặt hàng"
 description: "Gửi báo giá, chuyển nó thành đơn đặt hàng rồi thành hóa đơn. Mỗi chứng từ dùng để làm gì và trạng thái của nó có ý nghĩa gì."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Báo giá và đơn đặt hàng đi trước hóa đơn. Cả hai đều không ảnh hưởng đến sổ sách của bạn: chúng ghi nhận ý định, không phải doanh thu.
 
@@ -73,15 +73,26 @@ Bật `Sales Orders`. Bấm `New Sales Order`, hoặc sao chép từ một báo 
 | `Order Amount` | Giá trị của đơn đặt hàng |
 | `Invoice Amount` | Tổng các hóa đơn được liên kết với đơn |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` hoặc `Invoiced` |
-| `Delivery Status` | Với đơn có mặt hàng tồn kho: `Pending` cho đến khi mọi thứ đã được lập hóa đơn hoặc đã giao, sau đó là `Delivered` |
+| `Qty reserved` | Với mặt hàng tồn kho: số lượng chưa được lập hóa đơn và cũng chưa giao |
+| `Status` | `Pending`, `Completed` hoặc `Cancelled` |
 
-Một đơn đặt hàng hoàn tất khi nó ở trạng thái `Invoiced` và `Delivered`. Trạng thái của đơn đặt hàng không nói gì về việc thanh toán: việc đó được theo dõi trên hóa đơn.
+`Status` cho bạn biết đơn đặt hàng có còn cần chú ý hay không:
+
+- `Pending` khi còn mặt hàng tồn kho nào trên đơn chưa được lập hóa đơn và cũng chưa giao.
+- `Completed` khi mọi mặt hàng tồn kho trên đơn đã được lập hóa đơn hoặc đã giao, tùy việc nào đến trước.
+- `Cancelled` nếu bạn đã đánh dấu `Cancelled`.
+
+Chỉ cần một trong hai là đủ, vì từ lúc đó Manager theo dõi hàng theo khách hàng, không theo đơn đặt hàng. Hàng đã lập hóa đơn nhưng chưa giao hiển thị trong `Qty to deliver`. Hàng đã giao nhưng chưa lập hóa đơn hiển thị trong `Qty to invoice`. Cả hai đều là cột trên các thẻ `Customers` và `Inventory Items`. Vì vậy một đơn đặt hàng `Completed` vẫn có thể còn một lần giao hàng hoặc một hóa đơn chưa đến, và đó là nơi để tìm chúng. Về lý do đằng sau điều này, xem [Vì sao lại vận hành như vậy](/inventory/quantities/#why-it-works-this-way).
+
+Một đơn đặt hàng không có mặt hàng tồn kho là `Completed` khi các hóa đơn liên kết với nó cộng lại bằng `Order Amount`. Nếu một đơn đặt hàng có cả mặt hàng tồn kho lẫn các dòng khác, `Status` chỉ đi theo các mặt hàng tồn kho, nên hãy kiểm tra cả `Invoice Status`.
+
+Trạng thái của đơn đặt hàng không nói gì về việc thanh toán: việc đó được theo dõi trên hóa đơn.
 
 Với đơn đặt hàng sẽ không được thực hiện, hãy đánh dấu `Cancelled`.
 
 ### Đơn đặt hàng và hàng tồn kho
 
-Đơn đặt hàng cho mặt hàng tồn kho sẽ giữ chỗ số hàng đó. `Qty reserved` của mặt hàng tăng lên và `Qty available` giảm xuống, nhờ vậy bạn thấy được hàng trên kệ đã được hứa bán. Khi bạn lập hóa đơn hoặc giao hàng theo đơn, phần giữ chỗ được giải phóng. Xem [Các loại số lượng Manager theo dõi](/inventory/quantities/).
+Đơn đặt hàng cho mặt hàng tồn kho sẽ giữ chỗ số hàng đó. `Qty reserved` của mặt hàng tăng lên và `Qty available` giảm xuống, nhờ vậy bạn thấy được hàng trên kệ đã được hứa bán. Khi bạn lập hóa đơn hoặc giao hàng theo đơn, phần giữ chỗ được giải phóng, và hàng chuyển sang `Qty to deliver` hoặc `Qty to invoice`. Xem [Các loại số lượng Manager theo dõi](/inventory/quantities/).
 
 ### Lập hóa đơn cho một phần đơn đặt hàng
 
@@ -91,7 +102,7 @@ Sao chép đơn đặt hàng thành hóa đơn rồi xóa hoặc giảm bớt nh
 
 ### Giao hàng theo từng đợt
 
-Sao chép đơn đặt hàng thành phiếu giao hàng cho số hàng bạn giao lúc này. Sau đó sao chép từng phiếu giao hàng thành hóa đơn, hoặc lập hóa đơn cho cả đơn đặt hàng vào cuối cùng.
+Sao chép đơn đặt hàng thành phiếu giao hàng cho số hàng bạn giao lúc này. Sau đó sao chép từng phiếu giao hàng thành hóa đơn, hoặc lập hóa đơn cho cả đơn đặt hàng vào cuối cùng. Cho đến lúc đó, những gì bạn đã giao hiển thị trong `Qty to invoice` của khách hàng.
 
 ## Mẹo
 

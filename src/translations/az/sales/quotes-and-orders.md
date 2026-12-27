@@ -2,7 +2,7 @@
 title: "Satış təklifləri və satış sifarişləri"
 navTitle: "Təkliflər və sifarişlər"
 description: "Təklif göndərin, onu sifarişə, sonra isə fakturaya çevirin. Hər sənəd nə üçündür və vəziyyəti nə deməkdir."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Təkliflər və sifarişlər fakturadan əvvəl gəlir. Heç biri hesablarınıza təsir etmir: onlar satışı yox, niyyəti qeyd edir.
 
@@ -73,15 +73,26 @@ Satış sifarişi alıcının öhdəlik götürdüyünü qeyd edir. O, sifarişl
 | `Order Amount` | Sifarişin dəyəri |
 | `Invoice Amount` | Onunla əlaqələndirilmiş fakturaların cəmi |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` və ya `Invoiced` |
-| `Delivery Status` | Mal-materialları olan sifarişlər üçün: hər şeyə faktura yazılana və ya hər şey çatdırılana qədər `Pending`, sonra `Delivered` |
+| `Qty reserved` | Mal-materiallar üçün: hələ nə faktura yazılmış, nə də çatdırılmış miqdar |
+| `Status` | `Pending`, `Completed` və ya `Cancelled` |
 
-Sifariş `Invoiced` və `Delivered` olduqda tamamlanmış sayılır. Sifarişin vəziyyətləri ödəniş haqqında heç nə demir: ödəniş fakturada izlənir.
+`Status` sifarişin hələ diqqət tələb edib-etmədiyini göstərir:
+
+- `Pending`: sifarişdəki hər hansı mal-materiala nə faktura yazılıb, nə də o çatdırılıb.
+- `Completed`: sifarişdəki hər mal-materiala ya faktura yazılıb, ya da o çatdırılıb, hansı əvvəl baş verirsə.
+- `Cancelled`: `Cancelled` xanasını işarələmisiniz.
+
+İkisindən biri kifayətdir, çünki bundan sonra Manager malları sifariş üzrə deyil, alıcı üzrə izləyir. Faktura yazılmış, lakin hələ çatdırılmamış mallar `Qty to deliver` sütununda görünür. Çatdırılmış, lakin hələ faktura yazılmamış mallar `Qty to invoice` sütununda görünür. Hər ikisi `Customers` və `Inventory Items` tablarındakı sütunlardır. Deməli, `Completed` vəziyyətində olan sifariş üzrə hələ çatdırılma və ya faktura qala bilər və bunu məhz orada axtarmaq lazımdır. Bunun səbəbləri üçün bax [Niyə belə işləyir](/inventory/quantities/#why-it-works-this-way).
+
+Mal-materialı olmayan sifariş onunla əlaqələndirilmiş fakturaların cəmi `Order Amount` məbləğinə çatan kimi `Completed` olur. Sifarişdə həm mal-materiallar, həm də başqa sətirlər varsa, `Status` yalnız mal-materiallara əsaslanır, ona görə `Invoice Status` sütununa da baxın.
+
+Sifarişin vəziyyətləri ödəniş haqqında heç nə demir: ödəniş fakturada izlənir.
 
 Baş tutmayacaq sifarişdə `Cancelled` xanasını işarələyin.
 
 ### Sifarişlər və anbar
 
-Mal-materiallar üçün satış sifarişi onları ehtiyata götürür. Malın `Qty reserved` göstəricisi artır, `Qty available` isə azalır, beləliklə rəfdəki malın artıq kiməsə vəd edildiyini görürsünüz. Sifariş üzrə faktura yazanda və ya malı çatdıranda ehtiyat azad olunur. Bax [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
+Mal-materiallar üçün satış sifarişi onları ehtiyata götürür. Malın `Qty reserved` göstəricisi artır, `Qty available` isə azalır, beləliklə rəfdəki malın artıq kiməsə vəd edildiyini görürsünüz. Sifariş üzrə faktura yazanda və ya malı çatdıranda ehtiyat azad olunur və mallar `Qty to deliver` və ya `Qty to invoice` sütununa keçir. Bax [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
 
 ### Sifarişin bir hissəsinə faktura yazmaq
 
@@ -91,7 +102,7 @@ Sifarişi fakturaya köçürün və hələ faktura yazmadığınız sətirləri 
 
 ### Mərhələlərlə çatdırılma
 
-İndi göndərdiyiniz mallar üçün sifarişi qaimə-fakturaya köçürün. Sonra hər qaimə-fakturanı fakturaya köçürün və ya sonda bütün sifarişə bir faktura yazın.
+İndi göndərdiyiniz mallar üçün sifarişi qaimə-fakturaya köçürün. Sonra hər qaimə-fakturanı fakturaya köçürün və ya sonda bütün sifarişə bir faktura yazın. O vaxta qədər çatdırdıqlarınız alıcının `Qty to invoice` sütununda görünür.
 
 ## Məsləhətlər
 

@@ -2,7 +2,7 @@
 title: "Xarid takliflari, buyurtmalar va tovar tushumlari"
 navTitle: "Buyurtmalar va tovar tushumlari"
 description: "Ta'minotchilardan narx so'rang, buyurtma bering va tovar kelishini hisob-fakturadan alohida qayd eting."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Bu uch hujjat xarid hisob-fakturasining atrofida turadi. Ularning hech biri hisobvaraqlaringizga ta'sir qilmaydi.
 
@@ -50,10 +50,20 @@ Ta'minotchi javob berganda, yo so'rovni tahrirlab, `Request for quotation` belgi
 | `Order Amount` | Buyurtmaning qiymati |
 | `Invoice Amount` | Unga bog'langan xarid hisob-fakturalarining jami summasi |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` yoki `Invoiced` |
-| `Qty on order` | Inventar buyumlari uchun: hali kelishi kerak bo'lgan miqdor |
-| `Delivery Status` | `Qty on order` nolga teng bo'lmaguncha `Pending`, keyin `Delivered` |
+| `Qty on order` | Inventar buyumlari uchun: hali hisob-faktura ham yozilmagan, qabul ham qilinmagan miqdor |
+| `Status` | `Pending`, `Completed` yoki `Cancelled` |
 
 Inventar buyumlari uchun xarid buyurtmasi o'sha buyumlarning `Qty on order` miqdorini oshiradi. Shu tufayli tovar kelayotganini bilasiz va adashib qayta buyurtma bermaysiz.
+
+`Status` buyurtma hali e'tibor talab qiladimi-yo'qligini bildiradi:
+
+- Undagi biror inventar buyumiga hisob-faktura ham yozilmagan, u qabul ham qilinmagan bo'lsa, `Pending` (ekrandagi nomida to'lov tilga olinsa ham, bu buyurtma hali kutilayotganini bildiradi).
+- Undagi har bir inventar buyumiga hisob-faktura yozilgach yoki u qabul qilingach, qaysi biri oldin sodir bo'lsa, `Completed`.
+- `Cancelled` ni belgilagan bo'lsangiz, `Cancelled`.
+
+Ikkisidan biri yetarli, chunki shundan boshlab Manager tovarni buyurtma bo'yicha emas, ta'minotchi bo'yicha kuzatadi. Hisob-faktura yozilgan, lekin hali qabul qilinmagan tovar `Qty to receive` ustunida ko'rinadi. Qabul qilingan, lekin hali hisob-faktura yozilmagan tovar `Qty awaiting invoice` ustunida ko'rinadi. Ikkalasi ham `Suppliers` va `Inventory Items` yorliqlaridagi ustunlardir. Demak, `Completed` holatidagi buyurtma bo'yicha hali tovar yoki hisob-faktura kelishi mumkin va uni aynan o'sha yerdan qidirish kerak. Buning sabablari uchun [Nega bunday ishlaydi](/inventory/quantities/#why-it-works-this-way) bo'limiga qarang.
+
+Inventar buyumlari bo'lmagan buyurtma unga bog'langan hisob-fakturalar yig'indisi `Order Amount` ga yetgach `Completed` bo'ladi. Agar buyurtmada inventar buyumlari ham, boshqa qatorlar ham bo'lsa, `Status` faqat inventar buyumlariga qaraydi, shuning uchun `Invoice Status` ni ham tekshiring.
 
 Xarid buyurtmasi qatorlarida `Project` ko'rsatilishi mumkin. [Loyihalar](/accountants/divisions-and-projects/) yorlig'i hisob-fakturasi berilmagan xarid buyurtmalarini zimmaga olingan xarajatlar sifatida ko'rsatadi.
 
@@ -91,12 +101,12 @@ Agar tovar tushumlaridan foydalanishni istamasangiz, xarid hisob-fakturalari uch
 | Buyurtma va hisob-faktura bilan bog'lanishlar | Xarid buyurtmasi va xarid hisob-fakturasi |
 | Qatorlar | `Item`, `Qty` |
 
-U `Qty on hand` (qo'ldagi) miqdorini oshiradi va `Qty to receive` miqdorini kamaytiradi. Qarang: [Manager kuzatadigan miqdorlar](/inventory/quantities/).
+U `Qty on hand` (qo'ldagi) miqdorini oshiradi. Agar ta'minotchi tovarga allaqachon hisob-faktura yozgan bo'lsa, `Qty to receive` miqdorini kamaytiradi. Aks holda `Qty awaiting invoice` miqdorini oshiradi, u xarid hisob-fakturasini kiritganingizda yana kamayadi. Qarang: [Manager kuzatadigan miqdorlar](/inventory/quantities/).
 
 ## To'liq bo'lmagan yetkazib berish
 
 Ta'minotchi buyurtma qilingan 100 tadan 80 tasini yuboradi.
 
-1. 80 ta uchun tovar tushumi. `Qty on hand` (qo'ldagi) 80 taga oshadi.
+1. 80 ta uchun tovar tushumi. `Qty on hand` (qo'ldagi) 80 taga oshadi, `Qty awaiting invoice` esa hisob-faktura kiritilmaguncha 80 ni ko'rsatadi.
 2. Agar u 100 taning hammasiga hisob-faktura bersa, qolgani kelmaguncha `Qty to receive` 20 ni ko'rsatadi.
 3. Agar u faqat 80 taga hisob-faktura bersa, buyurtma `Partially Invoiced` holatini, `Qty on order` esa 20 ni ko'rsatadi.

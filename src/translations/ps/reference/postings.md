@@ -1,7 +1,7 @@
 ---
 title: "هره معامله څه ثبتوي"
 description: "مرجع: هغه ډیبټونه او کریډټونه چې Manager یې له هر ډول سند څخه استخراجوي، د مالیې، موجودۍ او بهرنیو اسعارو له اغېزو سره."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager سندونه ساتي او عمومي لیجر له هغوی څخه استخراجوي. دا مخ ښيي چې هر سند څه ثبتوي. دا هغه وخت وکاروئ چې غواړئ د یوه سند اغېز له مخکې اټکل کړئ، یو رقم تشریح کړئ، یا داسې سافټویر لیکئ چې د [API](/admin/api/) له لارې سندونه جوړوي.
 
@@ -22,8 +22,8 @@ Manager سندونه ساتي او عمومي لیجر له هغوی څخه اس
 | د پلور د بیې وړاندیز، د پېرود د بیې وړاندیز | هېڅ |
 | د پلور فرمایش | `Qty reserved` |
 | د پېرود فرمایش | `Qty on order` |
-| د سپارنې یادښت | `Qty on hand` کمېږي، `Qty to deliver` کمېږي |
-| د توکو د ترلاسه کولو سند | `Qty on hand` زیاتېږي، `Qty to receive` کمېږي |
+| د سپارنې یادښت | `Qty on hand` کمېږي. `Qty to deliver` کمېږي، یا که توکي لا نه وي انوایس شوي، `Qty to invoice` زیاتېږي |
+| د توکو د ترلاسه کولو سند | `Qty on hand` زیاتېږي. `Qty to receive` کمېږي، یا که توکي لا نه وي انوایس شوي، `Qty awaiting invoice` زیاتېږي |
 | د موجودۍ لېږد | `Qty on hand` د ځایونو ترمنځ لېږدول کېږي |
 
 وګورئ: [هغه مقدارونه چې Manager یې تعقیبوي](/inventory/quantities/).
@@ -91,7 +91,7 @@ Manager سندونه ساتي او عمومي لیجر له هغوی څخه اس
 | `Rounding` | د ګردولو توپیر په `Rounding expense` کې |
 | `Withholding tax` | Dr `Withholding tax receivable` (پېرودونکی)، Cr `Accounts receivable`، د ګرځول شوي مبلغ لپاره |
 
-مقدارونه: `Qty owned` کمېږي. `Qty to deliver` زیاتېږي، یا که `Also acts as delivery note` په نښه وي، `Qty on hand` کمېږي.
+مقدارونه: `Qty owned` کمېږي. `Qty to deliver` زیاتېږي، یا که `Also acts as delivery note` په نښه وي، `Qty on hand` کمېږي. که توکي له انوایس مخکې سپارل شوي وي، `Qty to invoice` کمېږي او `Qty to deliver` نه بدلېږي.
 
 ### د کریډټ یادداشت
 
@@ -145,7 +145,7 @@ Manager سندونه ساتي او عمومي لیجر له هغوی څخه اس
 | `Freight-in` | د بار وړلو کرایه د موجودۍ پر کرښو د هغوی د ارزښت په تناسب ورزیاتېږي |
 | `Withholding tax` | Dr `Accounts payable`، Cr `Withholding tax payable` (عرضه کوونکی) |
 
-مقدارونه: `Qty owned` زیاتېږي. `Qty to receive` زیاتېږي، یا که `Also acts as goods receipt` په نښه وي، `Qty on hand` زیاتېږي.
+مقدارونه: `Qty owned` زیاتېږي. `Qty to receive` زیاتېږي، یا که `Also acts as goods receipt` په نښه وي، `Qty on hand` زیاتېږي. که توکي له انوایس مخکې ترلاسه شوي وي، `Qty awaiting invoice` کمېږي او `Qty to receive` نه بدلېږي.
 
 ### ډیبټ نوټ
 

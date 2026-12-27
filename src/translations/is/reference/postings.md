@@ -1,7 +1,7 @@
 ---
 title: "Hvað hver færsla bókar"
 description: "Uppflettiefni: debet- og kreditfærslurnar sem Manager leiðir af hverri gerð skjals, þar með talin áhrif skatts, birgða og erlendra gjaldmiðla."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager geymir skjöl og leiðir aðalbókina af þeim. Þessi síða sýnir hvað hvert skjal bókar. Notaðu hana til að sjá fyrir áhrif skjals, til að skýra tölu eða þegar þú skrifar hugbúnað sem stofnar skjöl í gegnum [Forritaskilin (API)](/admin/api/).
 
@@ -22,8 +22,8 @@ Ritháttur:
 | Tilboð til viðskiptamanns, innkaupatilboð | Engin |
 | Sölupöntun | `Qty reserved` |
 | Innkaupapöntun | `Qty on order` |
-| Afhendingarseðill | `Qty on hand` lækkar, `Qty to deliver` lækkar |
-| Móttökuseðill | `Qty on hand` hækkar, `Qty to receive` lækkar |
+| Afhendingarseðill | `Qty on hand` lækkar. `Qty to deliver` lækkar, eða `Qty to invoice` hækkar ef vörurnar hafa ekki verið reikningsfærðar enn |
+| Móttökuseðill | `Qty on hand` hækkar. `Qty to receive` lækkar, eða `Qty awaiting invoice` hækkar ef vörurnar hafa ekki verið reikningsfærðar enn |
 | Birgðatilfærsla | `Qty on hand` færist milli staðsetninga |
 
 Sjá [Magntölurnar sem Manager heldur utan um](/inventory/quantities/).
@@ -91,7 +91,7 @@ Valkostir:
 | `Rounding` | Námundunarmismunurinn á `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (viðskiptamaður), K `Accounts receivable`, með fjárhæðinni sem haldið er eftir |
 
-Magn: `Qty owned` lækkar. `Qty to deliver` hækkar, eða `Qty on hand` lækkar ef hakað er við `Also acts as delivery note`.
+Magn: `Qty owned` lækkar. `Qty to deliver` hækkar, eða `Qty on hand` lækkar ef hakað er við `Also acts as delivery note`. Ef vörurnar voru afhentar á undan reikningnum lækkar `Qty to invoice` og `Qty to deliver` breytist ekki.
 
 ### Kreditreikningur
 
@@ -145,7 +145,7 @@ Valkostir:
 | `Freight-in` | Flutningskostnaðinum er bætt við birgðalínurnar í hlutfalli við verðmæti þeirra |
 | `Withholding tax` | D `Accounts payable`, K `Withholding tax payable` (birgir) |
 
-Magn: `Qty owned` hækkar. `Qty to receive` hækkar, eða `Qty on hand` hækkar ef hakað er við `Also acts as goods receipt`.
+Magn: `Qty owned` hækkar. `Qty to receive` hækkar, eða `Qty on hand` hækkar ef hakað er við `Also acts as goods receipt`. Ef vörurnar voru mótteknar á undan reikningnum lækkar `Qty awaiting invoice` og `Qty to receive` breytist ekki.
 
 ### Debetreikningur
 

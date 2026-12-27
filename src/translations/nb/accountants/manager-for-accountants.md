@@ -1,7 +1,7 @@
 ---
 title: "Manager for regnskapsførere"
 description: "Hva som er annerledes i Manager når du allerede kan dobbelt bokholderi, og hvorfor det er bygget slik. Hovedboken, kontrollkontoer, årsavslutning og mer."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Har du brukt andre regnskapsprogrammer, vil det meste i Manager virke kjent. Noen få ting fungerer annerledes, hver av dem av en grunn. Denne siden forklarer hva de er og hva du får igjen for dem, sier rett ut hvor designet overlater arbeid til deg, og lenker til detaljene.
 
@@ -64,7 +64,13 @@ Dette er et bevisst trinn. Hvis kostnadene ble beregnet på nytt automatisk, vil
 
 Dette kreves av deg: kjør den jevnlig, og før du rapporterer. Inntil du gjør det, føres salg av en vare uten enhetskostnad med null i kostnad. Se [Kostnadsberegning av lager](/inventory/costing/).
 
-Antall følges i to dimensjoner, eierskap og fysisk plassering, slik at varer som er fakturert, men ikke levert, er synlige. Se [Antallene Manager holder rede på](/inventory/quantities/).
+Antall følges i to dimensjoner, eierskap og fysisk plassering, slik at varer som er fakturert, men ikke levert, er synlige, og det samme gjelder varer som er levert, men ikke fakturert.
+
+Eierskapet følger fakturaen, ikke vareflyttingen. En salgsfaktura fører salget og varekostnaden. En pakkseddel fører ingenting. Varer du har levert, men ikke fakturert, blir derfor stående på `Inventory on hand`, og det føres ingen inntekt for dem ennå. På innkjøpssiden står varer du har mottatt, men ikke er fakturert for, ikke på `Inventory on hand`, og det føres ingen leverandørgjeld.
+
+Dette er en bevisst forenkling. Ett dokument avgjør alle føringer, så en pakkseddel eller et varemottak kan legges inn, endres eller utelates uten at en kontosaldo flytter seg, og en bedrift som aldri bruker dem, har likevel et riktig regnskap.
+
+Dette kreves av deg: hvis et salg må inntektsføres når varene går ut, daterer du fakturaen på den dagen. `Qty to invoice` og `Qty awaiting invoice` viser hva som er flyttet uten faktura, slik at du kan kontrollere det før du rapporterer. Se [Antallene Manager holder rede på](/inventory/quantities/).
 
 ## Avskrivninger føres inn, de planlegges ikke
 

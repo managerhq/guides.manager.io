@@ -2,7 +2,7 @@
 title: "Penawaran pembelian, pesanan pembelian, dan penerimaan barang"
 navTitle: "Pesanan dan penerimaan barang"
 description: "Minta harga dari pemasok, buat pesanan, dan catat kedatangan barang secara terpisah dari faktur."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Ketiga dokumen ini mengelilingi faktur pembelian. Tidak satu pun memengaruhi akun Anda.
 
@@ -50,10 +50,20 @@ Aktifkan `Purchase Orders`. Klik `New Purchase Order`, masukkan pemasok dan bari
 | `Order Amount` | Nilai pesanan |
 | `Invoice Amount` | Total faktur pembelian yang tertaut ke pesanan ini |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced`, atau `Invoiced` |
-| `Qty on order` | Untuk item persediaan: yang masih akan datang |
-| `Delivery Status` | `Pending` selama `Qty on order` belum nol, lalu `Delivered` |
+| `Qty on order` | Untuk item persediaan: yang belum difakturkan dan belum diterima |
+| `Status` | `Pending`, `Completed`, atau `Cancelled` |
 
 Pesanan pembelian untuk item persediaan menambah `Qty on order` item tersebut. Dengan begitu Anda tahu ada barang yang sedang dalam perjalanan sebelum keliru memesan ulang.
+
+`Status` memberi tahu Anda apakah pesanan masih perlu diperhatikan:
+
+- `Pending` selama masih ada item persediaan di dalamnya yang belum difakturkan dan belum diterima.
+- `Completed` begitu setiap item persediaan di dalamnya sudah difakturkan atau diterima, mana pun yang lebih dulu.
+- `Cancelled` jika Anda mencentang `Cancelled`.
+
+Salah satu saja sudah cukup, karena sejak saat itu Manager mencatat barangnya untuk pemasok, bukan untuk pesanan. Barang yang sudah difakturkan tetapi belum diterima tampil di `Qty to receive`. Barang yang sudah diterima tetapi belum difakturkan tampil di `Qty awaiting invoice`. Keduanya adalah kolom pada tab `Suppliers` dan `Inventory Items`. Jadi, pesanan berstatus `Completed` masih bisa menunggu barang atau faktur, dan di sanalah tempat mencarinya. Untuk alasan di baliknya, lihat [Mengapa cara kerjanya seperti ini](/inventory/quantities/#why-it-works-this-way).
+
+Pesanan tanpa item persediaan berstatus `Completed` begitu faktur-faktur yang tertaut berjumlah sebesar `Order Amount`. Jika pesanan memuat item persediaan dan juga baris lain, `Status` hanya mengikuti item persediaan, jadi periksa juga `Invoice Status`.
 
 Baris pesanan pembelian dapat diberi `Project`. Tab [Proyek](/accountants/divisions-and-projects/) menampilkan pesanan pembelian yang belum difakturkan sebagai biaya yang sudah menjadi komitmen.
 
@@ -91,12 +101,12 @@ Aktifkan `Goods Receipts`. Salin dari pesanan pembelian atau faktur pembelian, a
 | Tautan pesanan dan faktur | Pesanan pembelian dan faktur pembelian |
 | Baris | `Item`, `Qty` |
 
-Dokumen ini menambah `Qty on hand` dan mengurangi `Qty to receive`. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
+Dokumen ini menambah `Qty on hand`. Jika pemasok sudah memfakturkan barangnya, dokumen ini mengurangi `Qty to receive`. Jika belum, dokumen ini menambah `Qty awaiting invoice`, yang turun kembali ketika Anda memasukkan faktur pembeliannya. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
 
 ## Pengiriman yang kurang
 
 Pemasok mengirim 80 dari 100 yang dipesan.
 
-1. Penerimaan barang untuk 80. `Qty on hand` bertambah 80.
+1. Penerimaan barang untuk 80. `Qty on hand` bertambah 80, dan `Qty awaiting invoice` menunjukkan 80 sampai fakturnya dimasukkan.
 2. Jika mereka memfakturkan seluruh 100, `Qty to receive` menunjukkan 20 sampai sisanya tiba.
 3. Jika mereka hanya memfakturkan 80, pesanan menampilkan `Partially Invoiced` dan `Qty on order` menunjukkan 20.

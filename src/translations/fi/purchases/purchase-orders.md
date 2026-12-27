@@ -2,7 +2,7 @@
 title: "Ostotarjoukset, ostotilaukset ja tavaroiden vastaanotot"
 description: "Pyydä toimittajilta hintoja, tee tilauksia ja kirjaa tavaroiden saapuminen erillään laskusta."
 navTitle: "Tilaukset ja tavaroiden vastaanotot"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Nämä kolme asiakirjaa ympäröivät ostolaskua. Mikään niistä ei vaikuta tileihisi.
 
@@ -50,10 +50,20 @@ Ota `Purchase Orders` käyttöön. Napsauta `New Purchase Order`, kirjoita toimi
 | `Order Amount` | Tilauksen arvo |
 | `Invoice Amount` | Tilaukseen linkitettyjen ostolaskujen yhteissumma |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` tai `Invoiced` |
-| `Qty on order` | Varastonimikkeille: mitä on vielä tulossa |
-| `Delivery Status` | `Pending`, kun `Qty on order` ei ole nolla, sen jälkeen `Delivered` |
+| `Qty on order` | Varastonimikkeille: mitä ei ole vielä laskutettu eikä vastaanotettu |
+| `Status` | `Pending`, `Completed` tai `Cancelled` |
 
 Varastonimikkeitä koskeva ostotilaus kasvattaa näiden nimikkeiden arvoa `Qty on order`. Siitä näet, että tavaraa on tulossa, etkä tilaa vahingossa uudelleen.
+
+`Status` kertoo, vaatiiko tilaus vielä huomiota:
+
+- `Pending`, kun jotakin tilauksen varastonimikettä ei ole laskutettu eikä vastaanotettu.
+- `Completed`, kun jokainen tilauksen varastonimike on joko laskutettu tai vastaanotettu, kumpi sitten tapahtuukin ensin.
+- `Cancelled`, jos valitsit `Cancelled`.
+
+Kumpi tahansa riittää, koska siitä lähtien Manager seuraa tavaroita toimittajan eikä tilauksen kohdalla. Laskutetut tavarat, joita ei ole vielä vastaanotettu, näkyvät sarakkeessa `Qty to receive`. Vastaanotetut tavarat, joita ei ole vielä laskutettu, näkyvät sarakkeessa `Qty awaiting invoice`. Molemmat ovat sarakkeita välilehdillä `Suppliers` ja `Inventory Items`. Tilauksella, jonka tila on `Completed`, voi siis yhä olla tavaroita tai lasku tulossa, ja se löytyy näistä sarakkeista. Syyt tähän selitetään kohdassa [Miksi se toimii näin](/inventory/quantities/#why-it-works-this-way).
+
+Tilaus, jolla ei ole varastonimikkeitä, on `Completed`, kun siihen linkitettyjen laskujen yhteissumma on `Order Amount`. Jos tilauksella on sekä varastonimikkeitä että muita rivejä, `Status` seuraa vain varastonimikkeitä, joten tarkista myös `Invoice Status`.
 
 Ostotilauksen riveille voi valita kentän `Project`. Välilehti [Projektit](/accountants/divisions-and-projects/) näyttää laskuttamattomat ostotilaukset sitoutuneina kustannuksina.
 
@@ -91,12 +101,12 @@ Ota `Goods Receipts` käyttöön. Kopioi ostotilauksesta tai laskusta tai napsau
 | Tilauksen ja laskun linkit | Ostotilaus ja ostolasku |
 | Rivit | `Item`, `Qty` |
 
-Se kasvattaa arvoa `Qty on hand` ja pienentää arvoa `Qty to receive`. Katso [Managerin seuraamat määrät](/inventory/quantities/).
+Se kasvattaa arvoa `Qty on hand`. Jos toimittaja on jo laskuttanut tavarat, se pienentää arvoa `Qty to receive`. Jos ei, se kasvattaa arvoa `Qty awaiting invoice`, joka pienenee jälleen, kun syötät ostolaskun. Katso [Managerin seuraamat määrät](/inventory/quantities/).
 
 ## Vajaat toimitukset
 
 Toimittaja lähettää 80 kappaletta tilatuista 100:sta.
 
-1. Tavaroiden vastaanotto 80 kappaleelle. `Qty on hand` kasvaa 80:llä.
+1. Tavaroiden vastaanotto 80 kappaleelle. `Qty on hand` kasvaa 80:llä, ja `Qty awaiting invoice` näyttää 80, kunnes lasku syötetään.
 2. Jos toimittaja laskuttaa kaikki 100, `Qty to receive` näyttää 20, kunnes loput saapuvat.
 3. Jos toimittaja laskuttaa vain 80, tilauksen tilana on `Partially Invoiced` ja `Qty on order` näyttää 20.

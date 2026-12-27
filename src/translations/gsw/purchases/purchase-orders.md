@@ -2,7 +2,7 @@
 title: "Kaufangebote, Kaufaufträge und Wareneingänge"
 description: "Holen Sie bei Lieferanten Preise ein, geben Sie Bestellungen auf und erfassen Sie eintreffende Ware getrennt von der Rechnung."
 navTitle: "Kaufaufträge und Wareneingänge"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Diese drei Dokumente stehen rund um die Kreditorenrechnung. Keines von ihnen wirkt sich auf Ihre Konten aus.
 
@@ -50,10 +50,20 @@ Schalten Sie `Purchase Orders` ein. Klicken Sie auf `New Purchase Order`, geben 
 | `Order Amount` | Der Wert des Kaufauftrags |
 | `Invoice Amount` | Das Total der damit verknüpften Kreditorenrechnungen |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` oder `Invoiced` |
-| `Qty on order` | Bei Inventarartikeln: was noch kommt |
-| `Delivery Status` | `Pending`, solange `Qty on order` nicht null ist, danach `Delivered` |
+| `Qty on order` | Bei Inventarartikeln: was weder fakturiert noch eingegangen ist |
+| `Status` | `Pending`, `Completed` oder `Cancelled` |
 
 Ein Kaufauftrag für Inventarartikel erhöht bei diesen Artikeln `Qty on order`. So sehen Sie, dass Ware unterwegs ist, bevor Sie versehentlich nachbestellen.
+
+`Status` zeigt Ihnen, ob Sie sich noch um den Auftrag kümmern müssen:
+
+- `Pending`, solange irgendein Inventarartikel darauf weder fakturiert noch eingegangen ist.
+- `Completed`, sobald jeder Inventarartikel darauf entweder fakturiert oder eingegangen ist, je nachdem, was zuerst geschieht.
+- `Cancelled`, wenn Sie das Häkchen bei `Cancelled` gesetzt haben.
+
+Eines von beiden genügt, denn von da an führt Manager die Ware für den Lieferanten nach, nicht für den Auftrag. Ware, die fakturiert, aber noch nicht eingegangen ist, erscheint unter `Qty to receive`. Ware, die eingegangen, aber noch nicht fakturiert ist, erscheint unter `Qty awaiting invoice`. Beides sind Spalten in den Reitern `Suppliers` und `Inventory Items`. Bei einem Auftrag mit dem Status `Completed` kann also noch Ware oder eine Rechnung ausstehen, und dort schauen Sie danach. Die Gründe dafür finden Sie unter [Warum es so funktioniert](/inventory/quantities/#why-it-works-this-way).
+
+Ein Auftrag ohne Inventarartikel erhält den Status `Completed`, sobald die damit verknüpften Rechnungen zusammen den Betrag unter `Order Amount` erreichen. Wenn ein Auftrag sowohl Inventarartikel als auch andere Zeilen enthält, richtet sich `Status` nur nach den Inventarartikeln. Prüfen Sie deshalb auch `Invoice Status`.
 
 Zeilen eines Kaufauftrags können unter `Project` ein Projekt tragen. Der Reiter [Projekte](/accountants/divisions-and-projects/) zeigt nicht verrechnete Kaufaufträge als eingegangene Verpflichtungen.
 
@@ -91,12 +101,12 @@ Schalten Sie `Goods Receipts` ein. Kopieren Sie aus dem Kaufauftrag oder der Rec
 | Verknüpfungen mit Auftrag und Rechnung | Der Kaufauftrag und die Kreditorenrechnung |
 | Zeilen | `Item`, `Qty` |
 
-Er erhöht `Qty on hand` (am Lager) und reduziert `Qty to receive`. Siehe [Die Mengen, die Manager nachführt](/inventory/quantities/).
+Er erhöht `Qty on hand` (am Lager). Wenn der Lieferant die Ware bereits verrechnet hat, reduziert er `Qty to receive`. Wenn nicht, erhöht er `Qty awaiting invoice`, und dieser Wert sinkt wieder, wenn Sie die Kreditorenrechnung erfassen. Siehe [Die Mengen, die Manager nachführt](/inventory/quantities/).
 
 ## Teillieferungen
 
 Der Lieferant schickt 80 von 100 bestellten Stück.
 
-1. Wareneingang über 80. `Qty on hand` (am Lager) steigt um 80.
+1. Wareneingang über 80. `Qty on hand` (am Lager) steigt um 80, und `Qty awaiting invoice` zeigt 80, bis die Rechnung erfasst ist.
 2. Wenn er alle 100 verrechnet, zeigt `Qty to receive` 20, bis der Rest eintrifft.
 3. Wenn er nur 80 verrechnet, zeigt der Auftrag `Partially Invoiced`, und `Qty on order` zeigt 20.

@@ -2,7 +2,7 @@
 title: "Pirkimo pasiūlymai, užsakymai ir prekių įplaukos"
 navTitle: "Užsakymai ir prekių įplaukos"
 description: "Teiraukitės tiekėjų kainų, pateikite užsakymus ir registruokite prekių įplaukas atskirai nuo sąskaitos faktūros."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Šie trys dokumentai supa pirkimo sąskaitą faktūrą. Nė vienas iš jų nepaveikia jūsų sąskaitų.
 
@@ -50,10 +50,20 @@ Kai tiekėjas atsako, arba redaguokite užklausą, nuimkite žymėjimą nuo `Req
 | `Order Amount` | Užsakymo vertė |
 | `Invoice Amount` | Su juo susietų pirkimo sąskaitų faktūrų bendra suma |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` arba `Invoiced` |
-| `Qty on order` | Atsargų prekėms: kiek dar turi atvykti |
-| `Delivery Status` | `Pending`, kol `Qty on order` nėra nulis, vėliau `Delivered` |
+| `Qty on order` | Atsargų prekėms: už ką dar nei gauta sąskaita faktūra, nei gautos prekės |
+| `Status` | `Pending`, `Completed` arba `Cancelled` |
 
 Pirkimų užsakymas atsargų prekėms padidina tų prekių `Qty on order`, todėl matote, kad atsargos jau pakeliui, ir per klaidą neužsakote dar kartą.
+
+`Status` parodo, ar užsakymui dar reikia dėmesio:
+
+- `Pending`, kol bent vienai jame esančiai atsargų prekei nei gauta sąskaita faktūra, nei gautos prekės.
+- `Completed`, kai kiekvienai jame esančiai atsargų prekei arba gauta sąskaita faktūra, arba gautos prekės, žiūrint, kas įvyksta pirmiau.
+- `Cancelled`, jei pažymėjote `Cancelled`.
+
+Pakanka bet kurio iš šių dviejų, nes nuo tada Manager prekes seka pagal tiekėją, o ne pagal užsakymą. Prekės, už kurias sąskaita faktūra gauta, bet kurios dar negautos, rodomos stulpelyje `Qty to receive`. Prekės, kurios gautos, bet už kurias sąskaita faktūra dar negauta, rodomos stulpelyje `Qty awaiting invoice`. Abu stulpeliai yra skirtukuose `Suppliers` ir `Inventory Items`. Taigi užsakymas, kurio būsena `Completed`, dar gali laukti prekių arba sąskaitos faktūros, ir to reikia ieškoti būtent ten. Apie to priežastis žr. [Kodėl tai veikia būtent taip](/inventory/quantities/#why-it-works-this-way).
+
+Užsakymo be atsargų prekių būsena tampa `Completed`, kai su juo susietų sąskaitų faktūrų suma pasiekia `Order Amount`. Jei užsakyme yra ir atsargų prekių, ir kitų eilučių, `Status` priklauso tik nuo atsargų prekių, todėl patikrinkite ir `Invoice Status`.
 
 Pirkimų užsakymo eilutėse galima nurodyti `Project`. Skirtukas [Projektai](/accountants/divisions-and-projects/) rodo pirkimų užsakymus, dar neįtrauktus į sąskaitas faktūras, kaip prisiimtas išlaidas.
 
@@ -91,12 +101,12 @@ Jei prekių įplaukų nenorite, pirkimo sąskaitoms faktūroms skirtoje skiltyje
 | Užsakymo ir sąskaitos faktūros sąsajos | Pirkimų užsakymas ir pirkimo sąskaita faktūra |
 | Eilutės | `Item`, `Qty` |
 
-Ji padidina `Qty on hand` ir sumažina `Qty to receive`. Žr. [Kiekiai, kuriuos seka Manager](/inventory/quantities/).
+Ji padidina `Qty on hand`. Jei tiekėjas už prekes jau išrašė sąskaitą faktūrą, ji sumažina `Qty to receive`. Jei ne, ji padidina `Qty awaiting invoice`, o šis vėl sumažėja, kai įvedate pirkimo sąskaitą faktūrą. Žr. [Kiekiai, kuriuos seka Manager](/inventory/quantities/).
 
 ## Nepilni pristatymai
 
 Tiekėjas atsiunčia 80 iš 100 užsakytų vienetų.
 
-1. Prekių įplauka 80 vienetų. `Qty on hand` padidėja 80.
+1. Prekių įplauka 80 vienetų. `Qty on hand` padidėja 80, o `Qty awaiting invoice` rodo 80, kol įvedama sąskaita faktūra.
 2. Jei jis išrašo sąskaitą faktūrą už visus 100, `Qty to receive` rodo 20, kol atvyksta likusi dalis.
 3. Jei jis išrašo sąskaitą faktūrą tik už 80, užsakymas rodo `Partially Invoiced`, o `Qty on order` rodo 20.

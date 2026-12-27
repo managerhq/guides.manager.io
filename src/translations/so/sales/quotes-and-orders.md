@@ -2,7 +2,7 @@
 title: "Qiimaynta iibka iyo amarrada iibka"
 navTitle: "Qiimaynta iyo amarrada"
 description: "Dir qiimayn, u beddel amar, kaddibna qaansheeg. Waxa dukumenti kasta loogu talagalay iyo waxa xaaladdiisu ka dhigan tahay."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Qiimaynta iyo amarradu waxay ka horreeyaan qaansheegta. Midkoodna ma saameeyo xisaabaadkaaga: waxay diiwaangeliyaan ujeeddooyin, ee ma diiwaangeliyaan iib.
 
@@ -73,15 +73,26 @@ Amar iib wuxuu diiwaangeliyaa in macmiilku ballan qaaday. Wuxuu ugu faa'iido bad
 | `Order Amount` | Qiimaha amarka |
 | `Invoice Amount` | Wadarta qaansheegyada ku xiran |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ama `Invoiced` |
-| `Delivery Status` | Amarrada leh alaab kayd ah: `Pending` ilaa wax walba qaansheeg laga sameeyo ama la dhiibo, kaddibna `Delivered` |
+| `Qty reserved` | Alaabta kaydka ah: waxa aan weli qaansheeg laga samayn lana dhiibin |
+| `Status` | `Pending`, `Completed` ama `Cancelled` |
 
-Amarku wuu dhammaadaa marka uu yahay `Invoiced` iyo `Delivered`. Xaaladaha amarku waxba kama sheegaan bixinta: taas waxaa lagala socdaa qaansheegta.
+`Status` wuxuu kuu sheegaa in amarku weli u baahan yahay fiiro iyo in kale:
+
+- `Pending` inta uu jiro shay kayd ah oo ku qoran oo aan qaansheeg laga samayn lana dhiibin.
+- `Completed` marka shay kasta oo kayd ah oo ku qoran qaansheeg laga sameeyo ama la dhiibo, kii hor dhaca.
+- `Cancelled` haddii aad calaamadeysay `Cancelled`.
+
+Mid uun baa ku filan, sababtoo ah laga bilaabo markaas Manager wuxuu alaabta ula socdaa macmiilka, ee ma aha amarka. Alaabta qaansheeg laga sameeyay ee aan weli la dhiibin waxay ka muuqataa `Qty to deliver`. Alaabta la dhiibay ee aan weli qaansheeg laga samayn waxay ka muuqataa `Qty to invoice`. Labaduba waa tiirar ku yaal tabyada `Customers` iyo `Inventory Items`. Sidaas darteed amar ah `Completed` weli waxaa u dhiman kara dhiibis ama qaansheeg soo socota, halkaas ayaana laga eegaa. Sababaha tan ka dambeeya, eeg [Sababta ay sidan ugu shaqeyso](/inventory/quantities/#why-it-works-this-way).
+
+Amar aan lahayn alaab kayd ah wuxuu noqdaa `Completed` marka qaansheegyada ku xiran wadartoodu gaarto `Order Amount`. Haddii amar leeyahay alaab kayd ah iyo sadarro kale labadaba, `Status` wuxuu raacaa alaabta kaydka ah oo keliya, sidaas darteed hubi `Invoice Status` sidoo kale.
+
+Xaaladaha amarku waxba kama sheegaan bixinta: taas waxaa lagala socdaa qaansheegta.
 
 Calaamadee `Cancelled` amarka aan sii socon doonin.
 
 ### Amarrada iyo kaydka
 
-Amar iib oo alaab kayd ah lagu qoray wuu u xajiyaa alaabtaas. `Qty reserved` ee shaygu kor ayay u kacdaa, `Qty available` hoos ayay u dhacdaa, si aad u aragto in kaydka khaanadda saaran mar horeba la ballan qaaday. Marka aad amarka qaansheeg ka samayso ama alaabtiisa dhiibto, xajintu way furmaysaa. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
+Amar iib oo alaab kayd ah lagu qoray wuu u xajiyaa alaabtaas. `Qty reserved` ee shaygu kor ayay u kacdaa, `Qty available` hoos ayay u dhacdaa, si aad u aragto in kaydka khaanadda saaran mar horeba la ballan qaaday. Marka aad amarka qaansheeg ka samayso ama alaabtiisa dhiibto, xajintu way furmaysaa, alaabtuna waxay u wareegtaa `Qty to deliver` ama `Qty to invoice`. Eeg [Tirooyinka uu Manager la socdo](/inventory/quantities/).
 
 ### Qaansheeg ka samaynta qayb amar ka mid ah
 
@@ -91,7 +102,7 @@ Amarka u nuqul qaansheeg, oo ka saar ama yaree sadarrada aadan weli biil ka dira
 
 ### Dhiibista marxalado ah
 
-Amarka u nuqul qoraal-dhiibis oo ah waxa aad hadda diraysid. Hadhow qoraal-dhiibis kasta u nuqul qaansheeg, ama dhammaadka amarka oo dhan hal mar qaansheeg ka samee.
+Amarka u nuqul qoraal-dhiibis oo ah waxa aad hadda diraysid. Hadhow qoraal-dhiibis kasta u nuqul qaansheeg, ama dhammaadka amarka oo dhan hal mar qaansheeg ka samee. Ilaa markaas, waxa aad dhiibtay waxay ka muuqdaan `Qty to invoice` ee macmiilka.
 
 ## Talooyin
 

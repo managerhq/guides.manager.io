@@ -1,7 +1,7 @@
 ---
 title: "Slovník pojmov"
 description: "Účtovnícke výrazy a vlastné pojmy Managera, každý vysvetlený jednou alebo dvoma vetami."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Výrazy zapísané takto: `this style`, sú názvy, ktoré vidíte v Manageri na obrazovke.
 
@@ -163,11 +163,15 @@ Výrazy zapísané takto: `this style`, sú názvy, ktoré vidíte v Manageri na
 
 **`Qty on hand`.** Jednotky, ktoré máte fyzicky u seba.
 
-**`Qty owned`.** Jednotky, ktoré vám patria: množstvo na sklade plus množstvo na prijatie mínus množstvo na doručenie.
+**`Qty owned`.** Jednotky, ktoré vám patria: množstvo na sklade plus množstvo na prijatie mínus množstvo čakajúce na faktúru mínus množstvo na doručenie plus množstvo na fakturáciu.
 
 **`Qty to deliver`.** Jednotky vyfakturované zákazníkom, ktoré ste ešte neodovzdali.
 
+**`Qty to invoice`.** Jednotky odovzdané zákazníkom, ktoré ste ešte nevyfakturovali.
+
 **`Qty to receive`.** Jednotky vyfakturované dodávateľmi, ktoré ešte neprišli.
+
+**`Qty awaiting invoice`.** Jednotky, ktoré prišli od dodávateľov a ktoré vám ešte nevyfakturovali.
 
 **`Qty reserved`.** Jednotky prisľúbené na predajných objednávkach, ktoré ešte neboli vyfakturované ani doručené.
 

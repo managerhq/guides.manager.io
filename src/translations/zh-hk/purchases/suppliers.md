@@ -1,7 +1,7 @@
 ---
 title: "供應商"
 description: "加入你以賒賬方式購貨的商戶，並追蹤你欠每一個供應商多少款項。"
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 在 Manager 中，供應商是指向你發出發票、而你稍後才付款的人。即時付款的東西不需要建立供應商記錄：只要記錄一筆[付款](/banking/receipts-and-payments/)並輸入名稱即可。
 
@@ -35,6 +35,7 @@ sourceHash: "a8b1b4b19487"
 | `Status` | 結餘為零時是`Paid`，你欠他們款項時是`Unpaid`，他們欠你款項時是`Overpaid` |
 | `Available credit` | `Credit limit`減`Accounts payable` |
 | `Qty to receive` | 供應商已開發票但尚未送達的貨物 |
+| `Qty awaiting invoice` | 已送達但供應商尚未開發票的貨物 |
 | `Withholding tax payable` | 你從付給該供應商的款項中預扣、而仍未繳交稅務機關的稅款 |
 | `Purchase Invoices`、`Purchase Orders`、`Purchase Quotes`、`Debit Notes`、`Goods Receipts`、`Payments` | 每種單據各有多少。按一下可查看 |
 

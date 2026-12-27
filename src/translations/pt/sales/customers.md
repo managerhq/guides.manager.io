@@ -1,7 +1,7 @@
 ---
 title: "Clientes"
 description: "Adicione as pessoas e empresas a quem vende a crédito, veja quanto cada uma deve e envie extratos."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 No Manager, um cliente é alguém a quem envia faturas e que paga mais tarde. Não precisa de criar um cliente para quem paga no ato: lance um [recibo](/banking/receipts-and-payments/) e escreva o nome da pessoa.
 
@@ -49,6 +49,7 @@ Use `Edit columns` para escolher as colunas. As mais úteis:
 | `Available credit` | `Credit limit` menos `Accounts receivable`. Em branco se não houver limite definido |
 | `Uninvoiced` | Tempo faturável e despesas faturáveis do cliente que ainda não faturou. Clique para os faturar |
 | `Qty to deliver` | Mercadorias que já faturou ao cliente, mas ainda não entregou |
+| `Qty to invoice` | Mercadorias que já entregou ao cliente, mas ainda não faturou |
 | `Withholding tax receivable` | Imposto que o cliente reteve nos pagamentos e para o qual aguarda um comprovativo |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Quantos documentos de cada tipo o cliente tem. Clique num número para os ver |
 

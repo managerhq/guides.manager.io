@@ -1,7 +1,7 @@
 ---
 title: "Manager para contabilistas"
 description: "O que o Manager tem de diferente para quem já conhece as partidas dobradas, e porque foi construído assim. O razão, as contas de controlo, o fim de exercício e mais."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Se já utilizou outros programas de contabilidade, a maior parte do Manager vai parecer-lhe familiar. Algumas coisas funcionam de maneira diferente, cada uma por uma razão. Esta página explica quais são e o que ganha com elas, diz claramente onde a conceção lhe deixa trabalho e remete para os detalhes.
 
@@ -64,7 +64,13 @@ Esta etapa é deliberada. Se os custos fossem recalculados automaticamente, uma 
 
 O que lhe é pedido: execute-a regularmente, e antes de reportar. Até lá, as vendas de um item sem custo unitário lançam custo zero. Consulte [Custeio do inventário](/inventory/costing/).
 
-As quantidades são acompanhadas em duas dimensões, a propriedade e a localização física, para que as mercadorias faturadas mas ainda não entregues fiquem visíveis. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
+As quantidades são acompanhadas em duas dimensões, a propriedade e a localização física, para que as mercadorias faturadas mas ainda não entregues fiquem visíveis, tal como as mercadorias entregues mas ainda não faturadas.
+
+A propriedade acompanha a fatura, e não o movimento das mercadorias. Uma fatura de venda lança a venda e o custo das vendas. Uma nota de entrega não lança nada. Por isso, as mercadorias que entregou mas ainda não faturou continuam em `Inventory on hand` e ainda não é registado qualquer rendimento relativo a elas. Do lado das compras, as mercadorias que recebeu mas que ainda não lhe foram faturadas não estão em `Inventory on hand` e não é registada qualquer dívida a pagar.
+
+Esta simplificação é deliberada. Um único documento decide todos os lançamentos, pelo que uma nota de entrega ou um recibo de mercadorias pode ser introduzido, alterado ou omitido sem mexer no saldo de nenhuma conta, e uma empresa que nunca os use continua a ter os livros corretos.
+
+O que lhe é pedido: se uma venda tiver de ser reconhecida quando as mercadorias saem, date a fatura desse dia. `Qty to invoice` e `Qty awaiting invoice` mostram o que se movimentou sem fatura, para que o possa verificar antes de reportar. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
 
 ## A depreciação é introduzida, não programada
 

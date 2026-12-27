@@ -2,7 +2,7 @@
 title: "報價單與銷售訂單"
 navTitle: "報價單與訂單"
 description: "寄出報價單，把它轉成訂單，再轉成帳單。說明每種單據的用途，以及各種狀態的意義。"
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 報價單和訂單出現在帳單之前。兩者都不會影響您的帳務：它們記錄的是意向，而不是銷售。
 
@@ -73,15 +73,26 @@ sourceHash: "a3e31f9e1ec4"
 | `Order Amount` | 訂單的金額 |
 | `Invoice Amount` | 與訂單連結的帳單合計 |
 | `Invoice Status` | `Uninvoiced`、`Partially Invoiced`或`Invoiced` |
-| `Delivery Status` | 用於含有庫存品項的訂單：在全部開立帳單或全部出貨之前為`Pending`，之後為`Delivered` |
+| `Qty reserved` | 用於庫存品項：既尚未開立帳單、也尚未出貨的數量 |
+| `Status` | `Pending`、`Completed`或`Cancelled` |
 
-訂單在`Invoiced`而且`Delivered`時即告完成。訂單狀態與付款無關：付款是在帳單上追蹤的。
+`Status`告訴您訂單是否還需要處理：
+
+- `Pending`：訂單上還有任何庫存品項既未開立帳單、也未出貨。
+- `Completed`：訂單上的每個庫存品項都已開立帳單或已出貨，以先發生者為準。
+- `Cancelled`：您勾選了`Cancelled`。
+
+兩者之一就夠了，因為從那時起 Manager 是按客戶追蹤貨品，而不是按訂單追蹤。已開立帳單但尚未出貨的貨品顯示在`Qty to deliver`中。已出貨但尚未開立帳單的貨品顯示在`Qty to invoice`中。兩者都是`Customers`和`Inventory Items`標籤上的欄。所以`Completed`的訂單可能還有出貨或帳單沒完成，要找就到那裡找。背後的理由請參閱[為什麼這樣運作](/inventory/quantities/#why-it-works-this-way)。
+
+沒有庫存品項的訂單，在連結的帳單合計達到`Order Amount`時就是`Completed`。如果訂單同時有庫存品項和其他明細行，`Status`只跟著庫存品項走，所以也請查看`Invoice Status`。
+
+訂單狀態與付款無關：付款是在帳單上追蹤的。
 
 不會繼續進行的訂單，請勾選`Cancelled`。
 
 ### 訂單與庫存
 
-庫存品項的銷售訂單會預留這些品項。該品項的`Qty reserved`增加，`Qty available`減少，讓您看得出貨架上的庫存已經答應給別人。當您針對訂單開立帳單或出貨時，預留就會解除。請參閱 [Manager 追蹤的各種數量](/inventory/quantities/)。
+庫存品項的銷售訂單會預留這些品項。該品項的`Qty reserved`增加，`Qty available`減少，讓您看得出貨架上的庫存已經答應給別人。當您針對訂單開立帳單或出貨時，預留就會解除，貨品則移到`Qty to deliver`或`Qty to invoice`。請參閱 [Manager 追蹤的各種數量](/inventory/quantities/)。
 
 ### 為訂單的一部分開立帳單
 
@@ -91,7 +102,7 @@ sourceHash: "a3e31f9e1ec4"
 
 ### 分批交貨
 
-把訂單複製成出貨單，內容是您現在要出的貨。之後再把每張出貨單複製成帳單，或是最後就整張訂單一次開立帳單。
+把訂單複製成出貨單，內容是您現在要出的貨。之後再把每張出貨單複製成帳單，或是最後就整張訂單一次開立帳單。在那之前，您已出貨的數量會顯示在該客戶的`Qty to invoice`中。
 
 ## 小訣竅
 

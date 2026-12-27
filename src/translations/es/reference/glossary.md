@@ -1,7 +1,7 @@
 ---
 title: "Glosario"
 description: "Términos contables y términos propios de Manager, explicados cada uno en una o dos frases."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Los términos escritos con `this style` son nombres que usted ve en la pantalla de Manager.
 
@@ -163,11 +163,15 @@ Los términos escritos con `this style` son nombres que usted ve en la pantalla 
 
 **`Qty on hand`.** Las unidades que están físicamente en su poder.
 
-**`Qty owned`.** Las unidades que le pertenecen: las que tiene en su poder, más las que faltan por recibir, menos las que faltan por entregar.
+**`Qty owned`.** Las unidades que le pertenecen: las que tiene en su poder, más las que faltan por recibir, menos las que están pendientes de factura, menos las que faltan por entregar, más las que faltan por facturar.
 
 **`Qty to deliver`.** Las unidades facturadas a clientes y aún no entregadas.
 
+**`Qty to invoice`.** Las unidades entregadas a clientes y aún no facturadas.
+
 **`Qty to receive`.** Las unidades facturadas por proveedores y que aún no han llegado.
+
+**`Qty awaiting invoice`.** Las unidades que han llegado de proveedores y que estos aún no han facturado.
 
 **`Qty reserved`.** Las unidades comprometidas en órdenes de venta aún no facturadas ni entregadas.
 

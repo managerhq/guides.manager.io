@@ -2,7 +2,7 @@
 title: "Oferte de achiziție, comenzi și recipise de bunuri"
 navTitle: "Comenzi și recipise de bunuri"
 description: "Cereți prețuri furnizorilor, plasați comenzi și înregistrați sosirea bunurilor separat de factură."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Aceste trei documente însoțesc factura de achiziții. Niciunul dintre ele nu vă afectează conturile.
 
@@ -50,10 +50,20 @@ Activați `Purchase Orders`. Faceți clic pe `New Purchase Order`, introduceți 
 | `Order Amount` | Valoarea comenzii |
 | `Invoice Amount` | Totalul facturilor de achiziții legate de ea |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` sau `Invoiced` |
-| `Qty on order` | Pentru articolele de stoc: ce mai urmează să sosească |
-| `Delivery Status` | `Pending` cât timp `Qty on order` nu este zero, apoi `Delivered` |
+| `Qty on order` | Pentru articolele de stoc: ce nu a fost încă nici facturat, nici recepționat |
+| `Status` | `Pending`, `Completed` sau `Cancelled` |
 
 O comandă de achiziție pentru articole de stoc mărește `Qty on order` pentru acele articole, ceea ce vă spune că urmează să sosească stoc, înainte să comandați din nou din greșeală.
+
+`Status` vă spune dacă comanda mai are nevoie de atenție:
+
+- `Pending` cât timp vreun articol de stoc de pe ea nu a fost nici facturat, nici recepționat.
+- `Completed` de îndată ce fiecare articol de stoc de pe ea a fost fie facturat, fie recepționat, oricare dintre ele are loc mai întâi.
+- `Cancelled` dacă ați bifat `Cancelled`.
+
+Oricare dintre ele este de ajuns, pentru că din acel moment Manager urmărește bunurile pentru furnizor, nu pentru comandă. Bunurile facturate, dar încă nerecepționate apar în `Qty to receive`. Bunurile recepționate, dar încă nefacturate apar în `Qty awaiting invoice`. Amândouă sunt coloane în taburile `Suppliers` și `Inventory Items`. Așadar, o comandă cu starea `Completed` poate avea încă bunuri sau o factură care urmează să sosească, iar acolo trebuie să le căutați. Pentru motivele din spatele acestei alegeri, vedeți [De ce funcționează așa](/inventory/quantities/#why-it-works-this-way).
+
+O comandă fără articole de stoc are starea `Completed` de îndată ce facturile legate de ea însumează `Order Amount`. Dacă o comandă are atât articole de stoc, cât și alte linii, `Status` ține seama numai de articolele de stoc, așa că verificați și `Invoice Status`.
 
 Liniile unei comenzi de achiziție pot avea un `Project`. Tabul [Proiecte](/accountants/divisions-and-projects/) arată comenzile de achiziție nefacturate drept costuri angajate.
 
@@ -91,12 +101,12 @@ Activați `Goods Receipts`. Copiați din comanda de achiziție sau din factură,
 | Legături către comandă și factură | Comanda de achiziție și factura de achiziții |
 | Linii | `Item`, `Qty` |
 
-Ea mărește `Qty on hand` și reduce `Qty to receive`. Vedeți [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
+Ea mărește `Qty on hand`. Dacă furnizorul a facturat deja bunurile, reduce `Qty to receive`. Dacă nu, mărește `Qty awaiting invoice`, care scade din nou când introduceți factura de achiziții. Vedeți [Cantitățile pe care le urmărește Manager](/inventory/quantities/).
 
 ## Livrări incomplete
 
 Furnizorul trimite 80 din cele 100 comandate.
 
-1. Recipisă de bunuri pentru 80. `Qty on hand` crește cu 80.
+1. Recipisă de bunuri pentru 80. `Qty on hand` crește cu 80, iar `Qty awaiting invoice` arată 80 până când se introduce factura.
 2. Dacă facturează toate cele 100, `Qty to receive` arată 20 până sosește restul.
 3. Dacă facturează numai 80, comanda arată `Partially Invoiced`, iar `Qty on order` arată 20.

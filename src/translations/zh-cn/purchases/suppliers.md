@@ -1,7 +1,7 @@
 ---
 title: "供应商"
 description: "添加您赊购的往来企业，并跟踪您欠每一家多少钱。"
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 在 Manager 中，供应商是指给您开具发票、而您稍后才付款的一方。当场付清的东西不需要建立供应商记录：记录一笔[付款](/banking/receipts-and-payments/)并输入名称即可。
 
@@ -35,6 +35,7 @@ sourceHash: "a8b1b4b19487"
 | `Status` | 余额为零时为`Paid`，您欠对方时为`Unpaid`，对方欠您时为`Overpaid` |
 | `Available credit` | `Credit limit`减去`Accounts payable` |
 | `Qty to receive` | 供应商已开具发票但尚未到达的货物 |
+| `Qty awaiting invoice` | 已经到达但供应商尚未开具发票的货物 |
 | `Withholding tax payable` | 您从付给该供应商的款项中代扣、但尚未上缴税务机关的税款 |
 | `Purchase Invoices`、`Purchase Orders`、`Purchase Quotes`、`Debit Notes`、`Goods Receipts`、`Payments` | 每种单据各有多少张。点击可查看 |
 

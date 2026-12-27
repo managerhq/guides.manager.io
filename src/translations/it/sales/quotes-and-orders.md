@@ -2,7 +2,7 @@
 title: "Preventivi e ordini di vendita"
 navTitle: "Preventivi e ordini"
 description: "Inviare un preventivo, trasformarlo in un ordine e poi in una fattura. A che cosa serve ciascun documento e che cosa significa il suo stato."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Preventivi e ordini vengono prima della fattura. Nessuno dei due incide sulla contabilità: registrano intenzioni, non vendite.
 
@@ -73,15 +73,26 @@ Un ordine di vendita registra che il cliente si è impegnato. È utile soprattut
 | `Order Amount` | Il valore dell'ordine |
 | `Invoice Amount` | Il totale delle fatture collegate |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` o `Invoiced` |
-| `Delivery Status` | Per gli ordini con articoli di inventario: `Pending` finché tutto non è stato fatturato o consegnato, poi `Delivered` |
+| `Qty reserved` | Per gli articoli di inventario: ciò che non è ancora stato né fatturato né consegnato |
+| `Status` | `Pending`, `Completed` o `Cancelled` |
 
-Un ordine è concluso quando è `Invoiced` e `Delivered`. Gli stati dell'ordine non dicono nulla sul pagamento: quello si segue sulla fattura.
+`Status` indica se l'ordine richiede ancora attenzione:
+
+- `Pending` finché almeno un articolo di inventario dell'ordine non è stato né fatturato né consegnato.
+- `Completed` quando ogni articolo di inventario dell'ordine è stato fatturato oppure consegnato, a seconda di quale evento si verifica per primo.
+- `Cancelled` se è stato spuntato `Cancelled`.
+
+Basta una delle due cose, perché da quel momento Manager segue la merce per il cliente, non per l'ordine. La merce fatturata ma non ancora consegnata compare in `Qty to deliver`. La merce consegnata ma non ancora fatturata compare in `Qty to invoice`. Entrambe sono colonne delle schede `Customers` e `Inventory Items`. Un ordine `Completed` può quindi avere ancora una consegna o una fattura da fare, ed è lì che vanno cercate. Per le ragioni di questa scelta, vedere [Perché funziona così](/inventory/quantities/#why-it-works-this-way).
+
+Un ordine senza articoli di inventario è `Completed` quando le fatture collegate raggiungono il valore di `Order Amount`. Se un ordine ha sia articoli di inventario sia altre righe, `Status` segue soltanto gli articoli di inventario, quindi controllare anche `Invoice Status`.
+
+Gli stati dell'ordine non dicono nulla sul pagamento: quello si segue sulla fattura.
 
 Spuntare `Cancelled` su un ordine che non avrà seguito.
 
 ### Ordini e magazzino
 
-Un ordine di vendita per articoli di inventario li riserva. `Qty reserved` dell'articolo aumenta e `Qty available` diminuisce, così si vede che la merce sullo scaffale è già promessa. Quando si fattura o si consegna a fronte dell'ordine, la prenotazione viene liberata. Vedere [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
+Un ordine di vendita per articoli di inventario li riserva. `Qty reserved` dell'articolo aumenta e `Qty available` diminuisce, così si vede che la merce sullo scaffale è già promessa. Quando si fattura o si consegna a fronte dell'ordine, la prenotazione viene liberata e la merce passa in `Qty to deliver` o `Qty to invoice`. Vedere [Le quantità che Manager tiene sotto controllo](/inventory/quantities/).
 
 ### Fatturare una parte di un ordine
 
@@ -91,7 +102,7 @@ Copiare l'ordine in una fattura ed eliminare o ridurre le righe che per ora non 
 
 ### Consegnare in più volte
 
-Copiare l'ordine in un documento di trasporto per ciò che si spedisce adesso. In seguito copiare ogni documento di trasporto in una fattura, oppure fatturare l'intero ordine alla fine.
+Copiare l'ordine in un documento di trasporto per ciò che si spedisce adesso. In seguito copiare ogni documento di trasporto in una fattura, oppure fatturare l'intero ordine alla fine. Fino ad allora, ciò che è stato consegnato compare in `Qty to invoice` del cliente.
 
 ## Suggerimenti
 

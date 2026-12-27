@@ -1,7 +1,7 @@
 ---
 title: "Wasambazaji"
 description: "Ongeza biashara unazonunua kwao kwa mkopo na ufuatilie unadaiwa kiasi gani na kila moja."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Msambazaji kwenye Manager ni mtu anayekutumia ankara ambazo unazilipa baadaye. Huhitaji rekodi ya msambazaji kwa vitu unavyolipia papo hapo: rekodi [malipo](/banking/receipts-and-payments/) na uandike jina.
 
@@ -35,6 +35,7 @@ Msambazaji mwenye miamala hawezi kufutwa, kwa sababu miamala hiyo ingepoteza msa
 | `Status` | `Paid` salio likiwa sifuri, `Unpaid` unapodaiwa naye, `Overpaid` anapodaiwa na wewe |
 | `Available credit` | `Credit limit` ukitoa `Accounts payable` |
 | `Qty to receive` | Bidhaa ambazo msambazaji amezitolea ankara lakini hazijafika |
+| `Qty awaiting invoice` | Bidhaa zilizofika lakini msambazaji hajazitolea ankara |
 | `Withholding tax payable` | Kodi uliyoizuia kwenye malipo kwa msambazaji na ambayo bado unadaiwa na mamlaka ya kodi |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Idadi ya kila moja. Bofya ili kuziona |
 

@@ -2,7 +2,7 @@
 title: "採購詢價單、採購訂單與貨品入庫單"
 navTitle: "訂單與貨品入庫"
 description: "向供應商詢價、下訂單，並在帳單之外另行記錄貨品到貨。"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 這三種單據圍繞著採購帳單。它們都不會影響您的帳戶。
 
@@ -50,10 +50,20 @@ sourceHash: "a1ae255f2e3c"
 | `Order Amount` | 訂單的金額 |
 | `Invoice Amount` | 連結到它的採購帳單合計 |
 | `Invoice Status` | `Uninvoiced`、`Partially Invoiced`或`Invoiced` |
-| `Qty on order` | 用於庫存品項：還沒到貨的數量 |
-| `Delivery Status` | `Qty on order`不為零時是`Pending`，之後是`Delivered` |
+| `Qty on order` | 用於庫存品項：既還沒開帳單、也還沒收貨的數量 |
+| `Status` | `Pending`、`Completed`或`Cancelled` |
 
 庫存品項的採購訂單會增加這些品項的`Qty on order`，讓您知道貨已經在路上，不會不小心重複訂購。
+
+`Status`告訴您訂單是否還需要處理：
+
+- `Pending`：訂單上還有任何庫存品項既沒開帳單、也沒收貨。
+- `Completed`：訂單上的每個庫存品項都已經開帳單或已經收貨，以先發生者為準。
+- `Cancelled`：您勾選了`Cancelled`。
+
+兩者之一就夠了，因為從那時起 Manager 是按供應商追蹤貨品，而不是按訂單追蹤。已開帳單但還沒收到的貨品顯示在`Qty to receive`中。已收到但還沒開帳單的貨品顯示在`Qty awaiting invoice`中。兩者都是`Suppliers`和`Inventory Items`標籤上的欄。所以`Completed`的訂單可能還有貨品或帳單沒到，要找就到那裡找。背後的理由請參閱[為什麼這樣運作](/inventory/quantities/#why-it-works-this-way)。
+
+沒有庫存品項的訂單，在連結的帳單合計達到`Order Amount`時就是`Completed`。如果訂單同時有庫存品項和其他行，`Status`只跟著庫存品項走，所以也請查看`Invoice Status`。
 
 採購訂單的行可以帶有`Project`。[專案](/accountants/divisions-and-projects/)標籤會把尚未開帳單的採購訂單顯示為已承諾成本。
 
@@ -91,12 +101,12 @@ sourceHash: "a1ae255f2e3c"
 | 訂單和帳單連結 | 採購訂單和採購帳單 |
 | 各行 | `Item`、`Qty` |
 
-它會增加`Qty on hand`，並減少`Qty to receive`。請參閱[Manager 追蹤的各種數量](/inventory/quantities/)。
+它會增加`Qty on hand`。如果供應商已經為這些貨品開了帳單，它會減少`Qty to receive`。如果還沒有，它會增加`Qty awaiting invoice`，等您輸入採購帳單時再減回來。請參閱[Manager 追蹤的各種數量](/inventory/quantities/)。
 
 ## 短交
 
 供應商只送來訂購的 100 件中的 80 件。
 
-1. 貨品入庫單記 80 件。`Qty on hand`增加 80。
+1. 貨品入庫單記 80 件。`Qty on hand`增加 80，在輸入帳單之前，`Qty awaiting invoice`會顯示 80。
 2. 如果他們開了全部 100 件的帳單，在其餘貨品到貨之前，`Qty to receive`會顯示 20。
 3. 如果他們只開 80 件的帳單，訂單會顯示`Partially Invoiced`，`Qty on order`會顯示 20。

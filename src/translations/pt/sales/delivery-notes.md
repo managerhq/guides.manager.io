@@ -1,7 +1,7 @@
 ---
 title: "Notas de entrega"
 description: "Lance a saída de mercadorias das suas instalações separadamente da faturação."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Uma nota de entrega lista as mercadorias entregues a um cliente. Tem quantidades e não tem preços. Acompanha as mercadorias, e o cliente assina-a.
 
@@ -40,7 +40,7 @@ O que convém saber sobre o formulário:
 
 - `Delivery address` só é preenchido se o cliente tiver um valor em `Delivery address` na ficha dele. O Manager não recorre ao endereço de cobrança, por isso escreva o endereço se o campo estiver vazio.
 - Uma nota de entrega retira mercadorias de uma única localização de inventário. Mercadorias que saem de duas localizações precisam de duas notas de entrega.
-- É a ligação à encomenda de vendas que permite ao Manager determinar o valor de `Delivery Status` da encomenda. `Copy to` preenche as ligações por si. Se escrever uma nota de entrega de raiz, escolha a encomenda e a fatura manualmente.
+- É a ligação à encomenda de vendas que permite ao Manager libertar o valor de `Qty reserved` da encomenda e determinar o respetivo `Status`. `Copy to` preenche as ligações por si. Se escrever uma nota de entrega de raiz, escolha a encomenda e a fatura manualmente.
 - `Custom title` muda o nome do documento, por exemplo para “Lista de embalagem”.
 - Mercadorias devolvidas pelo cliente: lance uma nota de entrega com `Qty` negativa para acompanhar a [nota de crédito](/sales/credit-notes/), a não ser que a nota de crédito tenha `Also acts as delivery note` marcado.
 
@@ -49,12 +49,20 @@ O que convém saber sobre o formulário:
 Para cada item de inventário da nota:
 
 - `Qty on hand` desce.
-- `Qty to deliver` desce.
+- `Qty to deliver` desce, se as mercadorias já tiverem sido faturadas ao cliente.
+- `Qty to invoice` sobe, se não tiverem sido. Volta a descer quando as faturar.
 
-`Qty owned` não se altera: a propriedade passou para o cliente com a fatura. Isto é explicado com um exemplo interativo em [As quantidades que o Manager acompanha](/inventory/quantities/).
+`Qty owned` não se altera: a propriedade passa para o cliente com a fatura, e não com a entrega. Isto é explicado com um exemplo interativo em [As quantidades que o Manager acompanha](/inventory/quantities/).
 
 ## Ver o que ainda falta entregar
 
 - Separador `Customers`, coluna `Qty to deliver`: clique num número para ver os itens.
 - Separador `Inventory Items`, coluna `Qty to deliver`: clique num número para ver os clientes.
-- Separador `Sales Orders`, coluna `Delivery Status`.
+- Separador `Sales Orders`, coluna `Qty reserved`: mercadorias em encomendas que não foram faturadas nem entregues.
+
+## Ver o que ainda falta faturar
+
+As mercadorias que entregou antes de faturar são fáceis de esquecer. O Manager mantém-nas à vista:
+
+- Separador `Customers`, coluna `Qty to invoice`: clique num número para ver os itens.
+- Separador `Inventory Items`, coluna `Qty to invoice`: clique num número para ver os clientes.

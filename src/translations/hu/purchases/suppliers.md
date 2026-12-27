@@ -1,7 +1,7 @@
 ---
 title: "Beszállítók"
 description: "Vegye fel azokat a vállalkozásokat, amelyektől halasztott fizetéssel vásárol, és kövesse nyomon, mennyivel tartozik nekik."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 A Managerben beszállító az, aki olyan számlákat küld Önnek, amelyeket csak később fizet ki. Ahhoz, amit a helyszínen azonnal kifizet, nincs szükség beszállítói rekordra: rögzítsen egy [kifizetést](/banking/receipts-and-payments/), és írja be a nevet.
 
@@ -35,6 +35,7 @@ A `Code` mező nem csak a gyors adatbevitelt segíti: megkülönböztet két azo
 | `Status` | `Paid`, ha az egyenleg nulla; `Unpaid`, ha Ön tartozik a beszállítónak; `Overpaid`, ha a beszállító tartozik Önnek |
 | `Available credit` | A `Credit limit` és az `Accounts payable` különbsége |
 | `Qty to receive` | A beszállító által már kiszámlázott, de még meg nem érkezett áru |
+| `Qty awaiting invoice` | Már megérkezett, de a beszállító által még ki nem számlázott áru |
 | `Withholding tax payable` | A beszállítónak teljesített kifizetésekből levont adó, amellyel még tartozik az adóhatóságnak |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Hány darab van az egyes bizonylatokból. Kattintson a számra a megtekintésükhöz |
 

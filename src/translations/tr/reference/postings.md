@@ -1,7 +1,7 @@
 ---
 title: "Her işlem hangi kayıtları oluşturur"
 description: "Başvuru: vergi, stok ve yabancı para etkileri dahil, Manager'ın her belge türünden türettiği borç ve alacak kayıtları."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager belgeleri saklar ve büyük defteri onlardan türetir. Bu sayfa, her belgenin hangi kayıtları oluşturduğunu listeler. Bir belgenin etkisini öngörmek, bir rakamı açıklamak veya [API](/admin/api/) üzerinden belge oluşturan bir yazılım yazarken bu sayfadan yararlanın.
 
@@ -22,8 +22,8 @@ Bunlar niyetleri veya fiziksel hareketleri kaydeder. Hiçbir zaman bir hesap bak
 | Satış teklifi, satın alma teklifi | Yok |
 | Satış siparişi | `Qty reserved` |
 | Satın alma siparişi | `Qty on order` |
-| Sevk irsaliyesi | `Qty on hand` azalır, `Qty to deliver` azalır |
-| Mal makbuzu | `Qty on hand` artar, `Qty to receive` azalır |
+| Sevk irsaliyesi | `Qty on hand` azalır. `Qty to deliver` azalır; mallar henüz faturalanmamışsa bunun yerine `Qty to invoice` artar |
+| Mal makbuzu | `Qty on hand` artar. `Qty to receive` azalır; mallar henüz faturalanmamışsa bunun yerine `Qty awaiting invoice` artar |
 | Stok transferi | `Qty on hand` konumlar arasında yer değiştirir |
 
 Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
@@ -91,7 +91,7 @@ Seçenekler:
 | `Rounding` | Yuvarlama farkı `Rounding expense` hesabına |
 | `Withholding tax` | Kesilen tutar için B `Withholding tax receivable` (müşteri), A `Accounts receivable` |
 
-Miktarlar: `Qty owned` azalır. `Qty to deliver` artar; `Also acts as delivery note` işaretliyse bunun yerine `Qty on hand` azalır.
+Miktarlar: `Qty owned` azalır. `Qty to deliver` artar; `Also acts as delivery note` işaretliyse bunun yerine `Qty on hand` azalır. Mallar faturadan önce teslim edildiyse `Qty to invoice` azalır ve `Qty to deliver` değişmez.
 
 ### Alacak dekontu
 
@@ -145,7 +145,7 @@ Seçenekler:
 | `Freight-in` | Nakliye tutarı, değerleriyle orantılı olarak stok satırlarına eklenir |
 | `Withholding tax` | B `Accounts payable`, A `Withholding tax payable` (satıcı) |
 
-Miktarlar: `Qty owned` artar. `Qty to receive` artar; `Also acts as goods receipt` işaretliyse bunun yerine `Qty on hand` artar.
+Miktarlar: `Qty owned` artar. `Qty to receive` artar; `Also acts as goods receipt` işaretliyse bunun yerine `Qty on hand` artar. Mallar faturadan önce teslim alındıysa `Qty awaiting invoice` azalır ve `Qty to receive` değişmez.
 
 ### Borç dekontu
 

@@ -1,7 +1,7 @@
 ---
 title: "Sözlük"
 description: "Muhasebe sözcükleri ve Manager'a özgü terimler, her biri bir iki cümleyle açıklanmış olarak."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 `this style` örneğindeki gibi bu yazı biçimiyle gösterilen terimler, Manager'da ekranda gördüğünüz adlardır.
 
@@ -163,11 +163,15 @@ sourceHash: "d3977723109e"
 
 **`Qty on hand`.** Fiilen elinizde bulunan birimler.
 
-**`Qty owned`.** Size ait olan birimler: eldekiler, artı alınacaklar, eksi teslim edilecekler.
+**`Qty owned`.** Size ait olan birimler: eldekiler, artı alınacaklar, eksi fatura bekleyenler, eksi teslim edilecekler, artı faturalanacaklar.
 
 **`Qty to deliver`.** Müşterilere faturalanmış ve henüz teslim edilmemiş birimler.
 
+**`Qty to invoice`.** Müşterilere teslim edilmiş ve henüz faturalanmamış birimler.
+
 **`Qty to receive`.** Satıcılar tarafından faturalanmış ve henüz gelmemiş birimler.
+
+**`Qty awaiting invoice`.** Satıcılardan gelmiş ve henüz onlar tarafından faturalanmamış birimler.
 
 **`Qty reserved`.** Satış siparişlerinde söz verilmiş, henüz faturalanmamış veya teslim edilmemiş birimler.
 

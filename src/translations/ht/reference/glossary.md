@@ -1,7 +1,7 @@
 ---
 title: "Glosè"
 description: "Mo kontablite ak tèm ki pwòp a Manager, eksplike nan youn oswa de fraz chak."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Tèm ki ekri nan stil sa a, `this style`, se non ou wè sou ekran nan Manager.
 
@@ -163,11 +163,15 @@ Tèm ki ekri nan stil sa a, `this style`, se non ou wè sou ekran nan Manager.
 
 **`Qty on hand`.** Inite ki fizikman nan men ou.
 
-**`Qty owned`.** Inite ki pou ou: sa ki nan men ou, plis sa ou gen pou resevwa, mwens sa ou gen pou livre.
+**`Qty owned`.** Inite ki pou ou: sa ki nan men ou, plis sa ou gen pou resevwa, mwens sa k ap tann fakti, mwens sa ou gen pou livre, plis sa ou gen pou faktire.
 
 **`Qty to deliver`.** Inite ou faktire kliyan men ou poko remèt.
 
+**`Qty to invoice`.** Inite ou remèt kliyan men ou poko faktire.
+
 **`Qty to receive`.** Inite founisè faktire ou men ki poko rive.
+
+**`Qty awaiting invoice`.** Inite ki rive soti nan men founisè men yo poko faktire ou.
 
 **`Qty reserved`.** Inite ou pwomèt sou kòmann vant ki poko faktire ni livre.
 

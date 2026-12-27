@@ -2,7 +2,7 @@
 title: "Penawaran penjualan dan pesanan penjualan"
 navTitle: "Penawaran dan pesanan"
 description: "Kirim penawaran, ubah menjadi pesanan lalu menjadi faktur. Kegunaan setiap dokumen dan arti statusnya."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Penawaran dan pesanan mendahului faktur. Keduanya tidak memengaruhi pembukuan Anda: yang dicatat adalah niat, bukan penjualan.
 
@@ -73,15 +73,26 @@ Pesanan penjualan mencatat bahwa pelanggan sudah berkomitmen. Dokumen ini paling
 | `Order Amount` | Nilai pesanan |
 | `Invoice Amount` | Total faktur yang ditautkan ke pesanan itu |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced`, atau `Invoiced` |
-| `Delivery Status` | Untuk pesanan berisi item persediaan: `Pending` sampai semuanya sudah difakturkan atau dikirim, lalu `Delivered` |
+| `Qty reserved` | Untuk item persediaan: yang belum difakturkan dan belum dikirim |
+| `Status` | `Pending`, `Completed`, atau `Cancelled` |
 
-Sebuah pesanan selesai ketika statusnya `Invoiced` dan `Delivered`. Status pesanan tidak mengatakan apa pun tentang pembayaran: pembayaran dipantau pada faktur.
+`Status` memberi tahu Anda apakah pesanan masih perlu diperhatikan:
+
+- `Pending` selama masih ada item persediaan di dalamnya yang belum difakturkan dan belum dikirim.
+- `Completed` begitu setiap item persediaan di dalamnya sudah difakturkan atau dikirim, mana pun yang lebih dulu.
+- `Cancelled` jika Anda mencentang `Cancelled`.
+
+Salah satu saja sudah cukup, karena sejak saat itu Manager mencatat barangnya untuk pelanggan, bukan untuk pesanan. Barang yang sudah difakturkan tetapi belum dikirim tampil di `Qty to deliver`. Barang yang sudah dikirim tetapi belum difakturkan tampil di `Qty to invoice`. Keduanya adalah kolom pada tab `Customers` dan `Inventory Items`. Jadi, pesanan berstatus `Completed` masih bisa menunggu pengiriman atau faktur, dan di sanalah tempat mencarinya. Untuk alasan di baliknya, lihat [Mengapa cara kerjanya seperti ini](/inventory/quantities/#why-it-works-this-way).
+
+Pesanan tanpa item persediaan berstatus `Completed` begitu faktur-faktur yang tertaut berjumlah sebesar `Order Amount`. Jika pesanan memuat item persediaan dan juga baris lain, `Status` hanya mengikuti item persediaan, jadi periksa juga `Invoice Status`.
+
+Status pesanan tidak mengatakan apa pun tentang pembayaran: pembayaran dipantau pada faktur.
 
 Centang `Cancelled` pada pesanan yang tidak jadi dilanjutkan.
 
 ### Pesanan dan stok
 
-Pesanan penjualan untuk item persediaan mencadangkan barang tersebut. `Qty reserved` item itu bertambah dan `Qty available` berkurang, sehingga Anda dapat melihat bahwa stok di rak sudah dijanjikan. Ketika Anda membuat faktur atau mengirim barang atas pesanan itu, pencadangannya dilepas. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
+Pesanan penjualan untuk item persediaan mencadangkan barang tersebut. `Qty reserved` item itu bertambah dan `Qty available` berkurang, sehingga Anda dapat melihat bahwa stok di rak sudah dijanjikan. Ketika Anda membuat faktur atau mengirim barang atas pesanan itu, pencadangannya dilepas, dan barangnya pindah ke `Qty to deliver` atau `Qty to invoice`. Lihat [Kuantitas yang dicatat Manager](/inventory/quantities/).
 
 ### Membuat faktur untuk sebagian pesanan
 
@@ -91,7 +102,7 @@ Salin pesanan menjadi faktur, lalu hapus atau kurangi baris yang belum Anda tagi
 
 ### Mengirim bertahap
 
-Salin pesanan menjadi surat jalan untuk barang yang Anda kirim sekarang. Nanti salin setiap surat jalan menjadi faktur, atau buat faktur untuk seluruh pesanan di akhir.
+Salin pesanan menjadi surat jalan untuk barang yang Anda kirim sekarang. Nanti salin setiap surat jalan menjadi faktur, atau buat faktur untuk seluruh pesanan di akhir. Sampai saat itu, yang sudah Anda kirim tampil di `Qty to invoice` pelanggan tersebut.
 
 ## Kiat
 

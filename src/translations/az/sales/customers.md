@@ -1,7 +1,7 @@
 ---
 title: "Alıcılar"
 description: "Nisyə satış etdiyiniz şəxsləri və təşkilatları əlavə edin, hər birinin nə qədər borclu olduğunu görün və onlara hesabat göndərin."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Manager-də alıcı sizin faktura göndərdiyiniz və sonradan ödəyən şəxsdir. Yerindəcə ödəyən şəxs üçün alıcı kartı lazım deyil: [mədaxil](/banking/receipts-and-payments/) qeyd edin və onun adını yazın.
 
@@ -49,6 +49,7 @@ Sütunları seçmək üçün `Edit columns` düyməsindən istifadə edin. Ən f
 | `Available credit` | `Credit limit` çıxılsın `Accounts receivable`. Limit təyin edilməyibsə boş qalır |
 | `Uninvoiced` | Alıcı üçün hələ faktura yazmadığınız ödənişli iş vaxtı və alıcı tərəfindən qarşılanan xərclər. Faktura yazmaq üçün klikləyin |
 | `Qty to deliver` | Alıcıya faktura yazdığınız, lakin hələ çatdırmadığınız mallar |
+| `Qty to invoice` | Alıcıya çatdırdığınız, lakin hələ faktura yazmadığınız mallar |
 | `Withholding tax receivable` | Alıcının ödənişlərdən tutduğu və haqqında arayış gözlədiyiniz vergi |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Alıcının hər sənəd növündən neçəsi var. Onları görmək üçün rəqəmə klikləyin |
 

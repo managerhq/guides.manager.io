@@ -2,7 +2,7 @@
 title: "销售报价和销售订单"
 navTitle: "报价和订单"
 description: "发出报价，把它转为订单，再转为发票。每种单据的用途及其状态的含义。"
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 报价和订单都在发票之前。两者都不影响您的账目：它们记录的是意向，不是销售。
 
@@ -73,15 +73,26 @@ sourceHash: "a3e31f9e1ec4"
 | `Order Amount` | 订单的金额 |
 | `Invoice Amount` | 与它关联的发票的合计 |
 | `Invoice Status` | `Uninvoiced`、`Partially Invoiced`或`Invoiced` |
-| `Delivery Status` | 用于含库存物品的订单：全部开票或交付之前为`Pending`，之后为`Delivered` |
+| `Qty reserved` | 用于库存物品：既未开票也未交货的数量 |
+| `Status` | `Pending`、`Completed`或`Cancelled` |
 
-订单在`Invoiced`且`Delivered`时即告完成。订单状态不反映付款情况：付款在发票上跟踪。
+`Status`告诉您订单是否还需要关注：
+
+- 只要订单上还有库存物品既未开票也未交货，就是`Pending`。
+- 订单上的每个库存物品都已开票或已交货（以先发生者为准）之后，就是`Completed`。
+- 如果您勾选了`Cancelled`，就是`Cancelled`。
+
+两者之一就足够，因为从那时起 Manager 按客户而不是按订单跟踪货物。已开票但尚未交货的货物显示在`Qty to deliver`中。已交货但尚未开票的货物显示在`Qty to invoice`中。两者都是`Customers`和`Inventory Items`标签页上的列。所以`Completed`的订单仍可能有交货或发票未完成，而那里就是查找它们的地方。其中的原因，参见[为什么这样设计](/inventory/quantities/#why-it-works-this-way)。
+
+不含库存物品的订单，在与它关联的发票合计达到`Order Amount`之后就是`Completed`。如果订单既有库存物品又有其他行，`Status`只看库存物品，所以还要查看`Invoice Status`。
+
+订单状态不反映付款情况：付款在发票上跟踪。
 
 对不再执行的订单，请勾选`Cancelled`。
 
 ### 订单和库存
 
-含库存物品的销售订单会预留这些物品。该物品的`Qty reserved`增加，`Qty available`减少，这样您就能看出货架上的库存已经许给了别人。您针对订单开票或交货时，预留即被释放。参见[Manager 跟踪的各种数量](/inventory/quantities/)。
+含库存物品的销售订单会预留这些物品。该物品的`Qty reserved`增加，`Qty available`减少，这样您就能看出货架上的库存已经许给了别人。您针对订单开票或交货时，预留即被释放，货物转到`Qty to deliver`或`Qty to invoice`。参见[Manager 跟踪的各种数量](/inventory/quantities/)。
 
 ### 为订单的一部分开票
 
@@ -91,7 +102,7 @@ sourceHash: "a3e31f9e1ec4"
 
 ### 分批交货
 
-把订单复制为交货单，只保留这次发出的货物。以后可以把每张交货单复制为发票，也可以在最后为整个订单开票。
+把订单复制为交货单，只保留这次发出的货物。以后可以把每张交货单复制为发票，也可以在最后为整个订单开票。在此之前，您已交货的数量显示在该客户的`Qty to invoice`中。
 
 ## 提示
 

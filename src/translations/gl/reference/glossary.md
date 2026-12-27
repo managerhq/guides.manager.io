@@ -1,7 +1,7 @@
 ---
 title: "Glosario"
 description: "Palabras de contabilidade e termos propios de Manager, explicados cada un nunha ou dúas frases."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Os termos en `this style` son nomes que ves na pantalla de Manager.
 
@@ -43,11 +43,15 @@ Os termos en `this style` son nomes que ves na pantalla de Manager.
 
 **`Qty on hand`.** As unidades que tes fisicamente no teu poder (en existencia). Manager dálle en galego o mesmo nome, «Cantidade dispoñible», que á cantidade que aínda podes vender, que aparece máis abaixo.
 
-**`Qty owned`.** As unidades que che pertencen: as que tes fisicamente, máis as que están por recibir, menos as que están por entregar.
+**`Qty owned`.** As unidades que che pertencen: as que tes fisicamente, máis as que están por recibir, menos as que están pendentes de factura, menos as que están por entregar, máis as que están por facturar.
 
 **`Qty to deliver`.** As unidades facturadas aos clientes e aínda non entregadas.
 
+**`Qty to invoice`.** As unidades entregadas aos clientes e aínda non facturadas.
+
 **`Qty to receive`.** As unidades facturadas polos provedores e que aínda non chegaron.
+
+**`Qty awaiting invoice`.** As unidades que chegaron dos provedores e que eles aínda non facturaron.
 
 **`Qty reserved`.** As unidades comprometidas en pedidos de venda aínda non facturados nin entregados.
 

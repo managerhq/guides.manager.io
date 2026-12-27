@@ -2,7 +2,7 @@
 title: "Alış təklifləri, sifarişlər və mal-material mədaxilləri"
 navTitle: "Sifarişlər və mal-material mədaxilləri"
 description: "Təchizatçılardan qiymət soruşun, sifariş verin və malların gəlişini fakturadan ayrı qeydə alın."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Bu üç sənəd alış fakturasının ətrafında dayanır. Onların heç biri hesablarınıza təsir etmir.
 
@@ -50,10 +50,20 @@ Təchizatçı cavab verəndə ya sorğunu redaktə edin, `Request for quotation`
 | `Order Amount` | Sifarişin dəyəri |
 | `Invoice Amount` | Sifarişlə əlaqələndirilmiş alış fakturalarının cəmi |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` və ya `Invoiced` |
-| `Qty on order` | Mal-materiallar üçün: hələ gəlməli olan miqdar |
-| `Delivery Status` | `Qty on order` sıfır olmayana qədər `Pending`, sonra `Delivered` |
+| `Qty on order` | Mal-materiallar üçün: hələ nə faktura yazılmış, nə də qəbul edilmiş miqdar |
+| `Status` | `Pending`, `Completed` və ya `Cancelled` |
 
 Mal-materiallar üzrə alış sifarişi həmin mal-materialların `Qty on order` göstəricisini artırır. Beləcə malın yolda olduğunu bilirsiniz və səhvən təkrar sifariş vermirsiniz.
+
+`Status` sifarişin hələ diqqət tələb edib-etmədiyini göstərir:
+
+- `Pending`: sifarişdəki hər hansı mal-materiala nə faktura yazılıb, nə də o qəbul edilib.
+- `Completed`: sifarişdəki hər mal-materiala ya faktura yazılıb, ya da o qəbul edilib, hansı əvvəl baş verirsə.
+- `Cancelled`: `Cancelled` xanasını işarələmisiniz.
+
+İkisindən biri kifayətdir, çünki bundan sonra Manager malları sifariş üzrə deyil, təchizatçı üzrə izləyir. Faktura yazılmış, lakin hələ qəbul edilməmiş mallar `Qty to receive` sütununda görünür. Qəbul edilmiş, lakin hələ faktura yazılmamış mallar `Qty awaiting invoice` sütununda görünür. Hər ikisi `Suppliers` və `Inventory Items` tablarındakı sütunlardır. Deməli, `Completed` vəziyyətində olan sifariş üzrə hələ mal və ya faktura gələ bilər və bunu məhz orada axtarmaq lazımdır. Bunun səbəbləri üçün bax: [Niyə belə işləyir](/inventory/quantities/#why-it-works-this-way).
+
+Mal-materialı olmayan sifariş onunla əlaqələndirilmiş fakturaların cəmi `Order Amount` məbləğinə çatan kimi `Completed` olur. Sifarişdə həm mal-materiallar, həm də başqa sətirlər varsa, `Status` yalnız mal-materiallara əsaslanır, ona görə `Invoice Status` sütununa da baxın.
 
 Alış sifarişinin sətirlərində `Project` göstərilə bilər. [Layihələr](/accountants/divisions-and-projects/) tabı faktura yazılmamış alış sifarişlərini öhdəlik götürülmüş xərclər kimi göstərir.
 
@@ -91,12 +101,12 @@ Mal-material mədaxillərindən istifadə etmək istəmirsinizsə, alış faktur
 | Sifariş və faktura əlaqələri | Alış sifarişi və alış fakturası |
 | Sətirlər | `Item`, `Qty` |
 
-O, `Qty on hand` göstəricisini artırır və `Qty to receive` göstəricisini azaldır. Bax: [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
+O, `Qty on hand` göstəricisini artırır. Təchizatçı mallara artıq faktura yazıbsa, `Qty to receive` göstəricisini azaldır. Yazmayıbsa, `Qty awaiting invoice` göstəricisini artırır və siz alış fakturasını daxil edəndə o, yenidən azalır. Bax: [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
 
 ## Natamam çatdırılmalar
 
 Təchizatçı sifariş edilmiş 100 ədəddən 80-ni göndərir.
 
-1. 80 ədəd üçün mal-material mədaxili. `Qty on hand` 80 artır.
+1. 80 ədəd üçün mal-material mədaxili. `Qty on hand` 80 artır, `Qty awaiting invoice` isə faktura daxil edilənə qədər 80 göstərir.
 2. Təchizatçı 100-ün hamısına faktura yazırsa, qalanı gələnə qədər `Qty to receive` 20 göstərir.
 3. Yalnız 80-ə faktura yazırsa, sifariş `Partially Invoiced` statusunu, `Qty on order` isə 20 göstərir.

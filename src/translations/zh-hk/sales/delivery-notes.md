@@ -1,7 +1,7 @@
 ---
 title: "送貨單"
 description: "把貨品離開你處所的記錄與開出發票分開處理。"
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 送貨單列出交給客戶的貨品。上面有數量，沒有價格。它隨貨品一併送出，由客戶簽收。
 
@@ -40,7 +40,7 @@ sourceHash: "59d324a9d52e"
 
 - 只有在客戶記錄中填有`Delivery address`時，`Delivery address`才會自動填入。Manager 不會改用賬單地址代替，所以如果欄位是空白的，請自行輸入地址。
 - 一張送貨單只能從一個存貨位置取貨。貨品由兩個位置送出，便需要兩張送貨單。
-- Manager 是靠與銷售訂單的連結來得出訂單的`Delivery Status`的。`Copy to`會替你填好這些連結。如果你從頭輸入一張送貨單，請自行選擇訂單和發票。
+- Manager 是靠與銷售訂單的連結來解除訂單的`Qty reserved`，並得出訂單的`Status`的。`Copy to`會替你填好這些連結。如果你從頭輸入一張送貨單，請自行選擇訂單和發票。
 - `Custom title`可為文件改名，例如改為「裝箱單」。
 - 客戶退回貨品時：輸入一張`Qty`為負數的送貨單，配合[應付折讓通知書](/sales/credit-notes/)（即發給客戶的貸項通知單）使用；如果應付折讓通知書已剔選`Also acts as delivery note`，則不用這樣做。
 
@@ -49,12 +49,20 @@ sourceHash: "59d324a9d52e"
 送貨單上的每個存貨項目：
 
 - `Qty on hand`減少。
-- `Qty to deliver`減少。
+- `Qty to deliver`減少，如果已就這些貨品向客戶開出發票。
+- `Qty to invoice`增加，如果還未開出。到你向客戶開出發票時，它會再減少。
 
-`Qty owned`不變：擁有權已隨發票轉移給客戶。[Manager 記錄的各種數量](/inventory/quantities/)用一個可以親手試用的例子解釋了這一點。
+`Qty owned`不變：擁有權是隨發票轉移給客戶的，不是隨送貨轉移。[Manager 記錄的各種數量](/inventory/quantities/)用一個可以親手試用的例子解釋了這一點。
 
 ## 查看還有甚麼尚未送出
 
 - `Customers`標籤頁的`Qty to deliver`欄：按一下數字可查看有關項目。
 - `Inventory Items`標籤頁的`Qty to deliver`欄：按一下數字可查看有關客戶。
-- `Sales Orders`標籤頁的`Delivery Status`欄。
+- `Sales Orders`標籤頁的`Qty reserved`欄：訂單上既未開出發票又未送貨的貨品。
+
+## 查看還有甚麼尚未開出發票
+
+未開發票就先送出的貨品很容易忘記。Manager 會讓你一直看到它們：
+
+- `Customers`標籤頁的`Qty to invoice`欄：按一下數字可查看有關項目。
+- `Inventory Items`標籤頁的`Qty to invoice`欄：按一下數字可查看有關客戶。

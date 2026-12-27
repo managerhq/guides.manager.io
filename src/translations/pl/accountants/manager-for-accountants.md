@@ -1,7 +1,7 @@
 ---
 title: "Manager dla księgowych"
 description: "Czym Manager różni się od innych programów, jeśli znasz już zasadę podwójnego zapisu, i dlaczego jest tak zbudowany. Księga główna, konta kontrolne, koniec roku i nie tylko."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Jeśli znasz inne programy księgowe, większość Managera będzie wyglądać znajomo. Kilka rzeczy działa inaczej, każda z konkretnego powodu. Ta strona wyjaśnia, jakie to rzeczy i co dzięki nim zyskujesz, mówi otwarcie, gdzie takie rozwiązanie zostawia pracę Tobie, i odsyła do szczegółów.
 
@@ -64,7 +64,13 @@ To celowy krok. Gdyby koszty były przeliczane automatycznie, zakup wprowadzony 
 
 Czego to od Ciebie wymaga: uruchamiaj tę funkcję regularnie i przed sporządzeniem sprawozdań. Dopóki tego nie zrobisz, sprzedaż pozycji bez kosztu jednostkowego księguje koszt zerowy. Zobacz [Wycena zapasów](/inventory/costing/).
 
-Ilości są śledzone w dwóch wymiarach, własności i fizycznej lokalizacji, dzięki czemu widać towary zafakturowane, ale niewydane. Zobacz [Ilości śledzone przez Managera](/inventory/quantities/).
+Ilości są śledzone w dwóch wymiarach, własności i fizycznej lokalizacji, dzięki czemu widać towary zafakturowane, ale niewydane, a także towary wydane, ale niezafakturowane.
+
+Własność podąża za fakturą, a nie za ruchem towaru. Faktura sprzedaży księguje sprzedaż i koszt własny sprzedaży. List przewozowy nie księguje niczego. Towary wydane, ale niezafakturowane, pozostają więc na koncie `Inventory on hand` i nie jest jeszcze dla nich ujmowany żaden przychód. Po stronie zakupów towary odebrane, na które nie masz jeszcze faktury, nie znajdują się na koncie `Inventory on hand` i nie jest ujmowane żadne zobowiązanie.
+
+To celowe uproszczenie. O każdym księgowaniu decyduje jeden dokument, więc list przewozowy lub odbiór towaru można wprowadzić, zmienić albo pominąć bez zmiany salda jakiegokolwiek konta, a firma, która nigdy ich nie używa, nadal ma prawidłowe księgi.
+
+Czego to od Ciebie wymaga: jeśli sprzedaż trzeba ująć w chwili, gdy towar wychodzi, wystaw fakturę z datą tego dnia. Kolumny `Qty to invoice` i `Qty awaiting invoice` pokazują, co przemieściło się bez faktury, więc możesz to sprawdzić przed sporządzeniem sprawozdań. Zobacz [Ilości śledzone przez Managera](/inventory/quantities/).
 
 ## Amortyzację się wprowadza, nie planuje
 

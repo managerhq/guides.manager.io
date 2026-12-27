@@ -1,7 +1,7 @@
 ---
 title: "Dobavitelji"
 description: "Dodajte podjetja, pri katerih kupujete na odlog plačila, in spremljajte, koliko dolgujete vsakemu od njih."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Dobavitelj je v Managerju nekdo, ki vam pošilja račune, ki jih plačate pozneje. Za stvari, ki jih plačate takoj, zapisa o dobavitelju ne potrebujete: zabeležite [plačilo](/banking/receipts-and-payments/) in vpišite ime.
 
@@ -35,6 +35,7 @@ Dobavitelja s transakcijami ni mogoče izbrisati, ker bi transakcije ostale brez
 | `Status` | `Paid`, ko je saldo nič, `Unpaid`, ko mu dolgujete, `Overpaid`, ko on dolguje vam |
 | `Available credit` | `Credit limit` minus `Accounts payable` |
 | `Qty to receive` | Blago, ki ga je dobavitelj zaračunal, vendar še ni prispelo |
+| `Qty awaiting invoice` | Blago, ki je prispelo, vendar ga dobavitelj še ni zaračunal |
 | `Withholding tax payable` | Davek, ki ste ga odtegnili od plačil dobavitelju in ga še dolgujete davčnemu organu |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Koliko je posameznih dokumentov. Kliknite, da jih vidite |
 

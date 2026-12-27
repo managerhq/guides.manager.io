@@ -1,7 +1,7 @@
 ---
 title: "Kliyan"
 description: "Ajoute moun ak biznis ou vann a kredi, li sa chak kliyan dwe ou, epi voye etadkont."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Nan Manager, yon kliyan se yon moun ou voye fakti ba li epi ki peye pita. Ou pa bezwen yon fich kliyan pou yon moun ki peye sou plas: anrejistre yon [resi](/banking/receipts-and-payments/) epi tape non li.
 
@@ -49,6 +49,7 @@ Sèvi ak `Edit columns` pou chwazi kolòn yo. Men sa ki pi itil yo:
 | `Available credit` | `Credit limit` mwens `Accounts receivable`. Li vid si pa gen limit ki fikse |
 | `Uninvoiced` | Tan faktirab ak depans faktirab pou kliyan an ou poko faktire. Klike pou faktire yo |
 | `Qty to deliver` | Machandiz ou faktire bay kliyan an men ou poko livre |
+| `Qty to invoice` | Machandiz ou livre bay kliyan an men ou poko faktire |
 | `Withholding tax receivable` | Taks kliyan an te kenbe sou peman yo, epi w ap tann yon sètifika pou li |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Konbyen nan chak kliyan an genyen. Klike sou yon chif pou wè yo |
 

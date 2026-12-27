@@ -1,7 +1,7 @@
 ---
 title: "Müşteriler"
 description: "Vadeli satış yaptığınız kişi ve işletmeleri ekleyin, her birinin borcunu okuyun ve hesap ekstresi gönderin."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Manager'da müşteri, fatura gönderdiğiniz ve daha sonra ödeme yapan kişidir. Hemen ödeme yapan biri için müşteri kaydına ihtiyacınız yoktur: bir [tahsilat](/banking/receipts-and-payments/) kaydedin ve adını yazın.
 
@@ -49,6 +49,7 @@ Sütunları seçmek için `Edit columns` düğmesini kullanın. En yararlı olan
 | `Available credit` | `Credit limit` eksi `Accounts receivable`. Limit belirlenmemişse boştur |
 | `Uninvoiced` | Müşteri için henüz faturalamadığınız faturalanabilir süre ve faturalandırılabilir giderler. Faturalamak için tıklayın |
 | `Qty to deliver` | Müşteriye faturaladığınız ama henüz teslim etmediğiniz mallar |
+| `Qty to invoice` | Müşteriye teslim ettiğiniz ama henüz faturalamadığınız mallar |
 | `Withholding tax receivable` | Müşterinin ödemelerden kestiği ve belgesini beklediğiniz vergi |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Müşterinin her birinden kaç tane olduğu. Görmek için sayıya tıklayın |
 

@@ -2,7 +2,7 @@
 title: "Satış teklifleri ve satış siparişleri"
 navTitle: "Teklifler ve siparişler"
 description: "Bir teklif gönderin, onu siparişe, sonra da faturaya dönüştürün. Her belgenin ne işe yaradığı ve durumunun ne anlama geldiği."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Teklifler ve siparişler faturadan önce gelir. Hiçbiri hesaplarınızı etkilemez: satışları değil, niyetleri kaydederler.
 
@@ -73,15 +73,26 @@ Satış siparişi, müşterinin taahhütte bulunduğunu kaydeder. En çok, sipar
 | `Order Amount` | Siparişin değeri |
 | `Invoice Amount` | Siparişe bağlı faturaların toplamı |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` veya `Invoiced` |
-| `Delivery Status` | Envanter ürünü içeren siparişler için: her şey faturalanana veya teslim edilene kadar `Pending`, sonra `Delivered` |
+| `Qty reserved` | Envanter ürünleri için: henüz ne faturalanmış ne de teslim edilmiş olan miktar |
+| `Status` | `Pending`, `Completed` veya `Cancelled` |
 
-Bir sipariş, `Invoiced` ve `Delivered` olduğunda tamamlanmıştır. Sipariş durumları ödeme hakkında hiçbir şey söylemez: ödeme faturada izlenir.
+`Status`, siparişin hâlâ ilgi gerektirip gerektirmediğini söyler:
+
+- Üzerindeki herhangi bir envanter ürünü ne faturalanmış ne de teslim edilmişse `Pending`.
+- Üzerindeki her envanter ürünü faturalandığında veya teslim edildiğinde, hangisi önce gerçekleşirse, `Completed`.
+- `Cancelled` kutusunu işaretlediyseniz `Cancelled`.
+
+İkisinden biri yeterlidir, çünkü o andan itibaren Manager malları sipariş için değil, müşteri için izler. Faturalanmış ama henüz teslim edilmemiş mallar `Qty to deliver` sütununda görünür. Teslim edilmiş ama henüz faturalanmamış mallar `Qty to invoice` sütununda görünür. İkisi de `Customers` ve `Inventory Items` sekmelerindeki sütunlardır. Yani `Completed` durumundaki bir siparişin hâlâ yapılacak teslimatı veya kesilecek faturası olabilir ve bunun için bakılacak yer orasıdır. Bunun nedenleri için bkz. [Neden böyle çalışır](/inventory/quantities/#why-it-works-this-way).
+
+Envanter ürünü içermeyen bir sipariş, bağlı faturalarının toplamı `Order Amount` tutarına ulaştığında `Completed` olur. Bir siparişte hem envanter ürünleri hem de başka satırlar varsa `Status` yalnızca envanter ürünlerini izler; bu yüzden `Invoice Status` sütununa da bakın.
+
+Sipariş durumları ödeme hakkında hiçbir şey söylemez: ödeme faturada izlenir.
 
 Gerçekleşmeyecek bir siparişte `Cancelled` kutusunu işaretleyin.
 
 ### Siparişler ve stok
 
-Envanter ürünleri için verilen bir satış siparişi onları rezerve eder. Ürünün `Qty reserved` değeri artar, `Qty available` değeri azalır; böylece raftaki stokun zaten söz verilmiş olduğunu görebilirsiniz. Siparişe karşılık fatura kestiğinizde veya teslimat yaptığınızda rezervasyon kalkar. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
+Envanter ürünleri için verilen bir satış siparişi onları rezerve eder. Ürünün `Qty reserved` değeri artar, `Qty available` değeri azalır; böylece raftaki stokun zaten söz verilmiş olduğunu görebilirsiniz. Siparişe karşılık fatura kestiğinizde veya teslimat yaptığınızda rezervasyon kalkar ve mallar `Qty to deliver` veya `Qty to invoice` sütununa geçer. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
 
 ### Siparişin bir kısmını faturalama
 
@@ -91,7 +102,7 @@ Siparişi bir faturaya kopyalayın ve henüz faturalamadığınız satırları s
 
 ### Aşamalı teslimat
 
-Siparişi, şimdi sevk ettikleriniz için bir sevk irsaliyesine kopyalayın. Daha sonra her sevk irsaliyesini bir faturaya kopyalayın veya en sonda siparişin tamamını faturalayın.
+Siparişi, şimdi sevk ettikleriniz için bir sevk irsaliyesine kopyalayın. Daha sonra her sevk irsaliyesini bir faturaya kopyalayın veya en sonda siparişin tamamını faturalayın. O zamana kadar teslim ettikleriniz müşterinin `Qty to invoice` sütununda görünür.
 
 ## İpuçları
 

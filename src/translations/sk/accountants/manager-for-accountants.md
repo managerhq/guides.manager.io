@@ -1,7 +1,7 @@
 ---
 title: "Manager pre účtovníkov"
 description: "Čím sa Manager líši, ak už podvojné účtovníctvo ovládate, a prečo je tak navrhnutý. Hlavná kniha, kontrolné účty, koniec roka a ďalšie."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Ak ste už pracovali s inými účtovnými programami, väčšina Managera vám bude povedomá. Niekoľko vecí funguje inak a každá má svoj dôvod. Táto stránka vysvetľuje, ktoré to sú a čo vám prinášajú, otvorene hovorí, kde tento návrh necháva prácu na vás, a odkazuje na podrobnosti.
 
@@ -64,7 +64,13 @@ Je to zámerný krok. Keby sa obstarávacie ceny prepočítavali automaticky, sp
 
 Čo sa od vás žiada: spúšťajte ju pravidelne a pred zostavením výkazov. Kým to neurobíte, predaje položky bez jednotkovej obstarávacej ceny účtujú nulové náklady. Pozrite si [Oceňovanie zásob](/inventory/costing/).
 
-Množstvá sa sledujú v dvoch rozmeroch, vo vlastníctve a vo fyzickom umiestnení, takže je vidieť tovar, ktorý bol vyfakturovaný, ale nebol dodaný. Pozrite si [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
+Množstvá sa sledujú v dvoch rozmeroch, vo vlastníctve a vo fyzickom umiestnení, takže je vidieť tovar, ktorý bol vyfakturovaný, ale nebol dodaný, a rovnako aj tovar, ktorý bol dodaný, ale nebol vyfakturovaný.
+
+Vlastníctvo sa riadi faktúrou, nie pohybom tovaru. Predajná faktúra účtuje predaj a náklady na predaj. Dodací list neúčtuje nič. Tovar, ktorý ste dodali, ale nevyfakturovali, preto zostáva na účte `Inventory on hand` a zatiaľ sa zaň nezaznamená žiadny výnos. Na strane nákupov tovar, ktorý ste prijali, ale ešte vám nebol vyfakturovaný, nie je na účte `Inventory on hand` a nezaznamená sa žiadny záväzok.
+
+Je to zámerné zjednodušenie. O každom zaúčtovaní rozhoduje jeden doklad, takže dodací list alebo príjemku možno zadať, zmeniť alebo vynechať bez toho, aby sa pohol zostatok niektorého účtu, a firma, ktorá ich nikdy nepoužíva, má aj tak správne účtovníctvo.
+
+Čo sa od vás žiada: ak sa má predaj vykázať vtedy, keď tovar odchádza, datujte faktúru týmto dňom. `Qty to invoice` a `Qty awaiting invoice` ukazujú, čo sa pohlo bez faktúry, takže si to môžete skontrolovať pred zostavením výkazov. Pozrite si [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
 
 ## Odpisy sa zadávajú, neplánujú sa
 

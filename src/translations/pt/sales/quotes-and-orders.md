@@ -2,7 +2,7 @@
 title: "Orçamentos de vendas e encomendas de vendas"
 navTitle: "Orçamentos e encomendas"
 description: "Envie um orçamento, transforme-o numa encomenda e depois numa fatura. Para que serve cada documento e o que significa o seu estado."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Os orçamentos e as encomendas vêm antes da fatura. Nenhum deles afeta as suas contas: indicam intenções, não vendas.
 
@@ -73,15 +73,26 @@ Uma encomenda de vendas indica que o cliente se comprometeu. É mais útil quand
 | `Order Amount` | O valor da encomenda |
 | `Invoice Amount` | O total das faturas ligadas a ela |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ou `Invoiced` |
-| `Delivery Status` | Para encomendas com itens de inventário: `Pending` até tudo ter sido faturado ou entregue, depois `Delivered` |
+| `Qty reserved` | Para itens de inventário: o que ainda não foi faturado nem entregue |
+| `Status` | `Pending`, `Completed` ou `Cancelled` |
 
-Uma encomenda está concluída quando está `Invoiced` e `Delivered`. Os estados da encomenda não dizem nada sobre o pagamento: esse é acompanhado na fatura.
+`Status` indica-lhe se a encomenda ainda precisa de atenção:
+
+- `Pending` enquanto houver nela algum item de inventário que não foi faturado nem entregue.
+- `Completed` assim que todos os itens de inventário nela tiverem sido faturados ou entregues, o que acontecer primeiro.
+- `Cancelled` se marcou `Cancelled`.
+
+Qualquer um dos dois basta, porque a partir daí o Manager acompanha as mercadorias para o cliente, e não para a encomenda. As mercadorias faturadas mas ainda não entregues aparecem em `Qty to deliver`. As mercadorias entregues mas ainda não faturadas aparecem em `Qty to invoice`. Ambas são colunas dos separadores `Customers` e `Inventory Items`. Assim, uma encomenda `Completed` pode ainda ter uma entrega ou uma fatura por chegar, e é aí que as deve procurar. Para conhecer as razões, consulte [Porque funciona assim](/inventory/quantities/#why-it-works-this-way).
+
+Uma encomenda sem itens de inventário fica `Completed` assim que as faturas ligadas a ela somarem o valor de `Order Amount`. Se uma encomenda tiver itens de inventário e também outras linhas, `Status` segue apenas os itens de inventário, por isso verifique também `Invoice Status`.
+
+Os estados da encomenda não dizem nada sobre o pagamento: esse é acompanhado na fatura.
 
 Marque `Cancelled` numa encomenda que não vai avançar.
 
 ### Encomendas e inventário
 
-Uma encomenda de vendas de itens de inventário reserva-os. `Qty reserved` do item sobe e `Qty available` desce, e assim vê que as mercadorias na prateleira já estão prometidas. Quando fatura ou entrega com base na encomenda, a reserva é libertada. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
+Uma encomenda de vendas de itens de inventário reserva-os. `Qty reserved` do item sobe e `Qty available` desce, e assim vê que as mercadorias na prateleira já estão prometidas. Quando fatura ou entrega com base na encomenda, a reserva é libertada, e as mercadorias passam para `Qty to deliver` ou `Qty to invoice`. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
 
 ### Faturar parte de uma encomenda
 
@@ -91,7 +102,7 @@ Copie a encomenda para uma fatura e remova ou reduza as linhas que ainda não va
 
 ### Entregar por fases
 
-Copie a encomenda para uma nota de entrega com o que envia agora. Mais tarde, copie cada nota de entrega para uma fatura, ou fature a encomenda inteira no fim.
+Copie a encomenda para uma nota de entrega com o que envia agora. Mais tarde, copie cada nota de entrega para uma fatura, ou fature a encomenda inteira no fim. Até lá, o que entregou aparece em `Qty to invoice` do cliente.
 
 ## Dicas
 

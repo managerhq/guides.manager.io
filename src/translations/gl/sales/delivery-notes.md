@@ -1,7 +1,7 @@
 ---
 title: "Notas de entrega"
 description: "Rexistra a mercadoría que sae das túas instalacións por separado da súa facturación."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Unha nota de entrega enumera a mercadoría entregada a un cliente. Ten cantidades e non ten prezos. Acompaña a mercadoría, e o cliente asínaa.
 
@@ -40,7 +40,7 @@ Cousas que convén saber sobre o formulario:
 
 - `Delivery address` só se enche se o cliente ten un valor en `Delivery address` na súa ficha. Manager non recorre ao enderezo de facturación, así que escribe o enderezo se o campo está baleiro.
 - Unha nota de entrega retira mercadoría dunha soa localización de inventario. Se a mercadoría sae de dúas localizacións, fan falta dúas notas de entrega.
-- O vínculo co pedido de venda é o que lle permite a Manager calcular o valor de `Delivery Status` do pedido. `Copy to` enche os vínculos por ti. Se escribes unha nota de entrega desde cero, escolle ti mesmo o pedido e a factura.
+- O vínculo co pedido de venda é o que lle permite a Manager liberar a `Qty reserved` do pedido e calcular o seu `Status`. `Copy to` enche os vínculos por ti. Se escribes unha nota de entrega desde cero, escolle ti mesmo o pedido e a factura.
 - `Custom title` cambia o nome do documento, por exemplo a «Lista de embalaxe».
 - Mercadoría que devolve o cliente: introduce unha nota de entrega cun valor negativo en `Qty` que acompañe a [nota de crédito](/sales/credit-notes/), a non ser que a nota de crédito teña marcada a opción `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Cousas que convén saber sobre o formulario:
 Para cada artigo de inventario da nota:
 
 - `Qty on hand` baixa.
-- `Qty to deliver` baixa.
+- `Qty to deliver` baixa, se ao cliente xa se lle facturou a mercadoría.
+- `Qty to invoice` sobe, se non. Volve baixar cando lla facturas.
 
-`Qty owned` non cambia: a propiedade pasou ao cliente coa factura. Isto explícase cun exemplo co que podes probar en [As cantidades que controla Manager](/inventory/quantities/).
+`Qty owned` non cambia: a propiedade pasa ao cliente coa factura, non coa entrega. Isto explícase cun exemplo co que podes probar en [As cantidades que controla Manager](/inventory/quantities/).
 
 ## Ver o que queda por entregar
 
 - Pestana `Customers`, columna `Qty to deliver`: fai clic nunha cifra para ver os artigos.
 - Pestana `Inventory Items`, columna `Qty to deliver`: fai clic nunha cifra para ver os clientes.
-- Pestana `Sales Orders`, columna `Delivery Status`.
+- Pestana `Sales Orders`, columna `Qty reserved`: a mercadoría de pedidos que non se facturou nin se entregou.
+
+## Ver o que queda por facturar
+
+A mercadoría que entregaches antes de facturar é fácil de esquecer. Manager mantena á vista:
+
+- Pestana `Customers`, columna `Qty to invoice`: fai clic nunha cifra para ver os artigos.
+- Pestana `Inventory Items`, columna `Qty to invoice`: fai clic nunha cifra para ver os clientes.

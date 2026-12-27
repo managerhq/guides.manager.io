@@ -1,7 +1,7 @@
 ---
 title: "Manager para contadores"
 description: "Qué tiene Manager de diferente si usted ya conoce la partida doble, y por qué está hecho así. El libro mayor, las cuentas de control, el cierre del ejercicio y más."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Si ha usado otros programas de contabilidad, la mayor parte de Manager le resultará familiar. Algunas cosas funcionan de otra manera, cada una por una razón. Esta página explica cuáles son y qué gana usted con ellas, dice con claridad dónde el diseño le deja trabajo a usted y enlaza con el detalle.
 
@@ -64,7 +64,13 @@ Este paso es deliberado. Si los costos se recalcularan automáticamente, una com
 
 Lo que le pide a usted: ejecútela con regularidad, y antes de presentar informes. Hasta que lo haga, las ventas de un artículo sin costo unitario registran un costo de cero. Consulte [Costeo del inventario](/inventory/costing/).
 
-Las cantidades se controlan en dos dimensiones, la propiedad y la ubicación física, de modo que se vean las mercancías facturadas pero no entregadas. Consulte [Las cantidades que Manager controla](/inventory/quantities/).
+Las cantidades se controlan en dos dimensiones, la propiedad y la ubicación física, de modo que se vean las mercancías facturadas pero no entregadas, y también las entregadas pero no facturadas.
+
+La propiedad sigue a la factura, no al movimiento de las mercancías. Una factura de venta registra la venta y el costo de ventas. Una nota de entrega no registra nada. Por eso, las mercancías que usted ha entregado pero no ha facturado siguen en `Inventory on hand` y todavía no se registra ningún ingreso por ellas. Del lado de las compras, las mercancías que usted ha recibido pero que no le han facturado no están en `Inventory on hand` y no se registra ninguna cuenta por pagar.
+
+Es una simplificación deliberada. Un solo documento decide todos los registros contables, de modo que una nota de entrega o un recibo de bienes se puede introducir, cambiar u omitir sin mover el saldo de ninguna cuenta, y una empresa que nunca los usa tiene igualmente unos libros correctos.
+
+Lo que le pide a usted: si una venta tiene que reconocerse cuando salen las mercancías, ponga esa fecha en la factura. `Qty to invoice` y `Qty awaiting invoice` muestran lo que se ha movido sin factura, para que pueda comprobarlo antes de presentar informes. Consulte [Las cantidades que Manager controla](/inventory/quantities/).
 
 ## La depreciación se introduce, no se programa
 

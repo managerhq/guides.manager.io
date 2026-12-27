@@ -1,7 +1,7 @@
 ---
 title: "Manager fyrir bókara"
 description: "Hvað er öðruvísi í Manager ef þú kannt tvíhliða bókhald nú þegar, og hvers vegna það er byggt þannig. Aðalbókin, safnlyklar, áramót og fleira."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Ef þú hefur notað önnur bókhaldskerfi kemur flest í Manager þér kunnuglega fyrir sjónir. Fáein atriði virka öðruvísi og ástæða er fyrir hverju þeirra. Þessi síða útskýrir hver þau eru og hvað þú færð út úr þeim, segir hreint út hvar hönnunin skilur eftir vinnu handa þér og vísar á nánari umfjöllun.
 
@@ -64,7 +64,13 @@ Birgðabókhaldið er sívirkt. Innkaup eru færð í debet á `Inventory on han
 
 Það sem þetta krefst af þér: keyrðu leiðréttinguna reglulega og áður en þú skilar tölum. Þangað til bókar sala á vöru án einingakostnaðar núll í kostnað. Sjá [Kostnaðarverð birgða](/inventory/costing/).
 
-Haldið er utan um magn á tvo vegu, eftir eignarhaldi og eftir staðsetningu, svo að vörur sem búið er að reikningsfæra en ekki afhenda sjáist. Sjá [Magntölurnar sem Manager heldur utan um](/inventory/quantities/).
+Haldið er utan um magn á tvo vegu, eftir eignarhaldi og eftir staðsetningu, svo að vörur sem búið er að reikningsfæra en ekki afhenda sjáist, og einnig vörur sem búið er að afhenda en ekki reikningsfæra.
+
+Eignarhald fylgir reikningnum, ekki hreyfingu vörunnar. Sölureikningur bókar söluna og kostnaðarverð seldra vara. Afhendingarseðill bókar ekkert. Vörur sem þú hefur afhent en ekki reikningsfært eru því áfram á `Inventory on hand` og engar tekjur eru færðar vegna þeirra enn. Innkaupamegin eru vörur sem þú hefur móttekið en ekki fengið reikning fyrir ekki á `Inventory on hand` og engin skuld er færð.
+
+Þessi einföldun er gerð með ráðnum hug. Eitt skjal ræður öllum bókunum, svo að hægt er að skrá afhendingarseðil eða móttökuseðil, breyta honum eða sleppa honum án þess að staða nokkurs lykils hreyfist, og rekstur sem notar þá aldrei er samt með rétt bókhald.
+
+Það sem þetta krefst af þér: ef færa þarf sölu til tekna þegar vörurnar fara út skaltu dagsetja reikninginn á þann dag. `Qty to invoice` og `Qty awaiting invoice` sýna hvað hefur hreyfst án reiknings, svo þú getur athugað það áður en þú skilar tölum. Sjá [Magntölurnar sem Manager heldur utan um](/inventory/quantities/).
 
 ## Afskriftir eru færðar inn, ekki keyrðar eftir áætlun
 

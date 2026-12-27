@@ -2,7 +2,7 @@
 title: "Sotish takliflari va buyurtmalari"
 navTitle: "Takliflar va buyurtmalar"
 description: "Taklif jo'nating, uni buyurtmaga, so'ng hisob-fakturaga aylantiring. Har bir hujjat nima uchun kerak va uning holati nimani bildiradi."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Takliflar va buyurtmalar hisob-fakturadan oldin keladi. Ularning hech biri hisobvaraqlaringizga ta'sir qilmaydi: ular savdoni emas, niyatni qayd etadi.
 
@@ -73,15 +73,26 @@ Sotish buyurtmasi mijoz o'z zimmasiga majburiyat olganini qayd etadi. U buyurtma
 | `Order Amount` | Buyurtmaning qiymati |
 | `Invoice Amount` | Unga bog'langan hisob-fakturalarning jami summasi |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` yoki `Invoiced` |
-| `Delivery Status` | Inventar buyumlari bor buyurtmalar uchun: hamma narsaga hisob-faktura yozilmaguncha yoki yetkazib berilmaguncha `Pending`, so'ng `Delivered` |
+| `Qty reserved` | Inventar buyumlari uchun: hali hisob-faktura ham yozilmagan, yetkazib ham berilmagan miqdor |
+| `Status` | `Pending`, `Completed` yoki `Cancelled` |
 
-Buyurtma `Invoiced` va `Delivered` bo'lganda tugallangan hisoblanadi. Buyurtma holatlari to'lov haqida hech narsa demaydi: u hisob-fakturada kuzatiladi.
+`Status` buyurtma hali e'tibor talab qiladimi-yo'qligini bildiradi:
+
+- Undagi biror inventar buyumiga hisob-faktura ham yozilmagan, u yetkazib ham berilmagan bo'lsa, `Pending` (ekrandagi nomida to'lov tilga olinsa ham, bu buyurtma hali kutilayotganini bildiradi).
+- Undagi har bir inventar buyumiga hisob-faktura yozilgach yoki u yetkazib berilgach, qaysi biri oldin sodir bo'lsa, `Completed`.
+- `Cancelled` katakchasini belgilagan bo'lsangiz, `Cancelled`.
+
+Ikkisidan biri yetarli, chunki shundan boshlab Manager tovarni buyurtma bo'yicha emas, mijoz bo'yicha kuzatadi. Hisob-faktura yozilgan, lekin hali yetkazib berilmagan tovar `Qty to deliver` ustunida ko'rinadi. Yetkazib berilgan, lekin hali hisob-faktura yozilmagan tovar `Qty to invoice` ustunida ko'rinadi. Ikkalasi ham `Customers` va `Inventory Items` yorliqlaridagi ustunlardir. Demak, `Completed` holatidagi buyurtma bo'yicha hali yetkazib berish yoki hisob-faktura qolgan bo'lishi mumkin va uni aynan o'sha yerdan qidirish kerak. Buning sabablari uchun [Nega bunday ishlaydi](/inventory/quantities/#why-it-works-this-way) bo'limiga qarang.
+
+Inventar buyumlari bo'lmagan buyurtma unga bog'langan hisob-fakturalar yig'indisi `Order Amount` ga yetgach `Completed` bo'ladi. Agar buyurtmada inventar buyumlari ham, boshqa qatorlar ham bo'lsa, `Status` faqat inventar buyumlariga qaraydi, shuning uchun `Invoice Status` ni ham tekshiring.
+
+Buyurtma holatlari to'lov haqida hech narsa demaydi: u hisob-fakturada kuzatiladi.
 
 Amalga oshmaydigan buyurtmada `Cancelled` katakchasini belgilang.
 
 ### Buyurtmalar va ombor zaxirasi
 
-Inventar buyumlari bo'yicha sotish buyurtmasi ularni zaxiralaydi. Buyumning `Qty reserved` ko'rsatkichi oshadi, `Qty available` (sotuvga bo'sh) esa kamayadi, shunda javondagi tovar allaqachon va'da qilinganini ko'rasiz. Buyurtma bo'yicha hisob-faktura yozganingizda yoki tovarni yetkazib berganingizda zaxira bo'shatiladi. [Manager kuzatadigan miqdorlar](/inventory/quantities/) qo'llanmasiga qarang.
+Inventar buyumlari bo'yicha sotish buyurtmasi ularni zaxiralaydi. Buyumning `Qty reserved` ko'rsatkichi oshadi, `Qty available` (sotuvga bo'sh) esa kamayadi, shunda javondagi tovar allaqachon va'da qilinganini ko'rasiz. Buyurtma bo'yicha hisob-faktura yozganingizda yoki tovarni yetkazib berganingizda zaxira bo'shatiladi va tovar `Qty to deliver` yoki `Qty to invoice` ga o'tadi. [Manager kuzatadigan miqdorlar](/inventory/quantities/) qo'llanmasiga qarang.
 
 ### Buyurtmaning bir qismiga hisob-faktura yozish
 
@@ -91,7 +102,7 @@ Buyurtmani hisob-fakturaga ko'chiring va hozircha haq olinmaydigan qatorlarni ol
 
 ### Bosqichma-bosqich yetkazib berish
 
-Hozir jo'natayotgan narsangiz uchun buyurtmani yetkazib berish qaydnomasiga ko'chiring. Keyinroq har bir yetkazib berish qaydnomasini hisob-fakturaga ko'chiring yoki oxirida butun buyurtmaga bitta hisob-faktura yozing.
+Hozir jo'natayotgan narsangiz uchun buyurtmani yetkazib berish qaydnomasiga ko'chiring. Keyinroq har bir yetkazib berish qaydnomasini hisob-fakturaga ko'chiring yoki oxirida butun buyurtmaga bitta hisob-faktura yozing. Ungacha yetkazib berganingiz mijozning `Qty to invoice` ustunida ko'rinadi.
 
 ## Maslahatlar
 

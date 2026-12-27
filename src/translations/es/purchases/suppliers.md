@@ -1,7 +1,7 @@
 ---
 title: "Proveedores"
 description: "Añada las empresas a las que compra a crédito y lleve el control de lo que debe a cada una."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 En Manager, un proveedor es alguien que le envía facturas que usted paga más adelante. No necesita un registro de proveedor para lo que paga en el momento: registre un [pago](/banking/receipts-and-payments/) y escriba el nombre.
 
@@ -35,6 +35,7 @@ Un proveedor con transacciones no se puede eliminar, porque las transacciones se
 | `Status` | `Paid` cuando el saldo es cero, `Unpaid` cuando usted le debe, `Overpaid` cuando el proveedor le debe a usted |
 | `Available credit` | `Credit limit` menos `Accounts payable` |
 | `Qty to receive` | Bienes que el proveedor ha facturado y que aún no han llegado |
+| `Qty awaiting invoice` | Bienes que han llegado pero que el proveedor aún no ha facturado |
 | `Withholding tax payable` | Impuesto que retuvo en los pagos al proveedor y que todavía debe a la autoridad fiscal |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Cuántos hay de cada uno. Haga clic para verlos |
 

@@ -1,7 +1,7 @@
 ---
 title: "ప్రతి లావాదేవీ ఏమి పోస్ట్ చేస్తుంది"
 description: "రిఫరెన్స్: ప్రతి రకం పత్రం నుండి Manager తయారుచేసే డెబిట్‌లు, క్రెడిట్‌లు, పన్ను, ఇన్వెంటరీ, విదేశీ కరెన్సీ ప్రభావాలతో సహా."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager పత్రాలను భద్రపరుస్తుంది, వాటి నుండి జనరల్ లెడ్జర్‌ను తయారుచేస్తుంది. ప్రతి పత్రం ఏమి పోస్ట్ చేస్తుందో ఈ పేజీ చూపుతుంది. ఒక పత్రం ప్రభావాన్ని ముందుగానే అంచనా వేయడానికి, ఒక అంకెను వివరించడానికి, లేదా [API](/admin/api/) ద్వారా పత్రాలను సృష్టించే సాఫ్ట్‌వేర్ రాసేటప్పుడు దీన్ని వాడండి.
 
@@ -22,8 +22,8 @@ Manager పత్రాలను భద్రపరుస్తుంది, వ
 | అమ్మకపు కోట్, కొనుగోలు కోట్ | ఏమీ లేదు |
 | సేల్స్ ఆర్డర్ | `Qty reserved` |
 | కొనుగోలు ఆర్డర్ | `Qty on order` |
-| డెలివరీ నోట్ | `Qty on hand` తగ్గుతుంది, `Qty to deliver` తగ్గుతుంది |
-| సరుకుల రశీదు | `Qty on hand` పెరుగుతుంది, `Qty to receive` తగ్గుతుంది |
+| డెలివరీ నోట్ | `Qty on hand` తగ్గుతుంది. `Qty to deliver` తగ్గుతుంది, లేదా సరుకులు ఇంకా ఇన్వాయిస్ కాకపోతే `Qty to invoice` పెరుగుతుంది |
+| సరుకుల రశీదు | `Qty on hand` పెరుగుతుంది. `Qty to receive` తగ్గుతుంది, లేదా సరుకులు ఇంకా ఇన్వాయిస్ కాకపోతే `Qty awaiting invoice` పెరుగుతుంది |
 | ఇన్వెంటరీ బదిలీ | `Qty on hand` ఒక స్థానం నుండి మరో స్థానానికి మారుతుంది |
 
 [Manager ట్రాక్ చేసే పరిమాణాలు](/inventory/quantities/) చూడండి.
@@ -91,7 +91,7 @@ Manager పత్రాలను భద్రపరుస్తుంది, వ
 | `Rounding` | రౌండింగ్ తేడా `Rounding expense` కు |
 | `Withholding tax` | నిలిపి ఉంచిన మొత్తానికి Dr `Withholding tax receivable` (వినియోగదారు), Cr `Accounts receivable` |
 
-పరిమాణాలు: `Qty owned` తగ్గుతుంది. `Qty to deliver` పెరుగుతుంది, లేదా `Also acts as delivery note` కు టిక్ పెట్టి ఉంటే `Qty on hand` తగ్గుతుంది.
+పరిమాణాలు: `Qty owned` తగ్గుతుంది. `Qty to deliver` పెరుగుతుంది, లేదా `Also acts as delivery note` కు టిక్ పెట్టి ఉంటే `Qty on hand` తగ్గుతుంది. సరుకులు ఇన్వాయిస్ కంటే ముందే డెలివరీ అయి ఉంటే, `Qty to invoice` తగ్గుతుంది, `Qty to deliver` మారదు.
 
 ### క్రెడిట్ నోట్
 
@@ -145,7 +145,7 @@ Manager పత్రాలను భద్రపరుస్తుంది, వ
 | `Freight-in` | రవాణా ఖర్చు మొత్తాన్ని ఇన్వెంటరీ లైన్‌లకు వాటి విలువ నిష్పత్తిలో కలుపుతారు |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (సరఫరాదారు) |
 
-పరిమాణాలు: `Qty owned` పెరుగుతుంది. `Qty to receive` పెరుగుతుంది, లేదా `Also acts as goods receipt` కు టిక్ పెట్టి ఉంటే `Qty on hand` పెరుగుతుంది.
+పరిమాణాలు: `Qty owned` పెరుగుతుంది. `Qty to receive` పెరుగుతుంది, లేదా `Also acts as goods receipt` కు టిక్ పెట్టి ఉంటే `Qty on hand` పెరుగుతుంది. సరుకులు ఇన్వాయిస్ కంటే ముందే అంది ఉంటే, `Qty awaiting invoice` తగ్గుతుంది, `Qty to receive` మారదు.
 
 ### డెబిట్ నోట్
 

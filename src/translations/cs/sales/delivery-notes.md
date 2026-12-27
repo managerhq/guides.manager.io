@@ -1,7 +1,7 @@
 ---
 title: "Dodací listy"
 description: "Zaznamenávejte zboží, které opouští vaši provozovnu, odděleně od jeho fakturace."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Dodací list uvádí zboží předané zákazníkovi. Obsahuje množství, ale žádné ceny. Putuje se zbožím a zákazník ho podepisuje.
 
@@ -40,7 +40,7 @@ Co je dobré o formuláři vědět:
 
 - Pole `Delivery address` se vyplní jen tehdy, když má zákazník ve svém záznamu vyplněno pole `Delivery address`. Manager nepoužije náhradou fakturační adresu, takže pokud je pole prázdné, adresu napište.
 - Dodací list odebírá zboží z jednoho místa skladování. Pro zboží odcházející ze dvou míst jsou potřeba dva dodací listy.
-- Právě díky odkazu na prodejní objednávku dokáže Manager určit u objednávky hodnotu `Delivery Status`. Volba `Copy to` vyplní odkazy za vás. Pokud dodací list píšete od začátku, vyberte objednávku a fakturu sami.
+- Právě díky odkazu na prodejní objednávku dokáže Manager u objednávky uvolnit `Qty reserved` a určit její `Status`. Volba `Copy to` vyplní odkazy za vás. Pokud dodací list píšete od začátku, vyberte objednávku a fakturu sami.
 - Volba `Custom title` doklad přejmenuje, například na „Balicí list“.
 - Zboží, které se vrací od zákazníka: zadejte k [dobropisu](/sales/credit-notes/) dodací list se záporným údajem v poli `Qty`, pokud na dobropisu není zaškrtnuto `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Co je dobré o formuláři vědět:
 U každé skladové položky na dodacím listu:
 
 - Údaj `Qty on hand` se sníží.
-- Údaj `Qty to deliver` se sníží.
+- Údaj `Qty to deliver` se sníží, pokud zákazník už na zboží dostal fakturu.
+- Údaj `Qty to invoice` se zvýší, pokud ji nedostal. Zase se sníží, až zboží vyfakturujete.
 
-Údaj `Qty owned` se nemění: vlastnictví přešlo na zákazníka fakturou. Vysvětlení s příkladem, který si můžete sami vyzkoušet, najdete v návodu [Množství, která Manager sleduje](/inventory/quantities/).
+Údaj `Qty owned` se nemění: vlastnictví přechází na zákazníka fakturou, ne dodáním. Vysvětlení s příkladem, který si můžete sami vyzkoušet, najdete v návodu [Množství, která Manager sleduje](/inventory/quantities/).
 
 ## Jak zjistit, co ještě zbývá dodat
 
 - Karta `Customers`, sloupec `Qty to deliver`: kliknutím na číslo zobrazíte položky.
 - Karta `Inventory Items`, sloupec `Qty to deliver`: kliknutím na číslo zobrazíte zákazníky.
-- Karta `Sales Orders`, sloupec `Delivery Status`.
+- Karta `Sales Orders`, sloupec `Qty reserved`: zboží na objednávkách, které nebylo vyfakturováno ani dodáno.
+
+## Přehled toho, co zbývá vyfakturovat
+
+Na zboží, které jste dodali před vystavením faktury, se snadno zapomene. Manager ho drží na očích:
+
+- Karta `Customers`, sloupec `Qty to invoice`: kliknutím na číslo zobrazíte položky.
+- Karta `Inventory Items`, sloupec `Qty to invoice`: kliknutím na číslo zobrazíte zákazníky.

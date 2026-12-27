@@ -1,7 +1,7 @@
 ---
 title: "Fletëdërgesat"
 description: "Regjistroni daljen e mallrave nga ambientet tuaja veçmas nga faturimi i tyre."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Fletëdërgesa liston mallrat që i dorëzohen një klienti. Ka sasi, por jo çmime. Ajo shoqëron mallrat dhe klienti e nënshkruan.
 
@@ -40,7 +40,7 @@ Gjëra që duhet të dini për formularin:
 
 - `Delivery address` plotësohet vetëm nëse klienti ka një `Delivery address` në të dhënat e tij. Manager nuk e merr në vend të saj adresën e faturimit, prandaj shkruajeni adresën nëse fusha është bosh.
 - Një fletëdërgesë i merr mallrat nga një lokacion stoku i vetëm. Mallrat që dalin nga dy lokacione kërkojnë dy fletëdërgesa.
-- Lidhja me porosinë e shitjes është ajo që i lejon Manager-it të përcaktojë `Delivery Status` të porosisë. `Copy to` i plotëson lidhjet për ju. Nëse e shkruani një fletëdërgesë nga e para, zgjidhni vetë porosinë dhe faturën.
+- Lidhja me porosinë e shitjes është ajo që i lejon Manager-it të çlirojë `Qty reserved` të porosisë dhe të përcaktojë `Status` të saj. `Copy to` i plotëson lidhjet për ju. Nëse e shkruani një fletëdërgesë nga e para, zgjidhni vetë porosinë dhe faturën.
 - `Custom title` e riemërton dokumentin, për shembull në „Listë paketimi“.
 - Mallrat që kthehen nga klienti: regjistroni një fletëdërgesë me `Qty` negative që shoqëron [notën e kreditimit](/sales/credit-notes/), përveç rastit kur në notën e kreditimit është shënuar `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Gjëra që duhet të dini për formularin:
 Për çdo artikull stoku në fletëdërgesë:
 
 - `Qty on hand` ulet.
-- `Qty to deliver` ulet.
+- `Qty to deliver` ulet, nëse klienti është faturuar tashmë për mallrat.
+- `Qty to invoice` rritet, nëse nuk është faturuar. Ajo ulet sërish kur e faturoni.
 
-`Qty owned` nuk ndryshon: pronësia i ka kaluar klientit me faturën. Kjo shpjegohet me një shembull që mund ta provoni vetë te [Sasitë që ndjek Manager](/inventory/quantities/).
+`Qty owned` nuk ndryshon: pronësia i kalon klientit me faturën, jo me dorëzimin. Kjo shpjegohet me një shembull që mund ta provoni vetë te [Sasitë që ndjek Manager](/inventory/quantities/).
 
 ## Shihni çfarë mbetet ende për t'u dorëzuar
 
 - Skeda `Customers`, kolona `Qty to deliver`: klikoni një shifër për të parë artikujt.
 - Skeda `Inventory Items`, kolona `Qty to deliver`: klikoni një shifër për të parë klientët.
-- Skeda `Sales Orders`, kolona `Delivery Status`.
+- Skeda `Sales Orders`, kolona `Qty reserved`: mallrat në porosi që nuk janë as faturuar, as dorëzuar.
+
+## Shihni çfarë mbetet ende për t'u faturuar
+
+Mallrat që i keni dorëzuar përpara se t'i faturoni harrohen lehtë. Manager i mban në pamje:
+
+- Skeda `Customers`, kolona `Qty to invoice`: klikoni një shifër për të parë artikujt.
+- Skeda `Inventory Items`, kolona `Qty to invoice`: klikoni një shifër për të parë klientët.

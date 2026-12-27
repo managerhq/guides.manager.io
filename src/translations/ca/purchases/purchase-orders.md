@@ -2,7 +2,7 @@
 title: "Pressupostos de compra, comandes de compra i rebuts de mercaderies"
 description: "Demaneu preus als proveïdors, feu comandes i registreu l'arribada de les mercaderies per separat de la factura."
 navTitle: "Comandes de compra i rebuts de mercaderies"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Aquests tres documents envolten la factura de compra. Cap d'ells afecta els vostres comptes. A la pantalla, Manager anomena la comanda de compra «Ordre de compra».
 
@@ -50,10 +50,20 @@ Activeu `Purchase Orders`. Feu clic a `New Purchase Order`, introduïu el prove�
 | `Order Amount` | El valor de la comanda |
 | `Invoice Amount` | El total de les factures de compra que hi estan vinculades |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` o `Invoiced` |
-| `Qty on order` | Per als articles d'inventari: el que encara ha d'arribar |
-| `Delivery Status` | `Pending` mentre `Qty on order` no sigui zero, després `Delivered` |
+| `Qty on order` | Per als articles d'inventari: el que encara no s'ha facturat ni rebut |
+| `Status` | `Pending`, `Completed` o `Cancelled` |
 
 Una comanda de compra d'articles d'inventari augmenta `Qty on order` d'aquests articles, cosa que us indica que hi ha existències en camí abans que torneu a demanar-ne per error.
+
+`Status` us diu si la comanda encara demana atenció:
+
+- `Pending` mentre algun article d'inventari de la comanda no s'hagi facturat ni rebut.
+- `Completed` quan cada article d'inventari de la comanda s'ha facturat o bé s'ha rebut, el que passi primer.
+- `Cancelled` si heu marcat `Cancelled`.
+
+N'hi ha prou amb qualsevol de les dues coses, perquè a partir d'aquell moment Manager controla les mercaderies per al proveïdor, no per a la comanda. Les mercaderies facturades però encara no rebudes es mostren a `Qty to receive`. Les mercaderies rebudes però encara no facturades es mostren a `Qty awaiting invoice`. Totes dues són columnes de les pestanyes `Suppliers` i `Inventory Items`. Així, una comanda amb l'estat `Completed` encara pot tenir mercaderies o una factura per arribar, i és allà on ho heu de buscar. Per conèixer-ne els motius, vegeu [Per què funciona així](/inventory/quantities/#why-it-works-this-way).
+
+Una comanda sense articles d'inventari passa a `Completed` quan les factures que hi estan vinculades sumen el valor de `Order Amount`. Si una comanda té articles d'inventari i també altres línies, `Status` només segueix els articles d'inventari, de manera que convé mirar també `Invoice Status`.
 
 Les línies d'una comanda de compra poden portar un `Project`. La pestanya [Projectes](/accountants/divisions-and-projects/) mostra les comandes de compra no facturades com a costos compromesos.
 
@@ -91,12 +101,12 @@ Activeu `Goods Receipts`. Copieu des de la comanda de compra o la factura, o feu
 | Vincles a la comanda i a la factura | La comanda de compra i la factura de compra |
 | Línies | `Item`, `Qty` |
 
-Augmenta `Qty on hand` i redueix `Qty to receive`. Vegeu [Les quantitats que controla Manager](/inventory/quantities/).
+Augmenta `Qty on hand`. Si el proveïdor ja ha facturat les mercaderies, redueix `Qty to receive`. Si no, augmenta `Qty awaiting invoice`, que torna a baixar quan introduïu la factura de compra. Vegeu [Les quantitats que controla Manager](/inventory/quantities/).
 
 ## Lliuraments incomplets
 
 El proveïdor envia 80 unitats de les 100 encarregades.
 
-1. Rebut de mercaderies per 80. `Qty on hand` augmenta en 80.
+1. Rebut de mercaderies per 80. `Qty on hand` augmenta en 80, i `Qty awaiting invoice` mostra 80 fins que s'introdueix la factura.
 2. Si en factura les 100, `Qty to receive` mostra 20 fins que arribi la resta.
 3. Si només en factura 80, la comanda mostra `Partially Invoiced` i `Qty on order` mostra 20.

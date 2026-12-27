@@ -1,7 +1,7 @@
 ---
 title: "Fogalomtár"
 description: "Számviteli szakszavak és a Manager saját kifejezései, mindegyik egy-két mondatban elmagyarázva."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Az így kiemelt kifejezések (`this style`) olyan nevek, amelyeket a Manager képernyőjén lát.
 
@@ -163,11 +163,15 @@ Az így kiemelt kifejezések (`this style`) olyan nevek, amelyeket a Manager ké
 
 **`Qty on hand`.** A fizikailag a birtokában lévő egységek.
 
-**`Qty owned`.** Az Ön tulajdonában lévő egységek: a készleten lévő mennyiség, plusz a fogadandó, mínusz a szállítandó mennyiség.
+**`Qty owned`.** Az Ön tulajdonában lévő egységek: a készleten lévő mennyiség, plusz a fogadandó, mínusz a számlára váró, mínusz a szállítandó, plusz a számlázandó mennyiség.
 
 **`Qty to deliver`.** Az ügyfeleknek már kiszámlázott, de még át nem adott egységek.
 
+**`Qty to invoice`.** Az ügyfeleknek már átadott, de még ki nem számlázott egységek.
+
 **`Qty to receive`.** A beszállítók által már kiszámlázott, de még meg nem érkezett egységek.
+
+**`Qty awaiting invoice`.** A beszállítóktól már megérkezett, de általuk még ki nem számlázott egységek.
 
 **`Qty reserved`.** A még ki nem számlázott és le nem szállított értékesítési rendeléseken lekötött egységek.
 

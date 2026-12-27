@@ -1,7 +1,7 @@
 ---
 title: "الموردون"
 description: "أضف المنشآت التي تشتري منها بالآجل وتابع ما تدين به لكل منها."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 المورد في Manager جهة ترسل إليك فواتير تسددها لاحقًا. ولا تحتاج إلى سجل مورد لما تدفع ثمنه في الحال: سجّل [سند صرف](/banking/receipts-and-payments/) واكتب الاسم.
 
@@ -35,6 +35,7 @@ sourceHash: "a8b1b4b19487"
 | `Status` | `Paid` عندما يكون الرصيد صفرًا، و`Unpaid` عندما تكون مدينًا له، و`Overpaid` عندما يكون هو مدينًا لك |
 | `Available credit` | `Credit limit` مطروحًا منه `Accounts payable` |
 | `Qty to receive` | بضاعة أصدر المورد فاتورتها ولم تصل بعد |
+| `Qty awaiting invoice` | بضاعة وصلت ولم يصدر المورد فاتورتها بعد |
 | `Withholding tax payable` | ضريبة استقطعتها من سندات الصرف للمورد وما زلت مدينًا بها لمصلحة الضرائب |
 | `Purchase Invoices`، `Purchase Orders`، `Purchase Quotes`، `Debit Notes`، `Goods Receipts`، `Payments` | عدد كل منها. انقر لعرضها |
 

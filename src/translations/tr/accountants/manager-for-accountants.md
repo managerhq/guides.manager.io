@@ -1,7 +1,7 @@
 ---
 title: "Muhasebeciler için Manager"
 description: "Çift taraflı kaydı zaten biliyorsanız Manager'da neler farklıdır ve neden böyle tasarlanmıştır? Büyük defter, kontrol hesapları, yıl sonu ve daha fazlası."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Başka muhasebe programları kullandıysanız Manager'ın büyük bölümü size tanıdık gelecektir. Birkaç şey farklı çalışır ve her birinin bir nedeni vardır. Bu sayfa bunların neler olduğunu ve size ne kazandırdığını açıklar, tasarımın işi nerede size bıraktığını açıkça söyler ve ayrıntılara bağlantı verir.
 
@@ -64,7 +64,13 @@ Bu, bilerek konmuş bir adımdır. Maliyetler kendiliğinden yeniden hesaplansay
 
 Sizden istediği: bunu düzenli olarak ve raporlamadan önce çalıştırın. Siz bunu yapana kadar, birim maliyeti olmayan bir ürünün satışları sıfır maliyet kaydeder. Bkz. [Stok maliyetlendirme](/inventory/costing/).
 
-Miktarlar iki boyutta, mülkiyet ve fiziksel konum olarak izlenir. Böylece faturalanmış ama teslim edilmemiş mallar görülebilir. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
+Miktarlar iki boyutta, mülkiyet ve fiziksel konum olarak izlenir. Böylece faturalanmış ama teslim edilmemiş mallar da, teslim edilmiş ama faturalanmamış mallar da görülebilir.
+
+Mülkiyet malların hareketini değil, faturayı izler. Satış faturası satışı ve satışların maliyetini kaydeder. Sevk irsaliyesi hiçbir şey kaydetmez. Bu nedenle teslim ettiğiniz ama faturalamadığınız mallar `Inventory on hand` hesabında kalır ve onlar için henüz gelir kaydedilmez. Alış tarafında, teslim aldığınız ama size faturalanmamış mallar `Inventory on hand` hesabında yer almaz ve bir borç kaydedilmez.
+
+Bu, bilerek yapılmış bir sadeleştirmedir. Her kaydı tek bir belge belirler; bu yüzden bir sevk irsaliyesi veya mal makbuzu hiçbir hesap bakiyesini oynatmadan girilebilir, değiştirilebilir ya da hiç girilmeyebilir ve bunları hiç kullanmayan bir işletmenin defterleri yine de doğrudur.
+
+Sizden istediği: bir satışın mallar çıktığında muhasebeleştirilmesi gerekiyorsa faturaya o günün tarihini verin. `Qty to invoice` ve `Qty awaiting invoice`, fatura olmadan neyin hareket ettiğini gösterir; böylece raporlamadan önce bunu denetleyebilirsiniz. Bkz. [Manager'ın izlediği miktarlar](/inventory/quantities/).
 
 ## Amortisman planlanmaz, girilir
 

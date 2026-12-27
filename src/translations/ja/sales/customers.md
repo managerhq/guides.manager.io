@@ -1,7 +1,7 @@
 ---
 title: "顧客"
 description: "掛けで販売する相手を登録し、それぞれの未払い額を確認し、明細書を送ります。"
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Managerでいう顧客とは、請求書を送り、あとから支払いを受ける相手のことです。その場で支払う相手については、顧客の登録は必要ありません。[入金](/banking/receipts-and-payments/)を記録し、名前を入力するだけで済みます。
 
@@ -49,6 +49,7 @@ Managerでいう顧客とは、請求書を送り、あとから支払いを受�
 | `Available credit` | `Credit limit`から`Accounts receivable`を引いた金額。上限を設定していなければ空欄です |
 | `Uninvoiced` | その顧客の請求可能な時間と請求可能な経費のうち、まだ請求していないもの。クリックすると請求できます |
 | `Qty to deliver` | 顧客に請求したが、まだ納品していない商品 |
+| `Qty to invoice` | 顧客に納品したが、まだ請求していない商品 |
 | `Withholding tax receivable` | 顧客が支払いから源泉徴収した税金のうち、証明書を待っているもの |
 | `Sales Invoices`、`Sales Orders`、`Sales Quotes`、`Credit Notes`、`Delivery Notes`、`Receipts` | その顧客の各書類の件数。数字をクリックすると一覧が表示されます |
 

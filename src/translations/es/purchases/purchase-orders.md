@@ -2,7 +2,7 @@
 title: "Cotizaciones de compra, órdenes de compra y recibos de bienes"
 navTitle: "Órdenes y recibos de bienes"
 description: "Pida precios a los proveedores, haga pedidos y registre la llegada de los bienes por separado de la factura."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Estos tres documentos acompañan a la factura de compra. Ninguno de ellos afecta a sus cuentas.
 
@@ -50,10 +50,20 @@ Active `Purchase Orders`. Haga clic en `New Purchase Order`, introduzca el prove
 | `Order Amount` | El valor de la orden |
 | `Invoice Amount` | El total de las facturas de compra vinculadas a ella |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` o `Invoiced` |
-| `Qty on order` | Para artículos de inventario: lo que aún está por llegar |
-| `Delivery Status` | `Pending` mientras `Qty on order` no sea cero; después, `Delivered` |
+| `Qty on order` | Para artículos de inventario: lo que aún no se ha facturado ni recibido |
+| `Status` | `Pending`, `Completed` o `Cancelled` |
 
 Una orden de compra de artículos de inventario aumenta `Qty on order` de esos artículos, lo que le indica que hay existencias en camino antes de que vuelva a pedir por error.
+
+`Status` le indica si la orden todavía necesita atención:
+
+- `Pending` mientras algún artículo de inventario de la orden no se haya facturado ni recibido.
+- `Completed` una vez que cada artículo de inventario de la orden se ha facturado o se ha recibido, lo que ocurra primero.
+- `Cancelled` si usted marcó `Cancelled`.
+
+Basta con cualquiera de las dos cosas, porque a partir de entonces Manager controla los bienes para el proveedor, no para la orden. Los bienes facturados pero aún no recibidos aparecen en `Qty to receive`. Los bienes recibidos pero aún no facturados aparecen en `Qty awaiting invoice`. Las dos son columnas de las pestañas `Suppliers` e `Inventory Items`. Así que una orden con el estado `Completed` todavía puede tener bienes o una factura por llegar, y ahí es donde hay que buscarlos. Para conocer las razones, consulte [Por qué funciona así](/inventory/quantities/#why-it-works-this-way).
+
+Una orden sin artículos de inventario pasa a `Completed` una vez que sus facturas vinculadas suman el valor de `Order Amount`. Si una orden tiene artículos de inventario y también otras líneas, `Status` sigue solo a los artículos de inventario, así que revise también `Invoice Status`.
 
 Las líneas de una orden de compra pueden llevar un `Project`. La pestaña [Proyectos](/accountants/divisions-and-projects/) muestra las órdenes de compra sin facturar como costos comprometidos.
 
@@ -91,12 +101,12 @@ Active `Goods Receipts`. Copie desde la orden de compra o la factura, o haga cli
 | Vínculos con la orden y la factura | La orden de compra y la factura de compra |
 | Líneas | `Item`, `Qty` |
 
-Aumenta `Qty on hand` y reduce `Qty to receive`. Consulte [Las cantidades que Manager controla](/inventory/quantities/).
+Aumenta `Qty on hand`. Si el proveedor ya facturó los bienes, reduce `Qty to receive`. Si no, aumenta `Qty awaiting invoice`, que vuelve a bajar cuando usted introduce la factura de compra. Consulte [Las cantidades que Manager controla](/inventory/quantities/).
 
 ## Entregas incompletas
 
 El proveedor envía 80 de las 100 unidades pedidas.
 
-1. Recibo de bienes por 80. `Qty on hand` aumenta en 80.
+1. Recibo de bienes por 80. `Qty on hand` aumenta en 80, y `Qty awaiting invoice` muestra 80 hasta que se introduce la factura.
 2. Si factura las 100, `Qty to receive` muestra 20 hasta que llegue el resto.
 3. Si factura solo 80, la orden muestra `Partially Invoiced` y `Qty on order` muestra 20.

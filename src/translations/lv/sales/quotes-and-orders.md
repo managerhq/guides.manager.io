@@ -2,7 +2,7 @@
 title: "Pārdošanas piedāvājumi un pārdošanas pasūtījumi"
 navTitle: "Piedāvājumi un pasūtījumi"
 description: "Nosūtiet piedāvājumu, pārvērtiet to pasūtījumā un pēc tam rēķinā. Kam katrs dokuments paredzēts un ko nozīmē tā statuss."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Piedāvājumi un pasūtījumi ir pirms rēķina. Neviens no tiem neietekmē jūsu kontus: tie reģistrē nodomus, nevis pārdošanu.
 
@@ -73,15 +73,26 @@ Pārdošanas pasūtījums reģistrē, ka klients ir apņēmies pirkt. Visnoderī
 | `Order Amount` | Pasūtījuma vērtība |
 | `Invoice Amount` | Ar pasūtījumu saistīto rēķinu kopsumma |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` vai `Invoiced` |
-| `Delivery Status` | Pasūtījumiem ar inventāra vienībām: `Pending`, līdz par visu ir izrakstīts rēķins vai viss ir piegādāts, pēc tam `Delivered` |
+| `Qty reserved` | Inventāra vienībām: tas, par ko vēl nav ne izrakstīts rēķins, ne veikta piegāde |
+| `Status` | `Pending`, `Completed` vai `Cancelled` |
 
-Pasūtījums ir pabeigts, kad tā statusi ir `Invoiced` un `Delivered`. Pasūtījuma statusi neko nepasaka par apmaksu: to uzskaita rēķinā.
+`Status` parāda, vai pasūtījumam vēl jāpievērš uzmanība:
+
+- `Pending`, kamēr par kādu tā inventāra vienību nav ne izrakstīts rēķins, ne tā ir piegādāta.
+- `Completed`, tiklīdz par katru tā inventāra vienību ir vai nu izrakstīts rēķins, vai tā ir piegādāta, atkarībā no tā, kas notiek vispirms.
+- `Cancelled`, ja esat atzīmējis `Cancelled`.
+
+Pietiek ar jebkuru no abiem, jo no tā brīža Manager uzskaita preces klientam, nevis pasūtījumam. Preces, par kurām rēķins ir izrakstīts, bet kuras vēl nav piegādātas, ir redzamas kolonnā `Qty to deliver`. Preces, kas ir piegādātas, bet par kurām rēķins vēl nav izrakstīts, ir redzamas kolonnā `Qty to invoice`. Abas ir kolonnas cilnēs `Customers` un `Inventory Items`. Tātad pasūtījumam ar statusu `Completed` vēl var būt gaidāma piegāde vai rēķins, un tas jāmeklē tieši tur. Par iemesliem skatiet [Kāpēc tas darbojas šādi](/inventory/quantities/#why-it-works-this-way).
+
+Pasūtījums bez inventāra vienībām ir `Completed`, tiklīdz ar to saistīto rēķinu kopsumma sasniedz `Order Amount`. Ja pasūtījumā ir gan inventāra vienības, gan citas rindas, `Status` seko tikai inventāra vienībām, tāpēc pārbaudiet arī `Invoice Status`.
+
+Pasūtījuma statusi neko nepasaka par apmaksu: to uzskaita rēķinā.
 
 Pasūtījumam, kas netiks izpildīts, atzīmējiet `Cancelled`.
 
 ### Pasūtījumi un krājumi
 
-Pārdošanas pasūtījums par inventāra vienībām tās rezervē. Preces `Qty reserved` pieaug un `Qty available` samazinās, tāpēc redzat, ka plauktā esošie krājumi jau ir apsolīti. Kad pret pasūtījumu izrakstāt rēķinu vai piegādājat preces, rezervācija tiek atbrīvota. Skatiet [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
+Pārdošanas pasūtījums par inventāra vienībām tās rezervē. Preces `Qty reserved` pieaug un `Qty available` samazinās, tāpēc redzat, ka plauktā esošie krājumi jau ir apsolīti. Kad pret pasūtījumu izrakstāt rēķinu vai piegādājat preces, rezervācija tiek atbrīvota, un preces pāriet uz `Qty to deliver` vai `Qty to invoice`. Skatiet [Daudzumi, kurus uzskaita Manager](/inventory/quantities/).
 
 ### Rēķins par daļu pasūtījuma
 
@@ -91,7 +102,7 @@ Kopējiet pasūtījumu uz rēķinu un izdzēsiet vai samaziniet rindas, par kur�
 
 ### Piegāde pa daļām
 
-Kopējiet pasūtījumu uz piegādes pavadzīmi par to, ko nosūtāt tagad. Vēlāk katru piegādes pavadzīmi kopējiet uz rēķinu vai beigās izrakstiet rēķinu par visu pasūtījumu.
+Kopējiet pasūtījumu uz piegādes pavadzīmi par to, ko nosūtāt tagad. Vēlāk katru piegādes pavadzīmi kopējiet uz rēķinu vai beigās izrakstiet rēķinu par visu pasūtījumu. Līdz tam piegādātais ir redzams klienta kolonnā `Qty to invoice`.
 
 ## Padomi
 

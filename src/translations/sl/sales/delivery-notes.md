@@ -1,7 +1,7 @@
 ---
 title: "Dostavnice"
 description: "Odpremo blaga iz svojih prostorov evidentirajte ločeno od izdaje računa."
-sourceHash: "59d324a9d52e"
+sourceHash: "e7ca13e9f2eb"
 ---
 Dostavnica je seznam blaga, ki ste ga izročili stranki. Na njej so količine, cen pa ni. Potuje skupaj z blagom in stranka jo podpiše.
 
@@ -40,7 +40,7 @@ Kaj je dobro vedeti o obrazcu:
 
 - Polje `Delivery address` se izpolni samo, če ima stranka v svojih podatkih izpolnjeno polje `Delivery address`. Manager namesto njega ne uporabi naslova za račun, zato naslov vtipkajte, če je polje prazno.
 - Dostavnica vzame blago iz enega skladišča. Za blago, ki odhaja iz dveh skladišč, potrebujete dve dostavnici.
-- Prav povezava z naročilom Managerju omogoča, da določi `Delivery Status` naročila. Ukaz `Copy to` povezavi izpolni namesto vas. Če dostavnico vnašate od začetka, naročilo in račun izberite sami.
+- Prav povezava z naročilom Managerju omogoča, da sprosti `Qty reserved` naročila in določi njegov `Status`. Ukaz `Copy to` povezavi izpolni namesto vas. Če dostavnico vnašate od začetka, naročilo in račun izberite sami.
 - Možnost `Custom title` dokument preimenuje, na primer v »Pakirni list«.
 - Blago, ki ga stranka vrne: vnesite dostavnico z negativno vrednostjo v polju `Qty`, ki spremlja [dobropis](/sales/credit-notes/), razen če je na dobropisu označena možnost `Also acts as delivery note`.
 
@@ -49,12 +49,20 @@ Kaj je dobro vedeti o obrazcu:
 Za vsak artikel na zalogi na dostavnici:
 
 - `Qty on hand` se zmanjša.
-- `Qty to deliver` se zmanjša.
+- `Qty to deliver` se zmanjša, če je bilo blago stranki že zaračunano.
+- `Qty to invoice` se poveča, če še ni bilo. Spet se zmanjša, ko stranki izdate račun.
 
-`Qty owned` se ne spremeni: lastništvo je na stranko prešlo z računom. To je pojasnjeno s primerom, ki ga lahko sami preizkusite, v vodniku [Količine, ki jih spremlja Manager](/inventory/quantities/).
+`Qty owned` se ne spremeni: lastništvo na stranko preide z računom, ne z dostavo. To je pojasnjeno s primerom, ki ga lahko sami preizkusite, v vodniku [Količine, ki jih spremlja Manager](/inventory/quantities/).
 
 ## Poglejte, kaj je še treba dostaviti
 
 - Zavihek `Customers`, stolpec `Qty to deliver`: kliknite številko, da vidite artikle.
 - Zavihek `Inventory Items`, stolpec `Qty to deliver`: kliknite številko, da vidite stranke.
-- Zavihek `Sales Orders`, stolpec `Delivery Status`.
+- Zavihek `Sales Orders`, stolpec `Qty reserved`: blago na naročilih, ki še ni niti zaračunano niti dostavljeno.
+
+## Poglejte, kaj je še treba zaračunati
+
+Blago, ki ste ga dostavili, preden ste izdali račun, je lahko pozabiti. Manager ga ohranja na očeh:
+
+- Zavihek `Customers`, stolpec `Qty to invoice`: kliknite številko, da vidite artikle.
+- Zavihek `Inventory Items`, stolpec `Qty to invoice`: kliknite številko, da vidite stranke.

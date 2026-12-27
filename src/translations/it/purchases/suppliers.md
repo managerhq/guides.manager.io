@@ -1,7 +1,7 @@
 ---
 title: "Fornitori"
 description: "Aggiungere le aziende da cui si acquista a credito e tenere traccia di quanto si deve a ciascuna."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 In Manager un fornitore è qualcuno che invia fatture da pagare in seguito. Non serve un'anagrafica fornitore per ciò che si paga sul momento: registrare un [pagamento](/banking/receipts-and-payments/) e digitare il nome.
 
@@ -35,6 +35,7 @@ Il campo `Code` non serve soltanto a inserire i dati più in fretta: permette di
 | `Status` | `Paid` quando il saldo è zero, `Unpaid` quando gli si deve qualcosa, `Overpaid` quando è lui a dovere qualcosa |
 | `Available credit` | `Credit limit` meno `Accounts payable` |
 | `Qty to receive` | Merce che il fornitore ha fatturato e che non è ancora arrivata |
+| `Qty awaiting invoice` | Merce che è arrivata ma che il fornitore non ha fatturato |
 | `Withholding tax payable` | Imposta trattenuta sui pagamenti al fornitore e ancora da versare all'erario |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Quanti ce ne sono di ciascun tipo. Fare clic per vederli |
 

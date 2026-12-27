@@ -1,7 +1,7 @@
 ---
 title: "Verskaffers"
 description: "Voeg die besighede by van wie jy op krediet koop en hou tred met wat jy elkeen skuld."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 'n Verskaffer in Manager is iemand wat vir jou fakture stuur wat jy later betaal. Jy het nie 'n verskafferrekord nodig vir dinge waarvoor jy dadelik betaal nie: teken 'n [betaling](/banking/receipts-and-payments/) aan en tik die naam in.
 
@@ -35,6 +35,7 @@ Maak `Suppliers` oop, klik op `New Supplier`, vul die vorm in en klik op `Create
 | `Status` | `Paid` wanneer die saldo nul is, `Unpaid` wanneer jy hulle skuld, `Overpaid` wanneer hulle jou skuld |
 | `Available credit` | `Credit limit` min `Accounts payable` |
 | `Qty to receive` | Goedere wat die verskaffer gefaktureer het en wat nog nie aangekom het nie |
+| `Qty awaiting invoice` | Goedere wat aangekom het, maar wat die verskaffer nog nie gefaktureer het nie |
 | `Withholding tax payable` | Belasting wat jy van betalings aan die verskaffer teruggehou het en nog aan die belastingowerheid skuld |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Hoeveel daar van elkeen is. Klik om hulle te sien |
 

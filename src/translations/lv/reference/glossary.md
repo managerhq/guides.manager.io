@@ -1,7 +1,7 @@
 ---
 title: "Vārdnīca"
 description: "Grāmatvedības jēdzieni un Manager lietotie termini, katrs izskaidrots vienā vai divos teikumos."
-sourceHash: "d3977723109e"
+sourceHash: "2e385d1b379b"
 ---
 Termini, kas noformēti šādi: `this style`, ir nosaukumi, ko redzat Manager ekrānā.
 
@@ -215,11 +215,15 @@ Termini, kas noformēti šādi: `this style`, ir nosaukumi, ko redzat Manager ek
 
 **`Qty on hand`.** Vienības, kas fiziski atrodas pie jums.
 
-**`Qty owned`.** Vienības, kas jums pieder: esošās pie jums, plus saņemamās, mīnus piegādājamās.
+**`Qty owned`.** Vienības, kas jums pieder: esošās pie jums, plus saņemamās, mīnus rēķinu gaidošās, mīnus piegādājamās, plus rēķinā iekļaujamās.
 
 **`Qty to deliver`.** Vienības, par kurām klientiem izrakstīts rēķins, bet kuras vēl nav nodotas.
 
+**`Qty to invoice`.** Vienības, kas nodotas klientiem, bet par kurām rēķins vēl nav izrakstīts.
+
 **`Qty to receive`.** Vienības, par kurām piegādātāji izrakstījuši rēķinu, bet kuras vēl nav saņemtas.
+
+**`Qty awaiting invoice`.** Vienības, kas pienākušas no piegādātājiem, bet par kurām tie vēl nav izrakstījuši rēķinu.
 
 **`Qty reserved`.** Vienības, kas apsolītas pārdošanas pasūtījumos, par kuriem vēl nav izrakstīts rēķins un kuri vēl nav piegādāti.
 

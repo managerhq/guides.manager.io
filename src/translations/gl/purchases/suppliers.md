@@ -1,7 +1,7 @@
 ---
 title: "Provedores"
 description: "Engade as empresas ás que lles compras a crédito e leva a conta do que lle debes a cada unha."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Un provedor en Manager é alguén que che envía facturas que pagas máis adiante. Non necesitas un rexistro de provedor para o que pagas no momento: rexistra un [pagamento](/banking/receipts-and-payments/) e escribe o nome.
 
@@ -35,6 +35,7 @@ Un provedor con transaccións non se pode eliminar, porque as transaccións qued
 | `Status` | `Paid` cando o saldo é cero, `Unpaid` cando lle debes, `Overpaid` cando el che debe a ti |
 | `Available credit` | `Credit limit` menos `Accounts payable` |
 | `Qty to receive` | Mercadorías que o provedor facturou e que non chegaron |
+| `Qty awaiting invoice` | Mercadorías que chegaron pero que o provedor non facturou |
 | `Withholding tax payable` | O imposto que retiveches dos pagamentos ao provedor e que aínda lle debes á Administración tributaria |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | Cantos hai de cada un. Fai clic para velos |
 

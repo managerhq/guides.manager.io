@@ -1,7 +1,7 @@
 ---
 title: "Qué contabiliza cada transacción"
 description: "Referencia: los cargos y abonos que Manager deriva de cada tipo de documento, incluidos los efectos de los impuestos, las existencias y la moneda extranjera."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager guarda documentos y deriva de ellos el libro mayor. Esta página indica qué contabiliza cada documento. Úsala para prever el efecto de un documento, para explicar una cifra o cuando escribas programas que creen documentos a través de la [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Registran intenciones o movimientos físicos. Nunca afectan al saldo de una cuen
 | Presupuesto de ventas, presupuesto de compra | Ninguno |
 | Pedido de venta | `Qty reserved` |
 | Pedido de compra | `Qty on order` |
-| Albarán de entrega | Disminuye `Qty on hand`, disminuye `Qty to deliver` |
-| Entrada de materiales | Aumenta `Qty on hand`, disminuye `Qty to receive` |
+| Albarán de entrega | Disminuye `Qty on hand`. Disminuye `Qty to deliver`, o aumenta `Qty to invoice` si las mercancías aún no están facturadas |
+| Entrada de materiales | Aumenta `Qty on hand`. Disminuye `Qty to receive`, o aumenta `Qty awaiting invoice` si las mercancías aún no están facturadas |
 | Transferencia de existencias | `Qty on hand` pasa de una ubicación a otra |
 
 Consulta [Las cantidades que controla Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opciones:
 | `Rounding` | La diferencia de redondeo, a `Rounding expense` |
 | `Withholding tax` | Debe `Withholding tax receivable` (cliente), Haber `Accounts receivable`, por el importe retenido |
 
-Cantidades: disminuye `Qty owned`. Aumenta `Qty to deliver`, o disminuye `Qty on hand` si está marcada la casilla `Also acts as delivery note`.
+Cantidades: disminuye `Qty owned`. Aumenta `Qty to deliver`, o disminuye `Qty on hand` si está marcada la casilla `Also acts as delivery note`. Si las mercancías se entregaron antes de la factura, disminuye `Qty to invoice` y `Qty to deliver` no cambia.
 
 ### Nota de crédito
 
@@ -145,7 +145,7 @@ Opciones:
 | `Freight-in` | El importe de los portes se añade a las líneas de existencias en proporción a su valor |
 | `Withholding tax` | Debe `Accounts payable`, Haber `Withholding tax payable` (proveedor) |
 
-Cantidades: aumenta `Qty owned`. Aumenta `Qty to receive`, o aumenta `Qty on hand` si está marcada la casilla `Also acts as goods receipt`.
+Cantidades: aumenta `Qty owned`. Aumenta `Qty to receive`, o aumenta `Qty on hand` si está marcada la casilla `Also acts as goods receipt`. Si las mercancías se recibieron antes de la factura, disminuye `Qty awaiting invoice` y `Qty to receive` no cambia.
 
 ### Nota de débito
 

@@ -1,7 +1,7 @@
 ---
 title: "ספקים"
 description: "הוסיפו את העסקים שמהם אתם קונים באשראי ועקבו אחר הסכום שאתם חייבים לכל אחד מהם."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 ספק ב-Manager הוא מי ששולח לכם חשבוניות שאתם משלמים מאוחר יותר. אין צורך בכרטיס ספק עבור דברים שאתם משלמים עליהם במקום: רשמו [תשלום](/banking/receipts-and-payments/) והקלידו את השם.
 
@@ -35,6 +35,7 @@ sourceHash: "a8b1b4b19487"
 | `Status` | `Paid` כשהיתרה אפס, `Unpaid` כשאתם חייבים לספק, `Overpaid` כשהספק חייב לכם |
 | `Available credit` | `Credit limit` פחות `Accounts payable` |
 | `Qty to receive` | סחורה שהספק כבר חייב אתכם עליה בחשבונית וטרם הגיעה |
+| `Qty awaiting invoice` | סחורה שהגיעה אך הספק טרם חייב אתכם עליה בחשבונית |
 | `Withholding tax payable` | מס שניכיתם במקור מתשלומים לספק ועדיין חייבים לרשות המסים |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | כמה יש מכל סוג. לחצו כדי לראות אותם |
 

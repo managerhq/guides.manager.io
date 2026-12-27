@@ -2,7 +2,7 @@
 title: "Requisições de compra, ordens de compra e recibos de mercadorias"
 description: "Peça preços aos fornecedores, faça encomendas e registe a chegada das mercadorias separadamente da fatura."
 navTitle: "Ordens de compra e recibos de mercadorias"
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Estes três documentos giram em torno da fatura de compra. Nenhum deles afeta as suas contas.
 
@@ -50,10 +50,20 @@ Ative `Purchase Orders`. Clique em `New Purchase Order`, introduza o fornecedor 
 | `Order Amount` | O valor da ordem de compra |
 | `Invoice Amount` | O total das faturas de compra ligadas a ela |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` ou `Invoiced` |
-| `Qty on order` | Para itens de inventário: o que ainda falta chegar |
-| `Delivery Status` | `Pending` enquanto `Qty on order` não for zero, depois `Delivered` |
+| `Qty on order` | Para itens de inventário: o que ainda não foi faturado nem recebido |
+| `Status` | `Pending`, `Completed` ou `Cancelled` |
 
 Uma ordem de compra de itens de inventário aumenta `Qty on order` desses itens, o que lhe mostra que há mercadoria a caminho antes de voltar a encomendar por engano.
+
+`Status` indica-lhe se a ordem de compra ainda precisa de atenção:
+
+- `Pending` enquanto houver nela algum item de inventário que não foi faturado nem recebido.
+- `Completed` assim que todos os itens de inventário nela tiverem sido faturados ou recebidos, o que acontecer primeiro.
+- `Cancelled` se marcou `Cancelled`.
+
+Qualquer um dos dois basta, porque a partir daí o Manager acompanha as mercadorias para o fornecedor, e não para a ordem de compra. As mercadorias faturadas mas ainda não recebidas aparecem em `Qty to receive`. As mercadorias recebidas mas ainda não faturadas aparecem em `Qty awaiting invoice`. Ambas são colunas dos separadores `Suppliers` e `Inventory Items`. Assim, uma ordem de compra `Completed` pode ainda ter mercadorias ou uma fatura por chegar, e é aí que as deve procurar. Para conhecer as razões, consulte [Porque funciona assim](/inventory/quantities/#why-it-works-this-way).
+
+Uma ordem de compra sem itens de inventário fica `Completed` assim que as faturas ligadas a ela somarem o valor de `Order Amount`. Se uma ordem de compra tiver itens de inventário e também outras linhas, `Status` segue apenas os itens de inventário, por isso verifique também `Invoice Status`.
 
 As linhas de uma ordem de compra podem ter um `Project`. O separador [Projetos](/accountants/divisions-and-projects/) mostra as ordens de compra não faturadas como custos comprometidos.
 
@@ -91,12 +101,12 @@ Ative `Goods Receipts`. Copie a partir da ordem de compra ou da fatura, ou cliqu
 | Ligações à ordem e à fatura | A ordem de compra e a fatura de compra |
 | Linhas | `Item`, `Qty` |
 
-Aumenta `Qty on hand` e reduz `Qty to receive`. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
+Aumenta `Qty on hand`. Se o fornecedor já tiver faturado as mercadorias, reduz `Qty to receive`. Se não, aumenta `Qty awaiting invoice`, que volta a descer quando introduz a fatura de compra. Consulte [As quantidades que o Manager acompanha](/inventory/quantities/).
 
 ## Entregas incompletas
 
 O fornecedor envia 80 das 100 unidades encomendadas.
 
-1. Recibo de mercadorias de 80. `Qty on hand` aumenta 80.
+1. Recibo de mercadorias de 80. `Qty on hand` aumenta 80, e `Qty awaiting invoice` mostra 80 até a fatura ser introduzida.
 2. Se ele faturar as 100, `Qty to receive` mostra 20 até chegar o restante.
 3. Se ele faturar apenas 80, a ordem de compra mostra `Partially Invoiced` e `Qty on order` mostra 20.

@@ -2,7 +2,7 @@
 title: "Beszerzési árajánlatok, megrendelések és áruátvételek"
 navTitle: "Megrendelések és áruátvételek"
 description: "Kérjen árakat a beszállítóktól, adjon le megrendeléseket, és rögzítse az áru beérkezését a számlától külön."
-sourceHash: "a1ae255f2e3c"
+sourceHash: "5aa6aea78fda"
 ---
 Ez a három bizonylat a beszerzési számlát veszi körül. Egyik sem hat a főkönyvi számláira.
 
@@ -50,10 +50,20 @@ Kapcsolja be a `Purchase Orders` lapot. Kattintson a `New Purchase Order` gombra
 | `Order Amount` | A megrendelés értéke |
 | `Invoice Amount` | A hozzá kapcsolt beszerzési számlák összege |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` vagy `Invoiced` |
-| `Qty on order` | Készletcikkeknél: ami még nem érkezett meg |
-| `Delivery Status` | `Pending`, amíg a `Qty on order` nem nulla, utána `Delivered` |
+| `Qty on order` | Készletcikkeknél: amit még sem ki nem számláztak, sem át nem vettek |
+| `Status` | `Pending`, `Completed` vagy `Cancelled` |
 
 A készletcikkekre szóló beszerzési megrendelés megnöveli e cikkek `Qty on order` értékét, így láthatja, hogy már úton van az áru, és nem rendel újra tévedésből.
+
+Az `Status` megmutatja, hogy a megrendeléssel van-e még teendő:
+
+- `Pending`, amíg van rajta olyan készletcikk, amelyet még sem ki nem számláztak, sem át nem vettek.
+- `Completed`, amint minden rajta lévő készletcikket vagy kiszámláztak, vagy átvettek, attól függően, melyik történik előbb.
+- `Cancelled`, ha bejelölte a `Cancelled` négyzetet.
+
+Bármelyik elég, mert ettől kezdve a Manager az árut a beszállítónál követi, nem a megrendelésnél. A már kiszámlázott, de még át nem vett áru a `Qty to receive` oszlopban látszik. A már átvett, de még ki nem számlázott áru a `Qty awaiting invoice` oszlopban látszik. Mindkettő oszlop a `Suppliers` és a `Inventory Items` lapon. Egy `Completed` állapotú megrendelésnél tehát még hátralehet áru vagy számla, és ezt ott kell keresni. Ennek okairól lásd: [Miért működik így](/inventory/quantities/#why-it-works-this-way).
+
+A készletcikk nélküli megrendelés akkor `Completed`, amikor a hozzá kapcsolt számlák összege eléri a `Order Amount` értékét. Ha egy megrendelésen készletcikkek és más sorok is vannak, az `Status` csak a készletcikkeket követi, ezért nézze meg a `Invoice Status` oszlopot is.
 
 A beszerzési megrendelés soraihoz megadható `Project`. A [Projektek](/accountants/divisions-and-projects/) lap a még ki nem számlázott beszerzési megrendeléseket lekötött költségként mutatja.
 
@@ -91,12 +101,12 @@ Kapcsolja be a `Goods Receipts` lapot. Másolja át a beszerzési megrendelésb�
 | Megrendelés- és számlahivatkozások | A beszerzési megrendelés és a beszerzési számla |
 | Sorok | `Item`, `Qty` |
 
-Az áruátvétel növeli a `Qty on hand` és csökkenti a `Qty to receive` mennyiséget. Lásd: [A Manager által követett mennyiségek](/inventory/quantities/).
+Az áruátvétel növeli a `Qty on hand` mennyiséget. Ha a beszállító már kiszámlázta az árut, csökkenti a `Qty to receive` mennyiséget. Ha nem, növeli a `Qty awaiting invoice` mennyiséget, amely újra csökken, amikor rögzíti a beszerzési számlát. Lásd: [A Manager által követett mennyiségek](/inventory/quantities/).
 
 ## Hiányos szállítások
 
 A beszállító a megrendelt 100 darabból 80-at küld el.
 
-1. Áruátvétel 80 darabról. A `Qty on hand` 80-nal nő.
+1. Áruátvétel 80 darabról. A `Qty on hand` 80-nal nő, a `Qty awaiting invoice` pedig 80-at mutat, amíg a számlát nem rögzítik.
 2. Ha mind a 100 darabot kiszámlázza, a `Qty to receive` 20-at mutat, amíg a maradék meg nem érkezik.
 3. Ha csak 80 darabot számláz ki, a megrendelés állapota `Partially Invoiced`, a `Qty on order` pedig 20-at mutat.

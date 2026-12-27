@@ -1,7 +1,7 @@
 ---
 title: "Šta knjiži svaka transakcija"
 description: "Pregled: dugovne i potražne stavke koje Manager izvodi iz svake vrste dokumenta, uključujući uticaj poreza, zaliha i stranih valuta."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager čuva dokumente i iz njih izvodi glavnu knjigu. Na ovoj strani je navedeno šta knjiži svaki dokument. Koristite je da predvidite efekat dokumenta, da objasnite neki iznos ili kada pišete softver koji pravi dokumente preko [API-ja](/admin/api/).
 
@@ -22,8 +22,8 @@ Oni beleže namere ili fizička kretanja. Nikada ne utiču na saldo nekog konta.
 | Ponuda kupcu, ponuda dobavljača | Nema |
 | Porudžbina kupca (u Manageru „Predračun“) | `Qty reserved` |
 | Narudžbenica | `Qty on order` |
-| Otpremnica | `Qty on hand` se smanjuje, `Qty to deliver` se smanjuje |
-| Prijemnica (u Manageru „Ulaz Zaliha“) | `Qty on hand` se povećava, `Qty to receive` (količina koja tek treba da se primi, iako je naziv na ekranu „primljena“) se smanjuje |
+| Otpremnica | `Qty on hand` se smanjuje. `Qty to deliver` se smanjuje, ili se `Qty to invoice` povećava ako roba još nije fakturisana |
+| Prijemnica (u Manageru „Ulaz Zaliha“) | `Qty on hand` se povećava. `Qty to receive` (količina koja tek treba da se primi, iako je naziv na ekranu „primljena“) se smanjuje, ili se `Qty awaiting invoice` povećava ako roba još nije fakturisana |
 | Prenos zaliha (u Manageru „Dislokacija Zaliha“) | `Qty on hand` prelazi sa jedne lokacije na drugu |
 
 Pogledajte [Količine koje Manager prati](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opcije:
 | `Rounding` | Razlika od zaokruživanja ide na `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (kupac), P `Accounts receivable`, za odbijeni iznos |
 
-Količine: `Qty owned` se smanjuje. `Qty to deliver` se povećava, ili se `Qty on hand` smanjuje ako je označeno `Also acts as delivery note`.
+Količine: `Qty owned` se smanjuje. `Qty to deliver` se povećava, ili se `Qty on hand` smanjuje ako je označeno `Also acts as delivery note`. Ako je roba isporučena pre fakture, `Qty to invoice` se smanjuje, a `Qty to deliver` se ne menja.
 
 ### Knjižno odobrenje
 
@@ -145,7 +145,7 @@ Opcije:
 | `Freight-in` | Iznos prevoza dodaje se redovima sa zalihama srazmerno njihovoj vrednosti |
 | `Withholding tax` | D `Accounts payable`, P `Withholding tax payable` (dobavljač) |
 
-Količine: `Qty owned` se povećava. `Qty to receive` se povećava, ili se `Qty on hand` povećava ako je označeno `Also acts as goods receipt`.
+Količine: `Qty owned` se povećava. `Qty to receive` se povećava, ili se `Qty on hand` povećava ako je označeno `Also acts as goods receipt`. Ako je roba primljena pre fakture, `Qty awaiting invoice` se smanjuje, a `Qty to receive` se ne menja.
 
 ### Knjižno zaduženje
 

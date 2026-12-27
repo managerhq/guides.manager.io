@@ -1,7 +1,7 @@
 ---
 title: "Clienti"
 description: "Aggiungere le persone e le aziende a cui si vende a credito, leggere quanto deve ciascuna e inviare gli estratti conto."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 In Manager un cliente è qualcuno a cui si inviano fatture e che paga in un secondo momento. Per chi paga subito non serve un'anagrafica cliente: basta registrare un [incasso](/banking/receipts-and-payments/) e digitarne il nome.
 
@@ -49,6 +49,7 @@ Usare `Edit columns` per scegliere le colonne. Le più utili:
 | `Available credit` | `Credit limit` meno `Accounts receivable`. Vuoto se non è impostato alcun limite |
 | `Uninvoiced` | Tempo fatturabile e spese fatturabili del cliente non ancora fatturati. Fare clic per fatturarli |
 | `Qty to deliver` | Merce fatturata al cliente ma non ancora consegnata |
+| `Qty to invoice` | Merce consegnata al cliente ma non ancora fatturata |
 | `Withholding tax receivable` | Imposta trattenuta dal cliente sui pagamenti, per la quale si attende una certificazione |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Quanti documenti di ciascun tipo ha il cliente. Fare clic su un numero per vederli |
 

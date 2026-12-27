@@ -1,7 +1,7 @@
 ---
 title: "Čo ktorá transakcia účtuje"
 description: "Referenčný prehľad: debety a kredity, ktoré Manager odvodzuje z každého druhu dokladu, vrátane vplyvu dane, zásob a cudzej meny."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager ukladá doklady a hlavnú knihu odvodzuje z nich. Na tejto stránke je uvedené, čo ktorý doklad účtuje. Použite ju, keď chcete predvídať účinok dokladu, vysvetliť nejaké číslo alebo keď píšete softvér, ktorý vytvára doklady cez [API](/admin/api/).
 
@@ -22,8 +22,8 @@ Zaznamenávajú zámery alebo fyzické pohyby. Zostatok účtu nikdy neovplyvnia
 | Predajná ponuka, nákupná ponuka | Žiadny |
 | Predajná objednávka | `Qty reserved` |
 | Nákupná objednávka | `Qty on order` |
-| Dodací list | `Qty on hand` klesne, `Qty to deliver` klesne |
-| Príjemka | `Qty on hand` stúpne, `Qty to receive` klesne |
+| Dodací list | `Qty on hand` klesne. `Qty to deliver` klesne, alebo stúpne `Qty to invoice`, ak tovar ešte nie je vyfakturovaný |
+| Príjemka | `Qty on hand` stúpne. `Qty to receive` klesne, alebo stúpne `Qty awaiting invoice`, ak tovar ešte nie je vyfakturovaný |
 | Prenos skladových položiek | `Qty on hand` sa presúva medzi skladmi |
 
 Pozrite si [Množstvá, ktoré Manager sleduje](/inventory/quantities/).
@@ -91,7 +91,7 @@ Voliteľné možnosti:
 | `Rounding` | Rozdiel zo zaokrúhlenia na účet `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (zákazník), Cr `Accounts receivable`, zrazená suma |
 
-Množstvá: `Qty owned` klesne. `Qty to deliver` stúpne, alebo klesne `Qty on hand`, ak je označená možnosť `Also acts as delivery note`.
+Množstvá: `Qty owned` klesne. `Qty to deliver` stúpne, alebo klesne `Qty on hand`, ak je označená možnosť `Also acts as delivery note`. Ak bol tovar dodaný pred faktúrou, `Qty to invoice` klesne a `Qty to deliver` sa nemení.
 
 ### Dobropis
 
@@ -145,7 +145,7 @@ Voliteľné možnosti:
 | `Freight-in` | Suma prepravného sa pripočíta k riadkom so skladovými položkami v pomere ich hodnoty |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (dodávateľ) |
 
-Množstvá: `Qty owned` stúpne. `Qty to receive` stúpne, alebo stúpne `Qty on hand`, ak je označená možnosť `Also acts as goods receipt`.
+Množstvá: `Qty owned` stúpne. `Qty to receive` stúpne, alebo stúpne `Qty on hand`, ak je označená možnosť `Also acts as goods receipt`. Ak bol tovar prijatý pred faktúrou, `Qty awaiting invoice` klesne a `Qty to receive` sa nemení.
 
 ### Ťarchopis
 

@@ -1,7 +1,7 @@
 ---
 title: "Manager vir rekenmeesters"
 description: "Wat anders is aan Manager as jy reeds dubbelinskrywing ken, en waarom dit so gebou is. Die grootboek, kontrolerekeninge, jaareinde en meer."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 As jy al ander rekeningkundige pakkette gebruik het, sal die meeste van Manager bekend voel. 'n Paar dinge werk anders, elkeen om 'n rede. Hierdie bladsy verduidelik wat hulle is en wat jy daaruit wen, sê reguit waar die ontwerp werk aan jou oorlaat, en verwys na die besonderhede.
 
@@ -64,7 +64,13 @@ Dit is 'n doelbewuste stap. As kostes outomaties herbereken is, sou 'n teruggeda
 
 Wat dit van jou vra: voer dit gereeld uit, en voordat jy verslag doen. Totdat jy dit doen, boek verkope van 'n item sonder eenheidskoste 'n koste van nul. Sien [Voorraadkosteberekening](/inventory/costing/).
 
-Hoeveelhede word in twee dimensies nagespoor, eienaarskap en fisiese ligging, sodat goedere wat gefaktureer maar nog nie afgelewer is nie, sigbaar is. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
+Hoeveelhede word in twee dimensies nagespoor, eienaarskap en fisiese ligging, sodat goedere wat gefaktureer maar nog nie afgelewer is nie, sigbaar is, en so ook goedere wat afgelewer maar nog nie gefaktureer is nie.
+
+Eienaarskap volg die faktuur, nie die beweging van goedere nie. 'n Verkoopsfaktuur boek die verkoop en die koste van verkope. 'n Afleweringsnota boek niks. Goedere wat jy afgelewer maar nog nie gefaktureer het nie, bly dus in `Inventory on hand` en geen inkomste word nog daarvoor aangeteken nie. Aan die aankoopkant is goedere wat jy ontvang het maar waarvoor jy nog nie gefaktureer is nie, nie in `Inventory on hand` nie en geen betaalbare bedrag word aangeteken nie.
+
+Dit is 'n doelbewuste vereenvoudiging. Een dokument bepaal elke boeking, dus kan 'n afleweringsnota of goedere-ontvangs ingevoer, verander of uitgelaat word sonder om 'n rekeningsaldo te skuif, en 'n besigheid wat hulle nooit gebruik nie, het steeds korrekte boeke.
+
+Wat dit van jou vra: as 'n verkoop erken moet word wanneer die goedere vertrek, dateer die faktuur op daardie dag. `Qty to invoice` en `Qty awaiting invoice` wys wat sonder 'n faktuur beweeg het, sodat jy daarvoor kan kyk voordat jy verslag doen. Sien [Die hoeveelhede wat Manager byhou](/inventory/quantities/).
 
 ## Waardevermindering word ingevoer, nie geskeduleer nie
 

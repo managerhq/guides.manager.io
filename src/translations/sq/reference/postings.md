@@ -1,7 +1,7 @@
 ---
 title: "Çfarë regjistron çdo transaksion"
 description: "Referencë: debitë dhe kreditë që Manager i nxjerr nga secili lloj dokumenti, përfshirë efektet e tatimit, stokut dhe valutës së huaj."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager ruan dokumente dhe nga ato nxjerr librin e madh. Kjo faqe rendit se çfarë regjistron secili dokument. Përdoreni për të parashikuar efektin e një dokumenti, për të shpjeguar një shifër, ose kur shkruani programe që krijojnë dokumente përmes [API-së](/admin/api/).
 
@@ -22,8 +22,8 @@ Këto regjistrojnë qëllime ose lëvizje fizike. Nuk ndikojnë kurrë në gjend
 | Ofertë shitjeje, ofertë blerjeje | Asnjë |
 | Porosi shitjeje | `Qty reserved` |
 | Porosi furnizimi | `Qty on order` |
-| Fletëdërgesë | `Qty on hand` ulet, `Qty to deliver` ulet |
-| Fletëhyrje | `Qty on hand` rritet, `Qty to receive` ulet |
+| Fletëdërgesë | `Qty on hand` ulet. `Qty to deliver` ulet, ose `Qty to invoice` rritet nëse mallrat nuk janë faturuar ende |
+| Fletëhyrje | `Qty on hand` rritet. `Qty to receive` ulet, ose `Qty awaiting invoice` rritet nëse mallrat nuk janë faturuar ende |
 | Transferim stoku | `Qty on hand` lëviz ndërmjet lokacioneve |
 
 Shihni [Sasitë që ndjek Manager](/inventory/quantities/).
@@ -91,7 +91,7 @@ Opsionet:
 | `Rounding` | Diferenca nga rrumbullakimi te `Rounding expense` |
 | `Withholding tax` | D `Withholding tax receivable` (klienti), K `Accounts receivable`, për shumën e mbajtur |
 
-Sasitë: `Qty owned` ulet. `Qty to deliver` rritet, ose `Qty on hand` ulet nëse është shënuar `Also acts as delivery note`.
+Sasitë: `Qty owned` ulet. `Qty to deliver` rritet, ose `Qty on hand` ulet nëse është shënuar `Also acts as delivery note`. Nëse mallrat janë dorëzuar përpara faturës, `Qty to invoice` ulet dhe `Qty to deliver` nuk ndryshon.
 
 ### Notë kreditimi
 
@@ -145,7 +145,7 @@ Opsionet:
 | `Freight-in` | Shuma e transportit u shtohet rreshtave të stokut në përpjesëtim me vlerën e tyre |
 | `Withholding tax` | D `Accounts payable`, K `Withholding tax payable` (furnitori) |
 
-Sasitë: `Qty owned` rritet. `Qty to receive` rritet, ose `Qty on hand` rritet nëse është shënuar `Also acts as goods receipt`.
+Sasitë: `Qty owned` rritet. `Qty to receive` rritet, ose `Qty on hand` rritet nëse është shënuar `Also acts as goods receipt`. Nëse mallrat janë pranuar përpara faturës, `Qty awaiting invoice` ulet dhe `Qty to receive` nuk ndryshon.
 
 ### Notë debitimi
 

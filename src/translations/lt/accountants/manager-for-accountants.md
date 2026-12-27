@@ -1,7 +1,7 @@
 ---
 title: "Manager buhalteriams"
 description: "Kuo Manager skiriasi, jei dvejybinį įrašą jau išmanote, ir kodėl programa sukurta būtent taip. Didžioji knyga, suminės sąskaitos, metų pabaiga ir kita."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Jei esate dirbę su kitomis apskaitos programomis, didžioji Manager dalis atrodys pažįstama. Keli dalykai veikia kitaip, ir kiekvienas dėl savos priežasties. Šiame puslapyje paaiškinama, kas tai per dalykai ir ką jie jums duoda, atvirai pasakoma, kur toks sprendimas palieka darbo jums, ir pateikiamos nuorodos į išsamesnius aprašymus.
 
@@ -64,7 +64,13 @@ Atsargos apskaitomos nuolat. Pirkimai registruojami sąskaitos `Inventory on han
 
 Ko tai iš jūsų reikalauja: paleiskite ją reguliariai ir prieš sudarydami ataskaitas. Kol to nepadarote, prekės be vieneto kainos pardavimai registruoja nulinę savikainą. Žr. [Atsargų savikainos skaičiavimas](/inventory/costing/).
 
-Kiekiai sekami dviem pjūviais – pagal nuosavybę ir pagal fizinę vietą, todėl matomos prekės, kurioms sąskaita faktūra išrašyta, bet kurios dar nepristatytos. Žr. [Kiekiai, kuriuos seka Manager](/inventory/quantities/).
+Kiekiai sekami dviem pjūviais – pagal nuosavybę ir pagal fizinę vietą, todėl matomos prekės, kurioms sąskaita faktūra išrašyta, bet kurios dar nepristatytos, taip pat prekės, kurios pristatytos, bet kurioms sąskaita faktūra dar neišrašyta.
+
+Nuosavybė priklauso nuo sąskaitos faktūros, o ne nuo prekių judėjimo. Pardavimo sąskaita faktūra registruoja pardavimą ir pardavimo savikainą. Pristatymo aktas neregistruoja nieko. Todėl prekės, kurias pristatėte, bet už kurias sąskaitos faktūros dar neišrašėte, lieka sąskaitoje `Inventory on hand` ir pajamos už jas dar neregistruojamos. Pirkimų pusėje prekių, kurias gavote, bet už kurias sąskaitos faktūros dar negavote, sąskaitoje `Inventory on hand` nėra ir mokėtina suma neregistruojama.
+
+Tai sąmoningas supaprastinimas. Visus įrašus lemia vienas dokumentas, todėl pristatymo aktą arba prekių įplauką galima įvesti, pakeisti arba visai praleisti nepakeičiant jokios sąskaitos likučio, o įmonės, kuri jų niekada nenaudoja, apskaita vis tiek teisinga.
+
+Ko tai iš jūsų reikalauja: jei pardavimą reikia pripažinti tada, kai prekės išvyksta, sąskaitą faktūrą datuokite ta diena. `Qty to invoice` ir `Qty awaiting invoice` rodo, kas pajudėjo be sąskaitos faktūros, todėl prieš sudarydami ataskaitas galite tai patikrinti. Žr. [Kiekiai, kuriuos seka Manager](/inventory/quantities/).
 
 ## Nusidėvėjimas įvedamas, o ne skaičiuojamas pagal grafiką
 

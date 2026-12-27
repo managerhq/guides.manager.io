@@ -1,7 +1,7 @@
 ---
 title: "Manager za računovođe"
 description: "Po čemu se Manager razlikuje ako već poznajete dvojno knjigovodstvo i zašto je tako napravljen. Glavna knjiga, sintetička konta, kraj godine i drugo."
-sourceHash: "4934bccc63ad"
+sourceHash: "aa8c8382c328"
 ---
 Ako ste već radili s drugim računovodstvenim programima, većina Managera bit će vam poznata. Nekoliko stvari radi drukčije, svaka s razlogom. Ova stranica objašnjava koje su to stvari i što njima dobivate, otvoreno kaže gdje takvo rješenje ostavlja posao vama i upućuje na pojedinosti.
 
@@ -64,7 +64,13 @@ To je namjeran korak. Kad bi se troškovi preračunavali automatski, nabava unes
 
 Što se od vas traži: pokrećite ga redovito i prije izvještavanja. Dok to ne učinite, prodaje artikla bez jediničnog troška knjiže trošak nula. Pogledajte [Obračun troška zaliha](/inventory/costing/).
 
-Količine se prate u dvije dimenzije, vlasništvu i fizičkoj lokaciji, tako da se vidi roba koja je fakturirana, a nije isporučena. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
+Količine se prate u dvije dimenzije, vlasništvu i fizičkoj lokaciji, tako da se vidi roba koja je fakturirana, a nije isporučena, kao i roba koja je isporučena, a nije fakturirana.
+
+Vlasništvo prati račun, a ne kretanje robe. Izlazni račun knjiži prodaju i trošak prodaje. Otpremnica ne knjiži ništa. Roba koju ste isporučili, a niste fakturirali zato ostaje na kontu `Inventory on hand` i za nju se još ne evidentira prihod. Na strani nabave, roba koju ste primili, a za koju još niste dobili račun nije na kontu `Inventory on hand` i za nju se ne evidentira obveza.
+
+To je namjerno pojednostavnjenje. O svakom knjiženju odlučuje jedan dokument, pa se otpremnica ili primka može unijeti, izmijeniti ili izostaviti, a da se ne pomakne saldo nijednog konta, i tvrtka koja ih nikada ne koristi svejedno ima ispravne knjige.
+
+Što se od vas traži: ako prodaju treba priznati kada roba ode, datirajte račun tim danom. `Qty to invoice` (količina koju još treba fakturirati) i `Qty awaiting invoice` pokazuju što se pomaknulo bez računa, pa to možete provjeriti prije izvještavanja. Pogledajte [Količine koje Manager prati](/inventory/quantities/).
 
 ## Amortizacija se unosi, ne planira se
 

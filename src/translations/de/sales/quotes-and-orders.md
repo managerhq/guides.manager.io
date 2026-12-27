@@ -2,7 +2,7 @@
 title: "Angebote und Auftragsbestätigungen"
 navTitle: "Angebote und Aufträge"
 description: "Ein Angebot verschicken, daraus eine Auftragsbestätigung und dann eine Rechnung machen. Wozu jeder Beleg dient und was sein Status bedeutet."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Angebote und Auftragsbestätigungen kommen vor der Rechnung. Keines von beiden wirkt sich auf Ihre Konten aus: Sie halten Absichten fest, keine Verkäufe.
 
@@ -73,15 +73,26 @@ Eine Auftragsbestätigung hält fest, dass sich der Kunde verbindlich festgelegt
 | `Order Amount` | Der Wert des Auftrags |
 | `Invoice Amount` | Die Summe der damit verknüpften Rechnungen |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` oder `Invoiced` |
-| `Delivery Status` | Bei Auftragsbestätigungen mit Lagerartikeln: `Pending`, bis alles berechnet oder geliefert ist, dann `Delivered` |
+| `Qty reserved` | Bei Lagerartikeln: was bisher weder berechnet noch geliefert ist |
+| `Status` | `Pending`, `Completed` oder `Cancelled` |
 
-Eine Auftragsbestätigung ist erledigt, wenn sie die Status `Invoiced` und `Delivered` hat. Über die Zahlung sagen diese Status nichts aus: Die wird auf der Rechnung verfolgt.
+`Status` zeigt Ihnen, ob die Auftragsbestätigung noch Aufmerksamkeit braucht:
+
+- `Pending`, solange irgendein Lagerartikel darin weder berechnet noch geliefert ist.
+- `Completed`, sobald jeder Lagerartikel darin entweder berechnet oder geliefert ist, je nachdem, was zuerst geschieht.
+- `Cancelled`, wenn Sie `Cancelled` angehakt haben.
+
+Eines von beiden genügt, denn von da an verfolgt Manager die Ware für den Kunden, nicht für die Auftragsbestätigung. Berechnete, aber noch nicht gelieferte Ware erscheint unter `Qty to deliver`. Gelieferte, aber noch nicht berechnete Ware erscheint unter `Qty to invoice`. Beides sind Spalten auf den Registerkarten `Customers` und `Inventory Items`. Bei einer Auftragsbestätigung mit dem Status `Completed` können also noch eine Lieferung oder eine Rechnung ausstehen, und dort sehen Sie danach. Die Gründe dafür finden Sie unter [Warum es so funktioniert](/inventory/quantities/#why-it-works-this-way).
+
+Eine Auftragsbestätigung ohne Lagerartikel erhält den Status `Completed`, sobald ihre verknüpften Rechnungen zusammen den Wert unter `Order Amount` erreichen. Wenn eine Auftragsbestätigung sowohl Lagerartikel als auch andere Positionen enthält, richtet sich `Status` nur nach den Lagerartikeln. Prüfen Sie deshalb auch `Invoice Status`.
+
+Über die Zahlung sagen die Status einer Auftragsbestätigung nichts aus: Die wird auf der Rechnung verfolgt.
 
 Haken Sie bei einer Auftragsbestätigung, die nicht zustande kommt, `Cancelled` an.
 
 ### Auftragsbestätigungen und Lagerbestand
 
-Eine Auftragsbestätigung über Lagerartikel reserviert diese. `Qty reserved` des Artikels steigt und `Qty available` sinkt. So sehen Sie, dass Ware im Regal bereits zugesagt ist. Wenn Sie zur Auftragsbestätigung eine Rechnung stellen oder liefern, wird die Reservierung aufgehoben. Siehe [Die Mengen, die Manager führt](/inventory/quantities/).
+Eine Auftragsbestätigung über Lagerartikel reserviert diese. `Qty reserved` des Artikels steigt und `Qty available` sinkt. So sehen Sie, dass Ware im Regal bereits zugesagt ist. Wenn Sie zur Auftragsbestätigung eine Rechnung stellen oder liefern, wird die Reservierung aufgehoben, und die Ware wandert nach `Qty to deliver` oder `Qty to invoice`. Siehe [Die Mengen, die Manager führt](/inventory/quantities/).
 
 ### Einen Teil eines Auftrags berechnen
 
@@ -91,7 +102,7 @@ Kopieren Sie die Auftragsbestätigung in eine Rechnung und entfernen oder verrin
 
 ### In Teilen liefern
 
-Kopieren Sie die Auftragsbestätigung in einen Lieferschein über das, was Sie jetzt liefern. Später kopieren Sie jeden Lieferschein in eine Rechnung oder berechnen den Auftrag am Ende als Ganzes.
+Kopieren Sie die Auftragsbestätigung in einen Lieferschein über das, was Sie jetzt liefern. Später kopieren Sie jeden Lieferschein in eine Rechnung oder berechnen den Auftrag am Ende als Ganzes. Bis dahin erscheint das, was Sie geliefert haben, beim Kunden unter `Qty to invoice`.
 
 ## Tipps
 

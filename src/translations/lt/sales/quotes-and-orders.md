@@ -2,7 +2,7 @@
 title: "Pardavimo pasiūlymai ir pardavimų užsakymai"
 navTitle: "Pasiūlymai ir užsakymai"
 description: "Išsiųskite pasiūlymą, paverskite jį užsakymu, o paskui sąskaita faktūra. Kam skirtas kiekvienas dokumentas ir ką reiškia jo būsena."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Pasiūlymai ir užsakymai eina prieš sąskaitą faktūrą. Nei vieni, nei kiti jūsų apskaitos sąskaitų neveikia: jie fiksuoja ketinimus, o ne pardavimus.
 
@@ -73,15 +73,26 @@ Pardavimų užsakymas fiksuoja, kad klientas įsipareigojo pirkti. Naudingiausia
 | `Order Amount` | Užsakymo vertė |
 | `Invoice Amount` | Su juo susietų sąskaitų faktūrų bendra suma |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` arba `Invoiced` |
-| `Delivery Status` | Užsakymams su atsargų prekėmis: `Pending`, kol ne viskam išrašytos sąskaitos faktūros ir ne viskas pristatyta, tada `Delivered` |
+| `Qty reserved` | Atsargų prekėms: už ką dar nei išrašyta sąskaita faktūra, nei pristatytos prekės |
+| `Status` | `Pending`, `Completed` arba `Cancelled` |
 
-Užsakymas baigtas, kai jo būsenos yra `Invoiced` ir `Delivered`. Užsakymo būsenos nieko nesako apie apmokėjimą: jis sekamas sąskaitoje faktūroje.
+`Status` parodo, ar užsakymui dar reikia dėmesio:
+
+- `Pending`, kol bent vienai jame esančiai atsargų prekei nei išrašyta sąskaita faktūra, nei ji pristatyta.
+- `Completed`, kai kiekvienai jame esančiai atsargų prekei arba išrašyta sąskaita faktūra, arba ji pristatyta, žiūrint, kas įvyksta pirmiau.
+- `Cancelled`, jei pažymėjote `Cancelled`.
+
+Pakanka bet kurio iš šių dviejų, nes nuo tada Manager prekes seka pagal klientą, o ne pagal užsakymą. Prekės, už kurias sąskaita faktūra išrašyta, bet kurios dar nepristatytos, rodomos stulpelyje `Qty to deliver`. Prekės, kurios pristatytos, bet už kurias sąskaita faktūra dar neišrašyta, rodomos stulpelyje `Qty to invoice`. Abu stulpeliai yra skirtukuose `Customers` ir `Inventory Items`. Taigi užsakymas, kurio būsena `Completed`, dar gali laukti pristatymo arba sąskaitos faktūros, ir to reikia ieškoti būtent ten. Apie to priežastis žr. [Kodėl tai veikia būtent taip](/inventory/quantities/#why-it-works-this-way).
+
+Užsakymo be atsargų prekių būsena tampa `Completed`, kai su juo susietų sąskaitų faktūrų suma pasiekia `Order Amount`. Jei užsakyme yra ir atsargų prekių, ir kitų eilučių, `Status` priklauso tik nuo atsargų prekių, todėl patikrinkite ir `Invoice Status`.
+
+Užsakymo būsenos nieko nesako apie apmokėjimą: jis sekamas sąskaitoje faktūroje.
 
 Užsakyme, kuris nebus vykdomas, pažymėkite `Cancelled`.
 
 ### Užsakymai ir atsargos
 
-Pardavimų užsakymas atsargų prekes rezervuoja. Prekės `Qty reserved` padidėja, o `Qty available` sumažėja, todėl matote, kad lentynoje esančios atsargos jau pažadėtos. Kai pagal užsakymą išrašote sąskaitą faktūrą arba pristatote prekes, rezervacija panaikinama. Žr. [Kiekiai, kuriuos seka Manager](/inventory/quantities/).
+Pardavimų užsakymas atsargų prekes rezervuoja. Prekės `Qty reserved` padidėja, o `Qty available` sumažėja, todėl matote, kad lentynoje esančios atsargos jau pažadėtos. Kai pagal užsakymą išrašote sąskaitą faktūrą arba pristatote prekes, rezervacija panaikinama, o prekės pereina į `Qty to deliver` arba `Qty to invoice`. Žr. [Kiekiai, kuriuos seka Manager](/inventory/quantities/).
 
 ### Sąskaita faktūra už dalį užsakymo
 
@@ -91,7 +102,7 @@ Nukopijuokite užsakymą į sąskaitą faktūrą ir pašalinkite arba sumažinki
 
 ### Pristatymas dalimis
 
-Nukopijuokite užsakymą į pristatymo aktą tam, ką išsiunčiate dabar. Vėliau kiekvieną pristatymo aktą nukopijuokite į sąskaitą faktūrą arba pabaigoje išrašykite sąskaitą faktūrą visam užsakymui.
+Nukopijuokite užsakymą į pristatymo aktą tam, ką išsiunčiate dabar. Vėliau kiekvieną pristatymo aktą nukopijuokite į sąskaitą faktūrą arba pabaigoje išrašykite sąskaitą faktūrą visam užsakymui. Iki tol tai, ką pristatėte, rodoma kliento stulpelyje `Qty to invoice`.
 
 ## Patarimai
 

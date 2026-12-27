@@ -1,7 +1,7 @@
 ---
 title: "공급자"
 description: "외상으로 물건을 사는 거래처를 추가하고, 거래처별로 갚아야 할 금액을 관리합니다."
-sourceHash: "a8b1b4b19487"
+sourceHash: "d66bb6988759"
 ---
 Manager에서 공급자란 나중에 대금을 지급할 송장을 보내오는 거래처를 말합니다. 그 자리에서 바로 대금을 치르는 거래에는 공급자 기록이 필요 없습니다. [지불](/banking/receipts-and-payments/)을 기록하면서 이름만 입력하면 됩니다.
 
@@ -35,6 +35,7 @@ Manager에서 공급자란 나중에 대금을 지급할 송장을 보내오는 
 | `Status` | 잔액이 0이면 `Paid`, 갚을 금액이 있으면 `Unpaid`, 공급자가 나에게 돌려줄 금액이 있으면 `Overpaid` |
 | `Available credit` | `Credit limit`에서 `Accounts payable`을 뺀 금액 |
 | `Qty to receive` | 공급자가 송장은 발행했지만 아직 도착하지 않은 상품의 수량 |
+| `Qty awaiting invoice` | 도착했지만 공급자가 아직 송장을 발행하지 않은 상품의 수량 |
 | `Withholding tax payable` | 공급자에게 지급하면서 원천징수했으나 아직 세무 당국에 납부하지 않은 세금 |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | 각 문서의 건수입니다. 클릭하면 해당 문서들을 볼 수 있습니다 |
 

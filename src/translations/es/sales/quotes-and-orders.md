@@ -2,7 +2,7 @@
 title: "Cotizaciones de ventas y órdenes de venta"
 navTitle: "Cotizaciones y órdenes"
 description: "Envíe una cotización, conviértala en una orden y luego en una factura. Para qué sirve cada documento y qué significa su estado."
-sourceHash: "a3e31f9e1ec4"
+sourceHash: "543675053929"
 ---
 Las cotizaciones y las órdenes van antes de la factura. Ninguna afecta a su contabilidad: registran intenciones, no ventas.
 
@@ -73,15 +73,26 @@ Una orden de venta registra que el cliente se ha comprometido. Es más útil cua
 | `Order Amount` | El valor de la orden |
 | `Invoice Amount` | El total de las facturas vinculadas a ella |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` o `Invoiced` |
-| `Delivery Status` | Para órdenes con artículos de inventario: `Pending` hasta que todo se haya facturado o entregado, y después `Delivered` |
+| `Qty reserved` | Para artículos de inventario: lo que aún no se ha facturado ni entregado |
+| `Status` | `Pending`, `Completed` o `Cancelled` |
 
-Una orden está terminada cuando sus estados son `Invoiced` y `Delivered`. Los estados de la orden no dicen nada sobre el pago: eso se controla en la factura.
+`Status` le indica si la orden todavía necesita atención:
+
+- `Pending` mientras algún artículo de inventario de la orden no se haya facturado ni entregado.
+- `Completed` una vez que cada artículo de inventario de la orden se ha facturado o se ha entregado, lo que ocurra primero.
+- `Cancelled` si usted marcó `Cancelled`.
+
+Basta con cualquiera de las dos cosas, porque a partir de entonces Manager controla la mercancía para el cliente, no para la orden. La mercancía facturada pero aún no entregada aparece en `Qty to deliver`. La mercancía entregada pero aún no facturada aparece en `Qty to invoice`. Las dos son columnas de las pestañas `Customers` e `Inventory Items`. Así que una orden con el estado `Completed` todavía puede tener una entrega o una factura por llegar, y ahí es donde hay que buscarla. Para conocer las razones, consulte [Por qué funciona así](/inventory/quantities/#why-it-works-this-way).
+
+Una orden sin artículos de inventario pasa a `Completed` una vez que sus facturas vinculadas suman el valor de `Order Amount`. Si una orden tiene artículos de inventario y también otras líneas, `Status` sigue solo a los artículos de inventario, así que revise también `Invoice Status`.
+
+Los estados de la orden no dicen nada sobre el pago: eso se controla en la factura.
 
 Marque `Cancelled` en una orden que no vaya a seguir adelante.
 
 ### Las órdenes y las existencias
 
-Una orden de venta de artículos de inventario los reserva. `Qty reserved` del artículo sube y `Qty available` baja, de modo que usted puede ver que las existencias del estante ya están comprometidas. Cuando factura o entrega contra la orden, la reserva se libera. Consulte [Las cantidades que Manager controla](/inventory/quantities/).
+Una orden de venta de artículos de inventario los reserva. `Qty reserved` del artículo sube y `Qty available` baja, de modo que usted puede ver que las existencias del estante ya están comprometidas. Cuando factura o entrega contra la orden, la reserva se libera, y la mercancía pasa a `Qty to deliver` o a `Qty to invoice`. Consulte [Las cantidades que Manager controla](/inventory/quantities/).
 
 ### Facturar parte de una orden
 
@@ -91,7 +102,7 @@ Copie la orden a una factura y quite o reduzca las líneas que todavía no va a 
 
 ### Entregar por etapas
 
-Copie la orden a una nota de entrega por lo que envía ahora. Más adelante copie cada nota de entrega a una factura, o facture la orden completa al final.
+Copie la orden a una nota de entrega por lo que envía ahora. Más adelante copie cada nota de entrega a una factura, o facture la orden completa al final. Hasta entonces, lo que usted ha entregado aparece en `Qty to invoice` del cliente.
 
 ## Consejos
 

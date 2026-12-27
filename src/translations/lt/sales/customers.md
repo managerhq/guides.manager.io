@@ -1,7 +1,7 @@
 ---
 title: "Klientai"
 description: "Įtraukite asmenis ir įmones, kuriems parduodate skolon, sužinokite, kiek kiekvienas iš jų skolingas, ir siųskite ataskaitas klientams."
-sourceHash: "66e975dfe4be"
+sourceHash: "810b109ce1fd"
 ---
 Klientas programoje Manager yra tas, kuriam išrašote sąskaitas faktūras ir kuris sumoka vėliau. Tam, kas sumoka iš karto, kliento kortelės nereikia: užregistruokite [įplauką](/banking/receipts-and-payments/) ir įrašykite mokėtojo vardą.
 
@@ -49,6 +49,7 @@ Stulpelius pasirinkite spustelėję `Edit columns`. Naudingiausi:
 | `Available credit` | `Credit limit` minus `Accounts receivable`. Tuščias, jei limitas nenustatytas |
 | `Uninvoiced` | Klientui skirtas apmokamas laikas ir jam perrašomos išlaidos, už kuriuos sąskaitos faktūros dar neišrašėte. Spustelėkite, kad ją išrašytumėte |
 | `Qty to deliver` | Prekės, už kurias klientui išrašėte sąskaitą faktūrą, bet kurių dar nepristatėte |
+| `Qty to invoice` | Prekės, kurias klientui pristatėte, bet už kurias sąskaitos faktūros dar neišrašėte |
 | `Withholding tax receivable` | Mokestis, kurį klientas išskaičiavo iš mokėjimų ir dėl kurio dar laukiate pažymos |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | Kiek kiekvienos rūšies dokumentų turi klientas. Spustelėję skaičių pamatysite juos |
 

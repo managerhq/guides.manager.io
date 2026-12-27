@@ -1,7 +1,7 @@
 ---
 title: "Hər əməliyyatın yaratdığı yazılışlar"
 description: "Məlumat: Manager-in hər sənəd növündən törətdiyi debet və kredit yazılışları, o cümlədən vergi, ehtiyatlar və xarici valyuta üzrə təsirlər."
-sourceHash: "be4b4cc8dec2"
+sourceHash: "68c539744401"
 ---
 Manager sənədləri saxlayır və baş kitabı onlardan törədir. Bu səhifədə hər sənədin hansı yazılışları yaratdığı göstərilir. Ondan sənədin təsirini qabaqcadan bilmək, hansısa rəqəmi izah etmək üçün, yaxud [API](/admin/api/) vasitəsilə sənəd yaradan proqram yazarkən istifadə edin.
 
@@ -22,8 +22,8 @@ Bunlar niyyətləri və ya fiziki hərəkətləri qeyd edir. Hesab qalıqlarına
 | Satış təklifi, alış təklifi | Yoxdur |
 | Satış sifarişi | `Qty reserved` |
 | Alış sifarişi | `Qty on order` |
-| Qaimə-faktura | `Qty on hand` azalır, `Qty to deliver` azalır |
-| Mal-materialın mədaxili | `Qty on hand` artır, `Qty to receive` azalır |
+| Qaimə-faktura | `Qty on hand` azalır. `Qty to deliver` azalır, yaxud mallara hələ faktura yazılmayıbsa, `Qty to invoice` artır |
+| Mal-materialın mədaxili | `Qty on hand` artır. `Qty to receive` azalır, yaxud mallara hələ faktura yazılmayıbsa, `Qty awaiting invoice` artır |
 | Mal-materialların daxili yerdəyişməsi | `Qty on hand` anbarlar arasında yerini dəyişir |
 
 Bax: [Manager-in izlədiyi miqdarlar](/inventory/quantities/).
@@ -91,7 +91,7 @@ Seçimlər:
 | `Rounding` | Yuvarlaqlaşdırma fərqi `Rounding expense` hesabına |
 | `Withholding tax` | Dt `Withholding tax receivable` (alıcı), Kt `Accounts receivable`, tutulmuş məbləğ üzrə |
 
-Miqdarlar: `Qty owned` azalır. `Qty to deliver` artır, yaxud `Also acts as delivery note` işarələnibsə, `Qty on hand` azalır.
+Miqdarlar: `Qty owned` azalır. `Qty to deliver` artır, yaxud `Also acts as delivery note` işarələnibsə, `Qty on hand` azalır. Mallar fakturadan əvvəl çatdırılıbsa, `Qty to invoice` azalır, `Qty to deliver` isə dəyişmir.
 
 ### Kredit not
 
@@ -145,7 +145,7 @@ Seçimlər:
 | `Freight-in` | Daşıma məbləği mal-material sətirlərinə onların dəyərinə mütənasib olaraq əlavə edilir |
 | `Withholding tax` | Dt `Accounts payable`, Kt `Withholding tax payable` (təchizatçı) |
 
-Miqdarlar: `Qty owned` artır. `Qty to receive` artır, yaxud `Also acts as goods receipt` işarələnibsə, `Qty on hand` artır.
+Miqdarlar: `Qty owned` artır. `Qty to receive` artır, yaxud `Also acts as goods receipt` işarələnibsə, `Qty on hand` artır. Mallar fakturadan əvvəl qəbul edilibsə, `Qty awaiting invoice` azalır, `Qty to receive` isə dəyişmir.
 
 ### Debit not
 
