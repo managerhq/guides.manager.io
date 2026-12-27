@@ -50,10 +50,20 @@ Switch on `Purchase Orders`. Click `New Purchase Order`, enter the supplier and 
 | `Order Amount` | The value of the order |
 | `Invoice Amount` | The total of purchase invoices linked to it |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` or `Invoiced` |
-| `Qty on order` | For inventory items: what is still to come |
-| `Delivery Status` | `Pending` while `Qty on order` is not zero, then `Delivered` |
+| `Qty on order` | For inventory items: what has been neither invoiced nor received yet |
+| `Status` | `Pending`, `Completed` or `Cancelled` |
 
 A purchase order for inventory items increases `Qty on order` for those items, which tells you stock is coming before you reorder by mistake.
+
+`Status` tells you whether the order still needs attention:
+
+- `Pending` while any inventory item on it has been neither invoiced nor received.
+- `Completed` once every inventory item on it has been either invoiced or received, whichever comes first.
+- `Cancelled` if you ticked `Cancelled`.
+
+Either is enough, because from then on Manager tracks the goods for the supplier, not for the order. Goods invoiced but not yet received show in `Qty to receive`. Goods received but not yet invoiced show in `Qty awaiting invoice`. Both are columns on the `Suppliers` and `Inventory Items` tabs. So a `Completed` order can still have goods or an invoice to come, and that is where to look for it.
+
+An order with no inventory items is `Completed` once its linked invoices add up to the `Order Amount`. If an order has both inventory items and other lines, `Status` follows the inventory items only, so check `Invoice Status` as well.
 
 Purchase order lines can carry a `Project`. The [Projects](/accountants/divisions-and-projects/) tab shows uninvoiced purchase orders as committed costs.
 
@@ -91,12 +101,12 @@ Switch on `Goods Receipts`. Copy from the purchase order or invoice, or click `N
 | Order and invoice links | The purchase order and purchase invoice |
 | Lines | `Item`, `Qty` |
 
-It increases `Qty on hand` and reduces `Qty to receive`. See [The quantities Manager tracks](/inventory/quantities/).
+It increases `Qty on hand`. If the supplier has already invoiced the goods, it reduces `Qty to receive`. If not, it increases `Qty awaiting invoice`, which goes down again when you enter the purchase invoice. See [The quantities Manager tracks](/inventory/quantities/).
 
 ## Short deliveries
 
 The supplier sends 80 of 100 ordered.
 
-1. Goods receipt for 80. `Qty on hand` is up by 80.
+1. Goods receipt for 80. `Qty on hand` is up by 80, and `Qty awaiting invoice` shows 80 until the invoice is entered.
 2. If they invoice all 100, `Qty to receive` shows 20 until the rest arrives.
 3. If they invoice only 80, the order shows `Partially Invoiced` and `Qty on order` shows 20.

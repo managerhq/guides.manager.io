@@ -163,11 +163,15 @@ Terms in `this style` are names you see on screen in Manager.
 
 **`Qty on hand`.** Units physically in your possession.
 
-**`Qty owned`.** Units that belong to you: on hand, plus to receive, less to deliver.
+**`Qty owned`.** Units that belong to you: on hand, plus to receive, less awaiting invoice, less to deliver, plus to invoice.
 
 **`Qty to deliver`.** Units invoiced to customers and not yet handed over.
 
+**`Qty to invoice`.** Units handed over to customers and not yet invoiced.
+
 **`Qty to receive`.** Units invoiced by suppliers and not yet arrived.
+
+**`Qty awaiting invoice`.** Units that have arrived from suppliers and not yet been invoiced by them.
 
 **`Qty reserved`.** Units promised on sales orders not yet invoiced or delivered.
 

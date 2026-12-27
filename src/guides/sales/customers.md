@@ -49,6 +49,7 @@ Use `Edit columns` to choose columns. The most useful:
 | `Available credit` | `Credit limit` less `Accounts receivable`. Empty if no limit is set |
 | `Uninvoiced` | Billable time and billable expenses for the customer that you have not invoiced yet. Click to invoice them |
 | `Qty to deliver` | Goods you have invoiced to the customer but not yet delivered |
+| `Qty to invoice` | Goods you have delivered to the customer but not yet invoiced |
 | `Withholding tax receivable` | Tax the customer withheld from payments, for which you are waiting on a certificate |
 | `Sales Invoices`, `Sales Orders`, `Sales Quotes`, `Credit Notes`, `Delivery Notes`, `Receipts` | How many of each the customer has. Click a number to see them |
 

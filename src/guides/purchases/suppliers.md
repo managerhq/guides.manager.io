@@ -35,6 +35,7 @@ A supplier with transactions cannot be deleted, because the transactions would l
 | `Status` | `Paid` when the balance is zero, `Unpaid` when you owe them, `Overpaid` when they owe you |
 | `Available credit` | `Credit limit` less `Accounts payable` |
 | `Qty to receive` | Goods the supplier has invoiced that have not arrived |
+| `Qty awaiting invoice` | Goods that have arrived but that the supplier has not invoiced |
 | `Withholding tax payable` | Tax you withheld from payments to the supplier and still owe the tax authority |
 | `Purchase Invoices`, `Purchase Orders`, `Purchase Quotes`, `Debit Notes`, `Goods Receipts`, `Payments` | How many of each. Click to see them |
 

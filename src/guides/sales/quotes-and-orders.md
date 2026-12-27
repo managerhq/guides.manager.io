@@ -73,15 +73,26 @@ A sales order records that the customer has committed. It is most useful when th
 | `Order Amount` | The value of the order |
 | `Invoice Amount` | The total of the invoices linked to it |
 | `Invoice Status` | `Uninvoiced`, `Partially Invoiced` or `Invoiced` |
-| `Delivery Status` | For orders with inventory items: `Pending` until everything has been invoiced or delivered, then `Delivered` |
+| `Qty reserved` | For inventory items: what has been neither invoiced nor delivered yet |
+| `Status` | `Pending`, `Completed` or `Cancelled` |
 
-An order is finished when it is `Invoiced` and `Delivered`. Order statuses say nothing about payment: that is tracked on the invoice.
+`Status` tells you whether the order still needs attention:
+
+- `Pending` while any inventory item on it has been neither invoiced nor delivered.
+- `Completed` once every inventory item on it has been either invoiced or delivered, whichever comes first.
+- `Cancelled` if you ticked `Cancelled`.
+
+Either is enough, because from then on Manager tracks the goods for the customer, not for the order. Goods invoiced but not yet delivered show in `Qty to deliver`. Goods delivered but not yet invoiced show in `Qty to invoice`. Both are columns on the `Customers` and `Inventory Items` tabs. So a `Completed` order can still have a delivery or an invoice to come, and that is where to look for it.
+
+An order with no inventory items is `Completed` once its linked invoices add up to the `Order Amount`. If an order has both inventory items and other lines, `Status` follows the inventory items only, so check `Invoice Status` as well.
+
+Order statuses say nothing about payment: that is tracked on the invoice.
 
 Tick `Cancelled` on an order that will not go ahead.
 
 ### Orders and stock
 
-A sales order for inventory items reserves them. `Qty reserved` for the item goes up and `Qty available` goes down, so you can see that stock on the shelf is already promised. When you invoice or deliver against the order, the reservation is released. See [The quantities Manager tracks](/inventory/quantities/).
+A sales order for inventory items reserves them. `Qty reserved` for the item goes up and `Qty available` goes down, so you can see that stock on the shelf is already promised. When you invoice or deliver against the order, the reservation is released, and the goods move to `Qty to deliver` or `Qty to invoice`. See [The quantities Manager tracks](/inventory/quantities/).
 
 ### Invoicing part of an order
 
@@ -91,7 +102,7 @@ Copy the order to an invoice and remove or reduce the lines you are not billing 
 
 ### Delivering in stages
 
-Copy the order to a delivery note for what you are shipping now. Later copy each delivery note to an invoice, or invoice the order as a whole at the end.
+Copy the order to a delivery note for what you are shipping now. Later copy each delivery note to an invoice, or invoice the order as a whole at the end. Until then, what you have delivered shows in the customer's `Qty to invoice`.
 
 ## Tips
 

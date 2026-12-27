@@ -1,7 +1,7 @@
 ---
 title: The quantities Manager tracks
 navTitle: Quantity types
-description: Qty on hand, Qty owned, Qty to deliver, Qty to receive, Qty reserved and the rest. What each means, what changes it, and a simulator to try it.
+description: Qty on hand, Qty owned, Qty to deliver, Qty to invoice, Qty to receive, Qty reserved and the rest. What each means, what changes it, and a simulator to try it.
 order: 2
 widgets: [inventory-qty]
 ---
@@ -17,6 +17,8 @@ Suppose you invoiced a customer for 10 chairs yesterday and the chairs are still
 
 The gap between the two questions gives two more numbers: goods you own that have not arrived, and goods on your shelf that are no longer yours.
 
+The gap can also run the other way, when goods move before the invoice: goods on your shelf that are not yours yet, and goods that have left but are still yours. That gives two more.
+
 ## The quantity columns
 
 On the `Inventory Items` tab, click `Edit columns` to show them.
@@ -25,8 +27,10 @@ On the `Inventory Items` tab, click `Edit columns` to show them.
 |---|---|---|
 | `Qty on hand` | Physically in your possession | Goods received less goods delivered |
 | `Qty to receive` | You have been invoiced, but the goods have not arrived | Purchase invoices less goods receipts |
+| `Qty awaiting invoice` | The goods have arrived, but the supplier has not invoiced you | Goods receipts less purchase invoices |
 | `Qty to deliver` | You have invoiced, but have not handed the goods over | Sales invoices less delivery notes |
-| `Qty owned` | What belongs to you | `Qty on hand` + `Qty to receive` − `Qty to deliver` |
+| `Qty to invoice` | You have handed the goods over, but have not invoiced | Delivery notes less sales invoices |
+| `Qty owned` | What belongs to you | `Qty on hand` + `Qty to receive` − `Qty awaiting invoice` − `Qty to deliver` + `Qty to invoice` |
 | `Qty reserved` | Promised on sales orders that are not yet invoiced or delivered | From sales orders |
 | `Qty available` | What you could still promise to a new customer | `Qty on hand` − `Qty to deliver` − `Qty reserved` |
 | `Qty on order` | On purchase orders that are not yet invoiced or received | From purchase orders |
@@ -34,15 +38,25 @@ On the `Inventory Items` tab, click `Edit columns` to show them.
 | `Qty desired` | The stock level you want to keep | The reorder point set on the item |
 | `Qty to order` | How many to buy to get back to the desired level | `Qty desired` − `Qty to be available`, when that is more than zero |
 
-The one to remember:
+`Qty to deliver` and `Qty to invoice` are two sides of one balance, kept for each customer: sales invoices less delivery notes. When a customer has been invoiced for more than you have delivered, the difference is `Qty to deliver`. When you have delivered more than you have invoiced, it is `Qty to invoice`. A customer never has both for the same item.
+
+`Qty to receive` and `Qty awaiting invoice` work the same way for each supplier.
+
+Because the balance is kept for each customer and each supplier, one does not cancel another. If you owe one customer 10 chairs and have delivered 4 chairs to another without invoicing, the item shows `Qty to deliver` 10 and `Qty to invoice` 4.
+
+The one to remember, when the invoice always comes first:
 
 **Qty owned = Qty on hand + Qty to receive − Qty to deliver**
+
+The full version, for when goods also move before the invoice:
+
+**Qty owned = Qty on hand + Qty to receive − Qty awaiting invoice − Qty to deliver + Qty to invoice**
 
 ## Try it
 
 Record documents for one item and watch the numbers.
 
-The example starts with the four documents and four quantities that matter most. Click a purchase invoice, a goods receipt, a sales invoice and a delivery note, then try them out of order: deliver before you invoice, or invoice before the goods arrive.
+The example starts with the four documents and four quantities that matter most. Click a purchase invoice, a goods receipt, a sales invoice and a delivery note, then try them out of order: deliver before you invoice, or receive goods before the supplier invoices you. `Qty to invoice` and `Qty awaiting invoice` appear in the example the first time you need them.
 
 When that is clear, use the "+ Add" button at the top of the example to bring in invoices that move stock in one step, then orders, then reordering.
 
@@ -74,9 +88,35 @@ When that is clear, use the "+ Add" button at the top of the example to bring in
 
 Cash sales and cash purchases move goods at once: there is no "to deliver" stage when the customer walks out with the goods.
 
+### When goods move before the invoice
+
+The table above assumes the invoice comes first. When the goods move first, the other quantity of the pair changes:
+
+| Document | What changes |
+|---|---|
+| Delivery note for goods not yet invoiced | `Qty to invoice` +q, and `Qty to deliver` does not change |
+| Sales invoice for goods already delivered | `Qty to invoice` −q, and `Qty to deliver` does not change |
+| Goods receipt for goods not yet invoiced | `Qty awaiting invoice` +q, and `Qty to receive` does not change |
+| Purchase invoice for goods already received | `Qty awaiting invoice` −q, and `Qty to receive` does not change |
+
+Owned and on hand change as in the table above.
+
+Manager matches invoices and movements by customer and item, or supplier and item, not document by document. The sales invoice does not have to name the delivery note, and neither has to be linked to a sales order.
+
+A document can do some of each. If a customer has been invoiced for 6 chairs that are still with you and you deliver 10, `Qty to deliver` falls by 6 and `Qty to invoice` rises by 4.
+
 ### How orders are released
 
-An order line stops counting as reserved, or on order, as soon as it is **either** invoiced **or** delivered, whichever comes first. From then on the quantity is tracked in `Qty to deliver` or `Qty to receive`, or is simply gone.
+An order line stops counting as reserved, or on order, as soon as it is **either** invoiced **or** delivered, whichever comes first. From then on the quantity is tracked for the customer or supplier, not for the order, or is simply gone:
+
+| What happened first | Where the quantity goes |
+|---|---|
+| Sales invoice | `Qty to deliver`, until you deliver |
+| Delivery note | `Qty to invoice`, until you invoice |
+| Purchase invoice | `Qty to receive`, until the goods arrive |
+| Goods receipt | `Qty awaiting invoice`, until the supplier invoices you |
+
+This is why either is enough to finish with the order. Whichever half is still to come, there is a quantity that keeps reminding you of it.
 
 For this to work the invoice or delivery note must be linked to the order. It is, when you create it with `Copy to` from the order, or choose the order on its form.
 
@@ -116,6 +156,16 @@ You sell chairs. Nothing in stock.
 
 After step 4, `Qty available` is 12: twenty on the shelf, eight promised. After step 5 it is still 12: twenty on the shelf, eight belonging to a customer.
 
+The same sale with the goods going out first. Steps 1 to 4 are as above.
+
+| Step | Document | On hand | To deliver | To invoice | Owned | Reserved |
+|---|---|--:|--:|--:|--:|--:|
+| 4 | Sales order for 8 | 20 | 0 | 0 | 20 | 8 |
+| 5 | Delivery note for 8, linked to the order | 12 | 0 | 8 | 20 | 0 |
+| 6 | Sales invoice for 8 | 12 | 0 | 0 | 12 | 0 |
+
+After step 5 the chairs have left, the order no longer reserves anything, and you still own 20: the eight in `Qty to invoice` are yours until you invoice them.
+
 ## Drill down
 
 Every quantity is a link.
@@ -125,7 +175,9 @@ Every quantity is a link.
 | `Qty on hand` | Quantity at each inventory location, then the transactions |
 | `Qty owned` | Every transaction for the item, with a running total |
 | `Qty to deliver` | Which customers are waiting |
+| `Qty to invoice` | Which customers have goods you have not invoiced |
 | `Qty to receive` | Which suppliers have yet to deliver |
+| `Qty awaiting invoice` | Which suppliers have yet to invoice you |
 | `Qty reserved` | The sales orders |
 | `Qty on order` | The purchase orders |
 

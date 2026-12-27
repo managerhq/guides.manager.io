@@ -22,8 +22,8 @@ These record intentions or physical movements. They never affect an account bala
 | Sales quote, purchase quote | None |
 | Sales order | `Qty reserved` |
 | Purchase order | `Qty on order` |
-| Delivery note | `Qty on hand` down, `Qty to deliver` down |
-| Goods receipt | `Qty on hand` up, `Qty to receive` down |
+| Delivery note | `Qty on hand` down. `Qty to deliver` down, or `Qty to invoice` up if the goods are not invoiced yet |
+| Goods receipt | `Qty on hand` up. `Qty to receive` down, or `Qty awaiting invoice` up if the goods are not invoiced yet |
 | Inventory transfer | `Qty on hand` moves between locations |
 
 See [The quantities Manager tracks](/inventory/quantities/).
@@ -91,7 +91,7 @@ Options:
 | `Rounding` | The rounding difference to `Rounding expense` |
 | `Withholding tax` | Dr `Withholding tax receivable` (customer), Cr `Accounts receivable`, for the withheld amount |
 
-Quantities: `Qty owned` down. `Qty to deliver` up, or `Qty on hand` down if `Also acts as delivery note` is ticked.
+Quantities: `Qty owned` down. `Qty to deliver` up, or `Qty on hand` down if `Also acts as delivery note` is ticked. If the goods were delivered before the invoice, `Qty to invoice` goes down and `Qty to deliver` does not change.
 
 ### Credit note
 
@@ -145,7 +145,7 @@ Options:
 | `Freight-in` | The freight amount is added to the inventory lines in proportion to their value |
 | `Withholding tax` | Dr `Accounts payable`, Cr `Withholding tax payable` (supplier) |
 
-Quantities: `Qty owned` up. `Qty to receive` up, or `Qty on hand` up if `Also acts as goods receipt` is ticked.
+Quantities: `Qty owned` up. `Qty to receive` up, or `Qty on hand` up if `Also acts as goods receipt` is ticked. If the goods were received before the invoice, `Qty awaiting invoice` goes down and `Qty to receive` does not change.
 
 ### Debit note
 

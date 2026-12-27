@@ -996,6 +996,7 @@
  "Qty to deliver": "QtyToDeliver",
  "Qty to invoice": "QtyToInvoice",
  "Qty to receive": "QtyToReceive",
+ "Qty awaiting invoice": "QtyAwaitingInvoice",
  "Quote": "Quote",
  "Quote number": "QuoteNumber",
  "Rate": "Rate",
