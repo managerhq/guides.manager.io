@@ -153,18 +153,40 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("inSection", (guides, slug) => guides.filter((guide) => guide.data.section === slug));
   // The guides as a reader of one language sees them: the translation where there is one, otherwise the English guide.
+  // Both filters below run on every page, so the guides are indexed once per build rather than searched each time.
+  const indexes = new WeakMap();
+  const indexOf = (guides) => {
+    let index = indexes.get(guides);
+    if (!index) {
+      index = { byLang: new Map(), inLang: new Map() };
+      for (const guide of guides) {
+        const { lang, key } = guide.data;
+        if (!index.byLang.has(lang)) index.byLang.set(lang, { list: [], first: new Map(), last: new Map() });
+        const entry = index.byLang.get(lang);
+        entry.list.push(guide);
+        if (!entry.first.has(key)) entry.first.set(key, guide);
+        entry.last.set(key, guide);
+      }
+      indexes.set(guides, index);
+    }
+    return index;
+  };
   eleventyConfig.addFilter("inLang", (guides, lang) => {
-    const english = guides.filter((guide) => guide.data.lang === "en");
-    if (!lang || lang === "en") return english;
-    const local = new Map(guides.filter((guide) => guide.data.lang === lang).map((guide) => [guide.data.key, guide]));
-    return english.map((guide) => local.get(guide.data.key) ?? guide);
+    const index = indexOf(guides);
+    const code = lang || "en";
+    if (!index.inLang.has(code)) {
+      const english = index.byLang.get("en")?.list ?? [];
+      const local = index.byLang.get(code)?.last;
+      index.inLang.set(code, code === "en" || !local ? [...english] : english.map((guide) => local.get(guide.data.key) ?? guide));
+    }
+    return index.inLang.get(code);
   });
   eleventyConfig.addFilter("home", home);
   // The same page in every language: [{ code, native, dir, url, exists }]. A guide that has no
   // translation yet points at that language's home page and is marked exists: false.
   eleventyConfig.addFilter("alternates", (guides, key, isGuide) => languages.map((language) => {
     if (!isGuide) return { ...language, url: home(language.code) + String(key ?? "/").replace(/^\//, ""), exists: true };
-    const guide = guides.find((item) => item.data.key === key && item.data.lang === language.code);
+    const guide = indexOf(guides).byLang.get(language.code)?.first.get(key);
     return { ...language, url: guide ? guide.url : home(language.code), exists: Boolean(guide) };
   }));
   eleventyConfig.addFilter("fill", (text, values) => String(text ?? "").replace(/\{(\w+)\}/g, (all, name) => values?.[name] ?? all));
