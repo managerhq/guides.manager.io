@@ -64,7 +64,13 @@ This is a deliberate step. If costs were recalculated automatically, a backdated
 
 What it asks of you: run it regularly, and before reporting. Until you do, sales of an item with no unit cost post zero cost. See [Inventory costing](/inventory/costing/).
 
-Quantities are tracked in two dimensions, ownership and physical location, so that goods invoiced but not delivered are visible. See [The quantities Manager tracks](/inventory/quantities/).
+Quantities are tracked in two dimensions, ownership and physical location, so that goods invoiced but not delivered are visible, and so are goods delivered but not invoiced.
+
+Ownership follows the invoice, not the movement of goods. A sales invoice posts the sale and the cost of sales. A delivery note posts nothing. Goods you have delivered but not invoiced therefore stay in `Inventory on hand` and no income is recorded for them yet. On the purchases side, goods you have received but not been invoiced for are not in `Inventory on hand` and no payable is recorded.
+
+This is a deliberate simplification. One document decides every posting, so a delivery note or goods receipt can be entered, changed or left out without moving an account balance, and a business that never uses them still has correct books.
+
+What it asks of you: if a sale has to be recognised when the goods leave, date the invoice on that day. `Qty to invoice` and `Qty awaiting invoice` show what has moved without an invoice, so you can check for it before you report. See [The quantities Manager tracks](/inventory/quantities/).
 
 ## Depreciation is entered, not scheduled
 

@@ -82,7 +82,7 @@ A sales order records that the customer has committed. It is most useful when th
 - `Completed` once every inventory item on it has been either invoiced or delivered, whichever comes first.
 - `Cancelled` if you ticked `Cancelled`.
 
-Either is enough, because from then on Manager tracks the goods for the customer, not for the order. Goods invoiced but not yet delivered show in `Qty to deliver`. Goods delivered but not yet invoiced show in `Qty to invoice`. Both are columns on the `Customers` and `Inventory Items` tabs. So a `Completed` order can still have a delivery or an invoice to come, and that is where to look for it.
+Either is enough, because from then on Manager tracks the goods for the customer, not for the order. Goods invoiced but not yet delivered show in `Qty to deliver`. Goods delivered but not yet invoiced show in `Qty to invoice`. Both are columns on the `Customers` and `Inventory Items` tabs. So a `Completed` order can still have a delivery or an invoice to come, and that is where to look for it. For the reasons behind this, see [Why it works this way](/inventory/quantities/#why-it-works-this-way).
 
 An order with no inventory items is `Completed` once its linked invoices add up to the `Order Amount`. If an order has both inventory items and other lines, `Status` follows the inventory items only, so check `Invoice Status` as well.
 

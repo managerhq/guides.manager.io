@@ -61,7 +61,7 @@ A purchase order for inventory items increases `Qty on order` for those items, w
 - `Completed` once every inventory item on it has been either invoiced or received, whichever comes first.
 - `Cancelled` if you ticked `Cancelled`.
 
-Either is enough, because from then on Manager tracks the goods for the supplier, not for the order. Goods invoiced but not yet received show in `Qty to receive`. Goods received but not yet invoiced show in `Qty awaiting invoice`. Both are columns on the `Suppliers` and `Inventory Items` tabs. So a `Completed` order can still have goods or an invoice to come, and that is where to look for it.
+Either is enough, because from then on Manager tracks the goods for the supplier, not for the order. Goods invoiced but not yet received show in `Qty to receive`. Goods received but not yet invoiced show in `Qty awaiting invoice`. Both are columns on the `Suppliers` and `Inventory Items` tabs. So a `Completed` order can still have goods or an invoice to come, and that is where to look for it. For the reasons behind this, see [Why it works this way](/inventory/quantities/#why-it-works-this-way).
 
 An order with no inventory items is `Completed` once its linked invoices add up to the `Order Amount`. If an order has both inventory items and other lines, `Status` follows the inventory items only, so check `Invoice Status` as well.
 

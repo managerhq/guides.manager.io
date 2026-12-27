@@ -185,6 +185,30 @@ Every quantity is a link.
 
 Tick `Reorder point` on an item and enter the `Qty desired`. Add the `Qty to order` column to the list. Sort by it, and you have a shopping list that already allows for stock on its way and stock already promised.
 
+## Why it works this way
+
+Three choices in how Manager counts are worth knowing the reasons for.
+
+### An order needs only one of the two
+
+It can seem that an order should stay open until it is both invoiced and delivered. Manager lets go of it after the first of the two, for these reasons:
+
+- **Not everyone uses both documents.** If you tick `Also acts as delivery note`, or do not track deliveries at all, a rule that waited for both would leave every order open for ever.
+- **Only one document has to be linked to the order.** The second half is found by customer and item, so it is counted even if nobody chose the order on it.
+- **Nothing is lost.** The half still to come is not forgotten, it is moved: to `Qty to deliver` or `Qty to invoice` for a sale, to `Qty to receive` or `Qty awaiting invoice` for a purchase. Those figures stay until the second document is entered.
+
+So an order answers one question: is there anything on it that nobody has acted on yet? What you still owe a customer, or a customer still owes you, is a question about the customer, and that is where Manager answers it.
+
+### Invoices and deliveries are matched by item, not one by one
+
+Ten chairs of the same kind are interchangeable. If you delivered 10 to a customer in three trips and invoice them once at the end of the month, it does not matter which invoice line covers which trip: 10 delivered and 10 invoiced leaves nothing outstanding.
+
+This is why a sales invoice does not have to name its delivery notes, and why invoicing in bulk for many small deliveries works without extra steps.
+
+### Each customer and each supplier is counted separately
+
+Goods you owe one customer are not covered by goods you delivered to someone else. If the two were added together, 10 chairs still owed to one customer and 10 delivered without an invoice to another would show as nothing to do, when there are two things to do. The same goes for suppliers.
+
 ## A negative Qty on hand
 
 Manager lets `Qty on hand` go below zero and shows it in red. It means more has left than arrived, according to what you have entered. Usual causes: a goods receipt that was not entered, a purchase entered after the sale, or a purchase invoice without `Also acts as goods receipt`. See [Inventory problems](/inventory/troubleshooting/).
