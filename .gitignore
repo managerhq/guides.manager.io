@@ -1,2 +1,5 @@
 node_modules/
 _site/
+# Manager's own terms, fetched from the Manager source by "node scripts/i18n.mjs sync" (the build runs it)
+i18n/manager/
+i18n/labels.json

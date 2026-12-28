@@ -107,21 +107,25 @@ English inside the translated site, so a language can go live before it is compl
 | `src/translations/<code>/<section>/<slug>.md` | A translated guide. Front matter: `title`, `description`, `navTitle`, `sourceHash` only |
 | `i18n/ui/<code>.json` | Text of the site itself: header, footer, home page, section names, box titles |
 | `i18n/widgets/<code>.json` | Text of the interactive examples: `{ "English": "translation" }`. The build turns it into `/js/widgets/i18n/<code>.js` |
-| `i18n/manager/<code>.json`, `i18n/labels.json` | Manager's own translations and the key of each English label. Copied from the Manager source, never edited here |
+| `i18n/manager/<code>.json`, `i18n/labels.json` | Manager's own translations and the key of each English label. Not in this repository: fetched from the Manager source by `sync`, which every build runs first |
 | `i18n/widget-strings.json` | Every English string the interactive examples use, extracted by `scripts/widget-strings.mjs` |
 | `i18n/TRANSLATING.md` | The brief for translators |
 
 **Terminology comes from Manager.** A translated guide keeps on-screen names in English inside backticks,
 exactly as the English guide has them. When the page is built, each is replaced by the wording Manager uses in
 that language, and the English stays as a tooltip. So a guide can never disagree with the screen, and when
-Manager's translation changes, refreshing `i18n/manager` updates every guide.
+Manager's translation changes, the next build updates every guide.
+
+The terms are fetched from https://github.com/managerhq/Manager (only the two paths needed are downloaded).
+`npm run build` and `npm start` do this first; the `i18n.mjs` commands fetch only when nothing has been
+fetched yet, so run `sync` to refresh them between builds.
 
 Headings in a translated guide get the same ids as in the English guide (by position), so `#anchor` links
 work in every language. Links between guides are written as in English (`/section/slug/`) and are pointed at
 the translation when one exists.
 
 ```
-node scripts/i18n.mjs sync <path to Manager source>   # refresh Manager's terms after a Manager release
+node scripts/i18n.mjs sync                           # fetch Manager's terms now (the build does this itself)
 node scripts/i18n.mjs status de                       # which guides are missing or out of date
 node scripts/i18n.mjs glossary de sales/customers.md  # the terms a translator of that guide must use
 node scripts/i18n.mjs term de "Credit note"           # look up one term

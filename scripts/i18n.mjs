@@ -1,16 +1,21 @@
 // Tools for the translated guides. Run from the repository root:
 //
-//   node scripts/i18n.mjs sync <path to Manager source>   refresh i18n/labels.json and i18n/manager/*.json
+//   node scripts/i18n.mjs sync                            fetch Manager's terms into i18n/labels.json and i18n/manager/*.json
 //   node scripts/i18n.mjs glossary <lang> [guide ...]     print the Manager terms a translator must use
 //   node scripts/i18n.mjs term <lang> "English" ...       look up single terms (exact, then containing the words)
 //   node scripts/i18n.mjs status <lang>                   list guides that are missing or out of date
 //   node scripts/i18n.mjs check <lang>                    compare the structure of each translation with its source
 //   node scripts/i18n.mjs stamp <lang>                    write sourceHash into translations that lack it
 //
+// Manager's terms are not kept in this repository. "sync" fetches them from the Manager source on GitHub.
+// The build runs it first; the other commands fetch only when nothing has been fetched yet.
+//
 // How translation works is described in README.md under "Languages".
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
+import { execFileSync } from "node:child_process";
 
 const root = process.cwd();
 const guidesDir = path.join(root, "src", "guides");
@@ -28,7 +33,58 @@ const withoutFences = (text) => text.replace(/^```[\s\S]*?^```/gm, "");
 const codeIn = (text) => [...withoutFences(text).matchAll(/(`+)([^`\n]+)\1/g)].map((m) => m[1] + m[2]);
 const labelsIn = (text) => codeIn(text).filter((code) => !code.startsWith("``")).map((code) => code.slice(1));
 
+const managerRepository = "https://github.com/managerhq/Manager.git";
+const stringsFile = ["ManagerServer", "Globalization", "Strings.cs"];
+const translationsFolder = ["ManagerServer", "Assets", "Translations"];
+const labelsFile = path.join(root, "i18n", "labels.json");
+const termsDir = path.join(root, "i18n", "manager");
+const haveTerms = () => fs.existsSync(labelsFile) && fs.existsSync(termsDir) && fs.readdirSync(termsDir).some((n) => n.endsWith(".json"));
+
+// Writes i18n/labels.json (English label to Manager's key) and i18n/manager/<lang>.json from a Manager source folder.
+function copyTerms(manager) {
+  const source = read(path.join(manager, ...stringsFile));
+  const labels = {};
+  for (const m of source.matchAll(/public static string (\w+) => Get\(nameof\(\w+\)\) \?\? "((?:[^"\\]|\\.)*)"/g)) {
+    const english = m[2].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
+    if (!(english in labels)) labels[english] = m[1];
+  }
+  const dir = path.join(manager, ...translationsFolder);
+  const names = fs.readdirSync(dir).filter((n) => n.endsWith(".json"));
+  if (!Object.keys(labels).length || !names.length) throw new Error(`No labels or translations found in ${manager}.`);
+  fs.rmSync(termsDir, { recursive: true, force: true });
+  fs.mkdirSync(termsDir, { recursive: true });
+  fs.writeFileSync(labelsFile, JSON.stringify(labels, null, 1) + "\n");
+  for (const name of names) {
+    fs.writeFileSync(path.join(termsDir, name), JSON.stringify(JSON.parse(read(path.join(dir, name)).replace(/^\ufeff/, "")), null, 1) + "\n");
+  }
+  return `${Object.keys(labels).length} labels, ${names.length} languages`;
+}
+
+// Fetches only the two paths needed from GitHub (a shallow, sparse clone into a temporary folder).
+function fetchTerms() {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "manager-terms-"));
+  const git = (...a) => execFileSync("git", a, { stdio: ["ignore", "ignore", "pipe"] });
+  try {
+    git("clone", "--quiet", "--depth", "1", "--filter=blob:none", "--sparse", managerRepository, tmp);
+    git("-C", tmp, "sparse-checkout", "set", "--no-cone", "/" + stringsFile.join("/"), "/" + translationsFolder.join("/") + "/");
+    return copyTerms(tmp);
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
+}
+
+function syncTerms() {
+  try {
+    return fetchTerms() + " from " + managerRepository;
+  } catch (error) {
+    // Offline, or GitHub is down: terms fetched earlier are better than no build.
+    if (!haveTerms()) throw new Error(`Could not fetch Manager's terms from ${managerRepository}: ${error.stderr?.toString().trim() || error.message}`);
+    return "could not reach GitHub; using the terms fetched earlier";
+  }
+}
+
 function loadTerms(lang) {
+  if (!haveTerms()) syncTerms();
   const labels = JSON.parse(read(path.join(root, "i18n", "labels.json")));
   const file = path.join(root, "i18n", "manager", `${lang}.json`);
   if (!fs.existsSync(file)) throw new Error(`No Manager translation for "${lang}" in i18n/manager/`);
@@ -36,23 +92,7 @@ function loadTerms(lang) {
 }
 
 if (command === "sync") {
-  const manager = args[0];
-  if (!manager) throw new Error("Give the path to the Manager source.");
-  const source = read(path.join(manager, "ManagerServer", "Globalization", "Strings.cs"));
-  const labels = {};
-  for (const m of source.matchAll(/public static string (\w+) => Get\(nameof\(\w+\)\) \?\? "((?:[^"\\]|\\.)*)"/g)) {
-    const english = m[2].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
-    if (!(english in labels)) labels[english] = m[1];
-  }
-  fs.mkdirSync(path.join(root, "i18n", "manager"), { recursive: true });
-  fs.writeFileSync(path.join(root, "i18n", "labels.json"), JSON.stringify(labels, null, 1) + "\n");
-  const dir = path.join(manager, "ManagerServer", "Assets", "Translations");
-  let count = 0;
-  for (const name of fs.readdirSync(dir).filter((n) => n.endsWith(".json"))) {
-    fs.writeFileSync(path.join(root, "i18n", "manager", name), JSON.stringify(JSON.parse(read(path.join(dir, name))), null, 1) + "\n");
-    count++;
-  }
-  console.log(`${Object.keys(labels).length} labels, ${count} languages.`);
+  console.log("Manager's terms: " + syncTerms() + ".");
 }
 
 else if (command === "glossary") {

@@ -3,7 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "terms": "node scripts/i18n.mjs sync",
+    "prebuild": "npm run terms",
     "build": "eleventy",
+    "prestart": "npm run terms",
     "start": "eleventy --serve",
     "test": "node scripts/smoke-widgets.mjs && node scripts/check-links.mjs"
   },
