@@ -1,8 +1,8 @@
 ---
 title: "API a prístupové tokeny"
 navTitle: "API"
-description: "Umožnite inému softvéru čítať a zapisovať vaše údaje v Manageri. Čo API dokáže, ako získať prístupový token a kde nájdete referenčnú dokumentáciu."
-sourceHash: "c3dd9efe36f1"
+description: "Umožnite inému softvéru čítať a zapisovať vaše údaje v Manageri. Čo API dokáže, ako sa program prihlasuje a kde nájdete referenčnú dokumentáciu."
+sourceHash: "71ce3c43e84a"
 ---
 Manager má programové rozhranie, API, cez ktoré môže s vašimi údajmi pracovať iný softvér: internetový obchod, ktorý vytvára faktúry, skript, ktorý importuje transakcie, alebo reportovací nástroj, ktorý číta zostatky.
 
@@ -17,11 +17,37 @@ Takmer všetko, čo formuláre:
 - **Čítať výkazy** a prehľady.
 - **Nahrávať prílohy.**
 
-Platia preň rovnaké pravidlá ako pre obrazovky. Rešpektuje dátum uzamknutia aj používateľské povolenia a záznam, ktorý by bol odmietnutý na obrazovke, je odmietnutý aj cez API.
+Program prihlásený ako používateľ môže robiť to, čo má tento používateľ povolené: používateľ, ktorý nemôže vymazať príjmy na obrazovke, ich nemôže vymazať ani cez API.
+
+S dátumom uzamknutia je to inak. Kontrolujú ho formuláre na obrazovke, nie API, takže program môže aj tak zapisovať do uzamknutého obdobia. Ak vám na tom záleží, zabudujte túto kontrolu do svojho programu.
+
+## Ako vyzerajú požiadavky
+
+Požiadavky sú bežné požiadavky HTTPS, ktoré odosielajú a prijímajú JSON. Záznamy sú identifikované kľúčom a polia, ktoré odkazujú na iné záznamy, napríklad zákazník na faktúre, obsahujú kľúč daného záznamu.
+
+V hrubých rysoch:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Prihlásenie.** V serverovej a cloudovej verzii posielajte s každou požiadavkou používateľské meno a heslo používateľa Managera pomocou overovania HTTP Basic. Vytvorte pre program používateľa a dajte mu len taký prístup, aký potrebuje. Desktopová verzia nemá používateľov a prihlásenie nevyžaduje.
+- **Výber firmy.** Názov firmy uveďte v parametri dopytu ``business`` alebo v hlavičke ``Manager-Business``. ``GET /api4/businesses`` vypíše firmy a názov firmy nepotrebuje.
+
+Ak posielate požiadavky rýchlejšie, než ich server prijíma, odpovie stavom 429 a požiada vás, aby ste to o sekundu skúsili znova.
+
+## Referenčná dokumentácia
+
+Každá operácia má vlastnú špecifikáciu so zoznamom polí každého záznamu vo formáte OpenAPI, ktorý dokáže čítať väčšina vývojárskych nástrojov. Špecifikácie sú zverejnené na [www.manager.io](https://www.manager.io/extend/).
+
+Vaša vlastná inštalácia poskytuje rovnaké špecifikácie pre verziu, ktorú používate, na adrese ``/openapi/<operation>.json``. Presné cesty a názvy polí nájdete v nich: generujú sa priamo zo softvéru a sú vždy aktuálne.
 
 ## Prístupové tokeny
 
-Program sa preukazuje prístupovým tokenom: tajným kľúčom, ktorý nahrádza používateľské meno a heslo.
+Prístupový token je starší spôsob, akým sa program prihlasuje: tajný kľúč, ktorý patrí jednej firme a nahrádza používateľské meno a heslo. Súčasné API na adrese ``/api4`` prístupové tokeny neprijíma. Na nové projekty používajte používateľské meno a heslo.
+
+Ak máte program, ktorý už token používa:
 
 1. Otvorte firmu a prejdite na `Settings` → `Access Tokens`.
 2. Kliknite na tlačidlo `New Access Token` a dajte tokenu názov, ktorý hovorí, na čo slúži, napríklad „Internetový obchod“.
@@ -30,29 +56,8 @@ Program sa preukazuje prístupovým tokenom: tajným kľúčom, ktorý nahrádza
 Každému programu dajte vlastný token, aby ste mohli jeden zrušiť bez toho, aby to ovplyvnilo ostatné. Ak chcete prístup odobrať, token vymažte.
 
 ::: warning S tokenom zaobchádzajte ako s heslom
-Každý, kto má tajný kľúč, môže čítať a meniť vaše účtovníctvo. Neposielajte ho e-mailom, nevkladajte ho do webovej stránky a neukladajte ho do repozitára so zdrojovým kódom.
+Každý, kto má tajný kľúč, môže čítať a meniť vaše účtovníctvo. Neposielajte ho e-mailom, nevkladajte ho do webovej stránky a neukladajte ho do repozitára so zdrojovým kódom. To isté platí pre heslo používateľa, ktorého ste pre program vytvorili.
 :::
-
-## Referenčná dokumentácia
-
-Na obrazovke `Access Tokens` otvára tlačidlo `API` referenčnú dokumentáciu vašej vlastnej inštalácie. Uvádza každú operáciu spolu s poľami každého záznamu vo formáte OpenAPI, ktorý dokáže čítať väčšina vývojárskych nástrojov.
-
-Špecifikácie sú zverejnené aj na [www.manager.io](https://www.manager.io/extend/).
-
-## Ako vyzerajú požiadavky
-
-Požiadavky sú bežné požiadavky HTTPS, ktoré odosielajú a prijímajú JSON. Tajný kľúč prístupového tokenu sa posiela s každou požiadavkou v hlavičke `X-API-KEY`. Záznamy sú identifikované kľúčom a polia, ktoré odkazujú na iné záznamy, napríklad zákazník na faktúre, obsahujú kľúč daného záznamu.
-
-V hrubých rysoch:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Presné cesty a názvy polí pre vašu verziu nájdete v referenčnej dokumentácii: generuje sa priamo zo softvéru a je vždy aktuálna.
-
-Ak posielate požiadavky rýchlejšie, než ich server prijíma, odpovie stavom 429 a požiada vás, aby ste to o sekundu skúsili znova.
 
 ## Tipy pre vývojárov
 
@@ -64,7 +69,7 @@ Ak posielate požiadavky rýchlejšie, než ich server prijíma, odpovie stavom 
 
 ## Rozšírenia používajú to isté API
 
-[Rozšírenie](/customize/extensions/) je webová stránka zobrazená vnútri Managera, ktorá volá toto API ako prihlásený používateľ. Ak chcete nástroj pre ľudí, ktorí Manager používajú, a nie prepojenie s iným systémom, napíšte rozšírenie.
+[Rozšírenie](/customize/extensions/) je webová stránka zobrazená vnútri Managera, ktorá volá API ``/api4`` ako prihlásený používateľ. Ak chcete nástroj pre ľudí, ktorí Manager používajú, a nie prepojenie s iným systémom, napíšte rozšírenie.
 
 ## Tieto návody sú dostupné aj pre agentov AI
 

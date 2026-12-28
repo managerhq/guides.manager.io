@@ -1,8 +1,8 @@
 ---
 title: "L'API i els tokens d'accés"
 navTitle: "L'API"
-description: "Permeteu que altres programes llegeixin i escriguin les vostres dades de Manager. Què pot fer l'API, com s'obté un token d'accés i on és la referència."
-sourceHash: "c3dd9efe36f1"
+description: "Permeteu que altres programes llegeixin i escriguin les vostres dades de Manager. Què pot fer l'API, com inicia la sessió un programa i on és la referència."
+sourceHash: "71ce3c43e84a"
 ---
 Manager té una interfície de programació, una API, que permet que altres programes treballin amb les vostres dades: una botiga en línia que crea factures, un script que importa transaccions, una eina d'informes que llegeix saldos.
 
@@ -17,11 +17,37 @@ Gairebé tot el que poden fer els formularis:
 - **Llegir informes** i vistes.
 - **Pujar annexos**.
 
-Segueix les mateixes regles que les pantalles. Respecta la data de bloqueig i els permisos d'usuari, i un registre que es rebutjaria a la pantalla també es rebutja a través de l'API.
+Un programa que ha iniciat la sessió com a usuari pot fer el que aquell usuari té permès: un usuari que no pot suprimir rebuts a la pantalla tampoc no els pot suprimir a través de l'API.
+
+La data de bloqueig és diferent. La comproven els formularis de la pantalla, no l'API, de manera que un programa encara pot escriure en un període bloquejat. Si això us importa, incorporeu aquesta comprovació al vostre programa.
+
+## Com són les peticions
+
+Les peticions són peticions HTTPS corrents que envien i reben JSON. Els registres s'identifiquen amb una clau, i els camps que fan referència a altres registres, com ara el client d'una factura, contenen la clau d'aquell registre.
+
+A grans trets:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Inici de sessió.** A les edicions de servidor i al núvol, envieu amb cada petició el nom d'usuari i la contrasenya d'un usuari de Manager, mitjançant l'autenticació HTTP Basic. Creeu un usuari per al programa i doneu-li només l'accés que necessita. L'edició d'escriptori no té usuaris i no cal iniciar-hi cap sessió.
+- **Tria de l'empresa.** Indiqueu el nom de l'empresa al paràmetre de consulta ``business`` o a la capçalera ``Manager-Business``. ``GET /api4/businesses`` dona la llista de les empreses, i no cal indicar-n'hi cap.
+
+Si envieu peticions més de pressa del que el servidor accepta, respon amb l'estat 429 i us demana que ho torneu a provar al cap d'un segon.
+
+## La referència
+
+Cada operació té la seva pròpia especificació, amb la llista dels camps que té cada registre, en el format OpenAPI, que la majoria d'eines per a desenvolupadors saben llegir. Les especificacions es publiquen a [www.manager.io](https://www.manager.io/extend/).
+
+La vostra pròpia instal·lació ofereix les mateixes especificacions per a la versió que feu servir, a ``/openapi/<operation>.json``. Consulteu-les per saber els camins i els noms de camp exactes: es generen a partir del programa mateix i sempre estan al dia.
 
 ## Tokens d'accés
 
-Un programa s'identifica amb un token d'accés: un secret que fa la funció d'un nom d'usuari i una contrasenya.
+Un token d'accés és una manera més antiga d'iniciar la sessió per a un programa: un secret que pertany a una sola empresa i que fa la funció d'un nom d'usuari i una contrasenya. L'API actual, a ``/api4``, no accepta tokens d'accés. Per a projectes nous, feu servir un nom d'usuari i una contrasenya.
+
+Si teniu un programa que ja fa servir un token:
 
 1. Obriu l'empresa i aneu a `Settings` → `Access Tokens`.
 2. Feu clic a `New Access Token` i doneu-li un nom que digui per a què serveix, com ara «Botiga web».
@@ -30,29 +56,8 @@ Un programa s'identifica amb un token d'accés: un secret que fa la funció d'un
 Doneu a cada programa el seu propi token, de manera que en pugueu retirar un sense afectar els altres. Per retirar l'accés, esborreu el token.
 
 ::: warning Tracteu un token com una contrasenya
-Qualsevol persona que tingui el secret pot llegir i modificar la vostra comptabilitat. No l'envieu per correu electrònic, no el poseu en una pàgina web i no el pugeu a un repositori de codi.
+Qualsevol persona que tingui el secret pot llegir i modificar la vostra comptabilitat. No l'envieu per correu electrònic, no el poseu en una pàgina web i no el pugeu a un repositori de codi. El mateix val per a la contrasenya d'un usuari que hàgiu creat per a un programa.
 :::
-
-## La referència
-
-A la pantalla `Access Tokens`, el botó `API` obre la referència de la vostra pròpia instal·lació. Hi consten totes les operacions, amb els camps que té cada registre, en el format OpenAPI, que la majoria d'eines per a desenvolupadors saben llegir.
-
-Les especificacions també es publiquen a [www.manager.io](https://www.manager.io/extend/).
-
-## Com són les peticions
-
-Les peticions són peticions HTTPS corrents que envien i reben JSON. El secret del token d'accés s'envia amb cada petició a la capçalera `X-API-KEY`. Els registres s'identifiquen amb una clau, i els camps que fan referència a altres registres, com ara el client d'una factura, contenen la clau d'aquell registre.
-
-A grans trets:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Consulteu la referència per saber els camins i els noms de camp exactes de la vostra versió: es generen a partir del programa mateix i sempre estan al dia.
-
-Si envieu peticions més de pressa del que el servidor accepta, respon amb l'estat 429 i us demana que ho torneu a provar al cap d'un segon.
 
 ## Consells per a desenvolupadors
 
@@ -64,7 +69,7 @@ Si envieu peticions més de pressa del que el servidor accepta, respon amb l'est
 
 ## Les extensions fan servir la mateixa API
 
-Una [extensió](/customize/extensions/) és una pàgina web que es mostra dins de Manager i que crida aquesta API com a l'usuari que ha iniciat la sessió. Si el que voleu és una eina per a les persones que fan servir Manager, i no una connexió amb un altre sistema, escriviu una extensió.
+Una [extensió](/customize/extensions/) és una pàgina web que es mostra dins de Manager i que crida l'API ``/api4`` com a l'usuari que ha iniciat la sessió. Si el que voleu és una eina per a les persones que fan servir Manager, i no una connexió amb un altre sistema, escriviu una extensió.
 
 ## Aquestes guies estan a disposició dels agents d'IA
 

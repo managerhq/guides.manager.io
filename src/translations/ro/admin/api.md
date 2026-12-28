@@ -1,8 +1,8 @@
 ---
 title: "API-ul și token-urile de acces"
 navTitle: "API-ul"
-description: "Permiteți altor programe să citească și să scrie datele dumneavoastră din Manager. Ce poate face API-ul, cum obțineți un token de acces și unde găsiți documentația de referință."
-sourceHash: "c3dd9efe36f1"
+description: "Permiteți altor programe să citească și să scrie datele dumneavoastră din Manager. Ce poate face API-ul, cum se autentifică un program și unde găsiți documentația de referință."
+sourceHash: "71ce3c43e84a"
 ---
 Manager are o interfață de programare, un API, care permite altor programe să lucreze cu datele dumneavoastră: un magazin online care creează facturi, un script care importă tranzacții, un instrument de raportare care citește solduri.
 
@@ -17,11 +17,37 @@ Aproape tot ce pot face formularele:
 - **Citește rapoarte** și vizualizări.
 - **Încarcă atașamente.**
 
-API-ul urmează aceleași reguli ca ecranele. Respectă data de blocare și permisiunile utilizatorilor, iar o înregistrare care ar fi refuzată pe ecran este refuzată și prin API.
+Un program autentificat ca utilizator poate face ceea ce îi este permis acelui utilizator: un utilizator care nu poate șterge chitanțe pe ecran nu le poate șterge nici prin API.
+
+Data de blocare este diferită. Ea este verificată de formularele de pe ecran, nu de API, așa că un program poate totuși să scrie într-o perioadă blocată. Includeți această verificare în programul dumneavoastră dacă este important pentru dumneavoastră.
+
+## Cum arată cererile
+
+Cererile sunt cereri HTTPS obișnuite, care trimit și primesc JSON. Înregistrările sunt identificate printr-o cheie, iar câmpurile care fac trimitere la alte înregistrări, cum este clientul de pe o factură, conțin cheia acelei înregistrări.
+
+Pe scurt:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Autentificarea.** În edițiile server și cloud, trimiteți cu fiecare cerere numele de utilizator și parola unui utilizator Manager, folosind autentificarea HTTP Basic. Creați un utilizator pentru program și acordați-i numai accesul de care are nevoie. Ediția desktop nu are utilizatori și nu necesită autentificare.
+- **Alegerea companiei.** Indicați numele companiei în parametrul de interogare ``business`` sau în antetul ``Manager-Business``. ``GET /api4/businesses`` enumeră companiile și nu are nevoie să indicați una.
+
+Dacă trimiteți cereri mai repede decât acceptă serverul, acesta răspunde cu starea 429 și vă cere să încercați din nou după o secundă.
+
+## Documentația de referință
+
+Fiecare operațiune are propria specificație, care enumeră câmpurile fiecărei înregistrări, în formatul OpenAPI, pe care îl pot citi majoritatea instrumentelor pentru programatori. Specificațiile sunt publicate pe [www.manager.io](https://www.manager.io/extend/).
+
+Propria instalare oferă aceleași specificații pentru versiunea pe care o folosiți, la ``/openapi/<operation>.json``. Luați din ele căile exacte și numele câmpurilor: sunt generate chiar din program și sunt întotdeauna la zi.
 
 ## Token-uri de acces
 
-Un program se identifică printr-un token de acces: un secret care ține locul unui nume de utilizator și al unei parole.
+Un token de acces este o modalitate mai veche prin care se autentifică un program: un secret care aparține unei singure companii și ține locul unui nume de utilizator și al unei parole. API-ul actual, de la ``/api4``, nu acceptă token-uri de acces. Pentru proiecte noi, folosiți un nume de utilizator și o parolă.
+
+Dacă aveți un program care folosește deja un token:
 
 1. Deschideți compania și mergeți la `Settings` → `Access Tokens`.
 2. Faceți clic pe `New Access Token` și dați-i un nume care spune la ce folosește, de exemplu „Magazin online”.
@@ -30,29 +56,8 @@ Un program se identifică printr-un token de acces: un secret care ține locul u
 Dați fiecărui program propriul token, ca să puteți retrage unul fără să le afectați pe celelalte. Pentru a retrage accesul, ștergeți token-ul.
 
 ::: warning Tratați un token ca pe o parolă
-Oricine are secretul vă poate citi și modifica evidențele contabile. Nu îl trimiteți prin e-mail, nu îl puneți într-o pagină web și nu îl salvați într-un depozit de cod.
+Oricine are secretul vă poate citi și modifica evidențele contabile. Nu îl trimiteți prin e-mail, nu îl puneți într-o pagină web și nu îl salvați într-un depozit de cod. Același lucru este valabil și pentru parola unui utilizator pe care l-ați creat pentru un program.
 :::
-
-## Documentația de referință
-
-Pe ecranul `Access Tokens`, butonul `API` deschide documentația de referință a propriei instalări. Aceasta enumeră toate operațiunile, cu câmpurile fiecărei înregistrări, în formatul OpenAPI, pe care îl pot citi majoritatea instrumentelor pentru programatori.
-
-Specificațiile sunt publicate și pe [www.manager.io](https://www.manager.io/extend/).
-
-## Cum arată cererile
-
-Cererile sunt cereri HTTPS obișnuite, care trimit și primesc JSON. Secretul token-ului de acces se trimite cu fiecare cerere, în antetul `X-API-KEY`. Înregistrările sunt identificate printr-o cheie, iar câmpurile care fac trimitere la alte înregistrări, cum este clientul de pe o factură, conțin cheia acelei înregistrări.
-
-Pe scurt:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Luați din documentația de referință căile exacte și numele câmpurilor pentru versiunea dumneavoastră: sunt generate chiar din program și sunt întotdeauna la zi.
-
-Dacă trimiteți cereri mai repede decât acceptă serverul, acesta răspunde cu starea 429 și vă cere să încercați din nou după o secundă.
 
 ## Sfaturi pentru programatori
 
@@ -64,7 +69,7 @@ Dacă trimiteți cereri mai repede decât acceptă serverul, acesta răspunde cu
 
 ## Extensiile folosesc același API
 
-O [extensie](/customize/extensions/) este o pagină web afișată în interiorul Manager, care apelează acest API în numele utilizatorului conectat. Dacă vreți un instrument pentru cei care folosesc Manager, și nu o legătură cu un alt sistem, scrieți o extensie.
+O [extensie](/customize/extensions/) este o pagină web afișată în interiorul Manager, care apelează API-ul ``/api4`` în numele utilizatorului conectat. Dacă vreți un instrument pentru cei care folosesc Manager, și nu o legătură cu un alt sistem, scrieți o extensie.
 
 ## Aceste ghiduri sunt disponibile agenților AI
 

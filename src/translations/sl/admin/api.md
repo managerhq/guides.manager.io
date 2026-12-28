@@ -1,8 +1,8 @@
 ---
 title: "API in dostopni žetoni"
 navTitle: "API"
-description: "Omogočite drugi programski opremi, da bere in zapisuje vaše podatke v Managerju. Kaj API zmore, kako pridobite dostopni žeton in kje je referenčna dokumentacija."
-sourceHash: "c3dd9efe36f1"
+description: "Omogočite drugi programski opremi, da bere in zapisuje vaše podatke v Managerju. Kaj API zmore, kako se program prijavi in kje je referenčna dokumentacija."
+sourceHash: "71ce3c43e84a"
 ---
 Manager ima programski vmesnik (API), prek katerega lahko z vašimi podatki dela druga programska oprema: spletna trgovina, ki ustvarja račune, skripta, ki uvaža transakcije, ali orodje za poročanje, ki bere stanja.
 
@@ -17,11 +17,37 @@ Skoraj vse, kar zmorejo obrazci:
 - **Bere poročila** in poglede.
 - **Nalaga priloge.**
 
-Zanj veljajo ista pravila kot za zaslone. Upošteva datum zaklepanja in uporabniške pravice, zapis, ki bi bil zavrnjen na zaslonu, pa je zavrnjen tudi prek API-ja.
+Program, ki je prijavljen kot uporabnik, lahko počne to, kar je temu uporabniku dovoljeno: uporabnik, ki na zaslonu ne more izbrisati prejemov, jih ne more izbrisati niti prek API-ja.
+
+Z datumom zaklepanja je drugače. Preverjajo ga obrazci na zaslonu, ne API, zato lahko program kljub temu zapisuje v zaklenjeno obdobje. Če je to za vas pomembno, vgradite to preverjanje v svoj program.
+
+## Kako so videti zahteve
+
+Zahteve so običajne zahteve HTTPS, ki pošiljajo in prejemajo JSON. Zapisi so označeni s ključem, polja, ki se sklicujejo na druge zapise, na primer stranka na računu, pa vsebujejo ključ tistega zapisa.
+
+V grobem:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Prijava.** V strežniški in oblačni izdaji z vsako zahtevo pošljite uporabniško ime in geslo uporabnika Managerja s preverjanjem pristnosti HTTP Basic. Za program ustvarite uporabnika in mu dajte samo dostop, ki ga potrebuje. Namizna izdaja nima uporabnikov in ne zahteva prijave.
+- **Izbira podjetja.** Ime podjetja navedite v parametru poizvedbe ``business`` ali v glavi ``Manager-Business``. ``GET /api4/businesses`` našteje podjetja in ne potrebuje imena podjetja.
+
+Če zahteve pošiljate hitreje, kot jih strežnik sprejema, ta odgovori s stanjem 429 in vas prosi, da poskusite znova čez sekundo.
+
+## Referenčna dokumentacija
+
+Vsaka operacija ima svojo specifikacijo, v kateri so našteta polja vsakega zapisa, in sicer v obliki OpenAPI, ki jo zna brati večina razvijalskih orodij. Specifikacije so objavljene na [www.manager.io](https://www.manager.io/extend/).
+
+Vaša namestitev ponuja iste specifikacije za različico, ki jo uporabljate, na naslovu ``/openapi/<operation>.json``. Natančne poti in imena polj poiščite v njih: ustvarjene so iz same programske opreme in so vedno ažurne.
 
 ## Dostopni žetoni
 
-Program se predstavi z dostopnim žetonom: skrivnim ključem, ki nadomešča uporabniško ime in geslo.
+Dostopni žeton je starejši način, kako se program prijavi: skrivni ključ, ki pripada enemu podjetju in nadomešča uporabniško ime in geslo. Trenutni API na naslovu ``/api4`` dostopnih žetonov ne sprejema. Za nove rešitve uporabite uporabniško ime in geslo.
+
+Če imate program, ki že uporablja žeton:
 
 1. Odprite podjetje in pojdite na `Settings` → `Access Tokens`.
 2. Kliknite `New Access Token` in žetonu dajte ime, ki pove, čemu je namenjen, na primer »Spletna trgovina«.
@@ -30,29 +56,8 @@ Program se predstavi z dostopnim žetonom: skrivnim ključem, ki nadomešča upo
 Vsakemu programu dajte svoj žeton, da lahko enega prekličete, ne da bi to vplivalo na druge. Dostop prekličete tako, da žeton izbrišete.
 
 ::: warning Z žetonom ravnajte kot z geslom
-Kdor ima skrivni ključ, lahko bere in spreminja vaše poslovne knjige. Ne pošiljajte ga po elektronski pošti, ne vstavljajte ga v spletno stran in ne shranjujte ga v repozitorij kode.
+Kdor ima skrivni ključ, lahko bere in spreminja vaše poslovne knjige. Ne pošiljajte ga po elektronski pošti, ne vstavljajte ga v spletno stran in ne shranjujte ga v repozitorij kode. Enako velja za geslo uporabnika, ki ste ga ustvarili za program.
 :::
-
-## Referenčna dokumentacija
-
-Na zaslonu `Access Tokens` gumb `API` odpre referenčno dokumentacijo za vašo namestitev. V njej so naštete vse operacije in polja vsakega zapisa, in sicer v obliki OpenAPI, ki jo zna brati večina razvijalskih orodij.
-
-Specifikacije so objavljene tudi na [www.manager.io](https://www.manager.io/extend/).
-
-## Kako so videti zahteve
-
-Zahteve so običajne zahteve HTTPS, ki pošiljajo in prejemajo JSON. Skrivni ključ dostopnega žetona se pošlje z vsako zahtevo v glavi `X-API-KEY`. Zapisi so označeni s ključem, polja, ki se sklicujejo na druge zapise, na primer stranka na računu, pa vsebujejo ključ tistega zapisa.
-
-V grobem:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Natančne poti in imena polj za svojo različico poiščite v referenčni dokumentaciji: ustvarjena je iz same programske opreme in je vedno ažurna.
-
-Če zahteve pošiljate hitreje, kot jih strežnik sprejema, ta odgovori s stanjem 429 in vas prosi, da poskusite znova čez sekundo.
 
 ## Nasveti za razvijalce
 
@@ -64,7 +69,7 @@ Natančne poti in imena polj za svojo različico poiščite v referenčni dokume
 
 ## Razširitve uporabljajo isti API
 
-[Razširitev](/customize/extensions/) je spletna stran, prikazana v Managerju, ki ta API kliče kot prijavljeni uporabnik. Če želite orodje za ljudi, ki uporabljajo Manager, in ne povezave z drugim sistemom, napišite razširitev.
+[Razširitev](/customize/extensions/) je spletna stran, prikazana v Managerju, ki kliče API ``/api4`` kot prijavljeni uporabnik. Če želite orodje za ljudi, ki uporabljajo Manager, in ne povezave z drugim sistemom, napišite razširitev.
 
 ## Ti vodniki so na voljo agentom umetne inteligence
 

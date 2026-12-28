@@ -1,8 +1,8 @@
 ---
 title: "API-et og tilgangstokener"
 navTitle: "API-et"
-description: "La andre programmer lese og skrive Manager-dataene dine. Hva API-et kan gjøre, hvordan du får en tilgangstoken, og hvor du finner referansen."
-sourceHash: "c3dd9efe36f1"
+description: "La andre programmer lese og skrive Manager-dataene dine. Hva API-et kan gjøre, hvordan et program logger inn, og hvor du finner referansen."
+sourceHash: "71ce3c43e84a"
 ---
 Manager har et programmeringsgrensesnitt, et API, som lar andre programmer arbeide med dataene dine: en nettbutikk som oppretter fakturaer, et skript som importerer transaksjoner, et rapportverktøy som leser saldoer.
 
@@ -17,11 +17,37 @@ Nesten alt skjemaene kan:
 - **Lese rapporter** og visninger.
 - **Laste opp vedlegg.**
 
-API-et følger de samme reglene som skjermbildene. Det respekterer låsedatoen og brukernes tillatelser, og en post som ville blitt avvist på skjermen, blir også avvist gjennom API-et.
+Et program som er logget inn som en bruker, kan gjøre det brukeren har lov til: En bruker som ikke kan slette innbetalinger på skjermen, kan heller ikke slette dem gjennom API-et.
+
+Med låsedatoen er det annerledes. Den kontrolleres av skjemaene på skjermen, ikke av API-et, så et program kan likevel skrive i en låst periode. Bygg denne kontrollen inn i programmet ditt hvis det er viktig for deg.
+
+## Hvordan forespørslene ser ut
+
+Forespørslene er vanlige HTTPS-forespørsler som sender og mottar JSON. Poster identifiseres med en nøkkel, og felt som viser til andre poster, for eksempel kunden på en faktura, inneholder nøkkelen til den posten.
+
+I grove trekk:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Innlogging.** I server- og skyutgaven sender du brukernavnet og passordet til en Manager-bruker med hver forespørsel, med HTTP Basic-autentisering. Opprett en bruker for programmet, og gi den bare tilgangen programmet trenger. Skrivebordsutgaven har ingen brukere og krever ingen innlogging.
+- **Valg av bedrift.** Oppgi navnet på bedriften i spørreparameteren ``business`` eller i headeren ``Manager-Business``. ``GET /api4/businesses`` lister opp bedriftene og krever ikke at du oppgir en.
+
+Hvis du sender forespørsler raskere enn serveren godtar, svarer den med status 429 og ber deg prøve igjen etter ett sekund.
+
+## Referansen
+
+Hver operasjon har sin egen spesifikasjon, som lister opp feltene hver post har, i OpenAPI-formatet som de fleste utviklerverktøy kan lese. Spesifikasjonene er publisert på [www.manager.io](https://www.manager.io/extend/).
+
+Din egen installasjon tilbyr de samme spesifikasjonene for versjonen du kjører, på ``/openapi/<operation>.json``. Bruk dem for å finne de nøyaktige stiene og feltnavnene: de genereres fra selve programvaren og er alltid oppdatert.
 
 ## Tilgangstokener
 
-Et program identifiserer seg med en tilgangstoken: en hemmelighet som brukes i stedet for brukernavn og passord.
+En tilgangstoken er en eldre måte for et program å logge inn på: en hemmelighet som tilhører én bedrift og brukes i stedet for brukernavn og passord. Det nåværende API-et, på ``/api4``, godtar ikke tilgangstokener. Bruk brukernavn og passord til nytt arbeid.
+
+Hvis du har et program som allerede bruker en token:
 
 1. Åpne bedriften og gå til `Settings` → `Access Tokens`.
 2. Klikk på `New Access Token` og gi den et navn som sier hva den skal brukes til, for eksempel «Nettbutikk».
@@ -30,29 +56,8 @@ Et program identifiserer seg med en tilgangstoken: en hemmelighet som brukes i s
 Gi hvert program sin egen token, slik at du kan trekke tilbake én uten at det påvirker de andre. For å trekke tilbake tilgangen sletter du tokenen.
 
 ::: warning Behandle en token som et passord
-Alle som har hemmeligheten, kan lese og endre regnskapet ditt. Ikke send den på e-post, ikke legg den inn på en nettside, og ikke sjekk den inn i et kodelager.
+Alle som har hemmeligheten, kan lese og endre regnskapet ditt. Ikke send den på e-post, ikke legg den inn på en nettside, og ikke sjekk den inn i et kodelager. Det samme gjelder passordet til en bruker du har opprettet for et program.
 :::
-
-## Referansen
-
-I skjermbildet `Access Tokens` åpner knappen `API` referansen for din egen installasjon. Den lister opp alle operasjoner, med feltene hver post har, i OpenAPI-formatet som de fleste utviklerverktøy kan lese.
-
-Spesifikasjonene er også publisert på [www.manager.io](https://www.manager.io/extend/).
-
-## Hvordan forespørslene ser ut
-
-Forespørslene er vanlige HTTPS-forespørsler som sender og mottar JSON. Hemmeligheten til tilgangstokenen sendes med hver forespørsel i headeren `X-API-KEY`. Poster identifiseres med en nøkkel, og felt som viser til andre poster, for eksempel kunden på en faktura, inneholder nøkkelen til den posten.
-
-I grove trekk:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Bruk referansen for å finne de nøyaktige stiene og feltnavnene i din versjon: de genereres fra selve programvaren og er alltid oppdatert.
-
-Hvis du sender forespørsler raskere enn serveren godtar, svarer den med status 429 og ber deg prøve igjen etter ett sekund.
 
 ## Tips for utviklere
 
@@ -64,7 +69,7 @@ Hvis du sender forespørsler raskere enn serveren godtar, svarer den med status 
 
 ## Utvidelser bruker det samme API-et
 
-En [utvidelse](/customize/extensions/) er en nettside som vises inne i Manager, og som kaller dette API-et som den innloggede brukeren. Hvis det du ønsker, er et verktøy for dem som bruker Manager, og ikke en kobling til et annet system, skriver du en utvidelse.
+En [utvidelse](/customize/extensions/) er en nettside som vises inne i Manager, og som kaller API-et ``/api4`` som den innloggede brukeren. Hvis det du ønsker, er et verktøy for dem som bruker Manager, og ikke en kobling til et annet system, skriver du en utvidelse.
 
 ## Disse veiledningene er tilgjengelige for AI-agenter
 

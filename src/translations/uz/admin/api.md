@@ -1,8 +1,8 @@
 ---
 title: "API va kirish tokenlari"
 navTitle: "API"
-description: "Boshqa dasturlarga Manager ma'lumotlaringizni o'qish va yozish imkonini bering. API nimalarga qodir, kirish tokeni qanday olinadi va ma'lumotnoma qayerda joylashgan."
-sourceHash: "c3dd9efe36f1"
+description: "Boshqa dasturlarga Manager ma'lumotlaringizni o'qish va yozish imkonini bering. API nimalarga qodir, dastur tizimga qanday kiradi va ma'lumotnoma qayerda joylashgan."
+sourceHash: "71ce3c43e84a"
 ---
 Manager'da dasturlash interfeysi, ya'ni API bor. U boshqa dasturlarga ma'lumotlaringiz bilan ishlash imkonini beradi: internet-do'kon hisob-fakturalar yaratadi, skript operatsiyalarni import qiladi, hisobot vositasi qoldiqlarni o'qiydi.
 
@@ -17,11 +17,37 @@ Formalar qila oladigan deyarli hamma narsaga:
 - **Hisobotlarni** va ko'rinishlarni **o'qish**.
 - **Biriktirilgan fayllarni yuklash**.
 
-U ekranlar bilan bir xil qoidalarga amal qiladi. Yopilish sanasi va foydalanuvchi ruxsatlariga rioya qiladi, ekranda rad etiladigan yozuv API orqali ham rad etiladi.
+Foydalanuvchi sifatida tizimga kirgan dastur o'sha foydalanuvchiga ruxsat etilgan ishlarni qila oladi: ekranda kirim kvitansiyalarini o'chira olmaydigan foydalanuvchi ularni API orqali ham o'chira olmaydi.
+
+Yopilish sanasi esa boshqacha. Uni API emas, ekrandagi shakllar tekshiradi, shuning uchun dastur yopilgan davrga baribir yoza oladi. Bu siz uchun muhim bo'lsa, shu tekshiruvni o'z dasturingizga kiriting.
+
+## So'rovlar qanday ko'rinadi
+
+So'rovlar JSON yuboradigan va qabul qiladigan oddiy HTTPS so'rovlaridir. Yozuvlar kalit bilan aniqlanadi. Boshqa yozuvlarga ishora qiluvchi maydonlar, masalan, hisob-fakturadagi mijoz, o'sha yozuvning kalitini saqlaydi.
+
+Umumiy ko'rinishi:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Tizimga kirish.** Server va bulut nashrlarida har bir so'rov bilan HTTP Basic autentifikatsiyasi orqali Manager foydalanuvchisining nomi va parolini yuboring. Dastur uchun foydalanuvchi yarating va unga faqat kerakli ruxsatni bering. Desktop nashrida foydalanuvchilar yo'q va tizimga kirish talab qilinmaydi.
+- **Biznesni tanlash.** Biznes nomini ``business`` so'rov parametrida yoki ``Manager-Business`` sarlavhasida ko'rsating. ``GET /api4/businesses`` bizneslarni sanab beradi va biznes nomini talab qilmaydi.
+
+Agar so'rovlarni server qabul qila oladiganidan tezroq yuborsangiz, u 429 holat kodi bilan javob beradi va bir soniyadan keyin qayta urinishni so'raydi.
+
+## Ma'lumotnoma
+
+Har bir amalning o'z spetsifikatsiyasi bor. Unda har bir yozuvning maydonlari ko'pchilik dasturchi vositalari o'qiy oladigan OpenAPI formatida sanab o'tilgan. Spetsifikatsiyalar [www.manager.io](https://www.manager.io/extend/) saytida e'lon qilingan.
+
+O'z o'rnatmangiz ham siz ishlatayotgan versiya uchun xuddi shu spetsifikatsiyalarni ``/openapi/<operation>.json`` manzilida taqdim etadi. Aniq yo'llar va maydon nomlarini ulardan oling: ular dasturning o'zidan hosil qilinadi va doim dolzarb bo'ladi.
 
 ## Kirish tokenlari
 
-Dastur o'zini kirish tokeni bilan tanitadi: bu foydalanuvchi nomi va parol o'rnini bosadigan maxfiy kalit.
+Kirish tokeni dasturning tizimga kirishining eskiroq usulidir: bu bitta biznesga tegishli bo'lgan, foydalanuvchi nomi va parol o'rnini bosadigan maxfiy kalit. ``/api4`` manzilidagi joriy API kirish tokenlarini qabul qilmaydi. Yangi ishlar uchun foydalanuvchi nomi va paroldan foydalaning.
+
+Agar sizda allaqachon tokendan foydalanadigan dastur bo'lsa:
 
 1. Biznesni oching va `Settings` yorlig'i → `Access Tokens` bo'limiga o'ting.
 2. `New Access Token` tugmasini bosing va tokenga uning nima uchun ekanini bildiradigan nom bering, masalan, «Internet-do'kon».
@@ -30,29 +56,8 @@ Dastur o'zini kirish tokeni bilan tanitadi: bu foydalanuvchi nomi va parol o'rni
 Har bir dasturga alohida token bering, shunda birini boshqalariga ta'sir qilmasdan bekor qila olasiz. Kirish huquqini bekor qilish uchun tokenni o'chiring.
 
 ::: warning Tokenga parol kabi munosabatda bo'ling
-Maxfiy kalitga ega bo'lgan har kim buxgalteriya yozuvlaringizni o'qishi va o'zgartirishi mumkin. Uni elektron pochta orqali yubormang, veb-sahifaga joylamang va kod repozitoriysiga qo'shmang.
+Maxfiy kalitga ega bo'lgan har kim buxgalteriya yozuvlaringizni o'qishi va o'zgartirishi mumkin. Uni elektron pochta orqali yubormang, veb-sahifaga joylamang va kod repozitoriysiga qo'shmang. Dastur uchun yaratgan foydalanuvchingizning paroliga ham xuddi shu qoida tegishli.
 :::
-
-## Ma'lumotnoma
-
-`Access Tokens` ekranidagi `API` tugmasi aynan sizning o'rnatmangiz uchun ma'lumotnomani ochadi. Unda har bir amal va har bir yozuvning maydonlari ko'pchilik dasturchi vositalari o'qiy oladigan OpenAPI formatida sanab o'tilgan.
-
-Spetsifikatsiyalar [www.manager.io](https://www.manager.io/extend/) saytida ham e'lon qilingan.
-
-## So'rovlar qanday ko'rinadi
-
-So'rovlar JSON yuboradigan va qabul qiladigan oddiy HTTPS so'rovlaridir. Kirish tokenining maxfiy kaliti har bir so'rov bilan `X-API-KEY` sarlavhasida yuboriladi. Yozuvlar kalit bilan aniqlanadi. Boshqa yozuvlarga ishora qiluvchi maydonlar, masalan, hisob-fakturadagi mijoz, o'sha yozuvning kalitini saqlaydi.
-
-Umumiy ko'rinishi:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-O'z versiyangizdagi aniq yo'llar va maydon nomlarini ma'lumotnomadan oling: ular dasturning o'zidan hosil qilinadi va doim dolzarb bo'ladi.
-
-Agar so'rovlarni server qabul qila oladiganidan tezroq yuborsangiz, u 429 holat kodi bilan javob beradi va bir soniyadan keyin qayta urinishni so'raydi.
 
 ## Dasturchilar uchun maslahatlar
 
@@ -64,7 +69,7 @@ Agar so'rovlarni server qabul qila oladiganidan tezroq yuborsangiz, u 429 holat 
 
 ## Kengaytmalar ham shu API'dan foydalanadi
 
-[Kengaytma](/customize/extensions/) Manager ichida ko'rsatiladigan veb-sahifa bo'lib, bu API'ni tizimga kirgan foydalanuvchi nomidan chaqiradi. Agar sizga boshqa tizim bilan ulanish emas, balki Manager'dan foydalanuvchi odamlar uchun vosita kerak bo'lsa, kengaytma yozing.
+[Kengaytma](/customize/extensions/) Manager ichida ko'rsatiladigan veb-sahifa bo'lib, ``/api4`` API'sini tizimga kirgan foydalanuvchi nomidan chaqiradi. Agar sizga boshqa tizim bilan ulanish emas, balki Manager'dan foydalanuvchi odamlar uchun vosita kerak bo'lsa, kengaytma yozing.
 
 ## Bu qo'llanmalar sun'iy intellekt agentlari uchun ham ochiq
 

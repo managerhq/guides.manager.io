@@ -1,8 +1,8 @@
 ---
 title: "API-rajapinta ja pääsytunnisteet"
 navTitle: "API-rajapinta"
-description: "Anna muiden ohjelmien lukea ja kirjoittaa Managerin tietoja. Mitä rajapinnalla voi tehdä, miten saat pääsytunnisteen ja mistä rajapinnan kuvaus löytyy."
-sourceHash: "c3dd9efe36f1"
+description: "Anna muiden ohjelmien lukea ja kirjoittaa Managerin tietoja. Mitä rajapinnalla voi tehdä, miten ohjelma kirjautuu sisään ja mistä rajapinnan kuvaus löytyy."
+sourceHash: "71ce3c43e84a"
 ---
 Managerissa on ohjelmointirajapinta eli API, jonka kautta muut ohjelmat voivat käsitellä tietojasi: verkkokauppa voi luoda laskuja, komentosarja tuoda tapahtumia ja raportointityökalu lukea saldoja.
 
@@ -17,11 +17,37 @@ Lähes kaiken, minkä lomakkeillakin:
 - **Lukea raportteja** ja näkymiä.
 - **Lähettää liitteitä.**
 
-Rajapinta noudattaa samoja sääntöjä kuin näytöt. Se ottaa huomioon lukituspäivämäärän ja käyttäjän oikeudet, ja tietue, joka hylättäisiin näytöllä, hylätään myös rajapinnan kautta.
+Käyttäjänä sisäänkirjautunut ohjelma voi tehdä sen, mitä kyseinen käyttäjä saa tehdä: käyttäjä, joka ei voi poistaa kuitteja näytöllä, ei voi poistaa niitä myöskään rajapinnan kautta.
+
+Lukituspäivämäärä on eri asia. Sen tarkistavat näytön lomakkeet, ei rajapinta, joten ohjelma voi silti kirjoittaa lukitulle kaudelle. Rakenna tarkistus omaan ohjelmaasi, jos se on sinulle tärkeää.
+
+## Miltä pyynnöt näyttävät
+
+Pyynnöt ovat tavallisia HTTPS-pyyntöjä, joissa lähetetään ja vastaanotetaan JSON-muotoista tietoa. Tietueet tunnistetaan avaimella, ja kentissä, jotka viittaavat toisiin tietueisiin, kuten laskun asiakas, on kyseisen tietueen avain.
+
+Pääpiirteissään:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Sisäänkirjautuminen.** Lähetä palvelin- ja pilviversiossa jokaisen pyynnön mukana Managerin käyttäjän käyttäjänimi ja salasana HTTP Basic -todennuksella. Luo ohjelmalle oma käyttäjä ja anna sille vain sen tarvitsemat oikeudet. Työpöytäversiossa ei ole käyttäjiä eikä sisäänkirjautumista tarvita.
+- **Yrityksen valinta.** Anna yrityksen nimi kyselyparametrissa ``business`` tai otsakkeessa ``Manager-Business``. ``GET /api4/businesses`` luettelee yritykset, eikä se tarvitse yrityksen nimeä.
+
+Jos lähetät pyyntöjä nopeammin kuin palvelin ottaa niitä vastaan, se vastaa tilakoodilla 429 ja pyytää yrittämään uudelleen sekunnin kuluttua.
+
+## Rajapinnan kuvaus
+
+Jokaisella toiminnolla on oma määrittelynsä, jossa luetellaan jokaisen tietueen kentät OpenAPI-muodossa, jota useimmat kehitystyökalut osaavat lukea. Määrittelyt on julkaistu osoitteessa [www.manager.io](https://www.manager.io/extend/).
+
+Oma asennuksesi tarjoaa samat määrittelyt käyttämällesi versiolle osoitteessa ``/openapi/<operation>.json``. Katso tarkat polut ja kenttien nimet niistä: ne tuotetaan suoraan ohjelmistosta, joten ne ovat aina ajan tasalla.
 
 ## Pääsytunnisteet
 
-Ohjelma tunnistautuu pääsytunnisteella. Se on salaisuus, joka korvaa käyttäjänimen ja salasanan.
+Pääsytunniste on ohjelman vanhempi tapa kirjautua sisään. Se on salaisuus, joka kuuluu yhdelle yritykselle ja korvaa käyttäjänimen ja salasanan. Nykyinen rajapinta, osoitteessa ``/api4``, ei hyväksy pääsytunnisteita. Käytä uusissa toteutuksissa käyttäjänimeä ja salasanaa.
+
+Jos sinulla on ohjelma, joka jo käyttää tunnistetta:
 
 1. Avaa yritys ja valitse `Settings` → `Access Tokens`.
 2. Napsauta `New Access Token` ja anna tunnisteelle nimi, joka kertoo sen käyttötarkoituksen, esimerkiksi ”Verkkokauppa”.
@@ -30,29 +56,8 @@ Ohjelma tunnistautuu pääsytunnisteella. Se on salaisuus, joka korvaa käyttäj
 Anna jokaiselle ohjelmalle oma tunniste, niin voit perua yhden ohjelman pääsyn vaikuttamatta muihin. Pääsy perutaan poistamalla tunniste.
 
 ::: warning Käsittele tunnistetta kuin salasanaa
-Jokainen, jolla on salaisuus, voi lukea ja muuttaa kirjanpitoasi. Älä lähetä sitä sähköpostilla, älä laita sitä verkkosivulle äläkä tallenna sitä koodivarastoon.
+Jokainen, jolla on salaisuus, voi lukea ja muuttaa kirjanpitoasi. Älä lähetä sitä sähköpostilla, älä laita sitä verkkosivulle äläkä tallenna sitä koodivarastoon. Sama koskee ohjelmaa varten luomasi käyttäjän salasanaa.
 :::
-
-## Rajapinnan kuvaus
-
-Näytöllä `Access Tokens` painike `API` avaa oman asennuksesi rajapintakuvauksen. Siinä luetellaan kaikki toiminnot ja jokaisen tietueen kentät OpenAPI-muodossa, jota useimmat kehitystyökalut osaavat lukea.
-
-Määrittelyt on julkaistu myös osoitteessa [www.manager.io](https://www.manager.io/extend/).
-
-## Miltä pyynnöt näyttävät
-
-Pyynnöt ovat tavallisia HTTPS-pyyntöjä, joissa lähetetään ja vastaanotetaan JSON-muotoista tietoa. Pääsytunnisteen salaisuus lähetetään jokaisen pyynnön mukana otsakkeessa `X-API-KEY`. Tietueet tunnistetaan avaimella, ja kentissä, jotka viittaavat toisiin tietueisiin, kuten laskun asiakas, on kyseisen tietueen avain.
-
-Pääpiirteissään:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Katso oman versiosi tarkat polut ja kenttien nimet rajapintakuvauksesta: ne tuotetaan suoraan ohjelmistosta, joten ne ovat aina ajan tasalla.
-
-Jos lähetät pyyntöjä nopeammin kuin palvelin ottaa niitä vastaan, se vastaa tilakoodilla 429 ja pyytää yrittämään uudelleen sekunnin kuluttua.
 
 ## Vinkkejä kehittäjille
 
@@ -64,7 +69,7 @@ Jos lähetät pyyntöjä nopeammin kuin palvelin ottaa niitä vastaan, se vastaa
 
 ## Laajennukset käyttävät samaa rajapintaa
 
-[Laajennus](/customize/extensions/) on Managerin sisällä näytettävä verkkosivu, joka kutsuu tätä rajapintaa sisäänkirjautuneena käyttäjänä. Jos haluat tehdä työkalun Managerin käyttäjille etkä yhteyttä toiseen järjestelmään, kirjoita laajennus.
+[Laajennus](/customize/extensions/) on Managerin sisällä näytettävä verkkosivu, joka kutsuu rajapintaa ``/api4`` sisäänkirjautuneena käyttäjänä. Jos haluat tehdä työkalun Managerin käyttäjille etkä yhteyttä toiseen järjestelmään, kirjoita laajennus.
 
 ## Nämä oppaat ovat tekoälyagenttien käytettävissä
 

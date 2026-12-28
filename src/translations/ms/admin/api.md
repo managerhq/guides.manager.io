@@ -1,8 +1,8 @@
 ---
 title: "API dan token akses"
 navTitle: "API"
-description: "Benarkan perisian lain membaca dan menulis data Manager anda. Apa yang boleh dilakukan oleh API, cara mendapatkan token akses, dan di mana rujukannya."
-sourceHash: "c3dd9efe36f1"
+description: "Benarkan perisian lain membaca dan menulis data Manager anda. Apa yang boleh dilakukan oleh API, cara sesebuah program log masuk, dan di mana rujukannya."
+sourceHash: "71ce3c43e84a"
 ---
 Manager mempunyai antara muka pengaturcaraan, iaitu API, yang membolehkan perisian lain bekerja dengan data anda: kedai dalam talian yang mencipta invois, skrip yang mengimport transaksi, alat pelaporan yang membaca baki.
 
@@ -17,11 +17,37 @@ Hampir semua yang boleh dilakukan melalui borang:
 - **Membaca laporan** dan paparan.
 - **Memuat naik lampiran.**
 
-API mematuhi peraturan yang sama seperti skrin. Ia menghormati tarikh kunci dan kebenaran pengguna, dan rekod yang ditolak pada skrin akan ditolak juga melalui API.
+Program yang log masuk sebagai pengguna boleh melakukan apa yang dibenarkan bagi pengguna itu: pengguna yang tidak boleh memadam resit pada skrin tidak boleh memadamnya melalui API juga.
+
+Tarikh kunci pula berbeza. Tarikh ini disemak oleh borang pada skrin, bukan oleh API, jadi sesebuah program masih boleh menulis ke dalam tempoh yang dikunci. Masukkan semakan itu ke dalam program anda jika perkara ini penting bagi anda.
+
+## Rupa permintaan
+
+Permintaan ialah permintaan HTTPS biasa yang menghantar dan menerima JSON. Rekod dikenal pasti dengan satu kunci, dan medan yang merujuk rekod lain, seperti pelanggan pada invois, menyimpan kunci rekod tersebut.
+
+Secara ringkas:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Log masuk.** Pada edisi pelayan dan edisi awan, hantar nama pengguna dan kata laluan seorang pengguna Manager bersama setiap permintaan, menggunakan pengesahan HTTP Basic. Cipta seorang pengguna untuk program itu dan berikan hanya akses yang diperlukannya. Edisi desktop tidak mempunyai pengguna dan tidak memerlukan log masuk.
+- **Memilih perniagaan.** Berikan nama perniagaan dalam parameter pertanyaan ``business`` atau dalam pengepala ``Manager-Business``. ``GET /api4/businesses`` menyenaraikan perniagaan dan tidak memerlukan nama perniagaan.
+
+Jika anda menghantar permintaan lebih laju daripada yang diterima oleh pelayan, pelayan menjawab dengan status 429 dan meminta anda mencuba semula selepas satu saat.
+
+## Rujukan
+
+Setiap operasi mempunyai spesifikasinya sendiri, yang menyenaraikan medan yang ada pada setiap rekod, dalam format OpenAPI yang boleh dibaca oleh kebanyakan alat pembangun. Spesifikasi itu diterbitkan di [www.manager.io](https://www.manager.io/extend/).
+
+Pemasangan anda sendiri menyediakan spesifikasi yang sama bagi versi yang anda gunakan, di ``/openapi/<operation>.json``. Gunakannya untuk mendapatkan laluan dan nama medan yang tepat: semuanya dijana daripada perisian itu sendiri dan sentiasa terkini.
 
 ## Token akses
 
-Sesebuah program memperkenalkan dirinya dengan token akses: satu rahsia yang menggantikan nama pengguna dan kata laluan.
+Token akses ialah cara lama untuk sesebuah program log masuk: satu rahsia yang dimiliki oleh satu perniagaan dan menggantikan nama pengguna dan kata laluan. API semasa, di ``/api4``, tidak menerima token akses. Gunakan nama pengguna dan kata laluan untuk kerja baharu.
+
+Jika anda mempunyai program yang sudah menggunakan token:
 
 1. Buka perniagaan dan pergi ke `Settings` → `Access Tokens`.
 2. Klik `New Access Token` dan beri nama yang menerangkan kegunaannya, contohnya “Kedai web”.
@@ -30,29 +56,8 @@ Sesebuah program memperkenalkan dirinya dengan token akses: satu rahsia yang men
 Beri setiap program tokennya sendiri, supaya anda boleh menarik balik satu token tanpa menjejaskan yang lain. Untuk menarik balik akses, padam token itu.
 
 ::: warning Jaga token seperti kata laluan
-Sesiapa yang memiliki rahsia itu boleh membaca dan mengubah buku akaun anda. Jangan hantar melalui e-mel, jangan letakkan dalam halaman web, dan jangan masukkan ke dalam repositori kod.
+Sesiapa yang memiliki rahsia itu boleh membaca dan mengubah buku akaun anda. Jangan hantar melalui e-mel, jangan letakkan dalam halaman web, dan jangan masukkan ke dalam repositori kod. Perkara yang sama terpakai bagi kata laluan pengguna yang anda cipta untuk sesebuah program.
 :::
-
-## Rujukan
-
-Pada skrin `Access Tokens`, butang `API` membuka rujukan bagi pemasangan anda sendiri. Rujukan itu menyenaraikan setiap operasi, berserta medan yang ada pada setiap rekod, dalam format OpenAPI yang boleh dibaca oleh kebanyakan alat pembangun.
-
-Spesifikasi itu juga diterbitkan di [www.manager.io](https://www.manager.io/extend/).
-
-## Rupa permintaan
-
-Permintaan ialah permintaan HTTPS biasa yang menghantar dan menerima JSON. Rahsia token akses dihantar bersama setiap permintaan dalam pengepala `X-API-KEY`. Rekod dikenal pasti dengan satu kunci, dan medan yang merujuk rekod lain, seperti pelanggan pada invois, menyimpan kunci rekod tersebut.
-
-Secara ringkas:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Gunakan rujukan untuk mendapatkan laluan dan nama medan yang tepat bagi versi anda: semuanya dijana daripada perisian itu sendiri dan sentiasa terkini.
-
-Jika anda menghantar permintaan lebih laju daripada yang diterima oleh pelayan, pelayan menjawab dengan status 429 dan meminta anda mencuba semula selepas satu saat.
 
 ## Petua untuk pembangun
 
@@ -64,7 +69,7 @@ Jika anda menghantar permintaan lebih laju daripada yang diterima oleh pelayan, 
 
 ## Sambungan menggunakan API yang sama
 
-[Sambungan](/customize/extensions/) ialah halaman web yang dipaparkan di dalam Manager dan memanggil API ini sebagai pengguna yang sedang log masuk. Jika yang anda mahukan ialah alat untuk orang yang menggunakan Manager, dan bukan penghubung ke sistem lain, tulislah sebuah sambungan.
+[Sambungan](/customize/extensions/) ialah halaman web yang dipaparkan di dalam Manager dan memanggil API ``/api4`` sebagai pengguna yang sedang log masuk. Jika yang anda mahukan ialah alat untuk orang yang menggunakan Manager, dan bukan penghubung ke sistem lain, tulislah sebuah sambungan.
 
 ## Panduan ini tersedia untuk ejen AI
 

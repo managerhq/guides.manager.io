@@ -1,8 +1,8 @@
 ---
 title: "API ve erişim tokenleri"
 navTitle: "API"
-description: "Başka yazılımların Manager verilerinizi okumasına ve yazmasına izin verin. API neler yapabilir, erişim tokeni nasıl alınır ve başvuru belgeleri nerededir."
-sourceHash: "c3dd9efe36f1"
+description: "Başka yazılımların Manager verilerinizi okumasına ve yazmasına izin verin. API neler yapabilir, bir program nasıl oturum açar ve başvuru belgeleri nerededir."
+sourceHash: "71ce3c43e84a"
 ---
 Manager'ın bir programlama arayüzü, yani bir API'si vardır. Bu arayüz, başka yazılımların verilerinizle çalışmasını sağlar: fatura oluşturan bir çevrimiçi mağaza, işlemleri içe aktaran bir betik, bakiyeleri okuyan bir raporlama aracı.
 
@@ -17,11 +17,37 @@ Formların yapabildiği hemen her şeyi:
 - **Raporları** ve görünümleri **okur**.
 - **Ek dosya yükler.**
 
-Ekranlarla aynı kurallara uyar. Kapanış tarihine ve kullanıcı izinlerine saygı gösterir; ekranda reddedilecek bir kayıt API üzerinden de reddedilir.
+Bir kullanıcı olarak oturum açmış program, o kullanıcının yapmasına izin verilenleri yapabilir: ekranda tahsilatları silemeyen bir kullanıcı, API üzerinden de silemez.
+
+Kapanış tarihi ise farklıdır. Onu API değil, ekrandaki formlar denetler; bu nedenle bir program kapatılmış bir döneme yine de yazabilir. Bu sizin için önemliyse, bu denetimi kendi programınıza ekleyin.
+
+## İstekler nasıl görünür
+
+İstekler, JSON gönderip alan sıradan HTTPS istekleridir. Kayıtlar bir anahtarla tanımlanır; faturadaki müşteri gibi başka kayıtlara başvuran alanlar da o kaydın anahtarını tutar.
+
+Ana hatlarıyla:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Oturum açma.** Sunucu ve bulut sürümlerinde, HTTP Basic kimlik doğrulamasını kullanarak her istekle birlikte bir Manager kullanıcısının kullanıcı adını ve parolasını gönderin. Program için bir kullanıcı oluşturun ve ona yalnızca ihtiyaç duyduğu erişimi verin. Masaüstü sürümünde kullanıcı yoktur ve oturum açmak gerekmez.
+- **İşletmeyi seçme.** İşletmenin adını ``business`` sorgu parametresinde veya ``Manager-Business`` üstbilgisinde belirtin. ``GET /api4/businesses`` işletmeleri listeler ve işletme adı gerektirmez.
+
+İstekleri sunucunun kabul edeceğinden daha hızlı gönderirseniz, sunucu 429 durum koduyla yanıt verir ve bir saniye sonra yeniden denemenizi ister.
+
+## Başvuru belgeleri
+
+Her işlemin, her kaydın sahip olduğu alanları çoğu geliştirici aracının okuyabildiği OpenAPI biçiminde listeleyen kendi belirtimi vardır. Belirtimler [www.manager.io](https://www.manager.io/extend/) adresinde yayımlanır.
+
+Kendi kurulumunuz da kullandığınız versiyona ait aynı belirtimleri ``/openapi/<operation>.json`` adresinde sunar. Tam yollar ve alan adları için bunlara bakın: doğrudan yazılımın kendisinden üretilirler ve her zaman günceldirler.
 
 ## Erişim tokenleri
 
-Bir program kendini bir erişim tokeni ile tanıtır: kullanıcı adı ve parolanın yerini tutan gizli bir anahtar.
+Erişim tokeni, bir programın oturum açması için daha eski bir yoldur: tek bir işletmeye ait olan ve kullanıcı adı ile parolanın yerini tutan gizli bir anahtar. ``/api4`` adresindeki güncel API erişim tokenlerini kabul etmez. Yeni çalışmalar için kullanıcı adı ve parola kullanın.
+
+Hâlihazırda token kullanan bir programınız varsa:
 
 1. İşletmeyi açın ve `Settings` → `Access Tokens` bölümüne gidin.
 2. `New Access Token` düğmesine tıklayın ve tokene ne işe yaradığını anlatan bir ad verin, örneğin “İnternet mağazası”.
@@ -30,29 +56,8 @@ Bir program kendini bir erişim tokeni ile tanıtır: kullanıcı adı ve parola
 Her programa kendi tokenini verin; böylece birini, diğerlerini etkilemeden geri çekebilirsiniz. Erişimi geri çekmek için tokeni silin.
 
 ::: warning Tokene parola gibi davranın
-Gizli anahtarı elinde bulunduran herkes defterlerinizi okuyabilir ve değiştirebilir. Onu e-postayla göndermeyin, bir web sayfasına koymayın ve bir kod deposuna işlemeyin.
+Gizli anahtarı elinde bulunduran herkes defterlerinizi okuyabilir ve değiştirebilir. Onu e-postayla göndermeyin, bir web sayfasına koymayın ve bir kod deposuna işlemeyin. Aynı durum, bir program için oluşturduğunuz kullanıcının parolası için de geçerlidir.
 :::
-
-## Başvuru belgeleri
-
-`Access Tokens` ekranındaki `API` düğmesi, kendi kurulumunuza ait başvuru belgelerini açar. Burada her işlem, her kaydın sahip olduğu alanlarla birlikte, çoğu geliştirici aracının okuyabildiği OpenAPI biçiminde listelenir.
-
-Belirtimler ayrıca [www.manager.io](https://www.manager.io/extend/) adresinde de yayımlanır.
-
-## İstekler nasıl görünür
-
-İstekler, JSON gönderip alan sıradan HTTPS istekleridir. Erişim tokeninin gizli anahtarı her istekte `X-API-KEY` üstbilgisinde gönderilir. Kayıtlar bir anahtarla tanımlanır; faturadaki müşteri gibi başka kayıtlara başvuran alanlar da o kaydın anahtarını tutar.
-
-Ana hatlarıyla:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Kullandığınız versiyonun tam yolları ve alan adları için başvuru belgelerine bakın: bunlar doğrudan yazılımın kendisinden üretilir ve her zaman günceldir.
-
-İstekleri sunucunun kabul edeceğinden daha hızlı gönderirseniz, sunucu 429 durum koduyla yanıt verir ve bir saniye sonra yeniden denemenizi ister.
 
 ## Geliştiriciler için ipuçları
 
@@ -64,7 +69,7 @@ Kullandığınız versiyonun tam yolları ve alan adları için başvuru belgele
 
 ## Uzantılar da aynı API'yi kullanır
 
-Bir [uzantı](/customize/extensions/), Manager'ın içinde gösterilen ve bu API'yi oturum açmış kullanıcı adına çağıran bir web sayfasıdır. İstediğiniz şey başka bir sisteme bağlantı değil de Manager'ı kullanan kişiler için bir araçsa, bir uzantı yazın.
+Bir [uzantı](/customize/extensions/), Manager'ın içinde gösterilen ve ``/api4`` API'sini oturum açmış kullanıcı adına çağıran bir web sayfasıdır. İstediğiniz şey başka bir sisteme bağlantı değil de Manager'ı kullanan kişiler için bir araçsa, bir uzantı yazın.
 
 ## Bu kılavuzlar yapay zekâ ajanlarına açıktır
 

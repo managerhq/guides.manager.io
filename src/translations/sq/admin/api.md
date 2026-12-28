@@ -1,8 +1,8 @@
 ---
 title: "API dhe tokenët e qasjes"
 navTitle: "API"
-description: "Lejoni programe të tjera të lexojnë dhe të shkruajnë të dhënat tuaja në Manager. Çfarë mund të bëjë API-ja, si merret një token i qasjes dhe ku gjendet dokumentacioni referues."
-sourceHash: "c3dd9efe36f1"
+description: "Lejoni programe të tjera të lexojnë dhe të shkruajnë të dhënat tuaja në Manager. Çfarë mund të bëjë API-ja, si kyçet një program dhe ku gjendet dokumentacioni referues."
+sourceHash: "71ce3c43e84a"
 ---
 Manager ka një ndërfaqe programimi, një API, që u lejon programeve të tjera të punojnë me të dhënat tuaja: një dyqan online që krijon fatura, një skript që importon transaksione, një mjet raportimi që lexon gjendjet.
 
@@ -17,11 +17,37 @@ Pothuajse gjithçka që bëjnë formularët:
 - **Lexon raporte** dhe pamje.
 - **Ngarkon bashkëngjitje.**
 
-Ajo ndjek të njëjtat rregulla si ekranet. Respekton datën e mbylljes dhe qasjet e përdoruesve, dhe një regjistrim që do të refuzohej në ekran refuzohet edhe përmes API-së.
+Një program i kyçur si përdorues mund të bëjë atë që i lejohet atij përdoruesi: një përdorues që nuk mund t'i fshijë arkëtimet në ekran nuk mund t'i fshijë as përmes API-së.
+
+Data e mbylljes është ndryshe. Atë e kontrollojnë formularët në ekran, jo API-ja, prandaj një program mund të shkruajë ende në një periudhë të mbyllur. Përfshijeni atë kontroll në programin tuaj nëse kjo ka rëndësi për ju.
+
+## Si duken kërkesat
+
+Kërkesat janë kërkesa të zakonshme HTTPS që dërgojnë dhe marrin JSON. Regjistrimet identifikohen me një çelës, dhe fushat që u referohen regjistrimeve të tjera, si klienti në një faturë, mbajnë çelësin e atij regjistrimi.
+
+Në vija të përgjithshme:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Kyçja.** Në edicionin server dhe në edicionin cloud, dërgoni me çdo kërkesë emrin e përdoruesit dhe fjalëkalimin e një përdoruesi të Manager, me vërtetimin HTTP Basic. Krijoni një përdorues për programin dhe jepini vetëm qasjen që i nevojitet. Edicioni desktop nuk ka përdorues dhe nuk kërkon kyçje.
+- **Zgjedhja e biznesit.** Jepni emrin e biznesit në parametrin e kërkesës ``business`` ose në kokën ``Manager-Business``. ``GET /api4/businesses`` rendit bizneset dhe nuk ka nevojë për emrin e një biznesi.
+
+Nëse dërgoni kërkesa më shpejt sesa i pranon serveri, ai përgjigjet me statusin 429 dhe ju kërkon të provoni përsëri pas një sekonde.
+
+## Dokumentacioni referues
+
+Çdo veprim ka specifikimin e vet, që rendit fushat që ka secili regjistrim, në formatin OpenAPI, të cilin e lexojnë shumica e mjeteve të programuesve. Specifikimet publikohen në [www.manager.io](https://www.manager.io/extend/).
+
+Edhe instalimi juaj i ofron të njëjtat specifikime për versionin që përdorni, në ``/openapi/<operation>.json``. Përdorini ato për shtigjet dhe emrat e saktë të fushave: krijohen nga vetë programi dhe janë gjithmonë të përditësuara.
 
 ## Tokenët e qasjes
 
-Një program e identifikon veten me një token të qasjes: një sekret që zë vendin e emrit të përdoruesit dhe të fjalëkalimit.
+Një token i qasjes është një mënyrë më e vjetër që një program të kyçet: një sekret që i përket një biznesi të vetëm dhe zë vendin e emrit të përdoruesit dhe të fjalëkalimit. API-ja aktuale, në ``/api4``, nuk i pranon tokenët e qasjes. Për punë të re përdorni emër përdoruesi dhe fjalëkalim.
+
+Nëse keni një program që tashmë përdor një token:
 
 1. Hapni biznesin dhe shkoni te `Settings` → `Access Tokens`.
 2. Klikoni `New Access Token` dhe jepini një emër që tregon se për çfarë shërben, për shembull „Dyqani online“.
@@ -30,29 +56,8 @@ Një program e identifikon veten me një token të qasjes: një sekret që zë v
 Jepini secilit program tokenin e vet, që të mund të tërhiqni njërin pa prekur të tjerët. Për ta hequr qasjen, fshini tokenin.
 
 ::: warning Trajtojeni tokenin si fjalëkalim
-Kushdo që ka sekretin mund t'i lexojë dhe t'i ndryshojë librat tuaj kontabël. Mos e dërgoni me email, mos e vendosni në një faqe interneti dhe mos e regjistroni në një depo kodi.
+Kushdo që ka sekretin mund t'i lexojë dhe t'i ndryshojë librat tuaj kontabël. Mos e dërgoni me email, mos e vendosni në një faqe interneti dhe mos e regjistroni në një depo kodi. E njëjta gjë vlen edhe për fjalëkalimin e një përdoruesi që keni krijuar për një program.
 :::
-
-## Dokumentacioni referues
-
-Në ekranin `Access Tokens`, butoni `API` hap dokumentacionin referues të instalimit tuaj. Ai rendit çdo veprim, bashkë me fushat që ka secili regjistrim, në formatin OpenAPI, të cilin e lexojnë shumica e mjeteve të programuesve.
-
-Specifikimet publikohen edhe në [www.manager.io](https://www.manager.io/extend/).
-
-## Si duken kërkesat
-
-Kërkesat janë kërkesa të zakonshme HTTPS që dërgojnë dhe marrin JSON. Sekreti i tokenit të qasjes dërgohet me çdo kërkesë në kokën `X-API-KEY`. Regjistrimet identifikohen me një çelës, dhe fushat që u referohen regjistrimeve të tjera, si klienti në një faturë, mbajnë çelësin e atij regjistrimi.
-
-Në vija të përgjithshme:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Për shtigjet dhe emrat e saktë të fushave të versionit tuaj përdorni dokumentacionin referues: ai krijohet nga vetë programi dhe është gjithmonë i përditësuar.
-
-Nëse dërgoni kërkesa më shpejt sesa i pranon serveri, ai përgjigjet me statusin 429 dhe ju kërkon të provoni përsëri pas një sekonde.
 
 ## Këshilla për programuesit
 
@@ -64,7 +69,7 @@ Nëse dërgoni kërkesa më shpejt sesa i pranon serveri, ai përgjigjet me stat
 
 ## Shtesat përdorin të njëjtën API
 
-Një [shtesë](/customize/extensions/) është një faqe interneti e shfaqur brenda Manager, e cila e thërret këtë API në emër të përdoruesit të kyçur. Nëse ajo që doni është një mjet për njerëzit që përdorin Manager, dhe jo një lidhje me një sistem tjetër, shkruani një shtesë.
+Një [shtesë](/customize/extensions/) është një faqe interneti e shfaqur brenda Manager, e cila e thërret API-në ``/api4`` në emër të përdoruesit të kyçur. Nëse ajo që doni është një mjet për njerëzit që përdorin Manager, dhe jo një lidhje me një sistem tjetër, shkruani një shtesë.
 
 ## Këta udhëzues janë të disponueshëm për agjentët e IA-së
 

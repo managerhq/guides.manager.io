@@ -1,8 +1,8 @@
 ---
 title: "Die API und Zugriffstoken"
 navTitle: "Die API"
-description: "Lassen Sie andere Software Ihre Manager-Daten lesen und schreiben. Was die API kann, wie Sie ein Zugriffstoken erhalten und wo die Referenz zu finden ist."
-sourceHash: "c3dd9efe36f1"
+description: "Lassen Sie andere Software Ihre Manager-Daten lesen und schreiben. Was die API kann, wie sich ein Programm anmeldet und wo die Referenz zu finden ist."
+sourceHash: "71ce3c43e84a"
 ---
 Manager hat eine Programmierschnittstelle, eine API, über die andere Software mit Ihren Daten arbeiten kann: ein Onlineshop, der Rechnungen anlegt, ein Skript, das Geschäftsfälle importiert, ein Berichtswerkzeug, das Salden ausliest.
 
@@ -17,11 +17,37 @@ Fast alles, was auch die Formulare können:
 - **Berichte** und Ansichten **lesen**.
 - **Anhänge hochladen.**
 
-Für die API gelten dieselben Regeln wie für die Bildschirme. Sie beachtet das Abschlussdatum und die Benutzerrechte, und ein Datensatz, der am Bildschirm abgelehnt würde, wird auch über die API abgelehnt.
+Ein Programm, das als Benutzer angemeldet ist, kann das tun, was dieser Benutzer darf: Wer Zahlungseingänge am Bildschirm nicht löschen kann, kann sie auch über die API nicht löschen.
+
+Beim Abschlussdatum ist es anders. Es wird von den Formularen am Bildschirm geprüft, nicht von der API, sodass ein Programm trotzdem in einen gesperrten Zeitraum schreiben kann. Bauen Sie diese Prüfung in Ihr Programm ein, wenn sie Ihnen wichtig ist.
+
+## Wie Anfragen aussehen
+
+Anfragen sind gewöhnliche HTTPS-Anfragen, die JSON senden und empfangen. Datensätze werden über einen Schlüssel identifiziert, und Felder, die auf andere Datensätze verweisen, etwa der Kunde in einer Rechnung, enthalten den Schlüssel des betreffenden Datensatzes.
+
+Im Grundsatz:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Anmeldung.** Senden Sie in der Server- und der Cloud-Edition bei jeder Anfrage Benutzername und Kennwort eines Manager-Benutzers mit, und zwar per HTTP-Basic-Authentifizierung. Legen Sie für das Programm einen Benutzer an und geben Sie ihm nur den Zugriff, den es braucht. Die Desktop-Edition hat keine Benutzer und erfordert keine Anmeldung.
+- **Auswahl der Firma.** Geben Sie den Namen der Firma im Abfrageparameter ``business`` oder im Header ``Manager-Business`` an. ``GET /api4/businesses`` listet die Firmen auf und braucht keine solche Angabe.
+
+Wenn Sie Anfragen schneller senden, als der Server sie annimmt, antwortet er mit dem Status 429 und bittet Sie, es nach einer Sekunde erneut zu versuchen.
+
+## Die Referenz
+
+Jede Operation hat ihre eigene Spezifikation, die die Felder jedes Datensatzes aufführt, im OpenAPI-Format, das die meisten Entwicklerwerkzeuge lesen können. Die Spezifikationen sind auf [www.manager.io](https://www.manager.io/extend/) veröffentlicht.
+
+Ihre eigene Installation stellt dieselben Spezifikationen für die von Ihnen verwendete Version unter ``/openapi/<operation>.json`` bereit. Entnehmen Sie ihnen die genauen Pfade und Feldnamen: Sie werden aus der Software selbst erzeugt und sind immer aktuell.
 
 ## Zugriffstoken
 
-Ein Programm weist sich mit einem Zugriffstoken aus: einem geheimen Schlüssel, der an die Stelle von Benutzername und Kennwort tritt.
+Ein Zugriffstoken ist eine ältere Art, wie sich ein Programm anmeldet: ein geheimer Schlüssel, der zu einer einzigen Firma gehört und an die Stelle von Benutzername und Kennwort tritt. Die aktuelle API unter ``/api4`` akzeptiert keine Zugriffstoken. Verwenden Sie für neue Entwicklungen Benutzername und Kennwort.
+
+Wenn Sie ein Programm haben, das bereits ein Token verwendet:
 
 1. Öffnen Sie die Firma und gehen Sie zu `Settings` → `Access Tokens`.
 2. Klicken Sie auf `New Access Token` und geben Sie dem Token einen Namen, der seinen Zweck nennt, zum Beispiel „Webshop“.
@@ -30,29 +56,8 @@ Ein Programm weist sich mit einem Zugriffstoken aus: einem geheimen Schlüssel, 
 Geben Sie jedem Programm ein eigenes Token. So können Sie eines zurückziehen, ohne dass die anderen betroffen sind. Um den Zugriff zu entziehen, löschen Sie das Token.
 
 ::: warning Behandeln Sie ein Token wie ein Kennwort
-Wer den geheimen Schlüssel hat, kann Ihre Buchhaltung lesen und ändern. Versenden Sie ihn nicht per E-Mail, schreiben Sie ihn nicht in eine Webseite und legen Sie ihn nicht in einem Code-Repository ab.
+Wer den geheimen Schlüssel hat, kann Ihre Buchhaltung lesen und ändern. Versenden Sie ihn nicht per E-Mail, schreiben Sie ihn nicht in eine Webseite und legen Sie ihn nicht in einem Code-Repository ab. Dasselbe gilt für das Kennwort eines Benutzers, den Sie für ein Programm angelegt haben.
 :::
-
-## Die Referenz
-
-Auf dem Bildschirm `Access Tokens` öffnet die Schaltfläche `API` die Referenz Ihrer eigenen Installation. Sie führt jede Operation auf, mit den Feldern jedes Datensatzes, im OpenAPI-Format, das die meisten Entwicklerwerkzeuge lesen können.
-
-Die Spezifikationen sind außerdem auf [www.manager.io](https://www.manager.io/extend/) veröffentlicht.
-
-## Wie Anfragen aussehen
-
-Anfragen sind gewöhnliche HTTPS-Anfragen, die JSON senden und empfangen. Der geheime Schlüssel des Zugriffstokens wird bei jeder Anfrage im Header `X-API-KEY` mitgesendet. Datensätze werden über einen Schlüssel identifiziert, und Felder, die auf andere Datensätze verweisen, etwa der Kunde in einer Rechnung, enthalten den Schlüssel des betreffenden Datensatzes.
-
-Im Grundsatz:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Entnehmen Sie die genauen Pfade und Feldnamen Ihrer Version der Referenz: Sie wird aus der Software selbst erzeugt und ist immer aktuell.
-
-Wenn Sie Anfragen schneller senden, als der Server sie annimmt, antwortet er mit dem Status 429 und bittet Sie, es nach einer Sekunde erneut zu versuchen.
 
 ## Tipps für Entwickler
 
@@ -64,7 +69,7 @@ Wenn Sie Anfragen schneller senden, als der Server sie annimmt, antwortet er mit
 
 ## Erweiterungen nutzen dieselbe API
 
-Eine [Erweiterung](/customize/extensions/) ist eine Webseite, die innerhalb von Manager angezeigt wird und diese API als der angemeldete Benutzer aufruft. Wenn Sie ein Werkzeug für die Menschen wollen, die mit Manager arbeiten, und keine Verbindung zu einem anderen System, schreiben Sie eine Erweiterung.
+Eine [Erweiterung](/customize/extensions/) ist eine Webseite, die innerhalb von Manager angezeigt wird und die API ``/api4`` als der angemeldete Benutzer aufruft. Wenn Sie ein Werkzeug für die Menschen wollen, die mit Manager arbeiten, und keine Verbindung zu einem anderen System, schreiben Sie eine Erweiterung.
 
 ## Diese Anleitungen stehen auch KI-Agenten zur Verfügung
 

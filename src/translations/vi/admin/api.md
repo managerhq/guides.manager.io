@@ -1,8 +1,8 @@
 ---
 title: "API và token truy cập"
 navTitle: "API"
-description: "Cho phép phần mềm khác đọc và ghi dữ liệu Manager của bạn. API làm được gì, cách lấy token truy cập và tài liệu tham chiếu nằm ở đâu."
-sourceHash: "c3dd9efe36f1"
+description: "Cho phép phần mềm khác đọc và ghi dữ liệu Manager của bạn. API làm được gì, cách một chương trình đăng nhập và tài liệu tham chiếu nằm ở đâu."
+sourceHash: "71ce3c43e84a"
 ---
 Manager có một giao diện lập trình, gọi là API, cho phép phần mềm khác làm việc với dữ liệu của bạn: một cửa hàng trực tuyến tạo hóa đơn, một đoạn script nhập giao dịch, một công cụ báo cáo đọc số dư.
 
@@ -17,11 +17,37 @@ Gần như mọi việc mà các biểu mẫu làm được:
 - **Đọc báo cáo** và các màn hình xem.
 - **Tải lên tệp đính kèm.**
 
-API tuân theo đúng các quy tắc của màn hình. Nó tôn trọng ngày khóa sổ và quyền của người dùng, và một bản ghi bị từ chối trên màn hình thì cũng bị từ chối qua API.
+Một chương trình đăng nhập với tư cách người dùng có thể làm những gì người dùng đó được phép làm: người dùng không xóa được phiếu thu trên màn hình thì cũng không xóa được qua API.
+
+Ngày khóa sổ thì khác. Ngày này do các biểu mẫu trên màn hình kiểm tra, không phải API, nên một chương trình vẫn có thể ghi vào kỳ đã khóa. Hãy đưa bước kiểm tra đó vào chương trình của bạn nếu điều này quan trọng với bạn.
+
+## Yêu cầu trông như thế nào
+
+Yêu cầu là các yêu cầu HTTPS thông thường, gửi và nhận JSON. Mỗi bản ghi được nhận diện bằng một khóa, và các trường tham chiếu đến bản ghi khác, chẳng hạn khách hàng trên hóa đơn, chứa khóa của bản ghi đó.
+
+Về đại thể:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Đăng nhập.** Trên phiên bản máy chủ và phiên bản đám mây, hãy gửi kèm mỗi yêu cầu tên đăng nhập và mật khẩu của một người dùng Manager, bằng phương thức xác thực HTTP Basic. Hãy tạo một người dùng cho chương trình và chỉ cấp quyền truy cập mà nó cần. Phiên bản máy tính để bàn không có người dùng và không cần đăng nhập.
+- **Chọn doanh nghiệp.** Ghi tên doanh nghiệp trong tham số truy vấn ``business`` hoặc trong header ``Manager-Business``. ``GET /api4/businesses`` liệt kê các doanh nghiệp và không cần tên doanh nghiệp.
+
+Nếu bạn gửi yêu cầu nhanh hơn mức máy chủ chấp nhận, máy chủ trả về mã trạng thái 429 và yêu cầu bạn thử lại sau một giây.
+
+## Tài liệu tham chiếu
+
+Mỗi thao tác có bản đặc tả riêng, liệt kê các trường của từng loại bản ghi, theo định dạng OpenAPI mà hầu hết công cụ dành cho lập trình viên đều đọc được. Các bản đặc tả được công bố trên [www.manager.io](https://www.manager.io/extend/).
+
+Chính bản cài đặt của bạn cũng cung cấp các bản đặc tả đó cho phiên bản bạn đang dùng, tại ``/openapi/<operation>.json``. Hãy dùng chúng để biết chính xác đường dẫn và tên trường: chúng được sinh ra từ chính phần mềm nên luôn cập nhật.
 
 ## Token truy cập
 
-Một chương trình xác định danh tính của mình bằng token truy cập: một mã bí mật thay cho tên đăng nhập và mật khẩu.
+Token truy cập là cách đăng nhập cũ hơn dành cho chương trình: một mã bí mật thuộc về một doanh nghiệp và thay cho tên đăng nhập và mật khẩu. API hiện tại, tại ``/api4``, không chấp nhận token truy cập. Hãy dùng tên đăng nhập và mật khẩu cho công việc mới.
+
+Nếu bạn có một chương trình đang dùng token:
 
 1. Mở doanh nghiệp rồi vào `Settings` → `Access Tokens`.
 2. Bấm `New Access Token` và đặt cho token một cái tên cho biết nó dùng để làm gì, chẳng hạn “Cửa hàng web”.
@@ -30,29 +56,8 @@ Một chương trình xác định danh tính của mình bằng token truy cậ
 Hãy cấp cho mỗi chương trình một token riêng, để bạn có thể thu hồi một token mà không ảnh hưởng đến các token khác. Muốn thu hồi quyền truy cập, hãy xóa token.
 
 ::: warning Hãy giữ token như giữ mật khẩu
-Bất kỳ ai có mã bí mật đều có thể đọc và thay đổi sổ sách của bạn. Đừng gửi nó qua email, đừng đặt nó vào trang web và đừng commit nó vào kho mã nguồn.
+Bất kỳ ai có mã bí mật đều có thể đọc và thay đổi sổ sách của bạn. Đừng gửi nó qua email, đừng đặt nó vào trang web và đừng commit nó vào kho mã nguồn. Điều này cũng áp dụng cho mật khẩu của người dùng mà bạn đã tạo cho một chương trình.
 :::
-
-## Tài liệu tham chiếu
-
-Trên màn hình `Access Tokens`, nút `API` mở tài liệu tham chiếu cho chính bản cài đặt của bạn. Tài liệu liệt kê mọi thao tác, kèm các trường của từng loại bản ghi, theo định dạng OpenAPI mà hầu hết công cụ dành cho lập trình viên đều đọc được.
-
-Các bản đặc tả cũng được công bố trên [www.manager.io](https://www.manager.io/extend/).
-
-## Yêu cầu trông như thế nào
-
-Yêu cầu là các yêu cầu HTTPS thông thường, gửi và nhận JSON. Mã bí mật của token truy cập được gửi kèm mỗi yêu cầu trong header `X-API-KEY`. Mỗi bản ghi được nhận diện bằng một khóa, và các trường tham chiếu đến bản ghi khác, chẳng hạn khách hàng trên hóa đơn, chứa khóa của bản ghi đó.
-
-Về đại thể:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Hãy dùng tài liệu tham chiếu để biết chính xác đường dẫn và tên trường của phiên bản bạn đang dùng: chúng được sinh ra từ chính phần mềm nên luôn cập nhật.
-
-Nếu bạn gửi yêu cầu nhanh hơn mức máy chủ chấp nhận, máy chủ trả về mã trạng thái 429 và yêu cầu bạn thử lại sau một giây.
 
 ## Mẹo cho lập trình viên
 
@@ -64,7 +69,7 @@ Nếu bạn gửi yêu cầu nhanh hơn mức máy chủ chấp nhận, máy ch�
 
 ## Phần mở rộng dùng cùng API này
 
-[Phần mở rộng](/customize/extensions/) là một trang web hiển thị bên trong Manager và gọi API này với tư cách người dùng đang đăng nhập. Nếu thứ bạn muốn là một công cụ cho người dùng Manager, chứ không phải kết nối với một hệ thống khác, hãy viết một phần mở rộng.
+[Phần mở rộng](/customize/extensions/) là một trang web hiển thị bên trong Manager và gọi API ``/api4`` với tư cách người dùng đang đăng nhập. Nếu thứ bạn muốn là một công cụ cho người dùng Manager, chứ không phải kết nối với một hệ thống khác, hãy viết một phần mở rộng.
 
 ## Các hướng dẫn này cũng dành cho tác nhân AI
 

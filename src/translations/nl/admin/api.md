@@ -1,8 +1,8 @@
 ---
 title: "De API en toegangstokens"
 navTitle: "De API"
-description: "Laat andere software je gegevens in Manager lezen en schrijven. Wat de API kan, hoe je aan een toegangstoken komt en waar de referentie staat."
-sourceHash: "c3dd9efe36f1"
+description: "Laat andere software je gegevens in Manager lezen en schrijven. Wat de API kan, hoe een programma inlogt en waar de referentie staat."
+sourceHash: "71ce3c43e84a"
 ---
 Manager heeft een programmeerinterface, een API, waarmee andere software met je gegevens kan werken: een webwinkel die facturen aanmaakt, een script dat transacties importeert, een rapportagetool die saldi uitleest.
 
@@ -17,11 +17,37 @@ Bijna alles wat de formulieren kunnen:
 - **Rapporten** en weergaven **lezen**.
 - **Bijlagen uploaden.**
 
-De API volgt dezelfde regels als de schermen. Hij houdt rekening met de blokkeerdatum en met gebruikersrechten, en een record dat op het scherm wordt geweigerd, wordt ook via de API geweigerd.
+Een programma dat als gebruiker is ingelogd, kan doen wat die gebruiker mag doen: een gebruiker die ontvangsten niet op het scherm kan verwijderen, kan ze ook niet via de API verwijderen.
+
+Met de blokkeerdatum ligt het anders. Die wordt gecontroleerd door de formulieren op het scherm, niet door de API, dus een programma kan nog steeds in een geblokkeerde periode schrijven. Bouw die controle in je programma in als dat voor jou van belang is.
+
+## Hoe verzoeken eruitzien
+
+Verzoeken zijn gewone HTTPS-verzoeken die JSON versturen en ontvangen. Records worden aangeduid met een sleutel, en velden die naar andere records verwijzen, zoals de klant op een factuur, bevatten de sleutel van dat record.
+
+In grote lijnen:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Inloggen.** Stuur in de server- en de cloudeditie bij elk verzoek de gebruikersnaam en het wachtwoord van een Manager-gebruiker mee, met HTTP Basic-authenticatie. Maak een gebruiker aan voor het programma en geef die alleen de toegang die nodig is. De desktopeditie heeft geen gebruikers en vereist geen login.
+- **Het bedrijf kiezen.** Geef de naam van het bedrijf op in de queryparameter ``business`` of in de header ``Manager-Business``. ``GET /api4/businesses`` geeft een lijst van de bedrijven en heeft er zelf geen nodig.
+
+Als je verzoeken sneller verstuurt dan de server ze aanneemt, antwoordt hij met status 429 en vraagt hij je het na een seconde opnieuw te proberen.
+
+## De referentie
+
+Elke bewerking heeft een eigen specificatie, met de velden van elk record, in het OpenAPI-formaat dat de meeste ontwikkeltools kunnen lezen. De specificaties staan op [www.manager.io](https://www.manager.io/extend/).
+
+Je eigen installatie biedt dezelfde specificaties aan voor de versie die je gebruikt, op ``/openapi/<operation>.json``. Haal daar de exacte paden en veldnamen uit: ze worden uit de software zelf gegenereerd en zijn dus altijd actueel.
 
 ## Toegangstokens
 
-Een programma maakt zich bekend met een toegangstoken: een geheime sleutel die de plaats inneemt van een gebruikersnaam en wachtwoord.
+Een toegangstoken is een oudere manier waarop een programma inlogt: een geheime sleutel die bij één bedrijf hoort en de plaats inneemt van een gebruikersnaam en wachtwoord. De huidige API, op ``/api4``, accepteert geen toegangstokens. Gebruik voor nieuw werk een gebruikersnaam en wachtwoord.
+
+Als je een programma hebt dat al een token gebruikt:
 
 1. Open het bedrijf en ga naar `Settings` → `Access Tokens`.
 2. Klik op `New Access Token` en geef het token een naam die zegt waarvoor het dient, bijvoorbeeld “Webwinkel”.
@@ -30,29 +56,8 @@ Een programma maakt zich bekend met een toegangstoken: een geheime sleutel die d
 Geef elk programma een eigen token, zodat je er één kunt intrekken zonder dat de andere er last van hebben. Om de toegang in te trekken, verwijder je het token.
 
 ::: warning Behandel een token als een wachtwoord
-Iedereen die de geheime sleutel heeft, kan je boekhouding lezen en wijzigen. Verstuur hem niet per e-mail, zet hem niet op een webpagina en commit hem niet naar een coderepository.
+Iedereen die de geheime sleutel heeft, kan je boekhouding lezen en wijzigen. Verstuur hem niet per e-mail, zet hem niet op een webpagina en commit hem niet naar een coderepository. Hetzelfde geldt voor het wachtwoord van een gebruiker die je voor een programma hebt aangemaakt.
 :::
-
-## De referentie
-
-Op het scherm `Access Tokens` opent de knop `API` de referentie van je eigen installatie. Daarin staat elke bewerking, met de velden van elk record, in het OpenAPI-formaat dat de meeste ontwikkeltools kunnen lezen.
-
-De specificaties staan ook op [www.manager.io](https://www.manager.io/extend/).
-
-## Hoe verzoeken eruitzien
-
-Verzoeken zijn gewone HTTPS-verzoeken die JSON versturen en ontvangen. De geheime sleutel van het toegangstoken gaat met elk verzoek mee in de header `X-API-KEY`. Records worden aangeduid met een sleutel, en velden die naar andere records verwijzen, zoals de klant op een factuur, bevatten de sleutel van dat record.
-
-In grote lijnen:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Haal de exacte paden en veldnamen van jouw versie uit de referentie: die wordt uit de software zelf gegenereerd en is dus altijd actueel.
-
-Als je verzoeken sneller verstuurt dan de server ze aanneemt, antwoordt hij met status 429 en vraagt hij je het na een seconde opnieuw te proberen.
 
 ## Tips voor ontwikkelaars
 
@@ -64,7 +69,7 @@ Als je verzoeken sneller verstuurt dan de server ze aanneemt, antwoordt hij met 
 
 ## Uitbreidingen gebruiken dezelfde API
 
-Een [uitbreiding](/customize/extensions/) is een webpagina die binnen Manager wordt getoond en deze API aanroept als de ingelogde gebruiker. Wil je een hulpmiddel maken voor mensen die met Manager werken, en geen koppeling met een ander systeem, schrijf dan een uitbreiding.
+Een [uitbreiding](/customize/extensions/) is een webpagina die binnen Manager wordt getoond en de API ``/api4`` aanroept als de ingelogde gebruiker. Wil je een hulpmiddel maken voor mensen die met Manager werken, en geen koppeling met een ander systeem, schrijf dan een uitbreiding.
 
 ## Deze handleidingen zijn beschikbaar voor AI-agents
 

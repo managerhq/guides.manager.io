@@ -1,8 +1,8 @@
 ---
 title: "API un piekļuves marķieri"
 navTitle: "API"
-description: "Ļaujiet citām programmām lasīt un rakstīt jūsu Manager datus. Ko API spēj, kā iegūt piekļuves marķieri un kur atrodama dokumentācija."
-sourceHash: "c3dd9efe36f1"
+description: "Ļaujiet citām programmām lasīt un rakstīt jūsu Manager datus. Ko API spēj, kā programma piesakās un kur atrodama dokumentācija."
+sourceHash: "71ce3c43e84a"
 ---
 Programmai Manager ir programmēšanas saskarne jeb API, kas ļauj citām programmām strādāt ar jūsu datiem: interneta veikals var veidot rēķinus, skripts var importēt darījumus, pārskatu rīks var nolasīt atlikumus.
 
@@ -17,11 +17,37 @@ Gandrīz visu, ko var izdarīt veidlapās:
 - **Lasīt pārskatus** un skatus.
 - **Augšupielādēt pielikumus.**
 
-Uz API attiecas tie paši noteikumi, kas uz ekrāniem. Tas ievēro bloķēšanas datumu un lietotāju atļaujas, un ieraksts, kas tiktu noraidīts ekrānā, tiek noraidīts arī caur API.
+Programma, kas pieteikusies kā lietotājs, var darīt to, kas šim lietotājam ir atļauts: lietotājs, kurš nevar dzēst kvītis ekrānā, nevar tās dzēst arī caur API.
+
+Ar bloķēšanas datumu ir citādi. To pārbauda ekrānā redzamās veidlapas, nevis API, tāpēc programma tik un tā var rakstīt bloķētā periodā. Ja jums tas ir svarīgi, iebūvējiet šo pārbaudi savā programmā.
+
+## Kā izskatās pieprasījumi
+
+Pieprasījumi ir parasti HTTPS pieprasījumi, kas sūta un saņem JSON. Ierakstus identificē atslēga, un lauki, kas atsaucas uz citiem ierakstiem, piemēram, klients rēķinā, satur attiecīgā ieraksta atslēgu.
+
+Vispārīgi:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Pieteikšanās.** Servera un mākoņa izdevumā ar katru pieprasījumu nosūtiet Manager lietotāja lietotājvārdu un paroli, izmantojot HTTP Basic autentifikāciju. Izveidojiet programmai lietotāju un piešķiriet tam tikai nepieciešamo piekļuvi. Darbvirsmas izdevumā lietotāju nav, un pieteikšanās nav vajadzīga.
+- **Uzņēmuma izvēle.** Norādiet uzņēmuma nosaukumu vaicājuma parametrā ``business`` vai galvenē ``Manager-Business``. ``GET /api4/businesses`` uzskaita uzņēmumus, un tam uzņēmums nav jānorāda.
+
+Ja sūtāt pieprasījumus ātrāk, nekā serveris tos pieņem, tas atbild ar statusu 429 un lūdz pēc sekundes mēģināt vēlreiz.
+
+## Dokumentācija
+
+Katrai darbībai ir sava specifikācija, kurā uzskaitīti katra ieraksta lauki OpenAPI formātā, ko prot nolasīt vairums izstrādātāju rīku. Specifikācijas ir publicētas vietnē [www.manager.io](https://www.manager.io/extend/).
+
+Jūsu instalācija piedāvā tās pašas specifikācijas versijai, kuru lietojat, adresē ``/openapi/<operation>.json``. Precīzus ceļus un lauku nosaukumus skatiet tajās: tās tiek ģenerētas no pašas programmas un vienmēr ir aktuālas.
 
 ## Piekļuves marķieri
 
-Programma sevi identificē ar piekļuves marķieri: tas ir noslēpums, kas aizstāj lietotājvārdu un paroli.
+Piekļuves marķieris ir vecāks veids, kā programma piesakās: tas ir noslēpums, kas pieder vienam uzņēmumam un aizstāj lietotājvārdu un paroli. Pašreizējais API adresē ``/api4`` piekļuves marķierus nepieņem. Jauniem darbiem izmantojiet lietotājvārdu un paroli.
+
+Ja jums ir programma, kas jau izmanto marķieri:
 
 1. Atveriet uzņēmumu un dodieties uz `Settings` → `Access Tokens`.
 2. Noklikšķiniet uz pogas `New Access Token` un piešķiriet marķierim nosaukumu, kas pasaka, kam tas paredzēts, piemēram, „Interneta veikals”.
@@ -30,29 +56,8 @@ Programma sevi identificē ar piekļuves marķieri: tas ir noslēpums, kas aizst
 Katrai programmai piešķiriet savu marķieri, lai vienu varētu atsaukt, neietekmējot pārējos. Lai atsauktu piekļuvi, izdzēsiet marķieri.
 
 ::: warning Izturieties pret marķieri kā pret paroli
-Ikviens, kam ir noslēpums, var lasīt un mainīt jūsu grāmatvedību. Nesūtiet to pa e-pastu, neievietojiet tīmekļa lapā un nesaglabājiet koda repozitorijā.
+Ikviens, kam ir noslēpums, var lasīt un mainīt jūsu grāmatvedību. Nesūtiet to pa e-pastu, neievietojiet tīmekļa lapā un nesaglabājiet koda repozitorijā. Tas pats attiecas uz programmai izveidota lietotāja paroli.
 :::
-
-## Dokumentācija
-
-Ekrānā `Access Tokens` poga `API` atver jūsu instalācijas dokumentāciju. Tajā uzskaitītas visas darbības un katra ieraksta lauki OpenAPI formātā, ko prot nolasīt vairums izstrādātāju rīku.
-
-Specifikācijas ir publicētas arī vietnē [www.manager.io](https://www.manager.io/extend/).
-
-## Kā izskatās pieprasījumi
-
-Pieprasījumi ir parasti HTTPS pieprasījumi, kas sūta un saņem JSON. Piekļuves marķiera noslēpums tiek sūtīts ar katru pieprasījumu galvenē `X-API-KEY`. Ierakstus identificē atslēga, un lauki, kas atsaucas uz citiem ierakstiem, piemēram, klients rēķinā, satur attiecīgā ieraksta atslēgu.
-
-Vispārīgi:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Precīzus ceļus un lauku nosaukumus savai versijai skatiet dokumentācijā: tā tiek ģenerēta no pašas programmas un vienmēr ir aktuāla.
-
-Ja sūtāt pieprasījumus ātrāk, nekā serveris tos pieņem, tas atbild ar statusu 429 un lūdz pēc sekundes mēģināt vēlreiz.
 
 ## Padomi izstrādātājiem
 
@@ -64,7 +69,7 @@ Ja sūtāt pieprasījumus ātrāk, nekā serveris tos pieņem, tas atbild ar sta
 
 ## Paplašinājumi izmanto to pašu API
 
-[Paplašinājums](/customize/extensions/) ir tīmekļa lapa, kas tiek rādīta programmā Manager un izsauc šo API kā lietotājs, kurš ir pieteicies. Ja jums vajadzīgs rīks cilvēkiem, kas strādā ar Manager, nevis savienojums ar citu sistēmu, rakstiet paplašinājumu.
+[Paplašinājums](/customize/extensions/) ir tīmekļa lapa, kas tiek rādīta programmā Manager un izsauc ``/api4`` API kā lietotājs, kurš ir pieteicies. Ja jums vajadzīgs rīks cilvēkiem, kas strādā ar Manager, nevis savienojums ar citu sistēmu, rakstiet paplašinājumu.
 
 ## Šie ceļveži ir pieejami mākslīgā intelekta aģentiem
 

@@ -1,8 +1,8 @@
 ---
 title: "La API y los tokens de acceso"
 navTitle: "La API"
-description: "Permite que otros programas lean y escriban tus datos de Manager. Qué puede hacer la API, cómo obtener un token de acceso y dónde está la referencia."
-sourceHash: "c3dd9efe36f1"
+description: "Permite que otros programas lean y escriban tus datos de Manager. Qué puede hacer la API, cómo inicia sesión un programa y dónde está la referencia."
+sourceHash: "71ce3c43e84a"
 ---
 Manager tiene una interfaz de programación, una API, que permite que otros programas trabajen con tus datos: una tienda en línea que crea facturas, un script que importa transacciones, una herramienta de informes que lee saldos.
 
@@ -17,11 +17,37 @@ Casi todo lo que pueden hacer los formularios:
 - **Leer informes** y vistas.
 - **Subir adjuntos.**
 
-Sigue las mismas reglas que las pantallas. Respeta la fecha de bloqueo y los permisos de usuario, y un registro que se rechazaría en pantalla se rechaza también a través de la API.
+Un programa que ha iniciado sesión como usuario puede hacer lo que ese usuario tiene permitido: un usuario que no puede eliminar cobros en pantalla tampoco puede eliminarlos a través de la API.
+
+La fecha de bloqueo es distinta. La comprueban los formularios en pantalla, no la API, así que un programa sí puede escribir en un periodo bloqueado. Si eso te importa, incorpora esa comprobación a tu programa.
+
+## Qué aspecto tienen las peticiones
+
+Las peticiones son peticiones HTTPS corrientes que envían y reciben JSON. Los registros se identifican mediante una clave, y los campos que hacen referencia a otros registros, como el cliente de una factura, contienen la clave de ese registro.
+
+En esquema:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Inicio de sesión.** En las ediciones de servidor y en la nube, envía con cada petición el nombre de usuario y la contraseña de un usuario de Manager, mediante la autenticación HTTP Basic. Crea un usuario para el programa y dale solo el acceso que necesita. La edición de escritorio no tiene usuarios y no requiere inicio de sesión.
+- **Elección de la empresa.** Indica el nombre de la empresa en el parámetro de consulta ``business`` o en la cabecera ``Manager-Business``. ``GET /api4/businesses`` enumera las empresas y no necesita que se indique ninguna.
+
+Si envías peticiones más rápido de lo que el servidor acepta, este responde con el estado 429 y te pide que lo vuelvas a intentar al cabo de un segundo.
+
+## La referencia
+
+Cada operación tiene su propia especificación, que enumera los campos que tiene cada registro, en el formato OpenAPI, que la mayoría de las herramientas de desarrollo saben leer. Las especificaciones están publicadas en [www.manager.io](https://www.manager.io/extend/).
+
+Tu propia instalación ofrece las mismas especificaciones para la versión que estás usando, en ``/openapi/<operation>.json``. Consulta en ellas las rutas y los nombres de campo exactos: se generan a partir del propio programa y están siempre al día.
 
 ## Tokens de acceso
 
-Un programa se identifica con un token de acceso: un secreto que hace las veces de nombre de usuario y contraseña.
+Un token de acceso es una forma más antigua de que un programa inicie sesión: un secreto que pertenece a una sola empresa y hace las veces de nombre de usuario y contraseña. La API actual, en ``/api4``, no acepta tokens de acceso. Para desarrollos nuevos, usa un nombre de usuario y una contraseña.
+
+Si tienes un programa que ya usa un token:
 
 1. Abre la empresa y ve a `Settings` → `Access Tokens`.
 2. Haz clic en `New Access Token` y ponle un nombre que indique para qué sirve, por ejemplo «Tienda web».
@@ -30,29 +56,8 @@ Un programa se identifica con un token de acceso: un secreto que hace las veces 
 Da a cada programa su propio token, para poder retirar uno sin afectar a los demás. Para retirar el acceso, elimina el token.
 
 ::: warning Trata un token como una contraseña
-Cualquiera que tenga el secreto puede leer y modificar tu contabilidad. No lo envíes por correo electrónico, no lo pongas en una página web y no lo subas a un repositorio de código.
+Cualquiera que tenga el secreto puede leer y modificar tu contabilidad. No lo envíes por correo electrónico, no lo pongas en una página web y no lo subas a un repositorio de código. Lo mismo vale para la contraseña de un usuario que hayas creado para un programa.
 :::
-
-## La referencia
-
-En la pantalla `Access Tokens`, el botón `API` abre la referencia de tu propia instalación. Enumera todas las operaciones, con los campos que tiene cada registro, en el formato OpenAPI, que la mayoría de las herramientas de desarrollo saben leer.
-
-Las especificaciones también están publicadas en [www.manager.io](https://www.manager.io/extend/).
-
-## Qué aspecto tienen las peticiones
-
-Las peticiones son peticiones HTTPS corrientes que envían y reciben JSON. El secreto del token de acceso se envía con cada petición en la cabecera `X-API-KEY`. Los registros se identifican mediante una clave, y los campos que hacen referencia a otros registros, como el cliente de una factura, contienen la clave de ese registro.
-
-En esquema:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Consulta en la referencia las rutas y los nombres de campo exactos de tu versión: se generan a partir del propio programa y están siempre al día.
-
-Si envías peticiones más rápido de lo que el servidor acepta, este responde con el estado 429 y te pide que lo vuelvas a intentar al cabo de un segundo.
 
 ## Consejos para desarrolladores
 
@@ -64,7 +69,7 @@ Si envías peticiones más rápido de lo que el servidor acepta, este responde c
 
 ## Las extensiones usan la misma API
 
-Una [extensión](/customize/extensions/) es una página web que se muestra dentro de Manager y que llama a esta API como el usuario que ha iniciado sesión. Si lo que quieres es una herramienta para las personas que usan Manager, y no una conexión con otro sistema, escribe una extensión.
+Una [extensión](/customize/extensions/) es una página web que se muestra dentro de Manager y que llama a la API ``/api4`` como el usuario que ha iniciado sesión. Si lo que quieres es una herramienta para las personas que usan Manager, y no una conexión con otro sistema, escribe una extensión.
 
 ## Estas guías están disponibles para agentes de IA
 

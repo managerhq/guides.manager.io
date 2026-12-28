@@ -1,8 +1,8 @@
 ---
 title: "API i tokeny dostępu"
 navTitle: "API"
-description: "Pozwól innym programom odczytywać i zapisywać dane w Managerze. Co potrafi API, jak uzyskać token dostępu i gdzie znaleźć dokumentację."
-sourceHash: "c3dd9efe36f1"
+description: "Pozwól innym programom odczytywać i zapisywać dane w Managerze. Co potrafi API, jak loguje się program i gdzie znaleźć dokumentację."
+sourceHash: "71ce3c43e84a"
 ---
 Manager ma interfejs programistyczny, czyli API, dzięki któremu inne programy mogą pracować na Twoich danych: sklep internetowy wystawia faktury, skrypt importuje transakcje, narzędzie raportowe odczytuje salda.
 
@@ -17,11 +17,37 @@ Prawie wszystko to, co formularze:
 - **Odczytywać raporty** i widoki.
 - **Przesyłać załączniki**.
 
-API podlega tym samym regułom co ekrany. Uwzględnia datę zablokowania i uprawnienia użytkowników, a rekord, który zostałby odrzucony na ekranie, zostanie odrzucony także przez API.
+Program zalogowany jako użytkownik może robić to, na co pozwalają uprawnienia tego użytkownika: użytkownik, który nie może usuwać wpływów na ekranie, nie może ich usuwać także przez API.
+
+Z datą zablokowania jest inaczej. Sprawdzają ją formularze na ekranie, a nie API, więc program nadal może zapisywać dane w zablokowanym okresie. Jeśli ma to dla Ciebie znaczenie, wbuduj takie sprawdzenie w swój program.
+
+## Jak wyglądają żądania
+
+Żądania to zwykłe żądania HTTPS, które wysyłają i odbierają dane w formacie JSON. Rekordy są identyfikowane kluczem, a pola wskazujące inne rekordy, na przykład klienta na fakturze, zawierają klucz tego rekordu.
+
+W zarysie:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Logowanie.** W wersji serwerowej i w wersji w chmurze wysyłaj z każdym żądaniem nazwę użytkownika i hasło użytkownika Managera, korzystając z uwierzytelniania HTTP Basic. Utwórz dla programu osobnego użytkownika i daj mu tylko taki dostęp, jakiego potrzebuje. Wersja desktopowa nie ma użytkowników i nie wymaga logowania.
+- **Wybór firmy.** Podaj nazwę firmy w parametrze zapytania ``business`` albo w nagłówku ``Manager-Business``. ``GET /api4/businesses`` zwraca listę firm i nie wymaga podania żadnej z nich.
+
+Jeśli wysyłasz żądania szybciej, niż serwer jest gotów je przyjmować, odpowiada on statusem 429 i prosi o ponowienie próby po sekundzie.
+
+## Dokumentacja
+
+Każda operacja ma własną specyfikację z listą pól każdego rekordu, w formacie OpenAPI, który odczytuje większość narzędzi programistycznych. Specyfikacje są opublikowane na stronie [www.manager.io](https://www.manager.io/extend/).
+
+Twoja własna instalacja udostępnia te same specyfikacje dla używanej wersji pod adresem ``/openapi/<operation>.json``. Dokładne ścieżki i nazwy pól sprawdzaj właśnie w nich: są generowane z samego programu, więc zawsze są aktualne.
 
 ## Tokeny dostępu
 
-Program przedstawia się tokenem dostępu: jest to sekret, który zastępuje nazwę użytkownika i hasło.
+Token dostępu to starszy sposób logowania się programu: sekret, który należy do jednej firmy i zastępuje nazwę użytkownika i hasło. Obecne API, pod adresem ``/api4``, nie przyjmuje tokenów dostępu. W nowych projektach używaj nazwy użytkownika i hasła.
+
+Jeśli masz program, który już używa tokenu:
 
 1. Otwórz firmę i przejdź do `Settings` → `Access Tokens`.
 2. Kliknij `New Access Token` i nadaj tokenowi nazwę, która mówi, do czego służy, na przykład „Sklep internetowy”.
@@ -30,29 +56,8 @@ Program przedstawia się tokenem dostępu: jest to sekret, który zastępuje naz
 Każdemu programowi daj osobny token, żeby można było cofnąć jeden bez wpływu na pozostałe. Aby cofnąć dostęp, usuń token.
 
 ::: warning Traktuj token jak hasło
-Każdy, kto zna sekret, może odczytywać i zmieniać Twoje księgi. Nie wysyłaj go e-mailem, nie umieszczaj na stronie internetowej i nie zapisuj w repozytorium kodu.
+Każdy, kto zna sekret, może odczytywać i zmieniać Twoje księgi. Nie wysyłaj go e-mailem, nie umieszczaj na stronie internetowej i nie zapisuj w repozytorium kodu. To samo dotyczy hasła użytkownika utworzonego dla programu.
 :::
-
-## Dokumentacja
-
-Na ekranie `Access Tokens` przycisk `API` otwiera dokumentację Twojej własnej instalacji. Wymienia ona wszystkie operacje wraz z polami każdego rekordu, w formacie OpenAPI, który odczytuje większość narzędzi programistycznych.
-
-Specyfikacje są też opublikowane na stronie [www.manager.io](https://www.manager.io/extend/).
-
-## Jak wyglądają żądania
-
-Żądania to zwykłe żądania HTTPS, które wysyłają i odbierają dane w formacie JSON. Sekret tokenu dostępu wysyła się z każdym żądaniem w nagłówku `X-API-KEY`. Rekordy są identyfikowane kluczem, a pola wskazujące inne rekordy, na przykład klienta na fakturze, zawierają klucz tego rekordu.
-
-W zarysie:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-Dokładne ścieżki i nazwy pól dla swojej wersji sprawdzaj w dokumentacji: jest generowana z samego programu, więc zawsze jest aktualna.
-
-Jeśli wysyłasz żądania szybciej, niż serwer jest gotów je przyjmować, odpowiada on statusem 429 i prosi o ponowienie próby po sekundzie.
 
 ## Wskazówki dla programistów
 
@@ -64,7 +69,7 @@ Jeśli wysyłasz żądania szybciej, niż serwer jest gotów je przyjmować, odp
 
 ## Rozszerzenia korzystają z tego samego API
 
-[Rozszerzenie](/customize/extensions/) to strona internetowa wyświetlana wewnątrz Managera, która wywołuje to API jako zalogowany użytkownik. Jeśli potrzebujesz narzędzia dla osób pracujących w Managerze, a nie połączenia z innym systemem, napisz rozszerzenie.
+[Rozszerzenie](/customize/extensions/) to strona internetowa wyświetlana wewnątrz Managera, która wywołuje API ``/api4`` jako zalogowany użytkownik. Jeśli potrzebujesz narzędzia dla osób pracujących w Managerze, a nie połączenia z innym systemem, napisz rozszerzenie.
 
 ## Te przewodniki są dostępne dla agentów AI
 

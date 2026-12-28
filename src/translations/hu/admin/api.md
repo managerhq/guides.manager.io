@@ -1,8 +1,8 @@
 ---
 title: "Az API és a hozzáférési tokenek"
 navTitle: "Az API"
-description: "Engedje meg, hogy más szoftverek olvassák és írják a Managerben tárolt adatait. Mire képes az API, hogyan szerezhet hozzáférési tokent, és hol található a referencia."
-sourceHash: "c3dd9efe36f1"
+description: "Engedje meg, hogy más szoftverek olvassák és írják a Managerben tárolt adatait. Mire képes az API, hogyan jelentkezik be egy program, és hol található a referencia."
+sourceHash: "71ce3c43e84a"
 ---
 A Managernek van programozási felülete, vagyis API-ja, amelyen keresztül más szoftverek is dolgozhatnak az Ön adataival: egy webáruház, amely számlákat hoz létre, egy szkript, amely tranzakciókat importál, vagy egy beszámolókészítő eszköz, amely egyenlegeket olvas ki.
 
@@ -17,11 +17,37 @@ Szinte mindenre, amire az űrlapok:
 - **Beszámolók** és nézetek **olvasása**.
 - **Mellékletek feltöltése.**
 
-Ugyanazokat a szabályokat követi, mint a képernyők. Figyelembe veszi a zárolás dátumát és a felhasználói jogosultságokat, és amit a program a képernyőn elutasítana, azt az API-n keresztül is elutasítja.
+A felhasználóként bejelentkezett program azt teheti meg, ami az adott felhasználónak engedélyezett: az a felhasználó, aki a képernyőn nem törölhet pénzbevételeket, az API-n keresztül sem törölheti őket.
+
+A zárolás dátuma más. Ezt a képernyőn megjelenő űrlapok ellenőrzik, nem az API, ezért egy program a zárolt időszakba is írhat. Ha ez fontos Önnek, építse be ezt az ellenőrzést a programjába.
+
+## Hogyan néznek ki a kérések
+
+A kérések szokásos HTTPS-kérések, amelyek JSON-t küldenek és fogadnak. A rekordokat kulcs azonosítja, és azok a mezők, amelyek más rekordokra hivatkoznak, például a számlán az ügyfél, a hivatkozott rekord kulcsát tartalmazzák.
+
+Vázlatosan:
+
+```
+GET https://your-server/api4/<path from the reference>?business=<business name>
+Authorization: Basic <username:password, Base64-encoded>
+```
+
+- **Bejelentkezés.** A szerveres és a felhős kiadásban minden kéréssel küldje el egy Manager-felhasználó felhasználónevét és jelszavát, HTTP Basic hitelesítéssel. Hozzon létre egy felhasználót a program számára, és csak a szükséges hozzáférést adja meg neki. Az asztali kiadásban nincsenek felhasználók, és nincs szükség bejelentkezésre.
+- **A cég kiválasztása.** Adja meg a cég nevét a ``business`` lekérdezési paraméterben vagy a ``Manager-Business`` fejlécben. A ``GET /api4/businesses`` felsorolja a cégeket, és nem igényli cég megadását.
+
+Ha gyorsabban küld kéréseket, mint ahogy a szerver fogadni tudja őket, a szerver 429-es állapotkóddal válaszol, és azt kéri, hogy egy másodperc múlva próbálkozzon újra.
+
+## A referencia
+
+Minden műveletnek saját specifikációja van, amely felsorolja az egyes rekordok mezőit, abban az OpenAPI formátumban, amelyet a legtöbb fejlesztőeszköz be tud olvasni. A specifikációk a [www.manager.io](https://www.manager.io/extend/) oldalon találhatók meg.
+
+Az Ön saját telepítése ugyanezeket a specifikációkat szolgáltatja az Ön által használt verzióhoz, a ``/openapi/<operation>.json`` címen. A pontos elérési utakat és mezőneveket ezekből vegye: maga a szoftver állítja elő őket, ezért mindig naprakészek.
 
 ## Hozzáférési tokenek
 
-A program hozzáférési tokennel azonosítja magát: ez egy titkos kulcs, amely a felhasználónevet és a jelszót helyettesíti.
+A hozzáférési token a programok bejelentkezésének régebbi módja: egy titkos kulcs, amely egyetlen céghez tartozik, és a felhasználónevet és a jelszót helyettesíti. A jelenlegi API, a ``/api4`` címen, nem fogad el hozzáférési tokeneket. Új fejlesztéshez használjon felhasználónevet és jelszót.
+
+Ha van olyan programja, amely már tokent használ:
 
 1. Nyissa meg a céget, és lépjen a `Settings` → `Access Tokens` pontra.
 2. Kattintson a `New Access Token` gombra, és adjon a tokennek olyan nevet, amelyből kiderül, mire szolgál, például „Webáruház”.
@@ -30,29 +56,8 @@ A program hozzáférési tokennel azonosítja magát: ez egy titkos kulcs, amely
 Minden programnak adjon saját tokent, így az egyiket visszavonhatja anélkül, hogy a többit érintené. A hozzáférés visszavonásához törölje a tokent.
 
 ::: warning Kezelje a tokent úgy, mint egy jelszót
-Akinek megvan a titkos kulcs, az olvashatja és módosíthatja az Ön könyvelését. Ne küldje el e-mailben, ne tegye ki weboldalra, és ne töltse fel kódtárba.
+Akinek megvan a titkos kulcs, az olvashatja és módosíthatja az Ön könyvelését. Ne küldje el e-mailben, ne tegye ki weboldalra, és ne töltse fel kódtárba. Ugyanez vonatkozik annak a felhasználónak a jelszavára is, akit egy program számára hozott létre.
 :::
-
-## A referencia
-
-A `Access Tokens` képernyőn az `API` gomb megnyitja az Ön saját telepítéséhez tartozó referenciát. Ez minden műveletet felsorol az egyes rekordok mezőivel együtt, abban az OpenAPI formátumban, amelyet a legtöbb fejlesztőeszköz be tud olvasni.
-
-A specifikációk a [www.manager.io](https://www.manager.io/extend/) oldalon is megtalálhatók.
-
-## Hogyan néznek ki a kérések
-
-A kérések szokásos HTTPS-kérések, amelyek JSON-t küldenek és fogadnak. A hozzáférési token titkos kulcsát minden kéréssel el kell küldeni az `X-API-KEY` fejlécben. A rekordokat kulcs azonosítja, és azok a mezők, amelyek más rekordokra hivatkoznak, például a számlán az ügyfél, a hivatkozott rekord kulcsát tartalmazzák.
-
-Vázlatosan:
-
-```
-GET https://your-server/api2/<path from the reference>
-X-API-KEY: <your access token secret>
-```
-
-A pontos elérési utakat és mezőneveket az Ön verziójához tartozó referenciából vegye: ezeket maga a szoftver állítja elő, ezért mindig naprakészek.
-
-Ha gyorsabban küld kéréseket, mint ahogy a szerver fogadni tudja őket, a szerver 429-es állapotkóddal válaszol, és azt kéri, hogy egy másodperc múlva próbálkozzon újra.
 
 ## Tanácsok fejlesztőknek
 
@@ -64,7 +69,7 @@ Ha gyorsabban küld kéréseket, mint ahogy a szerver fogadni tudja őket, a sze
 
 ## A bővítmények ugyanezt az API-t használják
 
-A [bővítmény](/customize/extensions/) a Manageren belül megjelenő weboldal, amely a bejelentkezett felhasználó nevében hívja ezt az API-t. Ha a Managert használó embereknek szeretne eszközt készíteni, nem pedig egy másik rendszerrel összekötni a programot, írjon bővítményt.
+A [bővítmény](/customize/extensions/) a Manageren belül megjelenő weboldal, amely a bejelentkezett felhasználó nevében hívja a ``/api4`` API-t. Ha a Managert használó embereknek szeretne eszközt készíteni, nem pedig egy másik rendszerrel összekötni a programot, írjon bővítményt.
 
 ## Ezek az útmutatók MI-ügynökök számára is elérhetők
 
