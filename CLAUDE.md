@@ -29,11 +29,11 @@ node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after 
 - **Double backticks are literal text** (file names, folder names, things to type) and are left alone.
 - **Prose uses correct terminology.** Where Manager's label in a language is wrong or misleading, the guide
   still shows the label as it is on screen and explains it in plain words once per guide. Do not "fix" the
-  label in the guide. Record the problem in `i18n/manager-term-issues.md`; the fix belongs in Manager, and
-  the next build then updates every guide.
-- **`i18n/manager/*.json` and `i18n/labels.json` are fetched from the Manager source, not kept in git.** The
-  build fetches them from GitHub; `node scripts/i18n.mjs sync` does the same on its own. Never edit or commit
-  them.
+  label in the guide. The fix belongs at https://translations.manager.io, and the next build then updates
+  every guide.
+- **`i18n/manager/*.json` and `i18n/labels.json` are downloaded from https://translations.manager.io, not kept
+  in git.** The build downloads them (`translations.zip` and `en.json`); `node scripts/i18n.mjs sync` does the
+  same on its own. Never edit or commit them.
 - **English is the source.** A translation has only `title`, `description`, `navTitle` and `sourceHash` in its
   front matter and must keep the structure of the English guide: same headings in the same order, same
   labels, links, tables and boxes. Links are written as in English (`/section/slug/`).
@@ -69,7 +69,8 @@ node scripts/widget-strings.mjs        # refresh i18n/widget-strings.json after 
 - Two public repositories are read-only references. Never edit, commit to or open pull requests against
   them from here:
   - Manager itself: https://github.com/managerhq/Manager — the authority on how the program behaves and on
-    its translations. Its terms are fetched from GitHub, so a change to them counts only once it is pushed.
+    its English labels. Its translations are hosted at https://translations.manager.io and downloaded from
+    there, so a change to them counts only once it is published on that site.
   - The marketing site: https://github.com/managerhq/www.manager.io — the model for this site's build,
     styling and GitHub Pages deployment.
 - All translations are machine translation and have not been reviewed by native speakers. Do not describe

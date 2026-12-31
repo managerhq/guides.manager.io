@@ -27,7 +27,7 @@ const boxTitle = (name, lang) => ui(lang).boxes?.[name] || boxes[name];
 
 // Names of things on screen. The guides write them in English inside backticks; on a translated page
 // each is replaced by the wording Manager itself uses in that language (i18n/manager/<lang>.json,
-// fetched from the Manager source by "node scripts/i18n.mjs sync", which "npm run build" runs first). A label Manager has no translation for stays in English.
+// downloaded from translations.manager.io by "node scripts/i18n.mjs sync", which "npm run build" runs first). A label Manager has no translation for stays in English.
 const labelKeys = json("i18n/labels.json");
 const managerStrings = new Map();
 // Text of the interactive examples (i18n/widgets/<lang>.json, English to translation). A guide that quotes a

@@ -7,15 +7,14 @@
 //   node scripts/i18n.mjs check <lang>                    compare the structure of each translation with its source
 //   node scripts/i18n.mjs stamp <lang>                    write sourceHash into translations that lack it
 //
-// Manager's terms are not kept in this repository. "sync" fetches them from the Manager source on GitHub.
+// Manager's terms are not kept in this repository. "sync" downloads them from https://translations.manager.io.
 // The build runs it first; the other commands fetch only when nothing has been fetched yet.
 //
 // How translation works is described in README.md under "Languages".
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
-import { execFileSync } from "node:child_process";
+import zlib from "node:zlib";
 
 const root = process.cwd();
 const guidesDir = path.join(root, "src", "guides");
@@ -33,58 +32,75 @@ const withoutFences = (text) => text.replace(/^```[\s\S]*?^```/gm, "");
 const codeIn = (text) => [...withoutFences(text).matchAll(/(`+)([^`\n]+)\1/g)].map((m) => m[1] + m[2]);
 const labelsIn = (text) => codeIn(text).filter((code) => !code.startsWith("``")).map((code) => code.slice(1));
 
-const managerRepository = "https://github.com/managerhq/Manager.git";
-const stringsFile = ["ManagerServer", "Globalization", "Strings.cs"];
-const translationsFolder = ["ManagerServer", "Assets", "Translations"];
+const translationsSite = "https://translations.manager.io";
+const translationsZip = translationsSite + "/translations.zip";
+const englishFile = translationsSite + "/en.json";
 const labelsFile = path.join(root, "i18n", "labels.json");
 const termsDir = path.join(root, "i18n", "manager");
 const haveTerms = () => fs.existsSync(labelsFile) && fs.existsSync(termsDir) && fs.readdirSync(termsDir).some((n) => n.endsWith(".json"));
 
-// Writes i18n/labels.json (English label to Manager's key) and i18n/manager/<lang>.json from a Manager source folder.
-function copyTerms(manager) {
-  const source = read(path.join(manager, ...stringsFile));
-  const labels = {};
-  for (const m of source.matchAll(/public static string (\w+) => Get\(nameof\(\w+\)\) \?\? "((?:[^"\\]|\\.)*)"/g)) {
-    const english = m[2].replace(/\\"/g, '"').replace(/\\\\/g, "\\");
-    if (!(english in labels)) labels[english] = m[1];
+async function download(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`${url}: ${response.status} ${response.statusText}`);
+  return Buffer.from(await response.arrayBuffer());
+}
+
+// The files in a zip archive, as [name, contents]. Enough of the format for an archive of JSON files.
+function unzip(zip) {
+  let end = zip.length - 22;
+  while (end >= 0 && zip.readUInt32LE(end) !== 0x06054b50) end--;
+  if (end < 0) throw new Error("not a zip archive");
+  const files = [];
+  let at = zip.readUInt32LE(end + 16);
+  for (let i = zip.readUInt16LE(end + 10); i > 0; i--) {
+    if (zip.readUInt32LE(at) !== 0x02014b50) throw new Error("damaged zip archive");
+    const method = zip.readUInt16LE(at + 10), size = zip.readUInt32LE(at + 20), local = zip.readUInt32LE(at + 42);
+    const nameLength = zip.readUInt16LE(at + 28);
+    const name = zip.toString("utf8", at + 46, at + 46 + nameLength);
+    const start = local + 30 + zip.readUInt16LE(local + 26) + zip.readUInt16LE(local + 28);
+    const data = zip.subarray(start, start + size);
+    if (method !== 0 && method !== 8) throw new Error(`${name}: unsupported compression`);
+    if (!name.endsWith("/")) files.push([name, method === 8 ? zlib.inflateRawSync(data) : data]);
+    at += 46 + nameLength + zip.readUInt16LE(at + 30) + zip.readUInt16LE(at + 32);
   }
-  const dir = path.join(manager, ...translationsFolder);
-  const names = fs.readdirSync(dir).filter((n) => n.endsWith(".json"));
-  if (!Object.keys(labels).length || !names.length) throw new Error(`No labels or translations found in ${manager}.`);
+  return files;
+}
+
+// Writes i18n/manager/<lang>.json (Manager's key to its wording in that language) and i18n/labels.json
+// (English label to Manager's key). The zip has every language but English; en.json is published beside it.
+async function fetchTerms() {
+  const [zip, englishJson] = await Promise.all([download(translationsZip), download(englishFile)]);
+  const parse = (buffer) => JSON.parse(buffer.toString("utf8").replace(/^\ufeff/, ""));
+  const languages = unzip(zip)
+    .filter(([name]) => /^[a-z-]+\.json$/i.test(name))
+    .map(([name, data]) => [name.toLowerCase(), parse(data)]);
+  const english = parse(englishJson);
+  // Where two keys have the same English text, the one that sorts first (ignoring case) is used.
+  const labels = {};
+  const keys = Object.keys(english.strings ?? {}).sort((x, y) => (x.toLowerCase() < y.toLowerCase() ? -1 : x.toLowerCase() > y.toLowerCase() ? 1 : 0));
+  for (const key of keys) if (!(english.strings[key] in labels)) labels[english.strings[key]] = key;
+  if (!Object.keys(labels).length || !languages.length || languages.some(([, language]) => !language.strings)) throw new Error("no labels or translations in the download");
   fs.rmSync(termsDir, { recursive: true, force: true });
   fs.mkdirSync(termsDir, { recursive: true });
   fs.writeFileSync(labelsFile, JSON.stringify(labels, null, 1) + "\n");
-  for (const name of names) {
-    fs.writeFileSync(path.join(termsDir, name), JSON.stringify(JSON.parse(read(path.join(dir, name)).replace(/^\ufeff/, "")), null, 1) + "\n");
+  for (const [name, language] of [["en.json", english], ...languages]) {
+    fs.writeFileSync(path.join(termsDir, name), JSON.stringify(language, null, 1) + "\n");
   }
-  return `${Object.keys(labels).length} labels, ${names.length} languages`;
+  return `${Object.keys(labels).length} labels, ${languages.length + 1} languages`;
 }
 
-// Fetches only the two paths needed from GitHub (a shallow, sparse clone into a temporary folder).
-function fetchTerms() {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "manager-terms-"));
-  const git = (...a) => execFileSync("git", a, { stdio: ["ignore", "ignore", "pipe"] });
+async function syncTerms() {
   try {
-    git("clone", "--quiet", "--depth", "1", "--filter=blob:none", "--sparse", managerRepository, tmp);
-    git("-C", tmp, "sparse-checkout", "set", "--no-cone", "/" + stringsFile.join("/"), "/" + translationsFolder.join("/") + "/");
-    return copyTerms(tmp);
-  } finally {
-    fs.rmSync(tmp, { recursive: true, force: true });
-  }
-}
-
-function syncTerms() {
-  try {
-    return fetchTerms() + " from " + managerRepository;
+    return (await fetchTerms()) + " from " + translationsSite;
   } catch (error) {
-    // Offline, or GitHub is down: terms fetched earlier are better than no build.
-    if (!haveTerms()) throw new Error(`Could not fetch Manager's terms from ${managerRepository}: ${error.stderr?.toString().trim() || error.message}`);
-    return "could not reach GitHub; using the terms fetched earlier";
+    // Offline, or the site is down: terms fetched earlier are better than no build.
+    if (!haveTerms()) throw new Error(`Could not fetch Manager's terms from ${translationsSite}: ${error.cause?.message || error.message}`);
+    return `could not fetch from ${translationsSite} (${error.cause?.message || error.message}); using the terms fetched earlier`;
   }
 }
 
-function loadTerms(lang) {
-  if (!haveTerms()) syncTerms();
+async function loadTerms(lang) {
+  if (!haveTerms()) await syncTerms();
   const labels = JSON.parse(read(path.join(root, "i18n", "labels.json")));
   const file = path.join(root, "i18n", "manager", `${lang}.json`);
   if (!fs.existsSync(file)) throw new Error(`No Manager translation for "${lang}" in i18n/manager/`);
@@ -92,12 +108,12 @@ function loadTerms(lang) {
 }
 
 if (command === "sync") {
-  console.log("Manager's terms: " + syncTerms() + ".");
+  console.log("Manager's terms: " + (await syncTerms()) + ".");
 }
 
 else if (command === "glossary") {
   const [lang, ...only] = args;
-  const { labels, strings } = loadTerms(lang);
+  const { labels, strings } = await loadTerms(lang);
   const files = only.length ? only : guides();
   const out = {};
   for (const file of files) for (const label of labelsIn(read(path.join(guidesDir, file)))) {
@@ -109,7 +125,7 @@ else if (command === "glossary") {
 
 else if (command === "term") {
   const [lang, ...terms] = args;
-  const { labels, strings } = loadTerms(lang);
+  const { labels, strings } = await loadTerms(lang);
   for (const term of terms) {
     const exact = Object.keys(labels).filter((english) => english.toLowerCase() === term.toLowerCase());
     const near = exact.length ? exact : Object.keys(labels).filter((english) => english.toLowerCase().includes(term.toLowerCase())).slice(0, 12);
