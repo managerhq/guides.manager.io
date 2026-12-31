@@ -5,6 +5,7 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 import markdownIt from "markdown-it";
 import anchor from "markdown-it-anchor";
 import container from "markdown-it-container";
+import { archive } from "./scripts/archive.mjs";
 
 const run = promisify(execFile);
 
@@ -208,7 +209,7 @@ export default function (eleventyConfig) {
     .trim());
 
   // Tailwind scans the generated HTML, so it runs after every Eleventy build.
-  eleventyConfig.on("eleventy.after", async () => {
+  eleventyConfig.on("eleventy.after", async ({ runMode }) => {
     // Text of the interactive examples: one small script per language, empty when nothing is translated yet.
     fs.mkdirSync("_site/js/widgets/i18n", { recursive: true });
     for (const { code } of languages) {
@@ -221,6 +222,9 @@ export default function (eleventyConfig) {
       "-o", "_site/style.css",
       "--minify",
     ]);
+    // Every language's guides as Markdown in one zip (scripts/archive.mjs). Not while serving locally:
+    // nothing on the site links to it, and it would slow every rebuild.
+    if (runMode === "build") archive("_site");
   });
 
   return {

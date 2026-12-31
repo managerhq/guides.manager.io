@@ -152,6 +152,23 @@ The build also writes machine-readable versions of the content:
 | `/search.json` | The index used by the site search |
 | `/sitemap.xml` | Sitemap |
 
+## Markdown archive
+
+The build also writes `/manager-guides-markdown.zip`: the guides of every language as Markdown, for a program that
+shows them itself, such as Manager. No page links to it.
+
+| In the zip | Contents |
+|---|---|
+| `languages.json` | The languages: code, name, own name, direction |
+| `<lang>/index.json` | Sections and their guides in reading order, with titles and descriptions in that language |
+| `<lang>/<section>/<slug>.md` | A guide, the same text as its `index.md` on the site |
+
+English is in `en/`. A guide not translated yet is included in English and marked `"translated": false`. Links
+between guides are written `/<section>/<slug>/` in every language; the two other links that start with `/`
+(`/llms.txt` and `/llms-full.txt`, in the API guide) are files of the live site.
+
+`scripts/archive.mjs` makes the zip from the finished site in `_site/`. `npm run build` runs it; `npm start` does not.
+
 ## Deploy
 
 Pushing to `main` builds and deploys. In the repository settings, Pages must use **GitHub Actions** as
