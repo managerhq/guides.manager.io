@@ -5,7 +5,6 @@ import { HtmlBasePlugin } from "@11ty/eleventy";
 import markdownIt from "markdown-it";
 import anchor from "markdown-it-anchor";
 import container from "markdown-it-container";
-import { archive } from "./scripts/archive.mjs";
 
 const run = promisify(execFile);
 
@@ -65,6 +64,14 @@ function label(english, lang) {
 }
 const localizeLabels = (source, lang) => (!lang || lang === "en" ? source : source.split(/(^```[\s\S]*?^```)/m)
   .map((part, i) => (i % 2 ? part : part.replace(/(?<!`)`([^`\n]+)`(?!`)/g, (all, text) => "`" + (label(text, lang) ?? text) + "`"))).join(""));
+
+// Markdown source of a guide as plain Markdown: labels in Manager's wording, boxes as quotes. The
+// interactive examples go, unless the reader of the Markdown can run them (scripts/archive.mjs).
+export const portable = (source, lang, examples = false) => localizeLabels(String(source ?? ""), lang)
+  .replace(/<div data-widget="[^"]*"[^>]*><\/div>\n?/g, (placeholder) => (examples ? placeholder : ""))
+  .replace(/^:::[ \t]*(\w+)[ \t]*(.*)$/gm, (line, name, title) => (boxes[name] ? `> **${title || boxTitle(name, lang)}**` : line))
+  .replace(/^:::\s*$/gm, "")
+  .trim();
 
 // Which guides exist in which language, to point links at the translation when there is one.
 const translated = (lang, key) => fs.existsSync(`src/translations/${lang}${key.replace(/\/$/, "")}.md`);
@@ -202,11 +209,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("plain", (html) => plain(String(html ?? "")));
   eleventyConfig.addFilter("json", (value) => JSON.stringify(value).replace(/</g, "\\u003c"));
   // Markdown source of a guide without the bits that only make sense in a browser.
-  eleventyConfig.addFilter("portable", (source, lang) => localizeLabels(String(source ?? ""), lang)
-    .replace(/<div data-widget="[^"]*"[^>]*><\/div>\n?/g, "")
-    .replace(/^:::[ \t]*(\w+)[ \t]*(.*)$/gm, (line, name, title) => (boxes[name] ? `> **${title || boxTitle(name, lang)}**` : line))
-    .replace(/^:::\s*$/gm, "")
-    .trim());
+  eleventyConfig.addFilter("portable", (source, lang) => portable(source, lang));
 
   // Tailwind scans the generated HTML, so it runs after every Eleventy build.
   eleventyConfig.on("eleventy.after", async ({ runMode }) => {
@@ -224,7 +227,7 @@ export default function (eleventyConfig) {
     ]);
     // Every language's guides as Markdown in one zip (scripts/archive.mjs). Not while serving locally:
     // nothing on the site links to it, and it would slow every rebuild.
-    if (runMode === "build") archive("_site");
+    if (runMode === "build") await (await import("./scripts/archive.mjs")).archive("_site", portable);
   });
 
   return {

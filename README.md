@@ -154,20 +154,27 @@ The build also writes machine-readable versions of the content:
 
 ## Markdown archive
 
-The build also writes `/manager-guides-markdown.zip`: the guides of every language as Markdown, for a program that
-shows them itself, such as Manager. No page links to it.
+The build also writes `/manager-guides-markdown.zip`: the guides of every language as Markdown, with the
+interactive examples, for a program that shows them itself, such as Manager. No page links to it.
 
 | In the zip | Contents |
 |---|---|
+| `README.md` | How to show the guides and run the examples, for whoever embeds them |
 | `languages.json` | The languages: code, name, own name, direction |
-| `<lang>/index.json` | Sections and their guides in reading order, with titles and descriptions in that language |
-| `<lang>/<section>/<slug>.md` | A guide, the same text as its `index.md` on the site |
+| `<lang>/index.json` | Sections and their guides in reading order, with titles and descriptions in that language, and the examples each guide uses (`widgets`) |
+| `<lang>/<section>/<slug>.md` | A guide: its title, then the text of its `index.md` on the site with each example left in as `<div data-widget="name"></div>` |
+| `widgets/` | The scripts of the examples (`public/js/widgets`), their text per language (`i18n/<lang>.js`) and `widgets.css` |
 
 English is in `en/`. A guide not translated yet is included in English and marked `"translated": false`. Links
-between guides are written `/<section>/<slug>/` in every language; the two other links that start with `/`
-(`/llms.txt` and `/llms-full.txt`, in the API guide) are files of the live site.
+between guides are written `/<section>/<slug>/` in every language.
 
-`scripts/archive.mjs` makes the zip from the finished site in `_site/`. `npm run build` runs it; `npm start` does not.
+`widgets.css` is a style sheet for the examples alone, built from the classes they use and from the
+"Interactive examples" part of `src/css/input.css`. Every rule in it is tied to `[data-widget]`, so it changes
+nothing else on the page that embeds it. A change to the examples or to that part of the style sheet reaches the
+zip with the next build.
+
+`scripts/archive.mjs` makes the zip from the sources and the finished site in `_site/`. `npm run build` runs it;
+`npm start` does not.
 
 ## Deploy
 
